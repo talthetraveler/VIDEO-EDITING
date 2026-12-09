@@ -25,7 +25,7 @@ for (const p of JSON.parse(readFileSync(planFile, "utf8"))) {
   if (done.has(p.local)) continue;
   try {
     const folderId = await dest(p.to);
-    const r = await deliver(p.local, { accountId: acct, folderId, trail: [proj.name, ...p.to.split("/")] }, { displayName: p.name, client });
+    const r = await deliver(p.local, { accountId: acct, folderId, trail: [proj.name, ...p.to.split("/")] }, { displayName: p.name, client, ingest: true });   // raw footage: QA-gate exempt (2026-12-09)
     const id = r?.fileId ?? r?.file_id ?? r?.id;
     let back; for (let t = 0; t < 20; t++) { back = one(await client.files.show(acct, id)); if (back.status && back.status !== "created") break; await sleep(3000); }
     if (back.file_size !== statSync(p.local).size) throw new Error(`size ${back.file_size} != ${statSync(p.local).size} (status ${back.status})`);

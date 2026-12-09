@@ -1,0 +1,1010 @@
+{
+ "schema": "tal-plan/1",
+ "example": true,
+ "_EXAMPLE": "EXAMPLE ONLY (2026-12-09). Shows the plan.json shape for SCRIPT-TO-SCREEN.md. Never build or deliver it as is. The interview lines are the words of Tal's two POSTED reels DagXcvrR7ib and DfwzKzRRmaq (assets/references/pov-refs2-2026-11-26/<id>/<id>.words.json); their times are POSTED-REEL times, used only as locators: the raw source clips must be found on Frame.io and re-timed from their own word timings. Every Tal line marked to-record has not been recorded. Facts: see factLedger; anything without a source is a <FACT NEEDED> placeholder.",
+ "slug": "example-christians-in-israel",
+ "status": "draft",
+ "format": "nas-explainer",
+ "formatFile": "skills/tal-video-editor/formats/nas-explainer.md",
+ "mode": "professional",
+ "references": [
+  "tal-nvidia-israel-2026-12-05",
+  "sa-birhan-all-jews-white-2026-12-05",
+  "DagXcvrR7ib",
+  "DfwzKzRRmaq"
+ ],
+ "story": "People online say Israel is only for Jews. Tal meets an Arab Christian police officer from Nazareth and a Nigerian Christian family celebrating a Christmas love feast. The numbers say there are about 180,000 Christians in Israel, most of them Arab, and the people themselves answer the myth on camera. It ends back on the police officer: the picture that opened the video now answers it.",
+ "hook": "0.0-2.4 s: Tal's own POV question 'You're a Christian? And you're a police officer in Israel?' over the smiling officer in uniform with a cross; by 5.6 s Tal to camera says the number.",
+ "targetSec": 60,
+ "versions": [
+  "main"
+ ],
+ "risks": "The posted reels are cuts, not sources: the raw officer and Nigerian clips must be located (Frame.io, iCloud POV). Tal's to-camera lines r02, r03, r14 are not recorded yet. F7 has no source yet (placeholder blocks the build). Bridge lines r04, r05, r09 need consent-voice.json before TAL VOICE may speak them; otherwise Tal records them.",
+ "assumptions": "Format nas-explainer (a script + footage he shot). Skeleton L (a claim tested on camera with real people). Captions nvidia. The 'apartheid' exchange in DagXcvrR7ib is left out on purpose (tal-scriptwriting Hard Rule 3: no politics).",
+ "script": {
+  "title": "Christians in Israel",
+  "skeleton": "L - a viral claim about Israel, tested on camera with real people (tal-scriptwriting playbook row 'Are all Israelis white?')",
+  "hookShape": "A contradiction in one line (UAE solar) delivered as his own POV question; then a title for the place + one number (Nas, Israel AI)",
+  "copies": [
+   "'Are all Israelis white?' (claim tested on the street)",
+   "Nas Daily Israel AI (number in the hook)",
+   "DagXcvrR7ib (505K likes: the contradiction is in the sentence AND the picture)"
+  ],
+  "words": 163,
+  "wpmTarget": [
+   150,
+   165
+  ],
+  "curiosityGaps": [
+   {
+    "id": "G1",
+    "question": "An Arab Christian cop, in Israel - how?",
+    "opens": "r01",
+    "closes": "r07"
+   },
+   {
+    "id": "G2",
+    "question": "Why does the internet say you can only be Jewish here?",
+    "opens": "r03",
+    "closes": "r10"
+   }
+  ],
+  "endingPaysOff": "r01"
+ },
+ "factLedger": [
+  {
+   "id": "F1",
+   "claim": "Israel has about 180,000 Christians.",
+   "status": "secondary",
+   "sources": [
+    {
+     "url": "https://www.jns.org/israel-news/israels-christian-population-grows-to-180300-on-christmas-2024",
+     "publisher": "JNS, citing the Central Bureau of Statistics",
+     "date": "2024-12",
+     "quote": "On the eve of Christmas 2024, Israel's Christian population is approximately 180,300.",
+     "kind": "secondary"
+    }
+   ],
+   "rounding": "180,300 -> 'about 180,000' (rounded down, the true side).",
+   "usedIn": [
+    "r02"
+   ],
+   "check": "Open the CBS Christmas media release itself before publishing. A newer CBS release (Christmas 2025, reported as media release 413/2025, ~184,200, ~2%) was seen only in a search summary: unverified. 'About 180,000' stays true under both."
+  },
+  {
+   "id": "F2",
+   "claim": "Almost eight in ten of them are Arab.",
+   "status": "secondary",
+   "sources": [
+    {
+     "url": "https://www.jns.org/israel-news/israels-christian-population-grows-to-180300-on-christmas-2024",
+     "publisher": "JNS, citing the CBS",
+     "date": "2024-12",
+     "quote": "Arab Christians constitute 78.7% of the Christian population in Israel.",
+     "kind": "secondary"
+    }
+   ],
+   "rounding": "78.7% -> 'almost eight in ten' (under 80%, so 'almost' is true).",
+   "usedIn": [
+    "r04"
+   ],
+   "check": "Same CBS release as F1."
+  },
+  {
+   "id": "F3",
+   "claim": "The city with the most of them is Nazareth.",
+   "status": "secondary",
+   "sources": [
+    {
+     "url": "https://www.jns.org/israel-news/israels-christian-population-grows-to-180300-on-christmas-2024",
+     "publisher": "JNS, citing the CBS",
+     "date": "2024-12",
+     "quote": "Nazareth (19,800), Haifa (18,700), Jerusalem (13,100), and Nof HaGalil (10,500).",
+     "kind": "secondary"
+    }
+   ],
+   "rounding": "The source ranks cities by ARAB Christians; the script says 'the most of them' right after 'they are Arab'. If the CBS table for ALL Christians ranks another city first, change the line to 'the most Arab Christians'.",
+   "usedIn": [
+    "r05"
+   ],
+   "check": "The article gives no year for the city figures: confirm in the CBS release."
+  },
+  {
+   "id": "F4",
+   "claim": "There are Christian police officers in Israel ('Not many').",
+   "status": "attributed",
+   "sources": [
+    {
+     "url": "assets/references/pov-refs2-2026-11-26/DagXcvrR7ib/dagxcvrr7ib.words.json",
+     "quote": "There are Christian police officers in Israel? / Not many.",
+     "kind": "on-camera"
+    }
+   ],
+   "usedIn": [
+    "r01",
+    "r07"
+   ],
+   "check": "Said by the officer on camera; never turned into a narrated number."
+  },
+  {
+   "id": "F5",
+   "claim": "The officer is from Nazareth.",
+   "status": "attributed",
+   "sources": [
+    {
+     "url": "assets/references/pov-refs2-2026-11-26/DagXcvrR7ib/dagxcvrr7ib.words.json",
+     "quote": "I am from Nazareth.",
+     "kind": "on-camera"
+    }
+   ],
+   "usedIn": [
+    "r06",
+    "r13"
+   ]
+  },
+  {
+   "id": "F6",
+   "claim": "Before Christmas they hold a 'love feast' and share gifts.",
+   "status": "attributed",
+   "sources": [
+    {
+     "url": "assets/references/pov-refs2-2026-11-26/DfwzKzRRmaq/dfwzkzrrmaq.words.json",
+     "quote": "For the Christians, we share gifts for our loved ones before the Christmas.",
+     "kind": "on-camera"
+    }
+   ],
+   "usedIn": [
+    "r09"
+   ]
+  },
+  {
+   "id": "F7",
+   "claim": "<FACT NEEDED + source: one widening fact about Christians in Israel today, e.g. a CBS figure on education or growth>",
+   "status": "placeholder",
+   "sources": [
+    {
+     "url": "<SOURCE NEEDED>"
+    }
+   ],
+   "usedIn": [
+    "r12"
+   ],
+   "check": "Candidate with a source in hand: 'last year their number grew again' (JNS/CBS: +0.6% from 2023 to 2024). Weak; find a stronger one or cut r12."
+  },
+  {
+   "id": "F8",
+   "claim": "The Nigerian family feels 'very safe' in Israel.",
+   "status": "attributed",
+   "sources": [
+    {
+     "url": "assets/references/pov-refs2-2026-11-26/DfwzKzRRmaq/dfwzkzrrmaq.words.json",
+     "quote": "Very safe. Very safe. This is one of the most safest places.",
+     "kind": "on-camera"
+    }
+   ],
+   "usedIn": [
+    "r11"
+   ]
+  }
+ ],
+ "voice": {
+  "policy": "tal-voice-bridges",
+  "preset": "take-e",
+  "consentFile": "consent-voice.json",
+  "char_budget": 600
+ },
+ "captions": {
+  "captionStyle": "nvidia",
+  "note": "nas-explainer CURRENT RECIPE 6: Arial white sentence case, 2-4 words, y 0.633; hidden while a title word is up"
+ },
+ "music": {
+  "policy": "cleared-only",
+  "mood": "warm light beat bed, hopeful",
+  "track": "",
+  "licence": "",
+  "flagForTal": [],
+  "_note": "Default: a CLEARED track from the library (CC0, Mixkit-Free or a generated bed). An unknown-licence track only if Tal asks for it, then it is named in flagForTal.",
+  "underVoiceDb": [
+   15,
+   20
+  ],
+  "cues": [
+   {
+    "at": "r07",
+    "do": "drop",
+    "why": "0.4 s out before 'Yep.' lands the coexistence turn"
+   },
+   {
+    "at": "r08",
+    "do": "return",
+    "why": "chapter change into the second community"
+   },
+   {
+    "at": "r13",
+    "do": "swell",
+    "why": "the ending pays off the hook"
+   }
+  ],
+  "bed": "<choose with: python library/search.py --for-plan projects/<slug>/plan.json; cleared licence only>"
+ },
+ "rows": [
+  {
+   "id": "r01",
+   "t": [
+    0.0,
+    2.4
+   ],
+   "act": "hook",
+   "speaker": "tal",
+   "line": "You're a Christian? And you're a police officer in Israel?",
+   "hear": {
+    "source": "tal_recorded",
+    "clip": "<SOURCE CLIP of DagXcvrR7ib - find on Frame.io/iCloud>",
+    "in": 0.0,
+    "out": 2.44,
+    "recordStatus": "exists",
+    "music": "bed"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the officer, smiling, uniform + cross visible, Tal's POV; punch-in 1.17x on 'police officer'",
+    "onWord": "Christian",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "a contradiction in the sentence AND the picture: 'how?' before one second has passed",
+   "insert": null,
+   "caption": {
+    "text": "You're a Christian?"
+   },
+   "transition": "cut",
+   "facts": [
+    "F4"
+   ]
+  },
+  {
+   "id": "r02",
+   "t": [
+    2.4,
+    5.6
+   ],
+   "act": "hook",
+   "speaker": "tal",
+   "line": "Israel has about 180,000 Christians.",
+   "hear": {
+    "source": "tal_recorded",
+    "recordStatus": "to-record",
+    "sfx": [
+     {
+      "name": "hit",
+      "at": "180,000",
+      "db": -7
+     }
+    ],
+    "music": "bed"
+   },
+   "see": {
+    "kind": "aroll",
+    "desc": "Tal to camera, Old City or Nazareth street behind him",
+    "onWord": "180,000",
+    "shots": 1,
+    "status": "need"
+   },
+   "feel": "the surprise has a number: this is not one man",
+   "insert": {
+    "component": "build-edit:titleword",
+    "params": {
+     "lead": "about",
+     "word": "180,000",
+     "look": "white Anton + tan extrude"
+    },
+    "status": "exists"
+   },
+   "caption": {
+    "nocap": true
+   },
+   "transition": "cut",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "id": "r03",
+   "t": [
+    5.6,
+    8.4
+   ],
+   "act": "question",
+   "speaker": "tal",
+   "line": "So why does the internet say you can only be Jewish here?",
+   "hear": {
+    "source": "tal_recorded",
+    "recordStatus": "to-record",
+    "music": "bed"
+   },
+   "see": {
+    "kind": "aroll",
+    "desc": "Tal to camera, jump cut 1.0x -> 1.15x on 'internet'",
+    "onWord": "internet",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "the open question the video promises to answer (G2)",
+   "insert": null,
+   "caption": {
+    "text": "So why does the internet say"
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "r04",
+   "t": [
+    8.4,
+    11.0
+   ],
+   "act": "who",
+   "speaker": "narrator",
+   "line": "Almost eight in ten of them are Arab.",
+   "hear": {
+    "source": "tal_voice",
+    "recordStatus": "to-record",
+    "music": "bed"
+   },
+   "see": {
+    "kind": "broll",
+    "desc": "faces at a church service (Nazareth or Haifa), 3 shots on 'eight', 'ten', 'Arab'",
+    "onWord": "Arab",
+    "shots": 3,
+    "status": "need"
+   },
+   "feel": "simplify the number into people: who these Christians are",
+   "insert": {
+    "component": "custom:waffle-10",
+    "params": {
+     "filled": 8,
+     "colour": "#FACC27"
+    },
+    "status": "to-build",
+    "fallback": "library herk-kallaway.t1.stat.waffle (16.1, 16:9: re-lay out for 9:16), else build-edit:titleword '8 IN 10'"
+   },
+   "caption": {
+    "text": "Almost eight in ten"
+   },
+   "transition": "cut",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "id": "r05",
+   "t": [
+    11.0,
+    13.8
+   ],
+   "act": "who",
+   "speaker": "narrator",
+   "line": "And the city with the most of them is Nazareth.",
+   "hear": {
+    "source": "tal_voice",
+    "recordStatus": "to-record",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": "Nazareth",
+      "db": -8
+     }
+    ],
+    "music": "bed"
+   },
+   "see": {
+    "kind": "insert",
+    "desc": "map of Israel, camera flies to Nazareth, place lit, name in gold",
+    "onWord": "Nazareth",
+    "shots": 1,
+    "status": "have"
+   },
+   "feel": "orientation in one picture",
+   "insert": {
+    "component": "tools:geomap",
+    "params": {
+     "place": "Nazareth",
+     "highlight": "gold"
+    },
+    "status": "exists",
+    "fallback": "ai-story-kit:geo (render as a clip)",
+    "libraryMatch": "map-geomap (44.4, approved)"
+   },
+   "caption": {
+    "nocap": true
+   },
+   "transition": "whip",
+   "facts": [
+    "F3"
+   ]
+  },
+  {
+   "id": "r06",
+   "t": [
+    13.8,
+    15.8
+   ],
+   "act": "who",
+   "speaker": "subject:officer",
+   "line": "I am from Nazareth.",
+   "hear": {
+    "source": "interview",
+    "clip": "<SOURCE CLIP of DagXcvrR7ib>",
+    "in": 22.98,
+    "out": 24.88,
+    "music": "bed"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the officer saying it, tight",
+    "onWord": "Nazareth",
+    "shots": 1,
+    "status": "need"
+   },
+   "feel": "the map just became a person",
+   "insert": null,
+   "caption": {
+    "text": "I am from Nazareth."
+   },
+   "transition": "cut",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "id": "r07",
+   "t": [
+    15.8,
+    21.2
+   ],
+   "act": "turn",
+   "speaker": "subject:officer",
+   "line": "You as a Christian, you have friends that are Muslim? You have police officer friends also that are Muslim? / Yep.",
+   "unit": [
+    {
+     "speaker": "tal",
+     "text": "You as a Christian, you have friends that are Muslim? You have police officer friends also that are Muslim?",
+     "in": 42.98,
+     "out": 48.1
+    },
+    {
+     "speaker": "subject:officer",
+     "text": "Yep.",
+     "in": 48.14,
+     "out": 48.34
+    }
+   ],
+   "hear": {
+    "source": "interview",
+    "clip": "<SOURCE CLIP of DagXcvrR7ib>",
+    "in": 42.98,
+    "out": 48.79,
+    "music": "drop"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "officer's face through Tal's question; hold on the 'Yep.' and the smile",
+    "onWord": "Yep",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "the turn: not tolerated, belonging - Christian, Arab, Muslim friends, same uniform",
+   "insert": null,
+   "caption": {
+    "text": "Yep."
+   },
+   "transition": "cut",
+   "facts": [
+    "F4"
+   ],
+   "notes": "The question and its reply are ONE unit (THE STANDARD rule 1). Check the raw clip: the 'Yep.' must be the officer's (pov-walk-up TOP LESSON 4)."
+  },
+  {
+   "id": "r08",
+   "t": [
+    21.2,
+    23.6
+   ],
+   "act": "widen",
+   "speaker": "narrator",
+   "line": "And it's not only Arab Christians.",
+   "hear": {
+    "source": "tal_voice",
+    "recordStatus": "to-record",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": "end",
+      "db": -9
+     }
+    ],
+    "music": "return"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the Nigerian family dressed up for the love feast, wide",
+    "onWord": "not only",
+    "shots": 1,
+    "status": "need"
+   },
+   "feel": "the story is bigger than one man",
+   "insert": null,
+   "caption": {
+    "text": "And it's not only"
+   },
+   "transition": "leak"
+  },
+  {
+   "id": "r09",
+   "t": [
+    23.6,
+    30.0
+   ],
+   "act": "proof",
+   "speaker": "subject:nigerian-family",
+   "line": "What is love feast? / For the Christians, we share gifts for our loved ones before the Christmas.",
+   "unit": [
+    {
+     "speaker": "tal",
+     "text": "What is love feast?",
+     "in": 37.76,
+     "out": 38.72
+    },
+    {
+     "speaker": "subject:nigerian-family",
+     "text": "For the Christians, we share gifts for our loved ones before the Christmas.",
+     "in": 38.98,
+     "out": 44.16
+    }
+   ],
+   "hear": {
+    "source": "interview",
+    "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+    "in": 37.76,
+    "out": 44.6,
+    "music": "bed"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the speaker on camera; one cutaway to wrapped gifts if the source has it",
+    "onWord": "gifts",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "warmth: a Christmas tradition, here",
+   "insert": null,
+   "caption": {
+    "text": "we share gifts"
+   },
+   "transition": "cut",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "id": "r10",
+   "t": [
+    30.0,
+    35.9
+   ],
+   "act": "proof",
+   "speaker": "subject:nigerian-family",
+   "line": "It's funny because people think that in Israel, you cannot be Christian. You can only be Jewish. / No, no, no. It's not like that.",
+   "unit": [
+    {
+     "speaker": "tal",
+     "text": "It's funny because people think that in Israel, you cannot be Christian. You can only be Jewish.",
+     "in": 44.16,
+     "out": 48.48
+    },
+    {
+     "speaker": "subject:nigerian-family",
+     "text": "No, no, no. It's not like that.",
+     "in": 48.64,
+     "out": 50.06
+    }
+   ],
+   "hear": {
+    "source": "interview",
+    "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+    "in": 44.16,
+    "out": 50.5,
+    "music": "bed"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the family answering; the answer on their faces, not on Tal",
+    "onWord": "No, no, no",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "the myth from r03 answered by the people it is about (closes G2)",
+   "insert": {
+    "component": "custom:pill-card",
+    "params": {
+     "text": "It's not like that",
+     "style": "black on yellow, y 0.70, ~2 s"
+    },
+    "status": "to-build",
+    "fallback": "none (the words carry it)"
+   },
+   "caption": {
+    "text": "It's not like that."
+   },
+   "transition": "cut",
+   "notes": "Speaker attribution of the first half is an assumption (Tal's voice): verify on the raw clip by pitch / mouth before captioning."
+  },
+  {
+   "id": "r11",
+   "t": [
+    35.9,
+    41.5
+   ],
+   "act": "proof",
+   "speaker": "subject:nigerian-family",
+   "line": "You feel safe as a... / Very safe. Very safe. This is one of the most safest places.",
+   "unit": [
+    {
+     "speaker": "tal",
+     "text": "You feel safe as a...",
+     "in": 50.16,
+     "out": 51.52
+    },
+    {
+     "speaker": "subject:nigerian-family",
+     "text": "Very safe. Very safe. This is one of the most safest places.",
+     "in": 51.14,
+     "out": 55.74
+    }
+   ],
+   "hear": {
+    "source": "interview",
+    "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+    "in": 50.16,
+    "out": 56.2,
+    "music": "bed"
+   },
+   "see": {
+    "kind": "footage",
+    "desc": "the woman answering, tight",
+    "onWord": "Very safe",
+    "shots": 1,
+    "status": "need"
+   },
+   "feel": "relief, pride",
+   "insert": null,
+   "caption": {
+    "text": "Very safe."
+   },
+   "transition": "cut",
+   "facts": [
+    "F8"
+   ]
+  },
+  {
+   "id": "r12",
+   "t": [
+    41.5,
+    46.0
+   ],
+   "act": "value",
+   "speaker": "tal",
+   "line": "<FACT NEEDED + source: one widening line about Christians in Israel today>",
+   "hear": {
+    "source": "tal_recorded",
+    "recordStatus": "to-record",
+    "music": "bed"
+   },
+   "see": {
+    "kind": "broll",
+    "desc": "<B-ROLL NEEDED: what the fact names, literally>",
+    "status": "placeholder"
+   },
+   "feel": "widen from two encounters to a country",
+   "insert": {
+    "component": "build-edit:titleword",
+    "params": {
+     "word": "<NUMBER FROM F7>"
+    },
+    "status": "exists"
+   },
+   "caption": {
+    "text": "<from the line>"
+   },
+   "transition": "cut",
+   "facts": [
+    "F7"
+   ],
+   "notes": "Blocks the build while F7 is a placeholder. Cut the row rather than invent a fact."
+  },
+  {
+   "id": "r13",
+   "t": [
+    46.0,
+    52.2
+   ],
+   "act": "payoff",
+   "speaker": "tal",
+   "line": "So the next time someone tells you Israel is only for Jews, think of a police officer from Nazareth.",
+   "hear": {
+    "source": "tal_recorded",
+    "recordStatus": "to-record",
+    "music": "duck"
+   },
+   "see": {
+    "kind": "aroll",
+    "desc": "Tal to camera, then on 'police officer' cut back to the officer's smile from r01 (the one allowed repeat: the hook picture returns as the answer)",
+    "onWord": "police officer",
+    "shots": 2,
+    "status": "need"
+   },
+   "feel": "the hook's question answered by its own picture",
+   "insert": null,
+   "caption": {
+    "text": "think of a police officer"
+   },
+   "transition": "cut",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "id": "r14",
+   "t": [
+    52.2,
+    55.0
+   ],
+   "act": "signoff",
+   "speaker": "tal",
+   "line": "That's another story from Israel the headlines don't show you.",
+   "hear": {
+    "source": "tal_recorded",
+    "recordStatus": "to-record",
+    "music": "bed"
+   },
+   "see": {
+    "kind": "aroll",
+    "desc": "Tal to camera; a card instead if nothing should follow the payoff (Hard Rule 15)",
+    "shots": 1,
+    "status": "need"
+   },
+   "feel": "the series promise",
+   "insert": null,
+   "caption": {
+    "text": "the headlines don't show you"
+   },
+   "transition": "flash"
+  },
+  {
+   "id": "r15",
+   "t": [
+    55.0,
+    56.0
+   ],
+   "act": "outro",
+   "speaker": "none",
+   "line": "",
+   "hear": {
+    "source": "music_only",
+    "music": "out"
+   },
+   "see": {
+    "kind": "outro",
+    "desc": "gold Social Accords outro, 1 s (make-outro.mjs)",
+    "status": "have"
+   },
+   "feel": "brand",
+   "insert": {
+    "component": "scripts:make-outro",
+    "status": "exists"
+   },
+   "caption": {
+    "nocap": true
+   }
+  }
+ ],
+ "beats": [
+  {
+   "row": "r01",
+   "clip": "<SOURCE CLIP of DagXcvrR7ib>",
+   "in": 0.0,
+   "out": 2.44,
+   "line": "You're a Christian? And you're a police officer in Israel?",
+   "why": "hook: contradiction"
+  },
+  {
+   "row": "r02",
+   "clip": "<TAL TO CAMERA - to record>",
+   "in": 0,
+   "out": 3.2,
+   "line": "Israel has about 180,000 Christians.",
+   "why": "hook number"
+  },
+  {
+   "row": "r03",
+   "clip": "<TAL TO CAMERA - to record>",
+   "in": 0,
+   "out": 2.8,
+   "line": "So why does the internet say you can only be Jewish here?",
+   "why": "open question"
+  },
+  {
+   "row": "r04",
+   "clip": "<B-ROLL church faces>",
+   "in": 0,
+   "out": 2.6,
+   "line": "Almost eight in ten of them are Arab.",
+   "why": "who (TAL VOICE bridge)"
+  },
+  {
+   "row": "r05",
+   "clip": "<geo:Nazareth insert>",
+   "in": 0,
+   "out": 2.8,
+   "line": "And the city with the most of them is Nazareth.",
+   "why": "where (TAL VOICE bridge)"
+  },
+  {
+   "row": "r06",
+   "clip": "<SOURCE CLIP of DagXcvrR7ib>",
+   "in": 22.98,
+   "out": 24.88,
+   "line": "I am from Nazareth.",
+   "why": "the map becomes a person"
+  },
+  {
+   "row": "r07",
+   "clip": "<SOURCE CLIP of DagXcvrR7ib>",
+   "in": 42.98,
+   "out": 48.79,
+   "line": "...friends that are Muslim? / Yep.",
+   "why": "turn"
+  },
+  {
+   "row": "r08",
+   "clip": "<SOURCE CLIP of DfwzKzRRmaq, wide>",
+   "in": 0,
+   "out": 2.4,
+   "line": "And it's not only Arab Christians.",
+   "why": "widen (TAL VOICE bridge)"
+  },
+  {
+   "row": "r09",
+   "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+   "in": 37.76,
+   "out": 44.6,
+   "line": "What is love feast? / ...we share gifts...",
+   "why": "proof"
+  },
+  {
+   "row": "r10",
+   "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+   "in": 44.16,
+   "out": 50.5,
+   "line": "...you can only be Jewish. / No, no, no.",
+   "why": "myth answered"
+  },
+  {
+   "row": "r11",
+   "clip": "<SOURCE CLIP of DfwzKzRRmaq>",
+   "in": 50.16,
+   "out": 56.2,
+   "line": "Very safe.",
+   "why": "proof"
+  },
+  {
+   "row": "r13",
+   "clip": "<TAL TO CAMERA - to record>",
+   "in": 0,
+   "out": 6.2,
+   "line": "So the next time someone tells you...",
+   "why": "payoff"
+  },
+  {
+   "row": "r14",
+   "clip": "<TAL TO CAMERA - to record>",
+   "in": 0,
+   "out": 2.8,
+   "line": "That's another story from Israel...",
+   "why": "sign-off"
+  }
+ ],
+ "inserts": [
+  {
+   "at": "r02",
+   "what": "180,000 big title word",
+   "tool": "build-edit",
+   "component": "build-edit:titleword",
+   "status": "exists",
+   "t": 2.4,
+   "type": "title word",
+   "label": "180,000 big number title word, white Anton",
+   "libraryMatch": ""
+  },
+  {
+   "at": "r04",
+   "what": "10-dot waffle, 8 gold",
+   "tool": "hyperframes",
+   "component": "custom:waffle-10",
+   "status": "to-build",
+   "t": 8.4,
+   "type": "number chart",
+   "label": "10-dot waffle, 8 gold: eight in ten",
+   "libraryMatch": "GAP (best 19.1 < 20): build, or re-lay out herk waffle"
+  },
+  {
+   "at": "r05",
+   "what": "map fly to Nazareth, gold name",
+   "tool": "python",
+   "component": "tools:geomap",
+   "status": "exists",
+   "t": 11.0,
+   "type": "map",
+   "label": "Israel map zoom to Nazareth, gold name",
+   "libraryMatch": "map-geomap"
+  },
+  {
+   "at": "r10",
+   "what": "yellow pill card on the myth line",
+   "tool": "build-edit",
+   "component": "custom:pill-card",
+   "status": "to-build",
+   "t": 30.0,
+   "type": "pill card",
+   "label": "yellow pill card on the myth line",
+   "libraryMatch": ""
+  },
+  {
+   "at": "r15",
+   "what": "1 s gold SA outro",
+   "tool": "build-edit",
+   "component": "scripts:make-outro",
+   "status": "exists",
+   "t": 55.0,
+   "type": "outro",
+   "label": "1 s gold Social Accords outro",
+   "libraryMatch": "brand-outro"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.6,
+   "cue": "impact hit on number title",
+   "row": "r02",
+   "db": -7
+  },
+  {
+   "t": 11.2,
+   "cue": "whoosh into map",
+   "row": "r05",
+   "db": -8
+  },
+  {
+   "t": 23.3,
+   "cue": "riser into light leak",
+   "row": "r08",
+   "db": -9
+  }
+ ],
+ "transitions": [
+  {
+   "t": 11.0,
+   "type": "whip pan blur",
+   "row": "r05"
+  },
+  {
+   "t": 21.2,
+   "type": "light leak burn",
+   "row": "r08"
+  },
+  {
+   "t": 52.2,
+   "type": "white flash",
+   "row": "r14"
+  }
+ ]
+}

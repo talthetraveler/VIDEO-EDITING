@@ -1,5 +1,51 @@
 # FORMAT — POV walk-up interview
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. A 3.5-4.6 s cold open of Tal's own "Wait, so you're a ___?" line is allowed; "never a teaser" was too strong. — L5005
+2. Hide jump cuts by alternating a ~1.17x punch-in (17 of 21 cuts on the 123K reel). — L5011
+3. Push in on the STRANGER while they talk. Run `_pov_who.py <slug> sheet.jpg` first: reframed iCloud exports swing to Tal mid-answer. — L5017-5026
+4. If a statement is Tal's voice (pitch, his mouth on the selfie side), cut it; do not reframe it. — L5037
+5. Start on the words that carry the hook: a dead first second reads as "it starts on 2 seconds". — L5059
+6. Pop the thing the speaker names, on the word: flag, symbol, or a real credited archive picture, never generated. — L5061-5064
+7. The title is a STATEMENT of facts said on camera ("HE IS FROM NIGERIA 🇳🇬 / AND LIVES IN ISRAEL 🇮🇱"), not "POV: MEETING A". — L4537
+8. Logo `--width 170 --y 190`, title at `titleY` 260; the top ~250 px belongs to the phone UI. — L4557
+9. Caption fill is bright yellow `[252,254,0]`, not the measured mustard (it reads orange). — L5181
+10. Run `capcheck.py`: fast words were silently deleted, and selfreview still said "0 flagged". Use `captionMaxWords` 4. — L4510-4513
+11. Never pass `--preview` to build-edit when captions go on afterwards; captions land below the frame. — L4485
+12. Karaoke timing: check every flag against the RMS trace before changing anything; fix only the flagged stretch. — L5095-5096
+13. HDR: check one frame against Apple's own SDR copy before editing; a LUT belongs only to the source it was fitted on. — L5076, L5130
+14. List `width,height` and the `rotation` tag of every converted clip; any odd one gets a still of the RENDER. — L5141, L5148
+15. A named clip is a pointer: transcribe every clip from the same hour and read them as one interaction. — L5162
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+No script, no plan table beyond the beat list (AUTOPILOT step 4). Build with `povlib.py` -> `_pov_who.py` -> `_povbuild.sh`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** POV clips of ONE stranger (Meta glasses or iCloud). A named clip means the whole hour (TOP LESSON 15).
+- **Footage selection:** INDEX.md clips of that hour in capture order (`shot` time); `conversation (2 speakers)` clips;
+  `[question]` moments (a question + its reply = one unit), `[reveal]` for the identity, `[hook]` for Tal's opener. Prefer
+  myth-tested lines (recipe 2). Cut a question nobody answers. `_pov_who.py` sheet for who is on screen per line (TOP LESSON 3).
+- **Script / VO:** none. Tal's and the stranger's own words only. **No TAL VOICE, no narration, ever.**
+- **Inserts:** title look C (white box, black Arial Bold caps, `titleY` 260, hook only) or his STATEMENT title (TOP LESSON 7);
+  a pop of the thing named, on the word: flag, symbol or credited archive, never generated (TOP LESSON 6); jump cuts
+  full <-> 1.17x (TOP LESSON 2); logo `--width 170 --y 190`.
+- **Captions:** karaoke, yellow `[252, 254, 0]`, `karaokeWords` 3, `capSize` 74, `capY` 0.623 (recipe 5).
+- **Music / SFX:** DPDFNet 12 dB (18 on a loud street); his targets carry a soft bed 8-10 dB under that Tal picks at upload,
+  so the preview goes out without one unless asked; few SFX (recipe 6).
+- **Pace:** 55-80 s; 197-231 wpm with no pause over ~0.65 s (recipe 3). His 505K reel had 5 cuts (5.5/min, median 7.9 s): the
+  pace comes from removing air, not from cutting (section 0b).
+- **QA extras:** selfreview, `capcheck.py`, `edgescan.py`, min-shot, the `_pov_who` frames; size + rotation of every converted
+  clip (TOP LESSON 14); HDR check (TOP LESSON 13).
+- **Done =** speech at 0.00 (HOOK question or APPROACH), the identity out loud by ~7 s, a warm end, white flash, 1 s outro.
+- **KEY DIFFERENCES:** vs `pov-kindness` - an identity conversation where myths are tested, not a help + transformation;
+  no cutaways laid over an interview. vs `pov-meta-glasses` - one person held 55-80 s at ~5 cuts/min, not many strangers at
+  15-40 cuts/min. vs `nas-explainer` - no script, no narration, no B-roll inserts, yellow karaoke not nvidia captions.
+
 ## CURRENT RECIPE (2026-12-05) — POV walk-up (one stranger). Read this first; section 0 is the evidence.
 
 **POV is three files:** this one = ONE stranger with a surprising identity ("POV: Meeting a ___");

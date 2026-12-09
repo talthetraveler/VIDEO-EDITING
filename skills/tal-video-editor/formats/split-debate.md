@@ -7,6 +7,23 @@ and for Myron the crescent ... put a title card ... show for 3 seconds"*, then *
 Use for: a livestream, podcast or debate clip where two people talk from two cameras (or a side-by-side stream).
 Build: `system/projects/myron-shabbat-reel/build2.py` (the first one, read it as the template).
 
+## PRODUCTION WORKFLOW (2026-12-09)
+
+- **Inputs:** a stream, podcast or debate with two people on two cameras or side by side.
+- **Footage selection:** `tools/footage-index.py --diarize` for who talks when; `[laugh]` and `[reveal]` moments are the
+  full-screen cut points; crop OFF any stream overlay, never paint it out (recipe 1).
+- **Script / VO:** none. Their own words. **No TAL VOICE.**
+- **Inserts:** the stack (two 1080x960 halves); hard cuts to one person full-screen on punch lines and laughs, ~1.5-6 s, ~25 %
+  of the runtime, a short whoosh at -9 dB on each (recipe 3); **no identity emoji, no title card** (Tal's V2 correction);
+  logo + 1 s outro.
+- **Captions:** `"classic"` (render-caption.py), sentence case, ON the seam (V2 correction, overrides recipe step 5's Anton).
+- **Music / SFX:** no music measured; dialogue -14 LUFS with the SFX under it (recipe 6).
+- **Pace:** references ~14 scene changes in the first 45 s (Dfzp3JcqWK3) and ~12 in 100 s (Dghqs0VKheP): about 7-19 changes/min.
+- **QA extras:** no overlay text leaking after the crop; captions on the seam, never over a face; standard gates.
+- **Done =** stacked exchange, full-screen on every punch line, classic captions, outro.
+- **KEY DIFFERENCES:** vs `podcast-rulebook` - two people, no B-roll or motion graphics, no plan review. vs `pov-walk-up` - not
+  our camera, no POV, no karaoke.
+
 ## References (MEASURED 2026-12-04, files in `assets/references/pov-zoom-emoji-pops/`)
 | | **Dfzp3JcqWK3** (@taliayoseph collab, Israeli woman vs a hooded streamer) | **Dghqs0VKheP** (Tal Oran, Iraqi Christian x Israeli on a call) |
 |---|---|---|

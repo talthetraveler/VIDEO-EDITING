@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tal-plan/1",
+  "title": "plan.json - the AUTOPILOT step 4 output (SCRIPT-TO-SCREEN.md section 6)",
+  "description": "One file per project at system/projects/<slug>/plan.json. A SUPERSET of the shape the Studio worker already asks for (system/studio/worker.mjs 'CREATIVE PLAN'): format, formatFile, mode, story, hook, beats, inserts, versions, targetSec, risks, assumptions stay exactly as the worker reads them. 'rows' is the plan table (SEE / HEAR / FEEL per script line); 'beats' and 'inserts' are derived from it for the builder. tal-voice.py reads rows[].id / speaker / line / hear.source.",
+  "type": "object",
+  "required": ["schema", "format", "formatFile", "story", "hook", "targetSec", "rows", "beats", "inserts", "versions"],
+  "properties": {
+    "schema": {"const": "tal-plan/1"},
+    "example": {"type": "boolean", "description": "true = a worked EXAMPLE, never built or delivered as is"},
+    "slug": {"type": "string"},
+    "status": {"enum": ["draft", "in-review", "approved", "built"], "default": "draft"},
+    "format": {"type": "string", "description": "format name, e.g. nas-explainer"},
+    "formatFile": {"type": "string", "pattern": "^skills/tal-video-editor/formats/.+\\.md$"},
+    "mode": {"enum": ["economy", "professional", "premium"]},
+    "references": {"type": "array", "items": {"type": "string"}, "description": "reference ids from references-index.json / assets/references/<id>"},
+    "story": {"type": "string", "description": "3-6 sentences"},
+    "hook": {"type": "string", "description": "what the first 1.5 s SHOW and SAY"},
+    "targetSec": {"type": "number"},
+    "versions": {"type": "array", "items": {"type": "string"}, "default": ["main"]},
+    "risks": {"type": "string"},
+    "assumptions": {"type": "string"},
+
+    "script": {
+      "type": "object",
+      "description": "the writing decisions (SCRIPT-TO-SCREEN sections 2-4)",
+      "properties": {
+        "title": {"type": "string"},
+        "skeleton": {"type": "string", "description": "tal-scriptwriting playbook skeleton letter A-U + its name"},
+        "hookShape": {"type": "string", "description": "a named shape from tal-scriptwriting section 2 (THE HOOK LIBRARY)"},
+        "copies": {"type": "array", "items": {"type": "string"}, "description": "which references the script copies"},
+        "words": {"type": "integer", "description": "spoken words; Hard Rule 16 caps a short at ~160"},
+        "wpmTarget": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+        "curiosityGaps": {"type": "array", "items": {"type": "object", "required": ["id", "question", "opens", "closes"],
+          "properties": {"id": {"type": "string"}, "question": {"type": "string"}, "opens": {"type": "string", "description": "row id"}, "closes": {"type": "string", "description": "row id; null = still open = a bug"}}}},
+        "endingPaysOff": {"type": "string", "description": "the row id of the hook the last line answers"}
+      }
+    },
+
+    "factLedger": {
+      "type": "array",
+      "description": "every claim the video makes. No row may state a fact that is not here.",
+      "items": {
+        "type": "object",
+        "required": ["id", "claim", "status", "sources"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^F\\d+$"},
+          "claim": {"type": "string", "description": "the claim exactly as the script says it"},
+          "status": {"enum": ["verified", "secondary", "attributed", "placeholder", "cut"],
+            "description": "verified = primary source + a second source agree; secondary = a reputable outlet citing the primary, primary not yet opened; attributed = said on camera by the person, written as THEIR words; placeholder = <FACT NEEDED>, blocks the build; cut = removed, kept for the record"},
+          "sources": {"type": "array", "items": {"type": "object", "required": ["url"],
+            "properties": {"url": {"type": "string"}, "publisher": {"type": "string"}, "date": {"type": "string"}, "quote": {"type": "string", "description": "the sentence that supports the claim, <= 25 words"}, "kind": {"enum": ["primary", "secondary", "on-camera", "project-file"]}}}},
+          "rounding": {"type": "string", "description": "how the spoken figure relates to the source figure (Hard Rule 8: round toward the true side)"},
+          "usedIn": {"type": "array", "items": {"type": "string"}},
+          "check": {"type": "string", "description": "what still has to be opened before publishing"}
+        }
+      }
+    },
+
+    "voice": {
+      "type": "object",
+      "properties": {
+        "policy": {"enum": ["tal-own-words-only", "tal-voice-bridges", "ai-narrator-george", "none"]},
+        "preset": {"enum": ["take-e", "fast-1.2"]},
+        "consentFile": {"type": "string", "default": "consent-voice.json"},
+        "char_budget": {"type": "integer", "description": "per-project TAL VOICE character cap (tal-voice.py gate c)"}
+      }
+    },
+    "captions": {"type": "object", "description": "the format's caption key and options, e.g. {\"captionStyle\": \"nvidia\"}"},
+    "music": {"type": "object",
+      "description": "Read by system/library/search.py --for-plan (it queries 'mood'). Licence gate: default to a CLEARED track (CC0, Mixkit-Free, our generated beds) or the format's no-music rule; anything with licence 'unknown' is flagged for Tal, never silently used.",
+      "required": ["policy"],
+      "properties": {
+      "policy": {"enum": ["none-format-rule", "cleared-only", "reference-song-preview-only", "tal-pick-flagged"],
+        "description": "none-format-rule = the format says no music (street kindness, POV many strangers, split talking); cleared-only = the default; reference-song-preview-only = travel recreations: the reference's own song in the low-res preview only, named for Tal to add on Instagram; tal-pick-flagged = an unknown-licence track Tal asked for, listed in flagForTal"},
+      "mood": {"type": "string", "description": "what search.py matches, e.g. 'warm light beat bed'"},
+      "track": {"type": "string", "description": "library id or path once chosen"},
+      "licence": {"type": "string", "description": "copied from the library entry: CC0 | Mixkit-Free | generated | unknown..."},
+      "flagForTal": {"type": "array", "items": {"type": "string"}, "description": "every unknown-licence track used, named, so he can clear it"},
+      "bed": {"type": "string"}, "underVoiceDb": {"type": "array", "items": {"type": "number"}},
+      "cues": {"type": "array", "items": {"type": "object", "properties": {"at": {"type": "string"}, "do": {"enum": ["drop", "return", "duck", "swell", "out"]}, "why": {"type": "string"}}}}}},
+    "sfx": {"type": "array", "description": "DERIVED from rows[].hear.sfx for system/library/search.py --for-plan",
+      "items": {"type": "object", "required": ["t", "cue"], "properties": {"t": {"type": "number"}, "cue": {"type": "string"}, "row": {"type": "string"}, "db": {"type": "number"}, "asset": {"type": "string"}, "licence": {"type": "string"}}}},
+    "transitions": {"type": "array", "description": "DERIVED from rows[].transition (everything but a plain cut) for system/library/search.py --for-plan",
+      "items": {"type": "object", "required": ["t", "type"], "properties": {"t": {"type": "number"}, "type": {"type": "string"}, "row": {"type": "string"}, "asset": {"type": "string"}}}},
+
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "description": "THE PLAN TABLE. One row per script line (or per bite unit: a line and its reply are ONE row).",
+      "items": {
+        "type": "object",
+        "required": ["id", "t", "act", "line", "speaker", "see", "hear", "feel"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^r\\d{2,3}$"},
+          "t": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2, "description": "[start, end] seconds in the finished video; estimated from wpm until the audio exists, then replaced by real word times"},
+          "act": {"enum": ["hook", "question", "who", "backstory", "mechanism", "turn", "proof", "value", "widen", "payoff", "cta", "signoff", "outro"]},
+          "line": {"type": "string", "description": "the exact words heard. A bite: the words as transcribed, '/' between speakers. A placeholder: <FACT NEEDED + source>"},
+          "speaker": {"type": "string", "pattern": "^(tal|narrator|none|subject:[a-z0-9_-]+)$", "description": "who SAYS it. tal-voice.py only voices tal / narrator rows"},
+          "unit": {"type": "array", "description": "for a bite with a reply: each speaker's part",
+            "items": {"type": "object", "required": ["speaker", "text"], "properties": {"speaker": {"type": "string"}, "text": {"type": "string"}, "in": {"type": "number"}, "out": {"type": "number"}}}},
+          "hear": {
+            "type": "object",
+            "required": ["source"],
+            "properties": {
+              "source": {"enum": ["tal_recorded", "tal_voice", "interview", "narrator_ai", "sfx_only", "music_only", "silence"],
+                "description": "tal_recorded = his own take (exists or TO RECORD); tal_voice = generated with tal-voice.py (needs consent); interview = a real person's own sync sound; narrator_ai = George (AI stories only)"},
+              "clip": {"type": "string"}, "in": {"type": "number"}, "out": {"type": "number"},
+              "recordStatus": {"enum": ["exists", "to-record", "generated", "n/a"]},
+              "sfx": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "at": {"type": "string"}, "db": {"type": "number"}}}},
+              "music": {"enum": ["bed", "drop", "return", "duck", "swell", "out", "none"]}
+            }
+          },
+          "see": {
+            "type": "object",
+            "required": ["kind", "desc"],
+            "properties": {
+              "kind": {"enum": ["aroll", "footage", "broll", "insert", "archive", "ai_still", "card", "outro"]},
+              "desc": {"type": "string", "description": "what is on screen, literally"},
+              "onWord": {"type": "string", "description": "the spoken word the picture lands on (cuts ~2 frames before its onset)"},
+              "clip": {"type": "string"}, "in": {"type": "number"}, "out": {"type": "number"},
+              "shots": {"type": "integer", "description": "how many cuts inside this row"},
+              "status": {"enum": ["have", "need", "placeholder"]}
+            }
+          },
+          "feel": {"type": "string", "description": "the intent: what the viewer should feel or understand here"},
+          "insert": {
+            "type": ["object", "null"],
+            "properties": {
+              "component": {"type": "string", "description": "an id from SCRIPT-TO-SCREEN section 5 (e.g. build-edit:titleword, ai-story-kit:geo, gfx-kit:map-route, src-effects:ScreenPush, hyperframes:data-chart, custom:<name>)"},
+              "params": {"type": "object"},
+              "status": {"enum": ["exists", "partial", "to-build"]},
+              "fallback": {"type": "string"}
+            }
+          },
+          "caption": {"type": "object", "properties": {"text": {"type": "string"}, "nocap": {"type": "boolean"}, "key": {"type": "string"}}},
+          "transition": {"enum": ["cut", "leak", "whip", "pop", "flash", "dip"]},
+          "facts": {"type": "array", "items": {"type": "string", "pattern": "^F\\d+$"}},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+
+    "beats": {
+      "type": "array",
+      "description": "DERIVED from rows for the worker/builder: one per row that plays footage or audio",
+      "items": {"type": "object", "required": ["clip", "in", "out", "line", "why"],
+        "properties": {"row": {"type": "string"}, "clip": {"type": "string"}, "in": {"type": "number"}, "out": {"type": "number"}, "line": {"type": "string"}, "why": {"type": "string"}}}
+    },
+    "inserts": {
+      "type": "array",
+      "description": "DERIVED from rows[].insert for the worker/builder AND for system/library/search.py --for-plan (it reads t, type, label; 'what' is also searched)",
+      "items": {"type": "object", "required": ["at", "t", "type", "label", "what", "tool"],
+        "properties": {"at": {"type": "string", "description": "row id"}, "t": {"type": "number", "description": "seconds in the finished video"},
+          "type": {"type": "string", "description": "library vocabulary: map, number counter, timeline, lower third, title word, card, diagram, pill card, outro ..."},
+          "label": {"type": "string"}, "what": {"type": "string"},
+          "tool": {"type": "string", "description": "hyperframes | remotion | build-edit | ai-story-kit | lemo-opuscar"},
+          "component": {"type": "string"}, "status": {"type": "string"},
+          "libraryMatch": {"type": "string", "description": "the library id search.py found (score >= ~20, approved first); empty = GAP, build it"}}}
+    }
+  }
+}

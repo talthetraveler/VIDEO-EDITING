@@ -266,3 +266,6 @@ skills/toolbox/collage-broll-explainers/examples/*.gif
 
 # the one model kept in git on purpose (Tal 2026-12-09): plain file, not LFS, under 100 MB
 !models/faster-whisper-tiny/model.bin
+system/library/thumbs/
+# rebuilt by: python system/library/build.py
+system/library/library.json

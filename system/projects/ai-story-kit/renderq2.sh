@@ -24,8 +24,26 @@ for d in "$@"; do
     echo "render failed ($try): $(grep -m1 -E 'cannot|Error|error|Failed' _render.log)"; sleep 30
   done
   [ -s draft.mp4 ] || continue
-  bash "$K/append-outro.sh" draft.mp4 final_draft.mp4 && bash "$K/blackcheck.sh" final_draft.mp4
-  python "$K/glitchcheck.py" . 2>/dev/null | tail -4
+  bash "$K/append-outro.sh" draft.mp4 final_draft.mp4 || { echo "FAILED $name: append-outro"; echo "$(date '+%F %T') FAILED $d: append-outro" >> "$K/_renderfailed.log"; continue; }
+  # 2026-12-09 (QA gate): blackcheck and glitchcheck GATE the render. Before this they were advisory (`&&` into nothing,
+  # `| tail -4`), so a black or glitching render came out as "<name> V1.mp4" looking finished. Now a failure is named
+  # "<name> V1 FAILED-QA.mp4", written to _QA-FAILED.txt and $K/_renderfailed.log, and gets no phone copy or read-back.
+  qafail=""
+  bash "$K/blackcheck.sh" final_draft.mp4 > _blackcheck.log 2>&1 || qafail="blackcheck: $(head -3 _blackcheck.log | tr '\n' ' ')"
+  python "$K/glitchcheck.py" . > _glitchcheck.log 2>&1; gc=$?; tail -4 _glitchcheck.log
+  if [ $gc -ne 0 ]; then
+    if grep -q "^glitchcheck:" _glitchcheck.log; then qafail="$qafail glitchcheck: $(grep -c 'GLITCH?' _glitchcheck.log) cut(s) not in the plan"
+    else echo "  glitchcheck could not run (exit $gc) - UNCHECKED, see _glitchcheck.log; qa-gate.mjs re-runs it before any upload"; fi
+  fi
+  if [ -n "$qafail" ]; then
+    ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name V1 FAILED-QA.mp4"
+    ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg
+    echo "$(date '+%F %T') $qafail" > _QA-FAILED.txt
+    echo "$(date '+%F %T') FAILED $d: $qafail" >> "$K/_renderfailed.log"
+    echo "FAILED QA $name: $qafail  ->  \"$name V1 FAILED-QA.mp4\" (not a finished V1; fix and re-queue)"
+    continue
+  fi
+  rm -f _QA-FAILED.txt
   ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name V1.mp4"
   ffmpeg -v error -y -i "$name V1.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -crf 19 -maxrate 4M -bufsize 8M -preset slow -pix_fmt yuv420p -c:a copy "$name V1 (phone).mp4"
   ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg

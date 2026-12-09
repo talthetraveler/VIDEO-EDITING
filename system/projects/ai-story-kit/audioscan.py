@@ -14,3 +14,6 @@ r = 20 * np.log10(np.sqrt((x[: n * h].reshape(n, h) ** 2).mean(axis=1)) + 1e-6)
 cuts = [round(i * 0.01, 2) for i in range(1, n) if r[i - 1] > -30 and r[i] < r[i - 1] - 30]
 ons = [round(i * 0.01, 2) for i in range(1, n) if r[i - 1] < -55 and r[i] > -25]
 print("clicks", clicks[:40]); print("hard drop-outs", cuts[:40]); print("hard starts from silence", ons[:40])
+# 2026-12-09 (qa gate): exit 1 on clicks or hard drop-outs. "Hard starts from silence" are printed only (a word after real
+# silence is one). Output above is unchanged.
+sys.exit(1 if (clicks or cuts) else 0)

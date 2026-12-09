@@ -1912,7 +1912,8 @@ const amix = hasMusic
   ? `[0:a]${TIMELINE_AF}${cfg.bedOnly ? ",volume=0" : ""}[spk];` +
     `[${musicIdx}:a]volume=${cfg.bedOnly ? 1.0 : cfg.silent ? 0.85 : (cfg.musicVol ?? 0.14)},afade=t=in:st=0:d=${cfg.bedOnly ? 0.15 : 1.5}[bed];` +
     `[spk][bed]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,` +
-    `loudnorm=I=-16:TP=-1.5:LRA=11[a]`
+    // 2026-12-09: -16 -> -14 LUFS, the one delivery standard (qa-gate.mjs, LESSONS L5366)
+    `loudnorm=I=-14:TP=-1.5:LRA=11[a]`
   : null;
 
 // SOUND BEDS FROM THE FOOTAGE. Tal, 2026-10-04 (stranger heli balloon): "the
@@ -1961,7 +1962,7 @@ let nextIn = (cfg.title ? 2 : 1) + (hasMusic ? 1 : 0);
   nextIn++;
 });
 const bedMix = bedLabels.length && !hasMusic
-  ? `[0:a]${TIMELINE_AF}[spk];${bedParts.join(";")};[spk]${bedLabels.join("")}amix=inputs=${bedLabels.length + 1}:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]`
+  ? `[0:a]${TIMELINE_AF}[spk];${bedParts.join(";")};[spk]${bedLabels.join("")}amix=inputs=${bedLabels.length + 1}:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]`
   : null;
 if (bedLabels.length && hasMusic) console.log("  !! beds and a music file together are not supported - beds skipped");
 const mixed = hasMusic || !!bedMix;
@@ -2089,7 +2090,7 @@ if (FX_ON) {
   } else if (bedMix) {
     fxAudio = bedMix.replace(/\[spk\]((?:\[bed\d+\])+)amix=inputs=(\d+):/, (_, l, m) => `${sx}[spk]${l}${sfxLabels.join("")}amix=inputs=${+m + n}:`);
   } else if (n) {
-    fxAudio = `[0:a]${TIMELINE_AF}[spk];${sx}[spk]${sfxLabels.join("")}amix=inputs=${1 + n}:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]`;
+    fxAudio = `[0:a]${TIMELINE_AF}[spk];${sx}[spk]${sfxLabels.join("")}amix=inputs=${1 + n}:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]`;
   }
   args.push(...extraIn);
   fxMap = !!fxAudio || mixed;
@@ -2101,7 +2102,7 @@ execFileSync(FF, [...args, "-filter_complex", FX_ON
     ? `${fxFc}${fxAudio ? `;${fxAudio}` : hasMusic ? `;${amix}` : bedMix ? `;${bedMix}` : ""}`
     : hasMusic ? `${fc};${amix}` : bedMix ? `${fc};${bedMix}` : fc,
   "-map", "[v]", "-map", (FX_ON ? fxMap : mixed) ? "[a]" : "0:a",
-  ...((FX_ON ? fxMap : mixed) ? [] : ["-af", `${TIMELINE_AF},loudnorm=I=-16:TP=-1.5:LRA=11`]),
+  ...((FX_ON ? fxMap : mixed) ? [] : ["-af", `${TIMELINE_AF},loudnorm=I=-14:TP=-1.5:LRA=11`]),
   "-c:v", "libx264", "-preset", "medium", "-crf", FINAL ? "19" : "23", "-pix_fmt", "yuv420p",
   "-color_range", "tv", "-colorspace", "bt709",
   "-c:a", "aac", "-b:a", "160k", "-ar", "48000", join(OUT, outName)], { stdio: "pipe" });

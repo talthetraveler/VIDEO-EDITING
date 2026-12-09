@@ -35,6 +35,8 @@ for (let i = 0; i < bounds.length - 1; i++) {
   const len = bounds[i + 1] - bounds[i];
   if (len < MIN) short.push({ from: bounds[i], to: bounds[i + 1], len });
 }
+// --json (2026-12-09, for qa-gate.mjs): one machine-readable line with every cut, before the usual report. Exit codes unchanged.
+if (process.argv.includes("--json")) console.log("MINSHOT-JSON " + JSON.stringify({ dur, cuts, min: MIN, scene: SCENE, short }));
 console.log(`${file}\n  ${cuts.length} cut(s), ${bounds.length - 1} shot(s), ${dur.toFixed(2)}s`);
 if (!short.length) { console.log(`  every shot >= ${MIN}s`); process.exit(0); }
 for (const s of short)

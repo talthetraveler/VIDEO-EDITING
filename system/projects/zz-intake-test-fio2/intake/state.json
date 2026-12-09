@@ -1,0 +1,25 @@
+{
+ "key": "frameio-link:14520cb2-874a-49b2-8877-62bc36de8cfe",
+ "resolved": {
+  "id": "14520cb2-874a-49b2-8877-62bc36de8cfe",
+  "segments": [
+   "SHOT IN ISRAEL",
+   "NEEDS TO BE EDITED",
+   "SERIES UPLOAD"
+  ],
+  "kind": "folder",
+  "fileName": null
+ },
+ "frameio": {
+  "trail": [
+   "SOCIAL ACCORDS",
+   "SHOT IN ISRAEL",
+   "NEEDS TO BE EDITED",
+   "SERIES UPLOAD"
+  ],
+  "clips": 18,
+  "missing": 0
+ },
+ "done": "18 Frame.io proxies from SHOT IN ISRAEL / NEEDS TO BE EDITED / SERIES UPLOAD, all already cached - nothing downloaded",
+ "doneAt": "2026-12-09T19:45:25.178Z"
+}

@@ -34,6 +34,32 @@ copy its contents into anything that gets pushed.
 
 ---
 
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Section 2 "The steps, for every video" is the full order; this is the summary in the shared shape. **Travel only, never Israel.**
+
+- **Inputs:** the brief (usually ONE reference reel + "recreate"), `reel_brief.py <shortcode> --save <project>` output, the
+  country transcript, `PRIVATE-RULES.md` (local only).
+- **Footage selection:** the sidequester index first (`footage_search.py "<line>" --country <c> --cinematic --sharp --stable`),
+  then LOOK at a frame of every candidate (step 4). For newly indexed footage (INDEX.md): "b-roll / ambient" clips with motion
+  for cinematic shots, "talking" clips for his real lines; an HDR transfer in the probe = tone-map before anything (section 5).
+- **Script / VO:** his REAL lines first; every unverifiable fact flagged (step 7). TAL VOICE: step 7 uses his ElevenLabs voice,
+  but the 2026-11-01 handbook (section 5) says a cloned voice is only a placeholder to judge a cut and the post uses his real
+  read. So: `tools/tal-voice.py` with consent, labelled "placeholder voice" in the preview, until he says otherwise.
+- **Inserts:** the gfx-kit (countries-pop, map-route, zero-dollars-card, phone-scroll-list); `grade_match.py` per clip; a
+  recreation copies the reference's text look.
+- **Captions:** copy the reference on a recreation; VO: 1-2 words, key word big with its picture; long form: sentence
+  subtitles; ≥ 0.7 s on screen (section 5).
+- **Music / SFX:** music-led reels; a recreation uses the reference's own song in the low-res PREVIEW only, named so he adds it
+  on Instagram (step 9; plan `music.policy` "reference-song-preview-only"); talking videos none unless asked; -14 LUFS.
+- **Pace:** the reference's exact cut times (step 6); shot floor 1.2 s unless an agreed flicker format (section 5); long form
+  15-23 cuts/min (AUDIT 1a). `min-shot.mjs` fails recreations by design.
+- **QA extras:** section 7 "Before he sees it"; the reference's audio laid under the cut, every cut on the same frame side by
+  side; a still after tone-mapping; the face check (curly hair, clean-shaven).
+- **Done =** a small preview with the song named; after his yes: HD -> Frame.io -> Metricool brand The Side Quester.
+- **KEY DIFFERENCES:** vs every Israel format - a grade is required, music leads, only steady shots, the reference's own cut
+  times; vs `nas-explainer` / `voiceover-broll` - the VO is a placeholder until his real read.
+
 ## 1. The show
 
 > A seventeen-year-old leaves Miami with a backpack and camera, discovers that he can trade

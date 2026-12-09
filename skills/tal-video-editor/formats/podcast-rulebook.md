@@ -6,6 +6,29 @@ production: for podcast clips that review step is his rule (it overrides CLAUDE.
 Reference study of his podcast-edit refs: assets/references/podcast-edit-refs-2026-11-26/STUDY.md. -->
 
 
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Added by the editor, not part of Tal's pasted rulebook below (which stays verbatim). Engine: `ai-story-kit/podcast.py`;
+measured house pass: `podcast-clip.md`.
+
+- **Inputs:** the full episode (never a pre-cut clip), each speaker's name and title (rulebook §2, §5).
+- **Footage selection:** `tools/footage-index.py --diarize` -> `speakers` per clip; `[stat]` moments become animated numbers,
+  `[emotion]` moments stay clean A-roll, `[question]` + reply units are the stand-alone moments (§10 table).
+- **Script / VO:** real voice only; nothing is generated or re-worded. **No TAL VOICE.**
+- **Plan BEFORE production (his rule, overrides CLAUDE.md 0a-2 for podcasts):** §11 scene-by-scene plan (write it as
+  plan.json rows + a readable table, `../SCRIPT-TO-SCREEN.md` §6), §13 design sheet, §15 ten 10-s music previews. Wait for his yes.
+- **Inserts:** §10 scene selection: hook typography in the lower half, lower-third name card, B-roll styles A-E, full-screen
+  motion types 1-4; library search first; the `HEADLINE` title card (ai-story-reel note, Tal 2026-11-24).
+- **Captions:** 6-8 words or one short phrase per group, one emphasised word in the accent colour (§6), in HIS caption style and
+  SA colours (header note).
+- **Music / SFX:** ten previews, Tal picks (§15); the ten are CLEARED tracks unless he names one (then `flagForTal`); §14 SFX
+  audit after the edit, under the dialogue.
+- **Pace:** ~60 s (§2); measured podcast clips 26-41 changes/min at 230-260 wpm (AUDIT 1a, podcast-clip).
+- **QA extras:** the active speaker centred (nose tracking, §2); captions off the eyes and face (§6); the standard gates.
+- **Done =** approved plan -> approved design sheet -> his music pick -> render.
+- **KEY DIFFERENCES:** vs `split-debate` - one speaker's best minute with heavy designed motion and a plan review; split =
+  two people stacked, minimal graphics, no plan step. vs `ai-explainer` - the speaker's real voice is the whole track.
+
 # AI Podcast Editing — Master Rulebook
 
 ## 1. Objective

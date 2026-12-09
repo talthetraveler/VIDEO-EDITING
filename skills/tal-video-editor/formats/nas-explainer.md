@@ -1,5 +1,58 @@
 # FORMAT — Nas-style Story / Explainer
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. Transcribe the take the moment it lands and compare it with the script before gathering B-roll. — L5186
+2. A country named on screen gets its flag; a key name gets the big gold word. — L5363
+3. With a country list said back to back, put 0.25-0.3 s breaths before the names so each flag gets a beat. — L4602
+4. No Palestinian flag graphic, even when the words name Palestinians; the words and real footage stay. — L5227
+5. Every B-roll shot illustrates the exact word under it; a place gets a map with its name, or real footage of it. — L4722-4723
+6. A line about GOING somewhere shows the place, not a portrait of the speaker. — L4983-4986
+7. Never a white caption over a white card; the card carries the words. — L5364
+8. Check every bite's out-point against the NEXT speaker's first word in the word timings. — L5364
+9. Ask of every beat "is this more surprising than my hook?" If yes, it goes in the hook. — L5365
+10. Speech is cleaned with DPDFNet at 12 dB by default; never above 18. — L4673-4676
+11. SFX stay 5-9 dB under the voice. — L5230
+12. His yellow is his gold #FACC27; never invent a shade. — L5234
+13. After a one-word caption build, compare the cue count with the word count. — L4601
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Step-by-step order for this format; numbers are the CURRENT RECIPE's and its measured references'. Method for the script and
+the plan table: `../SCRIPT-TO-SCREEN.md`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** Tal's SCRIPT (or a voice note of it) + footage HE shot (him to camera + his B-roll). Targets
+  `tal-nvidia-israel-2026-12-05`, `sa-birhan-all-jews-white-2026-12-05`.
+- **Footage selection:** `shot_kind` "talking, mostly continuous speech" = his A-roll takes; match each to its script line by
+  the transcript BEFORE gathering B-roll (TOP LESSON 1). "b-roll / ambient, no speech" clips are the picture pool, chosen by
+  the noun the line names (TOP LESSON 5). `[place]` and `[stat]` moments mark lines owed a map/flag or a number title. A clip
+  flagged "timings from whisper, not forced alignment" is aligned before any cut lands on a word.
+- **Script / VO:** his own recorded words. **TAL VOICE only for a BRIDGE line he did not record** (plan row `speaker`
+  tal/narrator, `hear.source` "tal_voice", `consent-voice.json`), never the hook or the CTA, which are his face (recipe 1, 10).
+  A fact about a person is said by that person (tal-scriptwriting Rule 0). Fact ledger in plan.json.
+- **Inserts:** run `python system/library/search.py --for-plan` first. `build-edit:titleword` for every number and key
+  term; `pops` `"icon"` flag on every country word until the flag pop is built (recipe "Not built yet"); `tools:geomap` for a
+  place; `leak` only at chapter changes, `whip` on punch-ins (recipe 8).
+- **Captions:** `"captionStyle": "nvidia"` (y 0.633; `"capSize": 50` for a guest host like Birhan); `nissim` / `fabian` only
+  for those SA story types; `nocap` while a title word is up or over a white card (recipe 6).
+- **Music / SFX:** a CLEARED bed under every second, 15-20 dB under the voice, `musicDrop` for a punch line; `hit` on
+  reveals only; SFX 5-9 dB under the voice (TOP LESSON 11). -14 LUFS, -1 dBTP (recipe 9).
+- **Pace:** 19-34 cuts/min, median shot 1.7-2.1 s, 150-165 wpm, A-roll 36-45 %; every pause and breath cut (recipe 5;
+  NVIDIA 19/min, Birhan 34/min).
+- **QA extras:** `qa-gate.mjs`, selfreview, caption-sync, min-shot; each bite's out-point against the next speaker's first
+  word (TOP LESSON 8); a still on every title word and every flag; read the plan's fact ledger once more.
+- **Done =** hook ≤ 6 s in HIS shot with the surprise and a number; every noun pictured on its word; ends on his CTA, then
+  the 1 s gold outro; no `placeholder` fact left.
+- **KEY DIFFERENCES:** vs `voiceover-broll` - Nas is a SCRIPT read in several takes over his own B-roll, 19-34 cuts/min at
+  150-165 wpm, with title words, flags, maps and a music bed; VO+B-roll is ONE continuous to-camera take at ~40-42 cuts/min
+  and 193-199 wpm, receipts instead of title words, no gold word. vs `ai-explainer` - Nas is his face and his voice; the AI
+  explainer has no footage of his and an AI narrator. vs `pov-walk-up` / `pov-kindness` - those have no script, no
+  narration, no inserts: the stranger's words are the whole video.
+
 ## CURRENT RECIPE (2026-12-05) — NAS Daily style. Read this first; the evidence is below it.
 
 **Input:** a SCRIPT + footage HE shot (him to camera + his own B-roll) (ROUTING.md section 0). **Target:** his own

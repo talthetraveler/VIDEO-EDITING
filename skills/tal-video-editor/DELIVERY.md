@@ -1,5 +1,81 @@
 # DELIVERY — finished cut → Frame.io. Built and tested 2026-09-21.
 
+## The gate (2026-12-09) — no video reaches Frame.io unless that exact file passed QA
+
+```bash
+node system/scripts/qa-gate.mjs <render.mp4> [--slug s] [--edit EDIT.json] [--expect-logo] [--mode economy|professional|premium]
+```
+
+- Writes `<render>.qa.json` (sha256, size, every check with value / threshold /
+  `hard|soft`, `pass`, `needs_human_look`) and `<render>.qa.jpg` (12-frame
+  sheet). Exit 0 only when every **hard** check passes.
+- Hard by default: 1080x1920, 30 fps CFR, h264+aac, yuv420p, `tv` range,
+  length 5-125 s, black frames (blackcheck.sh), flash cuts < 1.2 s on cut
+  edits (min-shot), **-14 LUFS ±2**, true peak **< -1 dBTP**, clipping,
+  silence > 2 s, duplicate adjacent shots, the logo when expected
+  (`--expect-logo`, `edit.logo: true`, or the project's `logo-*.log`),
+  glitchcheck on AI stories. Soft (reported, never blocking): caption sync
+  (caption-sync.py; hard only in `--mode premium` - it failed both real
+  captioned cuts it was tried on), freezes, framescan, cutscan, audioscan,
+  qa-final's title-card heuristic.
+- **deliver()** (`lib/frameio-deliver.mjs`) and the legacy `uploadToFolder()`
+  refuse any `.mp4 .mov .m4v` without a passing `.qa.json` whose sha256
+  matches the file. Every uploader inherits it: finish.mjs, the CLI, Studio,
+  deliver.sh, `_povfinal.sh`, upload-variations, auto-deliver.
+- `frameio-deliver.mjs` runs the gate itself when the record is missing or
+  stale, so Studio and the shell uploaders need no change. A FAILED record is
+  not re-run: fix the video.
+- **Override** (Tal looked and accepts the defect):
+  `TAL_QA_OVERRIDE="<the reason>" node system/scripts/...` — 10+ characters,
+  printed in a `!!!` banner and appended to
+  `system/projects/_frameio/qa-overrides.jsonl` (time, file, sha256, state,
+  reason, command). `--force-deliver` no longer gets past it.
+- Raw-footage uploaders (icloud-ingest, `_upload-*`, frameio-archive) pass
+  `{ ingest: true }` and skip it; an ingest upload into FINAL VIDEOS is refused.
+- `auto-deliver.mjs` no longer scans projects: explicit file list only, each
+  through the gate. `renderq2.sh` names a blackcheck/glitchcheck failure
+  `<name> V1 FAILED-QA.mp4` and logs it to `_renderfailed.log`.
+- **It does not judge** story, hook, style, facts or caption wording. Those are
+  `needs_human_look`: LOOK at the sheet before sending.
+
+## Studio review loop (2026-12-09) — review rounds on Frame.io, notes come back by themselves
+
+Tal, 2026-12-09: *"There should be a button: uploaded to Frame.io for review, or
+for Montana to review on Frame.io"* and *"Once I get notes, the system should
+automatically apply the notes."*
+
+- Tal Studio has two buttons under the video, next to Approve: **Send to
+  Frame.io for review** -> `SHOT IN ISRAEL / FINAL VIDEOS / TO REVIEW`, and
+  **Send to Montana to review** -> `SHOT IN ISRAEL / FINAL VIDEOS / FOR MONTANA
+  TO REVIEW`. Same path as Approve: full-quality render -> `qa-gate.mjs` ->
+  `frameio-deliver.mjs` (verified upload) -> the local final is deleted; the
+  edit spec stays.
+- Every round is a **new file**, `<Title> - <VERSION> - R<n>.mp4`. An earlier
+  round is never deleted from the Studio (removing an old version of our own
+  reel after its replacement is up stays Tal's call). The Studio records
+  `frameio {url, folder, fileId, at}`, `reviewRound` and the list of rounds in
+  its state.json.
+- **Notes come back automatically.** Every 10 minutes while the Studio runs (and
+  on "Check notes now") it reads the comments on each review round with the
+  existing Frame.io client (`lib/frameio-deliver.mjs` makeClient). A new comment
+  lands in the project thread (`thread.jsonl`, `from: "frameio"`, author,
+  timestamp in the video, text); all new comments on one file become ONE
+  revise job: "Frame.io notes from <author>: [0:12] text; ... Apply every note;
+  keep everything else." Per project, `autoApplyNotes` (default on) can hold
+  them for an "Apply these notes" button instead.
+- When the revision's new review passes the editor's QA, the next round goes
+  up by itself only if `settings.json` `autoReuploadReview` is true (default
+  false); otherwise the Studio shows "Send round N for review". A thread
+  message says which.
+- **Approved finals go to `APPROVED FOR TRIALS`** (the Approve button), as
+  before.
+- This **supersedes "uploading a review version is a defect"** (SKILL.md, LESSONS
+  2026-10-03) **for these two folders only**, because Tal asked for it on
+  2026-12-09. Everywhere else a review render stays in the project folder; the
+  QA gate applies to review rounds exactly as to finals.
+
+---
+
 Tal reviews on Frame.io and comments there. A render sitting on this disk is
 not delivered.
 
@@ -15,7 +91,7 @@ node system/scripts/finish.mjs <slug> --name "JAMAICA HELP.mp4"
 node system/scripts/finish.mjs <slug> --force-deliver      # ONLY for a flag I looked at
 ```
 
-Upload alone, with no QA gate:
+Upload alone (since 2026-12-09 the CLI runs the gate first; deliver() refuses without a pass):
 
 ```bash
 node system/scripts/frameio-deliver.mjs <file.mp4> [--name "Display.mp4"]

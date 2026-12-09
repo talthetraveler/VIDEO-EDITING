@@ -1,0 +1,57 @@
+# Core Python packages, the exact versions installed on Tal's laptop on 2026-12-09 (`pip list`, Python 3.12.10, Windows 11).
+# This is the MAIN Python (user-site). The heavy audio-AI tools live in their own env, system/.venv-audio (see setup_everything.py).
+# Install:  python -m pip install --user -r system/setup/requirements-core.txt
+#
+# NOTE torch: on Windows the PyPI wheel torch==2.8.0 is the CPU build ("2.8.0+cpu"). That is what runs here.
+# For a CUDA torch, use the PyTorch index instead (and keep versions together):
+#   pip install torch==2.8.0 torchaudio==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu126
+# (This laptop's GPU, an RTX 3050 Ti with 4 GB, only transcribes through CTranslate2 + the nvidia wheels below, not torch.)
+
+# --- speech: transcribe, align, diarize
+faster-whisper==1.2.1
+ctranslate2==4.8.2
+whisperx==3.8.6
+pyannote-audio==4.0.7
+transformers==4.57.6
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+torchcodec==0.7.0
+torchmetrics==1.9.0
+torch-audiomentations==0.12.0
+torch_pitch_shift==1.2.5
+onnxruntime==1.30.0
+av==18.1.0
+
+# --- GPU transcription on Windows (system/tools/gpu_paths.py puts these DLLs on PATH; import it first)
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cuda-nvrtc-cu12==12.9.86
+nvidia-cudnn-cu12==9.29.0.40
+
+# --- audio
+demucs==4.1.0
+librosa==1.0.0
+soundfile==0.14.0
+scipy==1.18.1
+numpy==2.5.3
+edge-tts==7.2.8
+ffsubsync==0.5.1
+
+# --- picture
+opencv-python==5.0.0.93
+pillow==12.3.0
+scenedetect==0.7.1
+deface==1.5.0
+matplotlib==3.11.1
+pandas==3.0.5
+
+# --- text, captions
+python-bidi==0.6.11
+arabic-reshaper==3.0.1
+openpyxl==3.1.5
+
+# --- web / cloud
+google-genai==2.23.0
+requests==2.34.2
+# yt-dlp: the standalone system/bin/yt-dlp.exe is the one used (setup_everything.py downloads it); pip copy is optional.
+tqdm==4.70.1

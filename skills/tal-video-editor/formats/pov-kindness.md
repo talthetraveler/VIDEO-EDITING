@@ -1,5 +1,53 @@
 # FORMAT — POV Kindness
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. 0.12 s before the first word, ~0.45 s after the last; a line and its reply are one unit. — L34-36
+2. A caption holds until the next one replaces it; the screen clears only in a real pause. — L1625-1639
+3. The giving IS the shot: choose the part where the gift is seen, never a hand over the lens. — L1660-1665
+4. The same action from a second angle is a repeat, not coverage. — L2013-2018
+5. A "say ..." line Tal feeds the person, and the answer to it, is out; use the clean re-ask. — L3479-3486
+6. Contact-sheet every clip every ~10 s before choosing beats; a location change is a scene that gets a beat. — L5338
+7. Do not pre-censor their own hard story; keep it, tight on the face. Leave out only what could harm them. — L5339
+8. Keep the moment the giver picks the gift, and keep the creator in focus. — L5340
+9. Stabilise long-lens handheld beats (vidstab before the crop). — L5341
+10. Street kindness goes out WITHOUT music unless he asks; if he asks, start ≥12 dB under the voices. — L5344
+11. On loud city footage start DPDFNet at 18 dB. — L5329
+12. The first sound is the greeting; no silent walk-in. — L5350
+13. Put the person saying the line on screen; the listener gets only the reply. — L5351
+14. A listener single over ~1.5 s while someone else delivers news is too long. — L5371
+15. Cut polite procedural lines ("Do you mind if I sit down?"). A 0.5 s dip to black for a time jump is allowed. — L5352, L5355
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+No script. The beat list comes from the footage. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** footage of Tal helping or giving to ONE person (POV, often a second camera; then also `two-camera-kindness.md`).
+- **Footage selection:** a contact sheet of every clip every ~10 s first (TOP LESSON 6; INDEX.md frames + scenes); capture-time
+  order; a location change is a new beat; `conversation` clips hold the interview that runs over the work; `[emotion]` moments
+  for the reaction and "how did it make you feel".
+- **Script / VO:** none. Their words and Tal's. **No TAL VOICE, no narrator.** Keep their hard story, tight on the face
+  (TOP LESSON 7); cut polite procedural lines (TOP LESSON 15).
+- **Inserts:** `push.audio` cutaways every 1.1-2.5 s (the interview over the work, recipe 3); vidstab per beat on long-lens
+  handheld (TOP LESSON 9); a 0.5 s dip to black for a time jump only when he asks; title box "POV: ..." sentence case.
+- **Captions:** the Arno title block (Romeo V3, "same color, same everything") or `"classic"` phrase captions; English only
+  (recipe 7).
+- **Music / SFX:** **no music unless Tal asks** (then ≥ 12 dB under the voices) - plan `music.policy` "none-format-rule";
+  DPDFNet 18 dB on loud city footage (recipe 6).
+- **Pace:** 30-75 s; quick between moments but every reaction held (table below); cutaways 1.1-2.5 s; a listener single
+  ≤ ~1.5 s while someone else delivers news (TOP LESSON 14). With two cameras: 18.7 cuts/min, median 2.28 s (two-camera-kindness).
+- **QA extras:** qa-gate; look at whose mouth moves for every line (TOP LESSON 13); the giving is seen, never a hand over the
+  lens (TOP LESSON 3); stabilisation check on a still.
+- **Done =** opens on speech ("How you doing?"), ask -> yes -> help -> interview over the work -> reveal -> feeling, warm line,
+  1 s outro.
+- **KEY DIFFERENCES:** vs `kindness-test` - nothing is hidden: Tal openly helps, there is no decision beat. vs `pov-walk-up` -
+  a transformation with cutaways over the interview, no karaoke yellow, no myth Q&A. vs `nas-explainer` - never narrated,
+  no music, no inserts beyond the title.
+
 ## CURRENT RECIPE (2026-12-05) — POV kindness (helping or giving to one person). Evidence below.
 
 Many strangers greeted or given something = `pov-meta-glasses.md`; one identity interview = `pov-walk-up.md`.

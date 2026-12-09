@@ -2,6 +2,8 @@
 
 Videos in. Videos out.
 
+**New PC or new AI? Start with [SETUP.md](SETUP.md): every account, key, program, package and repo needed, plus the first-run steps.**
+
 ```
 FOOTAGE IN/     drop raw clips here, one folder per shoot ("2026-09-23 shoot")
 VIDEOS OUT/     finished cuts come out here, same folder name as the shoot

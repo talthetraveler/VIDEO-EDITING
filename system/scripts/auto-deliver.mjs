@@ -16,9 +16,10 @@
 //     record; a re-render with a new mtime is re-delivered as a new version.
 //   - It only ever creates files in FINAL VIDEOS / EDITED BY CLAUDE.
 import { readdirSync, existsSync, statSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join, dirname, basename } from "node:path";
+import { join, dirname, basename, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 import { deliver, makeClient, DELIVERY_PATH, DeliverError } from "./lib/frameio-deliver.mjs";
+import { qaState } from "./lib/qa-gate-check.mjs";
 
 const ROOT = "C:/Users/taldo/Downloads/videos to edit/system";
 const PROJ = join(ROOT, "projects");
@@ -26,7 +27,22 @@ const FP = "C:/Users/taldo/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_M
 const LOG = join(ROOT, "projects/_frameio/delivered.json");
 
 const args = process.argv.slice(2);
-const watchS = (() => { const i = args.indexOf("--watch"); return i >= 0 ? Number(args[i + 1] || 45) : 0; })();
+
+// ============================================================================================================
+// NEUTRALISED 2026-12-09 (QA gate). As a scanner this uploaded EVERY *.mp4 in EVERY project (only _PREVIEW
+// skipped), with no approval check and no QA - review renders, RAW cuts, old versions. It now does nothing unless
+// it is handed an explicit list of files, and each one must pass the gate (a passing, sha256-matched
+// <file>.qa.json - deliver() enforces it too). --watch is refused: nothing goes up because it merely exists.
+//   node scripts/auto-deliver.mjs <approved-final.mp4> [<more.mp4> ...]
+// ============================================================================================================
+const EXPLICIT = args.filter((a) => !a.startsWith("--"));
+if (args.includes("--watch") || !EXPLICIT.length) {
+  console.error("auto-deliver is DISABLED as a folder scanner/watcher (2026-12-09).");
+  console.error("Give it the exact approved files:  node scripts/auto-deliver.mjs <final.mp4> [...]");
+  console.error("Each must have passed:              node scripts/qa-gate.mjs <final.mp4>");
+  process.exit(2);
+}
+const watchS = 0;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const mb = (b) => (b / 1048576).toFixed(1) + " MB";
 
@@ -75,11 +91,25 @@ function tombstoned() {
   catch { return new Set(); }
 }
 
+/** 2026-12-09: only the files named on the command line, each already through the QA gate. */
+async function explicitCandidates() {
+  const out = [];
+  for (const a of EXPLICIT) {
+    const file = resolve(a);
+    if (!existsSync(file) || !file.toLowerCase().endsWith(".mp4")) { console.error(`  skip ${a}: not an existing .mp4`); continue; }
+    const st = await qaState(file);
+    if (!st.ok) { console.error(`  REFUSED ${basename(file)}: ${st.why}  (node scripts/qa-gate.mjs "${file}")`); continue; }
+    const slug = /[\\/]projects[\\/]([^\\/]+)[\\/]/i.exec(file)?.[1] ?? "(explicit)";
+    out.push({ slug, dir: dirname(file), file, name: basename(file) });
+  }
+  return out;
+}
+
 async function pass(client) {
   const rec = existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : [];
   const dead = tombstoned();
   let sent = 0;
-  for (const c of candidates()) {
+  for (const c of await explicitCandidates()) {   // was candidates(): every mp4 in every project
     const st = statSync(c.file);
     if (alreadySent(rec, c.file, st.mtimeMs)) continue;
     if (dead.has(displayName(c.slug, c.file))) continue;   // deliberately removed

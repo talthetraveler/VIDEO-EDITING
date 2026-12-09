@@ -10,6 +10,62 @@ the job, loads the minimum context, delegates, and owns where the output goes.
 
 ---
 
+# AUTOPILOT — from "edit this" to a delivered video (2026-12-09)
+
+Tal, 2026-12-09: *"I drop in footage, explain what I want, and receive a professionally edited video ... as simple as
+TAB."* He never names a tool, a format or a timestamp. Do every step without asking, except where a step says ASK.
+The same steps run whether the request came from chat, Remote Control or Tal Studio (`system/studio/`, the worker
+runs them headless and posts replies into `projects/<slug>/thread.jsonl`).
+
+0. **Start.** Do any `waiting` request in `system/studio/queue.json` first. Check free disk on C: (stop under ~8 GB)
+   and that A: is mounted.
+1. **Get the footage, read-only, cheaply.** Frame.io: `node system/scripts/frameio-discover.mjs "<folder>" --fetch`
+   (180p proxies only). Then **understand it locally, once**: `python system/tools/footage-index.py <proxy-folder>
+   --slug <slug>` → `projects/<slug>/index/INDEX.md` (capture order, transcript with word times, scenes, candidate
+   moments). Read INDEX.md instead of re-watching raw video. A named clip = every clip from the same hour (L5162).
+   Nothing leaves the machine: Gemini/OpenAI video analysis only with Tal's yes AND `consent-external.json`.
+2. **Classify from the FOOTAGE first, then his words.** Use the phrase router at the top of `ROUTING.md`. Print one
+   line: `FORMAT: <file> — confidence HIGH|MEDIUM|LOW`. A person's name ("like Montana", "MD Motivator") is not a
+   format; decide by the footage. ASK only when two candidates differ >2x in cut rate and the footage fits both.
+3. **Load exactly:** the format's CURRENT RECIPE + its `TOP LESSONS` + `LESSONS-CORE.md` + the references the recipe
+   names (look them up in `skills/toolbox/tal-reference-library/references-index.json`, then `assets/references/<id>/`).
+   Nothing else unless a step needs it. A reference Tal just sent: copy, measure, write into formats/, catalogue (CLAUDE.md §0b).
+4. **Direct before cutting.** From INDEX.md: the story, the hook (the most surprising true picture, L5365), the beat list
+   with clip ids and word-accurate in/out, every promise paid off, every line with its reply. For Nas-style and
+   explainers, list the INSERTS (map, number, timeline, diagram) per beat: reuse an approved component first
+   (`system/src/effects/`, the ai-story-kit cards, the HyperFrames registry), build a new one only if none fits, and
+   save an approved new one back as a component. Write it to `projects/<slug>/plan.json`.
+   Scripted formats (Nas, AI explainer/story, VO): method + plan table in `SCRIPT-TO-SCREEN.md`, schema `plan.schema.json`.
+5. **Build** (one render at a time; heavy jobs through the render queue):
+   - POV: `system/projects/povlib.py` → `_pov_who.py` sheet (look at it) → `bash system/projects/_povbuild.sh <slug>`
+   - NAS / VO / kindness / split: `node system/scripts/build-edit.mjs <slug>` (never `--preview` before captions) →
+     `python system/scripts/phrase-captions.py <slug> preview` → `python system/scripts/stamp-logo.py <in> <out> --width 170 --y 190`
+   - Inserts (map fly-to, big number, waffle, timeline, flag, lower third, quote/receipt card, photo): edit.json `"inserts"` →
+     `node system/scripts/apply-inserts.mjs <slug> --stills` between build-edit and phrase-captions; components + rules: `MOTION.md`
+   - AI story / explainer: `bash system/projects/ai-story-kit/new.sh <proj> v1` → story.py → `build1.sh <proj> draft`
+   - podcast: `system/projects/ai-story-kit/podcast.py`, after the rulebook's plan and music previews
+   Draft first (low-res), full quality only after approval. A revision re-renders only the affected beats.
+6. **QA gate — `node system/scripts/qa-gate.mjs <render.mp4> --slug <slug>`.** Non-zero = do not send. It writes
+   `<render>.qa.json` + a `.qa.jpg` contact sheet. Then LOOK at the sheet and at stills of the opening, each in-point
+   and the last 3 s. Say plainly what you could not judge (story, taste, factual accuracy of graphics you did not source).
+   Format extras: `min-shot.mjs` (not for erez/travel recreations/own-VO), POV `capcheck.py`, AI `blackcheck.sh`/read-back.
+7. **Preview in chat** (or the Studio project page): `<Title> | <format> | <m:ss> | Review V<n>`, then the video.
+8. **Revise on his notes.** Change only what the note touches. Append the correction to LESSONS.md AND one line to the
+   format's TOP LESSONS in the same turn. Re-send a fixed video and say it replaces the earlier one (L5153).
+9. **On "approved":** `fetch-hq.mjs <slug>` (only the spans used) → full-quality render → step 6 again →
+   `node system/scripts/frameio-deliver.mjs <final> --name "<Title>.mp4" --folder "<folder>" --allow-any-folder`.
+   `deliver()` refuses any video without a passing `.qa.json` for that exact file. Default folder
+   `SHOT IN ISRAEL/FINAL VIDEOS/APPROVED FOR TRIALS`. Never `auto-deliver.mjs`, never EDITED BY CLAUDE (gone).
+10. **After the upload verifies:** delete the local final and old review copies; keep the text (plan.json, edit.json,
+    NOTES.md). Record `review_rounds` / `corrections_to_approval` (`video-manifest.mjs`). Nothing is posted without his yes.
+
+**Model economy** (2026-12-09): local tools do everything deterministic (transcription, scenes, frames, ffmpeg, QA).
+Haiku classifies and reads bulk transcripts; Sonnet builds, codes and fixes; Opus directs the story (step 4) and judges
+Premium edits. Escalate a step to a stronger model only when its output fails QA or the note is structural. The Studio
+worker's per-step models live in `system/studio/routing.json`.
+
+---
+
 # THE STANDARD — how every cut is made
 
 **This is the skill. Not a file it points at.** Tal, 2026-09-24: *"there
@@ -373,9 +429,10 @@ moderate pace vs `social-accords` at ~41 cuts/min — that choice has produced a
 rejected edit before). Otherwise just make the video. Tal wants minimal
 babysitting.
 
-**2. Which approved references are closest?** Check
-`golden-references/INDEX.md`, take the **2–5 nearest** by format → subject →
-emotional register.
+**2. Which approved references are closest?** Look them up in
+`skills/toolbox/tal-reference-library/references-index.json` (one row per reference: creator, format, measured numbers,
+path; built 2026-12-09) and `references.md`, take the **2–5 nearest** by format → subject → emotional register.
+(`golden-references/INDEX.md` never existed; this replaces it.)
 
 **Golden references are FORMAT-AWARE.** A lesson from an approved video is
 **strong inside the format it came from and weak outside it.** Never apply a
@@ -397,17 +454,18 @@ stretching a reference from a different format to cover it.
 
 | Job | Also load |
 |---|---|
-| talking-head / street interview | `skills/04-captions-and-typography`, `skills/03-audio-post` |
-| human story | `skills/06-story-structure`, `04`, `03` |
-| montage / compilation | `skills/06-story-structure`, `skills/08-creator-formats`, `03` |
-| nas-explainer / social-accords | `skills/08-creator-formats`, `skills/05-motion-graphics`, `06` |
-| animated explainer | `05`, `06`, `remotion-*`, `hyperframes-*` |
-| longform → shorts | `skills/01-longform-to-short`, `06` |
+| talking-head / street interview | `skills/toolbox/04-captions-and-typography`, `skills/toolbox/03-audio-post` |
+| human story | `skills/toolbox/06-story-structure`, `04`, `03` |
+| montage / compilation | `skills/toolbox/06-story-structure`, `skills/toolbox/08-creator-formats`, `03` |
+| nas-explainer / social-accords | `skills/toolbox/08-creator-formats`, `skills/toolbox/05-motion-graphics`, `06` |
+| animated explainer | `05`, `06`, `skills/toolbox/remotion-*`, the `hyperframes-*` skills |
+| longform → shorts | `skills/toolbox/01-longform-to-short`, `06` |
 
-**Never load for an editing job:** any `gsd-*` skill (software planning),
+**Never load for an editing job:** any `gsd-*` or gstack skill (software planning),
 `zernio-*` (no account), `extracting-transcripts` (no API key), `slideshow`,
 `figma`, `pr-to-video`, `changelog-video`, `product-launch-video`,
-`faceless-explainer`. See `references/loading-policy.md`.
+`faceless-explainer`, `brag`, `general-video`, `media-use` (they compete on "make a video" but know nothing of his
+footage; reach HyperFrames through the `hyperframes-*` skills only for a designed insert).
 
 ---
 
@@ -513,10 +571,12 @@ disappears behind the platform's buttons.
 ### The chat is the review workspace
 
 ```
-RAW FOOTAGE → EDIT → LOW-RES REVIEW IN CHAT → NOTES
-           → LOW-RES REVIEW IN CHAT → ... → APPROVED
-           → FULL-QUALITY FINAL → Videos Edited by AI/Finals/
+RAW FOOTAGE → EDIT → LOW-RES REVIEW IN CHAT/STUDIO → NOTES
+           → LOW-RES REVIEW → ... → APPROVED
+           → FULL-QUALITY FINAL → qa-gate.mjs → Frame.io (verified) → local copy deleted
 ```
+(2026-12-09: the `Videos Edited by AI/` folders below are historical and do not exist. Nothing is kept local:
+CLAUDE.md §1, amended 2026-10-12. The approved final lives on Frame.io.)
 
 **Every review version is shown in this chat, not filed in a folder.**
 
@@ -672,11 +732,12 @@ we should start it locally in the chat, and then move there."*
 1. Render locally.
 2. Show a **low-res preview in chat**.
 3. **He approves.**
-4. Only then `node system/scripts/auto-deliver.mjs <slug>`.
+4. Only then: full-quality render → `node system/scripts/qa-gate.mjs <final>` → `node system/scripts/frameio-deliver.mjs
+   <final> --name "<Title>.mp4" --folder "<folder>" --allow-any-folder` (AUTOPILOT step 9). **Never `auto-deliver.mjs`**:
+   it uploads every render in every project with no approval check (2026-12-09 audit).
 
-Uploading a review version is a defect, not a convenience. `EDITED BY CLAUDE`
-on Frame.io is empty as of 2026-09-24 and stays that way until something earns
-a place in it.
+Uploading a review version is a defect, not a convenience. `EDITED BY CLAUDE` on Frame.io **no longer exists**
+(DELIVERY.md, LESSONS L4202); never target it.
 
 **Re-rendering something already delivered? Bump the version first.**
 `build-edit.mjs` writes to `cfg.out` and will overwrite it in place.

@@ -38,6 +38,12 @@ THRESHOLDS, measured on this footage
     python scripts/caption-sync.py <slug> [...]
     python scripts/caption-sync.py --all
     python scripts/caption-sync.py --all --verbose     # list every bad caption
+    python scripts/caption-sync.py --render <file.mp4> --cues <cues.json> [--json]
+        (2026-12-09, for qa-gate.mjs) one rendered file against cues in ABSOLUTE film time,
+        the shape phrase-captions.py writes: {"total", "cues": [{"at", "to", "text", "src"}]}.
+
+EXIT CODE (2026-12-09): 1 when any measured film is flagged "<-- FIX" (on-words < 70% or
+more than 2 captions over silence), else 0. The printed table is unchanged.
 
 v1 is kept as scripts/caption-sync-v1.py.
 """
@@ -202,6 +208,10 @@ def check(slug):
         out_srt.write_text(chr(10).join(lines), encoding="utf-8")
         print(f"  srt -> {out_srt}   ({len(abs_caps)} cues, film {acc:.1f}s)")
 
+    return score(slug, m, ons, abs_caps)
+
+
+def score(slug, m, ons, abs_caps):
     covs, opens, bad = [], [], []
     for c in abs_caps:
         a = int(max(0.0, c["t"]) * ENV_SR)
@@ -239,10 +249,67 @@ def check(slug):
     }
 
 
+def check_cues(render, cues_path):
+    """One rendered file, cues already in absolute film time (phrase-captions cues.json).
+    Karaoke word-steps of one line are merged back into the line; title pops and the end card
+    (src pop / endText) are not speech captions and are left out."""
+    env = envelope(render)
+    if env is None:
+        return None
+    m = speech_mask(env)
+    ons = onsets(m)
+    if not len(ons):
+        return None
+    raw = json.loads(Path(cues_path).read_text(encoding="utf-8"))
+    cues = raw.get("cues", raw) if isinstance(raw, dict) else raw
+    lines = []
+    for c in sorted(cues, key=lambda c: float(c.get("at", c.get("t0", 0)))):
+        if c.get("src") in ("pop", "endText"):
+            continue
+        t = float(c.get("at", c.get("t0", 0)))
+        to = c.get("to", c.get("t1"))
+        key = (c.get("beat"), c.get("text"), tuple(c.get("wst") or ()))
+        if lines and c.get("wst") and lines[-1]["_k"] == key:
+            lines[-1]["true_to"] = max(lines[-1]["true_to"] or 0, float(to)) if to is not None else lines[-1]["true_to"]
+            continue
+        lines.append({"_k": key, "t": t, "true_to": float(to) if to is not None else None,
+                      "beat": str(c.get("beat")), "text": str(c.get("text", ""))})
+    film_end = len(m) / ENV_SR
+    for i, c in enumerate(lines):
+        nxt = lines[i + 1]["t"] if i + 1 < len(lines) else film_end
+        c["end"] = c["true_to"] if c["true_to"] is not None else min(nxt, c["t"] + 3.2)
+        if c["end"] <= c["t"]:
+            c["end"] = min(c["t"] + 0.8, film_end)
+    if not lines:
+        return None
+    return score(Path(render).name, m, ons, lines)
+
+
+def flagged(r):
+    return r["on_words"] < 70 or r["over_silence"] > 2
+
+
 def main():
     global SRT_DIR
     args = sys.argv[1:]
     verbose = "--verbose" in args
+    if "--render" in args and "--cues" in args:
+        render = args[args.index("--render") + 1]
+        r = check_cues(render, args[args.index("--cues") + 1])
+        if r is None:
+            print(f"{Path(render).name}: NOT MEASURABLE (no audio, no speech found, or no captions in the cues)")
+            if "--json" in args:
+                print("CAPTION-SYNC-JSON " + json.dumps({"measured": False}))
+            sys.exit(0)
+        print(f"{'film':26} {'caps':>5} {'cov':>6} {'on-words':>9} {'silent':>7} {'opens':>6} {'open-err':>9} {'adrift':>7}")
+        oe = "-" if r["open_median"] is None else f"{r['open_median']:.2f}"
+        print(f"{r['slug'][:26]:26} {r['n']:>5} {r['cov_median']:>6.2f} {r['on_words']:>8}% {r['over_silence']:>7} "
+              f"{r['n_open']:>6} {oe:>9} {r['open_adrift']:>7}{'  <-- FIX' if flagged(r) else ''}")
+        for t, txt, cov in r["bad"]:
+            print(f"       {t:>6}s  speech under it {int(cov*100):>3}%:  {txt!r}")
+        if "--json" in args:
+            print("CAPTION-SYNC-JSON " + json.dumps({"measured": True, **r, "flagged": flagged(r)}))
+        sys.exit(1 if flagged(r) else 0)
     if "--srt" in args:
         SRT_DIR = Path(args[args.index("--srt") + 1])
         SRT_DIR.mkdir(parents=True, exist_ok=True)
@@ -276,6 +343,7 @@ def main():
     print("on-words  = share of captions with >=75% speech under them")
     print("silent    = captions with <50% speech under them  (the real defect)")
     print("open-err  = for captions that OPEN an utterance, seconds off the onset")
+    sys.exit(1 if any(flagged(r) for r in rows) else 0)
 
 
 if __name__ == "__main__":

@@ -33,6 +33,7 @@ import { FrameioClient } from "frameio";
 import { loadAuth } from "../frameio-login-spa.mjs";
 import { existsSync, statSync, openSync, readSync, closeSync } from "node:fs";
 import { basename, extname } from "node:path";
+import { enforceQaGate } from "./qa-gate-check.mjs";
 
 // The approved delivery destination. Tal calls it "Final Versions"; in
 // Frame.io it is SOCIAL ACCORDS / SHOT IN ISRAEL / FINAL VIDEOS / EDITED BY
@@ -248,7 +249,7 @@ export async function verifyDelivery(client, accountId, fileId, folderId, expect
  * @returns {Promise<object>} file_id, name, folder_id, folder_path, size, parts, status, view_url
  */
 export async function deliver(localFilePath, destinationFolder = DELIVERY_PATH, opts = {}) {
-  const { displayName, client: given, onProgress = () => {} } = opts;
+  const { displayName, client: given, onProgress = () => {}, ingest = false } = opts;
 
   // 1. the local file
   if (!existsSync(localFilePath)) throw new DeliverError("local", `No such file: ${localFilePath}`);
@@ -256,6 +257,13 @@ export async function deliver(localFilePath, destinationFolder = DELIVERY_PATH, 
   if (!st.isFile() || st.size === 0) throw new DeliverError("local", `Not a usable file (size ${st.size}): ${localFilePath}`);
   const name = displayName ?? basename(localFilePath);
   const mediaType = MIME[extname(name).toLowerCase()] ?? "video/mp4";
+
+  // 1b. THE QA GATE (2026-12-09). Before any client is made or any Frame.io call: a video goes up only with a
+  // passing <file>.qa.json whose sha256 matches THIS file (scripts/qa-gate.mjs writes it). TAL_QA_OVERRIDE="<reason>"
+  // is the logged way past it. Raw-footage ingest passes { ingest: true } and is checked against FINAL VIDEOS below.
+  onProgress({ stage: "qa gate" });
+  await enforceQaGate(localFilePath, { ingest, displayName: name, destination: destinationFolder,
+    makeError: (stage, m) => new DeliverError(stage, m) });
 
   const client = given ?? makeClient();
 
@@ -266,6 +274,10 @@ export async function deliver(localFilePath, destinationFolder = DELIVERY_PATH, 
   const dest = destinationFolder?.folderId && destinationFolder?.accountId
     ? destinationFolder
     : await resolveFolder(client, destinationFolder);
+  // ingest is for SOURCE footage only - it must never become a way to put an unchecked edit into the finals.
+  if (ingest && (dest.trail ?? []).some((t) => /final videos/i.test(String(t)))) {
+    throw new DeliverError("qa", `ingest:true upload refused: destination ${(dest.trail ?? []).join(" / ")} is a FINAL VIDEOS folder. Finals go through the QA gate.`);
+  }
 
   // 3. create the File record -> presigned urls
   onProgress({ stage: "create file record", name, size: st.size });

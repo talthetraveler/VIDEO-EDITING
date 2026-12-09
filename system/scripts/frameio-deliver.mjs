@@ -8,7 +8,15 @@
 // SAFETY: the destination is locked to FINAL VIDEOS / EDITED BY CLAUDE.
 // Passing --folder requires --allow-any-folder as well, so a typo can never
 // drop a render into a source-footage folder.
+//
+// QA GATE (2026-12-09): deliver() refuses a video without a passing, sha256-matched <file>.qa.json. When that record
+// is missing or stale, this CLI runs scripts/qa-gate.mjs on the file first (so Tal Studio, deliver.sh, _povfinal.sh,
+// _outro1s.sh - every caller of this CLI - get the gate without changes). A FAILED record is not re-run: fix the video.
+//   --expect-logo / --mode <m> / --slug <s> / --edit <EDIT.json> are passed to the gate.   --no-auto-qa skips the auto-run.
+//   Override, with a reason that is logged: TAL_QA_OVERRIDE="<why>" node scripts/frameio-deliver.mjs <file>
 import { deliver, resolveFolder, makeClient, filesIn, DELIVERY_PATH, DeliverError } from "./lib/frameio-deliver.mjs";
+import { qaState, isGatedVideo } from "./lib/qa-gate-check.mjs";
+import { spawnSync } from "node:child_process";
 import { basename, join } from "node:path";
 import { statSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -18,7 +26,8 @@ const args = process.argv.slice(2);
 const flag = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : null; };
 const has = (n) => args.includes(n);
 
-const file = args.find((a) => !a.startsWith("--") && args[args.indexOf(a) - 1] !== "--name" && args[args.indexOf(a) - 1] !== "--folder");
+const VALUED = new Set(["--name", "--folder", "--mode", "--slug", "--edit"]);
+const file = args.find((a, i) => !a.startsWith("--") && !VALUED.has(args[i - 1]));
 const folderArg = flag("--folder");
 const mb = (b) => (b / 1048576).toFixed(1) + " MB";
 
@@ -47,6 +56,19 @@ if (!file) {
 }
 
 const size = statSync(file).size;
+
+// the QA gate: run it when this exact file has no current record (deliver() is what actually enforces it)
+if (isGatedVideo(file) && !has("--no-auto-qa")) {
+  const st = await qaState(file);
+  if (!st.ok && st.state !== "failed") {
+    console.log(`QA record ${st.state} for ${basename(file)} - running the gate first`);
+    const pass = [];
+    if (has("--expect-logo")) pass.push("--expect-logo");
+    for (const k of ["--mode", "--slug", "--edit"]) if (flag(k)) pass.push(k, flag(k));
+    spawnSync(process.execPath, [join(ROOT_DIR, "scripts/qa-gate.mjs"), file, ...pass], { stdio: "inherit" });
+  }
+}
+
 console.log(`DELIVERING  ${basename(file)}  (${mb(size)})`);
 
 try {

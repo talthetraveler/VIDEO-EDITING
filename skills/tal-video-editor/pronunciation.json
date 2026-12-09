@@ -1,0 +1,29 @@
+{
+  "_doc": [
+    "Pronunciation lexicon for TAL VOICE (system/tools/tal-voice.py) and any ElevenLabs narration. Created 2026-12-09.",
+    "How it is applied: eleven_multilingual_v2 ignores SSML <phoneme> tags, so a name is RESPELLED in the text sent to the voice only. Captions, plan.json and the fact ledger keep the 'written' form.",
+    "Rule: 'say' must have the SAME number of words as 'written' (hyphens join syllables inside one word). The tool skips any entry that breaks this, because the word timings map back 1:1 onto the written words (the vo_build4.py method, proven on 'Ha Giang' -> 'Ha Zang', Tal 2026-11-18).",
+    "status: 'proven' = heard right in a finished take; 'untested' = a reasoned respelling nobody has listened to yet. Listen to the first take of any 'untested' entry and change its status (or fix 'say') in the same turn.",
+    "Later, when the API account supports it: the same entries can be uploaded as an ElevenLabs pronunciation dictionary of ALIAS rules (POST /v1/pronunciation-dictionaries/add-from-rules) and passed as pronunciation_dictionary_locators. Not done yet: that creates a resource on Tal's account, so it waits for his yes.",
+    "Set 'active': false to keep an entry on file without applying it."
+  ],
+  "entries": [
+    {"written": "Ha Giang", "say": "Ha Zang", "lang": "vi", "status": "proven", "source": "Tal 2026-11-18, 'it says Ha Giang Loop wrong' (vo_build4.py)"},
+    {"written": "Shabbat Shalom", "say": "Shah-baht Shah-lohm", "lang": "he", "status": "untested"},
+    {"written": "Shalom", "say": "Shah-lohm", "lang": "he", "status": "untested"},
+    {"written": "Assalamu Alaikum", "say": "As-salaamu Aleikum", "lang": "ar", "status": "untested"},
+    {"written": "Salaam", "say": "Sa-laam", "lang": "ar", "status": "untested"},
+    {"written": "Al-Aqsa", "say": "Al-Ahk-sa", "lang": "ar", "status": "untested"},
+    {"written": "Haifa", "say": "High-fa", "lang": "he", "status": "untested"},
+    {"written": "Akko", "say": "Ah-ko", "lang": "he", "status": "untested"},
+    {"written": "Tzfat", "say": "Tsfaht", "lang": "he", "status": "untested"},
+    {"written": "Peki'in", "say": "Peh-kee-een", "lang": "he", "status": "untested"},
+    {"written": "Kfar Kama", "say": "Kfar Kah-ma", "lang": "he", "status": "untested"},
+    {"written": "Nof HaGalil", "say": "Nof Ha-Gah-leel", "lang": "he", "status": "untested"},
+    {"written": "Druze", "say": "Drooz", "lang": "en", "status": "untested"},
+    {"written": "Sigd", "say": "Seegd", "lang": "am", "status": "untested", "note": "Beta Israel holiday (Birhan reference)"},
+    {"written": "Beta Israel", "say": "Beh-ta Israel", "lang": "am", "status": "untested"},
+    {"written": "Bnei Brak", "say": "B'nay Brahk", "lang": "he", "status": "untested"},
+    {"written": "Tal Dooreck", "say": "Tal Door-eck", "lang": "en", "status": "untested", "note": "check with Tal how he says his own surname before first use"}
+  ]
+}

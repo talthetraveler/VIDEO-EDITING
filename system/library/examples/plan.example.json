@@ -1,0 +1,16 @@
+{
+  "format": "nas-explainer",
+  "inserts": [
+    {"t": 12.4, "type": "map", "label": "Israel country zoom, gold highlight"},
+    {"t": 20.0, "type": "number counter", "label": "2,000 AI startups counting up"},
+    {"t": 33.5, "type": "timeline", "label": "30 years of R&D milestones"},
+    {"t": 41.0, "type": "lower third", "label": "name of the guest"}
+  ],
+  "sfx": [
+    {"t": 12.3, "cue": "whoosh into map"},
+    {"t": 20.0, "cue": "counter ticks then chime"},
+    {"t": 3.1, "cue": "impact on title slam"}
+  ],
+  "transitions": [{"t": 28.0, "type": "light leak burn"}],
+  "music": {"mood": "tense tech ambient bed"}
+}

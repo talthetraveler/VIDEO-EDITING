@@ -124,6 +124,21 @@ BD = beat_dirs[-1].replace("\\", "/")
 film = f"{P}/{cfg['out']}"
 if not os.path.exists(film):
     sys.exit("missing " + film)
+# 2026-12-09 INSERTS TRACK (scripts/apply-inserts.mjs, skills/tal-video-editor/MOTION.md): when the edit has "inserts"
+# and apply-inserts wrote <out>_INS_RAW.mp4 from THIS film (inserts.resolved.json), caption that film instead, and keep
+# captions out of every "nocap" window (a card carries its own words: nas-explainer TOP LESSON 7). A RAW rebuilt after
+# the inserts were applied makes the _INS film stale: it is ignored, loudly.
+NOCAP_WIN = []
+_ri = P + "/inserts.resolved.json"
+if cfg.get("inserts") and os.path.exists(_ri):
+    _r = json.load(open(_ri, encoding="utf-8"))
+    _ins = os.path.join(P, _r.get("output", ""))
+    if _r.get("source") == cfg["out"] and os.path.exists(_ins) and abs(os.path.getsize(film) - _r.get("sourceSize", -1)) == 0             and os.path.getmtime(_ins) >= os.path.getmtime(film):
+        film = _ins.replace("\\", "/")
+        NOCAP_WIN = [(w["at"], w["to"]) for w in _r.get("windows", []) if w.get("nocap")]
+        print(f"  inserts: captioning {_r['output']} ({len(_r.get('windows', []))} inserts, {len(NOCAP_WIN)} nocap windows)")
+    else:
+        print(f"  !! inserts.resolved.json does not match {cfg['out']} (rebuilt since?) - run apply-inserts again; captioning the RAW without inserts", file=sys.stderr)
 
 hand = {}
 if os.path.exists(P + "/phrases.json"):
@@ -325,6 +340,21 @@ for n, b in enumerate(cfg["beats"], 1):
                         c["wst"] = [round(off + max(a, min(x, z - 0.05)), 3) for x in cw]
                     cues.append(c)
     off += d
+
+if NOCAP_WIN:                     # inserts that carry their own words: no caption may show under them
+    _n = len(cues)
+    def _clip(c):
+        for a, z in NOCAP_WIN:
+            if c["at"] < z and a < c["to"]:
+                if c["at"] >= a - 0.05:          # starts inside the window: push the start to its end, or drop it
+                    c = {**c, "at": round(z, 3)}
+                else:                            # starts before: end it as the card arrives
+                    c = {**c, "to": round(a, 3)}
+        return c
+    cues = [c for c in map(_clip, cues) if c["to"] - c["at"] >= 0.12]
+    if "wst" in (cues[0] if cues else {}):
+        cues = [{**c, "wst": [max(c["at"], min(x, c["to"])) for x in c["wst"]]} for c in cues]
+    print(f"  inserts: {_n - len(cues)} caption(s) dropped, others trimmed out of {len(NOCAP_WIN)} nocap window(s)")
 
 total = dur(film)
 if abs(total - off) > 0.25:

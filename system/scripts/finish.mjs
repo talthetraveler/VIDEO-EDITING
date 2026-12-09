@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // FINISH — the last two stages of the pipeline, in the right order:
 //
-//   render MP4  ->  QA (selfreview gate)  ->  deliver()  ->  verify  ->  done
+//   render MP4  ->  QA (selfreview gate)  ->  qa-gate.mjs (file gate, 2026-12-09)  ->  deliver()  ->  verify  ->  done
 //
 //   node scripts/finish.mjs <slug> [render.mp4]
 //   node scripts/finish.mjs <slug> --force-deliver     # deliver despite QA flags
@@ -70,6 +70,24 @@ if (!qaOk && forceDeliver) {
   console.log("*** It is being uploaded with known flags. Not a clean pass. ***\n");
 }
 
+// ------------------------------------------------------ 1b. the QA gate (2026-12-09)
+// selfreview reads the EDIT (captions, cut boundaries); qa-gate reads the FILE (format, loudness, black, flash cuts,
+// logo, duplicates, caption sync) and writes the <mp4>.qa.json that deliver() demands. --force-deliver and --skip-qa
+// only waive selfreview: the gate is waived solely by TAL_QA_OVERRIDE="<reason>", which deliver() logs.
+{
+  const g = spawnSync(process.execPath, [join(ROOT, "scripts/qa-gate.mjs"), mp4, "--slug", slug, "--edit", editPath],
+    { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
+  process.stdout.write(g.stdout ?? "");
+  if (g.stderr) process.stderr.write(g.stderr);
+  if (g.status !== 0 && !process.env.TAL_QA_OVERRIDE) {
+    console.error("\nQA GATE (qa-gate.mjs) FAILED — NOT DELIVERED.");
+    console.error(`Local file: ${mp4}  (kept)    record: ${mp4}.qa.json`);
+    console.error("--force-deliver does not waive this gate. Fix the hard failures above, or, if Tal has looked and accepts them:");
+    console.error('  TAL_QA_OVERRIDE="<reason>" node scripts/finish.mjs ...   (logged to projects/_frameio/qa-overrides.jsonl)');
+    process.exit(1);
+  }
+}
+
 // --------------------------------------------------------------- 2. deliver
 const displayName = nameFlag ?? basename(mp4);
 console.log(`DELIVERING  ${displayName}  (${mb(statSync(mp4).size)})`);
@@ -92,7 +110,8 @@ try {
   // ------------------------------------------------------- 3. mark complete
   const rec = {
     slug, render: mp4, delivered_at: new Date().toISOString(),
-    qa_passed: qaOk, forced: !qaOk && forceDeliver, ...res,
+    qa_passed: qaOk, forced: !qaOk && forceDeliver, qa_gate: `${mp4}.qa.json`,
+    qa_override: process.env.TAL_QA_OVERRIDE || null, ...res,
   };
   const log = join(ROOT, "projects/_frameio/delivered.json");
   const all = existsSync(log) ? JSON.parse(readFileSync(log, "utf8")) : [];

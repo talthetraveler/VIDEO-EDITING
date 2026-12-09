@@ -50,7 +50,7 @@ async function worker() {
     try {
       if (!existsSync(local) || statSync(local).size !== r.bytes) throw new Error("local file changed since the list was made");
       const rel = dirname(r.p); const folderId = await folderFor(rel);
-      const res = await deliver(local, { accountId: acct, folderId, projectId: base.projectId, trail: [...base.trail, ...rel.split("/")] }, { client });
+      const res = await deliver(local, { accountId: acct, folderId, projectId: base.projectId, trail: [...base.trail, ...rel.split("/")] }, { client, ingest: true });   // raw footage: QA-gate exempt (2026-12-09)
       appendFileSync(LOG, JSON.stringify({ ok: true, local: r.p, bytes: r.bytes, file_id: res.file_id, at: new Date().toISOString() }) + "\n");
       ok++; bytes += r.bytes; if ((ok + bad) % 10 === 0 || ok < 5) console.log(`${new Date().toTimeString().slice(0,5)} ok ${ok} fail ${bad} of ${todo.length}  ${gb(bytes)} GB  ${r.p}`);
     } catch (e) {

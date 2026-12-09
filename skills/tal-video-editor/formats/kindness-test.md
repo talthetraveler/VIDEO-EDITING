@@ -1,5 +1,50 @@
 # FORMAT — KINDNESS TEST ("The World Sucks" style)
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. 0.12 s before the first word, ~0.45 s after the last; a line and its reply are one unit. — L34-36
+2. A caption holds until the next one replaces it; the screen clears only in a real pause. — L1625-1639
+3. The giving IS the shot: choose the part where the gift is seen, never a hand over the lens. — L1660-1665
+4. The same action from a second angle is a repeat, not coverage. — L2013-2018
+5. A "say ..." line Tal feeds the person, and the answer to it, is out; use the clean re-ask. — L3479-3486
+6. Contact-sheet every clip every ~10 s before choosing beats; a location change is a scene that gets a beat. — L5338
+7. Do not pre-censor their own hard story; keep it, tight on the face. Leave out only what could harm them. — L5339
+8. Keep the moment the giver picks the gift, and keep the creator in focus. — L5340
+9. Stabilise long-lens handheld beats (vidstab before the crop). — L5341
+10. Street kindness goes out WITHOUT music unless he asks; if he asks, start ≥12 dB under the voices. — L5344
+11. On loud city footage start DPDFNet at 18 dB. — L5329
+12. The first sound is the greeting; no silent walk-in. — L5350
+13. Put the person saying the line on screen; the listener gets only the reply. — L5351
+14. A listener single over ~1.5 s while someone else delivers news is too long. — L5371
+15. Cut polite procedural lines ("Do you mind if I sit down?"). A 0.5 s dip to black for a time jump is allowed. — L5352, L5355
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+No script. Shape = the four beats below. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** KIDNESS TEST footage: a stranger quietly tested (shop owner, coffee shop, women on the floor).
+- **Footage selection:** `[question]` moments = THE TEST (the ask); `[emotion]` / `[reveal]` = THE DECISION and THE PAYOFF; the
+  payoff is the stranger SAYING WHY, in close-up (the shape below). Arabic or Hebrew `language` -> translated captions with a
+  smaller original line only when it adds context (section "ARABIC AND HEBREW").
+- **Script / VO:** none. **The payoff is the stranger talking, never the creator narrating.** No TAL VOICE.
+- **Inserts:** none beyond captions; one light-leak at the payoff (AUDIT 1a). No title over the decision.
+- **Captions:** THE STANDARD (white caps, 1-3 words) stays the default; his two kindness looks are a flagged contradiction
+  (section "Captions: two looks") - ask before using them.
+- **Music / SFX:** none unless he asks (TOP LESSON 10; plan `music.policy` "none-format-rule"); DPDFNet per THE STANDARD (the
+  `deep-filter -a 10` line further down is stale, AUDIT finding 6); deliver -14 LUFS, -1 dBTP.
+- **Pace:** 2.5-4.5 s per shot, 12-25 cuts/min (His words in the end 12.2, chocolate 25.1, `C7mDUt5tsRC` 21.6, MD Motivator 27.3).
+  Hold on the stranger while they speak.
+- **QA extras:** never cut away from the face during the decision; the ask is understood without context; selfreview,
+  `caption-audit.mjs`.
+- **Done =** SETUP (5-10 s) -> TEST -> DECISION -> PAYOFF in their own words, last.
+- **KEY DIFFERENCES:** vs `pov-kindness` - the kindness is a hidden test and the stranger's choice is the turn; slower
+  (12-25 vs quick cutaways). vs `pov-walk-up` - no identity Q&A, no karaoke yellow. vs `ai-story-reel` - our own camera,
+  no narrator.
+
 For: `KIDNESS TEST/*` — shop owner 1-7, muslin guy in coffee shop, women on
 floor. Tal: *"these videos are going to be very similar to The World Sucks."*
 

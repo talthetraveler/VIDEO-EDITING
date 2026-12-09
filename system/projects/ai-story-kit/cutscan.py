@@ -14,3 +14,5 @@ for s in shots:
         out.append((round(s[0],2), s[3], [(round((i+1)/30,3), round(float(d[i]),1)) for i in big]))
 for o in out: print(o)
 print("suspect", len(out), "of", len(shots))
+# 2026-12-09 (qa gate): exit 1 when any planned cut is suspect. Output above is unchanged.
+sys.exit(1 if out else 0)

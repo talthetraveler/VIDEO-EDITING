@@ -1,0 +1,98 @@
+# DRAFT. Not built, not tested, no registry account. See system/AUDIT-2026-12-09/cloud-plan.md and system/cloud/README.md.
+# One ephemeral JOB container: Claude Code + ffmpeg + headless Chrome (Remotion, HyperFrames) + Python (captions, align, QA).
+# Everything marked VERIFY or TODO must be checked on the first real build.
+
+FROM python:3.12-slim-bookworm
+
+ARG NODE_VERSION=24.19.0
+ARG FFMPEG_URL=https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+# TODO: pin a specific ffmpeg build. The PC runs Gyan 9.0.1; 9.x removed -vsync, so match major version, not "latest".
+ARG HYPERFRAMES_VERSION=0.9.106
+# ^ the A: CLI version on the PC (tools.md). Pin ONE version for the whole image.
+ARG CLAUDE_CODE_VERSION=latest
+# TODO: pin to the tested version once one is chosen (worker.mjs flags need v2.1.259+ for --permission-prompts).
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUTF8=1 \
+    PYTHONUNBUFFERED=1 \
+    TZ=UTC \
+    VIDEO_ROOT=/work \
+    FONT_DIR=/usr/share/fonts/truetype/tal \
+    TEMP=/scratch/tmp TMP=/scratch/tmp TMPDIR=/scratch/tmp \
+    HF_HOME=/opt/models/hf \
+    TORCH_HOME=/opt/models/torch \
+    NODE_ENV=production
+
+# --- OS packages: Chrome runtime libs (Remotion / HyperFrames), fonts, tools
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ca-certificates curl xz-utils git procps tini \
+      libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libgbm1 libxkbcommon0 \
+      libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libasound2 libpango-1.0-0 libcairo2 libxshmfence1 \
+      libgl1 libglib2.0-0 libsndfile1 \
+      fontconfig fonts-liberation fonts-noto-color-emoji fonts-inter \
+    && rm -rf /var/lib/apt/lists/*
+# fonts-liberation: metric-compatible with Arial. fonts-inter: part of the "house look". Anton: TODO add (not packaged in Debian; fetch from Google Fonts, OFL).
+
+# --- Node 24 (official tarball)
+RUN curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+      | tar -xJ -C /usr/local --strip-components=1 \
+    && node --version && npm --version
+
+# --- ffmpeg / ffprobe (static)
+RUN curl -fsSL "$FFMPEG_URL" | tar -xJ -C /tmp \
+    && mv /tmp/ffmpeg-*-static/ffmpeg /tmp/ffmpeg-*-static/ffprobe /usr/local/bin/ \
+    && rm -rf /tmp/ffmpeg-* && ffmpeg -version | head -1
+
+# --- Claude Code CLI (the worker runs `claude -p`; auth = ANTHROPIC_API_KEY at runtime, never baked in)
+RUN npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" "hyperframes@${HYPERFRAMES_VERSION}" \
+    && claude --version
+
+# --- Python packages (CPU only; no GPU in this image)
+# Versions from the PC audit: WhisperX 3.8.6, pyannote.audio 4.0.7, faster-whisper 1.2.1, opencv 5.x, librosa, scenedetect 0.7.1, dpdfnet 0.6.0.
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch torchaudio \
+    && pip install --no-cache-dir \
+         pillow numpy opencv-python-headless librosa scenedetect \
+         faster-whisper==1.2.1 whisperx==3.8.6 pyannote.audio==4.0.7 \
+         dpdfnet==0.6.0 onnxruntime \
+         boto3 requests supabase
+# TODO: freeze exact versions from the PC (`pip freeze` in the main interpreter and in system/tools/venv-dpdfnet) into system/cloud/requirements.txt and use that file instead.
+
+# --- Fonts: the Microsoft fonts the house styles use are NOT in this image and must not be committed to the public repo.
+#     Option A: put licensed files in system/cloud/fonts/ locally (gitignored) and COPY them; Option B: the job-runner downloads them
+#     from a private R2 object into $FONT_DIR at start. Option C: switch the styles to open fonts (see cloud-plan.md section 7).
+RUN mkdir -p "$FONT_DIR" /scratch/tmp /opt/models
+# COPY system/cloud/fonts/ /usr/share/fonts/truetype/tal/        # DO NOT enable until the licence question is answered
+# RUN fc-cache -f
+
+# --- Model caches baked in so jobs do not download 2+ GB each time (TODO: choose what to bake; run once at build)
+# RUN python -c "import whisperx; whisperx.load_align_model(language_code='en', device='cpu')"
+# RUN python -c "from dpdfnet import ..."   # TODO: confirm the model-download call
+
+# --- Remotion's headless Chrome: let Remotion fetch its own chrome-headless-shell on first use, or pre-fetch here
+WORKDIR /work
+# The repo (scripts, studio, skills, CLAUDE.md, assets/brand) is copied in; media and node_modules are NOT.
+# TODO: use a .dockerignore that excludes: FOOTAGE IN, VIDEOS OUT, system/projects, system/.venv*, system/vendor, system/node_modules,
+#       skills/toolbox, assets/references, .git, *.mp4, *.mov, .env, system/.env, system/projects/_frameio.
+COPY system/package.json system/package-lock.json* /work/system/
+RUN cd /work/system && npm ci --omit=dev || npm install --omit=dev
+COPY CLAUDE.md /work/CLAUDE.md
+COPY skills/tal-video-editor /work/skills/tal-video-editor
+COPY system/scripts /work/system/scripts
+COPY system/tools /work/system/tools
+COPY system/studio /work/system/studio
+COPY system/cloud /work/system/cloud
+COPY assets/brand /work/assets/brand
+
+# Chrome sandbox is unavailable in most container runtimes; Remotion and HyperFrames must be started with --no-sandbox (TODO in job-runner).
+RUN useradd -m -u 10001 runner && mkdir -p /scratch /work/system/projects && chown -R runner /work /scratch /opt/models
+USER runner
+
+# Entry: job-runner.mjs does NOT exist yet (Phase 2 deliverable). It claims one job, runs it, uploads the preview, exits.
+ENTRYPOINT ["/usr/bin/tini", "--"]
+CMD ["node", "/work/system/cloud/job-runner.mjs"]
+
+# Runtime environment (set as platform secrets, never in this file):
+#   ANTHROPIC_API_KEY, GROQ_API_KEY, HF_TOKEN, ELEVENLABS_API_KEY,
+#   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET,
+#   SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, JOB_ID, JOB_MAX_RUNTIME_MIN=120
+# Frame.io credentials are NOT in the container: it asks the get_frameio_token() function (cloud-plan.md section 6).

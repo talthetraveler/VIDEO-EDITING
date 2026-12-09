@@ -5481,3 +5481,56 @@ there and nobody read it. Read _readback.txt against the script on every render,
 
 ### 2026-12-09 - Montana "contrast" carousels: her line is a small complaint, not a freedom
 Tal, on the second Iran-women carousel: "I can speak up for my friends is not good, be more creative ... ugh I hate long train rides ... my lawyer is not answering the phone." The top line is a tiny everyday annoyance in her voice ("The passport line took forever.", "My lawyer still isn't answering my emails."), and the woman below is what that same everyday thing costs in Iran. A line that states a freedom ("I can sing onstage") reads as a lecture; the complaint lets the bottom half do the work. At most one or two lines start with "Ugh". Other rules he set the same day: top is ALWAYS Montana, bottom is ALWAYS one specific woman and what happened (no text-only slides, no law with no person); no years in the captions ("so it feels more relevant"); no "the authorities deny it" line; "Remember their names" is ONE slide with every face and "And so many more." at the bottom. Builder: system/projects/carousel-iran-women/make.py (split, faces, message), spec iran3.json.
+
+## 2026-12-09 - The QA gate: only 1 of 21 Frame.io upload paths checked anything
+The 2026-12-09 audit (system/AUDIT-2026-12-09/pipeline.md, PART B) traced every uploader: finish.mjs ran selfreview and
+refused on a flag; the other 20 (Tal Studio's Frame.io button, frameio-deliver.mjs, deliver.sh, _povfinal.sh,
+upload-variations, auto-deliver - which uploaded EVERY mp4 in EVERY project - and ~130 scripts importing the lib) uploaded
+whatever they were handed. Inside renderq2.sh, blackcheck and glitchcheck were advisory (`&&` into nothing, `| tail -4`),
+so a black or glitching story still came out as "<name> V1.mp4". Two loudness targets coexisted (-16 in qa-final, -14 in
+qa-check and renderq2). The failures that reached Tal again and again - black screens, loudness, flash frames, 540p
+stitches, a missing logo, the wrong version - were all things a machine can measure.
+**Fix:** the gate lives in the primitive every path goes through. `node system/scripts/qa-gate.mjs <render>` writes
+`<render>.qa.json` (sha256 + every check, hard/soft) and a 12-frame `<render>.qa.jpg`; deliver() and uploadToFolder()
+refuse a video without a passing record whose sha256 matches the exact bytes being uploaded (a re-render, a re-stamp,
+a remux = a new file = run the gate again). One loudness standard: -14 LUFS ±2, true peak < -1 dBTP. The only way past
+it is `TAL_QA_OVERRIDE="<reason>"`, logged to projects/_frameio/qa-overrides.jsonl. DELIVERY.md "The gate" has the rest.
+**Measured on the day (control tests, nothing rendered or uploaded):** a synthetic clip with a 1.1 s black box and a
++0.2 dBTP burst failed on black, flash cut, loudness (-3.7), true peak and clipping; a clean -14.5 LUFS clip passed and
+deliver() reached the (mocked) upload call; a 1-metadata-byte remux of it with the old record was refused as stale. The
+logo detector's first two versions could not tell a stamped 540p review (0.73-0.86) from a flat wall with no mark (0.76);
+the matched filter now in qa-logo.py scores 6 stamped reviews 0.81-0.99 and 9 unstamped renders -0.01 to 0.30.
+**Lessons:** (1) a check that only prints is not a gate - if nothing reads its exit code it does not exist. (2) Put the
+gate where every path converges, not in the one path someone remembered. (3) A QA record must be bound to the bytes
+(sha256), or a later re-encode ships on an old pass. (4) It still does not judge story, hook, style, facts or caption
+wording: `needs_human_look` in the record, and the sheet must be LOOKED at.
+Real renders on the day: md-motivator V5 (a story that left renderq2 as finished) FAILED on glitchcheck - 13 cuts not
+in the plan on its draft.mp4 too, several mid-shot inside TikTok sources, i.e. exactly what Tal calls glitches, or
+false flags: LOOK at them. muslim-message V2_CAP passed every hard check except caption-sync (3 captions over silence);
+pov-shabbat HOOK_REVIEW found the logo (0.92) and failed on 540x960 (a review is not a deliverable) and caption-sync (12).
+Caption-sync condemning both real captioned cuts made it SOFT except in --mode premium until it is validated.
+
+### 2026-12-09 - Tal edits the words himself, directly, in the Studio
+Tal: *"I should be able to change directly, like the caption on top or the text manually there."* The title and caption
+text must be editable right under the video, not only through a hidden "wrong -> right" fix list or a note to the
+editor. Tal Studio now has an "Edit the text yourself" box (title on top) and a pencil on every caption line: the new
+words save as a `captionFix` rule (old line -> new line) in that version's spec, and "Save + re-render" re-captions the
+kept _RAW in a minute or two. Rule: any text Tal can see in the video, he can retype himself in one tap.
+
+### 2026-12-09 - Tal edits the cut himself, every change renders at once, review rounds go to Frame.io and notes apply themselves
+Tal: *"I should be able to edit manually."* *"As soon as I change something I should be able to do it."* *"There should
+be a button: uploaded to Frame.io for review, or for Montana to review on Frame.io."* *"Once I get notes, the system
+should automatically apply the notes."* And: *"maybe a timeline or something ... I should be able to drop footage, and
+then write a voice note how to edit it, or any direction, then it should render, I should see percentage of the render,
+then boom, it should be able to edit."*
+Before this the Studio let him retype words only; the cut (which beat, in what order, where it starts and ends) could
+change only through a note to the editor, a render showed a step name and no number, and review notes on Frame.io had to
+be carried back by hand. Tal Studio now has: a Cut section (a timeline strip with a picture per beat, a playhead that
+follows the review, drag to reorder, drag the edges to trim in 0.1 s steps, and a row per beat with In/Out, up/down,
+remove + undo, play from here) that writes only the spec's `beats` (backed up to `.studio-bak/` first, the newest 20
+kept); "Auto re-render" (on by default) so every save renders at once, one waiting render per version; a 0-100 % bar
+with an ETA measured from the real work (beat lines and growing files, never a timer); "Send to Frame.io for review" /
+"Send to Montana to review" through the QA gate as `<Title> - <VERSION> - R<n>.mp4`; and a 10-minute Frame.io comment
+watcher that turns a round's new notes into one revision. DELIVERY.md "Studio review loop" has the rules.
+**Rule:** whatever Tal can see in the video - words, the cut, the order - he can change himself from the phone, and the
+change shows up as a new review without a second step.

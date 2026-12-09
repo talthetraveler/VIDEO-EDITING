@@ -2,178 +2,729 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0e0f12">
 <title>Tal Studio</title>
 <style>
-:root{--bg:#0e0f12;--panel:#16181d;--panel2:#1d2027;--line:#2a2e37;--text:#e9eaee;--dim:#9096a3;--gold:#e2c044;--yellow:#fcfe00;--ok:#46c37b;--bad:#ef5b5b;--blue:#5aa2ff}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+:root{--bg:#0e0f12;--panel:#16181d;--panel2:#1d2027;--line:#2a2e37;--text:#e9eaee;--dim:#9096a3;--gold:#e2c044;--yellow:#fcfe00;--ok:#46c37b;--bad:#ef5b5b;--blue:#5aa2ff;--warn:#f0a43a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
 button,input,select,textarea{font:inherit;color:inherit}
-button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer}
+button{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 13px;cursor:pointer;min-height:40px}
 button:hover{border-color:#4a5060}button.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
-button.ghost{background:none}button:disabled{opacity:.45;cursor:default}
-input,select,textarea{background:#0f1115;border:1px solid var(--line);border-radius:7px;padding:6px 8px;width:100%}
-textarea{resize:vertical}label{display:block;color:var(--dim);font-size:12px;margin:8px 0 3px}
-header{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
-header h1{font-size:16px;letter-spacing:.14em;margin:0}header h1 b{color:var(--gold)}
-.pill{padding:3px 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);color:var(--dim);font-size:12px;white-space:nowrap}
-.pill.live{color:#111;background:var(--yellow);border-color:var(--yellow)}.pill.req{color:#111;background:var(--blue);border-color:var(--blue)}
-.grow{flex:1}
-main{display:grid;grid-template-columns:290px 1fr 390px;height:calc(100% - 53px)}
-aside,section{overflow:auto}aside.left{border-right:1px solid var(--line);padding:12px}aside.right{border-left:1px solid var(--line);padding:0 14px 30px}
-.drop{border:2px dashed #3a3f4b;border-radius:12px;padding:14px;text-align:center;color:var(--dim);transition:.15s}
-.drop.over{border-color:var(--gold);color:var(--gold);background:#1c1a10}
-.lib h3,aside h3{font-size:11px;letter-spacing:.12em;color:var(--dim);margin:16px 0 8px;text-transform:uppercase}
+button.ghost{background:none}button:disabled{opacity:.45;cursor:default}button.small{padding:3px 9px;min-height:28px;font-size:12.5px}
+button.rec{background:#3a1717;border-color:var(--bad);color:#fff}
+input,select,textarea{background:#0f1115;border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;font-size:16px}
+textarea{resize:vertical}label{display:block;color:var(--dim);font-size:12.5px;margin:12px 0 4px}
+a{color:var(--blue)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+header h1{font-size:15px;letter-spacing:.14em;margin:0;white-space:nowrap}header h1 b{color:var(--gold)}
+nav{display:flex;gap:4px;overflow-x:auto}nav a{color:var(--dim);text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap;font-size:14px}
+nav a.on{background:var(--panel2);color:var(--text);font-weight:600}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.pill{padding:3px 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);color:var(--dim);font-size:12px;white-space:nowrap;max-width:260px;overflow:hidden;text-overflow:ellipsis}
+.pill.live{color:#111;background:var(--yellow);border-color:var(--yellow)}.pill.req{color:#111;background:var(--blue);border-color:var(--blue)}.pill.dir{color:#111;background:var(--gold);border-color:var(--gold)}
+.banner{display:none;margin:10px 12px 0;padding:12px 14px;border-radius:10px;border:1px solid var(--warn);background:#2a1f0e}
+.banner b{color:var(--warn)}.banner code{display:block;margin:8px 0;padding:8px;background:#0f1115;border-radius:7px;font-size:12.5px;word-break:break-all;user-select:all}
+.view{display:none}.view.on{display:block}
+/* videos view: three columns on a laptop, one column on a phone */
+.grid3{display:none;grid-template-columns:290px 1fr 390px;height:calc(100vh - 56px)}
+.grid3.on{display:grid}
+aside,.center{overflow:auto}aside.left{border-right:1px solid var(--line);padding:12px}aside.right{border-left:1px solid var(--line);padding:0 14px 30px}
+.lib h3,aside h3,.h3{font-size:11px;letter-spacing:.12em;color:var(--dim);margin:16px 0 8px;text-transform:uppercase}
 .card{display:flex;gap:10px;padding:7px;border-radius:9px;cursor:pointer;border:1px solid transparent}
 .card:hover{background:var(--panel2)}.card.sel{background:var(--panel2);border-color:var(--gold)}
 .card img{width:46px;height:82px;object-fit:cover;border-radius:5px;background:#222;flex:none}
-.card .t{font-weight:600;font-size:13px}.card .s{color:var(--dim);font-size:11.5px;margin-top:3px}
+.card .t{font-weight:600;font-size:13.5px}.card .s{color:var(--dim);font-size:11.5px;margin-top:3px}
 .badge{display:inline-block;font-size:10.5px;padding:1px 6px;border-radius:5px;background:#262a33;color:var(--dim);margin:2px 3px 0 0}
 .badge.ok{background:#173326;color:var(--ok)}.badge.new{background:#14243d;color:var(--blue)}
-section.center{display:flex;flex-direction:column;align-items:center;padding:14px;gap:10px}
-.tabs{display:flex;gap:6px}.tabs button.on{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
-video{height:min(66vh,760px);aspect-ratio:9/16;background:#000;border-radius:12px}
-.empty{color:var(--dim);margin-top:30vh;text-align:center}
-.lines{width:min(640px,100%);border-top:1px solid var(--line);padding-top:8px}
-.line{display:flex;gap:10px;padding:3px 6px;border-radius:6px;cursor:pointer;font-size:13px}
+.center{display:flex;flex-direction:column;align-items:center;padding:14px;gap:10px}
+.center>*{width:min(640px,100%)}
+.back{display:none}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.tabs button.on{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+video{display:block;margin:0 auto;height:min(64vh,760px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:12px}
+.empty{color:var(--dim);margin-top:20vh;text-align:center}
+.bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}
+.lines{border-top:1px solid var(--line);padding-top:8px}
+.quickedit{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
+.quickedit textarea{width:100%;font-size:16px}
+.line .ltxt.editing{outline:2px solid #FACC27;border-radius:4px;padding:2px 4px;background:rgba(250,204,39,.08)}
+.line.changed .ltxt{color:#FACC27}
+.line .fx{white-space:nowrap}
+.line{display:flex;gap:10px;padding:5px 6px;border-radius:6px;cursor:pointer;font-size:13px}
 .line:hover{background:var(--panel2)}.line .tm{color:var(--dim);width:42px;flex:none;font-variant-numeric:tabular-nums}
-.line .fx{margin-left:auto;opacity:0;font-size:11px;color:var(--gold)}.line:hover .fx{opacity:1}
-details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600;letter-spacing:.04em}
-.row{display:flex;gap:8px}.row>*{flex:1}.chk{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;margin-top:8px}.chk input{width:auto}
+.line .fx{margin-left:auto;font-size:11px;color:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600;letter-spacing:.04em;min-height:28px}
+.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}.chk{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;margin-top:8px}.chk input{width:auto}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .look{width:100%;border-radius:10px;margin-top:10px;display:none}
 .fixrow{display:flex;gap:6px;margin-top:5px}.fixrow input{flex:1}.fixrow button{padding:4px 9px}
-.job{padding:8px;border-radius:8px;background:var(--panel2);margin-bottom:7px;font-size:12.5px}
-.job .h{display:flex;gap:8px;align-items:center}.job pre{white-space:pre-wrap;max-height:160px;overflow:auto;font-size:11px;color:var(--dim);margin:6px 0 0}
-.st{font-size:11px;padding:1px 7px;border-radius:5px}.st.running{background:var(--yellow);color:#111}.st.done{background:#173326;color:var(--ok)}
+.job{padding:9px;border-radius:9px;background:var(--panel2);margin-bottom:7px;font-size:12.5px}
+.job .h{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.job pre{white-space:pre-wrap;max-height:180px;overflow:auto;font-size:11px;color:var(--dim);margin:6px 0 0}
+.st{font-size:11px;padding:1px 7px;border-radius:5px;white-space:nowrap}.st.running{background:var(--yellow);color:#111}.st.done{background:#173326;color:var(--ok)}
 .st.failed{background:#3a1717;color:var(--bad)}.st.waiting,.st.cancelled{background:#262a33;color:var(--dim)}
-.note{color:var(--dim);font-size:12px;margin-top:6px}a{color:var(--blue)}
-.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#22262f;border:1px solid var(--line);padding:9px 16px;border-radius:10px;display:none}
+.st.interrupted,.st.needs-approval,.st.needs-login{background:#3a2a0e;color:var(--warn)}
+.steps{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}.steps span{font-size:10.5px;padding:1px 6px;border-radius:5px;background:#262a33;color:var(--dim)}
+.steps span.done{background:#173326;color:var(--ok)}.steps span.running{background:var(--yellow);color:#111}.steps span.failed{background:#3a1717;color:var(--bad)}
+.steps span.needs-login,.steps span.retrying{background:#3a2a0e;color:var(--warn)}
+.note{color:var(--dim);font-size:12.5px;margin-top:6px}
+.toast{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#22262f;border:1px solid var(--line);padding:10px 16px;border-radius:10px;display:none;z-index:20;max-width:90vw}
+/* thread */
+.thread{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.msg{max-width:88%;padding:8px 11px;border-radius:12px;font-size:14px;white-space:pre-wrap;word-break:break-word}
+.msg.tal{align-self:flex-end;background:#2b2610;border:1px solid #4a4116}.msg.director{align-self:flex-start;background:var(--panel2);border:1px solid var(--line)}
+.msg.studio{align-self:center;background:none;color:var(--dim);font-size:12.5px;text-align:center;max-width:96%}
+.msg .w{font-size:11px;color:var(--dim);margin-bottom:2px}
+.composer{display:flex;gap:8px;align-items:flex-end}.composer textarea{flex:1}
+.approve{display:none;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+/* pages */
+.page{max-width:720px;margin:0 auto;padding:14px 14px 60px}
+.page h2{font-size:18px;margin:8px 0 2px}
+.drop{border:2px dashed #3a3f4b;border-radius:12px;padding:16px;text-align:center;color:var(--dim);transition:.15s}
+.drop.over{border-color:var(--gold);color:var(--gold);background:#1c1a10}
+/* footage from anywhere (2026-12-09i) */
+.srcbox{text-align:left;margin-top:12px}
+.or{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:12px;margin:4px 0 10px}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
+.srcbox .row input{min-width:0}
+.sug{display:flex;flex-direction:column;gap:4px;margin-top:6px}.sug:empty{display:none}
+.sug button,.picker button{text-align:left;width:100%;padding:9px 10px;font-size:13px;line-height:1.3;white-space:normal;word-break:break-word;min-height:44px}
+.sug button .m,.picker button .m{display:block;color:var(--dim);font-size:11.5px;margin-top:2px}
+.srcnote{font-size:12.5px;margin-top:6px;color:var(--dim);overflow-wrap:anywhere}.srcnote:empty{display:none}
+.srcnote.ok{color:var(--ok)}.srcnote.warn{color:var(--warn)}.srcnote.bad{color:var(--bad)}
+.picker{margin-top:8px;display:flex;flex-direction:column;gap:5px;max-height:360px;overflow:auto;-webkit-overflow-scrolling:touch}
+.tag{display:inline-block;font-size:10.5px;padding:0 6px;border-radius:5px;background:#173326;color:var(--ok);margin-left:4px;vertical-align:1px}
+.files{margin-top:10px}.file{display:flex;gap:8px;align-items:center;font-size:13px;margin-top:6px}.file .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+progress{width:110px;height:8px;accent-color:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}.kpi .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}.kpi .l{color:var(--dim);font-size:12px}
+.meter{height:8px;background:#262a33;border-radius:9px;overflow:hidden;margin-top:6px}.meter i{display:block;height:100%;background:var(--ok)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}th,td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:500;font-size:12px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:12px}
+.switch{display:flex;align-items:center;gap:8px;margin-top:8px}.switch input{width:auto;transform:scale(1.2)}
+code{font-size:12.5px}
+/* flow, progress, review, cut editor (2026-12-09) */
+.flow{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;font-size:11.5px}
+.flow span{padding:3px 8px;border-radius:99px;background:#262a33;color:var(--dim);white-space:nowrap}
+.flow span.on{background:var(--gold);color:#111;font-weight:600}.flow span.done{background:#173326;color:var(--ok)}
+.pchip{border:1px solid var(--gold);border-radius:12px;padding:10px 12px;background:#1c1a10}
+.pbar{height:12px;background:#262a33;border-radius:9px;overflow:hidden;margin-top:6px}.pbar i{display:block;height:100%;background:var(--gold);transition:width .8s}
+.fiobox{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pend{border:1px solid #24426e;background:#101b2d;border-radius:10px;padding:8px 10px;margin-top:8px}
+.msg.frameio{align-self:flex-start;background:#14243d;border:1px solid #24426e}
+.tl{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#0b0c0f;padding:10px 0;margin-top:10px;touch-action:pan-x}
+.tlin{position:relative;height:96px;margin:0 6px}
+.blk{position:absolute;top:0;height:96px;border-radius:8px;background:#2a2e37 center/cover no-repeat;border:2px solid #3a3f4b;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+.blk.sel{border-color:var(--gold)}.blk.drag{opacity:.85;z-index:3;box-shadow:0 8px 20px #000c;cursor:grabbing}.blk.card{background:#3a2a0e}
+.blk .n{position:absolute;left:8px;top:3px;font-size:11px;font-weight:700;background:#000b;padding:0 5px;border-radius:5px}
+.blk .d{position:absolute;left:8px;bottom:3px;font-size:10.5px;background:#000b;padding:0 4px;border-radius:5px}
+.blk .hl,.blk .hr{position:absolute;top:0;bottom:0;width:12px;touch-action:none;cursor:ew-resize}
+.blk .hl{left:0;background:linear-gradient(to right,var(--gold) 0 5px,transparent 5px)}.blk .hr{right:0;background:linear-gradient(to left,var(--gold) 0 5px,transparent 5px)}
+.ph{position:absolute;top:-6px;bottom:-6px;width:3px;margin-left:-1px;background:var(--bad);pointer-events:none;z-index:4;border-radius:2px}
+.beat{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;scroll-margin:80px}
+.beat.sel{border-color:var(--gold);background:#1c1a10}.beat.removed{opacity:.55}.beat.removed .btxt{text-decoration:line-through}
+.beat.changed .bh b{color:var(--gold)}
+.beat .bh{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.beat .tm{color:var(--dim);font-variant-numeric:tabular-nums}
+.beat .bact{margin-left:auto;display:flex;gap:6px}
+.beat .bact button,.io button{min-width:44px;min-height:44px;padding:6px 8px}
+.btxt{font-size:13px;margin:4px 0}
+.io{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center}
+.io .ctl{display:flex;gap:6px}.io input{text-align:center;min-width:0;flex:1}
+.opt{font-size:10.5px;padding:1px 6px;border-radius:5px;background:#14243d;color:var(--blue)}
+.newflow{counter-reset:none}.stepnum{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--gold);color:#111;font-weight:700;font-size:12px;margin-right:6px}
+@media (max-width: 899px){
+  .grid3.on{display:block;height:auto}
+  aside.left{border:0}aside.right{border:0;padding:0 14px 40px}
+  .grid3.has-p aside.left{display:none}
+  .grid3:not(.has-p) .center,.grid3:not(.has-p) aside.right{display:none}
+  .back{display:inline-block}
+  video{height:auto;width:100%;max-height:78vh}
+  header .pills .pill.opt{display:none}
+}
 </style>
 </head>
 <body>
 <header>
   <h1>TAL <b>STUDIO</b></h1>
-  <span class="pill" id="disk">…</span>
-  <span class="pill" id="live">idle</span>
-  <span class="pill" id="reqs" title="Requests waiting for Claude">0 for Claude</span>
-  <span class="grow"></span>
-  <label class="chk" style="margin:0"><input type="checkbox" id="showAll"> all projects</label>
+  <nav><a href="#/" data-nav="videos">Videos</a><a href="#/new" data-nav="new">New video</a><a href="#/costs" data-nav="costs">Costs</a><a href="#/settings" data-nav="settings">Settings</a></nav>
+  <div class="pills">
+    <span class="pill opt" id="disk">…</span>
+    <span class="pill" id="live">idle</span>
+    <span class="pill" id="dir" style="display:none"></span>
+    <span class="pill opt" id="reqs" title="Requests waiting for a Claude session">0 for Claude</span>
+  </div>
 </header>
-<main>
+<div class="banner" id="banner"></div>
+
+<!-- ======================= VIDEOS ======================= -->
+<main class="view grid3" id="view-videos">
   <aside class="left">
-    <div class="drop" id="drop">
-      <div style="font-weight:600;color:var(--text)">Drop footage here</div>
-      <div style="font-size:12px;margin:4px 0 8px">Claude converts it, transcribes it and cuts a hook + an approach version</div>
-      <input id="newName" placeholder="Project name, e.g. pov-yemenite-woman">
-      <textarea id="newNote" rows="2" placeholder="What should it be? (optional)" style="margin-top:6px"></textarea>
-      <div id="dropProg" class="note"></div>
-    </div>
+    <div class="btns" style="margin-top:0"><a href="#/new" style="flex:1"><button class="primary" style="width:100%">+ New video</button></a></div>
+    <label class="chk"><input type="checkbox" id="showAll"> all projects</label>
     <div class="lib"><h3>Videos</h3><div id="lib"></div></div>
   </aside>
-
-  <section class="center" id="center"><div class="empty">Pick a video on the left, or drop new footage.</div></section>
-
+  <section class="center" id="center"><div class="empty">Pick a video, or press <b>+ New video</b>.</div></section>
   <aside class="right" id="right">
-    <details open><summary>Activity</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for Claude</h3><div id="queue"></div></details>
+    <details open><summary>Activity</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for a Claude session</h3><div id="queue"></div></details>
   </aside>
 </main>
+
+<!-- ======================= NEW VIDEO ======================= -->
+<section class="view" id="view-new"><div class="page">
+  <h2>New video</h2>
+  <div class="flow" style="justify-content:flex-start;margin-top:6px"><span class="on">1. Footage: drop, link or Frame.io</span><span>2. Voice note or text</span><span>3. Start</span><span>4. Render %</span><span>5. Review plays</span><span>6. Edit or send notes</span><span>7. Send for review / Approve</span></div>
+  <div class="note">Drop the footage (or paste a Frame.io / Google Drive / iCloud link, or pick a Frame.io folder), say what you want (type it or record a voice note), press Start. The project page then shows the render percentage, plays the review, and lets you edit the text, the captions and the cut yourself.</div>
+
+  <label>Project name</label>
+  <input id="n_slug" placeholder="e.g. pov-yemenite-woman" autocomplete="off" autocapitalize="none">
+
+  <label><span class="stepnum">1</span>Footage</label>
+  <div class="drop" id="n_drop">
+    <div style="font-weight:600;color:var(--text)">Drop clips or a whole folder here</div>
+    <div class="btns" style="justify-content:center">
+      <button id="n_pickFiles">Choose clips</button>
+      <button id="n_pickFolder">Choose a folder</button>
+    </div>
+    <input type="file" id="n_files" multiple accept="video/*,.mov,.mp4,.m4v" style="display:none">
+    <input type="file" id="n_folder" webkitdirectory directory multiple style="display:none">
+    <div class="files" id="n_list"></div>
+    <div class="note" id="n_prep"></div>
+    <div class="srcbox">
+      <div class="or"><span>or</span></div>
+      <div style="font-weight:600;color:var(--text);margin-bottom:6px">Paste a Frame.io, Google Drive or iCloud link, or type a Frame.io folder</div>
+      <div class="row"><input id="n_src" placeholder="Link, or SHOT IN ISRAEL/NEEDS TO BE EDITED/…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done"><button id="n_srcClear" class="ghost" style="flex:none;display:none" aria-label="Clear">✕</button></div>
+      <div class="srcnote" id="n_srcNote"></div>
+      <div class="sug" id="n_srcSug"></div>
+      <div class="btns" style="justify-content:center;margin-top:8px"><button id="n_srcPick">Use what's already on Frame.io</button></div>
+      <div class="picker" id="n_picker" style="display:none"></div>
+    </div>
+  </div>
+
+  <label>Reference (optional): an Instagram / YouTube / TikTok link, or a video file</label>
+  <div class="row"><input id="n_ref" placeholder="https://www.instagram.com/reel/…" inputmode="url" autocapitalize="none"><button id="n_refFileBtn" style="flex:none">File…</button></div>
+  <input type="file" id="n_refFile" accept="video/*" style="display:none">
+  <div class="note" id="n_refNote">The link is fetched later by the editor, not now.</div>
+
+  <label><span class="stepnum">2</span>What should it be? Record a voice note or type it</label>
+  <textarea id="n_instr" rows="5" placeholder="e.g. Open on her laugh. Keep it under 45 seconds. Make the point that…"></textarea>
+  <div class="btns"><button id="n_mic">● Record a voice note</button><span class="note" id="n_micNote" style="align-self:center;margin:0"></span></div>
+
+  <div class="row">
+    <div><label>Style</label><select id="n_style"><option value="auto">Let the editor decide</option></select></div>
+  </div>
+  <div class="row">
+    <div><label>Mode</label><select id="n_mode"><option value="auto">Auto</option><option value="economy">Economy</option><option value="professional">Professional</option><option value="premium">Premium</option></select></div>
+    <div><label>Budget for this video (USD)</label><input id="n_budget" type="number" min="0.5" step="0.5" inputmode="decimal"></div>
+  </div>
+  <div class="note" id="n_modeNote">Economy: Sonnet plans and builds. Professional: Opus plans, Sonnet builds and checks. Premium: + an extra Opus look. Auto: a cheap model decides from the footage and your words.</div>
+  <label><span class="stepnum">3</span>Start</label>
+  <div class="btns" style="margin-top:0"><button class="primary" id="n_go" style="flex:1">Start</button></div>
+  <div class="note" id="n_status"></div>
+</div></section>
+
+<!-- ======================= COSTS ======================= -->
+<section class="view" id="view-costs"><div class="page" id="costs"></div></section>
+
+<!-- ======================= SETTINGS ======================= -->
+<section class="view" id="view-settings"><div class="page" id="settings"></div></section>
+
 <div class="toast" id="toast"></div>
 <script>
 const $ = (s, el = document) => el.querySelector(s);
-const api = async (p, b) => { const r = await fetch(p, b ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) } : {}); return r.json(); };
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const ago = (t) => { const s = (Date.now() - t) / 1000; return s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " d ago"; };
-const toast = (m) => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => (t.style.display = "none"), 3500); };
-let P = null, V = null, lastJobs = "";
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const api = async (p, b) => {
+  const r = await fetch(p, b ? { method: "POST", headers: { "Content-Type": "application/json", "X-Studio": "1" }, body: JSON.stringify(b) } : { headers: { "X-Studio": "1" } });
+  let j = {}; try { j = await r.json(); } catch {}
+  if (!r.ok && !Array.isArray(j)) j.error ||= "HTTP " + r.status;
+  return j;
+};
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const ago = (t) => { t = typeof t === "string" ? Date.parse(t) : t; const s = (Date.now() - t) / 1000; return s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " d ago"; };
+const usd = (x) => "$" + (+x || 0).toFixed((+x || 0) < 1 ? 3 : 2);
+const dur = (s) => { s = Math.round(+s || 0); return s < 90 ? s + " s" : s < 5400 ? Math.round(s / 60) + " min" : (s / 3600).toFixed(1) + " h"; };
+const toast = (m) => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => (t.style.display = "none"), 3800); };
+const stCls = (s) => String(s || "").replace(/\s+/g, "-");
+const isPhone = () => matchMedia("(max-width: 899px)").matches;
+let P = null, V = null, lastJobs = "", lastThread = "", VIEW = "videos";
 
 const FONTS_T = [["arial", "Arial Bold"], ["montserrat", "Montserrat"], ["montserrat-italic", "Montserrat italic"]];
 const FONTS_C = [["montserrat", "Montserrat"], ["arial", "Arial Bold"], ["arial-black", "Arial Black"], ["segoe", "Segoe UI Black"], ["gothic", "Century Gothic"], ["impact", "Impact"], ["anton", "Anton"], ["archivo", "Archivo Black"]];
 const STYLES = [["karaoke", "Karaoke (word lights up)"], ["tal", "Phrase (white, sentence case)"], ["classic", "Classic (big, no outline)"], ["povsub", "Small subtitle + gold word"]];
 
+// ---------------------------------------------------------------- routing
+function route() {
+  const h = location.hash.replace(/^#\/?/, "");
+  const [a, b] = h.split("/").map(decodeURIComponent);
+  VIEW = a === "new" ? "new" : a === "costs" ? "costs" : a === "settings" ? "settings" : "videos";
+  $$(".view").forEach((v) => v.classList.toggle("on", v.id === "view-" + VIEW));
+  $$("nav a").forEach((n) => n.classList.toggle("on", n.dataset.nav === VIEW));
+  if (VIEW === "videos") {
+    if (a === "p" && b) { if (!P || P.slug !== b) openProject(b); $("#view-videos").classList.add("has-p"); }
+    else { $("#view-videos").classList.remove("has-p"); if (isPhone()) { P = null; } loadLib(); }
+  }
+  if (VIEW === "new") initNew();
+  if (VIEW === "costs") drawCosts();
+  if (VIEW === "settings") drawSettings();
+}
+addEventListener("hashchange", route);
+
+// ---------------------------------------------------------------- library
 async function loadLib() {
   const list = await api("/api/projects" + ($("#showAll").checked ? "?all=1" : ""));
+  if (!Array.isArray(list)) return;
   $("#lib").innerHTML = list.map((p) => {
     const vs = p.versions.filter((v) => v.review || v.final);
     const onF = p.versions.some((v) => v.state.frameio);
     return `<div class="card ${P && P.slug === p.slug ? "sel" : ""}" data-s="${esc(p.slug)}">
-      <img src="/thumb/${encodeURIComponent(p.slug)}" onerror="this.style.visibility='hidden'">
+      <img src="/thumb/${encodeURIComponent(p.slug)}" onerror="this.style.visibility='hidden'" alt="">
       <div><div class="t">${esc(p.title.replace(/^POV:\s*/i, ""))}</div>
       <div class="s">${esc(p.slug)} · ${ago(p.mtime)}</div>
-      <div>${p.isNew ? '<span class="badge new">new footage</span>' : ""}${vs.map((v) => `<span class="badge">${esc(v.label)}</span>`).join("")}${onF ? '<span class="badge ok">on Frame.io</span>' : ""}</div></div></div>`;
+      <div>${p.isNew ? '<span class="badge new">new</span>' : ""}${vs.map((v) => `<span class="badge">${esc(v.label)}</span>`).join("")}${onF ? '<span class="badge ok">on Frame.io</span>' : ""}</div></div></div>`;
   }).join("") || '<div class="note">Nothing yet.</div>';
-  for (const c of document.querySelectorAll(".card")) c.onclick = () => openProject(c.dataset.s);
+  for (const c of $$(".card")) c.onclick = () => (location.hash = "#/p/" + encodeURIComponent(c.dataset.s));
 }
 
 async function openProject(slug, keepV) {
-  P = await api("/api/project/" + encodeURIComponent(slug));
+  const p = await api("/api/project/" + encodeURIComponent(slug));
+  if (p.error) { toast(p.error); return; }
+  P = p;
   if (!keepV || !P.versions.find((v) => v.v === V)) V = (P.versions.find((v) => v.v === "hook" && (v.review || v.final)) || P.versions.find((v) => v.review || v.final) || P.versions[0] || {}).v;
-  document.querySelectorAll(".card").forEach((c) => c.classList.toggle("sel", c.dataset.s === slug));
-  drawCenter(); drawRight();
+  $$(".card").forEach((c) => c.classList.toggle("sel", c.dataset.s === slug));
+  lastThread = ""; drawCenter(); drawRight();
+}
+
+// ---------------------------------------------------------------- project: center (flow, progress %, video, review, text, cut, thread, captions)
+// ---- auto re-render (Tal: "as soon as I change something I should be able to do it"); per browser, default ON
+const AUTO = () => { try { return localStorage.getItem("studio.autoRender") !== "0"; } catch { return true; } };
+const setAuto = (on) => { try { localStorage.setItem("studio.autoRender", on ? "1" : "0"); } catch {} for (const c of $$(".autoR")) c.checked = on; window.drawQuickBtns?.(); if (CUT) drawCutStatus(); };
+const mmss = (s) => s == null ? "" : `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+const fmtT = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, "0")}`;
+const shortFolder = (f) => String(f || "").split("/").pop();
+const KIND_LABEL = { render: "Rendering the review", "final render": "Full-quality render", approve: "Approve → QA → Frame.io", "review upload": "Sending for review → QA → Frame.io",
+  brief: "The editor is making it", revise: "Applying your note", "prepare footage": "Preparing the footage", "Frame.io upload": "Uploading to Frame.io" };
+let QDIRTY = false;
+
+function flowStrip(ver) {
+  const steps = ["Footage", "Direction", "Render %", "Review", "Edit / notes", "Send / Approve"];
+  const has = ver && (ver.review || ver.final);
+  const busy = (P.jobs || []).some((j) => ["running", "waiting", "needs login", "needs approval"].includes(j.status));
+  const idx = has ? (ver.state?.reviewRound || ver.state?.frameio ? 5 : busy ? 2 : 4) : busy ? 2 : P.brief ? 2 : 0;
+  return `<div class="flow">${steps.map((s, i) => `<span class="${i < idx ? "done" : i === idx ? "on" : ""}">${i + 1}. ${s}</span>`).join("")}</div>`;
 }
 
 function drawCenter() {
   const ver = P.versions.find((v) => v.v === V);
-  if (!ver) { $("#center").innerHTML = `<div class="empty">New footage: <b>${esc(P.slug)}</b><br>Claude has been asked to cut it. It shows up here when it is ready.</div>`; return; }
-  const file = ver.review?.file || ver.final?.file;
-  const cues = P.cues[V] || { lines: [] };
+  const file = ver && (ver.review?.file || ver.final?.file);
+  const cues = (ver && P.cues[V]) || { lines: [] };
+  const st = ver?.state || {};
+  const folderOpts = (P.folders || []).map((f) => `<option ${f === P.defaultFolder ? "selected" : ""}>${esc(f)}</option>`).join("");
+  const reviews = st.reviews || [], last = reviews[reviews.length - 1], pending = st.pendingNotes || [];
   $("#center").innerHTML = `
-    <div class="tabs">${P.versions.map((v) => `<button data-v="${esc(v.v)}" class="${v.v === V ? "on" : ""}">${esc(v.label)}</button>`).join("")}</div>
-    ${file ? `<video id="vid" src="/media/${encodeURIComponent(P.slug)}/${encodeURIComponent(file)}?t=${(ver.review || ver.final).mtime}" controls playsinline></video>
-      <div class="note">${esc(file)} · ${(ver.review || ver.final).mb} MB · rendered ${ago((ver.review || ver.final).mtime)}${ver.state.frameio ? ` · <a href="${esc(ver.state.frameio.url)}" target="_blank">on Frame.io</a>` : ""}</div>`
-      : `<div class="empty">Not rendered yet - press Render on the right.</div>`}
-    <div class="lines"><h3 style="font-size:11px;letter-spacing:.12em;color:var(--dim);margin:6px 0">CAPTIONS ${cues.from ? `<span style="text-transform:none;letter-spacing:0">(${esc(cues.from)})</span>` : ""} - click a line to jump, "fix" to correct it</h3>
-      ${cues.lines.map((l, i) => `<div class="line" data-i="${i}"><span class="tm">${l.at.toFixed(1)}s</span><span>${esc(l.text)}</span><span class="fx" data-fix="${i}">fix</span></div>`).join("") || '<div class="note">No caption list yet.</div>'}</div>`;
-  for (const b of document.querySelectorAll(".tabs button")) b.onclick = () => { V = b.dataset.v; drawCenter(); drawRight(); };
-  for (const l of document.querySelectorAll(".line")) l.onclick = (e) => {
+    <div class="bar" style="justify-content:space-between"><a class="back" href="#/"><button class="ghost small">‹ Videos</button></a><b style="flex:1;text-align:center">${esc((ver?.title || P.brief?.title || P.slug).split("\n")[0])}</b></div>
+    ${flowStrip(ver)}
+    <div id="pchip"></div>
+    ${P.versions.length ? `<div class="tabs">${P.versions.map((v) => `<button data-v="${esc(v.v)}" class="small ${v.v === V ? "on" : ""}">${esc(v.label)}</button>`).join("")}</div>` : ""}
+    ${file ? `<video id="vid" src="/media/${encodeURIComponent(P.slug)}/${encodeURIComponent(file)}?t=${(ver.review || ver.final).mtime}" controls playsinline preload="metadata"></video>
+      <div class="note" style="text-align:center" id="vidNote">${esc(file)} · ${(ver.review || ver.final).mb} MB · rendered ${ago((ver.review || ver.final).mtime)}${st.frameio ? ` · <a href="${esc(st.frameio.url)}" target="_blank" rel="noopener">on Frame.io</a>` : ""}</div>
+      <div class="bar"><a href="/download/${encodeURIComponent(P.slug)}/${encodeURIComponent(file)}"><button>⬇ Download</button></a>
+        ${ver.spec ? `<button class="primary" id="bApprove">✓ Approve</button><button id="bReview">Send to Frame.io for review</button><button id="bMontana">Send to Montana to review</button>` : `<span class="note">view-only render (made in another chat)</span>`}</div>
+      <div class="approve" id="approveBox"><b>Approve ${esc(ver.label)}</b><div class="note">A full-quality render, then the QA gate, then upload to Frame.io. The local final is deleted after the upload verifies.</div>
+        <label>Frame.io folder</label><select id="a_folder">${folderOpts}</select>
+        <label>File name</label><input id="a_name" value="${esc(((ver.title || P.slug).split("\n")[0].replace(/[^\w\s'&-]/g, "").trim() || P.slug) + " - " + ver.label.toUpperCase())}">
+        <div class="btns"><button class="primary" id="bApproveGo">Approve and upload</button><button class="ghost" id="bApproveX">Not yet</button></div></div>`
+      : `<div class="empty" style="margin-top:6vh">${P.brief ? "The editor is working on it. Progress and replies show below." : "Not rendered yet."}</div>`}
+    ${ver && ver.spec ? `<div class="fiobox"><div class="h3" style="margin-top:0">Review on Frame.io</div>
+      ${last ? `<div class="note">Round ${last.round} in ${esc(shortFolder(last.folder))} · ${ago(last.at)} · <a href="${esc(last.url)}" target="_blank" rel="noopener">open on Frame.io</a>${last.dryRun ? " (test run - nothing was uploaded)" : ""}</div>`
+        : `<div class="note">Not sent for review yet. "Send for review" puts a full-quality, QA-checked copy on Frame.io as round 1; notes left there come back here by themselves.</div>`}
+      ${st.roundReady ? `<div class="btns"><button class="primary" id="bRound">Send round ${st.roundReady.round} for review</button></div>` : ""}
+      ${pending.length ? `<div class="pend"><b>${pending.length} note(s) from Frame.io waiting</b>${pending.map((n) => `<div class="note" style="color:var(--text)">${n.t != null ? `[${mmss(n.t)}] ` : ""}${esc(n.text)} <span class="note">- ${esc(n.author)}</span></div>`).join("")}<div class="btns"><button class="primary" id="bApply">Apply these notes</button></div></div>` : ""}
+      <label class="chk"><input type="checkbox" id="autoNotes" ${P.prefs?.autoApplyNotes !== false ? "checked" : ""}> apply Frame.io notes automatically</label>
+      <div class="btns"><button id="bNotesNow">Check notes now</button></div></div>` : ""}
+    ${ver && ver.spec ? `<div class="quickedit"><div class="h3">Edit the text yourself</div>
+      <label>Title on top (new line = Enter)</label><textarea id="q_title" rows="2">${esc((P.specs[V] || {}).title || "")}</textarea>
+      <div class="note">Captions: tap ✎ on any line at the bottom and type the new words. A text change only re-captions the video (about a minute).</div>
+      <label class="chk"><input type="checkbox" class="autoR" ${AUTO() ? "checked" : ""}> Auto re-render after each save</label>
+      <div class="btns" id="qBtns"></div></div>` : ""}
+    ${ver && ver.spec && P.beats?.[V]?.list?.length ? `<div class="cut quickedit" id="cut"></div>` : ""}
+    <div><div class="h3">Progress</div><div id="pjobs"></div></div>
+    <div class="thread" id="thread"></div>
+    <div class="composer"><textarea id="t_text" rows="2" placeholder="A note for the editor: e.g. start on the hug, cut the part about…"></textarea>
+      <button id="t_mic" title="Record a voice note">●</button><button class="primary" id="t_send">Send</button></div>
+    <div class="note" id="t_note">A note starts a revision; the editor answers here and a new review appears above.</div>
+    ${ver ? `<div class="lines"><div class="h3">Captions ${cues.from ? `<span style="text-transform:none;letter-spacing:0">(${esc(cues.from)})</span>` : ""} - tap a line to jump there, ✎ edit to change its words</div>
+      ${cues.lines.map((l, i) => `<div class="line" data-i="${i}"><span class="tm">${l.at.toFixed(1)}s</span><span class="ltxt">${esc(l.text)}</span><span class="fx" data-fix="${i}">✎ edit</span></div>`).join("") || '<div class="note">No caption list yet.</div>'}</div>` : ""}`;
+  for (const b of $$(".tabs button")) b.onclick = () => { if (CUT?.dirty && !confirm("The cut has unsaved changes. Switch version and drop them?")) return; V = b.dataset.v; CUT = null; drawCenter(); drawRight(); };
+  for (const c of $$(".autoR")) c.onchange = () => setAuto(c.checked);
+  QDIRTY = false;
+  // direct text edits: a caption line edited here becomes a captionFix rule (old line -> new line) in this version's edit
+  // spec, which phrase-captions.py applies on the next render; the title box writes the spec's "title".
+  const pendingFix = {};
+  const quickSave = async (render) => {
+    const spec = P.specs[V] || {};
+    const fix = { ...(spec.captionFix || {}), ...pendingFix };
+    const patch = { title: $("#q_title") ? $("#q_title").value : spec.title, captionFix: fix };
+    const r = await api(`/api/project/${encodeURIComponent(P.slug)}/settings`, { v: V, all: !!$("#allV")?.checked, patch });
+    if (r.error) return toast(r.error);
+    QDIRTY = false;
+    if (render) { const j = await api(`/api/project/${encodeURIComponent(P.slug)}/render`, { v: V }); toast(j.joined ? "Saved - joined the render already waiting" : "Saved - re-rendering now (see the bar at the top)"); pollJobs(true); }
+    else toast("Saved");
+    await refreshProject(true);
+  };
+  window.drawQuickBtns = () => {
+    const el = $("#qBtns"); if (!el) return;
+    el.innerHTML = AUTO() ? `<button class="primary" id="q_render" style="flex:1">Save (re-renders now)</button>` : `<button id="q_save">Save</button><button class="primary" id="q_render">Save + re-render</button>`;
+    if ($("#q_save")) $("#q_save").onclick = () => quickSave(false);
+    $("#q_render").onclick = () => quickSave(true);
+  };
+  drawQuickBtns();
+  if ($("#q_title")) $("#q_title").oninput = () => (QDIRTY = true);
+  for (const l of $$(".line")) l.onclick = (e) => {
     const c = cues.lines[+l.dataset.i];
-    if (e.target.dataset.fix !== undefined) { addFix(c.text, c.text); $("#capBox").open = true; $("#fixes").lastElementChild.querySelector(".to").focus(); return; }
+    if (e.target.dataset.fix !== undefined) {
+      const span = l.querySelector(".ltxt"); if (span.isContentEditable) return;
+      span.contentEditable = "true"; span.classList.add("editing"); span.focus();
+      const sel = window.getSelection(); sel.selectAllChildren(span); sel.collapseToEnd();
+      const done = () => { span.contentEditable = "false"; span.classList.remove("editing");
+        const nu = span.textContent.replace(/\s+/g, " ").trim();
+        if (nu && nu !== c.text) { pendingFix[c.text] = nu; QDIRTY = true; l.classList.add("changed"); if (AUTO()) { toast("Changed - saving and re-captioning"); clearTimeout(quickSave.t); quickSave.t = setTimeout(() => quickSave(true), 1800); } else toast("Changed - press Save + re-render"); } else span.textContent = c.text; };
+      span.onblur = done; span.onkeydown = (k) => { if (k.key === "Enter") { k.preventDefault(); span.blur(); } if (k.key === "Escape") { span.textContent = c.text; span.blur(); } };
+      return;
+    }
+    if (e.target.isContentEditable) return;
     const v = $("#vid"); if (v) { v.currentTime = c.at; v.play(); }
   };
+  if ($("#bApprove")) {
+    $("#bApprove").onclick = () => { $("#approveBox").style.display = "block"; $("#bApprove").style.display = "none"; };
+    $("#bApproveX").onclick = () => { $("#approveBox").style.display = "none"; $("#bApprove").style.display = ""; };
+    $("#bApproveGo").onclick = async () => {
+      const r = await api(`/api/project/${encodeURIComponent(P.slug)}/approve`, { v: V, folder: $("#a_folder").value, name: $("#a_name").value });
+      if (r.error) return toast(r.error);
+      toast("Approved: full quality → QA gate → Frame.io. Watch the bar at the top."); $("#approveBox").style.display = "none"; refreshProject(true);
+    };
+    const sendReview = async (target, round) => {
+      const where = target === "montana" ? "FOR MONTANA TO REVIEW" : "TO REVIEW";
+      if (!confirm(`Send ${ver.label} round ${round} to ${where} on Frame.io?\n\nFull-quality render → QA gate → upload as a new file. Nothing uploads if QA says no.`)) return;
+      const r = await api(`/api/project/${encodeURIComponent(P.slug)}/review`, { v: V, target });
+      if (r.error) return toast(r.error);
+      toast(r.already ? "Already on its way - see the bar at the top" : `Round ${round}: full quality → QA → ${where}`); refreshProject(true); pollJobs(true);
+    };
+    const nextRound = (st.reviewRound || 0) + 1;
+    $("#bReview").onclick = () => sendReview("review", nextRound);
+    $("#bMontana").onclick = () => sendReview("montana", nextRound);
+  }
+  if ($("#bRound")) $("#bRound").onclick = async () => {
+    const target = /MONTANA/.test(st.roundReady.folder || "") ? "montana" : "review";
+    const r = await api(`/api/project/${encodeURIComponent(P.slug)}/review`, { v: V, target });
+    if (r.error) return toast(r.error);
+    toast(`Round ${st.roundReady.round}: full quality → QA → ${shortFolder(st.roundReady.folder)}`); refreshProject(true);
+  };
+  if ($("#bApply")) $("#bApply").onclick = async () => { const r = await api(`/api/project/${encodeURIComponent(P.slug)}/apply-notes`, { v: V }); toast(r.error || "Applying the notes - see the bar at the top"); openProject(P.slug, true); };
+  if ($("#bNotesNow")) $("#bNotesNow").onclick = async () => {
+    const b = $("#bNotesNow"); b.disabled = true; b.textContent = "Checking…";
+    const r = await api(`/api/project/${encodeURIComponent(P.slug)}/notes-check`, {});
+    b.disabled = false; b.textContent = "Check notes now";
+    toast(r.error ? r.error : r.errors?.length ? "Could not read Frame.io: " + r.errors[0] : r.files ? `${r.newComments} new note(s) on ${r.files} review file(s)` : "Nothing sent for review yet");
+    if (r.newComments) openProject(P.slug, true);
+  };
+  if ($("#autoNotes")) $("#autoNotes").onchange = async (e) => { const r = await api(`/api/project/${encodeURIComponent(P.slug)}/prefs`, { autoApplyNotes: e.target.checked }); if (!r.error) P.prefs = r.prefs; toast(r.error || (e.target.checked ? "Frame.io notes will be applied automatically" : "Frame.io notes will wait for 'Apply these notes'")); };
+  $("#t_send").onclick = sendNote;
+  $("#t_mic").onclick = () => recordVoice(P.slug, $("#t_mic"), $("#t_note"), (txt) => { $("#t_text").value = ($("#t_text").value + " " + txt).trim(); $("#t_note").textContent = "Check the text, then Send."; });
+  if ($("#cut")) initCut();
+  const vid = $("#vid"); if (vid) { vid.addEventListener("timeupdate", () => movePlayhead(vid.currentTime)); vid.addEventListener("seeked", () => movePlayhead(vid.currentTime)); }
+  drawThread(P.thread || []); drawProjectJobs(P.jobs || []); drawChip(P.jobs || []);
 }
 
+// ---------------------------------------------------------------- progress chip (top of the project page)
+function drawChip(jobs) {
+  const el = $("#pchip"); if (!el) return;
+  const j = jobs.find((x) => x.status === "running") || jobs.find((x) => x.status === "waiting") || jobs.find((x) => ["needs login", "needs approval", "interrupted"].includes(x.status));
+  if (!j) { el.innerHTML = ""; el.className = ""; return; }
+  el.className = "pchip";
+  const vl = P.versions.find((x) => x.v === j.v)?.label;
+  const label = (KIND_LABEL[j.kind] || j.kind) + (vl && P.versions.length > 1 ? ` (${vl})` : ""), pct = j.progress ?? 0;
+  if (j.status === "waiting") { el.innerHTML = `<b>${esc(label)}</b> <span class="note">· waiting for the render lane</span><div class="pbar"><i style="width:0"></i></div>`; return; }
+  if (j.status === "needs login") { el.innerHTML = `<b style="color:var(--warn)">Paused: ${esc(label.toLowerCase())}</b><div class="note" style="color:var(--text)">The editor (Claude Code) needs its one-time login - see the yellow box at the top. It continues by itself once that is done.</div>`; return; }
+  if (j.status !== "running") { el.innerHTML = `<b style="color:var(--warn)">${esc(label)}: ${esc(j.status)}</b><div class="note">Open Progress below to resume.</div>`; return; }
+  const stage = j.stage || j.step || "";
+  el.innerHTML = `<div style="display:flex;gap:8px;align-items:baseline;flex-wrap:wrap"><b>${esc(label)}</b><span class="note" style="margin:0">${esc(stage)}</span><b style="margin-left:auto;font-size:20px;font-variant-numeric:tabular-nums">${pct}%</b></div>
+    <div class="pbar"><i style="width:${pct}%"></i></div><div class="note">${j.eta != null ? `about ${dur(j.eta)} left` : j.lane === "director" && j.subProgress != null ? `this step: ${j.subProgress}%` : j.lane === "director" ? "the editor is thinking - a % shows while it renders" : "measuring…"}</div>`;
+}
+
+// ---------------------------------------------------------------- THE CUT: timeline + rows (Tal: "I should be able to edit manually")
+let CUT = null;
+const PPS = () => (isPhone() ? 9 : 12);                        // px per second on the timeline
+function makeCut(B) {
+  let at = 0;
+  // at0/dur0 = where the beat sits in the review that is playing (the lengths the last render really used, when known)
+  const rows = B.list.map((b) => { const k = b.to - b.ss > 0 ? b.dur / (b.to - b.ss) : 1; const d0 = b.filmDur || b.dur; const r = { ...b, ss0: b.ss, to0: b.to, at0: at, dur0: d0, k, removed: false }; at += d0; return r; });
+  return { slug: P.slug, v: V, base: B.hash, rows, dirty: false, sel: null, timer: null };
+}
+const rowDur = (r) => Math.max(0, (r.to - r.ss) * r.k);
+function initCut() {
+  const B = P.beats?.[V];
+  if (!CUT || CUT.v !== V || CUT.slug !== P.slug || (!CUT.dirty && CUT.base !== B.hash)) CUT = makeCut(B);
+  drawCut();
+}
+function layoutCut() {
+  let x = 0; const L = new Map(), pps = PPS();
+  for (const [k, r] of CUT.rows.entries()) { if (r.removed) continue; const w = Math.max(40, rowDur(r) * pps); L.set(k, { x, w }); x += w + 3; }
+  CUT.layout = L; CUT.width = x;
+}
+function drawCut() {
+  const el = $("#cut"); if (!el || !CUT) return;
+  layoutCut();
+  const live = CUT.rows.filter((r) => !r.removed), total = live.reduce((a, r) => a + rowDur(r), 0);
+  let at = 0;
+  const rowHtml = CUT.rows.map((r, k) => {
+    const start = at; if (!r.removed) at += rowDur(r);
+    const changed = r.ss !== r.ss0 || r.to !== r.to0;
+    return `<div class="beat ${r.removed ? "removed" : ""} ${changed ? "changed" : ""} ${CUT.sel === k ? "sel" : ""}" data-k="${k}">
+      <div class="bh"><b>#${k + 1}</b><span class="tm">${r.removed ? "removed" : fmtT(start)}</span><span class="note" style="margin:0">${rowDur(r).toFixed(1)} s</span>${r.card ? '<span class="opt">card</span>' : ""}${r.opts.map((o) => `<span class="opt">${esc(o)}</span>`).join("")}
+        <span class="bact"><button data-a="play" title="Play from here">▶</button><button data-a="up" title="Move up" ${k === 0 ? "disabled" : ""}>▲</button><button data-a="down" title="Move down" ${k === CUT.rows.length - 1 ? "disabled" : ""}>▼</button><button data-a="rm" title="${r.removed ? "Undo remove" : "Remove"}">${r.removed ? "↺" : "✕"}</button></span></div>
+      <div class="btxt">${esc(r.text || (r.card ? "(title card)" : ""))}</div>
+      ${r.removed ? "" : `<div class="io"><span class="note" style="margin:0">In</span><span class="ctl"><button data-a="ss-">−0.1</button><input type="number" step="0.1" inputmode="decimal" data-f="ss" value="${r.ss.toFixed(2)}"><button data-a="ss+">+0.1</button></span>
+        <span class="note" style="margin:0">Out</span><span class="ctl"><button data-a="to-">−0.1</button><input type="number" step="0.1" inputmode="decimal" data-f="to" value="${r.to.toFixed(2)}"><button data-a="to+">+0.1</button></span></div>`}</div>`;
+  }).join("");
+  const thumb = (r) => r.card ? "" : `background-image:url('/beatthumb/${encodeURIComponent(CUT.slug)}/${encodeURIComponent(CUT.v)}/${r.i}?c=${encodeURIComponent(r.id)}&s=${r.ss0}')`;
+  const blocks = CUT.rows.map((r, k) => { const L = CUT.layout.get(k); if (!L) return ""; return `<div class="blk ${r.card ? "card" : ""} ${CUT.sel === k ? "sel" : ""}" data-k="${k}" style="left:${L.x}px;width:${L.w}px;${thumb(r)}"><span class="n">${k + 1}</span><span class="d">${rowDur(r).toFixed(1)}s</span><span class="hl" data-h="l"></span><span class="hr" data-h="r"></span></div>`; }).join("");
+  el.innerHTML = `<div class="h3" style="margin-top:0">Cut - ${live.length} beats · ${fmtT(total)}</div>
+    <div class="note">Drag a picture to move that beat (on the phone: hold it first). Drag its yellow edges to trim in 0.1 s steps. Tap one to find its row. A cut change re-cuts the video (a few minutes); a text change only re-captions it (about a minute).</div>
+    <label class="chk"><input type="checkbox" class="autoR" ${AUTO() ? "checked" : ""}> Auto re-render after each change</label>
+    <div class="tl" id="tl"><div class="tlin" id="tlin" style="width:${CUT.width + 8}px">${blocks}<div class="ph" id="ph" style="display:none"></div></div></div>
+    <div id="rows">${rowHtml}</div>
+    <div class="btns"><button id="cSave">Save cut</button><button class="primary" id="cSaveR">Save cut + re-render</button>${CUT.dirty ? '<button class="ghost" id="cReset">Undo all changes</button>' : ""}</div>
+    <div class="note" id="cStat"></div>`;
+  for (const c of $$(".autoR", el)) c.onchange = () => setAuto(c.checked);
+  $("#cSave").onclick = () => saveCut(false); $("#cSaveR").onclick = () => saveCut(true);
+  if ($("#cReset")) $("#cReset").onclick = () => { CUT = makeCut(P.beats[V]); drawCut(); };
+  $("#rows").onclick = (e) => {
+    const b = e.target.closest("button[data-a]"); if (!b) return;
+    const k = +b.closest(".beat").dataset.k, r = CUT.rows[k], a = b.dataset.a;
+    if (a === "play") { const v = $("#vid"); if (v) { v.currentTime = r.at0 + 0.05; v.play(); } selectBeat(k, false); return; }
+    if (a === "up" && k > 0) { [CUT.rows[k - 1], CUT.rows[k]] = [CUT.rows[k], CUT.rows[k - 1]]; CUT.sel = k - 1; }
+    else if (a === "down" && k < CUT.rows.length - 1) { [CUT.rows[k + 1], CUT.rows[k]] = [CUT.rows[k], CUT.rows[k + 1]]; CUT.sel = k + 1; }
+    else if (a === "rm") r.removed = !r.removed;
+    else if (/^(ss|to)[+-]$/.test(a)) { const f = a.slice(0, 2); setEdge(r, f, r[f] + (a.endsWith("+") ? 0.1 : -0.1)); }
+    else return;
+    cutChanged();
+  };
+  $("#rows").onchange = (e) => { const f = e.target.dataset.f; if (!f) return; const r = CUT.rows[+e.target.closest(".beat").dataset.k]; const x = parseFloat(e.target.value); if (Number.isFinite(x)) setEdge(r, f, x); cutChanged(); };
+  bindTimeline();
+  drawCutStatus();
+  const v = $("#vid"); if (v) movePlayhead(v.currentTime);
+}
+function setEdge(r, f, x) {
+  x = Math.round(x * 1000) / 1000;
+  if (f === "ss") r.ss = Math.round(Math.min(r.to - 0.3, Math.max(0, r.ss0 - 30, x)) * 1000) / 1000;
+  else r.to = Math.round(Math.max(r.ss + 0.3, Math.min(r.to0 + 30, x)) * 1000) / 1000;
+}
+function cutChanged() {
+  CUT.dirty = true;
+  const sc = $("#tl")?.scrollLeft; drawCut(); if (sc != null && $("#tl")) $("#tl").scrollLeft = sc;
+  clearTimeout(CUT.timer);
+  if (AUTO()) { CUT.timer = setTimeout(() => saveCut(true), 2500); }
+  drawCutStatus();
+}
+function drawCutStatus() {
+  const el = $("#cStat"); if (!el || !CUT) return;
+  el.textContent = CUT.saving ? "Saving…" : CUT.dirty ? (AUTO() ? "Changed - saving and re-cutting in a moment…" : "Unsaved changes - press Save cut") : "The cut is saved.";
+  el.style.color = CUT.dirty ? "var(--gold)" : "";
+}
+async function saveCut(render) {
+  if (!CUT) return; clearTimeout(CUT.timer);
+  const live = CUT.rows.filter((r) => !r.removed);
+  if (!live.length) return toast("Keep at least one beat");
+  CUT.saving = true; drawCutStatus();
+  const r = await api(`/api/project/${encodeURIComponent(CUT.slug)}/beats`, { v: CUT.v, base: CUT.base, render, list: live.map((x) => ({ i: x.i, ss: x.ss, to: x.to })) });
+  CUT.saving = false;
+  if (r.error) { drawCutStatus(); return toast(r.error); }
+  P.beats[CUT.v] = r.beats; const sel = CUT.sel; CUT = makeCut(r.beats); CUT.sel = sel; drawCut();
+  toast(render ? (r.job ? "Cut saved - re-cutting the video now (see the bar at the top)" : "Cut saved") : "Cut saved (not rendered yet)");
+  if (render) { pollJobs(true); refreshProject(true); }
+}
+function selectBeat(k, scrollRow = true) {
+  CUT.sel = k;
+  for (const b of $$(".blk")) b.classList.toggle("sel", +b.dataset.k === k);
+  for (const b of $$(".beat")) b.classList.toggle("sel", +b.dataset.k === k);
+  const row = $(`.beat[data-k="${k}"]`); if (row && scrollRow) row.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+function movePlayhead(t) {
+  const ph = $("#ph"); if (!ph || !CUT?.layout) return;
+  const k = CUT.rows.findIndex((r) => t >= r.at0 && t < r.at0 + r.dur0);
+  const L = k >= 0 && CUT.layout.get(k);
+  if (!L) { ph.style.display = "none"; return; }
+  const r = CUT.rows[k], x = L.x + Math.min(1, (t - r.at0) / (r.dur0 || 1)) * L.w;
+  ph.style.display = ""; ph.style.left = x + "px";
+  const tl = $("#tl"), v = $("#vid");
+  if (tl && v && !v.paused && !CUT.dragging && (x < tl.scrollLeft + 20 || x > tl.scrollLeft + tl.clientWidth - 20)) tl.scrollLeft = Math.max(0, x - tl.clientWidth / 3);
+}
+// one drag helper for mouse and touch. longPress (touch only): the strip scrolls with a normal swipe; a hold picks the block up.
+function dragOn(el, { longPress, onStart, onMove, onEnd, onTap }) {
+  el.addEventListener("mousedown", (e) => {
+    if (e.button !== 0) return; e.preventDefault(); e.stopPropagation();
+    const x0 = e.clientX; let started = false;
+    const mv = (ev) => { const dx = ev.clientX - x0; if (!started && Math.abs(dx) > 4) { started = true; onStart(); } if (started) onMove(dx, ev.clientX); };
+    const up = (ev) => { removeEventListener("mousemove", mv); removeEventListener("mouseup", up); if (started) onEnd(ev.clientX - x0, ev.clientX); else onTap && onTap(); };
+    addEventListener("mousemove", mv); addEventListener("mouseup", up);
+  });
+  el.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) return; e.stopPropagation();
+    const t = e.touches[0], x0 = t.clientX, y0 = t.clientY; let started = false, cancelled = false, lp = null, lastX = x0;
+    if (!longPress) { e.preventDefault(); started = true; onStart(); }
+    else lp = setTimeout(() => { if (!cancelled) { started = true; try { navigator.vibrate?.(15); } catch {} onStart(); } }, 300);
+    const mv = (ev) => { const p = ev.touches[0]; lastX = p.clientX; if (started) { ev.preventDefault(); onMove(p.clientX - x0, p.clientX); } else if (Math.hypot(p.clientX - x0, p.clientY - y0) > 10) { cancelled = true; clearTimeout(lp); } };
+    const end = () => { clearTimeout(lp); el.removeEventListener("touchmove", mv); el.removeEventListener("touchend", end); el.removeEventListener("touchcancel", end); if (started) onEnd(lastX - x0, lastX); else if (!cancelled) onTap && onTap(); };
+    el.addEventListener("touchmove", mv, { passive: false }); el.addEventListener("touchend", end); el.addEventListener("touchcancel", end);
+  }, { passive: !!longPress });
+}
+function bindTimeline() {
+  for (const blk of $$(".blk")) {
+    const k = +blk.dataset.k, r = CUT.rows[k], L = CUT.layout.get(k);
+    // the block: tap = select its row; drag = move it
+    dragOn(blk, { longPress: true,
+      onTap: () => selectBeat(k),
+      onStart: () => { CUT.dragging = true; blk.classList.add("drag"); },
+      onMove: (dx) => { blk.style.transform = `translateX(${dx}px)`; },
+      onEnd: (dx) => {
+        CUT.dragging = false; blk.classList.remove("drag"); blk.style.transform = "";
+        const c = L.x + L.w / 2 + dx;
+        const others = [...CUT.layout.entries()].filter(([j]) => j !== k);
+        const before = others.find(([, o]) => c < o.x + o.w / 2);
+        const beforeRow = before ? CUT.rows[before[0]] : null;
+        const row = CUT.rows.splice(k, 1)[0];
+        const at = beforeRow ? CUT.rows.indexOf(beforeRow) : CUT.rows.length;
+        CUT.rows.splice(at, 0, row);
+        const nk = CUT.rows.indexOf(row);
+        if (nk === k) { drawCut(); return; }
+        CUT.sel = nk; cutChanged();
+      } });
+    // the yellow edges: trim in 0.1 s steps
+    for (const h of blk.querySelectorAll("[data-h]")) {
+      let s0, t0;
+      dragOn(h, { longPress: false,
+        onStart: () => { CUT.dragging = true; s0 = r.ss; t0 = r.to; blk.classList.add("drag"); },
+        onMove: (dx) => {
+          const ds = Math.round(dx / PPS() / 0.1) * 0.1;
+          if (h.dataset.h === "l") setEdge(r, "ss", s0 + ds); else setEdge(r, "to", t0 + ds);
+          blk.style.width = Math.max(40, rowDur(r) * PPS()) + "px"; blk.querySelector(".d").textContent = rowDur(r).toFixed(1) + "s";
+        },
+        onEnd: () => { CUT.dragging = false; blk.classList.remove("drag"); if (r.ss !== s0 || r.to !== t0) { CUT.sel = k; cutChanged(); } else drawCut(); } });
+    }
+  }
+}
+async function sendNote() {
+  const t = $("#t_text").value.trim(); if (!t) return;
+  $("#t_send").disabled = true;
+  const r = await api(`/api/thread/${encodeURIComponent(P.slug)}`, { text: t, v: V || null });
+  $("#t_send").disabled = false;
+  if (r.error) return toast(r.error);
+  $("#t_text").value = ""; toast("Sent - the editor is on it"); refreshProject(true);
+}
+function drawThread(msgs) {
+  const key = JSON.stringify(msgs.map((m) => m.at + m.text?.length));
+  if (key === lastThread) return; lastThread = key;
+  const who = { tal: "You", director: "Editor", studio: "Studio", frameio: "Frame.io" };
+  $("#thread").innerHTML = msgs.map((m) => `<div class="msg ${esc(m.role)}"><div class="w">${esc(who[m.role] || m.role)}${m.role === "frameio" ? ` · ${esc(m.author || "")}${m.timestamp_in_video != null ? " · at " + mmss(m.timestamp_in_video) : ""}${m.round ? " · round " + esc(m.round) : ""}` : ""}${m.step ? " · " + esc(m.step) : ""}${m.mode ? " · " + esc(m.mode) : ""} · ${ago(m.at)}</div>${esc(m.text)}${m.style ? `<div class="note">Style: ${esc(m.style)}${m.reference ? " · reference: " + esc(m.reference) : ""}${m.footage ? " · footage: " + esc(m.footage) : ""}</div>` : ""}</div>`).join("") || '<div class="note">No messages yet. Write a note below to ask the editor for a change.</div>';
+}
+function jobCard(j, withSlug) {
+  const acts = [];
+  if (["waiting", "running"].includes(j.status)) acts.push(`<button class="ghost small" data-act="cancel" data-id="${j.id}">cancel</button>`);
+  if (["interrupted", "failed", "needs login"].includes(j.status)) acts.push(`<button class="small" data-act="resume" data-id="${j.id}">Resume</button>`);
+  if (j.status === "needs approval") acts.push(`<button class="primary small" data-act="approve-spend" data-id="${j.id}">Approve spend ${j.needsApproval ? usd(j.needsApproval.estUsd) : ""}</button>`);
+  const cost = j.costs && (j.costs.claudeUsd || j.costs.estUsd) ? ` · Claude ${usd(j.costs.claudeUsd)} (est ${usd(j.costs.estUsd)})` : "";
+  return `<div class="job"><div class="h"><span class="st ${stCls(j.status)}">${esc(j.status)}</span><b>${esc(j.kind)}</b>${withSlug ? `<span>${esc(j.slug)} ${esc(j.v === "-" ? "" : j.v || "")}</span>` : ""}<span class="note" style="margin:0">${ago(j.added)}${cost}${j.params?.mode ? " · " + esc(j.params.mode) : ""}</span><span style="margin-left:auto;display:flex;gap:6px">${acts.join("")}</span></div>
+    ${j.steps?.length ? `<div class="steps">${j.steps.map((s) => `<span class="${stCls(s.status)}" title="${esc((s.note || s.error || "") + (s.model ? " · " + s.model : "") + (s.costUsd ? " · " + usd(s.costUsd) : ""))}">${esc(s.name)}${s.model ? " · " + esc(s.model) : ""}${s.status === "running" && j.subProgress != null ? " " + j.subProgress + "%" : ""}</span>`).join("")}</div>` : ""}
+    ${j.step && j.status !== "done" ? `<div class="note">${esc(j.step)}</div>` : ""}
+    ${j.needsApproval ? `<div class="note" style="color:var(--warn)">Over the ${esc(j.needsApproval.over)} budget: spent ${usd(j.needsApproval.over === "project" ? j.needsApproval.projSpent : j.needsApproval.monthSpent)} of ${usd(j.needsApproval.over === "project" ? j.needsApproval.projBudget : j.needsApproval.monthBudget)}; the next step ("${esc(j.needsApproval.step)}") usually costs ${usd(j.needsApproval.estUsd)}.</div>` : ""}
+    ${j.result ? `<div class="note">${/^https?:/.test(j.result) ? `<a target="_blank" rel="noopener" href="${esc(j.result)}">${esc(j.result)}</a>` : esc(j.result)}</div>` : ""}${j.error ? `<div class="note" style="color:var(--bad)">${esc(j.error)}</div>` : ""}
+    ${["running", "failed", "interrupted"].includes(j.status) ? `<details style="padding:4px 0;border:0"><summary class="note" style="font-weight:400">log</summary><pre>${esc((j.log || []).slice(-25).join("\n"))}</pre></details>` : ""}</div>`;
+}
+function bindJobButtons(root) {
+  for (const b of $$("button[data-act]", root)) b.onclick = async () => {
+    const r = await api(`/api/jobs/${b.dataset.id}/${b.dataset.act}`, {});
+    if (r.error) toast(r.error); else toast(b.dataset.act === "approve-spend" ? "Spend approved - continuing" : b.dataset.act === "resume" ? "Resumed" : "Cancelled");
+    if (P) refreshProject(true); pollJobs(true);
+  };
+}
+function drawProjectJobs(jobs) {
+  const el = $("#pjobs"); if (!el) return;
+  const show = jobs.filter((j, i) => i < 6 || !["done", "cancelled"].includes(j.status));
+  el.innerHTML = show.map((j) => jobCard(j, false)).join("") || '<div class="note">Nothing running for this video.</div>';
+  bindJobButtons(el);
+}
+async function refreshProject(force) {
+  if (!P || VIEW !== "videos") return;
+  const [jobs, thread] = await Promise.all([api("/api/jobs?slug=" + encodeURIComponent(P.slug)), api("/api/thread/" + encodeURIComponent(P.slug))]);
+  if (Array.isArray(thread)) drawThread(thread);
+  if (!Array.isArray(jobs)) return;
+  drawChip(jobs);
+  const key = JSON.stringify(jobs.map((j) => [j.id, j.status, j.step, (j.steps || []).map((s) => s.status).join()]));
+  if (key !== refreshProject.k || force) {
+    const finished = refreshProject.k && jobs.some((j) => j.status === "done" && !refreshProject.k.includes(`"${j.id}","done"`));
+    refreshProject.k = key; drawProjectJobs(jobs);
+    if (finished) await afterFinish();
+  }
+}
+
+// a job of this project finished: show the new review at once. With unsaved edits on the page only the video is swapped.
+async function afterFinish() {
+  const keep = $("#t_text")?.value;
+  if ((CUT && CUT.dirty) || QDIRTY) {
+    const p = await api("/api/project/" + encodeURIComponent(P.slug)); if (p.error) return;
+    const dirtyCut = CUT; P = p; CUT = dirtyCut;
+    const ver = P.versions.find((v) => v.v === V), f = ver && (ver.review || ver.final), vid = $("#vid");
+    if (f && vid && !vid.src.includes(encodeURIComponent(f.file) + "?t=" + f.mtime)) { vid.src = `/media/${encodeURIComponent(P.slug)}/${encodeURIComponent(f.file)}?t=${f.mtime}`; toast("New review loaded (your unsaved edits are kept)"); }
+  } else { await openProject(P.slug, true); toast("New version ready - it is playing above"); }
+  if (keep && $("#t_text")) $("#t_text").value = keep;
+  loadLib();
+}
+
+// ---------------------------------------------------------------- project: right panel (title, captions, publish) - unchanged features
 function opt(list, val) { return list.map(([k, n]) => `<option value="${k}" ${k === val ? "selected" : ""}>${esc(n)}</option>`).join(""); }
 function drawRight() {
   const ver = P.versions.find((v) => v.v === V);
-  const act = `<details open><summary>Activity</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for Claude</h3><div id="queue"></div></details>`;
-  if (!ver) { $("#right").innerHTML = act; lastJobs = ""; pollJobs(); return; }
+  const act = `<details ${isPhone() ? "" : "open"}><summary>Activity (all videos)</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for a Claude session</h3><div id="queue"></div></details>`;
+  if (!ver || !ver.spec) { $("#right").innerHTML = act; lastJobs = ""; pollJobs(); return; }
   const s = P.specs[V] || {};
   const hex = (c) => Array.isArray(c) ? "#" + c.map((x) => x.toString(16).padStart(2, "0")).join("") : "#fcfe00";
-  const multi = P.versions.length > 1;
+  const multi = P.versions.length > 1, open = isPhone() ? "" : "open";
   $("#right").innerHTML = `
-  <details open id="titleBox"><summary>Title card</summary>
+  <details ${open} id="titleBox"><summary>Title card</summary>
     <label>Text (new line = Enter)</label><textarea id="t_title" rows="2">${esc(s.title)}</textarea>
     <div class="row"><div><label>Font</label><select id="t_font">${opt(FONTS_T, s.titleFont || "arial")}</select></div>
       <div><label>Look</label><select id="t_mode"><option value="">White box</option><option value="plain" ${s.titleMode === "plain" ? "selected" : ""}>No box (plain)</option></select></div></div>
     <div class="row"><div><label>Size</label><input id="t_size" type="number" value="${s.titleSize ?? 52}"></div>
-      <div><label>Height (px from top)</label><input id="t_y" type="number" value="${s.titleY ?? 150}"></div>
+      <div><label>Height (px)</label><input id="t_y" type="number" value="${s.titleY ?? 150}"></div>
       <div><label>On screen (s)</label><input id="t_hold" type="number" step="0.5" value="${s.titleHold ?? 4.5}"></div></div>
   </details>
-  <details open id="capBox"><summary>Captions</summary>
+  <details ${open} id="capBox"><summary>Captions</summary>
     <label>Style</label><select id="c_style">${opt(STYLES, s.captionStyle || "tal")}</select>
     <div class="row"><div><label>Font (karaoke)</label><select id="c_font">${opt(FONTS_C, s.capFont || "montserrat")}</select></div>
-      <div><label>Highlight colour</label><input id="c_color" type="color" value="${hex(s.capColor)}" style="height:34px;padding:2px"></div></div>
+      <div><label>Highlight colour</label><input id="c_color" type="color" value="${hex(s.capColor)}" style="height:40px;padding:2px"></div></div>
     <div class="row"><div><label>Size</label><input id="c_size" type="number" value="${s.capSize ?? 74}"></div>
-      <div><label>Height (0 top - 1 bottom)</label><input id="c_y" type="number" step="0.01" value="${s.capY ?? 0.66}"></div>
+      <div><label>Height (0-1)</label><input id="c_y" type="number" step="0.01" value="${s.capY ?? 0.66}"></div>
       <div><label>Words a line</label><input id="c_words" type="number" min="1" max="6" value="${s.karaokeWords ?? 3}"></div></div>
     <div class="row"><div><label>Case</label><select id="c_case"><option value="spoken">as spoken</option><option value="upper" ${s.karaokeCase === "upper" ? "selected" : ""}>ALL CAPS</option></select></div></div>
     <label class="chk"><input type="checkbox" id="c_italic" ${s.karaokeItalic ? "checked" : ""}> italic</label>
     <label class="chk"><input type="checkbox" id="c_outline" ${s.karaokeOutline ? "checked" : ""}> black outline</label>
     <label>Word fixes (wrong → right), used on every caption</label><div id="fixes"></div>
-    <button class="ghost" id="addFix" style="margin-top:6px">+ add a fix</button>
+    <button class="ghost small" id="addFix" style="margin-top:6px">+ add a fix</button>
   </details>
   <div style="padding:12px 0;border-bottom:1px solid var(--line)">
-    ${multi ? `<label class="chk" style="margin-top:0"><input type="checkbox" id="allV" checked> apply to every version (${P.versions.map((v) => esc(v.label)).join(" + ")})</label>` : ""}
+    ${multi ? `<label class="chk" style="margin-top:0"><input type="checkbox" id="allV" checked> apply to every version (${P.versions.filter((v) => v.spec).map((v) => esc(v.label)).join(" + ")})</label>` : ""}
     <div class="btns"><button id="bLook">Preview look</button><button id="bSave">Save</button><button class="primary" id="bRender">Save + render</button></div>
-    <img class="look" id="look"><div class="note">Preview look = an instant still with your title + caption settings. Render = the real video (a caption-only change takes a minute or two).</div>
+    <img class="look" id="look" alt=""><div class="note">Preview look = an instant still with your title + caption settings. Render = the real video (a caption-only change takes a minute or two).</div>
   </div>
-  <details open><summary>Publish</summary>
-    <label>Frame.io folder</label><select id="f_folder">${P.folders.map((f) => `<option>${esc(f)}</option>`).join("")}</select>
+  <details ${open}><summary>Publish</summary>
+    <label>Frame.io folder</label><select id="f_folder">${P.folders.map((f) => `<option ${f === P.defaultFolder ? "selected" : ""}>${esc(f)}</option>`).join("")}</select>
     <label>File name on Frame.io</label><input id="f_name" value="${esc((s.title || P.slug).replace(/\n/g, " ").replace(/[^\w\s'&-]/g, "").trim() + " - " + ver.label.toUpperCase())}">
-    <div class="btns"><button class="primary" id="bFrame">Full quality → Frame.io</button></div>
-    ${ver.state.frameio ? `<div class="note">✓ On Frame.io (${esc(ver.state.frameio.folder.split("/").pop())}) ${ago(ver.state.frameio.at)} - <a target="_blank" href="${esc(ver.state.frameio.url)}">open</a></div>` : ""}
+    <div class="btns"><button id="bFrame">Full quality → Frame.io (no QA gate)</button></div>
+    <div class="note">The ✓ Approve button under the video does the same with the QA gate first.</div>
+    ${ver.state.frameio ? `<div class="note">✓ On Frame.io (${esc(ver.state.frameio.folder.split("/").pop())}) ${ago(ver.state.frameio.at)} - <a target="_blank" rel="noopener" href="${esc(ver.state.frameio.url)}">open</a></div>` : ""}
     <label style="margin-top:14px">Trial reels (Claude books these in Metricool: max 2 a day, 08:00 + 20:30)</label>
     <div class="btns"><button id="bTrialSA">Trial on Social Accords</button><button id="bTrialTal">Trial on @talthetraveler</button></div>
-    <label style="margin-top:14px">Correction for Claude (what to change in the cut)</label>
+    <label style="margin-top:14px">Correction for a Claude session (the queue, not the editor thread)</label>
     <textarea id="corr" rows="3" placeholder="e.g. cut the part where he says ..., start on the hug, make it shorter"></textarea>
     <div class="btns"><button id="bCorr">Send to Claude</button></div>
   </details>
@@ -182,8 +733,8 @@ function drawRight() {
   $("#addFix").onclick = () => addFix("", "");
   $("#bLook").onclick = async () => { const im = $("#look"); toast("Drawing the look…"); const r = await api(`/api/project/${P.slug}/look`, { v: V, patch: collect(), sample: (P.cues[V]?.lines[3]?.text) || undefined }); if (r.ok) { im.src = r.url; im.style.display = "block"; } else toast("Could not draw the look"); };
   $("#bSave").onclick = async () => { await save(); toast("Saved"); };
-  $("#bRender").onclick = async () => { await save(); for (const v of ($("#allV")?.checked ? P.versions : [ver])) await api(`/api/project/${P.slug}/render`, { v: v.v }); toast("Rendering - see Activity"); pollJobs(); };
-  $("#bFrame").onclick = async () => { await api(`/api/project/${P.slug}/frameio`, { v: V, folder: $("#f_folder").value, name: $("#f_name").value }); toast("Full-quality render + upload queued"); pollJobs(); };
+  $("#bRender").onclick = async () => { await save(); for (const v of ($("#allV")?.checked ? P.versions.filter((x) => x.spec) : [ver])) await api(`/api/project/${P.slug}/render`, { v: v.v }); toast("Rendering - see Progress"); pollJobs(true); refreshProject(true); };
+  $("#bFrame").onclick = async () => { const r = await api(`/api/project/${P.slug}/frameio`, { v: V, folder: $("#f_folder").value, name: $("#f_name").value }); toast(r.error || "Full-quality render + upload queued"); pollJobs(true); };
   $("#bTrialSA").onclick = () => request("trial-socialaccords", "Book as a trial reel on The Social Accords");
   $("#bTrialTal").onclick = () => request("trial-talthetraveler", "Book as a trial reel on @talthetraveler (+ Facebook reel)");
   $("#bCorr").onclick = () => { const t = $("#corr").value.trim(); if (!t) return; request("correction", t); $("#corr").value = ""; };
@@ -195,7 +746,7 @@ function addFix(a, b) {
   d.querySelector("button").onclick = () => d.remove(); $("#fixes").appendChild(d);
 }
 function collect() {
-  const fix = {}; for (const r of document.querySelectorAll(".fixrow")) { const a = r.querySelector(".from").value.trim(); if (a) fix[a] = r.querySelector(".to").value; }
+  const fix = {}; for (const r of $$(".fixrow")) { const a = r.querySelector(".from").value.trim(); if (a) fix[a] = r.querySelector(".to").value; }
   const c = $("#c_color").value; const rgb = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
   return { title: $("#t_title").value, titleFont: $("#t_font").value, titleMode: $("#t_mode").value || null,
     titleSize: +$("#t_size").value, titleY: +$("#t_y").value, titleHold: +$("#t_hold").value,
@@ -203,61 +754,292 @@ function collect() {
     karaokeWords: +$("#c_words").value, karaokeCase: $("#c_case").value, karaokeItalic: $("#c_italic").checked, karaokeOutline: $("#c_outline").checked,
     captionFix: fix };
 }
-async function save() { await api(`/api/project/${P.slug}/settings`, { v: V, all: !!$("#allV")?.checked, patch: collect() }); P = await api("/api/project/" + encodeURIComponent(P.slug)); }
+async function save() { await api(`/api/project/${P.slug}/settings`, { v: V, all: !!$("#allV")?.checked, patch: collect() }); const keep = $("#t_text")?.value; P = await api("/api/project/" + encodeURIComponent(P.slug)); if (keep) $("#t_text").value = keep; }
 async function request(kind, note) {
   const extra = kind.startsWith("trial") ? ($("#corr").value.trim() || "") : "";
   await api(`/api/project/${P.slug}/request`, { v: V, kind, note: extra ? note + " - " + extra : note });
-  toast("Sent to Claude - it is in 'Waiting for Claude'"); pollJobs(true);
+  toast("Sent to Claude - it is in 'Waiting for a Claude session'"); pollJobs(true);
 }
 
+// ---------------------------------------------------------------- activity (all videos)
 async function pollJobs(force) {
+  const J = $("#jobs"); if (!J) return;
   const [jobs, q] = await Promise.all([api("/api/jobs"), api("/api/queue")]);
-  const key = JSON.stringify(jobs.map((j) => [j.id, j.status, j.step, j.log.length])) + q.length + q.filter((x) => x.status !== "waiting").length;
+  if (!Array.isArray(jobs) || !Array.isArray(q)) return;
+  const key = JSON.stringify(jobs.map((j) => [j.id, j.status, j.step, (j.log || []).length])) + q.length + q.filter((x) => x.status !== "waiting").length;
   if (key === lastJobs && !force) return;
-  const finished = lastJobs && jobs.some((j) => j.status === "done" && P && j.slug === P.slug && !lastJobs.includes(`"${j.id}","done"`));
   lastJobs = key;
-  const J = $("#jobs"); if (J) J.innerHTML = jobs.slice(0, 12).map((j) => `<div class="job"><div class="h"><span class="st ${j.status}">${j.status}</span><b>${esc(j.kind)}</b><span>${esc(j.slug)} ${esc(j.v)}</span>
-    ${j.status === "waiting" ? `<button class="ghost" style="margin-left:auto;padding:1px 7px" onclick="api('/api/jobs/${j.id}/cancel',{}).then(()=>pollJobs(true))">cancel</button>` : ""}</div>
-    ${j.step && j.status === "running" ? `<div class="note">${esc(j.step)}</div>` : ""}${j.result ? `<div class="note">${/^https?:/.test(j.result) ? `<a target="_blank" href="${esc(j.result)}">${esc(j.result)}</a>` : esc(j.result)}</div>` : ""}
-    ${j.status === "running" || j.status === "failed" ? `<pre>${esc(j.log.slice(-12).join("\n"))}</pre>` : ""}</div>`).join("") || '<div class="note">Nothing rendering.</div>';
+  J.innerHTML = jobs.slice(0, 12).map((j) => jobCard(j, true)).join("") || '<div class="note">Nothing running.</div>';
+  bindJobButtons(J);
   const Q = $("#queue"); if (Q) Q.innerHTML = q.slice(0, 15).map((r) => `<div class="job"><div class="h"><span class="st ${r.status === "waiting" ? "running" : "done"}">${esc(r.status)}</span><b>${esc(r.kind)}</b><span>${esc(r.slug)} ${esc(r.v || "")}</span></div><div class="note">${esc(r.note)}</div>${r.answer ? `<div class="note" style="color:var(--text)">Claude: ${esc(r.answer)}</div>` : ""}</div>`).join("") || '<div class="note">Nothing waiting.</div>';
-  if (finished) { await openProject(P.slug, true); loadLib(); }
 }
 async function pollStatus() {
   try {
-    const s = await api("/api/status");
+    const s = await api("/api/status"); if (s.error) return;
     $("#disk").textContent = s.freeGB + " GB free"; $("#disk").style.color = s.freeGB < 15 ? "var(--bad)" : "";
     const l = $("#live"); l.className = "pill" + (s.running ? " live" : "");
-    l.textContent = s.running ? `rendering ${s.running.slug} ${s.running.v}${s.running.step ? " - " + s.running.step : ""}${s.waiting ? ` (+${s.waiting})` : ""}` : "idle";
-    const r = $("#reqs"); r.textContent = s.requests + " for Claude"; r.className = "pill" + (s.requests ? " req" : "");
-    if (s.running || s.waiting) pollJobs();
+    l.textContent = s.running ? `${s.running.progress != null ? s.running.progress + "% · " : ""}${s.running.kind} ${s.running.slug}${s.running.stage || s.running.step ? " - " + (s.running.stage || s.running.step) : ""}${s.running.eta != null ? " · " + dur(s.running.eta) + " left" : ""}${s.waiting ? ` (+${s.waiting})` : ""}` : s.attention ? `${s.attention} need you` : "idle";
+    if (!s.running && s.attention) l.style.color = "var(--warn)"; else l.style.color = "";
+    const d = $("#dir"); d.style.display = s.director ? "" : "none"; d.className = "pill dir"; if (s.director) d.textContent = `editor: ${s.director.progress != null ? s.director.progress + "% · " : ""}${s.director.slug} - ${s.director.step || s.director.kind}`;
+    const r = $("#reqs"); r.textContent = s.requests + " for Claude"; r.className = "pill opt" + (s.requests ? " req" : "");
+    drawBanner(s.worker);
+    if (s.running || s.waiting || s.director) { pollJobs(); refreshProject(); }
   } catch {}
 }
+let W = null;
+async function drawBanner(w) {
+  const b = $("#banner");
+  if (!w || w.ok !== false) { b.style.display = "none"; return; }
+  if (!W || Date.now() - (W._at || 0) > 60000) { W = await api("/api/worker"); W._at = Date.now(); }
+  b.style.display = "block";
+  b.innerHTML = `<b>Worker needs a one-time login.</b> The editor (Claude Code) cannot sign in${W.message && !/one-time login/i.test(W.message) ? ` (${esc(W.message)})` : ""}, so nothing gets cut or rendered by the editor until this is done: footage you drop is converted and transcribed, then it waits, and notes wait too. Everything continues by itself once you are signed in.
+    <details style="border:0;padding:4px 0 0"><summary class="note" style="color:var(--text)">How to sign in (on the laptop, once)</summary>Open PowerShell and run:
+    <code>${esc(W.loginCommand?.powershell || "claude setup-token")}</code>
+    <div class="note" style="color:var(--text)">${esc(W.loginCommand?.then || "")}</div></details>
+    <div class="btns"><button class="small" id="wCheck">Check again</button></div>`;
+  $("#wCheck").onclick = async () => { W = await api("/api/worker/check", {}); W._at = Date.now(); toast(W.ok ? "Signed in - paused jobs continue by themselves" : "Still not signed in"); pollStatus(); };
+}
 
-// drop footage
-const drop = $("#drop");
-["dragenter", "dragover"].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.add("over"); }));
-["dragleave", "drop"].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.remove("over"); }));
-drop.addEventListener("drop", async (ev) => {
-  const files = [...ev.dataTransfer.files].filter((f) => /\.(mov|mp4|m4v|mkv|avi)$/i.test(f.name));
-  const slug = $("#newName").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-  if (!slug) { toast("Give the project a name first"); $("#newName").focus(); return; }
-  if (!files.length) { toast("Only video files"); return; }
-  for (const [i, f] of files.entries()) {
-    await new Promise((res) => {
-      const x = new XMLHttpRequest();
-      x.open("POST", `/api/drop?slug=${encodeURIComponent(slug)}&name=${encodeURIComponent(f.name)}&note=${encodeURIComponent($("#newNote").value)}`);
-      x.upload.onprogress = (e) => ($("#dropProg").textContent = `Copying ${i + 1}/${files.length}: ${f.name} ${Math.round((e.loaded / e.total) * 100)}%`);
-      x.onload = res; x.onerror = res; x.send(f);
-    });
+// ---------------------------------------------------------------- voice notes (MediaRecorder -> /api/voice/<slug> -> local faster-whisper)
+let REC = null;
+async function recordVoice(slug, btn, noteEl, onText) {
+  if (!slug) { toast("Give the project a name first"); return; }
+  if (REC) { REC.stop(); return; }
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast("This browser cannot record here (on the phone it needs the https Tailscale link)"); return; }
+  let stream; try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { toast("Microphone blocked: " + e.message); return; }
+  const type = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((t) => MediaRecorder.isTypeSupported?.(t)) || "";
+  const rec = new MediaRecorder(stream, type ? { mimeType: type } : {}); const chunks = []; REC = rec;
+  const label = btn.textContent; btn.classList.add("rec"); btn.textContent = "■ Stop"; noteEl.textContent = "Recording… press Stop when you're done.";
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  rec.onstop = async () => {
+    stream.getTracks().forEach((t) => t.stop()); REC = null; btn.classList.remove("rec"); btn.textContent = label;
+    const blob = new Blob(chunks, { type: rec.mimeType || type || "audio/webm" });
+    const ext = /mp4|m4a|aac/.test(blob.type) ? "mp4" : /ogg/.test(blob.type) ? "ogg" : "webm";
+    noteEl.textContent = `Transcribing on the laptop (${Math.round(blob.size / 1024)} KB)…`;
+    const r = await fetch(`/api/voice/${encodeURIComponent(slug)}?type=${ext}`, { method: "POST", headers: { "X-Studio": "1" }, body: blob }).then((x) => x.json()).catch((e) => ({ error: String(e) }));
+    if (r.error) { noteEl.textContent = "Could not transcribe: " + r.error; return; }
+    noteEl.textContent = `Heard (${r.language || "?"}, ${r.duration || "?"} s, ${r.sec || "?"} s to transcribe). Check the text.`;
+    onText(r.text || "");
+  };
+  rec.start(1000);
+}
+
+// ---------------------------------------------------------------- NEW VIDEO page
+let N = null;
+async function initNew() {
+  if (N) return; N = { files: [], uploading: false, uploaded: 0, slugLocked: false, voiceText: "" };
+  const d = new Date(); $("#n_slug").value = `video-${d.toISOString().slice(0, 10)}-${String(d.getHours()).padStart(2, "0")}${String(d.getMinutes()).padStart(2, "0")}`;
+  const [fm, st] = await Promise.all([api("/api/formats"), api("/api/settings")]);
+  if (Array.isArray(fm)) $("#n_style").innerHTML = `<option value="auto">Let the editor decide</option>` + fm.map((f) => `<option value="${esc(f.value)}">${esc(f.name)}</option>`).join("");
+  if (st && st.budgets) { $("#n_budget").value = st.budgets.perVideoUsd; $("#n_mode").value = st.defaultMode || "auto"; }
+  const folderOk = "webkitdirectory" in document.createElement("input") && !/iPhone|iPad|iPod/.test(navigator.userAgent);
+  if (!folderOk) $("#n_pickFolder").style.display = "none";
+  $("#n_pickFiles").onclick = () => $("#n_files").click();
+  $("#n_pickFolder").onclick = () => $("#n_folder").click();
+  $("#n_files").onchange = (e) => { addFiles([...e.target.files]); e.target.value = ""; };
+  $("#n_folder").onchange = (e) => { addFiles([...e.target.files]); e.target.value = ""; };
+  const drop = $("#n_drop");
+  ["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (x) => { x.preventDefault(); drop.classList.add("over"); }));
+  ["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, (x) => { x.preventDefault(); drop.classList.remove("over"); }));
+  drop.addEventListener("drop", async (x) => addFiles(await filesFromDrop(x.dataTransfer)));
+  $("#n_refFileBtn").onclick = () => $("#n_refFile").click();
+  $("#n_refFile").onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return; const slug = slugNow(); if (!slug) return;
+    $("#n_refNote").textContent = `Uploading reference ${f.name}…`;
+    const r = await upload(`/api/reference/${encodeURIComponent(slug)}?name=${encodeURIComponent(f.name)}`, f, (p) => ($("#n_refNote").textContent = `Uploading reference ${f.name} ${p}%`));
+    $("#n_refNote").textContent = r.ok ? `Reference file attached: ${f.name}` : "Could not attach: " + (r.error || "?");
+    if (r.ok) lockSlug();
+  };
+  $("#n_mic").onclick = () => { const slug = slugNow(); if (!slug) return; lockSlug(); recordVoice(slug, $("#n_mic"), $("#n_micNote"), (txt) => { N.voiceText = (N.voiceText + " " + txt).trim(); $("#n_instr").value = ($("#n_instr").value + (($("#n_instr").value && txt) ? "\n" : "") + txt).trim(); }); };
+  $("#n_go").onclick = submitBrief;
+  // footage from anywhere: a link or a Frame.io folder (2026-12-09i)
+  const src = $("#n_src");
+  src.addEventListener("input", () => { $("#n_srcClear").style.display = src.value ? "" : "none"; clearTimeout(N.srcT); N.srcT = setTimeout(srcCheck, 220); });
+  src.addEventListener("paste", () => setTimeout(srcCheck, 30));
+  $("#n_srcClear").onclick = () => { src.value = ""; $("#n_srcClear").style.display = "none"; srcCheck(); src.focus(); };
+  $("#n_srcPick").onclick = togglePicker;
+  // a link dragged onto the box (from a browser tab) lands in the link field
+  drop.addEventListener("drop", (x) => { const t = x.dataTransfer?.getData("text/uri-list") || x.dataTransfer?.getData("text/plain"); if (t && !(x.dataTransfer.files || []).length) { src.value = t.split(/\r?\n/).find((l) => l && !l.startsWith("#")) || t; srcCheck(); } });
+}
+let FOLDERS = null;
+async function loadFolders() { if (!FOLDERS) { const r = await api("/api/intake/folders"); FOLDERS = r.error ? { folders: [], recent: [], at: null } : r; } return FOLDERS; }
+const folderMeta = (f) => `${f.n} file${f.n === 1 ? "" : "s"}${f.t ? " · newest " + esc(f.t) : ""}${f.c && f.of && f.c >= f.of ? '<span class="tag">proxies on laptop</span>' : f.c ? ` · ${f.c}/${f.of} proxies on laptop` : ""}`;
+const pathView = (p) => esc(String(p).split("\\/").map((x) => x.split("/").join(" › ")).join("/"));   // "\/" = a slash inside one folder name
+function pickFolder(p) { $("#n_src").value = p; $("#n_srcClear").style.display = ""; $("#n_picker").style.display = "none"; $("#n_srcPick").textContent = "Use what's already on Frame.io"; srcCheck(); }
+async function togglePicker() {
+  const el = $("#n_picker");
+  if (el.style.display !== "none") { el.style.display = "none"; $("#n_srcPick").textContent = "Use what's already on Frame.io"; return; }
+  el.style.display = ""; el.innerHTML = '<div class="note">Loading the Frame.io folders…</div>'; $("#n_srcPick").textContent = "Hide the Frame.io list";
+  const F = await loadFolders();
+  el.innerHTML = `<div class="note" style="margin:0 0 2px">Recent folders in NEEDS TO BE EDITED${F.at ? ` (list from ${esc(ago(F.at))}; type any other folder above)` : ""}:</div>` +
+    (F.recent.map((f) => `<button data-p="${esc(f.p)}">${pathView(f.p.replace(/^.*?NEEDS TO BE EDITED\//, ""))}<span class="m">${pathView(f.p.split("/NEEDS TO BE EDITED/")[0])} · ${folderMeta(f)}</span></button>`).join("") || '<div class="note">No cached Frame.io list on this laptop - type the folder path above.</div>');
+  for (const b of $$("button[data-p]", el)) b.onclick = () => pickFolder(b.dataset.p);
+}
+async function srcCheck() {
+  const q = $("#n_src").value.trim(), note = $("#n_srcNote"), sug = $("#n_srcSug");
+  N.srcOk = true; sug.innerHTML = "";
+  if (!q) { note.textContent = ""; note.className = "srcnote"; return; }
+  const r = await api("/api/intake/check?q=" + encodeURIComponent(q));
+  if (q !== $("#n_src").value.trim()) return;                   // typed on meanwhile
+  const say = (cls, html) => { note.className = "srcnote " + cls; note.innerHTML = html; };
+  if (r.error) return say("bad", esc(r.error));
+  if (r.kind === "bad") { N.srcOk = false; return say("bad", esc(r.message)); }
+  if (r.kind === "icloud-private") return say("warn", "⚠ " + esc(r.message));
+  if (r.kind === "icloud-album") return say("ok", "✓ iCloud public shared album. Its videos are pulled one at a time when you press Start (Apple's shared copy, not the originals).");
+  if (r.kind === "drive") return say("ok", `✓ Google Drive ${r.driveKind === "folder" ? "folder: its videos" : r.driveKind === "file" ? "file" : "link"} - pulled one file at a time with your Drive login when you press Start. If Google says the download quota is used up, the project tells you and you can resume later.`);
+  if (r.kind === "frameio-link") return say("ok", `✓ ${esc(r.label)}. The Studio finds the folder and uses its proxies (small copies); originals only for the seconds the edit uses.`);
+  if (r.kind === "frameio-path") {
+    const m = r.match;
+    if (m) say("ok", `✓ Frame.io folder ${pathView(m.path)} · ${folderMeta({ n: m.files, t: m.latest, c: m.cached?.have || 0, of: m.cached?.of || 0 })}`);
+    else say("warn", `Frame.io folder "${esc(r.segments.join(" / "))}" is not in the cached list - it is looked up live when you press Start (close names match too).`);
+    // suggestions: every typed word must appear in the path
+    const F = await loadFolders(), words = q.toLowerCase().split(/[\s/›>]+/).filter(Boolean);
+    if (q !== $("#n_src").value.trim()) return;
+    const hits = F.folders.filter((f) => { const p = f.p.toLowerCase(); return words.every((w) => p.includes(w)) && p !== q.toLowerCase(); })
+      .sort((a, b) => (b.c >= b.of && b.of ? 1 : 0) - (a.c >= a.of && a.of ? 1 : 0) || a.p.length - b.p.length).slice(0, 6);
+    if (!m || hits.length) sug.innerHTML = hits.map((f) => `<button class="ghost" data-p="${esc(f.p)}">${pathView(f.p)}<span class="m">${folderMeta(f)}</span></button>`).join("");
+    for (const b of $$("button[data-p]", sug)) b.onclick = () => pickFolder(b.dataset.p);
   }
-  $("#dropProg").textContent = `${files.length} file(s) in. Converting + transcribing…`;
-  await api(`/api/prepare/${encodeURIComponent(slug)}`, {});
-  $("#newName").value = ""; $("#newNote").value = ""; loadLib(); pollJobs(true);
-});
+}
+function slugNow() {
+  const s = $("#n_slug").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+  if (!/^[a-z0-9][a-z0-9-]{1,59}$/.test(s)) { toast("Give the project a name (letters, numbers, dashes)"); $("#n_slug").focus(); return null; }
+  $("#n_slug").value = s; return s;
+}
+function lockSlug() { N.slugLocked = true; $("#n_slug").readOnly = true; $("#n_slug").style.opacity = .7; }
+async function filesFromDrop(dt) {
+  const out = []; const items = [...(dt.items || [])].map((i) => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+  if (!items.length) return [...dt.files];
+  const walk = async (e) => {
+    if (e.isFile) return new Promise((r) => e.file((f) => { out.push(f); r(); }, () => r()));
+    const rd = e.createReader(); let batch;
+    do { batch = await new Promise((r) => rd.readEntries(r, () => r([]))); for (const x of batch) await walk(x); } while (batch.length);
+  };
+  for (const e of items) await walk(e);
+  return out;
+}
+function addFiles(list) {
+  if (!list.length) return;                                   // e.g. a link dragged in: srcCheck handles it
+  const vids = list.filter((f) => /\.(mov|mp4|m4v|mkv|avi)$/i.test(f.name));
+  if (!vids.length) { toast("Only video files (.mov .mp4 .m4v)"); return; }
+  const slug = slugNow(); if (!slug) return; lockSlug();
+  for (const f of vids) N.files.push({ f, pct: 0, state: "waiting" });
+  drawFiles(); pumpUploads(slug);
+}
+function drawFiles() {
+  $("#n_list").innerHTML = N.files.map((x) => `<div class="file"><span class="n">${esc(x.f.name)}</span><span class="note" style="margin:0">${(x.f.size / 1e6).toFixed(0)} MB</span><progress max="100" value="${x.pct}"></progress><span class="note" style="margin:0;width:62px">${esc(x.state)}</span></div>`).join("");
+}
+function upload(url, file, onPct) {
+  return new Promise((res) => {
+    const x = new XMLHttpRequest(); x.open("POST", url); x.setRequestHeader("X-Studio", "1");
+    x.upload.onprogress = (e) => e.lengthComputable && onPct(Math.round((e.loaded / e.total) * 100));
+    x.onload = () => { try { res(JSON.parse(x.responseText)); } catch { res({ error: "HTTP " + x.status }); } };
+    x.onerror = () => res({ error: "network error" }); x.send(file);
+  });
+}
+async function pumpUploads(slug) {
+  if (N.uploading) return; N.uploading = true;
+  for (const it of N.files) {
+    if (it.state !== "waiting") continue;
+    it.state = "uploading"; drawFiles();
+    const r = await upload(`/api/drop?slug=${encodeURIComponent(slug)}&name=${encodeURIComponent(it.f.name)}&v2=1`, it.f, (p) => { it.pct = p; drawFiles(); });
+    it.state = r.ok ? "uploaded" : "failed"; it.pct = r.ok ? 100 : it.pct; if (r.ok) N.uploaded++; drawFiles();
+  }
+  N.uploading = false;
+  if (N.files.some((x) => x.state === "waiting")) return pumpUploads(slug);
+  if (N.uploaded) {
+    const j = await api(`/api/prepare/${encodeURIComponent(slug)}`, {});
+    $("#n_prep").textContent = j.error ? "Could not start preparing: " + j.error : `All ${N.uploaded} clip(s) in. Preparing them now (HDR→SDR, transcribe, align) - you can fill in the rest meanwhile.`;
+  }
+}
+async function submitBrief() {
+  const slug = slugNow(); if (!slug) return;
+  if (N.uploading) { toast("Wait for the uploads to finish"); return; }
+  if (REC) { toast("Stop the recording first"); return; }
+  if (N.srcOk === false) { toast("Fix the footage link first (see the red line)"); $("#n_src").focus(); return; }
+  $("#n_go").disabled = true; $("#n_status").textContent = "Sending…";
+  const r = await api(`/api/brief/${encodeURIComponent(slug)}`, { instructions: $("#n_instr").value, style: $("#n_style").value, mode: $("#n_mode").value,
+    budgetUsd: +$("#n_budget").value, referenceUrl: $("#n_ref").value.trim(), voiceText: N.voiceText, source: $("#n_src").value.trim() });
+  $("#n_go").disabled = false;
+  if (r.error) { $("#n_status").textContent = r.error; return toast(r.error); }
+  toast("On it - follow the progress in the project"); N = null;
+  for (const id of ["n_instr", "n_ref", "n_src"]) $("#" + id).value = ""; $("#n_list").innerHTML = ""; $("#n_prep").textContent = ""; $("#n_status").textContent = "";
+  $("#n_srcNote").textContent = ""; $("#n_srcSug").innerHTML = ""; $("#n_picker").style.display = "none"; $("#n_srcClear").style.display = "none"; FOLDERS = null;
+  $("#n_slug").readOnly = false; $("#n_slug").style.opacity = 1;
+  location.hash = "#/p/" + encodeURIComponent(slug);
+}
+
+// ---------------------------------------------------------------- COSTS page
+async function drawCosts() {
+  const c = await api("/api/costs"); if (c.error) { $("#costs").innerHTML = `<div class="note">${esc(c.error)}</div>`; return; }
+  const m = c.months[c.month] || { total: 0, byProvider: {} };
+  const budget = (+c.budgets.perMonthUsd || 0) + (+c.budgets.extraThisMonth || 0);
+  const pct = budget ? Math.min(100, (m.total / budget) * 100) : 0;
+  const months = Object.keys(c.months).sort().reverse();
+  const provs = [...new Set(months.flatMap((k) => Object.keys(c.months[k].byProvider)))];
+  $("#costs").innerHTML = `<h2>Costs</h2><div class="note">${esc(c.note)}</div>
+    <div class="kpis">
+      <div class="kpi"><div class="l">This month (${esc(c.month)})</div><div class="v">${usd(m.total)}</div><div class="meter"><i style="width:${pct}%;background:${pct > 90 ? "var(--bad)" : pct > 70 ? "var(--warn)" : "var(--ok)"}"></i></div><div class="l">of ${usd(budget)} monthly budget</div></div>
+      <div class="kpi"><div class="l">Budget per video</div><div class="v">${usd(c.budgets.perVideoUsd)}</div><div class="l">change in Settings</div></div>
+      <div class="kpi"><div class="l">Claude this month</div><div class="v">${usd(m.byProvider.anthropic || 0)}</div><div class="l">Groq ${usd(m.byProvider.groq || 0)} · local $0</div></div>
+    </div>
+    <div class="h3" style="margin-top:18px">By month and provider</div>
+    <div class="tablewrap"><table><tr><th>Month</th>${provs.map((p) => `<th class="n">${esc(p)}</th>`).join("")}<th class="n">Total</th></tr>
+      ${months.map((k) => `<tr><td>${esc(k)}</td>${provs.map((p) => `<td class="n">${usd(c.months[k].byProvider[p] || 0)}</td>`).join("")}<td class="n"><b>${usd(c.months[k].total)}</b></td></tr>`).join("") || `<tr><td colspan="9" class="note">Nothing recorded yet.</td></tr>`}</table></div>
+    <div class="h3" style="margin-top:18px">By video</div>
+    <div class="tablewrap"><table><tr><th>Video</th><th class="n">Claude</th><th class="n">Est.</th><th>Models</th><th class="n">Transcribe</th><th class="n">Render</th></tr>
+      ${c.projects.map((p) => `<tr><td><a href="#/p/${encodeURIComponent(p.slug)}">${esc(p.slug)}</a><div class="note" style="margin:0">${p.steps} step(s) · ${ago(p.last)}</div></td>
+        <td class="n">${usd(p.claudeUsd)}</td><td class="n">${usd(p.estUsd)}</td>
+        <td>${Object.entries(p.models).map(([k, x]) => `<div class="note" style="margin:0">${esc(k)}: ${usd(x.usd)} · ${Math.round((x.in || 0) / 1000)}k in / ${Math.round((x.out || 0) / 1000)}k out</div>`).join("") || '<span class="note">-</span>'}</td>
+        <td class="n">${p.transcribeMin ? p.transcribeMin.toFixed(1) + " min" : "-"}<div class="note" style="margin:0">${p.transcribeSec ? dur(p.transcribeSec) : ""}${p.otherUsd ? " · " + usd(p.otherUsd) : ""}</div></td>
+        <td class="n">${p.renderSec ? dur(p.renderSec) : "-"}</td></tr>`).join("") || `<tr><td colspan="6" class="note">No video has used the editor yet.</td></tr>`}</table></div>`;
+}
+
+// ---------------------------------------------------------------- SETTINGS page
+async function drawSettings() {
+  const [s, w] = await Promise.all([api("/api/settings"), api("/api/worker")]);
+  if (s.error) { $("#settings").innerHTML = `<div class="note">${esc(s.error)}</div>`; return; }
+  const prov = Object.entries(s.providers).filter(([k]) => k !== "anthropic");
+  $("#settings").innerHTML = `<h2>Settings</h2>
+    <div class="box"><b>Budgets</b><div class="note">Before every Claude step the editor checks these. Over budget = it pauses and asks you ("Approve spend").</div>
+      <div class="row"><div><label>Per video (USD)</label><input id="s_pv" type="number" min="0" step="0.5" value="${s.budgets.perVideoUsd}" inputmode="decimal"></div>
+      <div><label>Per month (USD)</label><input id="s_pm" type="number" min="0" step="1" value="${s.budgets.perMonthUsd}" inputmode="decimal"></div></div>
+      <div class="row"><div><label>Default mode</label><select id="s_mode">${["auto", "economy", "professional", "premium"].map((m) => `<option ${m === s.defaultMode ? "selected" : ""}>${m}</option>`).join("")}</select></div></div>
+      <label class="switch"><input type="checkbox" id="s_reup" ${s.autoReuploadReview ? "checked" : ""}> after Frame.io review notes are applied, upload the next round by itself (off: a "Send round N for review" button)</label>
+      <label>Default Frame.io folder for Approve</label><select id="s_folder">${s.folders.map((f) => `<option ${f === s.frameioDefaultFolder ? "selected" : ""}>${esc(f)}</option>`).join("")}</select>
+      <div class="btns"><button class="primary" id="s_save">Save</button></div></div>
+    <div class="box"><b>The editor (Claude Code worker)</b>
+      <div class="note">${w.ok ? `<span style="color:var(--ok)">Signed in</span> (${esc(w.method || "")})` : `<span style="color:var(--warn)">${esc(w.message || "not signed in")}</span>`} · checked ${w.checkedAt ? ago(w.checkedAt) : "never"}</div>
+      <div class="note">claude.exe: <code>${esc(w.claudePath || "not found")}</code>${w.version ? " · v" + esc(w.version) : ""}</div>
+      ${w.ok ? "" : `<div class="note">One-time login, in PowerShell on the laptop:</div><code style="display:block;padding:8px;background:#0f1115;border-radius:7px;word-break:break-all;user-select:all">${esc(w.loginCommand?.powershell || "")}</code><div class="note">${esc(w.loginCommand?.then || "")}</div>`}
+      <div class="btns"><button id="s_wcheck">Check again</button></div></div>
+    <div class="box"><b>Phone access</b>
+      <div class="note">The Studio listens on <code>${esc(s.phone.bind)}</code> only (this laptop). To use it from your iPhone: an access token below + Tailscale Serve.</div>
+      <div class="note">Access token: ${s.phone.hasToken ? '<span style="color:var(--ok)">set</span>' : "off"} · Tailscale on this laptop: ${s.phone.tailscale?.installed ? '<span style="color:var(--ok)">installed</span>' : "not installed"}</div>
+      <div class="note">${esc(s.phone.howTo)}</div>
+      <label class="switch"><input type="checkbox" id="s_trust" ${s.phone.trustLocalhost ? "checked" : ""}> no token needed when typed on this laptop (http://localhost)</label>
+      <div class="btns"><button id="s_tok">${s.phone.hasToken ? "New token" : "Create a token"}</button>${s.phone.hasToken ? `<button class="ghost" id="s_tokx">Remove token</button>` : ""}</div>
+      <div class="note" id="s_tokout"></div></div>
+    <div class="box"><b>Other AI services</b><div class="note">Off. Nothing in the Studio calls them today. Turning one on is a new paid service: it needs its key in <code>system/.env</code> (never in the Studio folder), and a per-project consent file before any footage leaves the laptop.</div>
+      ${prov.map(([k, p]) => `<label class="switch"><input type="checkbox" data-prov="${esc(k)}" ${p.enabled ? "checked" : ""} ${p.keyPresent ? "" : "disabled"}> <b>${esc(k)}</b> <span class="note" style="margin:0">- ${esc(p.use || "")} · key ${p.keyPresent ? "found" : `missing (${esc(p.envKey)})`}</span></label>`).join("")}
+    </div>`;
+  $("#s_save").onclick = async () => { const r = await api("/api/settings", { budgets: { perVideoUsd: +$("#s_pv").value, perMonthUsd: +$("#s_pm").value }, defaultMode: $("#s_mode").value, frameioDefaultFolder: $("#s_folder").value }); toast(r.error || "Saved"); };
+  $("#s_reup").onchange = async (e) => { const r = await api("/api/settings", { autoReuploadReview: e.target.checked }); toast(r.error || "Saved"); };
+  $("#s_wcheck").onclick = async () => { await api("/api/worker/check", {}); drawSettings(); pollStatus(); };
+  $("#s_trust").onchange = async (e) => { const r = await api("/api/settings", { trustLocalhost: e.target.checked }); toast(r.error || "Saved"); };
+  $("#s_tok").onclick = async () => { if (!confirm("Make a new access token? Any phone using the old one must open the new link.")) return; const r = await api("/api/settings", { token: "generate" }); if (r.token) $("#s_tokout").innerHTML = `Token made. On the iPhone open (once): <code style="user-select:all;word-break:break-all">https://&lt;laptop&gt;.ts.net/?t=${esc(r.token)}</code><br>It is shown only now.`; };
+  if ($("#s_tokx")) $("#s_tokx").onclick = async () => { if (!confirm("Remove the token? The Studio then works only on this laptop.")) return; await api("/api/settings", { token: "clear" }); drawSettings(); };
+  for (const c of $$("input[data-prov]")) c.onchange = async () => {
+    const k = c.dataset.prov; let confirmIt = false;
+    if (c.checked) { confirmIt = confirm(`Turn on ${k}? It is a paid service; footage only leaves the laptop for projects you give consent for.`); if (!confirmIt) { c.checked = false; return; } }
+    const r = await api("/api/settings", { providers: { [k]: c.checked }, confirm: confirmIt }); if (r.error) { toast(r.error); c.checked = !c.checked; } else toast("Saved");
+  };
+}
+
+// ---------------------------------------------------------------- start
 $("#showAll").onchange = loadLib;
-loadLib(); pollStatus(); pollJobs(true);
-setInterval(pollStatus, 2500); setInterval(() => pollJobs(), 4000);
+route(); pollStatus(); pollJobs(true);
+setInterval(pollStatus, 3000); setInterval(() => { pollJobs(); refreshProject(); }, 5000);
 </script>
 </body>
 </html>

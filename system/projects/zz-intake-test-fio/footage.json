@@ -1,0 +1,788 @@
+{
+ "source": {
+  "kind": "frameio",
+  "trail": [
+   "SOCIAL ACCORDS",
+   "SHOT IN ISRAEL",
+   "NEEDS TO BE EDITED",
+   "CHRITSTIANS",
+   "NAS DAILY"
+  ],
+  "folderId": "eea92ce8-9767-46a4-9a70-28f334561bd3",
+  "path": "SHOT IN ISRAEL/NEEDS TO BE EDITED/CHRITSTIANS/NAS DAILY"
+ },
+ "at": "2026-12-09T19:43:30.332Z",
+ "proxiesDir": "projects/_frameio/cache/proxies",
+ "note": "640x360 Frame.io proxies referenced in place (nothing copied). Clip ids are Frame.io file ids; originals come later with scripts/fetch-hq.mjs <slug>, only for the spans the edit uses.",
+ "clips": [
+  {
+   "id": "8369ea33-3096-48e2-8fb0-d832d1b9b43a",
+   "name": "4AC9CC53-AEE2-4224-B646-6AC40E37FE4F.jpeg",
+   "bucket": "(root)",
+   "size_mb": 2.4,
+   "media_type": "image/jpeg",
+   "proxy": "projects/_frameio/cache/proxies/8369ea33-3096-48e2-8fb0-d832d1b9b43a.mp4"
+  },
+  {
+   "id": "4099e2d7-4ab5-42b2-b9ef-a9e6abf68472",
+   "name": "IMG_0843.mov",
+   "bucket": "(root)",
+   "size_mb": 8.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4099e2d7-4ab5-42b2-b9ef-a9e6abf68472.mp4"
+  },
+  {
+   "id": "0aed6147-3351-4ce8-b4ef-755c8ca78af0",
+   "name": "IMG_0844.mov",
+   "bucket": "(root)",
+   "size_mb": 33.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/0aed6147-3351-4ce8-b4ef-755c8ca78af0.mp4"
+  },
+  {
+   "id": "44711739-1975-4b9d-b3b5-cf2c81b202f1",
+   "name": "IMG_0845.mov",
+   "bucket": "(root)",
+   "size_mb": 31.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/44711739-1975-4b9d-b3b5-cf2c81b202f1.mp4"
+  },
+  {
+   "id": "4ab80b55-78e4-46a7-b897-9ded6692db62",
+   "name": "IMG_0846.mov",
+   "bucket": "(root)",
+   "size_mb": 43.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4ab80b55-78e4-46a7-b897-9ded6692db62.mp4"
+  },
+  {
+   "id": "f966bc71-7c34-41a7-bfbc-057510c9f0a9",
+   "name": "IMG_0847.mov",
+   "bucket": "(root)",
+   "size_mb": 43.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/f966bc71-7c34-41a7-bfbc-057510c9f0a9.mp4"
+  },
+  {
+   "id": "43d7c594-8628-4e84-af02-96e9c406c516",
+   "name": "IMG_0848.mov",
+   "bucket": "(root)",
+   "size_mb": 29.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/43d7c594-8628-4e84-af02-96e9c406c516.mp4"
+  },
+  {
+   "id": "d5f19f27-57f5-413b-b44c-16138c47d330",
+   "name": "IMG_0849.mov",
+   "bucket": "(root)",
+   "size_mb": 32.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d5f19f27-57f5-413b-b44c-16138c47d330.mp4"
+  },
+  {
+   "id": "8393c251-d790-416d-b43c-4fe36601de5e",
+   "name": "IMG_0850.mov",
+   "bucket": "(root)",
+   "size_mb": 14.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/8393c251-d790-416d-b43c-4fe36601de5e.mp4"
+  },
+  {
+   "id": "1fe6e302-eab7-4772-b3a9-b12dbab1c102",
+   "name": "IMG_0851.mov",
+   "bucket": "(root)",
+   "size_mb": 29.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1fe6e302-eab7-4772-b3a9-b12dbab1c102.mp4"
+  },
+  {
+   "id": "d5b370ed-7aa1-476c-afda-54a4a40bc125",
+   "name": "IMG_0852.mov",
+   "bucket": "(root)",
+   "size_mb": 8.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d5b370ed-7aa1-476c-afda-54a4a40bc125.mp4"
+  },
+  {
+   "id": "85f5dfe9-051c-49e6-8fd6-3e9aad25110a",
+   "name": "IMG_0853.mov",
+   "bucket": "(root)",
+   "size_mb": 5.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/85f5dfe9-051c-49e6-8fd6-3e9aad25110a.mp4"
+  },
+  {
+   "id": "803ad3af-418a-4697-88b5-05a7e323d33a",
+   "name": "IMG_0854.mov",
+   "bucket": "(root)",
+   "size_mb": 390.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/803ad3af-418a-4697-88b5-05a7e323d33a.mp4"
+  },
+  {
+   "id": "a67edca6-53c2-4839-bdb8-1432a19cd9dc",
+   "name": "IMG_0855.mov",
+   "bucket": "(root)",
+   "size_mb": 14.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/a67edca6-53c2-4839-bdb8-1432a19cd9dc.mp4"
+  },
+  {
+   "id": "dbd55bbd-7ef7-4f32-a2ec-cc7026b45d94",
+   "name": "IMG_0856.mov",
+   "bucket": "(root)",
+   "size_mb": 112.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/dbd55bbd-7ef7-4f32-a2ec-cc7026b45d94.mp4"
+  },
+  {
+   "id": "fe90ce04-2209-440c-99eb-131f0e708457",
+   "name": "IMG_0857.mov",
+   "bucket": "(root)",
+   "size_mb": 30.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/fe90ce04-2209-440c-99eb-131f0e708457.mp4"
+  },
+  {
+   "id": "4ef95ddd-6665-4fed-b220-7ce2681a1265",
+   "name": "IMG_0858.mov",
+   "bucket": "(root)",
+   "size_mb": 20.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4ef95ddd-6665-4fed-b220-7ce2681a1265.mp4"
+  },
+  {
+   "id": "decc6cdf-9c1e-48b6-8305-f3a5e69036c1",
+   "name": "IMG_0859.mov",
+   "bucket": "(root)",
+   "size_mb": 4.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/decc6cdf-9c1e-48b6-8305-f3a5e69036c1.mp4"
+  },
+  {
+   "id": "79165d1a-8c5a-443d-8022-044ef526eb36",
+   "name": "IMG_0860.mov",
+   "bucket": "(root)",
+   "size_mb": 11.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/79165d1a-8c5a-443d-8022-044ef526eb36.mp4"
+  },
+  {
+   "id": "c6d11359-0fdd-40a1-abb0-663bd16b6318",
+   "name": "IMG_0861.mov",
+   "bucket": "(root)",
+   "size_mb": 11,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/c6d11359-0fdd-40a1-abb0-663bd16b6318.mp4"
+  },
+  {
+   "id": "216177e0-4438-4e39-ba8e-29f9bae15590",
+   "name": "IMG_0862.mov",
+   "bucket": "(root)",
+   "size_mb": 26.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/216177e0-4438-4e39-ba8e-29f9bae15590.mp4"
+  },
+  {
+   "id": "ba5c082e-6fe6-440c-bba8-3a1c06d91076",
+   "name": "IMG_0863.mov",
+   "bucket": "(root)",
+   "size_mb": 167.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/ba5c082e-6fe6-440c-bba8-3a1c06d91076.mp4"
+  },
+  {
+   "id": "8da2401f-1212-49ee-97ed-440f4907b8a5",
+   "name": "IMG_0864.mov",
+   "bucket": "(root)",
+   "size_mb": 24.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/8da2401f-1212-49ee-97ed-440f4907b8a5.mp4"
+  },
+  {
+   "id": "d4805500-ade3-4a21-949e-7daac890b342",
+   "name": "IMG_0865.mov",
+   "bucket": "(root)",
+   "size_mb": 10.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d4805500-ade3-4a21-949e-7daac890b342.mp4"
+  },
+  {
+   "id": "c6259179-afb3-4563-8516-4ce2b0450ca5",
+   "name": "IMG_0866.mov",
+   "bucket": "(root)",
+   "size_mb": 28.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/c6259179-afb3-4563-8516-4ce2b0450ca5.mp4"
+  },
+  {
+   "id": "1839842d-a81c-4c48-8686-eb0f0297f7f1",
+   "name": "IMG_0867.mov",
+   "bucket": "(root)",
+   "size_mb": 99.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1839842d-a81c-4c48-8686-eb0f0297f7f1.mp4"
+  },
+  {
+   "id": "a72b5794-8882-45f2-9e54-9d783f9e6d12",
+   "name": "IMG_0868.mov",
+   "bucket": "(root)",
+   "size_mb": 10.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/a72b5794-8882-45f2-9e54-9d783f9e6d12.mp4"
+  },
+  {
+   "id": "f51afc6c-33dc-44cf-a006-cc4f272a075b",
+   "name": "IMG_0869.mov",
+   "bucket": "(root)",
+   "size_mb": 2.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/f51afc6c-33dc-44cf-a006-cc4f272a075b.mp4"
+  },
+  {
+   "id": "1a08d016-65fe-4254-8ab8-9879e9621c1a",
+   "name": "IMG_0870.mov",
+   "bucket": "(root)",
+   "size_mb": 39.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1a08d016-65fe-4254-8ab8-9879e9621c1a.mp4"
+  },
+  {
+   "id": "20298aa4-d803-44f1-a0a7-3ccf5738babf",
+   "name": "IMG_0872.mov",
+   "bucket": "(root)",
+   "size_mb": 27.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/20298aa4-d803-44f1-a0a7-3ccf5738babf.mp4"
+  },
+  {
+   "id": "545ab7c4-7e8a-4e74-90e5-77faef5275a1",
+   "name": "IMG_0873.mov",
+   "bucket": "(root)",
+   "size_mb": 23.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/545ab7c4-7e8a-4e74-90e5-77faef5275a1.mp4"
+  },
+  {
+   "id": "1576e566-b4a3-4e11-b295-9b80d0dfe9cd",
+   "name": "IMG_0874.mov",
+   "bucket": "(root)",
+   "size_mb": 19.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1576e566-b4a3-4e11-b295-9b80d0dfe9cd.mp4"
+  },
+  {
+   "id": "f425b55b-5ada-41d8-8427-bc55c2247426",
+   "name": "IMG_0875.mov",
+   "bucket": "(root)",
+   "size_mb": 27,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/f425b55b-5ada-41d8-8427-bc55c2247426.mp4"
+  },
+  {
+   "id": "4698617d-1b0d-42ae-94e4-7e6ca87bf2dd",
+   "name": "IMG_0876.mov",
+   "bucket": "(root)",
+   "size_mb": 14.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4698617d-1b0d-42ae-94e4-7e6ca87bf2dd.mp4"
+  },
+  {
+   "id": "e7ae29f8-ac30-40ae-973e-ff839f742e07",
+   "name": "IMG_0877.mov",
+   "bucket": "(root)",
+   "size_mb": 34.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/e7ae29f8-ac30-40ae-973e-ff839f742e07.mp4"
+  },
+  {
+   "id": "4db72d33-39d3-424e-b0b2-50172ef03384",
+   "name": "IMG_0878.mov",
+   "bucket": "(root)",
+   "size_mb": 263.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4db72d33-39d3-424e-b0b2-50172ef03384.mp4"
+  },
+  {
+   "id": "787b1fb0-6d4b-4cff-a198-dd135ae3b452",
+   "name": "IMG_0879.mov",
+   "bucket": "(root)",
+   "size_mb": 17.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/787b1fb0-6d4b-4cff-a198-dd135ae3b452.mp4"
+  },
+  {
+   "id": "759f9546-ec4a-42f3-b99d-0240a5e5cd2f",
+   "name": "IMG_0880.mov",
+   "bucket": "(root)",
+   "size_mb": 7.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/759f9546-ec4a-42f3-b99d-0240a5e5cd2f.mp4"
+  },
+  {
+   "id": "b8bc4d0b-bfcb-42e0-996e-33542cea9980",
+   "name": "IMG_0881.mov",
+   "bucket": "(root)",
+   "size_mb": 25,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/b8bc4d0b-bfcb-42e0-996e-33542cea9980.mp4"
+  },
+  {
+   "id": "eb393655-6c26-485f-beae-a6a1b62d168b",
+   "name": "IMG_0882.mov",
+   "bucket": "(root)",
+   "size_mb": 36,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/eb393655-6c26-485f-beae-a6a1b62d168b.mp4"
+  },
+  {
+   "id": "bb6b5fb5-26e6-45c2-adc2-3f563858a8ad",
+   "name": "IMG_0883.mov",
+   "bucket": "(root)",
+   "size_mb": 9.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/bb6b5fb5-26e6-45c2-adc2-3f563858a8ad.mp4"
+  },
+  {
+   "id": "90f1d715-28cc-41ec-b250-ee5f80344d05",
+   "name": "IMG_0884.mov",
+   "bucket": "(root)",
+   "size_mb": 6.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/90f1d715-28cc-41ec-b250-ee5f80344d05.mp4"
+  },
+  {
+   "id": "1641cda3-bea2-42c6-b1ad-6a6afecc03bb",
+   "name": "IMG_0885.mov",
+   "bucket": "(root)",
+   "size_mb": 22,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1641cda3-bea2-42c6-b1ad-6a6afecc03bb.mp4"
+  },
+  {
+   "id": "d30a6147-bd8d-431c-9ddf-c35452afb760",
+   "name": "IMG_0886.mov",
+   "bucket": "(root)",
+   "size_mb": 113.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d30a6147-bd8d-431c-9ddf-c35452afb760.mp4"
+  },
+  {
+   "id": "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+   "name": "IMG_0887.mov",
+   "bucket": "(root)",
+   "size_mb": 350.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4c4f4c4e-0206-4bc5-9637-32a5b7f7a695.mp4"
+  },
+  {
+   "id": "6c61e340-d43f-43cc-8d97-581c00f329df",
+   "name": "IMG_0888.mov",
+   "bucket": "(root)",
+   "size_mb": 111.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/6c61e340-d43f-43cc-8d97-581c00f329df.mp4"
+  },
+  {
+   "id": "2e45bc03-2596-4ba7-b6a8-5fa92df8f3cb",
+   "name": "IMG_0889.mov",
+   "bucket": "(root)",
+   "size_mb": 129.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/2e45bc03-2596-4ba7-b6a8-5fa92df8f3cb.mp4"
+  },
+  {
+   "id": "094d7642-d6c2-4280-a1ac-ccee680bbcfd",
+   "name": "IMG_0890.mov",
+   "bucket": "(root)",
+   "size_mb": 34.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/094d7642-d6c2-4280-a1ac-ccee680bbcfd.mp4"
+  },
+  {
+   "id": "8268164b-8a68-4608-98cd-183986273bf0",
+   "name": "IMG_0891.mov",
+   "bucket": "(root)",
+   "size_mb": 20.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/8268164b-8a68-4608-98cd-183986273bf0.mp4"
+  },
+  {
+   "id": "e88823ce-0121-4ae9-b261-ad7cba45028d",
+   "name": "IMG_0892.mov",
+   "bucket": "(root)",
+   "size_mb": 7.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/e88823ce-0121-4ae9-b261-ad7cba45028d.mp4"
+  },
+  {
+   "id": "4c150fe3-d59b-402b-bbd8-6b95e62f513b",
+   "name": "IMG_0893.mov",
+   "bucket": "(root)",
+   "size_mb": 114.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4c150fe3-d59b-402b-bbd8-6b95e62f513b.mp4"
+  },
+  {
+   "id": "cc0e0dea-9bd2-4132-8272-7093a396a340",
+   "name": "IMG_0894.mov",
+   "bucket": "(root)",
+   "size_mb": 203.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/cc0e0dea-9bd2-4132-8272-7093a396a340.mp4"
+  },
+  {
+   "id": "3064e71d-d5fb-414b-89eb-ec288e220507",
+   "name": "IMG_0895.mov",
+   "bucket": "(root)",
+   "size_mb": 103.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/3064e71d-d5fb-414b-89eb-ec288e220507.mp4"
+  },
+  {
+   "id": "46b21bac-a79a-4b5b-9b44-b4064c6f9877",
+   "name": "IMG_0896.mov",
+   "bucket": "(root)",
+   "size_mb": 102,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/46b21bac-a79a-4b5b-9b44-b4064c6f9877.mp4"
+  },
+  {
+   "id": "31a097cb-2f13-4ca0-b338-1d698d0f63c7",
+   "name": "IMG_0897.mov",
+   "bucket": "(root)",
+   "size_mb": 28,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/31a097cb-2f13-4ca0-b338-1d698d0f63c7.mp4"
+  },
+  {
+   "id": "6cf491e4-0b13-409d-9515-2b3d747256ae",
+   "name": "IMG_0898.mov",
+   "bucket": "(root)",
+   "size_mb": 7.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/6cf491e4-0b13-409d-9515-2b3d747256ae.mp4"
+  },
+  {
+   "id": "913ca4de-70bd-4a0d-8647-154f7e5abf6b",
+   "name": "IMG_0899.mov",
+   "bucket": "(root)",
+   "size_mb": 2.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/913ca4de-70bd-4a0d-8647-154f7e5abf6b.mp4"
+  },
+  {
+   "id": "30a51003-7224-424a-b850-6ff3b21d4428",
+   "name": "IMG_0900.mov",
+   "bucket": "(root)",
+   "size_mb": 10.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/30a51003-7224-424a-b850-6ff3b21d4428.mp4"
+  },
+  {
+   "id": "edb74a11-9a30-4191-a868-a0ff3d519b5b",
+   "name": "IMG_0901.mov",
+   "bucket": "(root)",
+   "size_mb": 19.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/edb74a11-9a30-4191-a868-a0ff3d519b5b.mp4"
+  },
+  {
+   "id": "eb147279-7d17-43ca-9206-3c74cbd06992",
+   "name": "IMG_0902.mov",
+   "bucket": "(root)",
+   "size_mb": 8.6,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/eb147279-7d17-43ca-9206-3c74cbd06992.mp4"
+  },
+  {
+   "id": "d80fa11c-728a-4ae5-ab4d-435b50040d50",
+   "name": "IMG_0903.mov",
+   "bucket": "(root)",
+   "size_mb": 14,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d80fa11c-728a-4ae5-ab4d-435b50040d50.mp4"
+  },
+  {
+   "id": "8964bdf2-87b4-4b50-95d4-2e70ac77d4d3",
+   "name": "IMG_0904.mov",
+   "bucket": "(root)",
+   "size_mb": 7.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/8964bdf2-87b4-4b50-95d4-2e70ac77d4d3.mp4"
+  },
+  {
+   "id": "c33383af-e660-4387-a06a-11b1aacc26ae",
+   "name": "IMG_0905.mov",
+   "bucket": "(root)",
+   "size_mb": 10.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/c33383af-e660-4387-a06a-11b1aacc26ae.mp4"
+  },
+  {
+   "id": "e4624a46-0ce0-4040-a561-b8a3eb27e3a4",
+   "name": "IMG_0906.mov",
+   "bucket": "(root)",
+   "size_mb": 8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/e4624a46-0ce0-4040-a561-b8a3eb27e3a4.mp4"
+  },
+  {
+   "id": "de6d95ce-7cbc-4f6c-98e8-1869d76f99c7",
+   "name": "IMG_0907.mov",
+   "bucket": "(root)",
+   "size_mb": 10.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/de6d95ce-7cbc-4f6c-98e8-1869d76f99c7.mp4"
+  },
+  {
+   "id": "e16eb93d-6ce6-42b1-a991-781881b53e46",
+   "name": "IMG_0908.mov",
+   "bucket": "(root)",
+   "size_mb": 21.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/e16eb93d-6ce6-42b1-a991-781881b53e46.mp4"
+  },
+  {
+   "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+   "name": "IMG_0909.mov",
+   "bucket": "(root)",
+   "size_mb": 86.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/5c7c6ed1-b881-4229-a5ae-d720842c67d4.mp4"
+  },
+  {
+   "id": "6a78572a-821b-47b7-9582-890c1b2335c3",
+   "name": "IMG_0910.mov",
+   "bucket": "(root)",
+   "size_mb": 6.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/6a78572a-821b-47b7-9582-890c1b2335c3.mp4"
+  },
+  {
+   "id": "f8742381-8c4e-413e-9a26-6f8c6b01a1b0",
+   "name": "IMG_0911.mov",
+   "bucket": "(root)",
+   "size_mb": 7.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/f8742381-8c4e-413e-9a26-6f8c6b01a1b0.mp4"
+  },
+  {
+   "id": "b37b9849-43eb-4be0-ac1e-0fbf555d9520",
+   "name": "IMG_0912.mov",
+   "bucket": "(root)",
+   "size_mb": 10.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/b37b9849-43eb-4be0-ac1e-0fbf555d9520.mp4"
+  },
+  {
+   "id": "d43bc1b4-7223-4105-ae47-17c59f5c6080",
+   "name": "IMG_0913.mov",
+   "bucket": "(root)",
+   "size_mb": 1.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d43bc1b4-7223-4105-ae47-17c59f5c6080.mp4"
+  },
+  {
+   "id": "25bc2455-c920-4d7b-98ce-87b9c5f6f259",
+   "name": "IMG_0914.mov",
+   "bucket": "(root)",
+   "size_mb": 28.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/25bc2455-c920-4d7b-98ce-87b9c5f6f259.mp4"
+  },
+  {
+   "id": "fabd858e-a1fc-4d31-b686-3e38f1140730",
+   "name": "IMG_0915.mov",
+   "bucket": "(root)",
+   "size_mb": 9.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/fabd858e-a1fc-4d31-b686-3e38f1140730.mp4"
+  },
+  {
+   "id": "5ecc18df-2bda-4a14-b87e-a64c1079ff97",
+   "name": "IMG_0916.mov",
+   "bucket": "(root)",
+   "size_mb": 10,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/5ecc18df-2bda-4a14-b87e-a64c1079ff97.mp4"
+  },
+  {
+   "id": "15bd9604-6173-4351-a7c2-ddeed493e4f0",
+   "name": "IMG_0917.mov",
+   "bucket": "(root)",
+   "size_mb": 16.7,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/15bd9604-6173-4351-a7c2-ddeed493e4f0.mp4"
+  },
+  {
+   "id": "ed5c8cd8-0d08-4edf-aed3-91ecc75e0fbd",
+   "name": "IMG_0918.mov",
+   "bucket": "(root)",
+   "size_mb": 5.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/ed5c8cd8-0d08-4edf-aed3-91ecc75e0fbd.mp4"
+  },
+  {
+   "id": "4b611129-e39f-4d83-8a25-f970280b39fa",
+   "name": "IMG_0919.mov",
+   "bucket": "(root)",
+   "size_mb": 4.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/4b611129-e39f-4d83-8a25-f970280b39fa.mp4"
+  },
+  {
+   "id": "f10e35e6-40d4-4ded-9bed-174274bdf2a7",
+   "name": "IMG_0920.mov",
+   "bucket": "(root)",
+   "size_mb": 3.3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/f10e35e6-40d4-4ded-9bed-174274bdf2a7.mp4"
+  },
+  {
+   "id": "2b51b595-15da-4b43-9664-70a73a515a02",
+   "name": "IMG_0921.mov",
+   "bucket": "(root)",
+   "size_mb": 6.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/2b51b595-15da-4b43-9664-70a73a515a02.mp4"
+  },
+  {
+   "id": "7d711030-3953-485c-852c-0932bf2d59f0",
+   "name": "IMG_0922.mov",
+   "bucket": "(root)",
+   "size_mb": 2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/7d711030-3953-485c-852c-0932bf2d59f0.mp4"
+  },
+  {
+   "id": "0e3280d5-1c92-4861-9c5f-d0859f5e4cc7",
+   "name": "IMG_0923.mov",
+   "bucket": "(root)",
+   "size_mb": 10.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/0e3280d5-1c92-4861-9c5f-d0859f5e4cc7.mp4"
+  },
+  {
+   "id": "fa8f1fb9-ec9c-4c7d-ac3b-1ae030200198",
+   "name": "IMG_0924.mov",
+   "bucket": "(root)",
+   "size_mb": 11.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/fa8f1fb9-ec9c-4c7d-ac3b-1ae030200198.mp4"
+  },
+  {
+   "id": "3d40dfe3-7e7e-48e7-a46d-c250700f16c8",
+   "name": "IMG_0925.mov",
+   "bucket": "(root)",
+   "size_mb": 2.2,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/3d40dfe3-7e7e-48e7-a46d-c250700f16c8.mp4"
+  },
+  {
+   "id": "0fb46f2f-33eb-44a6-9db7-35b033446183",
+   "name": "IMG_0926.mov",
+   "bucket": "(root)",
+   "size_mb": 16.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/0fb46f2f-33eb-44a6-9db7-35b033446183.mp4"
+  },
+  {
+   "id": "1ffd6986-d4f1-4995-a488-def04e21ffa6",
+   "name": "IMG_0927.mov",
+   "bucket": "(root)",
+   "size_mb": 1.8,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/1ffd6986-d4f1-4995-a488-def04e21ffa6.mp4"
+  },
+  {
+   "id": "aa5645ec-b14d-4c8b-ab80-e010babf1107",
+   "name": "IMG_0928.mov",
+   "bucket": "(root)",
+   "size_mb": 13.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/aa5645ec-b14d-4c8b-ab80-e010babf1107.mp4"
+  },
+  {
+   "id": "9a09ec64-8944-4fe2-9072-341d9b1f2c0f",
+   "name": "IMG_0929.mov",
+   "bucket": "(root)",
+   "size_mb": 107.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/9a09ec64-8944-4fe2-9072-341d9b1f2c0f.mp4"
+  },
+  {
+   "id": "41069874-1b61-46f8-a6d0-ecdc448931d9",
+   "name": "IMG_0930.mov",
+   "bucket": "(root)",
+   "size_mb": 2.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/41069874-1b61-46f8-a6d0-ecdc448931d9.mp4"
+  },
+  {
+   "id": "d05c0910-fad7-4841-8326-67e5b992f631",
+   "name": "IMG_0931.mov",
+   "bucket": "(root)",
+   "size_mb": 3,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d05c0910-fad7-4841-8326-67e5b992f631.mp4"
+  },
+  {
+   "id": "d3e98246-3dce-4a1c-804e-a38c64bfe6d4",
+   "name": "IMG_0932.mov",
+   "bucket": "(root)",
+   "size_mb": 1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/d3e98246-3dce-4a1c-804e-a38c64bfe6d4.mp4"
+  },
+  {
+   "id": "e3b14d07-7d82-40af-843f-f97d440663ca",
+   "name": "IMG_0933.mov",
+   "bucket": "(root)",
+   "size_mb": 5.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/e3b14d07-7d82-40af-843f-f97d440663ca.mp4"
+  },
+  {
+   "id": "5df53274-3190-4866-bf58-be7a75bdf5fb",
+   "name": "IMG_0934.mov",
+   "bucket": "(root)",
+   "size_mb": 2.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/5df53274-3190-4866-bf58-be7a75bdf5fb.mp4"
+  },
+  {
+   "id": "47ebd58c-5a13-47ce-88c9-fbdfa23dd05e",
+   "name": "IMG_0935.mov",
+   "bucket": "(root)",
+   "size_mb": 5.9,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/47ebd58c-5a13-47ce-88c9-fbdfa23dd05e.mp4"
+  },
+  {
+   "id": "873b94e7-b985-45f0-a53f-1a618134a3dd",
+   "name": "IMG_0936.mov",
+   "bucket": "(root)",
+   "size_mb": 4.1,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/873b94e7-b985-45f0-a53f-1a618134a3dd.mp4"
+  },
+  {
+   "id": "abae6d6b-4ef1-4f7d-abc7-9485cd1f3f42",
+   "name": "IMG_0937.mov",
+   "bucket": "(root)",
+   "size_mb": 3.5,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/abae6d6b-4ef1-4f7d-abc7-9485cd1f3f42.mp4"
+  },
+  {
+   "id": "7578b700-2a26-42a8-a8aa-81a0b9c4a29a",
+   "name": "IMG_0938.mov",
+   "bucket": "(root)",
+   "size_mb": 7.4,
+   "media_type": "video/quicktime",
+   "proxy": "projects/_frameio/cache/proxies/7578b700-2a26-42a8-a8aa-81a0b9c4a29a.mp4"
+  }
+ ],
+ "missing": []
+}

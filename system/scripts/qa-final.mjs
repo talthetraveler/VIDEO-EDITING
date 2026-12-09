@@ -14,7 +14,9 @@
 //   - sideways footage (portrait content in a landscape frame, or vice versa)
 //   - a beat with zero captions (transcript arrived after the build started)
 //   - dead air at the head, a black or frozen opening frame
-//   - loudness far from -16 LUFS, or a level jump between beats
+//   - loudness far from -14 LUFS (±2), or a level jump between beats
+//     2026-12-09: was -16 ±3.5 here while renderq2 and qa-check used -14. ONE target now: -14 LUFS
+//     integrated ±2, true peak under -1 dBTP - the constants qa-gate.mjs uses (LOUDNESS_* below).
 //   - anything over 2 minutes
 //
 // Exit code is non-zero if ANY hard check fails.
@@ -26,6 +28,7 @@ const FFDIR = "C:/Users/taldo/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpe
 const FF = join(FFDIR, "ffmpeg.exe"), FP = join(FFDIR, "ffprobe.exe");
 const ROOT = "C:/Users/taldo/Downloads/videos to edit/system";
 const TMP = join(ROOT, "projects/_frameio/cache/_qa");
+const LOUDNESS_TARGET = -14, LOUDNESS_TOL = 2;   // the single social target (2026-12-09), same as qa-gate.mjs
 
 const sh = (bin, args) => {
   const r = spawnSync(bin, args, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
@@ -68,7 +71,7 @@ function skinFraction(file, t) {
 }
 
 function loudness(file) {
-  const out = sh(FF, ["-v", "info", "-i", file, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json",
+  const out = sh(FF, ["-v", "info", "-i", file, "-af", `loudnorm=I=${LOUDNESS_TARGET}:TP=-1:LRA=11:print_format=json`,
     "-f", "null", "-"]);
   const m = /"input_i"\s*:\s*"(-?[\d.]+)"/.exec(out);
   return m ? parseFloat(m[1]) : null;
@@ -130,7 +133,7 @@ function check(file) {
   const li = loudness(file);
   if (li != null) {
     notes.push(`loudness ${li.toFixed(1)} LUFS`);
-    if (Math.abs(li + 16) > 3.5) issues.push(`loudness ${li.toFixed(1)} LUFS, target -16`);
+    if (Math.abs(li - LOUDNESS_TARGET) > LOUDNESS_TOL) issues.push(`loudness ${li.toFixed(1)} LUFS, target ${LOUDNESS_TARGET} ±${LOUDNESS_TOL}`);
   }
 
   // 6. every beat should carry captions

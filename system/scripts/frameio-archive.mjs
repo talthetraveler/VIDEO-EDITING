@@ -91,7 +91,7 @@ async function worker() {
     try {
       if (!existsSync(local) || statSync(local).size !== r.bytes) throw new Error("local file changed since the inventory");
       const folderId = await folderFor(dirname(r.p));
-      const res = await deliver(local, { accountId: acct, folderId, projectId: base.projectId, trail: [...base.trail, TOP, ...dirname(r.p).split(/[\\/]/)] }, { client });
+      const res = await deliver(local, { accountId: acct, folderId, projectId: base.projectId, trail: [...base.trail, TOP, ...dirname(r.p).split(/[\\/]/)] }, { client, ingest: true });   // archive, not a delivery: QA-gate exempt; never into FINAL VIDEOS (2026-12-09)
       appendFileSync(LOG, JSON.stringify({ ok: true, local: r.p, bytes: r.bytes, file_id: res.file_id, folder: `${TOP}/${dirname(r.p)}`, at: new Date().toISOString() }) + "\n");
       ok++; bytes += r.bytes;
       console.log(`  ok ${ok + bad}/${todo.length}  ${gb(bytes)} GB  ${r.p}`);

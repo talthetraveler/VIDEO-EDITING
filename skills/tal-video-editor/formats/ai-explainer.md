@@ -1,5 +1,58 @@
 # FORMAT — AI EXPLAINER (a voiced explainer of a deal, a mechanism or a piece of history, built from real proof + designed graphics)
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. "Like Yossi Uzan" = `ai-story-yossi-uzan/v1/story.py`: format B, LOOK deploy, George at 1.1, real voices carry the decision and the ending; no collage, no `title:` / `arrow:` / `map:`. — L5244-5248
+2. A bite is the speaker ON CAMERA in sync; phone audio over B-roll is not a bite. — L5262
+3. Write the hook with `tal-scriptwriting` §2: a named hook shape, a real number, a concrete contrast; check both numbers against two sources. — L5284, L4843-4848
+4. A hook that says "this man" shows that man on the word. — L5333
+5. Every second carries a picture; `blackcheck.sh` on every render; no card darker than luma 70. — L4645-4650
+6. A picture appears ONCE (the exceptions are listed); a bite cut must land in silence (RMS every 20 ms). — L4817-4825
+7. A number is on screen once. Do not crop a source to hide its overlays if the crop cuts the face. — L4834-4838
+8. Missing pictures: realistic Nano Banana stills, hands and backs only; no collage; check every frame of an animated shot. — L4858-4866, L4852-4854
+9. Source clips carry their own edits: measure their cuts first; start ≥2 frames after one and end ≥2 before the next. — L4881-4890
+10. Changed a line in L? Delete that segment's `vo/<seg>.wav` and `vo/el_<seg>.mp3`, then read the finished audio back against the script. — L5303-5306
+11. Changed SEQ? Do not use the touch trick; rebuild voice.wav and read `_readback.txt`. — L5476-5480
+12. A spoken number gets a graphic that acts it out; a place named gets map + flag on the word. — L5288, L5293
+13. Final encode `loudnorm=I=-14:TP=-1.5:LRA=11`, `-ar 48000`; `NO_GLOW = True`. — L5366
+14. When he says "glitches" without a time, ask for one second in one video; jump cuts and moving captions were his "glitches". — L5451, L5454-5461
+15. Check the drives (`Get-PSDrive`) before blaming a render hang; render with TEMP on C:. — L5383-5387
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Built in `system/projects/ai-story-kit` (story.py -> engine.py -> musicshape.py -> renderd.sh queue). Script method and fact
+ledger: `../SCRIPT-TO-SCREEN.md`.
+
+- **Inputs:** a topic (a deal, a mechanism, a piece of history), no footage of his; the real proof (articles, the company's
+  footage, the subject's own interview).
+- **Footage selection:** no INDEX.md of his. When the subject's own interview is indexed (`tools/footage-index.py`), take bites
+  from `shot_kind` "talking" clips and `[stat]` / `[date]` moments; measure a source clip's own cuts first and stay ≥ 2
+  frames inside them (TOP LESSON 9). A bite = the speaker on camera in sync (TOP LESSON 2).
+- **Script / VO:** the kit narrator (ElevenLabs via `voice.py`, take-E-style settings), 165-200 wpm, no pause over 0.9 s
+  (recipe 1); the subject's own voice carries the strongest lines. **Not TAL VOICE** unless Tal asks for his own voice on a
+  specific video (then `tools/tal-voice.py` with consent). Hook: tal-scriptwriting §2, both numbers checked against two
+  sources (TOP LESSON 3). Never a moral; an ironic callback last (recipe 3).
+- **Inserts:** search the library first. ai-story-kit `num:` / `card:` / `wcard:` / `count:` / `check:` / `hbox:` /
+  `punch:` / `flag:CODE@WORD` / `geo:`, the `fx/` generators (clipping, socialcard, retroscreen, maphop), `/lemo-opuscar` for
+  drawn diagrams. ONE look (A-F) and ONE accent colour per video (recipe 5).
+- **Captions:** `CAPLOOK = "obsession"` (look E), `LOOK = "deploy"` (A/B) or `"arno"` mid-frame (y 1180); captions OFF over
+  every `fx/` clip and white card (recipe 6).
+- **Music / SFX:** `MUSIC_CUES` / `MUSIC_AUTO` -> `musicshape.py`: a drop before the turn, a sub-drop under each number
+  card; bed ≥ 10 dB under the voice in the speech band (recipe 8). Cleared licence only. Final `loudnorm=I=-14:TP=-1.5`
+  (TOP LESSON 13).
+- **Pace:** 45-70 s. Footage-led reels cut every 0.7-1.3 s (Deploy 58/min, FOUNDED 87/min); designed-world reels hard-cut
+  9-18/min but change something every 0.5-1 s (section 0.5); kit `PACE = (45, 60)`.
+- **QA extras:** `blackcheck.sh`, `glitchcheck.py`, `framescan.py`, `cutscan.py`, `inpoints.py`, `audioscan.py`; the finished
+  voice transcribed and read back against `L` (TOP LESSONS 10-11); a still of every map (the shape is the place named).
+- **Done =** every second carries a picture, every number its card on its word, read-back clean, 1 s gold outro, logo.
+- **KEY DIFFERENCES:** vs `ai-story-reel` - this explains a THING (question -> mechanism -> proof -> twist) with designed
+  graphics and `map:` allowed; the AI story is a PERSON's turn ("Until one day") carried and ended by the real people, with
+  no `title:` / `arrow:` / `map:` flags. vs `nas-explainer` - no Tal on camera, an AI narrator, a designed picture system.
+
 ## CURRENT RECIPE (2026-12-05) — AI explainer. Read this first; the measurements and the build notes are below it.
 
 **Input:** a topic, no footage of his (ROUTING.md section 0). It explains a THING (a deal, a mechanism, a piece of

@@ -1,5 +1,53 @@
 # FORMAT — AI STORY REEL (a narrated true story, built from found pictures, no camera)
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. "Like Yossi Uzan" = `ai-story-yossi-uzan/v1/story.py`: format B, LOOK deploy, George at 1.1, real voices carry the decision and the ending; no collage, no `title:` / `arrow:` / `map:`. — L5244-5248
+2. A bite is the speaker ON CAMERA in sync; phone audio over B-roll is not a bite. — L5262
+3. Write the hook with `tal-scriptwriting` §2: a named hook shape, a real number, a concrete contrast; check both numbers against two sources. — L5284, L4843-4848
+4. A hook that says "this man" shows that man on the word. — L5333
+5. Every second carries a picture; `blackcheck.sh` on every render; no card darker than luma 70. — L4645-4650
+6. A picture appears ONCE (the exceptions are listed); a bite cut must land in silence (RMS every 20 ms). — L4817-4825
+7. A number is on screen once. Do not crop a source to hide its overlays if the crop cuts the face. — L4834-4838
+8. Missing pictures: realistic Nano Banana stills, hands and backs only; no collage; check every frame of an animated shot. — L4858-4866, L4852-4854
+9. Source clips carry their own edits: measure their cuts first; start ≥2 frames after one and end ≥2 before the next. — L4881-4890
+10. Changed a line in L? Delete that segment's `vo/<seg>.wav` and `vo/el_<seg>.mp3`, then read the finished audio back against the script. — L5303-5306
+11. Changed SEQ? Do not use the touch trick; rebuild voice.wav and read `_readback.txt`. — L5476-5480
+12. A spoken number gets a graphic that acts it out; a place named gets map + flag on the word. — L5288, L5293
+13. Final encode `loudnorm=I=-14:TP=-1.5:LRA=11`, `-ar 48000`; `NO_GLOW = True`. — L5366
+14. When he says "glitches" without a time, ask for one second in one video; jump cuts and moving captions were his "glitches". — L5451, L5454-5461
+15. Check the drives (`Get-PSDrive`) before blaming a render hang; render with TEMP on C:. — L5383-5387
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Template `system/projects/ai-story-yossi-uzan/v1/story.py`; engine `ai-story-kit`. Script method and fact ledger:
+`../SCRIPT-TO-SCREEN.md`.
+
+- **Inputs:** a real kindness or hope story found online, best with its TV news package or the creator's own film (recipe 1).
+- **Footage selection:** index the package with `tools/footage-index.py --diarize`: `conversation` / `speakers` clips hold the
+  sit-down bites; `[emotion]` and `[reveal]` moments are candidates for the turn and the ending; "b-roll / ambient" clips are
+  cover. A clip flagged "language uncertain" is a translated bite: spread the English evenly, never trust Groq's times on it
+  (recipe 6). Measure each source clip's own cuts first (TOP LESSON 9).
+- **Script / VO:** the George narrator at 1.1 through `voice.py` (TOP LESSON 1, recipe 7); the real people carry the decision
+  and the ending. **Never TAL VOICE, never a written line in a real person's mouth.** Hook: tal-scriptwriting §2.
+- **Inserts:** `pop1` cut-out pop-in when the narrator says "this man / this woman" (TOP LESSON 4); a map + flag on a place, a
+  graphic that acts out a spoken number (TOP LESSON 12); AI stills only where no camera existed (realistic Nano Banana,
+  hands and backs, TOP LESSON 8). No collage, no `title:` / `arrow:` / `map:` flags.
+- **Captions:** `CAPLOOK = "arno"` + `GOLD = "#E0B056"`, mid-frame y 1180, top only on the hook's pop-in shots (recipe 6).
+- **Music / SFX:** `MUSIC = "house"` shaped by `musicshape.py`, pulled down under the real people (recipe 8). Cleared licence.
+- **Pace:** ~66 s (Yossi 1:06); the news-package reference 24 cuts/min at ~200 wpm, the social-experiment one 29 cuts/min
+  with the narrator ~40 % of the runtime (boxes below).
+- **QA extras:** blackcheck, glitchcheck, framescan, cutscan, inpoints, audioscan; the finished-audio transcript against `L`;
+  LOOK at the ending frames (recipe 9). Credit real footage on screen.
+- **Done =** cold open on a real line or sound, "Until one day", the real people's own words last, 1 s gold outro.
+- **KEY DIFFERENCES:** vs `ai-explainer` - a PERSON's story with a turn, real voices > narrator at the end, no designed
+  mechanism graphics. vs `pov-kindness` - none of it is our camera; a narrator tells it. vs `nas-explainer` - no Tal on
+  camera, not his voice.
+
 ## CURRENT RECIPE (2026-12-05) — AI story. Read this first; every dated box and section below is evidence.
 
 **Input:** a real kindness or hope story found online, told by an AI narrator WITH the real people's own voices

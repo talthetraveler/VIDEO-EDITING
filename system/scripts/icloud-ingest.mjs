@@ -112,7 +112,7 @@ if (UPLOAD) {
     const r = remote.get(name);
     if (done.has(name) || (r && (r.file_size ?? r.filesize) === bytes)) { if (!done.has(name)) { done.set(name, { name, bytes, ok: true }); appendFileSync(LOG, JSON.stringify({ name, bytes, ok: true, file_id: r.id, note: "already there" }) + "\n"); } return; }
     try {
-      const v = await deliver(p, dest, { client });
+      const v = await deliver(p, dest, { client, ingest: true });   // raw source clips, not edits: exempt from the QA gate (2026-12-09)
       const rec = { name, bytes, ok: true, file_id: v.file_id, at: new Date().toISOString() };
       appendFileSync(LOG, JSON.stringify(rec) + "\n"); done.set(name, rec);
       console.log(`  up ${name} ${(bytes / 1048576).toFixed(0)} MB verified`);

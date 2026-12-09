@@ -1,0 +1,614 @@
+[
+ {
+  "name": "Audacity-MCP",
+  "url": "https://github.com/xDarkzx/Audacity-MCP",
+  "commit": "ef7612eb6766ee96d630783d64c1ce94d602dc9e",
+  "licence": "Apache-2.0",
+  "where": "vendor",
+  "group": "optional",
+  "status": "CAN'T RUN: Audacity itself is not installed."
+ },
+ {
+  "name": "Autocrop-vertical",
+  "url": "https://github.com/kamilstanuch/Autocrop-vertical",
+  "commit": "e02663944597b89b63c7fbfda3ed7166954f5724",
+  "licence": "none in repo",
+  "where": "vendor",
+  "group": "default",
+  "status": "WORKS after a 3-line patch (NOT in this repo: see REPOS.md). 16:9 to 9:16, one crop per scene. Own .venv."
+ },
+ {
+  "name": "MoneyPrinterTurbo",
+  "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "commit": "f20e0d602fdc73a0e5eb45a87844c301d22b5d80",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "WORKS with no key on local clips; stock footage needs a key. Own .venv."
+ },
+ {
+  "name": "OpenChatCut",
+  "url": "https://github.com/0xsline/OpenChatCut",
+  "commit": "0bd0c62a10f5a1a075b9fd8f343218db79e3492e",
+  "licence": "AGPL-3.0",
+  "where": "vendor",
+  "group": "optional",
+  "status": "REFERENCE-ONLY. Cloned, never wired; Tal Studio replaced it."
+ },
+ {
+  "name": "OpenMontage",
+  "url": "https://github.com/calesthio/OpenMontage",
+  "commit": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+  "licence": "AGPL-3.0",
+  "where": "vendor",
+  "group": "default",
+  "status": "WORKS: 42/117 tools live with zero keys (silence cut, trim, face track). Own .venv."
+ },
+ {
+  "name": "claude-copy-style",
+  "url": "https://github.com/jasonc00person/claude-copy-style",
+  "commit": "82e9a04f3587c58cd98077c6ee17f72f25b3ecc5",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "default",
+  "status": "WORKS. Loadable as skills/copy-video-style."
+ },
+ {
+  "name": "danvega-skills",
+  "url": "https://github.com/danvega/skills",
+  "commit": "dc3ffaf10ac6e6976abaad4f6046c57c8c57a8ae",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "NOT runnable (calls a private tool). Two rules kept."
+ },
+ {
+  "name": "mohitagw15856-pm-claude-skills",
+  "url": "https://github.com/mohitagw15856/pm-claude-skills",
+  "commit": "4351edaff85d5fb33602358a58392ba4aeb2ef41",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "Prompt-only. clip-factory method is the best of its kind."
+ },
+ {
+  "name": "mutonby-openshorts",
+  "url": "https://github.com/mutonby/openshorts",
+  "commit": "be28b3beb6c9f9f8e804be84a1456fb4e2008145",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "Moment picker works via Groq; times unreliable; never use its CLI (uploads to hosted service)."
+ },
+ {
+  "name": "social-media-skills-skills",
+  "url": "https://github.com/social-media-skills/skills",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "Prompt-only reference."
+ },
+ {
+  "name": "video-use",
+  "url": "https://github.com/browser-use/video-use",
+  "commit": "9575612f066aa517354790a645fd90f9f95a743b",
+  "licence": "MIT",
+  "where": "vendor",
+  "group": "optional",
+  "status": "WORKS. Exact duplicate of toolbox/video-use; keep one."
+ },
+ {
+  "name": "BeatSync-Engine",
+  "url": "https://github.com/Merserk/BeatSync-Engine",
+  "commit": "06679c1f28c6d0b56c901495e52497cccebc744a",
+  "licence": "AGPL-3.0",
+  "where": "tab",
+  "group": "optional",
+  "status": "REDUNDANT, AGPL; second opinion only."
+ },
+ {
+  "name": "IN2OUT",
+  "url": "https://github.com/sang-w00/IN2OUT",
+  "commit": "45035798fab1d0281c6921946c19b0501236fbc4",
+  "licence": "Creative Commons",
+  "where": "tab",
+  "group": "optional",
+  "status": "BROKEN: weights gone; non-commercial licence."
+ },
+ {
+  "name": "NullMotion",
+  "url": "https://github.com/blixvip/NullMotion",
+  "commit": "1cd03c636d02a28f1532d76105dcf2b030fbdb94",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "Works with limits (patch NullMotion.patch). Motion-ad study."
+ },
+ {
+  "name": "Open-Higgsfield-AI",
+  "url": "https://github.com/Autom8AI/Open-Higgsfield-AI",
+  "commit": "d32d022e6723b74d587aa559b6e7d4586c3a3243",
+  "licence": "none in repo",
+  "where": "tab",
+  "group": "never",
+  "status": "SECURITY: UI says Muapi but code calls api.kie.ai; dev server forwards sign-in to a stranger's site; no licence. DO NOT INSTALL OR RUN."
+ },
+ {
+  "name": "VideoClipFinder",
+  "url": "https://github.com/cryptobirr/VideoClipFinder",
+  "commit": "85c56be01ad79cceef829ab31a167641995e780d",
+  "licence": "none in repo",
+  "where": "tab",
+  "group": "optional",
+  "status": "BROKEN."
+ },
+ {
+  "name": "VideoColorGrading",
+  "url": "https://github.com/seunghyuns98/VideoColorGrading",
+  "commit": "9d58052bd70eb68ed684003619e62795825f346d",
+  "licence": "Apache-2.0",
+  "where": "tab",
+  "group": "optional",
+  "status": "CAN'T RUN here (memory). Use grade_match.py."
+ },
+ {
+  "name": "awesome-opus5-5-videos",
+  "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "commit": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "Prompt list, reference only."
+ },
+ {
+  "name": "beat-synced-edit",
+  "url": "https://github.com/ZiadAbdelkarim/beat-synced-edit",
+  "commit": "48c09c92ee69c2d89b7e44b146bbd7b9c26fff08",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "default",
+  "status": "WORKS (with our patch skills/toolbox/patches/beat-synced-edit.patch): cuts B-roll to the beat."
+ },
+ {
+  "name": "beats-into-shapes",
+  "url": "https://github.com/CoCoSol007/beats-into-shapes",
+  "commit": "61d888ba764a21fe1b7ede6a21fd1d8cbba57ba6",
+  "licence": "GPL",
+  "where": "tab",
+  "group": "optional",
+  "status": "Reference only (a game)."
+ },
+ {
+  "name": "claude-video",
+  "url": "https://github.com/bradautomates/claude-video",
+  "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "REDUNDANT."
+ },
+ {
+  "name": "claude-video-vision",
+  "url": "https://github.com/jordanrendric/claude-video-vision",
+  "commit": "4a4f99016f249a24018cd19b66531ebbcd58024b",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "REDUNDANT. Do not register as MCP (silently downloads a 3.1 GB model)."
+ },
+ {
+  "name": "claude-watch",
+  "url": "https://github.com/taoufik123-collab/claude-watch",
+  "commit": "7711231e4c47e5d4e06bcf5326c4abf5b70ab4a9",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "default",
+  "status": "WORKS with limits (patch claude-watch.patch). Use refscan.mjs for cut rates."
+ },
+ {
+  "name": "claude-youtube-editor",
+  "url": "https://github.com/hassancs91/claude-youtube-editor",
+  "commit": "a6ac742b44520fd3c6aeaf3cd754e113fa334fed",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "default",
+  "status": "WORKS with limits: word-synced SFX mixer. Use our own SFX library, not its."
+ },
+ {
+  "name": "effectcraft",
+  "url": "https://github.com/storytold/effectcraft",
+  "commit": "ec7ced1f0515f0b6f376dbcc297f1c441f452d6e",
+  "licence": "Apache-2.0",
+  "where": "tab",
+  "group": "optional",
+  "status": "CAN'T RUN: Rust alpha app, no compiler."
+ },
+ {
+  "name": "image-extender",
+  "url": "https://github.com/boona13/image-extender",
+  "commit": "4a8d674cf887b9ab53733cc88f29c5a123f5cbe7",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "Needs a paid OpenRouter key."
+ },
+ {
+  "name": "lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "commit": "f17136060781a0068a7951245a3aa7835a7230de",
+  "licence": "mixed per path (see LICENSE + LICENSES/; check before reuse)",
+  "where": "tab",
+  "group": "optional",
+  "status": "REDUNDANT old 66-style copy. The A:/CLAUDE WORK copy is the current one."
+ },
+ {
+  "name": "mcp-video-analyzer",
+  "url": "https://github.com/guimatheus92/mcp-video-analyzer",
+  "commit": "e37c8643c0d0597b07f169c5491223f54da999bf",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "BROKEN: OCR returned nothing useful. Do not keep."
+ },
+ {
+  "name": "open-higgsfield",
+  "url": "https://github.com/wide-trace/open-higgsfield",
+  "commit": "b16a0efe4d7e2707b56f8ccb02387fd2a9d2eddf",
+  "licence": "none in repo",
+  "where": "tab",
+  "group": "never",
+  "status": "SECURITY: no licence; uploads become public URLs; produced nothing. DO NOT INSTALL."
+ },
+ {
+  "name": "orbis-reframe",
+  "url": "https://github.com/Schabo/orbis-reframe",
+  "commit": "611d14e59b26101513caed8af93c06c3d26b11ed",
+  "licence": "GPL",
+  "where": "tab",
+  "group": "optional",
+  "status": "CAN'T RUN: Linux/Wayland only."
+ },
+ {
+  "name": "p5.brush",
+  "url": "https://github.com/acamposuribe/p5.brush",
+  "commit": "d56350a647d0b098a9e79d397447a8094f6c45a4",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "default",
+  "status": "WORKS: hand-drawn marks. Call scaleBrushes() once."
+ },
+ {
+  "name": "theo-thumbnail-checker",
+  "url": "https://github.com/chrcit/theo-thumbnail-checker",
+  "commit": "0dd71a65f15b2c5b83adb6bea1223b61ba9042be",
+  "licence": "none in repo",
+  "where": "tab",
+  "group": "optional",
+  "status": "Reference only."
+ },
+ {
+  "name": "video-describer",
+  "url": "https://github.com/solarssk/video-describer",
+  "commit": "d99e017c8614a243932d874c7d839e43e3b77e08",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "optional",
+  "status": "Needs a paid provider; writes next to the source. Never point at FOOTAGE IN."
+ },
+ {
+  "name": "watch-video",
+  "url": "https://github.com/TomGranot/watch-video",
+  "commit": "9492ba334de083ba0d74a5bbac18ae6a20ace500",
+  "licence": "MIT",
+  "where": "tab",
+  "group": "default",
+  "status": "WORKS with patch skills/toolbox/patches/watch-video.patch: look at every frame of a short window."
+ },
+ {
+  "name": "add-zooms",
+  "url": "https://github.com/louisedesadeleer/add-zooms",
+  "commit": "34db91084a98b791f292bdb895f5f77e14f34243",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits: punch-in zoom on emphasised words."
+ },
+ {
+  "name": "ai-video-editor-cooked",
+  "url": "https://github.com/nextwork-projects/ai-video-editor-cooked",
+  "commit": "6dd1e1a366edf0a4694f802f29c9ecb511858c47",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits: MEASURES a reference. Own .home venv + models; never use its posting path."
+ },
+ {
+  "name": "ai-youtube-shorts-generator",
+  "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+  "commit": "3d11f2e6ecbbb9757d788e1bd05695c01f3e6c6c",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits (Groq). Apply skills/toolbox/patches/ai-youtube-shorts-generator-opencv5.patch."
+ },
+ {
+  "name": "clipify",
+  "url": "https://github.com/louisedesadeleer/clipify",
+  "commit": "5f6b75e6c0bfdce3cc9c78b850a67e23d65d9783",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits: funny-moment pick + subject-tracked reframe (method)."
+ },
+ {
+  "name": "cut-video",
+  "url": "https://github.com/louisedesadeleer/cut-video",
+  "commit": "a5a87a64f381c62b8972a92132fb48015b0e50ff",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "optional",
+  "status": "REDUNDANT (autotrim.mjs wins)."
+ },
+ {
+  "name": "find-broll",
+  "url": "https://github.com/louisedesadeleer/b-roll-finder",
+  "commit": "36b8a56d2a96e9e603535272df16726e878d9606",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits: word-placed B-roll method."
+ },
+ {
+  "name": "herk-edit-kit",
+  "url": "https://github.com/nateherkai/herk-edit-kit",
+  "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "Works with limits: 406 HyperFrames cards (all landscape). Then PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm ci."
+ },
+ {
+  "name": "hypit",
+  "url": "https://github.com/hypit-ai/hypit",
+  "commit": "0d36de9a9d17562fca0e478969b80eb1c16a7693",
+  "licence": "Apache-2.0",
+  "where": "toolbox",
+  "group": "optional",
+  "status": "Works with limits (local path). pnpm symlink loops: never recurse over skills/."
+ },
+ {
+  "name": "video-edit-skill",
+  "url": "https://github.com/tenfoldmarc/video-edit-skill",
+  "commit": "3f01f2ebad12e1c6916eb66e32d6b816a3c7b41d",
+  "licence": "none in repo",
+  "where": "toolbox",
+  "group": "optional",
+  "status": "Works with limits; fails silently on iPhone HLG unless retagged BT.709. No licence file."
+ },
+ {
+  "name": "video-use",
+  "url": "https://github.com/browser-use/video-use",
+  "commit": "9575612f066aa517354790a645fd90f9f95a743b",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "default",
+  "status": "WORKS. Loadable by path; local whisper.cpp adapter built."
+ },
+ {
+  "name": "viral-clips-extractor",
+  "url": "https://github.com/gfratmct/viral-clips-extractor",
+  "commit": "8d122ac4ff2c1f5d11e46d73dc7b75f66f4c0b2c",
+  "licence": "none in repo",
+  "where": "toolbox",
+  "group": "never",
+  "status": "SECURITY: ends by UPLOADING clips to TikTok. DO NOT RUN. No licence file."
+ },
+ {
+  "name": "youtube-clipper",
+  "url": "https://github.com/op7418/Youtube-clipper-skill",
+  "commit": "f31f077ee0905c95a510a6f34bbd0c3c85b15129",
+  "licence": "MIT",
+  "where": "toolbox",
+  "group": "optional",
+  "status": "REDUNDANT."
+ },
+ {
+  "name": "Motion-graphics-skill",
+  "url": "https://github.com/mattypark/Motion-graphics-skill",
+  "commit": "5db5896235cb2894dab70a94e89d004dfc28d444",
+  "licence": "none in repo",
+  "where": "atools",
+  "group": "optional",
+  "status": "Reference only; NO licence file."
+ },
+ {
+  "name": "MotionClone",
+  "url": "https://github.com/LPengYang/MotionClone",
+  "commit": "8b3d937f005a90c2950c2ec96332fa5c34190c70",
+  "licence": "none in repo",
+  "where": "atools",
+  "group": "optional",
+  "status": "CAN'T RUN (needs CUDA 11.8 torch 2.0.1, 4 GB VRAM too small)."
+ },
+ {
+  "name": "Three.js-Claude-Skill-Package",
+  "url": "https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "optional",
+  "status": "REDUNDANT (r160, outdated)."
+ },
+ {
+  "name": "awesome-claude-video-skills",
+  "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+  "commit": "f60a4a00868f245d18d8d38f08c549b06e1d8376",
+  "licence": "CC0 (list)",
+  "where": "atools",
+  "group": "optional",
+  "status": "Reference index."
+ },
+ {
+  "name": "claude-ffmpeg-skill",
+  "url": "https://github.com/ychoi-kr/claude-ffmpeg-skill",
+  "commit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "optional",
+  "status": "REDUNDANT (kajisho5/ffmpeg-skill is better)."
+ },
+ {
+  "name": "claude-shorts",
+  "url": "https://github.com/AgriciDaniel/claude-shorts",
+  "commit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "default",
+  "status": "Works with limits. Output is full-range yuvj420p: convert before posting."
+ },
+ {
+  "name": "ghost-editor",
+  "url": "https://github.com/kurbaitaev/ghost-editor",
+  "commit": "a775c8a0717b2fa6be0ff510501360ffaea4b8a7",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "default",
+  "status": "Works with limits (patch ghost-editor.patch). POV montage / copy-a-reel. Needs GEMINI_API_KEY for B-roll + vision QA."
+ },
+ {
+  "name": "kinetic-typography-skills",
+  "url": "https://github.com/iart-ai/kinetic-typography-skills",
+  "commit": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "optional",
+  "status": "Reference recipes."
+ },
+ {
+  "name": "map-animation-skills",
+  "url": "https://github.com/iart-ai/map-animation-skills",
+  "commit": "c8ef8463f5a4a8aa35ff0c6c17f42e52bbf588a5",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "default",
+  "status": "WORKS: d3-geo + Remotion route maps."
+ },
+ {
+  "name": "motion-graphics",
+  "url": "https://github.com/Barty-Bart/motion-graphics",
+  "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "default",
+  "status": "Works with limits: spring-morph cutaways, alpha ProRes."
+ },
+ {
+  "name": "motion-skills",
+  "url": "https://github.com/iart-ai/motion-skills",
+  "commit": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "optional",
+  "status": "Reference index."
+ },
+ {
+  "name": "threejs-skills",
+  "url": "https://github.com/CloudAI-X/threejs-skills",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "default",
+  "status": "WORKS: 3D title cards, globes."
+ },
+ {
+  "name": "whisper",
+  "url": "https://github.com/openai/whisper",
+  "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+  "licence": "MIT",
+  "where": "atools",
+  "group": "optional",
+  "status": "REDUNDANT. whisper.exe --help crashes on cp1252 unless PYTHONUTF8=1."
+ },
+ {
+  "name": "AI-Content-Studio",
+  "url": "https://github.com/naqashafzal/AI-Content-Studio",
+  "commit": "e19652c7cc32c0c64abaaea7305282ed92ae92e5",
+  "licence": "none (license.json is a key file)",
+  "where": "awork",
+  "group": "optional",
+  "status": "Needs Gemini keys + Google sign-in. NEVER connect its YouTube upload."
+ },
+ {
+  "name": "MoneyPrinterTurbo",
+  "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "commit": "4318f3a02ea83b4a75efd68e35b8d88a1f3b9d28",
+  "licence": "MIT",
+  "where": "awork",
+  "group": "optional",
+  "status": "REDUNDANT duplicate of vendor/MoneyPrinterTurbo."
+ },
+ {
+  "name": "agnes-video-generator",
+  "url": "https://github.com/lcy362/agnes-video-generator",
+  "commit": "05d1b2eaa304fa5c72f8756b0d5bb6ca91c41122",
+  "licence": "MIT",
+  "where": "awork",
+  "group": "optional",
+  "status": "Works with limits; Agnes video queue was full. ai-shot.py is the working wrapper."
+ },
+ {
+  "name": "ai-virality-predictor",
+  "url": "https://github.com/123angmish/ai-virality-predictor",
+  "commit": "89a56f10895fddce7cb2d4da8159e28ec300d6ad",
+  "licence": "MIT",
+  "where": "awork",
+  "group": "never",
+  "status": "BROKEN: synthetic training data; its score is meaningless. Do not install."
+ },
+ {
+  "name": "lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "licence": "mixed per path (see LICENSE + LICENSES/; check before reuse)",
+  "where": "awork",
+  "group": "default",
+  "status": "WORKS: code-drawn inserts, 100 styles, v2.0.0. Own venvs/."
+ },
+ {
+  "name": "video-wizard",
+  "url": "https://github.com/el-frontend/video-wizard",
+  "commit": "cab50b873ca60f18e3a72106855822d31d0c3558",
+  "licence": "MIT",
+  "where": "awork",
+  "group": "optional",
+  "status": "Reference only (caption presets)."
+ },
+ {
+  "name": "Crayotter",
+  "url": "https://github.com/idwts/Crayotter",
+  "commit": "f7d17d7",
+  "licence": "PolyForm Noncommercial",
+  "where": "none",
+  "group": "never",
+  "status": "LICENCE: non-commercial only. Borrow the idea, never the code. Not cloned."
+ },
+ {
+  "name": "rpocket-team-tube-assistant",
+  "url": "https://github.com/thunderifang/rpocket-team-tube-assistant",
+  "commit": "",
+  "licence": "n/a",
+  "where": "none",
+  "group": "never",
+  "status": "SECURITY: looks like malware (fake download badges, password-protected archive, run-as-admin). Never download or follow its link. Not cloned."
+ },
+ {
+  "name": "smart-video-reframe",
+  "url": "https://github.com/obi19999/smart-video-reframe",
+  "commit": "",
+  "licence": "n/a",
+  "where": "none",
+  "group": "never",
+  "status": "SECURITY: malware pattern, same as above. Not on disk. Never install."
+ }
+]

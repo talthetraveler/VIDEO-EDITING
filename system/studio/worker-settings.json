@@ -1,0 +1,80 @@
+{
+ "permissions": {
+  "defaultMode": "dontAsk",
+  "allow": [
+   "Read",
+   "Glob",
+   "Grep",
+   "Edit(system/projects/**)",
+   "Write(system/projects/**)",
+   "Edit(skills/**)",
+   "Write(skills/**)",
+   "Bash(node *)",
+   "Bash(python *)",
+   "Bash(ffmpeg *)",
+   "Bash(ffprobe *)",
+   "Bash(npx hyperframes *)",
+   "Bash(cd *)",
+   "Bash(ls *)",
+   "PowerShell(node *)",
+   "PowerShell(python *)",
+   "PowerShell(ffmpeg *)",
+   "PowerShell(ffprobe *)",
+   "PowerShell(Get-ChildItem *)",
+   "TodoWrite",
+   "Skill"
+  ],
+  "deny": [
+   "WebFetch",
+   "WebSearch",
+   "Read(**/.env)",
+   "Read(**/.env.*)",
+   "Read(**/rclone.conf)",
+   "Read(**/.credentials.json)",
+   "Read(**/.claude.json)",
+   "Edit(FOOTAGE IN/**)",
+   "Write(FOOTAGE IN/**)",
+   "Edit(assets/references/**)",
+   "Write(assets/references/**)",
+   "Edit(system/studio/**)",
+   "Write(system/studio/**)",
+   "Edit(.claude/**)",
+   "Write(.claude/**)",
+   "Edit(//a/**)",
+   "Write(//a/**)",
+   "Bash(rm -rf *)",
+   "Bash(rm -r *)",
+   "Bash(rm -fr *)",
+   "Bash(del *)",
+   "Bash(rmdir *)",
+   "Bash(rd *)",
+   "Bash(git push *)",
+   "Bash(git commit *)",
+   "Bash(git reset *)",
+   "Bash(git clean *)",
+   "Bash(curl *)",
+   "Bash(wget *)",
+   "Bash(scp *)",
+   "Bash(ssh *)",
+   "Bash(rclone *)",
+   "Bash(pip *)",
+   "Bash(npm install *)",
+   "PowerShell(Remove-Item *)",
+   "PowerShell(rm *)",
+   "PowerShell(del *)",
+   "PowerShell(Invoke-WebRequest *)",
+   "PowerShell(Invoke-RestMethod *)",
+   "PowerShell(git push *)"
+  ]
+ },
+ "hooks": {
+  "PreToolUse": [
+   {
+    "matcher": "*",
+    "hooks": [
+     { "type": "command", "command": "\"C:/Program Files/nodejs/node.exe\" \"C:/Users/taldo/Downloads/videos to edit/system/studio/policy-hook.mjs\"", "timeout": 15 }
+    ]
+   }
+  ]
+ }
+}

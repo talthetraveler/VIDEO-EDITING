@@ -1,0 +1,12 @@
+# Tal Studio runtime state - private or machine-specific, never pushed (the repo is PUBLIC).
+jobs/
+costs.jsonl
+settings.json
+policy.log
+state.json
+queue.json
+thumbs/
+*.tmp
+*.bak-*
+__pycache__/
+txw*.log

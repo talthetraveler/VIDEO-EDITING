@@ -1,0 +1,34 @@
+{
+ "_doc": [
+  "Which model does which step, per mode. Edit this file, no code change needed; the worker re-reads it before every step.",
+  "model: a Claude CLI alias (haiku | sonnet | opus) or a full model id, or an object per mode.",
+  "typicalUsd: what one run of the step usually costs in Professional mode. The budget check multiplies it by modeMultiplier.",
+  "maxTurns / timeoutMin: hard limits per run. retries: extra tries after a failure (then the job stops and posts the error).",
+  "local steps never call Claude. Prices: see system/AUDIT-2026-12-09/research-aiev-v2-models.md (re-check before budgeting)."
+ ],
+ "modeMultiplier": { "economy": 0.5, "professional": 1, "premium": 1.6 },
+ "retries": 2,
+ "steps": {
+  "reference": { "local": true, "what": "download the reference link with system/bin/yt-dlp.exe (no cookies, no login)" },
+  "index":     { "local": true, "what": "python tools/footage-index.py <src> --slug <slug> (skipped if the tool is not there)" },
+  "classify":  { "model": "haiku", "maxTurns": 1, "timeoutMin": 4, "typicalUsd": 0.01, "tools": "none",
+                 "what": "Auto mode: decide Economy / Professional / Premium from footage minutes, format and the instructions" },
+  "plan":      { "model": { "economy": "sonnet", "professional": "opus", "premium": "opus" }, "maxTurns": 60, "timeoutMin": 45, "typicalUsd": 2.5,
+                 "what": "story, hook, beat list, inserts list -> plan.json" },
+  "build":     { "model": "sonnet", "maxTurns": 90, "timeoutMin": 60, "typicalUsd": 1.6, "heavy": true,
+                 "what": "edit-<version>.json, HyperFrames/Remotion inserts, captions settings -> build.json; the Studio renders" },
+  "render":    { "local": true, "what": "the Studio's own render (build-edit -> phrase-captions -> stamp-logo), one at a time" },
+  "qa":        { "model": "sonnet", "maxTurns": 40, "timeoutMin": 30, "typicalUsd": 0.7, "heavy": true, "maxRerenders": 2,
+                 "what": "node system/scripts/qa-gate.mjs on the render, look at the .qa.jpg sheet, fix the spec, ask for a re-render" },
+  "qa-premium": { "model": "opus", "modes": ["premium"], "maxTurns": 25, "timeoutMin": 25, "typicalUsd": 1.2, "heavy": true,
+                 "what": "Premium only: a second, stricter look by Opus" },
+  "triage":    { "model": "haiku", "maxTurns": 1, "timeoutMin": 4, "typicalUsd": 0.01, "tools": "none",
+                 "what": "is this revision note a structural/story change? (decides Sonnet vs Opus)" },
+  "revise":    { "model": "sonnet", "escalate": "opus", "maxTurns": 60, "timeoutMin": 45, "typicalUsd": 1.0, "escalatedUsd": 2.5, "heavy": true,
+                 "what": "apply Tal's note to the spec, reply in the thread; the Studio re-renders" }
+ },
+ "localRates": {
+  "_doc": "Only for the estimate on the Costs page. Groq is what scripts/transcribe-local.mjs calls during 'prepare footage'.",
+  "groqUsdPerMin": 0.000667
+ }
+}

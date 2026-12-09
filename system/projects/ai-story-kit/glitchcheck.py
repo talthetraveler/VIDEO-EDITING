@@ -3,8 +3,10 @@
 # frames of the neighbouring shot. The engine cannot see that, so measure the render: every scene cut is compared with the
 # shot boundaries in _eng.log, and a cut more than 3 frames from any boundary is reported with the shot it sits in.
 #   python glitchcheck.py <version dir>            (reads _eng.log + draft.mp4; exit 1 = glitches found)
+#   python glitchcheck.py <version dir> <video>    (2026-12-09: measure <video> instead of draft.mp4 - the qa gate passes the file it gates)
 import sys, os, re, subprocess
 d = sys.argv[1]
+VID = sys.argv[2] if len(sys.argv) > 2 else os.path.join(d, "draft.mp4")
 log = open(os.path.join(d, "_eng.log"), encoding="utf-8").read()
 shots = [(float(a), float(b), seg, k, ref) for a, b, seg, k, ref in re.findall(r"^\s+([\d.]+)-\s*([\d.]+)\s+(\w+)\s+(\w)\s+(\S+)", log, re.M)]
 # the planned transitions: a "flash"/"whip"/"pan" makes a 1-2 frame picture change on purpose
@@ -25,7 +27,7 @@ except Exception as e:
     print("  (could not read the PLAN transitions:", e, ")")
 bounds = sorted({round(s[0], 3) for s in shots} | {round(s[1], 3) for s in shots})
 end = shots[-1][1]
-out = subprocess.run(["ffmpeg", "-hide_banner", "-i", os.path.join(d, "draft.mp4"), "-t", f"{end:.2f}", "-an", "-vf",
+out = subprocess.run(["ffmpeg", "-hide_banner", "-i", VID, "-t", f"{end:.2f}", "-an", "-vf",
                       "scale=180:-2,select='gt(scene,0.14)',metadata=print:file=-", "-f", "null", "-"],
                      capture_output=True, text=True).stdout
 cuts = [(float(t), float(s)) for t, s in re.findall(r"pts_time:([\d.]+)[\s\S]*?scene_score=([\d.]+)", out)]
@@ -43,7 +45,7 @@ for (t1, s1), (t2, s2) in zip(cuts, cuts[1:]):
         bad.append((t1, s1, sh))
 # frame level: one or two odd frames between two cuts (Yossi 29.43 s scored only 0.11 going in, under any cut threshold).
 # Every frame's change score; two changes >= 0.08 within 3 frames in an otherwise still stretch = a stray frame.
-allf = subprocess.run(["ffmpeg", "-hide_banner", "-i", os.path.join(d, "draft.mp4"), "-t", f"{end:.2f}", "-an", "-vf",
+allf = subprocess.run(["ffmpeg", "-hide_banner", "-i", VID, "-t", f"{end:.2f}", "-an", "-vf",
                        "scale=180:-2,select='gte(scene,0)',metadata=print:file=-", "-f", "null", "-"], capture_output=True, text=True).stdout
 fs = [(float(t), float(v)) for t, v in re.findall(r"pts_time:([\d.]+)[\s\S]*?scene_score=([\d.]+)", allf)]
 for i in range(5, len(fs) - 8):

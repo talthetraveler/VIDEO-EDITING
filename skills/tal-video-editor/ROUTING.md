@@ -8,6 +8,47 @@ This is the one table that decides. Load it for every edit. Everything in it was
 threshold **0.20** — not 0.30, which undercounts badly (it reported Jack Jones
 at 35 cuts/min when the real figure is 103.8).
 
+> **2026-12-09 — what wins.** Section 3 (captions) and parts of section 2 (title pill) and section 5 are OLDER than the
+> CURRENT RECIPE at the top of each format file (2026-12-05) and the TOP LESSONS under it. **Where they disagree, the
+> format file wins.** Use this file to PICK the format; build from the format file.
+
+## -1. WHAT TAL SAYS → FORMAT (phrase router, 2026-12-09)
+
+Decide by the FOOTAGE first; his words break ties. Print `FORMAT: <file> — confidence HIGH|MEDIUM|LOW`.
+
+| Tal says | footage that confirms it | format file(s) |
+|---|---|---|
+| "Nas Daily style" | a script + his to-camera + his B-roll (Israel) | `nas-explainer.md` (target: his "Tal x nvidia in ISRAEL") |
+| "Nas Daily style" | travel footage of a stranger | `narrated-stranger-story.md` |
+| "Nas Daily style" / "explain how X works" | no footage of his | `ai-explainer.md` |
+| "emotional kindness video" | Tal helps ONE person and they talk | `pov-kindness.md` |
+| ″ | a stranger is quietly TESTED and chooses well | `kindness-test.md` (The World Sucks row) |
+| ″ | he helps someone who tells their story | `kindness-test.md` MD Motivator row + `pov-kindness.md` recipe |
+| ″ | many people are given things | `pov-meta-glasses.md` / `giving-things.md` |
+| ″ | no speech, music-led | `emotional-montage.md` |
+| ″ | two cameras on any of the above | add `two-camera-kindness.md` |
+| "POV walk-up", "POV: meeting a…" | Meta glasses, ONE stranger | `pov-walk-up.md` |
+| "Shabbat Shalom montage", "what makes you happy" | Meta glasses, MANY strangers | `pov-meta-glasses.md` + `COMPILATION-ORDER.md` |
+| "like Montana" | (a person, not a format) to camera with receipts → `voiceover-broll.md`; helping someone → `pov-kindness.md`; a carousel → `accords-story-carousel.md`; fast talking head → `social-accords.md` | by footage |
+| "MD Motivator" | his own street footage → `kindness-test.md`; no footage, a story ABOUT him → `ai-explainer.md` | by footage |
+| "The World Sucks" | a stranger tested | `kindness-test.md` |
+| "AI story", "a cool story", "like Yossi Uzan" | no footage, a person's story | `ai-story-reel.md` |
+| "talking to camera with B-roll", "my voice, you do the B-roll" | him to camera | `voiceover-broll.md` |
+| "travel", "Side Quester", "no money", a country | travel footage (never Israel) | `no-money-travel.md` → `no-money-craft.md` → its sub-file |
+| "podcast clip" | someone's podcast | `podcast-rulebook.md` (wins) + `podcast-clip.md` |
+| "two people", "debate", "livestream" | side-by-side speakers | `split-debate.md` |
+| "carousel" | photos/stills | `accords-story-carousel.md` (not the generic toolbox carousel-creator) |
+| "like erez", "fast cuts fast zooms" | any | `erez-fast-cut.md` (min-shot fails by design) |
+| "Ghost Editor", "the gold editorial captions" | POV / street | the matching format above + Ghost Editor (`A:/tools/repos/ghost-editor`, patch `skills/toolbox/patches/ghost-editor.patch`, `"brand": {"capColor": "#FACC27"}`), REPOS.md L1371-1394 |
+| "one-word captions" | any captioned format | the format + `"captionWords": 1` (build-edit) / `"capWords": 1` (phrase-captions); then compare cue count with word count |
+| "make a trial reel" | (a DESTINATION, not a format) | route the footage as usual; on approval deliver to `SHOT IN ISRAEL/FINAL VIDEOS/APPROVED FOR TRIALS` |
+| a reference link + "like this" | any | study it first (section 6, LESSONS L4656), then the nearest format; `copy-video-style` makes a style card |
+| nothing said | classify the footage with section 1 below | — |
+
+Formats with no phrase yet (reach them from the footage): `aesthetic-beat-montage`, `country-template-reels`,
+`name-line-then-places-burst`, `one-take-reveal-pan`, `quote-then-rich-burst`, `years-in-seconds-recap` (travel family,
+via `no-money-travel.md`).
+
 ## 0. THE FIVE STYLES TAL EDITS IN (Tal, 2026-12-05, in his words)
 
 *"We edit videos in a couple styles."* Decide which one from what he hands over:

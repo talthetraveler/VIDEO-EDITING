@@ -1,5 +1,25 @@
 # FORMAT — POV STREET (greetings & questions)
 
+## PRODUCTION WORKFLOW (2026-12-09)
+
+No script; order by `../COMPILATION-ORDER.md`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** Meta-glasses clips of MANY strangers (greetings, "what makes you happy", giving things out).
+- **Footage selection:** one `[question]` + reply unit per stranger; `[laugh]` / `[emotion]` for the reaction; drop
+  "fragment (<1.5 s)" clips. Capture order is NOT the cut order: strongest answer 3rd or 4th, never two similar people in a
+  row, everyone happy (COMPILATION-ORDER.md, recipe 1).
+- **Script / VO:** none. **No TAL VOICE, no narration.**
+- **Inserts:** `make-title.py` white box, black caps, flag emoji, held to the first cut (recipe 3); one 1.3-1.5x punch-in on a
+  name or the key reveal (recipe 6); optional FOLLOW FOR MORE box or the 1 s gold outro.
+- **Captions:** YELLOW ALL CAPS `[252, 254, 0]`, 1-2 words, y 0.75-0.78, one at a time (recipe 4).
+- **Music / SFX:** live voice, **no music**; DPDFNet (recipe 5). Plan `music.policy` "none-format-rule".
+- **Pace:** one stranger per ~1.2-2 s, 15-40 cuts/min, 30-60 s (recipe 1); giving-out montages run 40-55/min (ROUTING §1).
+- **QA extras:** a question and its answer never split; never two similar people in a row; end on the warmest reaction, never
+  a walking shot; selfreview.
+- **Done =** speech at 0.00 on a face mid-approach, a varied run of happy faces, the warmest last.
+- **KEY DIFFERENCES:** vs `pov-walk-up` - many people, one exchange each, 15-40 cuts/min, captions low (0.75-0.78) and 1-2
+  words. vs `pov-kindness` - no single transformation, no cutaways. vs `nas-explainer` - no script, no music, no inserts.
+
 ## CURRENT RECIPE (2026-12-05) — POV many strangers (greetings, questions, giving out things). Evidence below.
 
 One stranger with a full conversation is `pov-walk-up.md` (its recipe is the POV default); helping one person is

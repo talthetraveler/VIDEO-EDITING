@@ -21,6 +21,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, createWriteStream, 
 import { join, dirname, basename } from "node:path";
 import { pipeline } from "node:stream/promises";
 import { Readable } from "node:stream";
+import { enforceQaGate } from "./qa-gate-check.mjs";
 
 const ROOT = "C:/Users/taldo/Downloads/videos to edit/system";
 export const FIO_DIR = join(ROOT, "projects/_frameio");
@@ -236,6 +237,8 @@ export async function download(accountId, fileId, { quality = "proxy", destDir, 
 export async function uploadToFolder(accountId, folderId, filePath, displayName) {
   const size = statSync(filePath).size;
   const name = displayName ?? basename(filePath);
+  // Same QA gate as lib/frameio-deliver.mjs deliver() (2026-12-09): no passing, sha-matched <file>.qa.json, no upload.
+  await enforceQaGate(filePath, { displayName: name, destination: `folder ${folderId}` });
 
   const created = await api(`/accounts/${accountId}/folders/${folderId}/files/local_upload`, {
     method: "POST",

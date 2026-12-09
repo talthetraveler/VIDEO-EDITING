@@ -1,5 +1,51 @@
 # FORMAT — VOICEOVER + B-ROLL (his voice drives, the picture illustrates)
 
+## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
+
+Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
+
+1. Gather B-roll from the words actually spoken, not from a pasted script. — L5186
+2. Say it, see it: each named thing (money, a plan, a camera) is on screen; copy a reference's device, never its shot type. — L5120-5122
+3. Every B-roll shot illustrates the word under it; a place gets a map or real footage. — L4722-4723
+4. A line about going somewhere shows the arrival and life there, not the speaker's photo. — L4983-4986
+5. A photo of the speaker while he speaks goes in SMALL (`inset`), never full screen. — L4725
+6. A country named gets its flag; a key name gets the big gold word. — L5363
+7. "I moved to Israel because..." pattern: the hook is the decision, then credentials with a flag on each country; his own live lines beat VO lines. — L4598-4599
+8. Never add a country he did not say. — L4600
+9. Check every bite's out-point against the next speaker's first word. — L5364
+10. A picture appears once; a bite cut lands in silence. — L4817-4825
+11. In a cut-out or host style, background pictures say the story's point, never the institution's building; kindness pictures pop in FRONT. — L5206-5209
+12. No mid-sentence zoom jumps: one framing per scene, a 12 ms fade on every voice join. — L5210-5211
+13. SFX 5-9 dB under the voice. — L5230
+
+
+
+## PRODUCTION WORKFLOW (2026-12-09)
+
+Script method (when there is a script) and the plan table: `../SCRIPT-TO-SCREEN.md`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.
+
+- **Inputs:** one take of him (or someone) to camera, selfie or studio - that sync sound IS the voiceover - plus his B-roll
+  archive and any receipts (posts, headlines) he supplies.
+- **Footage selection:** the INDEX.md clip with `shot_kind` "talking, mostly continuous speech" is the A-roll. Tag every
+  phrase PIVOT / NOUN / LIST / ABSTRACT / QUOTE / SUBJECT from its words (recipe 1); search B-roll by the noun
+  (`npm run search`, `toolbox/find-broll`); `[place]` / `[stat]` moments owe a flag or a number graphic (recipe 3).
+- **Script / VO:** his own take only; the voice never stops (recipe 7). **TAL VOICE only to patch a missing bridge line, with
+  consent and his yes; it never replaces the take.** A QUOTE is the other side's own clip, uncut (recipe 5).
+- **Inserts:** jump-cut zooms 1.0x / 1.15x on PIVOT (recipe 2); `push.audio` for B-roll over the take; the 16:9 band over blur
+  + `push.nocap` until the receipt card over blurred A-roll is built (recipe "Pipeline"); a flag per country, a graphic per
+  number.
+- **Captions:** `"captionStyle": "nas"`, `"captionKeys": []`, `"capY": 0.61` (his films); no gold key word, one CAPS word at
+  most (recipe 8).
+- **Music / SFX:** a cleared bed ~18 dB under the voice, ducked 9-14 dB under quote clips, faded over the last 4 s; a low boom
+  on each section turn, no whooshes; -14 LUFS, -1 dBTP (recipe 9).
+- **Pace:** ~40-42 cuts/min, median shot ~1 s, 193-199 wpm, A-roll ~30 % (Montana `Ddg_B1-gXCf` 42/min; his films ~40 and ~28).
+- **QA extras:** qa-gate; `min-shot.mjs` fails ~1 s shots by design here (AUDIT finding 7): read it, don't obey it; captions
+  OFF on every quote clip; every NOUN has its literal picture.
+- **Done =** hook in ~1 s on the strongest picture, ends on his face with the thesis line, then (SA) the brand line + 1 s outro.
+- **KEY DIFFERENCES:** vs `nas-explainer` - one continuous take, faster (40 vs 19-34 cuts/min), no title words or flags-as-
+  design, receipts carry the proof. vs `talking-head` - talking-head holds the take with few cutaways. vs `ai-explainer` -
+  his own voice and archive, never an AI narrator.
+
 ## CURRENT RECIPE (2026-12-05) — Talking to camera + B-roll. Read this first; the evidence is below it.
 
 **Input:** him (or someone) talking to camera in one take, selfie or studio; that sync sound IS the voiceover

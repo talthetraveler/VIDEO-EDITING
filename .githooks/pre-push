@@ -16,6 +16,7 @@ while read -r lref lsha rref rsha; do
   while IFS= read -r f; do
     [ -z "$f" ] && continue
     case "$f" in .githooks/*|system/AUDIT-2026-12-09/pipeline.md) continue;; esac   # these files hold the patterns themselves
+    case "$f" in *.env.example) grep -qE "^[A-Z_]+=.+" <(git show "$lsha:$f") && { echo "BLOCKED (env template has values): $f"; fail=1; }; continue;; esac   # key-name template only
     case "$f" in models/faster-whisper-tiny/*) [ "$(git cat-file -s "$lsha:$f" 2>/dev/null || echo 0)" -lt 99000000 ] && continue;; esac   # the one model kept in git on purpose (MIT, <100 MB, plain file)
     if echo "$f" | grep -qiE "$MEDIA|$CONTENT"; then echo "BLOCKED (path): $f"; fail=1; continue; fi
     kb=$(( $(git cat-file -s "$lsha:$f" 2>/dev/null || echo 0) / 1024 ))
