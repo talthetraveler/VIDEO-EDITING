@@ -1,0 +1,104 @@
+{
+ "name": "interaction-wsahara-host",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Payoff in his own words: 'when I tried to give him money, he just didn't want anything... pure kindness'. Opens on 10pm, nowhere to sleep; the host's answer to 'why invite a stranger'; the serial killer joke is cut.",
+ "title": "a man I met five hours earlier hosted me in Western Sahara and refused my money",
+ "title_lines": [
+  "a man I met five hours earlier hosted me in",
+  "Western Sahara and refused my money"
+ ],
+ "title_options": [
+  "pov: you have nowhere to sleep in Western Sahara and a stranger takes you in",
+  "he hosted me for the night and didn't want anything"
+ ],
+ "post_caption": "When I tried to give him money, he just didn't want anything. This is the real Sahara.",
+ "flag": "none",
+ "src": {
+  "0255": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0255.MP4",
+  "0271": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0271.MP4",
+  "0261": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0261.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0255",
+   "in": 0.0,
+   "out": 15.5,
+   "why": "hook: 10pm, no bed, a text, a host, 'sleep at a local family's house in the middle of the Sahara'. Cut before the car/greeting tail",
+   "say": [
+    "So it's 10pm,",
+    "I still didn't know",
+    "where I was going to sleep.",
+    "All of a sudden",
+    "I texted the guy",
+    "that I met at that cafe shop",
+    "around like five hours ago",
+    "and he told me",
+    "he can host me",
+    "for the night.",
+    "So let's go sleep",
+    "at a local family's house",
+    "in the middle of",
+    "the Sahara desert."
+   ]
+  },
+  {
+   "clip": "0271",
+   "in": 7.75,
+   "out": 14.1,
+   "why": "'How are you so nice just to invite me to your home but you don't know me?' Starts after the plan line (inaudible on the final). Cut before the serial-killer joke",
+   "say": [
+    "How are you so nice",
+    "just to like invite me",
+    "to your home",
+    "but you don't know me?",
+    "I don't understand this."
+   ]
+  },
+  {
+   "clip": "0271",
+   "in": 21.5,
+   "out": 38.1,
+   "why": "his answer: 'this is who we are, just love doing good to people'",
+   "say": [
+    "Actually I'm really curious",
+    "because like you're doing this",
+    "with a lot of people.",
+    "Yeah, that's true.",
+    "That's true.",
+    "And this is who we are.",
+    "Just love doing good",
+    "to people and meeting people",
+    "and exchanging experiences."
+   ]
+  },
+  {
+   "clip": "0261",
+   "in": 0.45,
+   "out": 16.4,
+   "why": "payoff and the ending: goodbye, he didn't want anything, 'this is the real Sahara'",
+   "say": [
+    "Yo, I'm so sad",
+    "to say bye to this guy.",
+    "This guy hosted me,",
+    "gave me dinner,",
+    "showed me around,",
+    "brought me to the pier,",
+    "gave me the best experiences",
+    "of my life.",
+    "And when I tried",
+    "to give him money,",
+    "he just didn't want anything.",
+    "He did it out of",
+    "pure kindness.",
+    "This is the real Sahara.",
+    "This is what",
+    "I'm talking about."
+   ]
+  }
+ ]
+}

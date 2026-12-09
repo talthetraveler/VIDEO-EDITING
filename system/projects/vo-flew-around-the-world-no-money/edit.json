@@ -1,0 +1,293 @@
+{
+ "name": "vo-flew-around-the-world-no-money",
+ "text": "I flew around the world with no money, and what happens will shock you. So yeah, I paid for my flights, and there were nights where nobody said yes, but almost everywhere I went, strangers fed me, drove me, and let me sleep in their homes. And it wasn't luck. Most of the time, I paid with my camera. So in China, I walked into a hostel, offered to make them a video, and asked for one thing. But the ones I remember never asked for anything. So when I was riding my motorbike through the north of Vietnam, I stopped at a bonfire in a little village to warm my hands, and they were literally purple, so one of the guys ran inside and came back with gloves. Then in Pakistan, I found the second longest zipline in the country, so I asked the guy there. And in Mauritania, a man I'd known for a few hours let me stay at his place, and left me the key to his apartment. The actual key. The places were incredible, but the people are what shocked me.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 430,
+ "pops": [
+  {
+   "at": "China, I walked",
+   "text": "CHINA",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "Vietnam, I stopped",
+   "text": "VIETNAM",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "Pakistan, I found",
+   "text": "PAKISTAN",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "Mauritania, a man",
+   "text": "MAURITANIA",
+   "color": "yellow",
+   "dur": 0.9
+  }
+ ],
+ "inserts": [
+  {
+   "after": "asked for one thing",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "in": 0.5,
+   "dur": 5.0,
+   "why": "the ask and the yes on camera: two nights free for a video",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.95,
+     "text": "I stay two nights free?"
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.3,
+     "text": "Free?"
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.0,
+     "text": "Yes. Okay."
+    }
+   ]
+  },
+  {
+   "after": "came back with gloves",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8310.MP4",
+   "in": 0.14,
+   "dur": 2.92,
+   "why": "his live reaction as the man walks off after handing him gloves",
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.05,
+     "text": "Just gave me some gloves"
+    },
+    {
+     "t0": 1.05,
+     "t1": 1.72,
+     "text": "What a homie"
+    },
+    {
+     "t0": 1.72,
+     "t1": 2.9,
+     "text": "Thank you, bro"
+    }
+   ]
+  },
+  {
+   "after": "asked the guy there",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803221013_0191_D.MP4",
+   "in": 13.42,
+   "dur": 4.5,
+   "why": "the ask and the man's answer on camera: it's free for you",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 0.95,
+     "text": "How much you need to pay?"
+    },
+    {
+     "t0": 2.98,
+     "t1": 3.7,
+     "text": "I already told you"
+    },
+    {
+     "t0": 3.7,
+     "t1": 4.5,
+     "text": "it's free for you"
+    }
+   ]
+  },
+  {
+   "after": "are what shocked me",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0568.MP4",
+   "in": 12.42,
+   "dur": 2.2,
+   "post": 0.0,
+   "why": "his own line to camera, the payoff of the hook's shock",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.05,
+     "text": "But a stranger is just"
+    },
+    {
+     "t0": 1.05,
+     "t1": 2.1,
+     "text": "a friend you never met before"
+    }
+   ]
+  }
+ ],
+ "tail": 2.6500000000000004,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802142009_0042_D.MP4",
+   "in": 0.5,
+   "x": 0.55,
+   "why": "hook: Tal's face on the plane, between mountains"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803221013_0191_D.MP4",
+   "in": 33.0,
+   "x": 0.5,
+   "at": "will shock you",
+   "why": "flash-forward of the payoff: the zipline man (C0792 was soft, blurdetect 15)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802142009_0042_D.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "at": "So yeah, I paid",
+   "why": "the flight, mountains out of the window"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/729961151641.mp4",
+   "in": 987.0,
+   "x": 0.5,
+   "at": "and there were nights",
+   "why": "the Tet homestay that was closed"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005719_0130_D.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "at": "but almost everywhere",
+   "why": "fed me: the stranger who brought out food"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012426.MP4",
+   "in": 7.0,
+   "x": 0.5,
+   "at": "drove me",
+   "why": "drove me: in a stranger's car in Mongolia"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728132121_0083_D.MP4",
+   "in": 5.0,
+   "x": 0.4,
+   "at": "And it wasn't luck",
+   "why": "paid with my camera: Tal filming"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3704.MP4",
+   "in": 0.3,
+   "at": "So in China",
+   "why": "walking into the hostel"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3706.MP4",
+   "in": 10.65,
+   "at": "offered to make them",
+   "why": "his pitch at the desk"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "in": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250801215215_0011_D.MP4",
+   "in": 23.0,
+   "x": 0.5,
+   "at": "But the ones I remember",
+   "why": "a stranger who only wanted to be his friend"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0005.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "at": "So when I was riding",
+   "why": "riders on the northern bends"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8307.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "at": "I stopped at a bonfire",
+   "why": "the village bonfire, one take that runs on into his purple hand"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8307.MP4",
+   "in": 5.27,
+   "x": 0.5,
+   "at": "and they were literally",
+   "why": "face anchor (~57%): same take continued, his purple hand"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8310.MP4",
+   "in": 0.14,
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803221013_0191_D.MP4",
+   "in": 8.92,
+   "x": 0.6,
+   "at": "Then in Pakistan",
+   "why": "walking up to the zipline, plays straight into the ask"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803221013_0191_D.MP4",
+   "in": 13.42,
+   "x": 0.62
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0787.MP4",
+   "in": 48.0,
+   "x": 0.5,
+   "at": "And in Mauritania",
+   "why": "the man who hosted him, driving"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0590.MP4",
+   "in": 13.0,
+   "x": 0.5,
+   "at": "and left me the key",
+   "why": "Tal in that apartment the same night"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "at": "The places were incredible",
+   "why": "a place: the train across the Sahara"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0919.MP4",
+   "in": 9.5,
+   "x": 0.45,
+   "at": "but the people are",
+   "why": "the people: Suleiman and Tal laughing in the car (C0792 was soft, blurdetect 13)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0568.MP4",
+   "in": 12.42,
+   "x": 0.42,
+   "why": "close, face anchor: crop re-aimed on Tal (frontal at 12.5 s, profile to Mario from 12.9 s); x=0.22 showed only his ear"
+  }
+ ],
+ "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+ "pop_hide_caps": true
+}

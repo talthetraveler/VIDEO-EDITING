@@ -1,0 +1,232 @@
+{
+ "name": "vo-so-i-heard-no-college",
+ "text": "So I heard that apparently, if you decide not to go to college out of high school, and you travel the world with no money instead, you'll end up skating through cities with everything you own on your back, sleeping wherever someone says yes, and you might end up meeting a family in Pakistan who adopts you for the day. So they took us down into the city with them, Then they drove us up to their favorite viewpoint, and fed us lunch, and when we said goodbye at their house, So yeah, that's what can happen if you don't go to college out of high school, ",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {
+  "you'll end up skating": 0.45
+ },
+ "tail": 4.4,
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "in Pakistan",
+   "text": "PAKISTAN",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "at": "if you decide",
+   "kind": "whoosh",
+   "off": -0.05
+  },
+  {
+   "at": "and you travel",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/v4-nocollege-map.sfx.wav",
+   "off": -0.06,
+   "db": 0,
+   "len": 4.8
+  }
+ ],
+ "inserts": [
+  {
+   "after": "adopts you for the day",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+   "in": 0.0,
+   "dur": 6.85,
+   "why": "the payoff of the hearsay, in his own voice on camera: adopted by a family he met at a hotel",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.58,
+     "text": "So today we got adopted"
+    },
+    {
+     "t0": 1.58,
+     "t1": 2.86,
+     "text": "by a Pakistani family"
+    },
+    {
+     "t0": 2.86,
+     "t1": 4.66,
+     "text": "that we randomly met at a hotel"
+    },
+    {
+     "t0": 4.66,
+     "t1": 6.85,
+     "text": "where we stayed and made videos"
+    }
+   ]
+  },
+  {
+   "after": "into the city with them",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804162751_0254_D.MP4",
+   "in": 7.5,
+   "dur": 5.4,
+   "why": "no plan for the night, and the kids next to him: 'my two new Pakistani siblings'",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.6,
+     "text": "We don't know where"
+    },
+    {
+     "t0": 1.6,
+     "t1": 2.2,
+     "text": "we're gonna be sleeping tonight,"
+    },
+    {
+     "t0": 2.2,
+     "t1": 2.96,
+     "text": "but we'll figure it out"
+    },
+    {
+     "t0": 2.96,
+     "t1": 5.4,
+     "text": "These are my two new Pakistani siblings"
+    }
+   ]
+  },
+  {
+   "after": "goodbye at their house",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804191111_0277_D.MP4",
+   "in": 16.3,
+   "dur": 1.5,
+   "why": "the goodbye at the gate, his own words",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.5,
+     "text": "My Pakistani mother!"
+    }
+   ]
+  },
+  {
+   "after": "if you don't go to college out of high school",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+   "in": 19.6,
+   "dur": 4.15,
+   "post": 0.2,
+   "why": "ends on his own line to camera: the resolution",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.76,
+     "text": "This is amazing"
+    },
+    {
+     "t0": 0.76,
+     "t1": 2.4,
+     "text": "This is why we travel"
+    },
+    {
+     "t0": 2.4,
+     "t1": 4.15,
+     "text": "for moments like this"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/nocollege_open.mp4",
+   "in": 0.0,
+   "why": "hook: Tal standing on camera (still, slow push) as the hearsay starts"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/nocollege_colleges.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "at": "if you decide",
+   "why": "generic college cards fly away: not going to college (no real names or crests)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/v4-nocollege-map.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "at": "and you travel",
+   "why": "gfx-kit map-route, skateboard riding the line, ends on Pakistan (illustrative order)"
+  },
+  {
+   "clip": "A:/COPY 12/EUROPE TRIP GRADUATION/paris.. south of france/sony videos/MAH00125.MP4",
+   "in": 0.5,
+   "at": "you'll end up skating",
+   "why": "his feet on the board in Paris (sharp; the Istanbul skate take was soft)"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250817231318_0643_D.MP4",
+   "in": 11.2,
+   "at": "sleeping wherever",
+   "why": "the room a stranger gave him in Oman, mattresses on the floor"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804162751_0254_D.MP4",
+   "in": 13.0,
+   "at": "and you might end up",
+   "why": "the family's kids in the car with him: the family named on the line"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804165448_0255_D.MP4",
+   "in": 0.3,
+   "at": "So they took us",
+   "why": "the road down into the city from the car"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804162751_0254_D.MP4",
+   "in": 7.5
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+   "in": 15.6,
+   "at": "Then they drove us",
+   "why": "the viewpoint terrace where they had lunch"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804191111_0277_D.MP4",
+   "in": 14.2,
+   "at": "and when we said goodbye",
+   "why": "their house gate, continuous into the goodbye"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804191111_0277_D.MP4",
+   "in": 16.3
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804174628_0258_D.MP4",
+   "in": 13.5,
+   "at": "So yeah, that's what",
+   "why": "the valley view he hitchhiked into next"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+   "in": 19.6
+  }
+ ],
+ "pop_hide_caps": true,
+ "allow_short": true
+}

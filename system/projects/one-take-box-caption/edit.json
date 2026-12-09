@@ -1,0 +1,21 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808222901_0780_D.MP4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808222901_0780_D.MP4",
+   "ss": 0.0,
+   "dur": 21.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "overlay": "overlay.png"
+  }
+ ],
+ "stills": false
+}

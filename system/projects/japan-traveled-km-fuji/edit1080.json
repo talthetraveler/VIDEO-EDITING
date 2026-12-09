@@ -1,0 +1,111 @@
+{
+ "out": "A:/CLAUDE WORK/reels/shorts/work/final/japan-traveled-km-fuji/raw.mp4",
+ "w": 1080,
+ "h": 1920,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/De93WpLtWzO.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/japan/sony videos/MAH05331.MP4",
+   "ss": 5.5,
+   "dur": 2.13,
+   "x": 0.5,
+   "rotate": 270,
+   "why": "HOOK, moving: snow monkey close-up (Sony video, stored sideways, rotated)",
+   "overlay": "overlay1080.png"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05327.jpg",
+   "ss": 0,
+   "dur": 0.74,
+   "x": 0.5,
+   "why": "DSC05327: face with rope, portrait"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05318.jpg",
+   "ss": 0,
+   "dur": 0.6,
+   "x": 0.34,
+   "why": "DSC05318: steam, monkey on rock"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05329.jpg",
+   "ss": 0,
+   "dur": 0.66,
+   "x": 0.5,
+   "why": "DSC05329: close face"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05325.jpg",
+   "ss": 0,
+   "dur": 0.67,
+   "x": 0.26,
+   "why": "DSC05325: sitting by pool"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05311.jpg",
+   "ss": 0,
+   "dur": 0.67,
+   "x": 0.34,
+   "why": "DSC05311: back view in steam"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05330.jpg",
+   "ss": 0,
+   "dur": 0.63,
+   "x": 0.5,
+   "why": "DSC05330: close face"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05326.jpg",
+   "ss": 0,
+   "dur": 0.7,
+   "x": 0.5,
+   "why": "DSC05326: on rock"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05323.jpg",
+   "ss": 0,
+   "dur": 0.67,
+   "x": 0.5,
+   "why": "DSC05323: sitting, portrait"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05313.jpg",
+   "ss": 0,
+   "dur": 0.7,
+   "x": 0.26,
+   "why": "DSC05313: steam rock"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05309.jpg",
+   "ss": 0,
+   "dur": 0.63,
+   "x": 0.58,
+   "why": "DSC05309: monkey in the pool"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05324.jpg",
+   "ss": 0,
+   "dur": 0.63,
+   "x": 0.5,
+   "why": "DSC05324: sitting, portrait"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05319.jpg",
+   "ss": 0,
+   "dur": 0.67,
+   "x": 0.34,
+   "why": "DSC05319: steam, standing"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/talk-japan/mk/DSC05328.jpg",
+   "ss": 0,
+   "dur": 0.6,
+   "x": 0.5,
+   "why": "DSC05328: close face, last shot (sharp)"
+  }
+ ]
+}

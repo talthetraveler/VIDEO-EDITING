@@ -1,0 +1,35 @@
+{
+ "name": "interaction-hosp-pakistan-adopted",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A family they met at a hotel takes them into the mountains for the day, feeds them lunch, and is called mother at the goodbye. No money changes hands.",
+ "title": "a Pakistani family I met at a hotel adopted us for the day 🇵🇰",
+ "title_lines": ["a Pakistani family I met at a hotel", "adopted us for the day"],
+ "title_options": [
+  "pov: a Pakistani family you just met takes you to their favorite places 🇵🇰",
+  "my Pakistani mother 🇵🇰"
+ ],
+ "post_caption": "This is why we travel for moments like this.",
+ "flag": "pakistan",
+ "src": {
+  "0257": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804171858_0257_D.MP4",
+  "0254": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804162751_0254_D.MP4",
+  "0277": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804191111_0277_D.MP4"
+ },
+ "beats": [
+  {"clip": "0257", "in": 0.0, "out": 6.95, "x": 0.3, "why": "hook: today we got adopted by a Pakistani family we met at a hotel",
+   "say": ["Alright, so today", "we got adopted", "by a Pakistani family", "that we randomly met", "at a hotel where we stayed", "and made videos for them."]},
+  {"clip": "0254", "in": 0.75, "out": 15.5, "layout": "middle", "why": "the family drives them down into the city, no plan for the night. Ends on 'my two new Pakistani siblings'",
+   "say": ["Alright, so the family", "that we met at the hotel,", "they're taking us down", "into the city right now", "with them.", "We'll see what happens next,", "where we're gonna end up.", "We don't know where we're", "gonna be sleeping tonight,", "but we'll figure it out.", "These are my two new", "Pakistani siblings."]},
+  {"clip": "0257", "in": 12.4, "out": 19.65, "x": 0.45, "why": "the viewpoint and lunch with them",
+   "say": ["Right now they brought us", "to this amazing viewpoint", "and they brought us", "to have some lunch with them."]},
+  {"clip": "0257", "in": 19.65, "out": 23.75, "x": 0.45, "zoom": 1.25, "why": "punch-in: This is why we travel",
+   "say": ["And this is amazing.", "This is why we travel", "for moments like this."]},
+  {"clip": "0277", "in": 8.95, "out": 17.85, "x": 0.45, "why": "goodbye to the family that adopted us. Ends on 'My Pakistani mother!'",
+   "say": ["We're at his house.", "So we're gonna say bye", "to our family", "that kind of adopted us", "and we're gonna start", "hitchhiking towards Pasu,", "which is one of the", "most beautiful places", "in the world.", "My Pakistani mother!"]}
+ ]
+}

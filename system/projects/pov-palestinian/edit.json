@@ -1,0 +1,320 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "palestinian": "Palestinian",
+  "habibi": "Habibi",
+  "west bank": "West Bank",
+  "god": "God",
+  "abrahamic": "Abrahamic",
+  "bro.": "bro",
+  "they so good": "they're so good"
+ },
+ "title": "POV: MEETING A PALESTINIAN\nWHO WANTS TO LIVE IN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_PALESTINIAN_RAW.mp4",
+ "beats": [
+  [
+   "local-7c2967624adfa5b7",
+   2.85,
+   3.85,
+   0.5,
+   "Salam alaikum.",
+   null,
+   {
+    "nocap": true,
+    "keepIn": true,
+    "keepOut": true
+   }
+  ],
+  [
+   "local-7c2967624adfa5b7",
+   5.25,
+   13.56,
+   0.5,
+   "how are you my brother alhamdulillah how are you i'm all good man are you muslim yeah muslim nice to meet you bro i'm jewish nice to meet you nice to meet you my brother",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-7c2967624adfa5b7",
+   13.56,
+   16.658,
+   0.5,
+   "i wanted to ask you do you think muslims and jews are similar",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-7c2967624adfa5b7",
+   16.658,
+   23.046,
+   0.5,
+   "yeah of course we have abrahamic religion and we have follow the same god we have one god",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.428,
+    "y": 0.438
+   }
+  ],
+  [
+   "local-7c2967624adfa5b7",
+   23.754,
+   30.481,
+   0.5,
+   "i feel like the world tries to divide us especially through social media and people have forgotten how similar we are and we're all human beings",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-7c2967624adfa5b7",
+   45.893,
+   50.2,
+   0.5,
+   "are you from israel actually i'm from west bank you're from the west bank you're palestinian",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.432,
+    "y": 0.469,
+    "keepOut": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   1.292,
+   6.865,
+   0.5,
+   "What are you doing in Israel? Actually, I'm working. I want to live here. You want to live in Israel?",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.476,
+    "y": 0.409
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   30.128,
+   32.02,
+   0.5,
+   "What were you taught in school in the West Bank?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   43.201,
+   46.539,
+   0.5,
+   "Wait, you were taught to hate Jews in school? Unfortunately, yeah.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.491,
+    "y": 0.445
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   47.501,
+   50.3,
+   0.5,
+   "And when you came to Israel the first time, what surprised you the most?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   51.301,
+   54.87,
+   0.5,
+   "The most thing that surprised me is how the people treat me,",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.439,
+    "y": 0.446
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   56.997,
+   58.219,
+   0.5,
+   "they were too nice.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.414,
+    "y": 0.44
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   58.77,
+   60.325,
+   0.5,
+   "They were nice to you even though you're Palestinian?",
+   null,
+   {
+    "nocap": true,
+    "keepIn": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   62.491,
+   64.403,
+   0.5,
+   "why should I hate these people They so good",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.428,
+    "y": 0.438
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   74.199,
+   78.08,
+   0.5,
+   "people start meeting each other then they can realize how similar we actually are",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   79.14,
+   80.501,
+   0.5,
+   "at the end we all have the same blood",
+   null,
+   {
+    "nocap": true,
+    "keepIn": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   89.316,
+   90.75,
+   0.5,
+   "what is your message to the world",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   103.238,
+   107.45,
+   0.5,
+   "i feel like we can live in peace as long as we both respect each other",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   118.628,
+   120.512,
+   0.5,
+   "at the end we're all family bro.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3f14334c7d2678cd",
+   120.56,
+   123.73,
+   0.5,
+   "Habibi. Maybe we eat hummus one day together.",
+   null,
+   {
+    "nocap": true,
+    "keepIn": true
+   }
+  ]
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "name": "interaction-pak-hotel-owner",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "A hotel owner offers two travellers a free room before they offer anything. He asks why, she says what's the harm, my rooms are empty, and then he won't take it without giving a reel back.",
+ "title": "pov: you ask a hotel owner in Pakistan why strangers sleep for free 🇵🇰",
+ "title_lines": [
+  "pov: you ask a hotel owner",
+  "in Pakistan why strangers",
+  "sleep for free"
+ ],
+ "title_options": [
+  "pov: you ask a hotel owner in Pakistan why strangers sleep for free 🇵🇰",
+  "my rooms are empty 🇵🇰",
+  "But why? 🇵🇰"
+ ],
+ "post_caption": "But why?",
+ "flag": "pakistan",
+ "src": {
+  "0218": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804000733_0218_D.MP4",
+  "0223": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804001341_0223_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0218",
+   "in": 0.0,
+   "out": 19.4,
+   "zoom": 1.3,
+   "x": 0.53,
+   "y": 0.42,
+   "why": "the offer and his question. Opens at the head of the file, on her first word. Stops before 'and they are just, you know'",
+   "say": [
+    "come and stay with us",
+    "and do whatever\nyou want to do",
+    "But like before\neven offering videos",
+    "you offered us a place\nto stay here complimentary",
+    "but why?",
+    "So we do that a lot",
+    "I get a lot of students\nwho are traveling through",
+    "who sometimes don't\nhave enough money"
+   ]
+  },
+  {
+   "clip": "0218",
+   "in": 25.36,
+   "out": 43.85,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.42,
+   "why": "her reason, in her own words",
+   "say": [
+    "So sometimes\nwe open up our doors",
+    "What's the harm?",
+    "My rooms are empty, right?",
+    "Right now if I have\ntwo rooms empty",
+    "what does it matter",
+    "if somebody comes\nand sleeps in it?",
+    "It's not going to\ncost me anything",
+    "more than just\nthe laundry cost",
+    "Right?"
+   ]
+  },
+  {
+   "clip": "0218",
+   "in": 43.85,
+   "out": 46.9,
+   "zoom": 1.0,
+   "x": 0.42,
+   "y": 0.5,
+   "why": "her joke lands, the camera swings to Tal laughing. Same shot, reframed inside the swing. Stops before 'But... no'",
+   "say": [
+    "Which may be\nvery expensive"
+   ]
+  },
+  {
+   "clip": "0223",
+   "in": 0.0,
+   "out": 23.58,
+   "zoom": 1.2,
+   "x": 0.45,
+   "y": 0.42,
+   "why": "he won't take it for nothing, she settles it at one reel. One unbroken shot. Stops where she starts 'so you know, this year has been really bad'",
+   "say": [
+    "Can't accept anything\nfor free, I'm sorry",
+    "One reel in exchange\nfor a free night's stay?",
+    "Or if you want\nlike three reels",
+    "~and drone pictures\nand a lot more content?",
+    "~One reel, one night's stay\nis perfectly fine",
+    "Okay, so we'll make\none reel for you",
+    "in exchange for\none night's stay",
+    "~In our room",
+    "That works for you?",
+    "Because we cannot",
+    "even though you just\noffered us to stay for free",
+    "without making anything",
+    "we cannot do that"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0223",
+   "t0": 7.14,
+   "t1": 10.0,
+   "text": "and drone pictures\nand a lot more content?"
+  },
+  {
+   "clip": "0223",
+   "t0": 10.05,
+   "t1": 12.5,
+   "text": "One reel, one night's stay\nis perfectly fine"
+  }
+ ]
+}

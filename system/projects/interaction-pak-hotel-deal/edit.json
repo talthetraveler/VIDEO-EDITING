@@ -1,0 +1,135 @@
+{
+ "why_this_one": "Viral-clip pass 2026-11-11. Pakistan, 2025-08-09 01:02 (GoPro, hotel in Lahore): Tal, still shaking, explains the deal he just closed with a hotel owner: paid 25,000 rupees, two nights free, then a luxury apartment with all meals. The hook is the first sentence. B-roll is Tal's own footage of that same hotel (0797 the owner's office, recorded in the meeting itself; 0804 the corridor and lobby, next morning). Clip starts at 0.00 with his first word, so there is no 0.12 s lead on the hook (the recording began mid-word). Nothing negative.",
+ "title": "pov: you walk into a hotel, ask for the owner, and leave with a paid deal 🇵🇰",
+ "title_lines": [
+  "pov: you walk into a hotel, ask for the owner,",
+  "and leave with a paid deal"
+ ],
+ "title_options": [
+  "pov: you walk into a hotel, ask for the owner, and leave with a paid deal 🇵🇰",
+  "do you guys understand what just happened? 🇵🇰",
+  "I asked a hotel owner for a deal and he said yes 🇵🇰"
+ ],
+ "post_caption": "This is crazy.",
+ "flag": "pakistan",
+ "src": {
+  "0803": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250809010206_0803_D.MP4",
+  "0804": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250809114202_0804_D.MP4",
+  "0797": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250809000649_0797_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0803",
+   "in": 0.0,
+   "out": 4.19,
+   "x": 0.5,
+   "why": "HOOK on his face: 'Do you guys understand what just happened? Because I'm shocked'. Starts at the clip start (first word is at 0.00). Out in the 4.02-4.36 gap",
+   "say": [
+    "Do you guys",
+    "understand",
+    "what just happened?",
+    "Because I'm shocked",
+    "Okay, I arrived",
+    "to this hotel"
+   ]
+  },
+  {
+   "clip": "0803",
+   "in": 4.19,
+   "out": 7.62,
+   "x": 0.5,
+   "why": "'I told them I want to speak to the owner, they said come with me, I ran up' over the corridor, B-roll 0804 (hotel corridor, no face). Out in the 7.29-7.96 gap",
+   "say": [
+    "I told them",
+    "I want to speak",
+    "to the owner",
+    "They said,",
+    "come with me",
+    "I ran up"
+   ],
+   "picture": {
+    "clip": "0804",
+    "in": 15.5,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0803",
+   "in": 7.62,
+   "out": 10.14,
+   "x": 0.5,
+   "why": "'I sat here with the meeting with the owner' over the owner's office, B-roll 0797 (recorded in that meeting; the owner in red, Tal's arm cropped out by x 0.6). Out in the 9.97-10.31 gap",
+   "say": [
+    "I sat here",
+    "with the meeting",
+    "with the owner"
+   ],
+   "picture": {
+    "clip": "0797",
+    "in": 14.0,
+    "x": 0.6,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0803",
+   "in": 10.14,
+   "out": 16.31,
+   "x": 0.5,
+   "why": "the deal, on his face: closed it, 25,000 local currency (his words), two nights free. Out in the 16.05-16.57 gap",
+   "say": [
+    "I closed the deal",
+    "I'm getting paid",
+    "25,000 local currency",
+    "I'm staying in this hotel",
+    "for two nights",
+    "for free"
+   ]
+  },
+  {
+   "clip": "0803",
+   "in": 16.31,
+   "out": 20.4,
+   "x": 0.5,
+   "why": "'It's not that nice. Then his luxury apartment' over the lobby, B-roll 0804 (the lobby with a man at the desk). Out inside the long 19.78-21.07 gap",
+   "say": [
+    "It's not that nice",
+    "And then I'm going",
+    "to his luxury apartment",
+    "So I'm going",
+    "to be staying there"
+   ],
+   "picture": {
+    "clip": "0804",
+    "in": 26.0,
+    "x": 0.6,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0803",
+   "in": 20.4,
+   "out": 28.3,
+   "x": 0.5,
+   "why": "PAYOFF on his face: everything paid, breakfast, lunch and dinner, and he is paid; 'This is crazy' twice. Out in the 28.12-28.37 gap, after the last word",
+   "say": [
+    "Everything's paid for",
+    "Breakfast, lunch,",
+    "and dinner",
+    "And I'm getting paid",
+    "This is crazy",
+    "This is crazy"
+   ]
+  }
+ ],
+ "name": "interaction-pak-hotel-deal",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0
+}

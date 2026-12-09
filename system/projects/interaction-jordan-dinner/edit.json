@@ -1,0 +1,182 @@
+{
+ "name": "interaction-jordan-dinner",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Three acts of kindness in one night: a ride far out of their way, food, and a goodbye with hugs at a car window. 'You are the destination' says the idea out loud.",
+ "title": "pov: strangers in Jordan take you to dinner 🇯🇴",
+ "title_lines": [
+  "pov: strangers in Jordan",
+  "take you to dinner"
+ ],
+ "title_options": [
+  "pov: strangers in Jordan take you to dinner 🇯🇴",
+  "You are the destination 🇯🇴",
+  "I never forget Jordan because of you guys 🇯🇴"
+ ],
+ "post_caption": "I never forget Jordan because of you guys.",
+ "flag": "jordan",
+ "src": {
+  "1843": "A:/COPY 12/Jordan q/goprp VLOG/GX011843.MP4",
+  "1844": "A:/COPY 12/Jordan q/goprp VLOG/GX011844.MP4",
+  "1845": "A:/COPY 12/Jordan q/goprp VLOG/GX011845.MP4",
+  "0473": "A:/COPY 12/Jordan q/Meta ray/IMG_0473.MOV",
+  "9954": "A:/COPY 12/Jordan q/Meta ray/IMG_9954.MOV"
+ },
+ "beats": [
+  {
+   "clip": "1843",
+   "in": 5.3,
+   "out": 12.45,
+   "why": "the line, in the dark of the car. Cropped to the two faces | MIDDLE 2026-11-02: the crop showed the dark side of the car, not the man saying the destination line",
+   "layout": "middle"
+  },
+  {
+   "clip": "0473",
+   "in": 20.42,
+   "out": 22.65,
+   "why": "out of the car, the lights, on the way to food",
+   "say": [
+    "Check this out",
+    "we're going right now\nto have some food"
+   ]
+  },
+  {
+   "clip": "1844",
+   "in": 12.3,
+   "out": 19.0,
+   "x": 0.5,
+   "why": "his friend says it straight to camera. Leaves out the names and the 16 km",
+   "say": [
+    "~We're",
+    "telling them not to do this",
+    "because they've been\nvery very kind for us",
+    "the entire day",
+    "But hey, free food\nis free food"
+   ]
+  },
+  {
+   "clip": "9954",
+   "in": 0.0,
+   "out": 3.02,
+   "why": "inside the shop. Stops before where-we-sleep",
+   "say": [
+    "So this guy just brought us\nall the way here",
+    "to get us some food"
+   ]
+  },
+  {
+   "clip": "9954",
+   "in": 33.74,
+   "out": 42.3,
+   "why": "the host choosing the food. Stops before 'hey man, stop recording'",
+   "say": [
+    "Local is the best",
+    "The best shawarma?",
+    "Yeah, the best shawarma",
+    "There's chicken, there's meat",
+    "Wow"
+   ],
+   "denoise": 0,
+   "denoise_note": "lighter after the word check: lines the checks heard before were missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "1845",
+   "in": 0.88,
+   "out": 5.95,
+   "layout": "middle",
+   "why": "dropped off, what they were given",
+   "denoise": 0,
+   "denoise_note": "lighter after the word check: lines the checks heard before were missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "1845",
+   "in": 10.85,
+   "out": 25.38,
+   "layout": "middle",
+   "why": "the goodbye: hugs at the car window, ends at the head of the file's last word"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "1843",
+   "t0": 5.55,
+   "t1": 7.6,
+   "text": "The beauty, the kindness\nof the Jordan people"
+  },
+  {
+   "clip": "1843",
+   "t0": 8.05,
+   "t1": 8.95,
+   "text": "This is what we're for"
+  },
+  {
+   "clip": "1843",
+   "t0": 9.4,
+   "t1": 10.35,
+   "text": "You're the destination"
+  },
+  {
+   "clip": "1843",
+   "t0": 10.4,
+   "t1": 12.0,
+   "text": "Not Wadi Rum, not Petra"
+  },
+  {
+   "clip": "1845",
+   "t0": 1.0,
+   "t1": 3.45,
+   "text": "From this point we'll figure it out\nbut we just got dropped off"
+  },
+  {
+   "clip": "1845",
+   "t0": 3.5,
+   "t1": 4.9,
+   "text": "They gave us some food"
+  },
+  {
+   "clip": "1845",
+   "t0": 5.0,
+   "t1": 5.7,
+   "text": "They gave us that"
+  },
+  {
+   "clip": "1845",
+   "t0": 11.0,
+   "t1": 12.8,
+   "text": "You are number one in Jordan"
+  },
+  {
+   "clip": "1845",
+   "t0": 14.2,
+   "t1": 15.1,
+   "text": "Really, I mean this"
+  },
+  {
+   "clip": "1845",
+   "t0": 15.6,
+   "t1": 17.2,
+   "text": "I must shake your hand"
+  },
+  {
+   "clip": "1845",
+   "t0": 19.3,
+   "t1": 20.6,
+   "text": "I never forget Jordan"
+  },
+  {
+   "clip": "1845",
+   "t0": 21.2,
+   "t1": 23.2,
+   "text": "I never forget Jordan\nbecause of you guys"
+  },
+  {
+   "clip": "1845",
+   "t0": 24.5,
+   "t1": 25.3,
+   "text": "Really"
+  }
+ ]
+}

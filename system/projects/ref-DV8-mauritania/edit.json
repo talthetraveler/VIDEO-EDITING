@@ -1,0 +1,119 @@
+{
+ "name": "ref-DV8-mauritania",
+ "format": "pov-song-montage (DV8-j_CDt0m)",
+ "bpm": 120,
+ "look": "none",
+ "title": "POV: you go to Mauritania with no plan",
+ "title_lines": [
+  "POV: you go to Mauritania",
+  "with no plan"
+ ],
+ "flag": "mauritania",
+ "title_y": 290,
+ "title_size": 76,
+ "title_hold": 3.0,
+ "references_used": [
+  "DV8-j_CDt0m"
+ ],
+ "strategy": "frame 1 = Tal in the robe laughing (the pov), Mario and the truck, the camel market, the people, then the iron ore train as one of the happy moments, ending standing on the wagon",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0533.MP4",
+   "in": 1.0,
+   "hb": 6,
+   "why": "frame 1 = the pov: Tal in a local robe, laughing; title on"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0524.MP4",
+   "in": 2.0,
+   "hb": 6,
+   "why": "Mario at his truck the first night; title on",
+   "x": 0.4
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0580.MP4",
+   "in": 8.6,
+   "hb": 5,
+   "why": "Mario grinning, Tal driving his car",
+   "x": 0.6
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0564.MP4",
+   "in": 4.5,
+   "hb": 4,
+   "why": "driving onto the beach at night (C0561 was soft: blurdetect 11-22)"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0787.MP4",
+   "in": 10.5,
+   "hb": 5,
+   "why": "Mario driving the next day",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0769.MP4",
+   "in": 0.3,
+   "hb": 5,
+   "why": "on the back of the truck into the camel market (wide)",
+   "x": 0.4,
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0831.MP4",
+   "in": 39.5,
+   "hb": 5,
+   "why": "after the camel-milk sip"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3890.MP4",
+   "in": 20.0,
+   "hb": 5,
+   "why": "making tea in a hut with a local, no shared language"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0919.MP4",
+   "in": 9.5,
+   "hb": 5,
+   "why": "Suleiman, two hours from strangers to friends",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0924.MP4",
+   "in": 3.4,
+   "hb": 5,
+   "why": "arriving in Chinguetti before sunset (in moved past a motion-blurred first frame)",
+   "x": 0.4,
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 3.0,
+   "hb": 5,
+   "why": "drone: the train across the Sahara",
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102605_0538_D.MP4",
+   "in": 5.0,
+   "hb": 5,
+   "why": "'makana, makana': laughing with the riders"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316130159_0594_D.MP4",
+   "in": 10.0,
+   "hb": 5,
+   "why": "lying on the ore, a taxi driving beside the train",
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "in": 21.5,
+   "hb": 8,
+   "why": "the ending image: standing on the wagon in the Sahara",
+   "look": "B"
+  }
+ ],
+ "bed": "none: silent slot, the coordinator adds one joyful pop song (about 120 BPM) at delivery; all clip audio muted, no SFX, no captions",
+ "not_used": "no boarding clips (IO C0100-C0104, IC IMG_4018: Tal's call list), no Dakhla or border clips, no C0544, no 0567 (the worker angry at them), no 0540 (sideways)",
+ "qa": "2026-11-11: blurdetect on 3 frames per shot (higher = softer; flagged mean > 11 or any > 14); C0561 and C0792 dropped/replaced as soft"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "mont-reveal-tumpak-sewu",
+ "frame_io_name": "POV YOU ARRIVE AT TUMPAK SEWU.mp4",
+ "format": "formats/country-template-reels.md, recipe 3 (tiktok aidan.cottar 7693943349891304717 one-take selfie reveal; Tal: 'like for skateboarding or traveling')",
+ "references_used": [
+  "tiktok-aidan-7693943349891304717",
+  "DeyXUv9uY4k"
+ ],
+ "bpm": 96,
+ "look": "none",
+ "dark_floor": 40,
+ "music": {
+  "mood": "slowed, wistful/emotional (reference 'win again - slowed' ~96 BPM, not reused); ducked under Tal's line",
+  "bpm": 96,
+  "beat_grid_needed": true
+ },
+ "title_style": "pov_small",
+ "title_lines": [
+  "pov: you arrive at one of",
+  "Indonesia's biggest waterfalls"
+ ],
+ "title_y": 600,
+ "title_in": 0.0,
+ "title_hold": 999,
+ "title_variants": {
+  "serif_big": [
+   "I found Indonesia's",
+   "most epic waterfall"
+  ],
+  "cond_stroke": [
+   "POV: YOU ARRIVE AT TUMPAK SEWU"
+  ]
+ },
+ "beats": [
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/A9807408-7DFB-4CD2-9175-EC188A232903.MP4",
+   "in": 0.0,
+   "fr": 450,
+   "audio": true,
+   "why": "ONE TAKE: Tal selfies 'Welcome to Tumpak Sewu... Ready? Three, two, one. Wow. Alhamdulillah' (transcript A9807408, 16 s) and swings to the falls. Whole clip, audio kept. Transcript spelled it 'Tupac Seoul': place name from the drone folder DJI_0750-0768 (Tumpak Sewu). Confirm the place name and the reveal swing by eye."
+  }
+ ]
+}

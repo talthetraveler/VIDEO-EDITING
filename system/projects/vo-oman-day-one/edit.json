@@ -1,0 +1,462 @@
+{
+ "name": "vo-oman-day-one",
+ "reference": "DLOes8Os3oO (Donta' Broussard, 'Day 1 as an American in Iran'): G2 slow day story, title on top over the first shot, VO + live moments",
+ "text": "I landed in Oman with no plan and no bed, and this is day one. So I grabbed my skateboard, and the first car stopped. Then I walked into a coffee shop, and offered them a video for a meal. The next restaurant said no too. Then one place put the owner on the phone. So I hitchhiked out of the city, one ride at a time. To get into the canyon, you take a little boat across the water, but I had no money for the ticket. Then a forty-five minute hike, and a swim through the pools. And that was only day one.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 46,
+ "cap_stroke": 3,
+ "cap_words": 4,
+ "hook": "Day 1 in Oman with no money",
+ "hook_key": "OMAN",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "breaths": {},
+ "tail": 0.6,
+ "pops": [],
+ "sfx": [],
+ "allow_short": true,
+ "inserts": [
+  {
+   "after": "this is day one",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 0.0,
+   "dur": 9.1,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.9,
+     "text": "I'm honestly so hungry right now"
+    },
+    {
+     "t0": 2.3,
+     "t1": 4.5,
+     "text": "I don't even know what I'm gonna do"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.95,
+     "text": "where I'm gonna sleep"
+    },
+    {
+     "t0": 5.95,
+     "t1": 7.4,
+     "text": "but I got no money"
+    },
+    {
+     "t0": 7.44,
+     "t1": 9.05,
+     "text": "literally zero dollars"
+    }
+   ],
+   "why": "LIVE 1: his own words at Muscat airport, 09:11, before anything happened (Groq 0.00-9.24)"
+  },
+  {
+   "after": "the first car stopped",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091645_0317_D.MP4",
+   "in": 0.2,
+   "dur": 7.1,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.6,
+     "text": "This amazing guy from Bangladesh"
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.05,
+     "text": "he picked me up"
+    },
+    {
+     "t0": 3.05,
+     "t1": 4.1,
+     "text": "This best guy from Bangladesh"
+    },
+    {
+     "t0": 4.1,
+     "t1": 5.85,
+     "text": "Number one Bangladeshi"
+    },
+    {
+     "t0": 5.85,
+     "t1": 7.0,
+     "text": "Thank you, thank you"
+    }
+   ],
+   "why": "LIVE 2: the first ride out of the airport, in the car, the driver beside him (Groq 0.26-7.24)"
+  },
+  {
+   "after": "a video for a meal",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100248_0325_D.MP4",
+   "in": 5.85,
+   "dur": 4.75,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 2.6,
+     "text": "Alright, got my first rejection"
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.65,
+     "text": "Now I'm on to the next place"
+    }
+   ],
+   "why": "LIVE 3: walking out of the coffee shop after the first no (Groq 5.96-10.48)"
+  },
+  {
+   "after": "said no too",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101224_0329_D.MP4",
+   "in": 0.05,
+   "dur": 5.9,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.6,
+     "text": "I got rejected"
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.5,
+     "text": "Now I gotta go to the next place"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.35,
+     "text": "I'm hungry"
+    },
+    {
+     "t0": 4.35,
+     "t1": 5.8,
+     "text": "I'm super hungry"
+    }
+   ],
+   "why": "LIVE 4: the low point under the blue canopy (Groq 0.16-5.80)"
+  },
+  {
+   "after": "the owner on the phone",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+   "in": 156.42,
+   "dur": 10.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.48,
+     "text": "The reason my price is so low"
+    },
+    {
+     "t0": 2.48,
+     "t1": 4.6,
+     "text": "is because this includes a free meal"
+    },
+    {
+     "t0": 5.58,
+     "t1": 6.52,
+     "text": "Okay, yeah, of course"
+    },
+    {
+     "t0": 6.52,
+     "t1": 7.64,
+     "text": "The meal being free"
+    },
+    {
+     "t0": 7.64,
+     "t1": 8.62,
+     "text": "it's not an issue"
+    },
+    {
+     "t0": 8.62,
+     "t1": 9.95,
+     "text": "Like it's completely okay"
+    }
+   ],
+   "why": "LIVE 5: the owner says yes himself, through the phone (Rule 0: the yes belongs to him). Groq 156.38-166.44, cut before 'because' at 166.44"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815102324_0335_D.MP4",
+   "in": 0.0,
+   "dur": 6.7,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.05,
+     "text": "That's actually crazy"
+    },
+    {
+     "t0": 1.05,
+     "t1": 2.1,
+     "text": "So they're literally paying me"
+    },
+    {
+     "t0": 2.1,
+     "t1": 3.4,
+     "text": "and I'm getting free food"
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.64,
+     "text": "I just got rejected a couple of times"
+    },
+    {
+     "t0": 4.64,
+     "t1": 5.95,
+     "text": "but finally it worked"
+    },
+    {
+     "t0": 5.95,
+     "t1": 6.65,
+     "text": "Let's go"
+    }
+   ],
+   "why": "LIVE 6: his reaction, laughing (Groq 0.00-6.84; the source is 6.72 s)"
+  },
+  {
+   "after": "one ride at a time",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815115232_0363_D.MP4",
+   "in": 0.7,
+   "dur": 5.35,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.46,
+     "text": "You're going all the way to Wadi Shab?"
+    },
+    {
+     "t0": 1.46,
+     "t1": 3.42,
+     "text": "I can join you?"
+    },
+    {
+     "t0": 3.42,
+     "t1": 5.3,
+     "text": "I'm so lucky"
+    }
+   ],
+   "why": "LIVE 7: the ride that goes all the way to Wadi Shab (Groq 0.74-6.16)"
+  },
+  {
+   "after": "money for the ticket",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145316_0373_D.MP4",
+   "in": 0.0,
+   "dur": 8.1,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.12,
+     "text": "I gave this man my salad"
+    },
+    {
+     "t0": 2.12,
+     "t1": 3.72,
+     "text": "now I got a ticket"
+    },
+    {
+     "t0": 3.72,
+     "t1": 5.0,
+     "text": "I'm gonna make this guy some videos"
+    },
+    {
+     "t0": 5.0,
+     "t1": 5.98,
+     "text": "If you're coming here to Wadi"
+    },
+    {
+     "t0": 5.98,
+     "t1": 7.08,
+     "text": "you gotta come with this guy"
+    },
+    {
+     "t0": 7.08,
+     "t1": 8.04,
+     "text": "Best tour guide"
+    }
+   ],
+   "why": "LIVE 8: the trade, with the boatman beside him (Groq 0.00-8.04)"
+  },
+  {
+   "after": "swim through the pools",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815154606_0391_D.MP4",
+   "in": 0.0,
+   "dur": 8.6,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 4.1,
+     "text": "Welcome to Oman"
+    },
+    {
+     "t0": 4.26,
+     "t1": 6.5,
+     "text": "Right now I'm swimming in a cave"
+    },
+    {
+     "t0": 7.28,
+     "t1": 8.5,
+     "text": "This place is crazy"
+    }
+   ],
+   "why": "LIVE 9 / PAYOFF: inside the cave (Groq 0.00-8.42; Groq hears 'Omama', he says Oman)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815151514_0381_D.MP4",
+   "in": 3.0,
+   "why": "HOOK: the Wadi Shab canyon, wide, under the title (where the day ends)"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815154538_0390_D.MP4",
+   "in": 8.5,
+   "at": "and this is day one",
+   "why": "HOOK 2: underwater, swimming toward the light of the cave"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 0.0,
+   "why": "LIVE 1"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815113421_0348_D.MP4",
+   "in": 2.0,
+   "at": "So I grabbed my skateboard",
+   "why": "his foot on the green skateboard"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091441_0316_D.MP4",
+   "in": 0.8,
+   "at": "and the first car stopped",
+   "why": "he opens the door of the first car outside the airport, 09:14"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091645_0317_D.MP4",
+   "in": 0.2,
+   "why": "LIVE 2"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100028_0324_D.MP4",
+   "in": 3.5,
+   "at": "Then I walked into",
+   "why": "the Coffee Shop storefront, 10:00"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100028_0324_D.MP4",
+   "in": 9.5,
+   "at": "and offered them a video",
+   "x": 0.4,
+   "why": "inside, the man behind the counter"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100248_0325_D.MP4",
+   "in": 5.85,
+   "why": "LIVE 3"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100704_0326_D.MP4",
+   "in": 7.5,
+   "at": "The next restaurant",
+   "why": "the next restaurant, under the blue awning"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101224_0329_D.MP4",
+   "in": 0.05,
+   "why": "LIVE 4"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101515_0331_D.MP4",
+   "in": 5.5,
+   "at": "Then one place",
+   "why": "the staff at the place that called the owner"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+   "in": 156.42,
+   "why": "LIVE 5"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815102324_0335_D.MP4",
+   "in": 0.0,
+   "why": "LIVE 6"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815113815_0351_D.MP4",
+   "in": 11.5,
+   "at": "So I hitchhiked out",
+   "why": "thumb out by the road, from behind, 11:38"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815114017_0354_D.MP4",
+   "in": 7.5,
+   "at": "one ride at a time",
+   "why": "a driver who picked him up (no Tal face)"
+  },
+  {
+   "insert": 6,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815115232_0363_D.MP4",
+   "in": 0.7,
+   "why": "LIVE 7"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145636_0375_D.MP4",
+   "in": 2.5,
+   "at": "To get into the canyon",
+   "x": 0.35,
+   "why": "the boatman in the little blue boat under the bridge"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145154_0372_D.MP4",
+   "in": 2.5,
+   "at": "but I had no money",
+   "x": 0.55,
+   "why": "a man by the boats under the bridge, before the trade"
+  },
+  {
+   "insert": 7,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145316_0373_D.MP4",
+   "in": 0.0,
+   "why": "LIVE 8"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815150040_0378_D.MP4",
+   "in": 1.5,
+   "at": "Then a forty-five minute hike",
+   "why": "the canyon path toward the pools"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815153726_0386_D.MP4",
+   "in": 3.5,
+   "at": "and a swim through",
+   "why": "swimming, underwater"
+  },
+  {
+   "insert": 8,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815154606_0391_D.MP4",
+   "in": 0.0,
+   "why": "LIVE 9 (the take is sideways: rotated 90 deg clockwise so the cave roof is up, checked on a still)",
+   "rot": "transpose=1"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815155921_0404_D.MP4",
+   "in": 2.0,
+   "at": "And that was only",
+   "why": "END: arms out on a ledge inside the canyon, sharp, locked"
+  }
+ ],
+ "hook_dur": 2.85
+}

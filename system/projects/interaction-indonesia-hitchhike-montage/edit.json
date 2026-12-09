@@ -1,0 +1,102 @@
+{
+ "name": "interaction-indonesia-hitchhike-montage",
+ "format": "music-over-montage",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "flag": "indonesia",
+ "bpm": 140,
+ "why_this_one": "Every shot is a different ride across Lombok with no money: truck bed, cabbages, fast boat, pickup, night scooters, cab thumbs-up. Two drone shots for scale. Music slot left silent.",
+ "title": "hitchhiking across Indonesia with no money",
+ "title_lines": [
+  "hitchhiking across Indonesia",
+  "with no money"
+ ],
+ "title_options": [
+  "pov: you hitchhike across Indonesia with no money 🇮🇩",
+  "every ride I got hitchhiking in Lombok"
+ ],
+ "post_caption": "Every vehicle that picked me up.",
+ "src": {
+  "2827": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+  "2886": "A:/COPY 12/indonesia/phone clips/IMG_2886.MP4",
+  "2880": "A:/COPY 12/indonesia/phone clips/IMG_2880.MOV",
+  "2818": "A:/COPY 12/indonesia/phone clips/IMG_2818.MP4",
+  "d377": "A:/COPY 12/indonesia/drone/DJI_0377.MP4",
+  "2903": "A:/COPY 12/indonesia/phone clips/IMG_2903.MP4",
+  "2901": "A:/COPY 12/indonesia/phone clips/IMG_2901.MP4",
+  "d447": "A:/COPY 12/indonesia/drone/DJI_0447.MP4",
+  "2878": "A:/COPY 12/indonesia/phone clips/IMG_2878.MOV",
+  "2879": "A:/COPY 12/indonesia/phone clips/IMG_2879.MOV"
+ },
+ "beats": [
+  {
+   "clip": "2827",
+   "in": 0.2,
+   "why": "hook: Tal in a truck bed, smiling, road rushing by",
+   "hb": 5
+  },
+  {
+   "clip": "2886",
+   "in": 0.4,
+   "why": "on a heap of cabbages with a fellow passenger",
+   "hb": 5
+  },
+  {
+   "clip": "2880",
+   "in": 0.0,
+   "why": "a pickup, riders in the bed",
+   "hb": 3
+  },
+  {
+   "clip": "2818",
+   "in": 0.0,
+   "why": "fast boat, three outboards",
+   "hb": 5
+  },
+  {
+   "clip": "d377",
+   "in": 2.0,
+   "why": "drone: a Nusa Penida cliff beach, scale",
+   "hb": 5
+  },
+  {
+   "clip": "2903",
+   "in": 0.5,
+   "why": "night scooter, dashboard glow",
+   "hb": 5
+  },
+  {
+   "clip": "2901",
+   "in": 14.0,
+   "why": "night scooter, a lit path",
+   "hb": 5
+  },
+  {
+   "clip": "2901",
+   "in": 20.0,
+   "why": "night scooter",
+   "hb": 3
+  },
+  {
+   "clip": "d447",
+   "in": 3.0,
+   "why": "drone: Rinjani above the clouds, breath before the end",
+   "hb": 8
+  },
+  {
+   "clip": "2878",
+   "in": 0.0,
+   "why": "the cab: driver and passengers, thumbs up",
+   "hb": 5
+  },
+  {
+   "clip": "2879",
+   "in": 0.0,
+   "why": "closer: same cab, thumbs up again",
+   "hb": 4
+  }
+ ],
+ "bed": "none: silent bed slot, music added at delivery; cuts on a 140 BPM grid (beat = 12.857 frames)"
+}

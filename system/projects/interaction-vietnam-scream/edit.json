@@ -1,0 +1,43 @@
+{
+ "name": "interaction-vietnam-scream",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Card 230. Only 9.6 s plus a 10 s follow-up exist. Picture checked: his laughing selfie on the Ha Giang ledge, the local beside him, then the Snapchat-filter clip. Snapchat-filter clip cut: dark wooden room with kids, a different place from the ledge.",
+ "title": "locals heard me scream at the view and thought I was hurt 🇻🇳",
+ "title_lines": [
+  "locals heard me scream at the view",
+  "and thought I was hurt"
+ ],
+ "title_options": [
+  "pov: you scream at the view in Vietnam and the locals think you're hurt 🇻🇳",
+  "I screamed at the view and they came to check on me 🇻🇳"
+ ],
+ "post_caption": "Locals heard me screaming, so now they came up here and they thought I was hurt.",
+ "flag": "vietnam",
+ "hdr": true,
+ "src": {
+  "8120": "A:/COPY 12/Vietnam/iphone clips/IMG_8120.MOV"
+ },
+ "beats": [
+  {
+   "clip": "8120",
+   "in": 0.0,
+   "out": 7.35,
+   "why": "his face on frame 1, first word on frame 1: locals heard me, thought I was hurt, wanted photos. Cut before 'See you, ciao'",
+   "say": [
+    "Locals heard me screaming",
+    "so now they came up here",
+    "and they thought",
+    "I was hurt",
+    "but I was just screaming",
+    "because of the view",
+    "and now they're taking",
+    "photos of me."
+   ]
+  }
+ ]
+}

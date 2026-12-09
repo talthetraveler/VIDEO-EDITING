@@ -1,0 +1,4 @@
+# DX4uP9dP-s- - T69 "Saying yes to locals..." cave (preview)
+Reference: 10.08 s, ONE take: a 16:9 cave selfie window in the middle of black with a serif text block above. Mine: Vietnam IMG_8404 (Tal being led into a cave by a local, 0-10.1 s) in a 540x304 window at 32-64% height, HDR tone-mapped, text above in Georgia 28 px.
+Text: "Saying yes to locals / who actually wanna / go do stuff>>" (queue words). Song: not identified; reference audio baked in, -14.0 LUFS, TP -1.9; video 10.07 s, audio 9.94 s (0.13 s short).
+Flags: Tal's face is visible only about 2-6 s; the rest is cave walls and the exit light. The local is mentioned in Tal's own words (the clip says "This local just led me into this cave") but is not seen. The source file sits in "ALL EDITED VIDEOS" (an earlier export of the raw clip); I used it untouched and its own burned captions would show if present: none seen in the frames I checked (0.3, 2, 4, 6, 8, 9.7 s).

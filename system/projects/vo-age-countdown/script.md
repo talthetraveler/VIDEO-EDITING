@@ -1,0 +1,1 @@
+I'm twenty-one now. But when I was twenty, I hitchhiked across Oman with not a single dollar. When I was nineteen, I rode an iron ore train across the Sahara. At eighteen, I lived with a tribe in the Amazon, and crossed India on twenty strangers' motorbikes. And at seventeen, I left home with a backpack and a skateboard. Still going.

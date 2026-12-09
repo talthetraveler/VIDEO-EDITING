@@ -1,0 +1,121 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DfxYcsZIcKi.mp4",
+  "ss": 0.67
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4090.MP4",
+   "ss": 0.0,
+   "dur": 2.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_a.png"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4090.MP4",
+   "ss": 2.0,
+   "dur": 2.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_b.png"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104023_0561_D.mp4",
+   "ss": 18.4,
+   "dur": 1.1,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "ss": 4.2,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "ss": 0.8,
+   "dur": 1.1,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "ss": 4.0,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_6690.MP4",
+   "ss": 1.0,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2880.MOV",
+   "ss": 0.3,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103942_0559_D.mp4",
+   "ss": 3.2,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/insv-models/x3_vn954/VID_20240203_132053_00_954_9x16_960.mp4",
+   "ss": 9.0,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2878.MOV",
+   "ss": 0.4,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "ss": 1.5,
+   "dur": 1.2,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_c.png"
+  }
+ ],
+ "stills": false,
+ "stills_out": "stills_final.jpg"
+}

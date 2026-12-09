@@ -1,0 +1,76 @@
+{
+ "name": "interaction-philippines-houseboat-story",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal 2026-11-12: 'the Paolyn houseboat, there's so many clips there'. Told in his own phone clips: a private lagoon with four households, the restaurant offers a night on the water, a free dinner for videos, the twist (the houseboat was fully booked, so the owner gave them the manager's room and they woke up to this view), and his wrap-up. FLAG: every beat ends before the women at the table come into frame (Carmen is cleared for one Indonesia video only).",
+ "title": "I traded videos for a night on a private lagoon in the Philippines",
+ "title_lines": [
+  "I traded videos for a night on a",
+  "private lagoon in the Philippines"
+ ],
+ "flag": "philippines",
+ "src": {
+  "a": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2420.MP4",
+  "b": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2402.MP4",
+  "c": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2409.MP4",
+  "d": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2416.MP4",
+  "e": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2430.MOV"
+ },
+ "beats": [
+  {
+   "clip": "a",
+   "in": 0.0,
+   "out": 7.9,
+   "why": "hook: the lagoon, 'only four households'"
+  },
+  {
+   "clip": "b",
+   "in": 9.55,
+   "out": 14.25,
+   "why": "the offer: a place to stay tonight (cut before the table with the women)"
+  },
+  {
+   "clip": "c",
+   "in": 0.0,
+   "out": 13.95,
+   "why": "the dinner for free, cut after 'all this food for free' (the women come into frame at ~16 s)"
+  },
+  {
+   "clip": "d",
+   "in": 0.0,
+   "out": 9.7,
+   "why": "the twist: fully booked, the manager's room, waking up to the view"
+  },
+  {
+   "clip": "d",
+   "in": 9.7,
+   "out": 10.75,
+   "picture": {
+    "clip": "a",
+    "in": 4.5
+   },
+   "why": "finger over the lens: the lagoon covers it, his voice continues"
+  },
+  {
+   "clip": "d",
+   "in": 10.75,
+   "out": 12.9,
+   "why": "woke up to this view"
+  },
+  {
+   "clip": "e",
+   "in": 0.0,
+   "out": 10.95,
+   "why": "the wrap-up in his words, ends on 'trading videos in order to be able to do that'"
+  }
+ ],
+ "fix": {
+  "In this own private": "In this private",
+  "Lagoon there's only four": "lagoon there's only four",
+  "So I'm just spending": "So I just spent"
+ }
+}

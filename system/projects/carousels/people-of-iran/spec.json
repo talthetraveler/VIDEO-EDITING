@@ -1,0 +1,55 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/khaju-family-isfahan.jpg",
+   "pos": "55% 45%",
+   "kicker": "A story of Iran's people",
+   "head": "Iran is more than its headlines.\n[Meet its people]",
+   "body": "Iran is a government, but it is also 2,500 years of culture and millions of ordinary people. This is their story.",
+   "credit": "An Iranian family at the Khaju Bridge teahouse, Isfahan, 1999 · Jeanne Menj, CC BY 2.0",
+   "fit": "group",
+   "top": "10%"
+  },
+  {
+   "photo": "photos/cyrus-cylinder.jpg",
+   "pos": "50% 45%",
+   "kicker": "Ancient roots",
+   "head": "A Persian king let\n[captives go home]",
+   "body": "In 539 BCE *Cyrus the Great* took Babylon. The Book of Ezra says he let exiled Jews return to Jerusalem. The Cylinder itself never names them.",
+   "credit": "The Cyrus Cylinder, British Museum · Photo: Mike Peel, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/tomb-esther.jpg",
+   "pos": "70% 15%",
+   "kicker": "A Jewish bond",
+   "head": "Jews have lived there\n[for 2,700 years]",
+   "body": "About 80,000 Jews lived in Iran in 1979. Estimates today range from [9,000 to 20,000], and Iran still has dozens of active synagogues.",
+   "credit": "Traditional tomb of Esther and Mordechai, Hamadan (identity of the tomb is disputed) · Photo: Adam Jones, CC BY-SA 2.0"
+  },
+  {
+   "photo": "photos/imam-square.jpg",
+   "pos": "50% 30%",
+   "kicker": "Everyday warmth",
+   "head": "Strangers invite you\n[in for tea]",
+   "body": "Visitors keep describing the same thing: tea, almonds and dried fruit from people they just met. Writer *Will Hide* called Iranians the [friendliest people.]",
+   "credit": "Everyday life at Imam Square, Isfahan · Photo: Adam Jones, CC BY-SA 2.0. Travel accounts, not a survey"
+  },
+  {
+   "photo": "photos/mahsa-copenhagen.jpg",
+   "pos": "50% 70%",
+   "kicker": "Woman, Life, Freedom",
+   "head": "A 22-year-old's death\n[moved a nation]",
+   "body": "*Mahsa Amini* died in custody in September 2022. Protests spread to [134+ cities] and solidarity rallies followed worldwide. Iran Human Rights counts 551+ killed.",
+   "credit": "Solidarity rally in Copenhagen, not in Iran · Photo: FunkMonk, CC BY-SA 4.0",
+   "fit": "group",
+   "top": "12%"
+  },
+  {
+   "final": true,
+   "head": "The people\nare not\n[the regime.]",
+   "size": 150,
+   "body": "Behind every headline are families, poets, neighbours, and Jews who call Iran home."
+  }
+ ]
+}

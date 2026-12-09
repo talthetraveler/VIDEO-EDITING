@@ -1,0 +1,35 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/cbs-victor.jpg",
+   "pos": "50% 22%",
+   "kicker": "Victor the Good Boss",
+   "head": "He went to prison for dealing drugs.\n[Now he gets strangers into rehab]",
+   "body": "*Victor Oliveira* began by treating his landscaping crew to lunch and coffee. Today he has [3.1 million] TikTok followers and says he has sent 100+ people to treatment.",
+   "credit": "Interview still, 2024 · CBS Boston (WBZ-TV)"
+  },
+  {
+   "photo": "photos/wcvb-kevin-victor.jpg",
+   "pos": "60% 30%",
+   "kicker": "Kevin's story",
+   "head": "He searched for a man sleeping under a bridge.\n[The man saw the video and called]",
+   "body": "Victor posted his search for *Kevin Sgro*. The video passed [10 million views]. After detox, Victor flew with Kevin to a rehab program in Texas.",
+   "credit": "On a job site, Sept. 2022 — Victor at right · WCVB"
+  },
+  {
+   "photo": "photos/foxla-skidrow.jpg",
+   "pos": "55% 30%",
+   "kicker": "Skid Row",
+   "head": "He flew across the country to Skid Row.\n[Two people said yes]",
+   "body": "In 2026 he went to Los Angeles to bring Maddie and Ryan to treatment. His rule: [\"You have to really want it.\"]",
+   "credit": "Back view, not his face · FOX 11 Los Angeles, June 2026"
+  },
+  {
+   "final": true,
+   "head": "Everyone\ndeserves\n[a fresh start.]",
+   "size": 150,
+   "body": "Victor says he will give people another chance, even after a relapse."
+  }
+ ]
+}

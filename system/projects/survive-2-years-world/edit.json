@@ -1,0 +1,567 @@
+{
+ "name": "survive-2-years-world",
+ "format": "survive-a-day grammar (ig-refs-2026-11-17 section L)",
+ "reference": [
+  "DccHBfIKiUv",
+  "Dc15VVpKVNy"
+ ],
+ "title": "Can I survive 2 years traveling the world with no money?",
+ "title_lines": [
+  " "
+ ],
+ "flag": "none",
+ "title_hold": 0.001,
+ "cap_size": 46,
+ "cap_y": 1180,
+ "why_this_one": "Tal's series plan (ig-refs L+): 'can I survive 2 years of traveling the world with no money'. Hook question over three quick shots (him, the place, the food), his rule line to camera, then one real yes per country with live sound, ending on his sharp grin and 'one of the biggest deals I've made in my travels'.",
+ "src": {
+  "0580": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807140220_0580_D.MP4",
+  "0456": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806164634_0456_D.MP4",
+  "0778": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808222702_0778_D.MP4",
+  "ferry": "A:/COPY 12/Greece/360 vids/temp_video_1697333289709.mp4",
+  "4488": "A:/COPY 12/PHILLIPINES/phone clips/IMG_4488.MP4",
+  "9044": "A:/COPY 12/taiwan/iphone clips/IMG_9044.MP4",
+  "9049": "A:/COPY 12/taiwan/iphone clips/IMG_9049.MP4",
+  "jeep": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20231027_171629_00_533/aim7.mp4",
+  "0332": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+  "5239": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+  "0238": "A:/COPY 12/Jordan q/goprp VLOG/GX012238.MP4",
+  "0109": "A:/COPY 12/albania/gopro vlog/DJI_20250926002245_0109_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0580",
+   "in": 0.5,
+   "out": 1.6,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "HOOK shot 1 (him): his face to camera in a restaurant (still at 1.0 s sharp). Audio = his rule line from its first word (speech starts 0.65 s by energy)"
+  },
+  {
+   "clip": "0580",
+   "in": 1.6,
+   "out": 2.7,
+   "picture": {
+    "clip": "0456",
+    "in": 2.0,
+    "x": 0.45,
+    "y": 0.5
+   },
+   "why": "HOOK shot 2 (the place): Attabad Lake from the boat (frame checked in the interaction-pak-boat-deal preview). His line keeps running underneath; his face is off screen"
+  },
+  {
+   "clip": "0580",
+   "in": 2.7,
+   "out": 3.9,
+   "picture": {
+    "clip": "0778",
+    "in": 6.4,
+    "x": 0.5,
+    "y": 0.45
+   },
+   "why": "HOOK shot 3 (the food): the Lahore table filling with food (interaction-lahore-barter, frame 7.0 s)"
+  },
+  {
+   "clip": "0580",
+   "in": 3.9,
+   "out": 9.25,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "SETUP, the rule, to camera: 'instead of arriving to a restaurant and ordering, I have to arrive to a restaurant and offer to make them a video in exchange for free food'. Out 0.45 s after 'food' (ends ~8.8 s by energy), before 'or make some money'"
+  },
+  {
+   "clip": "ferry",
+   "in": 10.62,
+   "out": 13.15,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the boat man's 'Okay, yes' and 'Deal, man', handshake on the quay (interaction-greece-two-deals B0). In after 'free ferry ride' (ends 10.5 s by energy); runs to the end of the file"
+  },
+  {
+   "clip": "4488",
+   "in": 12.12,
+   "out": 16.2,
+   "why": "'I make you the video and you give me the food. Yes, sir. It works? Yes.' (interaction-philippines-food-trade). Out before 'So I will make you'"
+  },
+  {
+   "clip": "9044",
+   "in": 0.48,
+   "out": 3.2,
+   "layout": "middle",
+   "why": "'Perfect. Two days. Done.' at the hostel desk after two no's (interaction-taiwan-two-nos B2). Speech starts 0.60 s; 'How' starts 3.4 s"
+  },
+  {
+   "clip": "9049",
+   "in": 0.2,
+   "out": 3.45,
+   "layout": "middle",
+   "why": "his grin: 'I can't believe I was able to convince her to let me stay two nights' (frame 4.0 s sharp in the old preview). Out before 'She said no'"
+  },
+  {
+   "clip": "jeep",
+   "in": 13.86,
+   "out": 15.95,
+   "zoom": 1.25,
+   "x": 0.5,
+   "why": "'This is deal? Deal. Let's do it, bro.' and the handshake (interaction-india-jeep-deal B1, punch-in kept)"
+  },
+  {
+   "clip": "0332",
+   "in": 161.88,
+   "out": 166.48,
+   "x": 0.5,
+   "y": 0.35,
+   "why": "the owner on the phone: 'Okay, yeah, of course. The meal being free, it's not an issue, like it's completely okay' (interaction-oman-rejections B5). Out before 'because'. He was also paid in Oman: nothing on screen claims free/zero beyond the owner's own words about the meal"
+  },
+  {
+   "clip": "5239",
+   "in": 0.42,
+   "out": 3.55,
+   "why": "the Chiang Rai hotel desk: 'that I don't pay, correct? Yes. Okay. Perfect.' (the yes that ends survive-month-thailand). Out before 'I can take it'"
+  },
+  {
+   "clip": "0238",
+   "in": 10.08,
+   "out": 14.85,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the stable owner turns the trade down kindly: 'Okay, no problem. It's not the reason of the free. You can ride without picture.' (interaction-jordan-horse-stable B0, to the end of the file)"
+  },
+  {
+   "clip": "0109",
+   "in": 0.38,
+   "out": 6.25,
+   "x": 0.45,
+   "zoom": 1.2,
+   "why": "in the Porsche at night, both grinning (frame 3.5 s sharp): 'Yo guys, check this out right now, I'm in a Porsche that I just got by creating content for this guy.' Out before 'so right now ... I just got paid 400 euros' (left out)"
+  },
+  {
+   "clip": "0109",
+   "in": 12.0,
+   "out": 15.8,
+   "x": 0.45,
+   "zoom": 1.2,
+   "why": "END on his face, sharp (frame 14.0 s): 'It's like one of the biggest deals I've made in my travels.'"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "0580",
+   "t0": 4.0,
+   "t1": 4.64,
+   "text": "instead of arriving"
+  },
+  {
+   "clip": "0580",
+   "t0": 4.64,
+   "t1": 5.1,
+   "text": "to a restaurant"
+  },
+  {
+   "clip": "0580",
+   "t0": 5.1,
+   "t1": 5.64,
+   "text": "and ordering,"
+  },
+  {
+   "clip": "0580",
+   "t0": 5.64,
+   "t1": 5.98,
+   "text": "I have to arrive"
+  },
+  {
+   "clip": "0580",
+   "t0": 5.98,
+   "t1": 6.48,
+   "text": "to a restaurant"
+  },
+  {
+   "clip": "0580",
+   "t0": 6.48,
+   "t1": 7.08,
+   "text": "and offer"
+  },
+  {
+   "clip": "0580",
+   "t0": 7.08,
+   "t1": 7.4,
+   "text": "to make them"
+  },
+  {
+   "clip": "0580",
+   "t0": 7.4,
+   "t1": 7.72,
+   "text": "a video"
+  },
+  {
+   "clip": "0580",
+   "t0": 7.72,
+   "t1": 8.16,
+   "text": "in exchange"
+  },
+  {
+   "clip": "0580",
+   "t0": 8.16,
+   "t1": 9.2,
+   "text": "for free food"
+  },
+  {
+   "clip": "ferry",
+   "t0": 10.95,
+   "t1": 11.48,
+   "text": "okay, yes."
+  },
+  {
+   "clip": "ferry",
+   "t0": 11.5,
+   "t1": 12.48,
+   "text": "is this okay with you?"
+  },
+  {
+   "clip": "ferry",
+   "t0": 12.5,
+   "t1": 13.15,
+   "text": "deal, man."
+  },
+  {
+   "clip": "4488",
+   "t0": 12.24,
+   "t1": 12.98,
+   "text": "I make you the video"
+  },
+  {
+   "clip": "4488",
+   "t0": 12.98,
+   "t1": 13.46,
+   "text": "and you give me"
+  },
+  {
+   "clip": "4488",
+   "t0": 13.46,
+   "t1": 14.02,
+   "text": "the food."
+  },
+  {
+   "clip": "4488",
+   "t0": 14.04,
+   "t1": 14.88,
+   "text": "yes, sir."
+  },
+  {
+   "clip": "4488",
+   "t0": 14.88,
+   "t1": 15.25,
+   "text": "it works?"
+  },
+  {
+   "clip": "4488",
+   "t0": 15.25,
+   "t1": 16.15,
+   "text": "yes."
+  },
+  {
+   "clip": "9044",
+   "t0": 0.6,
+   "t1": 1.4,
+   "text": "perfect."
+  },
+  {
+   "clip": "9044",
+   "t0": 1.42,
+   "t1": 2.6,
+   "text": "two days."
+  },
+  {
+   "clip": "9044",
+   "t0": 2.62,
+   "t1": 3.15,
+   "text": "done."
+  },
+  {
+   "clip": "9049",
+   "t0": 0.3,
+   "t1": 0.88,
+   "text": "I can't believe"
+  },
+  {
+   "clip": "9049",
+   "t0": 0.88,
+   "t1": 1.42,
+   "text": "I was able"
+  },
+  {
+   "clip": "9049",
+   "t0": 1.42,
+   "t1": 2.1,
+   "text": "to convince her"
+  },
+  {
+   "clip": "9049",
+   "t0": 2.1,
+   "t1": 2.74,
+   "text": "to let me stay"
+  },
+  {
+   "clip": "9049",
+   "t0": 2.74,
+   "t1": 3.42,
+   "text": "two nights."
+  },
+  {
+   "clip": "jeep",
+   "t0": 13.98,
+   "t1": 14.31,
+   "text": "this is deal?"
+  },
+  {
+   "clip": "jeep",
+   "t0": 14.32,
+   "t1": 14.94,
+   "text": "deal."
+  },
+  {
+   "clip": "jeep",
+   "t0": 14.96,
+   "t1": 15.9,
+   "text": "let's do it, bro."
+  },
+  {
+   "clip": "0332",
+   "t0": 162.0,
+   "t1": 162.5,
+   "text": "okay, yeah,"
+  },
+  {
+   "clip": "0332",
+   "t0": 162.5,
+   "t1": 162.94,
+   "text": "of course."
+  },
+  {
+   "clip": "0332",
+   "t0": 162.94,
+   "t1": 164.06,
+   "text": "the meal being free,"
+  },
+  {
+   "clip": "0332",
+   "t0": 164.06,
+   "t1": 165.04,
+   "text": "it's not an issue,"
+  },
+  {
+   "clip": "0332",
+   "t0": 165.04,
+   "t1": 166.44,
+   "text": "like it's completely okay"
+  },
+  {
+   "clip": "5239",
+   "t0": 0.42,
+   "t1": 1.32,
+   "text": "that I don't pay,"
+  },
+  {
+   "clip": "5239",
+   "t0": 1.32,
+   "t1": 2.02,
+   "text": "correct?"
+  },
+  {
+   "clip": "5239",
+   "t0": 2.02,
+   "t1": 2.38,
+   "text": "yes."
+  },
+  {
+   "clip": "5239",
+   "t0": 2.38,
+   "t1": 2.7,
+   "text": "okay."
+  },
+  {
+   "clip": "5239",
+   "t0": 2.7,
+   "t1": 3.5,
+   "text": "perfect."
+  },
+  {
+   "clip": "0238",
+   "t0": 10.3,
+   "t1": 11.05,
+   "text": "okay, no problem."
+  },
+  {
+   "clip": "0238",
+   "t0": 11.06,
+   "t1": 12.5,
+   "text": "it's not the reason"
+  },
+  {
+   "clip": "0238",
+   "t0": 12.5,
+   "t1": 12.96,
+   "text": "of the free."
+  },
+  {
+   "clip": "0238",
+   "t0": 12.98,
+   "t1": 13.74,
+   "text": "you can ride"
+  },
+  {
+   "clip": "0238",
+   "t0": 13.74,
+   "t1": 14.8,
+   "text": "without picture."
+  },
+  {
+   "clip": "0109",
+   "t0": 0.76,
+   "t1": 1.5,
+   "text": "check this out"
+  },
+  {
+   "clip": "0109",
+   "t0": 1.5,
+   "t1": 2.12,
+   "text": "right now,"
+  },
+  {
+   "clip": "0109",
+   "t0": 2.12,
+   "t1": 2.98,
+   "text": "I'm in a porsche"
+  },
+  {
+   "clip": "0109",
+   "t0": 2.98,
+   "t1": 4.2,
+   "text": "that I just got"
+  },
+  {
+   "clip": "0109",
+   "t0": 4.2,
+   "t1": 5.3,
+   "text": "by creating content"
+  },
+  {
+   "clip": "0109",
+   "t0": 5.3,
+   "t1": 6.2,
+   "text": "for this guy."
+  },
+  {
+   "clip": "0109",
+   "t0": 12.08,
+   "t1": 13.42,
+   "text": "it's like one"
+  },
+  {
+   "clip": "0109",
+   "t0": 13.42,
+   "t1": 14.62,
+   "text": "of the biggest deals"
+  },
+  {
+   "clip": "0109",
+   "t0": 14.62,
+   "t1": 15.02,
+   "text": "I've made"
+  },
+  {
+   "clip": "0109",
+   "t0": 15.02,
+   "t1": 15.75,
+   "text": "in my travels."
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "text": "can I",
+   "style": "hook"
+  },
+  {
+   "t0": 0.5,
+   "t1": 1.1,
+   "text": "can I\nsurvive",
+   "style": "hook"
+  },
+  {
+   "t0": 1.1,
+   "t1": 1.65,
+   "text": "2 years",
+   "style": "hook"
+  },
+  {
+   "t0": 1.65,
+   "t1": 2.2,
+   "text": "2 years\ntraveling",
+   "style": "hook"
+  },
+  {
+   "t0": 2.2,
+   "t1": 2.75,
+   "text": "the world",
+   "style": "hook"
+  },
+  {
+   "t0": 2.75,
+   "t1": 3.4,
+   "text": "the world\nwith no money?",
+   "style": "hook"
+  },
+  {
+   "t0": 8.733,
+   "t1": 11.267,
+   "text": "greece",
+   "style": "counter"
+  },
+  {
+   "t0": 11.267,
+   "t1": 15.333,
+   "text": "philippines",
+   "style": "counter"
+  },
+  {
+   "t0": 15.333,
+   "t1": 21.333,
+   "text": "taiwan",
+   "style": "counter"
+  },
+  {
+   "t0": 21.333,
+   "t1": 23.433,
+   "text": "india",
+   "style": "counter"
+  },
+  {
+   "t0": 23.433,
+   "t1": 28.033,
+   "text": "oman",
+   "style": "counter"
+  },
+  {
+   "t0": 28.033,
+   "t1": 31.167,
+   "text": "thailand",
+   "style": "counter"
+  },
+  {
+   "t0": 31.167,
+   "t1": 35.933,
+   "text": "jordan",
+   "style": "counter"
+  },
+  {
+   "t0": 35.933,
+   "t1": 45.6,
+   "text": "albania",
+   "style": "counter"
+  }
+ ]
+}

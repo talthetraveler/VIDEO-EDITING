@@ -1,0 +1,19 @@
+{
+ "duration": 135.4,
+ "shots": [
+  {
+   "id": "all",
+   "src": "C:/Users/taldo/Downloads/EZEL/v24044gl0000da6uf5fog65r9r20ghs0.mp4",
+   "in": 0.0,
+   "out": 135.4,
+   "gainSetDb": 5,
+   "fadeIn": 0,
+   "fadeOut": 0.25,
+   "_lufs": -21.3,
+   "_gainDb": 5,
+   "t0": 0.0,
+   "t1": 135.4,
+   "frames": 4062
+  }
+ ]
+}

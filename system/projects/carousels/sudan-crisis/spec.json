@@ -1,0 +1,67 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/tawilaB.jpg",
+   "pos": "50% 30%",
+   "kicker": "Tawila, North Darfur",
+   "head": "Sudan is now the world's\n[largest displacement crisis]",
+   "body": "Since April 2023, Sudan's army and the paramilitary RSF have been at war. UNHCR counts [12.8 million] people uprooted by the end of 2025. Few headlines follow it.",
+   "credit": "Girl at a camp for people displaced from El Fasher, Tawila, June 2025 · Ahmed 222222, CC0 (Wikimedia Commons)"
+  },
+  {
+   "photo": "photos/khartoumEdu.jpg",
+   "pos": "35% 12%",
+   "kicker": "April 2023",
+   "head": "A power struggle\n[turned into a war]",
+   "body": "On [15 April 2023], fighting broke out in Khartoum between the army (SAF) and the Rapid Support Forces (RSF). It spread across the country, Darfur included.",
+   "credit": "Boy doing schoolwork next to a spent bullet casing, Ombada, Khartoum, Oct 2025 · Nani Salah, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/tawilaA.jpg",
+   "pos": "50% 30%",
+   "kicker": "El Fasher",
+   "head": "El Fasher was under siege for 18 months.\n[Then it fell]",
+   "body": "The RSF took El Fasher in late October 2025. A UN mission says [thousands], mostly Zaghawa, were killed, raped or disappeared in three days.",
+   "credit": "Woman displaced from El Fasher, Tawila, Aug 2025 (before the city fell) · Ahmed 222222, CC0"
+  },
+  {
+   "photo": "photos/lammy3.jpg",
+   "pos": "50% 40%",
+   "kicker": "West Darfur, 2023",
+   "head": "Masalit families\n[fled to Chad]",
+   "body": "Human Rights Watch documented ethnic cleansing of the Masalit in El Geneina in 2023. UN experts estimate at least [10,000] were killed; hundreds of thousands fled.",
+   "credit": "Chad-Sudan crossing at Adre, Jan 2025 (UK Foreign Secretary David Lammy in frame) · UK FCDO, CC BY 2.0"
+  },
+  {
+   "photo": "photos/tawilaD.jpg",
+   "pos": "55% 35%",
+   "kicker": "Who said genocide",
+   "head": "The US called it\n[genocide in January 2025]",
+   "body": "On [7 January 2025] the US determined the RSF and allied militias committed genocide. A UN mission later found hallmarks of genocide in El Fasher. The RSF has denied earlier accusations.",
+   "credit": "Displaced mother and child, Tawila, Aug 2025 · Ahmed 222222, CC0"
+  },
+  {
+   "photo": "photos/lammy13.jpg",
+   "pos": "50% 35%",
+   "kicker": "Hunger",
+   "head": "Famine was confirmed\n[in two places]",
+   "body": "In late 2025 the IPC confirmed famine in El Fasher and Kadugli. In October 2026 the UK and 31 partners warned [19.5 million] people face acute hunger.",
+   "credit": "Sudanese refugees queue for WFP food, Adre, Chad, Jan 2025 · UK FCDO, CC BY 2.0"
+  },
+  {
+   "photo": "photos/err1.jpg",
+   "pos": "50% 45%",
+   "kicker": "Neighbours helping",
+   "head": "Neighbors are feeding\n[their neighbors]",
+   "body": "The Emergency Response Rooms: nearly [26,000] unpaid volunteers in all 18 states, running kitchens and clinics. They won the 2025 Right Livelihood Award; about 160 volunteers have been killed.",
+   "credit": "ERR food distribution, location not stated · Right Livelihood Foundation page (licence not confirmed)"
+  },
+  {
+   "final": true,
+   "head": "Please\ndon't\n[look away.]",
+   "size": 170,
+   "body": "UNHCR's 2026 Sudan appeal was only 24% funded by March.\n\nMeanwhile Sudanese volunteers are [feeding each other.]"
+  }
+ ]
+}

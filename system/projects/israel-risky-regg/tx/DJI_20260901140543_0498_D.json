@@ -1,0 +1,1 @@
+{"task":"transcribe","language":"English","duration":2.389312512,"text":" Hi.","words":[{"word":"Hi.","start":0,"end":2.86}],"segments":[{"id":0,"seek":0,"start":0,"end":2.3799999,"text":" Hi.","tokens":[50365,2421,13,50484],"temperature":0,"avg_logprob":-0.97292745,"compression_ratio":0.33333334,"no_speech_prob":0.0259552}],"x_groq":{"id":"req_01m800vzpwevm9rxpqb31q3tmb"}}

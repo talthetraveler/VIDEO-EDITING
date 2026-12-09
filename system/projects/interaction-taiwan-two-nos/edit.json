@@ -1,0 +1,126 @@
+{
+ "name": "interaction-taiwan-two-nos",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "layout": "middle",
+ "why_this_one": "The clearest no-then-yes on camera in all his footage: a hostel owner says twice she is not interested, he keeps talking, she gives him two nights because she felt a connection. Three days later a breakfast owner does the same and laughs about it.",
+ "title": "pov: you get told no in Taiwan, twice 🇹🇼",
+ "title_lines": [
+  "pov: you get told no",
+  "in Taiwan, twice"
+ ],
+ "title_options": [
+  "pov: you get told no in Taiwan, twice 🇹🇼",
+  "She said no, and then she said yes 🇹🇼",
+  "We trust you again 🇹🇼"
+ ],
+ "post_caption": "She said no, and then I explained to her why she should let me stay, and she said yes.",
+ "flag": "taiwan",
+ "src": {
+  "9036": "A:/COPY 12/taiwan/iphone clips/IMG_9036.MP4",
+  "9039": "A:/COPY 12/taiwan/iphone clips/IMG_9039.MP4",
+  "9044": "A:/COPY 12/taiwan/iphone clips/IMG_9044.MP4",
+  "9046": "A:/COPY 12/taiwan/iphone clips/IMG_9046.MP4",
+  "9049": "A:/COPY 12/taiwan/iphone clips/IMG_9049.MP4",
+  "9585": "A:/COPY 12/taiwan/iphone clips/IMG_9585.MP4",
+  "9584": "A:/COPY 12/taiwan/iphone clips/IMG_9584.MP4"
+ },
+ "beats": [
+  {
+   "clip": "9036",
+   "in": 34.74,
+   "out": 45.9,
+   "why": "the ask and the first no. The owner sits at the desk across the room, small in frame; her pause before 'At this moment' is kept",
+   "say": [
+    "Is it something\nyou're interested in?",
+    "At this moment...",
+    "Why?",
+    "Because we are\nshort of people,",
+    "for example."
+   ]
+  },
+  {
+   "clip": "9039",
+   "in": 0.0,
+   "out": 11.4,
+   "why": "the second no, her face close and sharp. Whole file, opens on her first word",
+   "say": [
+    "Thanks for your interest",
+    "in this moment.",
+    "We are not really interested\nin this moment.",
+    "But you have room available?",
+    "Yes, but we are\nnot really interested",
+    "~in this travel."
+   ]
+  },
+  {
+   "clip": "9044",
+   "in": 0.0,
+   "out": 12.6,
+   "why": "the yes, and her reason. Stops after 'connection', before he asks it back",
+   "say": [
+    "Perfect. Two days. Done.",
+    "How you go from you say\nyou don't want the video",
+    "to you go two days?",
+    "We need time.",
+    "I need time to think\nand to feel you",
+    "if we have some connection."
+   ]
+  },
+  {
+   "clip": "9046",
+   "in": 21.2,
+   "out": 26.5,
+   "why": "the line that lands it. Runs to the end of the file",
+   "say": [
+    "~Okay.",
+    "So I'm lucky.",
+    "We trust you again."
+   ]
+  },
+  {
+   "clip": "9049",
+   "in": 0.0,
+   "out": 8.6,
+   "why": "Tal's grin and the whole idea in his words. Whole file",
+   "say": [
+    "I can't believe I was able\nto convince her",
+    "to let me stay two nights.",
+    "She said no",
+    "and then I explained to her\nwhy she should let me stay",
+    "and she said yes."
+   ]
+  },
+  {
+   "clip": "9585",
+   "in": 0.0,
+   "out": 16.5,
+   "why": "three days later, a breakfast place, told by Tal at the counter. Whole file to 'Let's go'",
+   "say": [
+    "So I just walked into\nthis breakfast place",
+    "and I offered to\nmake them a video.",
+    "The first thing he said was",
+    "No, I'm not interested.",
+    "I go, why?",
+    "He goes, I have too many\npeople making me videos.",
+    "I convinced him,\nI showed him my videos",
+    "and he said, yeah,\nmake me a video",
+    "and I'll give you\nbreakfast for free.",
+    "Let's go."
+   ]
+  },
+  {
+   "clip": "9584",
+   "in": 0.0,
+   "out": 7.6,
+   "why": "the owner at his counter, laughing about it. Stops on 'It's very funny to me'; the next line is 'quality' in the corpus and 'credit' in Groq, so it is left out",
+   "say": [
+    "I offered to make you video,",
+    "you go from say no,",
+    "and now you go to say\nyou give me breakfast free.",
+    "It's okay.",
+    "It's very funny to me."
+   ]
+  }
+ ]
+}

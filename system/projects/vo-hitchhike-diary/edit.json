@@ -1,0 +1,200 @@
+{
+ "name": "vo-hitchhike-diary",
+ "reference": "Dd7aNzKADLX",
+ "text": "I travel with no money, so I hitchhike pretty much everywhere. In the Philippines, I needed to get to Malapascua, so I just kept getting in. In Indonesia, the rides came with cabbages. In Japan, I asked my mom if she wanted to hitchhike. She gave me the look. Then a young couple took us all the way to Mishima. And in Greece, I had to get to my flight in under two hours, on a drive that takes an hour and a half. Then a truck stopped. And he took me all the way to the airport.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1380,
+ "cap_size": 44,
+ "cap_stroke": 4,
+ "cap_words": 4,
+ "tail": 0.7,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "kept getting in",
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_0651.MP4",
+   "in": 0.35,
+   "dur": 5.5,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.5,
+     "text": "After 15 rides"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.75,
+     "text": "hitchhiking today,"
+    },
+    {
+     "t0": 2.75,
+     "t1": 5.45,
+     "text": "I'm making it to Malapascua Island soon."
+    }
+   ]
+  },
+  {
+   "after": "an hour and a half",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925123714_0066_D.MP4",
+   "in": 14.0,
+   "dur": 3.1,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.7,
+     "text": "Guys, this is not looking good."
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.05,
+     "text": "No one's taking me."
+    }
+   ]
+  },
+  {
+   "after": "a truck stopped",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925131242_0073_D.MP4",
+   "in": 0.75,
+   "dur": 2.0,
+   "post": 0.6,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.95,
+     "text": "The right ride always comes."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+   "in": 0.2,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal in a truck bed in Indonesia, grinning, road behind (silent clip)"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_0600.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal riding out, Philippines (silent)",
+   "at": "In the Philippines"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_0603.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "in a jeepney (silent)",
+   "at": "so I just kept"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_0651.MP4",
+   "in": 0.35,
+   "why": "SYNC: after 15 rides, Malapascua"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2886.MP4",
+   "in": 0.4,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "on a heap of cabbages in a pickup",
+   "at": "In Indonesia"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3504.JPEG",
+   "in": 0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal and his mom at the pagoda near Fuji (photo)",
+   "at": "In Japan, I asked"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3506.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "his mom at the viewpoint (no face to camera)",
+   "at": "She gave me the"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3512.JPEG",
+   "in": 0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "proof: the ticket out of MISHIMA, where the ride dropped them (as in vo-japan-mom-v5)",
+   "at": "Then a young couple"
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925121648_0063_D.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Rhodes: thumb out on the road (silent part of the clip)",
+   "at": "And in Greece"
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925124018_0069_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Rhodes: waiting by the road (silent 0-5.6 s)",
+   "at": "on a drive that"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925123714_0066_D.MP4",
+   "in": 14.0,
+   "why": "SYNC: 'this is not looking good, no one's taking me'"
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925142526_0075_D.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the truck cab door (his face not in frame)",
+   "at": "Then a truck stopped"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925131242_0073_D.MP4",
+   "in": 0.75,
+   "why": "SYNC end: in the truck, 'The right ride always comes.'"
+  },
+  {
+   "at": "And he took me",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925142526_0075_D.MP4",
+   "in": 17.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "end: the tanker truck pulling away at the airport, sharp and bright"
+  }
+ ],
+ "allow_short": true
+}

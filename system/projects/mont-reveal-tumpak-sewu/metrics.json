@@ -1,0 +1,27 @@
+{
+ "total": 25.1,
+ "cuts": [
+  0.0,
+  10.4,
+  12.2,
+  13.7,
+  15.5,
+  17.3,
+  18.8,
+  20.6,
+  22.1,
+  25.1
+ ],
+ "beats": [
+  " 0 KEEP A9807408-7DFB-4CD2-9175-EC188A232903.MP4@0.0 10.40s luma 121 lap 3469 hdr False | ONE TAKE: Tal selfies 'Welcome to Tumpak Sewu... Ready? Three, two, one. Wow. Alhamdulillah' (transcript A9807408, 16 s) and swings to the falls. Whole clip, audio kept. Transcript spelled it 'Tupac Seoul': place name from the drone folder DJI_0750-0768 (Tumpak Sewu). Confirm the place name and the reveal swing by eye. | Tal 2026-11-12: keep the arrival as the intro, then cut to a super cinematic part.",
+  " 1 KEEP DJI_0730.MP4@1.0 1.80s luma 103 lap 1658 hdr False | CINEMATIC: top-down into the curtain of falls",
+  " 2 KEEP C1662.MP4@2.0 1.50s luma 131 lap 214 hdr False | CINEMATIC: Tal small under the falls",
+  " 3 KEEP DJI_0733.MP4@0.5 1.80s luma 95 lap 1988 hdr False | CINEMATIC: drone push along the curtain",
+  " 4 DROP C1670.MP4@0.2 0.90s luma 102 lap 29 SOFT hdr False | CINEMATIC: arms out in the spray",
+  " 5 KEEP DJI_0736.MP4@3.0 1.80s luma 94 lap 2122 hdr False | CINEMATIC: wide: the whole amphitheatre",
+  " 6 KEEP C1663.MP4@3.0 1.50s luma 110 lap 375 hdr False | CINEMATIC: Tal on the rocks, falls behind",
+  " 7 KEEP DJI_0728.MP4@3.0 1.80s luma 97 lap 1855 hdr False | CINEMATIC: slow drift over the rim",
+  " 8 KEEP DJI_0727.MP4@0.5 1.50s luma 103 lap 2446 hdr False | CINEMATIC: drone along the rim (C1673 was too dark)",
+  " 9 KEEP DJI_0738.MP4@4.0 3.00s luma 90 lap 2317 hdr False | CINEMATIC: END: pull back, the falls get small"
+ ]
+}

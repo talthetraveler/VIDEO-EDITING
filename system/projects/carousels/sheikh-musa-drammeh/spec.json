@@ -1,0 +1,60 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/medialine-interview.jpg",
+   "pos": "50% 22%",
+   "kicker": "A Bronx imam",
+   "head": "A Muslim cleric opened his mosque to Jews.\n[They prayed there for free]",
+   "body": "*Sheikh Musa Drammeh*, born in The Gambia, gave a Jewish congregation a room in his Bronx mosque. He said: \"I'm paying them. I'm paying back.\"",
+   "credit": "Interview still, 2025 · The Media Line (screenshot from YouTube)"
+  },
+  {
+   "photo": "photos/freethink-bronx-mosque-2017.jpg",
+   "pos": "100% 30%",
+   "kicker": "The mosque",
+   "head": "A Jewish congregation in the Bronx needed a home.\n[A mosque made room]",
+   "body": "When its storefront closed, Beis Menachem of Parkchester found space in *Sheikh Drammeh's* Masjid Al-Iman. It pays [no rent]. About 20 came on a good Shabbat.",
+   "credit": "Still from a Freethink video, 2017 — Drammeh at right"
+  },
+  {
+   "photo": "photos/jewishjournal-drammeh-jerusalem.jpg",
+   "pos": "50% 60%",
+   "kicker": "The cost",
+   "head": "Some Muslim families left in protest.\n[He kept the door open]",
+   "body": "Many families left. He gave the congregation its own room and entrance, saying he was [repaying] the freedom he found as an immigrant in New York.",
+   "credit": "Later photograph, Jerusalem, 2025 — not from the mosque years · Jewish Journal"
+  },
+  {
+   "photo": "photos/cam-delegation-knesset-menorah.jpg",
+   "fit": "group",
+   "top": "10%",
+   "kicker": "Israel visit",
+   "head": "Years later he joined a week-long visit to Israel.\n[Thirteen Muslim leaders went together]",
+   "body": "In December 2025, *Imam Drammeh* and other Muslim American leaders toured Israel for [a week], including the Knesset and holy sites, with two U.S. organizations.",
+   "credit": "Delegation at the Knesset, Dec. 2025 — Drammeh at back, left · Combat Antisemitism Movement"
+  },
+  {
+   "photo": "photos/cam-drammeh-knesset.jpg",
+   "pos": "55% 30%",
+   "kicker": "In his words",
+   "head": "He wrote that hatred of Israel\n[fuels hatred of Jews]",
+   "body": "In a December 2025 Jewish Journal essay he opposed antisemitism and extremism. He leads [Muslims-Israel Dialogue], which promotes Muslim-Jewish understanding.",
+   "credit": "At the Knesset, Dec. 2025 · Combat Antisemitism Movement"
+  },
+  {
+   "photo": "photos/jewishjournal-jaffa-candles.jpg",
+   "pos": "50% 22%",
+   "kicker": "Together",
+   "head": "He lit candles in Jaffa\n[with leaders of other faiths]",
+   "body": "Rabbi Daniel Schonbuch writes that Drammeh's group has brought [more than 60] Muslim leaders to Israel, many for the first time, despite criticism from some Muslims.",
+   "credit": "Jaffa, Dec. 2025 — Drammeh at center · Jewish Journal"
+  },
+  {
+   "final": true,
+   "head": "A door that\nopened once\n[stays open.]",
+   "size": 140,
+   "body": "Sheikh Drammeh wrote that New York \"can and must be a model\" for Muslims and Jews living side by side."
+  }
+ ]
+}

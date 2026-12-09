@@ -1,0 +1,155 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  }
+ ],
+ "title": "HE IS FROM LEBANON 🇱🇧\nAND LIVES IN ISRAEL 🇮🇱",
+ "captionKeys": [
+  "Lebanon",
+  "11 years",
+  "Christian",
+  "safe",
+  "best place",
+  "only place",
+  "Mediterranean",
+  "Europe",
+  "visit",
+  "yourself",
+  "meet you"
+ ],
+ "beats": [
+  [
+   "local-05b034ddb52afe9f",
+   2.372,
+   5.43,
+   0.5,
+   "Hey, excuse me. Sorry. Are you from Israel? No, I'm from Lebanon.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   5.43,
+   10.268,
+   0.5,
+   "You're from Lebanon? Yeah. Wow, amazing. How long have you been in Israel for? 11 years now.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   12.587,
+   14.28,
+   0.5,
+   "And are you Jewish? No, I'm Christian.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   14.28,
+   18.66,
+   0.5,
+   "Wait, you're a Christian that lives in Israel and from Lebanon. And do you feel safe?",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   18.685,
+   22.239,
+   0.5,
+   "Of course. This is the best place to be, if you ask me.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   22.948,
+   27.44,
+   0.5,
+   "Why do you feel safe here in Israel? Tell me. Because this is the only place for me.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   40.501,
+   44.848,
+   0.5,
+   "me as a christian as a gay it's the only place in the middle east where i can feel safe",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   44.848,
+   52.529,
+   0.5,
+   "wait so you feel safe in israel yeah you feel safer in israel than anywhere else in the world for me if you ask me for those places i have visited yes",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   59.94,
+   67.177,
+   0.5,
+   "You feel safer in Israel as a Christian than in Europe? Of course.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   73.042,
+   79.59,
+   0.5,
+   "And a lot of people hate Israel because they just see the news and the media. So what would you tell them? I would tell them to come and visit and see for themselves.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   79.601,
+   85.89,
+   0.5,
+   "I feel like a lot of people hate Israel because they've never actually been here. And I wish more people could visit us and not hate us.",
+   null,
+   {}
+  ],
+  [
+   "local-05b034ddb52afe9f",
+   89.88,
+   93.04,
+   0.5,
+   "So nice to meet you, bro. You too. Yana, I'll see you around. Take care.",
+   null,
+   {
+    "keep": true
+   }
+  ]
+ ],
+ "out": "POV_LEBANON_V1.mp4"
+}

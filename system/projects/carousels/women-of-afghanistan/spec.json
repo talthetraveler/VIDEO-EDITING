@@ -1,0 +1,69 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/girls-classroom-2002.jpg",
+   "pos": "50% 52%",
+   "kicker": "A story of courage",
+   "head": "2.4 million girls in Afghanistan\n[can't go to school]",
+   "body": "In Afghanistan, girls are banned from school after sixth grade. Before 2021, [nearly one million] were in high school. This is what they lost, and what they kept.",
+   "credit": "Archival photo, 2002 · Alejandro Chicheri / World Food Programme"
+  },
+  {
+   "photo": "photos/koofi-chatham-2012.jpg",
+   "pos": "42% 30%",
+   "kicker": "Before 2021",
+   "head": "Women won seats,\n[and a voice]",
+   "body": "About [27%] of parliament seats were reserved for women. *Fawzia Koofi* rose to deputy speaker, survived a 2020 shooting, and joined peace talks with the Taliban.",
+   "credit": "Photo: Chatham House, 2012 · CC BY 2.0"
+  },
+  {
+   "photo": "photos/aliabad-classroom-2012.jpg",
+   "pos": "50% 45%",
+   "kicker": "The doors close",
+   "head": "Classroom doors\n[were closed to girls]",
+   "body": "After August 2021, girls were barred from secondary school, and in [December 2022] women from university. Afghanistan is the only country in the world to do this.",
+   "credit": "Archival photo, 2012 — not taken during the ban · US Army"
+  },
+  {
+   "photo": "photos/burqa-kabul-2013.jpg",
+   "pos": "55% 40%",
+   "kicker": "Piece by piece",
+   "head": "Women lost jobs,\n[salons and parks]",
+   "body": "Women lost NGO jobs in 2022, beauty salons in 2023, then parks and gyms. A 2024 law limits women's voices in public. Only [1 in 4] women works or seeks work.",
+   "credit": "Street scene, Kabul, 2013 — not a photo of the bans · ninara, CC BY 2.0"
+  },
+  {
+   "photo": "photos/secret-school-kabul-ap.jpg",
+   "pos": "50% 40%",
+   "kicker": "Secret schools",
+   "head": "They teach anyway,\n[in living rooms]",
+   "body": "Teachers run [thousands] of hidden classes in homes, risking arrest. Others learn online from volunteer tutors abroad. Few girls can reach them, yet they keep learning.",
+   "credit": "Girls in an underground class in a Kabul home · Ebrahim Noroozi / AP via The Christian Science Monitor",
+   "fit": "group",
+   "top": "12%"
+  },
+  {
+   "photo": "photos/robotics-team-senate-2017.jpg",
+   "pos": "75% 25%",
+   "kicker": "The Afghan Dreamers",
+   "head": "The robot girls\n[kept building]",
+   "body": "In 2017 the *Afghan Dreamers* won a Silver medal for Courageous Achievement. After Kabul fell in 2021, members escaped to Qatar and Mexico, and kept building.",
+   "credit": "Photo: Senate Democrats, 2017 · CC BY 2.0"
+  },
+  {
+   "photo": "photos/dreamers-2023.jpg",
+   "pos": "50% 30%",
+   "kicker": "What they kept",
+   "head": "They keep learning\n[and building]",
+   "body": "In 2023 the Dreamers had a booth at a UN conference. And in 2025, [92%] of Afghans surveyed by UN Women said girls' schooling matters.",
+   "credit": "Photo: Arya Rayan, 2023 · CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "They can\nclose schools.\n[They can't\nclose minds.]",
+   "size": 120,
+   "body": "The women of Afghanistan are still learning, still teaching, still building."
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+"T": {
+"b0": [
+0.0,
+5.85,
+6.15
+],
+"n1": [
+6.15,
+12.884,
+13.084
+],
+"n2": [
+13.084,
+20.189,
+20.389
+],
+"b1": [
+20.389,
+26.419,
+26.669
+],
+"n3": [
+26.669,
+30.291,
+30.441
+],
+"s2": [
+30.441,
+36.261,
+36.561
+],
+"n4": [
+36.561,
+43.202,
+43.452
+],
+"n5": [
+43.452,
+46.935,
+47.135
+],
+"b3": [
+47.135,
+54.585,
+54.885
+],
+"n6": [
+54.885,
+62.362,
+62.662
+],
+"b5": [
+62.662,
+65.852,
+66.202
+],
+"n7": [
+66.202,
+69.871,
+70.271
+],
+"end": [
+70.27088400000001,
+73.47,
+73.47
+]
+},
+"shots": [
+[
+0.0,
+2.0,
+"V",
+"b_b0_0.mp4@0",
+"tall50",
+"",
+"b0"
+],
+[
+2.0,
+4.05,
+"V",
+"b_b0_0.mp4@2.00",
+"tall50",
+"z1.2",
+"b0"
+],
+[
+4.05,
+6.15,
+"V",
+"b_b0_0.mp4@4.05",
+"tall50",
+"z1.38",
+"b0"
+],
+[
+6.15,
+7.85,
+"P",
+"imam_smile.jpg",
+50,
+"whip title:Imam|ABDULLAHI|ABUBAKAR",
+"n1"
+],
+[
+7.85,
+10.47,
+"V",
+"v_imam_a.mp4@0",
+"tall50",
+"whip num:262",
+"n1"
+],
+[
+10.47,
+13.08,
+"P",
+"imam_852.jpg",
+50,
+"whip",
+"n1"
+],
+[
+13.08,
+15.57,
+"P",
+"jos_hills.jpg",
+50,
+"whip title:23_June|2018",
+"n2"
+],
+[
+15.57,
+17.98,
+"P",
+"vom.jpg",
+50,
+"whip",
+"n2"
+],
+[
+17.98,
+20.39,
+"P",
+"g_path.jpg",
+50,
+"",
+"n2"
+],
+[
+20.39,
+22.99,
+"V",
+"b_b1_0.mp4@0",
+"tall50",
+"whip",
+"b1"
+],
+[
+22.99,
+24.79,
+"P",
+"g_door.jpg",
+50,
+"",
+"b1"
+],
+[
+24.79,
+26.67,
+"V",
+"b_b1_0.mp4@4.40",
+"tall50",
+"z1.2",
+"b1"
+],
+[
+26.67,
+28.55,
+"P",
+"g_house.jpg",
+50,
+"whip",
+"n3"
+],
+[
+28.55,
+30.44,
+"P",
+"g_floor.jpg",
+50,
+"",
+"n3"
+],
+[
+30.44,
+32.44,
+"V",
+"b_s2_0.mp4@0",
+"tall50",
+"whip",
+"s2"
+],
+[
+32.44,
+34.54,
+"V",
+"b_s2_0.mp4@2.00",
+"tall50",
+"z1.15",
+"s2"
+],
+[
+34.54,
+36.56,
+"V",
+"b_s2_0.mp4@4.10",
+"tall50",
+"z1.3",
+"s2"
+],
+[
+36.56,
+38.84,
+"P",
+"g_shoes.jpg",
+50,
+"whip",
+"n4"
+],
+[
+38.84,
+41.18,
+"V",
+"v_imam_b.mp4@0",
+"tall50",
+"",
+"n4"
+],
+[
+41.18,
+43.45,
+"P",
+"g_hands.jpg",
+50,
+"",
+"n4"
+],
+[
+43.45,
+45.29,
+"V",
+"v_imam_b.mp4@3.0",
+"tall50",
+"whip z1.15",
+"n5"
+],
+[
+45.29,
+47.13,
+"P",
+"imam_think.jpg",
+43,
+"whip",
+"n5"
+],
+[
+47.13,
+49.13,
+"V",
+"b_b3_0.mp4@0",
+"tall50",
+"whip",
+"b3"
+],
+[
+49.13,
+51.13,
+"P",
+"g_earth.jpg",
+50,
+"",
+"b3"
+],
+[
+51.13,
+53.03,
+"V",
+"b_b3_0.mp4@4.00",
+"tall50",
+"z1.2",
+"b3"
+],
+[
+53.03,
+54.88,
+"V",
+"b_b3_0.mp4@5.90",
+"tall50",
+"z1.38",
+"b3"
+],
+[
+54.88,
+58.09,
+"P",
+"imam_listen.jpg",
+50,
+"whip title:2019|RELIGIOUS|FREEDOM_AWARD",
+"n6"
+],
+[
+58.09,
+59.57,
+"V",
+"v_imam_a.mp4@3.50",
+"tall50",
+"z1.15",
+"n6"
+],
+[
+59.57,
+61.11,
+"P",
+"imam_852.jpg",
+50,
+"whip z1.15",
+"n6"
+],
+[
+61.11,
+62.66,
+"P",
+"g_lamp.jpg",
+50,
+"",
+"n6"
+],
+[
+62.66,
+64.46,
+"V",
+"b_b5_0.mp4@0",
+"tall50",
+"whip",
+"b5"
+],
+[
+64.46,
+66.2,
+"V",
+"b_b5_0.mp4@1.80",
+"tall50",
+"z1.25",
+"b5"
+],
+[
+66.2,
+68.44,
+"V",
+"v_imam_c.mp4@0",
+"tall50",
+"whip",
+"n7"
+],
+[
+68.44,
+70.27,
+"P",
+"g_door2.jpg",
+50,
+"shim",
+"n7"
+],
+[
+70.27,
+73.47,
+"P",
+"imam_smile.jpg",
+50,
+"",
+"end"
+]
+],
+"caps": [
+[
+0.4,
+"It was",
+"b0",
+null
+],
+[
+0.75,
+"a <span class=\"k\">tense moment.</span>",
+"b0",
+0.84
+],
+[
+2.1,
+"But I did <span class=\"k\">not</span>",
+"b0",
+3.06
+],
+[
+3.18,
+"give up,",
+"b0",
+null
+],
+[
+3.74,
+"or allow them",
+"b0",
+null
+],
+[
+4.7,
+"to harm",
+"b0",
+null
+],
+[
+5.22,
+"my <span class=\"k\">guests.</span>",
+"b0",
+5.48
+],
+[
+7.95,
+"His guests",
+"n1",
+null
+],
+[
+8.93,
+"that day were",
+"n1",
+null
+],
+[
+9.59,
+"<span class=\"k\">262 neighbours,</span>",
+"n1",
+9.59
+],
+[
+11.23,
+"most of them",
+"n1",
+null
+],
+[
+11.83,
+"<span class=\"k\">Christian.</span>",
+"n1",
+11.83
+],
+[
+15.884,
+"Gunmen attacked",
+"n2",
+null
+],
+[
+16.764,
+"the villages nearby,",
+"n2",
+null
+],
+[
+17.564,
+"and families ran",
+"n2",
+null
+],
+[
+18.884,
+"to his <span class=\"k\">mosque.</span>",
+"n2",
+19.204
+],
+[
+20.409,
+"I beckoned",
+"b1",
+null
+],
+[
+21.069,
+"everyone fleeing,",
+"b1",
+null
+],
+[
+22.149,
+"both <span class=\"k\">Muslims</span>",
+"b1",
+23.249
+],
+[
+23.628999999999998,
+"and <span class=\"k\">Christians,</span>",
+"b1",
+23.989
+],
+[
+24.549,
+"to come in there",
+"b1",
+null
+],
+[
+25.549,
+"for <span class=\"k\">protection.</span>",
+"b1",
+25.709
+],
+[
+26.689,
+"He hid the women",
+"n3",
+null
+],
+[
+27.369,
+"in his <span class=\"k\">house,</span>",
+"n3",
+27.669
+],
+[
+27.969,
+"and the men",
+"n3",
+null
+],
+[
+28.629,
+"inside the <span class=\"k\">mosque.</span>",
+"n3",
+29.209
+],
+[
+31.480999999999998,
+"I meet",
+"s2",
+null
+],
+[
+31.860999999999997,
+"our people,",
+"s2",
+null
+],
+[
+32.741,
+"<span class=\"k\">Christians</span>",
+"s2",
+32.741
+],
+[
+33.091,
+"inside the mosque,",
+"s2",
+null
+],
+[
+34.080999999999996,
+"and <span class=\"k\">Muslims</span>",
+"s2",
+34.781
+],
+[
+35.221,
+"inside the mosque.",
+"s2",
+null
+],
+[
+36.601,
+"When the armed men",
+"n4",
+null
+],
+[
+37.401,
+"came for them,",
+"n4",
+null
+],
+[
+38.261,
+"he <span class=\"k\">refused</span>",
+"n4",
+38.341
+],
+[
+38.681,
+"to hand them over.",
+"n4",
+null
+],
+[
+40.201,
+"He offered",
+"n4",
+null
+],
+[
+40.641,
+"his own <span class=\"k\">life</span>",
+"n4",
+41.081
+],
+[
+41.321,
+"for theirs,",
+"n4",
+null
+],
+[
+42.021,
+"and they <span class=\"k\">left.</span>",
+"n4",
+42.281
+],
+[
+43.472,
+"Why risk",
+"n5",
+null
+],
+[
+43.972,
+"his life?",
+"n5",
+null
+],
+[
+44.322,
+"He said",
+"n5",
+null
+],
+[
+45.132,
+"the answer",
+"n5",
+null
+],
+[
+45.552,
+"went back <span class=\"k\">decades.</span>",
+"n5",
+46.032
+],
+[
+47.835,
+"The non-Muslim",
+"b3",
+null
+],
+[
+48.555,
+"natives",
+"b3",
+null
+],
+[
+49.055,
+"<span class=\"k\">gave us the land</span>",
+"b3",
+49.055
+],
+[
+50.055,
+"on which",
+"b3",
+null
+],
+[
+50.474999999999994,
+"the mosque is built,",
+"b3",
+null
+],
+[
+51.535,
+"because of the <span class=\"k\">trust</span>",
+"b3",
+52.394999999999996
+],
+[
+52.655,
+"and understanding",
+"b3",
+null
+],
+[
+53.455,
+"between us.",
+"b3",
+null
+],
+[
+58.245,
+"He died",
+"n6",
+null
+],
+[
+59.125,
+"in January 2026,",
+"n6",
+null
+],
+[
+60.885,
+"aged <span class=\"k\">ninety.</span>",
+"n6",
+61.165
+],
+[
+62.702,
+"God wants us",
+"b5",
+null
+],
+[
+63.502,
+"to live <span class=\"k\">together</span>",
+"b5",
+64.022
+],
+[
+64.542,
+"in <span class=\"k\">peace.</span>",
+"b5",
+64.942
+],
+[
+66.202,
+"<span class=\"k\">262 people</span>",
+"n7",
+66.202
+],
+[
+67.342,
+"survived",
+"n7",
+null
+],
+[
+67.762,
+"because one man",
+"n7",
+null
+],
+[
+68.682,
+"opened his <span class=\"k\">door.</span>",
+"n7",
+69.182
+]
+],
+"DUR": 73.47
+}

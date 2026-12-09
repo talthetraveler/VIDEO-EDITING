@@ -1,0 +1,79 @@
+{
+ "name": "interaction-cuba-horse-gift",
+ "format": "no-money-interaction",
+ "why_this_one": "A stranger's horse, a canopy tour sign, and the staff say it is free: no money, no plan. Whole story in his own words.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: you ride a stranger's horse to a zip line in Cuba 🇨🇺",
+ "title_lines": [
+  "pov: you ride a stranger's horse",
+  "to a zip line in Cuba"
+ ],
+ "title_options": [
+  "pov: you ride a stranger's horse to a zip line in Cuba 🇨🇺",
+  "they gave it to me as a gift 🇨🇺",
+  "pov: you are a tourist in Cuba 🇨🇺"
+ ],
+ "post_caption": "Alright, I'm gonna get on this guy's horse right now.",
+ "flag": "cuba",
+ "title_y": 498,
+ "title_hold": 0,
+ "src": {
+  "C0375": "A:/COPY 12/cuba/sony clips/C0375.MP4",
+  "C0376": "A:/COPY 12/cuba/sony clips/C0376.MP4",
+  "C0377": "A:/COPY 12/cuba/sony clips/C0377.MP4",
+  "C0378": "A:/COPY 12/cuba/sony clips/C0378.MP4",
+  "C0381": "A:/COPY 12/cuba/sony clips/C0381.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0375",
+   "in": 0.2,
+   "out": 3.0,
+   "why": "opens on his first words: getting on the guy's horse"
+  },
+  {
+   "clip": "C0375",
+   "in": 18.0,
+   "out": 22.0,
+   "why": "the farmer saddles up, no English, no captions needed",
+   "nocap": true
+  },
+  {
+   "clip": "C0376",
+   "in": 0.0,
+   "out": 11.2,
+   "why": "the sign, the idea to make them a video and go for free"
+  },
+  {
+   "clip": "C0377",
+   "in": 0.0,
+   "out": 6.5,
+   "why": "tied up the horse, into the office"
+  },
+  {
+   "clip": "C0378",
+   "in": 0.1,
+   "out": 12.9,
+   "why": "payoff: they give it to him as a gift, not even making a video"
+  },
+  {
+   "clip": "C0381",
+   "in": 13.0,
+   "out": 24.0,
+   "why": "ends on the warmest line: no plan, traveling the best way"
+  }
+ ],
+ "fix": {
+  "canoping": "canopying",
+  "so now i'm canopying": "So now I'm canopying",
+  "through the cuban jungle": "through the Cuban jungle",
+  "i mean this was": "I mean this was",
+  "not in my plan": "not in my plan",
+  "at all but that's": "at all, but that's",
+  "how you do it": "how you do it",
+  "let's go no plan": "Let's go, no plan",
+  "traveling the best way": "traveling the best way"
+ },
+ "drop": []
+}

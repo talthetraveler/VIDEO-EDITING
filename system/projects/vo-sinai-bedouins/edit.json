@@ -1,0 +1,495 @@
+{
+ "name": "vo-sinai-bedouins",
+ "reference": "DWSUBbDD99r (Drew Binsky, 'I just spent three days with one of the world's last hunter-gatherer tribes, and here's what happened'): G2 slow recap story, VO + live, cuts ~every 5 s, small sentence-case captions",
+ "text": "I spent three days hitchhiking the Sinai desert with almost no money, and here's what happened. A night there cost eighteen dollars each, so I offered the owner a deal instead. He turned it down. We slept in hammocks, so we'd wake up for the sunrise. And in the morning, we woke up to this. Then we hitchhiked down the coast, and on our last morning, a Bedouin man waved us into his home for tea. I asked him why he opens his home to everyone. And when we got up to leave, he wouldn't let us.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 44,
+ "cap_stroke": 3,
+ "cap_words": 4,
+ "breaths": {},
+ "tail": 14.4,
+ "pops": [],
+ "sfx": [],
+ "allow_short": true,
+ "inserts": [
+  {
+   "after": "here's what happened",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2044.MP4",
+   "in": 0.84,
+   "dur": 8.8,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.0,
+     "text": "All right, so right now"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.3,
+     "text": "we just arrived to this tent camp"
+    },
+    {
+     "t0": 2.3,
+     "t1": 3.7,
+     "text": "I don't even know how we got here"
+    },
+    {
+     "t0": 3.7,
+     "t1": 5.15,
+     "text": "Randomly we were hitchhiking"
+    },
+    {
+     "t0": 5.15,
+     "t1": 6.15,
+     "text": "we met this guy"
+    },
+    {
+     "t0": 6.15,
+     "t1": 7.0,
+     "text": "who knew this guy"
+    },
+    {
+     "t0": 7.0,
+     "t1": 8.75,
+     "text": "and we ended up getting in his car"
+    }
+   ],
+   "why": "LIVE 1: Tal at the camp on arrival, 2018-06-30 13:57 (Groq 0.84-9.78; cut before the police line)"
+  },
+  {
+   "after": "a deal instead",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 14.0,
+   "dur": 6.6,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.3,
+     "text": "Tomorrow I wake up"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.9,
+     "text": "I make you a review"
+    },
+    {
+     "t0": 3.1,
+     "t1": 4.85,
+     "text": "The best review you've ever heard"
+    },
+    {
+     "t0": 5.2,
+     "t1": 6.55,
+     "text": "And I make you a video"
+    }
+   ],
+   "why": "LIVE 2: Tal's offer, off camera; the picture is the owner listening (Groq 14.08-20.52)"
+  },
+  {
+   "after": "He turned it down",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 60.55,
+   "dur": 8.45,
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 2.17,
+     "text": "I will not take money from you"
+    },
+    {
+     "t0": 2.17,
+     "t1": 3.77,
+     "text": "because you write me a good review"
+    },
+    {
+     "t0": 3.77,
+     "t1": 5.09,
+     "text": "If I don't take money"
+    },
+    {
+     "t0": 5.09,
+     "t1": 6.11,
+     "text": "I will not take money"
+    },
+    {
+     "t0": 6.11,
+     "t1": 8.37,
+     "text": "even if you make the review or not"
+    }
+   ],
+   "why": "LIVE 3: the owner refuses money, in his own words (Rule 0). Groq 60.62-68.92"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 73.5,
+   "dur": 4.25,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.58,
+     "text": "It is not about the money"
+    },
+    {
+     "t0": 1.58,
+     "t1": 2.8,
+     "text": "it is not about the video"
+    },
+    {
+     "t0": 2.8,
+     "t1": 4.2,
+     "text": "it is not about the review"
+    }
+   ],
+   "why": "LIVE 4: the owner's line (Groq 73.58-77.70, cut before 'You know what?')"
+  },
+  {
+   "after": "woke up to this",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1860.MP4",
+   "in": 0.56,
+   "dur": 4.6,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.7,
+     "text": "You made this all for us?"
+    },
+    {
+     "t0": 1.94,
+     "t1": 2.75,
+     "text": "Yeah"
+    },
+    {
+     "t0": 2.78,
+     "t1": 3.86,
+     "text": "Only for us?"
+    },
+    {
+     "t0": 3.86,
+     "t1": 4.55,
+     "text": "Yeah"
+    }
+   ],
+   "why": "LIVE 5: breakfast laid out for them the next morning (Groq 0.56-5.12; a name at 0.0-0.56 is left out)"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1860.MP4",
+   "in": 8.84,
+   "dur": 2.75,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.2,
+     "text": "Thank you so much"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.7,
+     "text": "You're welcome"
+    }
+   ],
+   "why": "LIVE 6 (Groq 8.84-11.58)"
+  },
+  {
+   "after": "into his home for tea",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+   "in": 0.0,
+   "dur": 3.75,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.88,
+     "text": "Sure, it's no problem?"
+    },
+    {
+     "t0": 0.88,
+     "t1": 1.9,
+     "text": "We go drink tea in your home?"
+    },
+    {
+     "t0": 1.9,
+     "t1": 2.72,
+     "text": "Come, yeah"
+    },
+    {
+     "t0": 2.74,
+     "t1": 3.72,
+     "text": "Wow, thank you, my friend"
+    }
+   ],
+   "why": "LIVE 7: the invitation at his door, 2018-07-02 09:50 (Groq 0.00-3.72)"
+  },
+  {
+   "after": "his home to everyone",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0764.MP4",
+   "in": 0.08,
+   "dur": 8.25,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.18,
+     "text": "This Bedouin hospitality?"
+    },
+    {
+     "t0": 2.18,
+     "t1": 3.6,
+     "text": "Yes"
+    },
+    {
+     "t0": 3.66,
+     "t1": 5.66,
+     "text": "Open the home for all people?"
+    },
+    {
+     "t0": 5.66,
+     "t1": 6.36,
+     "text": "For all, yeah"
+    },
+    {
+     "t0": 6.36,
+     "t1": 8.2,
+     "text": "Anyone who comes here can eat"
+    }
+   ],
+   "why": "LIVE 8: the host answers (Rule 0). Groq 0.08-8.28; his 'Yes, this hospital' is captioned 'Yes'"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0809.MP4",
+   "in": 0.0,
+   "dur": 7.45,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.52,
+     "text": "You can go inside"
+    },
+    {
+     "t0": 1.52,
+     "t1": 3.58,
+     "text": "you can go tea"
+    },
+    {
+     "t0": 3.58,
+     "t1": 5.28,
+     "text": "you can sleep, you can go"
+    },
+    {
+     "t0": 5.28,
+     "t1": 6.42,
+     "text": "Because it's all one family"
+    },
+    {
+     "t0": 6.42,
+     "t1": 7.38,
+     "text": "the Bedouins here"
+    }
+   ],
+   "why": "LIVE 9: 'it's all one family, the Bedouins here' (Groq 0.00-7.38)"
+  },
+  {
+   "after": "he wouldn't let us",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 2.38,
+   "dur": 13.95,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.22,
+     "text": "No, please"
+    },
+    {
+     "t0": 1.22,
+     "t1": 3.14,
+     "text": "We'll get dinner for us"
+    },
+    {
+     "t0": 3.14,
+     "t1": 5.2,
+     "text": "This is for guests"
+    },
+    {
+     "t0": 5.2,
+     "t1": 8.46,
+     "text": "I mean, this is guest for home"
+    },
+    {
+     "t0": 8.46,
+     "t1": 10.78,
+     "text": "We not go, we make something"
+    },
+    {
+     "t0": 10.78,
+     "t1": 11.6,
+     "text": "It's for you"
+    },
+    {
+     "t0": 12.08,
+     "t1": 12.74,
+     "text": "Shukran"
+    },
+    {
+     "t0": 12.74,
+     "t1": 13.9,
+     "text": "Thank you"
+    }
+   ],
+   "why": "LIVE 10 / END: he won't let them leave without eating (Groq 2.38-16.28)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0799.MP4",
+   "in": 3.5,
+   "why": "HOOK: Tal on the desert highway, thumb out, from behind"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1866.MP4",
+   "in": 1.0,
+   "at": "and here's what happened",
+   "why": "running down a desert track toward the mountains, two dogs following"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2044.MP4",
+   "in": 0.84,
+   "why": "LIVE 1"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1854.MP4",
+   "in": 1.0,
+   "at": "A night there cost",
+   "why": "the camp's huts under the mountains"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 4.0,
+   "at": "so I offered the owner",
+   "zoom": 1.5,
+   "y": 1.0,
+   "why": "the owner under the thatched roof at night, before the offer"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 14.0,
+   "zoom": 1.5,
+   "y": 1.0,
+   "why": "LIVE 2"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 46.0,
+   "at": "He turned it down",
+   "zoom": 1.5,
+   "y": 1.0,
+   "why": "the owner answering"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 60.55,
+   "zoom": 1.5,
+   "y": 1.0,
+   "why": "LIVE 3"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+   "in": 73.5,
+   "zoom": 1.5,
+   "y": 1.0,
+   "why": "LIVE 4"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C2043.MP4",
+   "in": 1.5,
+   "at": "We slept in hammocks",
+   "why": "the thatched shelter at night, lanterns"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1855.MP4",
+   "in": 4.0,
+   "at": "so we'd wake up",
+   "why": "the camp at first light under the mountains (CINEMATIC)"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1861.MP4",
+   "in": 4.0,
+   "at": "And in the morning",
+   "why": "the breakfast spread on the table"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1860.MP4",
+   "in": 0.56,
+   "why": "LIVE 5"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1860.MP4",
+   "in": 8.84,
+   "why": "LIVE 6"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1868.MP4",
+   "in": 7.0,
+   "at": "Then we hitchhiked down",
+   "why": "flagging a pickup on the road"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0810.MP4",
+   "in": 19.0,
+   "at": "a Bedouin man waved",
+   "why": "tea on the fire"
+  },
+  {
+   "insert": 6,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+   "in": 0.0,
+   "why": "LIVE 7"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0810.MP4",
+   "in": 36.0,
+   "at": "I asked him why",
+   "why": "the host at the fire (CHECK frame)"
+  },
+  {
+   "insert": 7,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0764.MP4",
+   "in": 0.08,
+   "why": "LIVE 8"
+  },
+  {
+   "insert": 8,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0809.MP4",
+   "in": 0.0,
+   "why": "LIVE 9"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 0.3,
+   "at": "And when we got up",
+   "why": "the men at the tea"
+  },
+  {
+   "insert": 9,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 2.38,
+   "why": "LIVE 10 / END"
+  }
+ ]
+}

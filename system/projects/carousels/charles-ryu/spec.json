@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/charles_north_korea_channel_frame.jpg",
+   "pos": "60% 20%",
+   "kicker": "A survival story",
+   "head": "He escaped North Korea twice\n[before he turned 17]",
+   "body": "*Charles Ryu* lost his mother to hunger, was sent back from China, and escaped again. Today he answers strangers' questions about his past on YouTube.",
+   "credit": "Recent frame from his channel · Charles North Korea (YouTube)"
+  },
+  {
+   "photo": "photos/ids_begala_2018_talk.jpg",
+   "pos": "54% 30%",
+   "kicker": "The beginning",
+   "head": "His mother starved to death\n[when he was 11]",
+   "body": "Born in 1994, *Charles* was left by his father at five. After his mother died in the famine, he lived alone, [begging for food] and shelter.",
+   "credit": "Later photograph — 2018 talk · Matt Begala / Indiana Daily Student"
+  },
+  {
+   "photo": "photos/kpbs_gottlieb_2017.jpg",
+   "pos": "44% 30%",
+   "kicker": "The first escape",
+   "head": "At 14 he swam to China\n[to find his father]",
+   "body": "China sent him back. He was held about [nine months] in a labor camp with almost nothing to eat, until he was too weak to work.",
+   "credit": "Later photograph — 2017 · Benjamin Gottlieb / KQED"
+  },
+  {
+   "photo": "photos/link_selfie_brussels.jpg",
+   "pos": "53% 40%",
+   "kicker": "The second escape",
+   "head": "He escaped a second time\n[across a river]",
+   "body": "After a spell in a coal mine, he slipped past guards into China and travelled on to [Thailand], where he was granted refugee status.",
+   "credit": "Later selfie, not from that journey · via Liberty in North Korea"
+  },
+  {
+   "photo": "photos/youtube_channel_avatar.jpg",
+   "pos": "50% 12%",
+   "kicker": "Today",
+   "head": "At 17 he started a new life\n[in America]",
+   "body": "In 2012 he was placed with a foster family in California. He learned English and coding, and now [shares his story] with a global YouTube audience.",
+   "credit": "Channel photo · Charles North Korea (YouTube)"
+  },
+  {
+   "final": true,
+   "head": "Twice\nhe chose\n[freedom.]",
+   "size": 170,
+   "body": "A boy who once begged for food now tells the world what he lived through."
+  }
+ ]
+}

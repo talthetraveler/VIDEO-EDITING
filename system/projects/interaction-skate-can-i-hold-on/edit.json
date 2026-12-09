@@ -1,0 +1,132 @@
+{
+ "name": "interaction-skate-can-i-hold-on",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Compilation of the ASK and the yes: Tal on a skateboard stops a stranger on a bike or scooter in five countries and asks 'can I hold on?'. Mongolia yes, a Barcelona no, China, India, a Laos near-miss, ends on the Mongolia rider's 'Ferrari, no traffic'. FLAG: road danger, Tal's call.",
+ "title": "asking strangers in 5 countries “can I hold on?” 🛹",
+ "title_lines": [
+  "asking strangers in 5 countries",
+  "“can I hold on?”"
+ ],
+ "title_options": [
+  "pov: you ask a random stranger to tow your skateboard 🛹",
+  "that's how I get around the world with no money",
+  "asking strangers for a ride on a skateboard"
+ ],
+ "post_caption": "Excuse me, can I hold on?",
+ "flag": "none",
+ "src": {
+  "mn1": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3564.MP4",
+  "bcn": "A:/COPY 12/albania/gopro vlog/DJI_20250930154056_0022_D.MP4",
+  "cn": "A:/COPY 12/china/iphone clips/IMG_3648.MP4",
+  "in": "A:/COPY 12/India/phone clips/IMG_0838.MP4",
+  "la": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_6453.MP4",
+  "mn2": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4"
+ },
+ "beats": [
+  {
+   "clip": "mn1",
+   "in": 4.5,
+   "out": 12.5,
+   "why": "hook: rider smiling, 'let's go', 'better than Surron or no?'",
+   "say": [
+    "Let's go.",
+    "Yeah, yeah, yeah.",
+    "This better than Surron,",
+    "or no?"
+   ]
+  },
+  {
+   "clip": "bcn",
+   "in": 3.4,
+   "out": 10.0,
+   "layout": "middle",
+   "why": "Barcelona: the no. 'No response.' The ask lands because it can fail",
+   "say": [
+    "Gonna try to hold onto",
+    "a stranger's bike",
+    "I don't know,",
+    "can I hold on?",
+    "No.",
+    "No response."
+   ]
+  },
+  {
+   "clip": "cn",
+   "in": 0.0,
+   "out": 7.8,
+   "why": "China: ask, a doubtful okay, then 'okay, go go go'; his hand on the seat",
+   "say": [
+    "Can I hold on?",
+    "Okay.",
+    "No?",
+    "No, okay?",
+    "Okay, go, go, go."
+   ]
+  },
+  {
+   "clip": "in",
+   "in": 9.5,
+   "out": 17.0,
+   "why": "India, night: ask, yes, 'yalla', thank you bro",
+   "say": [
+    "Can I get a ride with you?",
+    "Can I hold on?",
+    "Let's go.",
+    "Yalla, yalla",
+    "Go, go, go",
+    "Thank you, bro."
+   ]
+  },
+  {
+   "clip": "la",
+   "in": 0.0,
+   "out": 8.8,
+   "why": "Laos: the scooter pulls off before he's ready, 'wait, I come'",
+   "say": [
+    "Hold on,",
+    "can I hold on?",
+    "Go, go, go, go, go.",
+    "Wait, wait, wait,",
+    "I come, I come.",
+    "Hey, oh,",
+    "you go straight."
+   ]
+  },
+  {
+   "clip": "mn2",
+   "in": 3.4,
+   "out": 10.0,
+   "why": "Mongolia: the second ask, hand on his shoulder, off they go",
+   "say": [
+    "Can I hold on to you?",
+    "Can I hold on to you?",
+    "Go, go, go, go."
+   ]
+  },
+  {
+   "clip": "mn2",
+   "in": 19.0,
+   "out": 21.9,
+   "why": "the rider's verdict",
+   "say": [
+    "Good, Ferrari."
+   ]
+  },
+  {
+   "clip": "mn2",
+   "in": 24.7,
+   "out": 28.7,
+   "why": "ends on the funniest line: no traffic",
+   "say": [
+    "Oh, what?",
+    "No traffic.",
+    "No traffic, yeah."
+   ]
+  }
+ ]
+}

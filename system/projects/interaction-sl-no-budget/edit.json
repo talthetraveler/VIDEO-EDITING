@@ -1,0 +1,163 @@
+{
+ "name": "interaction-sl-no-budget",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "The negotiation reel in one night: the first restaurant says no, no, no, the second owner says twenty-five thousand is too much and he has no budget, then Tal offers the video for his dinner and the owner says done.",
+ "title": "pov: the restaurant has no budget, so you make them an offer 🇱🇰",
+ "title_lines": [
+  "pov: the restaurant has",
+  "no budget, so you",
+  "make them an offer"
+ ],
+ "title_options": [
+  "pov: the restaurant has no budget, so you make them an offer 🇱🇰",
+  "Okay. Done. 🇱🇰",
+  "pov: you ask every restaurant in Sri Lanka for the owner 🇱🇰"
+ ],
+ "post_caption": "Right now I can't do anything. ... Okay. Done.",
+ "flag": "srilanka",
+ "src": {
+  "0282": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829210532_0282_D.MP4",
+  "0284": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829211653_0284_D.MP4",
+  "0285": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829211806_0285_D.MP4",
+  "0288": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829212129_0288_D.MP4",
+  "0289": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829212241_0289_D.MP4",
+  "0290": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829212519_0290_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0282",
+   "in": 29.08,
+   "out": 42.2,
+   "zoom": 1.0,
+   "x": 0.7,
+   "y": 0.45,
+   "why": "the first no, on the staff's faces at the counter (green shirts, sharp in the 30-40 s frames). Opens on his second ask. The word after 'only' is heard as 'rooms' by Groq and 'owners' by the corpus, so it stays uncaptioned",
+   "say": [
+    "Is the owner here today?",
+    "Boss. Owner.",
+    "Yeah, owner is here?",
+    "No, no, no.",
+    "Where is he?",
+    "No, family restaurant only.",
+    "What?",
+    "Family restaurant only",
+    "~no rooms",
+    "~No."
+   ]
+  },
+  {
+   "clip": "0284",
+   "in": 0.0,
+   "out": 4.1,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "Tal says it out loud. Whole file; 'continue' runs to the last frame",
+   "say": [
+    "We weren't able to\nspeak to the owner",
+    "so we're going to continue"
+   ]
+  },
+  {
+   "clip": "0285",
+   "in": 0.0,
+   "out": 8.9,
+   "zoom": 1.0,
+   "x": 0.38,
+   "y": 0.45,
+   "why": "the next restaurant, the owner standing in front of him (frames 4-20 s). Stops after 'How are you?' before he says his name",
+   "say": [
+    "Are you open now?",
+    "~Yes sir.",
+    "I have a question.",
+    "Is the owner here today?",
+    "The owner, is he here today?",
+    "Are you the owner?",
+    "Yes.",
+    "Nice to meet you.",
+    "~How are you?"
+   ]
+  },
+  {
+   "clip": "0288",
+   "in": 0.74,
+   "out": 14.5,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "the second no. GoPro on his chest looking up at Tal, the owner is off camera, his voice carries it. Stops on 'I have no budget'",
+   "say": [
+    "Right now I can't do anything.",
+    "You have no budget?",
+    "~Yeah.",
+    "If you want,\nI'll do the same video",
+    "8,000.",
+    "No, right now I told you.",
+    "I have no budget."
+   ]
+  },
+  {
+   "clip": "0289",
+   "in": 0.0,
+   "out": 3.9,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "the turn: he drops the price to zero. Stops before the owner's 'No, this one is really not nice', which no pass makes clear",
+   "say": [
+    "I have an idea.",
+    "What do you think about this?",
+    "We'll make you a video for free."
+   ]
+  },
+  {
+   "clip": "0289",
+   "in": 15.0,
+   "out": 25.3,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "the offer in full. The owner's answer is heard 'That will be fine' (Groq) and 'that is fine' (corpus): uncaptioned. Tail is short, the owner asks 'When are you going to leave?' straight after",
+   "say": [
+    "We'll make you a video",
+    "in exchange for our food.",
+    "So we will eat\nfor free dinner",
+    "and we will make you\na video for free.",
+    "~That will be fine."
+   ]
+  },
+  {
+   "clip": "0289",
+   "in": 38.38,
+   "out": 43.85,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "the yes",
+   "say": [
+    "Okay.",
+    "Done.",
+    "Okay, perfect.",
+    "Easy. Like that.",
+    "Win-win.",
+    "~That's fine."
+   ]
+  },
+  {
+   "clip": "0290",
+   "in": 5.88,
+   "out": 10.9,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "his grin, hand on his head (frame at 8 s). Runs to the end of the file",
+   "say": [
+    "All right, let's go.",
+    "Just closed the deal.",
+    "We're gonna eat\nsome food for free",
+    "and then we're gonna\ncontinue hitchhiking."
+   ]
+  }
+ ]
+}

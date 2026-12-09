@@ -1,0 +1,23 @@
+# Vicky Ortega carousel - sources
+
+All family details are HER account ("she says"). Not independently verified by any outside source.
+
+## Facts
+- Fuente Latina full interview, YouTube, published 2026-04-16, 5:29: https://www.youtube.com/watch?v=dIG1TuylHCo
+  (Spanish auto-captions read in full). Source of: German mother / Peruvian father (video description + narration); interest at 8 after WWII documentary with grandfather; asked mother, was told great-grandfather was a Nazi; "mechanic in the Wehrmacht"; brother of great-grandfather "worked in a concentration camp, not much is known", most of that family dead; converting "for myself, not for him"; "like coming home"; tried Christianity, "a wall", Judaism "a door"; conversion to be accepted by Israel to move and do military service; coworkers stopped speaking, best friend called her "a psychopath, no better than my great-grandfather", but "much more people" give love; first landing in Israel felt happiness, "I feel free here", in Germany careful with Star of David. On-screen lower third (film): "Victoria comenzo su conversion en 2025"; "Victoria nacio en Alemania".
+- Fuente Latina Instagram reel, 2026-04-16: https://www.instagram.com/reel/DXMNCqSjq0j/ (caption: born in Germany, discovered great-grandfather was Nazi, decided to convert; #YomHashoa)
+- SaharTV YouTube Short, 2025-09-25, 92s, "Her great grandfather was a Nazi, now she's converting to Judaism!" https://www.youtube.com/shorts/mq3rItpNah0 (Ome.tv video-chat; burned captions seen: "I'm converting", "my other great grandpa... he was a political prisoner", "I studied Judaism", "my ex boyfriend he's Jewish", "I went to Israel"). Only seen as captions in a contact sheet; audio NOT transcribed. NOT used in the slides.
+- Instagram profile: https://www.instagram.com/_vickyortega__/ (public meta: 4,409 followers, 7 posts, display name "vicky"). Not used for facts or photos.
+- Web searches (several, EN/ES) found NO press (JNS, Israel Hayom, Jewish Journal, Aish, i24) about her.
+
+## Photos (reworked 2026-11-23 after Tal: "way too many of the same pictures of her")
+Only 3 photos of Vicky now, the most different ones; the other 3 close-ups (beginning.jpg, family.jpg, friends.jpg) are dropped from the spec (files left in photos/, unused). Old slide 5 ("The cost") was merged into slide 4's body and dropped, so the carousel is 5 photo slides + the closer.
+
+Vicky (clean frame grabs from the 4K Fuente Latina video, cropped to remove burned subtitles and the FL logo; identity = the film is titled with her name and she is the interviewee):
+- Slide 1 cover.jpg t=28.5s (close-up); slide 4 conversion.jpg t=175.5s (she looks down, reading; interview footage, not the moment described); slide 5 israel.jpg t=286.5s (outdoor street profile, Tel Aviv-looking).
+- Page: https://www.youtube.com/watch?v=dIG1TuylHCo - Credit: Fuente Latina. No licence stated (standard YouTube), so fair-use/permission is Tal's call.
+
+Archival (NOT of Vicky or her family - each credit says so):
+- Slide 2 photos/wwii-cologne-1945.jpg - Cologne, 24 April 1945: the cathedral standing amid the destroyed city, Rhine and Hohenzollern Bridge. U.S. Army Signal Corps (DoD), via US National Archives ARC 531287 / DVIC HD-SN-99-02996. Public domain. https://commons.wikimedia.org/wiki/File:Koeln_1945.jpg (1920px thumbnail of the 2919x2092 original). Credit on slide: "Archival WWII photo, not from the documentary she watched · Cologne, 1945 · U.S. Army, public domain".
+- Slide 3 photos/wehrmacht-workshop-1942.jpg - "Russland, Soldaten in Werkstatt mit Waffe", March 1942, photographer Götze. Bundesarchiv Bild 101I-145-1453-13, CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-145-1453-13,_Russland,_Soldaten_in_Werkstatt_mit_Waffe.jpg - Wehrmacht soldiers at a workshop bench working on a rifle; a small Wehrmacht eagle is visible on one tunic, no flag/Hitler/large swastika. Original is only 508x800 (Bundesarchiv uploads cap at 800px); used the 500x787 thumbnail because upload.wikimedia.org returned 429 (Retry-After 120, then 600, asking for standard thumbnail sizes), so it is upscaled ~2.2x on the slide and is soft. Cropped by the layout = an adaptation, so CC BY-SA share-alike/attribution applies. Credit on slide: "German Wehrmacht soldiers in a workshop, 1942 · Bundesarchiv / Götze, CC BY-SA 3.0 de · not her relative". Not literally labelled "mechanics" by the archive (it says soldiers in a workshop), so the credit says "soldiers in a workshop".
+- Considered and not used: Bundesarchiv 101I-599-1001-20 (Luftwaffe armourer, 536x800, Luftwaffe rather than army), 101I-308-0799E-12A (mechanics on an ambulance, Italy, 800x534, faces hidden).

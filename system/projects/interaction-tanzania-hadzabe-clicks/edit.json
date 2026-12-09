@@ -1,0 +1,120 @@
+{
+ "name": "interaction-tanzania-hadzabe-clicks",
+ "format": "no-money-interaction",
+ "why_this_one": "Scan3 entry 6. ONE trip only: the iPhone shoot IMG_6186 (the 2018 Sony C0750 is a small figure walking in the bush and the guide's dog-level C0724 is the camera on the ground, so the picture is far weaker). Tal squats in Hadzabe skins in front of dozens of Hadzabe hunters with bows, learns to say his name, then the numbers lesson with a dance. CLICKS: I cannot listen. Whisper transcribes nothing across 146-171 s although the audio level is high, and writes phonetic syllables for the name lesson, which fits a click language but is NOT proof. Hazabe/Hadzabe do have click consonants. Names of the friend and the hunter are not shown. Hadzabe words are translated from Tal's own 2018 gloss ('that means my name is Tal'): translation unverified.",
+ "title": "I went hunting with a tribe in Tanzania that speaks in clicks",
+ "title_lines": [
+  "I went hunting with a tribe in Tanzania",
+  "that speaks in clicks"
+ ],
+ "title_options": [
+  "pov: you go hunting with the Hadzabe in Tanzania",
+  "a tribe that speaks in clicks taught me my name"
+ ],
+ "post_caption": "Hunting with the Hadzabe in Tanzania, learning to say my name in their language.",
+ "flag": "tanzania",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "src": {
+  "6186": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6186.MP4"
+ },
+ "beats": [
+  {
+   "clip": "6186",
+   "in": 8.08,
+   "out": 19.6,
+   "zoom": 1.45,
+   "x": 0.55,
+   "y": 0.8,
+   "why": "hook: Tal in Hadzabe skins in front of the tribe, 'hunting and gathering'",
+   "say": [
+    "Right now,",
+    "we are here with the",
+    "Hadzabe tribe",
+    "in the middle of Africa.",
+    "I'm here with my friend,",
+    "~Roshan,",
+    "and this is crazy,",
+    "hunting and gathering."
+   ]
+  },
+  {
+   "clip": "6186",
+   "in": 20.3,
+   "out": 25.2,
+   "zoom": 1.45,
+   "x": 0.55,
+   "y": 0.8,
+   "why": "what did you find: birds and dogs",
+   "say": [
+    "What did you find?",
+    "We found some birds",
+    "and some dogs."
+   ]
+  },
+  {
+   "clip": "6186",
+   "in": 29.85,
+   "out": 36.4,
+   "zoom": 1.6,
+   "x": 0.55,
+   "y": 0.8,
+   "why": "the name lesson, Hadzabe words",
+   "say": []
+  },
+  {
+   "clip": "6186",
+   "in": 53.3,
+   "out": 59.95,
+   "zoom": 1.45,
+   "x": 0.55,
+   "y": 0.8,
+   "why": "what's your name? and the answer in Hadzabe",
+   "say": [
+    "What's your name?",
+    "~What's your name?"
+   ]
+  },
+  {
+   "clip": "6186",
+   "in": 133.0,
+   "out": 141.9,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "now the numbers in their language",
+   "say": [
+    "So now is the time",
+    "~Now is the time",
+    "to tell you how to say",
+    "the numbers",
+    "in the language."
+   ]
+  },
+  {
+   "clip": "6186",
+   "in": 144.0,
+   "out": 156.0,
+   "zoom": 1.2,
+   "x": 0.5,
+   "y": 0.6,
+   "why": "warmest second: the dance and the numbers, no caption (nothing transcribable)",
+   "say": []
+  }
+ ],
+ "extra": [
+  {
+   "clip": "6186",
+   "t0": 30.0,
+   "t1": 32.4,
+   "text": "HELLO,"
+  },
+  {
+   "clip": "6186",
+   "t0": 33.1,
+   "t1": 36.0,
+   "text": "MY NAME IS TAL."
+  }
+ ]
+}

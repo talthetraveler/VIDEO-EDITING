@@ -1,0 +1,133 @@
+{
+ "title": "slept in a cave in the Canary Islands, then hitchhiked a mountain in the rain with zero dollars",
+ "title_lines": [
+  "slept in a cave, then hitchhiked a",
+  "mountain in the rain with zero dollars"
+ ],
+ "title_options": [
+  "pov: you sleep in a cave in the Canary Islands for free",
+  "stuck in the Canary Islands mountains with zero dollars and zero plan"
+ ],
+ "post_caption": "Zero dollars and zero plan.",
+ "flag": "none",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "2593": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2593.MP4",
+  "2597": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2597.MP4",
+  "2639": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2639.MP4",
+  "2641": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2641.MP4"
+ },
+ "why_this_one": "cave first (hook), the free-stay line, then the rain on the mountain. IMG order = chronology here the folder clock runs backwards. No faces of the cave owner or the strangers are held.",
+ "beats": [
+  {
+   "clip": "2593",
+   "in": 0.9,
+   "out": 14.5,
+   "x": 0.5,
+   "why": "hook: the cave bedroom, his face, three strangers",
+   "say": [
+    "We're sleeping right now",
+    "in this cave",
+    "I wasn't joking",
+    "Check this out",
+    "Look at where",
+    "we're sleeping right now",
+    "We got a cave",
+    "all for ourselves",
+    "and we're sleeping with",
+    "three strangers",
+    "that I just met"
+   ]
+  },
+  {
+   "clip": "2597",
+   "in": 0.0,
+   "out": 7.7,
+   "x": 0.5,
+   "why": "woke up to the view over the valley",
+   "say": [
+    "I just arrived",
+    "to the most beautiful place",
+    "I've been sleeping in a cave",
+    "for the past 24 hours",
+    "and now I woke up",
+    "to this view",
+    "This is insane"
+   ]
+  },
+  {
+   "clip": "2597",
+   "in": 7.7,
+   "out": 12.2,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1.25,
+   "why": "punch-in on the free stay",
+   "say": [
+    "And I'm staying here",
+    "for free",
+    "by making some",
+    "promotional videos",
+    "Check this view out"
+   ]
+  },
+  {
+   "clip": "2639",
+   "in": 0.0,
+   "out": 4.4,
+   "x": 0.5,
+   "why": "cut to the rain: stuck in the mountains",
+   "say": [
+    "All right, so today's plan",
+    "right now, we're stuck",
+    "me and him",
+    "in the middle of the mountains"
+   ]
+  },
+  {
+   "clip": "2639",
+   "in": 4.4,
+   "out": 8.3,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1.2,
+   "why": "punch-in on zero dollars, zero plan",
+   "say": [
+    "with zero dollars",
+    "and zero plan"
+   ]
+  },
+  {
+   "clip": "2639",
+   "in": 8.3,
+   "out": 14.4,
+   "x": 0.5,
+   "why": "the answer, ends on us versus the elements",
+   "say": [
+    "What's the plan, bro",
+    "for today?",
+    "There is no plan",
+    "Where are we sleeping?",
+    "It's us versus",
+    "the elements",
+    "That's all we need to do"
+   ]
+  },
+  {
+   "clip": "2641",
+   "in": 1.2,
+   "out": 6.3,
+   "x": 0.5,
+   "why": "the joke that closes it",
+   "say": [
+    "I also have like",
+    "30% battery on my phone",
+    "Bro, we have",
+    "30 kilometers to go"
+   ]
+  }
+ ],
+ "name": "interaction-canary-cave-rain",
+ "format": "no-money-interaction"
+}

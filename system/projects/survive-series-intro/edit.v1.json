@@ -1,0 +1,147 @@
+{
+ "name": "survive-series-intro",
+ "format": "no-money-voiceover, series intro in the 'Can I survive a day in ___' grammar (ig-refs-2026-11-17 section L / L+, ref DccHBfIKiUv)",
+ "reference": "DccHBfIKiUv (title look: word-chunked cream/yellow serif, top third, no small caption while it is up)",
+ "text": "Can I survive a day in Taiwan? Can I survive a week in Taiwan? Can I survive a month in Thailand with no money? Can I survive two years of traveling the world with no money? Well, in this series, you're gonna see how I go all around the world without paying for a single thing, only by using my camera and making videos of businesses. I don't have Instagram followers, but I know how to make videos and edit them with CapCut templates, and within five minutes, I can have a professional video for a business. Follow me as I go on this challenge.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "tail": 0.6,
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/taiwan/drone/DJI_0057.MP4",
+   "in": 1.0,
+   "nocaps": true,
+   "why": "Q1 'a day in Taiwan': his drone flying up a mountain river under the red arch bridge, Taiwan (4K, cinematic in the index). Chosen over the Taroko gorge clip IMG_9252, which is only 1280x720 and would be soft at 1080. Title chunks on top, no small caption (ref)",
+   "x": 0.3
+  },
+  {
+   "at": "Can I survive a week",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9020.MOV",
+   "in": 1.0,
+   "x": 0.35,
+   "nocaps": true,
+   "why": "Q2 'a week in Taiwan': the east-coast road beside the sea, a journey over days (vo-know-before-taiwan)"
+  },
+  {
+   "at": "Can I survive a month",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0640.MP4",
+   "in": 1.0,
+   "nocaps": true,
+   "why": "Q3 'a month in Thailand': Koh Lipe from his drone (vo-thailand-recap)"
+  },
+  {
+   "at": "Can I survive two years",
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 2.0,
+   "nocaps": true,
+   "why": "Q4 'two years ... the world': world montage 1/2, the iron ore train across the Sahara (Mauritania)"
+  },
+  {
+   "at": "traveling the world with",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0145.MP4",
+   "in": 8.0,
+   "x": 0.85,
+   "nocaps": true,
+   "why": "Q4 world montage 2/2: his thumb out on the road (Egypt) = traveling with no money"
+  },
+  {
+   "at": "Well, in this series",
+   "clip": "A:/COPY 12/oman/iCloud Photos/dji_mimo_20250816_132638_20250816142639_1755410580432_video.MOV",
+   "in": 4.0,
+   "why": "'in this series': Tal skating an empty Oman road, wide, his face too small to read lips"
+  },
+  {
+   "at": "how I go all",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012440.MP4",
+   "in": 1.0,
+   "x": 0.45,
+   "why": "'all around the world' 1: handshake at a nomad family's yurt door, Mongolia"
+  },
+  {
+   "at": "around the world",
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/dji_mimo_20250806_165024_20250806165024_1754482189749_video.MOV",
+   "in": 2.0,
+   "why": "'around the world' 2: speedboat on a turquoise lake in the Pakistan mountains (drone, cinematic)"
+  },
+  {
+   "at": "without paying for",
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "in": 0.5,
+   "why": "'without paying': the glass-dome room in Japan he got for a video (vo-skate-across-the-world-v6)"
+  },
+  {
+   "at": "a single thing",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 3.0,
+   "why": "'a single thing': the table of free dishes in Beijing (vo-five-meals-one-video)"
+  },
+  {
+   "at": "only by using my camera",
+   "clip": "A:/COPY 12/indonesia/sony clips/00039.mp4",
+   "in": 1.0,
+   "x": 0.5,
+   "why": "'using my camera': his hand launching the drone toward a waterfall, Indonesia (no speech in the clip)"
+  },
+  {
+   "at": "and making videos of businesses",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808103301_0641_D.MP4",
+   "in": 4.0,
+   "x": 0.1,
+   "why": "'making videos of businesses': Tal bent over his camera filming a hotel room, Pakistan (his line 'start doing some videos here' ends at 3.2 s, before the in-point)"
+  },
+  {
+   "at": "I don't have Instagram followers",
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/profile-card/out/survive-intro-profile.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "gfx-kit profile-card: a generic profile card (no Instagram UI/logo, no handle, no numbers), NO FOLLOWERS stamp slams on 'followers'"
+  },
+  {
+   "at": "but I know how",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152259_0016_D.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "why": "'I know how to make videos': his hand filming a restaurant's dishes on his phone, Beijing (vo-china-v5)"
+  },
+  {
+   "at": "and edit them with",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727172518_0034_D.MP4",
+   "in": 6.0,
+   "x": 0.48,
+   "why": "'edit them with CapCut templates': his phone with CapCut open, Beijing; his own words in this clip: 'I open CapCut, which is free to use. I use a template' (picture only, muted)"
+  },
+  {
+   "at": "and within five minutes",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/survive-series-intro-gfx/promo_grid.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "'within five minutes ... a professional video for a business': 9 of his real business promos pop up into a 3x3 wall (gfx/promo_grid.py)"
+  },
+  {
+   "at": "Follow me as I go",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 10.0,
+   "why": "END: his grin on the lip of Victoria Falls, bright and sharp; his only words in the take ('Look at this place') end at 1.74 s, so no lip-flap"
+  }
+ ]
+}

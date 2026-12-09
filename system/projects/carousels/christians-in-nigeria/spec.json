@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/abc_owo_ap_big.jpg",
+   "pos": "40% 40%",
+   "kicker": "The people behind the numbers",
+   "head": "3,490 Christians were killed in Nigeria\n[in a single year]",
+   "body": "Open Doors' count for Nigeria, Oct 2024–Sep 2025: 72% of its global total. Some call it genocide. Nigeria's government and many researchers dispute that.",
+   "credit": "St. Francis Xavier church, Owo, after the June 2022 attack · AP"
+  },
+  {
+   "photo": "photos/bbog_silent_march_abuja_2015_ap.jpg",
+   "pos": "20% 40%",
+   "kicker": "Chibok, 2014",
+   "head": "Boko Haram took 276 schoolgirls\n[from one school]",
+   "body": "In 2014 Boko Haram seized [276 girls] from a school in Chibok, most of them Christian and some Muslim. #BringBackOurGirls rallied people around the world.",
+   "credit": "Silent march in Abuja on the first anniversary of the kidnapping, April 2015 · AP via NPR"
+  },
+  {
+   "photo": "photos/owo_church_reuters.jpg",
+   "pos": "50% 50%",
+   "kicker": "A Sunday Mass",
+   "head": "Gunmen attacked a church\n[during Pentecost Mass]",
+   "body": "June 5, 2022, Owo: gunmen attacked St. Francis Xavier church. At least [40] died. Fr. *Andrew Abayomi* shielded children in the sacristy \"as a hen shields her chicks.\"",
+   "credit": "Church interior after the attack · Reuters via Vatican News"
+  },
+  {
+   "photo": "photos/vn_yelwata_man_house.jpg",
+   "pos": "85% 40%",
+   "kicker": "A town in Benue",
+   "head": "Displaced families sheltered at a parish.\n[It was attacked overnight]",
+   "body": "June 13, 2025, Yelwata: Amnesty says [100+] died, church sources say 200+. Pope Leo said most were displaced people the mission sheltered. Fr. *Ukuma Jonathan* is staying to rebuild.",
+   "credit": "A survivor shows a burned home, Yelwata · Vatican News"
+  },
+  {
+   "photo": "photos/imam_cnn_2019.jpg",
+   "pos": "35% 30%",
+   "kicker": "The one who stood at the door",
+   "head": "A Muslim imam\n[hid 262 Christians]",
+   "body": "June 2018, Plateau State: Imam *Abubakar Abdullahi* sheltered [262 Christians] in his mosque and home and refused the attackers. He died in January 2026.",
+   "credit": "Video frame, 2019 · CNN"
+  },
+  {
+   "final": true,
+   "head": "The numbers are debated.\n[The grief is not.]",
+   "size": 140,
+   "body": "Muslims and Christians alike have been killed, kidnapped and displaced. Amnesty counts 10,217 dead in seven states in two years.\n\nImam *Idris Ishaq* of Kaduna told AP the pain \"affects both faiths.\""
+  }
+ ]
+}

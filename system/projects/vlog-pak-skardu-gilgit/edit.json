@@ -1,0 +1,223 @@
+{
+ "name": "vlog-pak-skardu-gilgit",
+ "format": "no-money short vlog, T100 teaser -> day-log (ref DcG-xd6MZk5)",
+ "why_this_one": "One day, one goal (find Ryan), real rides with strangers, a night twist, a kindness payoff and an open end.",
+ "title_lines": [
+  "hitchhiking across",
+  "northern Pakistan"
+ ],
+ "flag": "pakistan",
+ "title_hold": 3.0,
+ "cap_size": 56,
+ "src": {
+  "0030": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802120712_0030_D.MP4",
+  "0035": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802123816_0035_D.MP4",
+  "0038": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802141601_0038_D.MP4",
+  "0042": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802142009_0042_D.MP4",
+  "0052": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802171932_0052_D.MP4",
+  "0054": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802172118_0054_D.MP4",
+  "0055": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802172249_0055_D.MP4",
+  "0057": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802172752_0057_D.MP4",
+  "0061": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802175244_0061_D.MP4",
+  "0082": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+  "0089": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802195210_0089_D.MP4",
+  "0115": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802233728_0115_D.MP4",
+  "0120": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802234923_0120_D.MP4",
+  "0123": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802235817_0123_D.MP4",
+  "0125": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803000903_0125_D.MP4",
+  "0126": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803001025_0126_D.MP4",
+  "0130": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005719_0130_D.MP4",
+  "0135": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803015149_0135_D.MP4",
+  "0136": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803033053_0136_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0136",
+   "in": 0.0,
+   "out": 5.3,
+   "x": 0.5,
+   "why": "HOOK: this is Ryan, the man I hitchhiked 15 hours to meet"
+  },
+  {
+   "clip": "0054",
+   "in": 48.4,
+   "out": 50.6,
+   "x": 0.5,
+   "why": "flash: skating holding the back of a truck"
+  },
+  {
+   "clip": "0030",
+   "in": 0.0,
+   "out": 4.7,
+   "x": 0.5,
+   "why": "that morning: scared he'll miss the flight, 20 minutes"
+  },
+  {
+   "clip": "0035",
+   "in": 1.9,
+   "out": 5.15,
+   "x": 0.5,
+   "why": "made it, flight leaving in five minutes, running"
+  },
+  {
+   "clip": "0042",
+   "in": 0.0,
+   "out": 4.3,
+   "x": 0.5,
+   "why": "about to land in the world's most dangerous airport"
+  },
+  {
+   "clip": "0042",
+   "in": 8.8,
+   "out": 12.6,
+   "x": 0.5,
+   "why": "flying between mountains (window)"
+  },
+  {
+   "clip": "0038",
+   "in": 6.4,
+   "out": 9.2,
+   "x": 0.5,
+   "why": "welcome to Skardu"
+  },
+  {
+   "clip": "0052",
+   "in": 0.0,
+   "out": 9.0,
+   "x": 0.5,
+   "why": "the crazy idea: hitchhike to meet my friend Ryan, three, four hours away"
+  },
+  {
+   "clip": "0052",
+   "in": 11.6,
+   "out": 14.9,
+   "x": 0.5,
+   "why": "no cash, so the skateboard"
+  },
+  {
+   "clip": "0054",
+   "in": 4.7,
+   "out": 11.7,
+   "x": 0.5,
+   "why": "everyone waving, now I feel like I'm traveling"
+  },
+  {
+   "clip": "0055",
+   "in": 23.0,
+   "out": 27.0,
+   "x": 0.5,
+   "why": "first hitchhike (stored sideways: rotate 90, fixed after the first render)",
+   "rotate": 90
+  },
+  {
+   "clip": "0057",
+   "in": 0.0,
+   "out": 6.0,
+   "x": 0.5,
+   "why": "jumped on the back of a truck"
+  },
+  {
+   "clip": "0061",
+   "in": 0.0,
+   "out": 5.1,
+   "x": 0.5,
+   "why": "invited for chai: Pakistani hospitality"
+  },
+  {
+   "clip": "0082",
+   "in": 0.0,
+   "out": 7.6,
+   "x": 0.5,
+   "why": "eight people squeezed in, they moved around for me"
+  },
+  {
+   "clip": "0089",
+   "in": 17.0,
+   "out": 23.7,
+   "x": 0.5,
+   "why": "about the journey... that sounds cringy, I know"
+  },
+  {
+   "clip": "0115",
+   "in": 0.3,
+   "out": 1.9,
+   "x": 0.5,
+   "why": "good news and bad news"
+  },
+  {
+   "clip": "0115",
+   "in": 10.5,
+   "out": 17.75,
+   "x": 0.5,
+   "why": "Ryan's in another town, another hour in the dark"
+  },
+  {
+   "clip": "0120",
+   "in": 2.0,
+   "out": 5.5,
+   "x": 0.5,
+   "why": "back of a motorbike in the middle of the night (0120 picture is black: 0123, the same ride lit by headlights)",
+   "picture": {
+    "clip": "0123",
+    "in": 2.0,
+    "out": 5.5,
+    "x": 0.5
+   }
+  },
+  {
+   "clip": "0125",
+   "in": 0.0,
+   "out": 4.1,
+   "x": 0.5,
+   "why": "the police stop, maybe they can help"
+  },
+  {
+   "clip": "0125",
+   "in": 12.0,
+   "out": 18.1,
+   "x": 0.5,
+   "why": "I need a car, go Gilgit (its own picture is near black here: the lit frames of the officer, same clip)",
+   "picture": {
+    "clip": "0125",
+    "in": 28.0,
+    "out": 34.1,
+    "x": 0.6
+   }
+  },
+  {
+   "clip": "0126",
+   "in": 0.0,
+   "out": 5.4,
+   "x": 0.5,
+   "why": "this car go to Gilgit? okay, shukriya"
+  },
+  {
+   "clip": "0130",
+   "in": 0.0,
+   "out": 8.45,
+   "x": 0.5,
+   "why": "a stranger from the car buys him dinner, won't let him pay"
+  },
+  {
+   "clip": "0135",
+   "in": 5.8,
+   "out": 11.3,
+   "x": 0.5,
+   "why": "after a super long day, finally meeting Ryan"
+  },
+  {
+   "clip": "0135",
+   "in": 62.9,
+   "out": 64.7,
+   "x": 0.5,
+   "why": "what a journey, bro"
+  },
+  {
+   "clip": "0136",
+   "in": 35.4,
+   "out": 41.2,
+   "x": 0.5,
+   "why": "END: where are we sleeping tonight? let's keep it a surprise"
+  }
+ ]
+}

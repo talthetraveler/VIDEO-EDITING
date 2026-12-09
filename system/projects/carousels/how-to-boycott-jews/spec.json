@@ -1,0 +1,67 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/salk-1988.jpg",
+   "pos": "55% 22%",
+   "kicker": "Do this",
+   "head": "If you want to boycott Israel and the Jews,\n[do this.]",
+   "body": "Step one: stop using everything Jewish and Israeli inventors gave the world. The list is longer than you think.",
+   "credit": "Jonas Salk at the CDC, 1988 (later photograph) · CDC, public domain"
+  },
+  {
+   "photo": "photos/ms-1956-b.jpg",
+   "pos": "50% 25%",
+   "kicker": "Do not get vaccinated",
+   "head": "Do not get\n[the polio vaccine.]",
+   "body": "Jewish researchers *Jonas Salk* (injected, 1955) and Albert Sabin (oral) developed the polio vaccines. US cases fell from [35,000 in 1953] to 161 by 1961.",
+   "credit": "Vaccination clinic, 1956 — not Salk's trial · Mississippi Dept. of Archives and History"
+  },
+  {
+   "photo": "photos/cooper-2007.jpg",
+   "pos": "50% 16%",
+   "kicker": "Do not make a call",
+   "head": "Do not use\n[a cell phone.]",
+   "body": "*Martin Cooper*, son of Ukrainian Jewish immigrants, made the first handheld cell phone call in [1973] for Motorola, from a New York sidewalk.",
+   "credit": "Martin Cooper with a Motorola DynaTAC, 2007 · BrockF5, CC BY-SA 3.0"
+  },
+  {
+   "photo": "photos/brin-ted-2010.jpg",
+   "pos": "50% 35%",
+   "kicker": "Do not search",
+   "head": "Do not use\n[Google.]",
+   "body": "Google was co-founded by *Sergey Brin*, who was born into a Jewish family in Moscow, together with Larry Page. It launched in [1998] from a garage in Menlo Park.",
+   "credit": "Sergey Brin at TED 2010 · Steve Jurvetson, CC BY 2.0"
+  },
+  {
+   "photo": "photos/biro-1978.jpg",
+   "pos": "55% 30%",
+   "kicker": "Do not write",
+   "head": "Do not use\n[a ballpoint pen.]",
+   "body": "*László Bíró*, born to a Jewish family in Budapest, patented his ballpoint pen in Paris in [1938]. It became the first commercially successful design.",
+   "credit": "Portrait of László Bíró, inventor of the ballpoint pen · Unknown author, public domain"
+  },
+  {
+   "photo": "photos/uri-levine-2019.jpg",
+   "pos": "50% 22%",
+   "kicker": "Do not navigate",
+   "head": "Do not use\n[Waze.]",
+   "body": "Waze is Israeli-founded: *Ehud Shabtai*, Amir Shinar and Uri Levine built it in Israel. Google bought it in 2013 for [$1.3 billion].",
+   "credit": "Waze co-founder Uri Levine, 2019 · Campus Party Brasil, CC BY-SA 2.0"
+  },
+  {
+   "photo": "photos/drip_cover_cabbage.jpg",
+   "pos": "50% 50%",
+   "kicker": "Do not water crops",
+   "head": "Do not use\n[drip irrigation.]",
+   "body": "Israeli engineer *Simcha Blass* and his son developed the modern plastic dripper in the 1960s. By 2012, [10+ million hectares] of farmland used drip or micro-irrigation.",
+   "credit": "Illustrative photo: drip line in a crop field · Josef Schlaghecken, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "Your life\nwould be\nmuch harder\n[without them.]",
+   "size": 140,
+   "body": "Jewish and Israeli inventors have improved life for everyone, whatever their religion or country."
+  }
+ ]
+}

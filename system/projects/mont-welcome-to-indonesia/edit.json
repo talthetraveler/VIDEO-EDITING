@@ -1,0 +1,142 @@
+{
+ "name": "mont-welcome-to-indonesia",
+ "frame_io_name": "WELCOME TO INDONESIA.mp4",
+ "format": "formats/country-template-reels.md, recipe 4 (DCB2GfbsCFZ 'Auré & Ysée' Welcome to Jordan, measured)",
+ "references_used": [
+  "DCB2GfbsCFZ"
+ ],
+ "bpm": 133,
+ "look": "B",
+ "dark_floor": 40,
+ "music": {
+  "mood": "upbeat hype pop/travel with a vocal-style hook, 133 BPM (reference ~139 BPM, 0.43-0.47 s shots; the reference song 'I'm the highest in the room' is NOT reused)",
+  "bpm": 133,
+  "beat_grid_needed": true,
+  "note": "4 opening shots 0.8 s (fr 24), then half-beat x2 = 0.45 s shots (reference 0.43-0.47 s). Coordinator: mood match upbeat-travel-140 trimmed to 133 BPM, or any 130-140 BPM bed."
+ },
+ "title_style": "welcome",
+ "title_lines": [
+  "WELCOME TO",
+  "INDONESIA"
+ ],
+ "title_y": 880,
+ "title_in": 0.0,
+ "title_hold": 999,
+ "also": "the same title can go over a FINISHED Indonesia edit (drive indonesia/edited content, Frame.io indonesia/edited content): python reels/shorts/tools/textover.py is the pill version; for this serif-caps version use text_png('welcome') from make_t.py. Tal asked for exactly this: titles over an already-edited video with music.",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0381.MP4",
+   "in": 2.0,
+   "why": "Nusa Penida Kelingking cove from above: the establishing shot (DCB2 opens on the person with arms out; ours opens on the place)",
+   "fr": 24
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0467.MP4",
+   "in": 1.0,
+   "why": "Rinjani crater lake from the drone",
+   "fr": 24
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2751.MP4",
+   "in": 20.0,
+   "why": "Tal in the bungee harness over the cliff (face, real moment)",
+   "fr": 24
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0431.MP4",
+   "in": 1.0,
+   "why": "waterfall aerial, Lombok",
+   "fr": 24
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+   "in": 0.3,
+   "why": "Tal grinning on the back of a pickup in Lombok",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0469.MP4",
+   "in": 1.0,
+   "why": "treehouse platform above the valley, volcano behind",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2559.MP4",
+   "in": 0.5,
+   "why": "Bali street on the way in",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0429.MP4",
+   "in": 3.0,
+   "why": "waterfall from the front",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2886.MP4",
+   "in": 0.3,
+   "why": "Tal and Carmen on a pickup, cabbages behind (adults)",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0442.MP4",
+   "in": 2.0,
+   "why": "waterfall close",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2752.MP4",
+   "in": 8.0,
+   "why": "on the platform over the sea, waiting for the go",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0580.MP4",
+   "in": 5.0,
+   "why": "rice terraces",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0551.MP4",
+   "in": 3.0,
+   "why": "black-sand beach and waves from above (replaced IMG_3093 tea shot: measured SOFT, lap 28)",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0443.MP4",
+   "in": 6.0,
+   "why": "waterfall with a walker at its foot, scale",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0475.MP4",
+   "in": 4.0,
+   "why": "on the rim above the clouds",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0377.MP4",
+   "in": 6.0,
+   "why": "Kelingking again, wider",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0436.MP4",
+   "in": 2.0,
+   "why": "two falls from above",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0455.MP4",
+   "in": 3.0,
+   "why": "the ridge and the crater lake",
+   "hb": 2
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0459.MP4",
+   "in": 5.0,
+   "why": "closing ridge shot, held longer",
+   "hb": 4
+  }
+ ]
+}

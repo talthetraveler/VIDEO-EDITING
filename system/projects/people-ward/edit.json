@@ -1,0 +1,73 @@
+{
+ "name": "people-ward",
+ "format": "no-money-interaction, interesting-person (Kieran Brown DMGKZAytDYU shape)",
+ "why_this_one": "A Belgian hitchhiking to Australia without paying for transport, tent, juggling at stoplights for food money. He says the claim himself in the first second, then the advice, then the proof: look at me, I have nothing.",
+ "cap_style": "kieran",
+ "title_lines": [],
+ "title_hold": 0.1,
+ "post_caption": "You can just look at me. I have nothing, literally.",
+ "flag": "mongolia",
+ "hdr": true,
+ "src": {
+  "3317": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV"
+ },
+ "beats": [
+  {
+   "clip": "3317",
+   "in": 0.47,
+   "out": 12.3,
+   "why": "the claim in his own words, first frame: name, Belgian, Australia, never paying. Then how: tent, juggling at stoplights. Starts after 'followers', stops before 'I just met your friend'. The camera swings to the road he juggles at for about 1.5 s (source 9.2-10.7): his own pointing, kept",
+   "say": [
+    "my name is {ward}",
+    "i'm a {belgian} guy",
+    "hitchhiking all the way",
+    "to {australia}",
+    "with {never paying|r}\nfor transport",
+    "~uh",
+    "most of the nights",
+    "i sleep in a {tent}",
+    "i {juggle} at stoplights",
+    "to get some money",
+    "to go to the supermarket",
+    "and buy food"
+   ]
+  },
+  {
+   "clip": "3317",
+   "in": 17.4,
+   "out": 22.45,
+   "why": "Tal's question, from the second 'what'. Stops on 'no money', before Tal's own aside",
+   "say": [
+    "what advice",
+    "do you want to give to people",
+    "who are also\nscared to travel",
+    "or travel with {no money|y}?"
+   ]
+  },
+  {
+   "clip": "3317",
+   "in": 25.95,
+   "out": 42.3,
+   "why": "the answer and the proof. Starts on 'just try', ends on 'for years now', before Tal's next question",
+   "say": [
+    "just try",
+    "~I mean",
+    "just take\nthe {first step|b}",
+    "go out there",
+    "~and and",
+    "you will experience",
+    "a lot of {kindness|r}",
+    "from people",
+    "and you will realize",
+    "you don't need",
+    "all of those things",
+    "to be able to travel",
+    "you can just look at me",
+    "i have {nothing|y}\nliterally",
+    "and i'm traveling",
+    "~back in",
+    "for {years|b} now"
+   ]
+  }
+ ]
+}

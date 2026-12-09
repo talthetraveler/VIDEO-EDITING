@@ -1,0 +1,17 @@
+{
+ "duration": 5.7,
+ "icon": "plane",
+ "title": "",
+ "points": [
+  {
+   "label": "MIAMI",
+   "lon": -80.19,
+   "lat": 25.76
+  },
+  {
+   "label": "LONDON",
+   "lon": -0.13,
+   "lat": 51.51
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "name": "viral-clip-wadi-rum-coldopen",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "COLD-OPEN variant (VIRAL-PASS 1): opens 1.5-3 s on the payoff line, then cuts to the start. Render only after the main cut is verified; it writes coldopen/preview.mp4 (separate folder so the main preview is not overwritten).",
+ "title": "I had a hotel for tonight. Then a Bedouin invited me 🇯🇴",
+ "title_lines": [
+  "I had a hotel for tonight.",
+  "Then a Bedouin invited me"
+ ],
+ "title_options": [
+  "pov: you pick a Bedouin tent over your hotel 🇯🇴",
+  "This is why I travel 🇯🇴"
+ ],
+ "post_caption": "This is what life's about. Sharing moments like this with strangers.",
+ "flag": "jordan",
+ "src": {
+  "2051": "A:/COPY 12/Jordan q/goprp VLOG/GX012051.MP4",
+  "2052": "A:/COPY 12/Jordan q/goprp VLOG/GX012052.MP4",
+  "2056": "A:/COPY 12/Jordan q/goprp VLOG/GX012056.MP4",
+  "2057": "A:/COPY 12/Jordan q/goprp VLOG/GX012057.MP4",
+  "2059": "A:/COPY 12/Jordan q/goprp VLOG/GX012059.MP4",
+  "2061": "A:/COPY 12/Jordan q/goprp VLOG/GX012061.MP4",
+  "2059c": "A:/COPY 12/Jordan q/goprp VLOG/GX012059.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2059c",
+   "in": 8.85,
+   "out": 12.75,
+   "x": 0.5,
+   "why": "COLD OPEN: 'Look, I had a hotel to stay tonight, but I prefer this. This is more interesting.'"
+  },
+  {
+   "clip": "2051",
+   "in": 0.48,
+   "out": 5.6,
+   "x": 0.59,
+   "why": "HOOK: frame 1 is his face at golden hour, first words are the setup (friend gone, alone, no plan)",
+   "say": [
+    "All right, and now it's just me",
+    "All alone\nwith no plan"
+   ]
+  },
+  {
+   "clip": "2051",
+   "in": 7.64,
+   "out": 9.78,
+   "x": 0.59,
+   "why": "the stakes: nowhere to sleep. Skips the camera swing at 4-7 s",
+   "say": [
+    "Don't know where\nI'm gonna sleep"
+   ]
+  },
+  {
+   "clip": "2052",
+   "in": 23.4,
+   "out": 30.95,
+   "picture": {
+    "clip": "2052",
+    "in": 6.0,
+    "x": 0.5
+   },
+   "why": "the setup the twist needs: he traded content for a hotel night. Picture is the dusk road from the same clip: his own phone shot shows a readable chat, so it is not used",
+   "say": [
+    "I told them that I can\nmake content for them",
+    "and he said that they can\nhost me tonight",
+    "So we have a place to sleep"
+   ]
+  },
+  {
+   "clip": "2056",
+   "in": 0.0,
+   "out": 5.75,
+   "why": "the turn, live in the car 12 minutes later (17:09 -> 17:21 capture times)",
+   "say": [
+    "Okay, we just got invited",
+    "to stay here\nwith these Bedouins"
+   ]
+  },
+  {
+   "clip": "2057",
+   "in": 19.35,
+   "out": 23.95,
+   "x": 0.55,
+   "why": "his decision, his face by lamplight",
+   "say": [
+    "I guess my plans changed",
+    "I'll be sleeping\nwith the Bedouins",
+    "It's gonna be interesting",
+    "This is why I travel"
+   ]
+  },
+  {
+   "clip": "2059",
+   "in": 1.3,
+   "out": 5.6,
+   "x": 0.3,
+   "why": "the host's welcome, both faces laughing in one selfie (host said on 2065 'I don't have problem' with the camera)",
+   "say": [
+    "Habibi",
+    "~it's good",
+    "Yalla habibi",
+    "Bedouin good!",
+    "Bedouin good!"
+   ]
+  },
+  {
+   "clip": "2059",
+   "in": 8.8,
+   "out": 10.55,
+   "x": 0.5,
+   "why": "the line the title promises, part 1",
+   "say": [
+    "Look, I had a hotel\nto stay tonight"
+   ]
+  },
+  {
+   "clip": "2059",
+   "in": 10.55,
+   "out": 18.0,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1.25,
+   "why": "PUNCH-IN on the payoff ('but I prefer this'), hard cut, contiguous sound. A 1.5 s lamp glare at ~15 s is real, kept",
+   "say": [
+    "but I prefer this",
+    "This is more interesting",
+    "Sleeping with\nthe goats tonight",
+    "And the Bedouins"
+   ]
+  },
+  {
+   "clip": "2061",
+   "in": 7.4,
+   "out": 9.3,
+   "x": 0.4,
+   "why": "the tea on the fire inside the tent",
+   "say": [
+    "So preparing\nsome tea tonight"
+   ]
+  },
+  {
+   "clip": "2061",
+   "in": 12.7,
+   "out": 18.2,
+   "x": 0.5,
+   "why": "END on the warmest second: his thesis line over his smile, no tail (loop-friendly)",
+   "say": [
+    "This is what life's about",
+    "sharing moments like this\nwith strangers"
+   ]
+  }
+ ],
+ "extra": [],
+ "captions": [
+  {
+   "clip": "2059c",
+   "t0": 8.94,
+   "t1": 10.67,
+   "text": "Look, I had a hotel\nto stay tonight"
+  },
+  {
+   "clip": "2059c",
+   "t0": 10.56,
+   "t1": 12.75,
+   "text": "but I prefer this"
+  },
+  {
+   "clip": "2051",
+   "t0": 0.6,
+   "t1": 3.38,
+   "text": "All right, and now it's just me"
+  },
+  {
+   "clip": "2051",
+   "t0": 3.4,
+   "t1": 5.06,
+   "text": "All alone\nwith no plan"
+  },
+  {
+   "clip": "2051",
+   "t0": 7.76,
+   "t1": 9.72,
+   "text": "Don't know where\nI'm gonna sleep"
+  },
+  {
+   "clip": "2052",
+   "t0": 23.56,
+   "t1": 25.18,
+   "text": "I told them that I can\nmake content for them"
+  },
+  {
+   "clip": "2052",
+   "t0": 25.2,
+   "t1": 28.42,
+   "text": "and he said that they can\nhost me tonight"
+  },
+  {
+   "clip": "2052",
+   "t0": 28.44,
+   "t1": 31.04,
+   "text": "So we have a place to sleep"
+  },
+  {
+   "clip": "2056",
+   "t0": 1.18,
+   "t1": 2.46,
+   "text": "Okay, we just got invited"
+  },
+  {
+   "clip": "2056",
+   "t0": 2.48,
+   "t1": 5.74,
+   "text": "to stay here\nwith these Bedouins"
+  },
+  {
+   "clip": "2057",
+   "t0": 19.38,
+   "t1": 20.38,
+   "text": "I guess my plans changed"
+  },
+  {
+   "clip": "2057",
+   "t0": 20.4,
+   "t1": 21.82,
+   "text": "I'll be sleeping\nwith the Bedouins"
+  },
+  {
+   "clip": "2057",
+   "t0": 21.84,
+   "t1": 23.0,
+   "text": "It's gonna be interesting"
+  },
+  {
+   "clip": "2057",
+   "t0": 23.02,
+   "t1": 23.96,
+   "text": "This is why I travel"
+  },
+  {
+   "clip": "2059",
+   "t0": 1.46,
+   "t1": 2.16,
+   "text": "Habibi"
+  },
+  {
+   "clip": "2059",
+   "t0": 2.96,
+   "t1": 3.68,
+   "text": "Yalla habibi"
+  },
+  {
+   "clip": "2059",
+   "t0": 3.7,
+   "t1": 4.48,
+   "text": "Bedouin good!"
+  },
+  {
+   "clip": "2059",
+   "t0": 4.5,
+   "t1": 5.52,
+   "text": "Bedouin good!"
+  },
+  {
+   "clip": "2059",
+   "t0": 8.94,
+   "t1": 10.67,
+   "text": "Look, I had a hotel\nto stay tonight"
+  },
+  {
+   "clip": "2059",
+   "t0": 10.56,
+   "t1": 13.36,
+   "text": "but I prefer this"
+  },
+  {
+   "clip": "2059",
+   "t0": 13.38,
+   "t1": 14.56,
+   "text": "This is more interesting"
+  },
+  {
+   "clip": "2059",
+   "t0": 14.58,
+   "t1": 16.98,
+   "text": "Sleeping with\nthe goats tonight"
+  },
+  {
+   "clip": "2059",
+   "t0": 17,
+   "t1": 18.02,
+   "text": "And the Bedouins"
+  },
+  {
+   "clip": "2061",
+   "t0": 7.74,
+   "t1": 9.28,
+   "text": "So preparing\nsome tea tonight"
+  },
+  {
+   "clip": "2061",
+   "t0": 13.66,
+   "t1": 15.7,
+   "text": "This is what life's about"
+  },
+  {
+   "clip": "2061",
+   "t0": 15.72,
+   "t1": 17.72,
+   "text": "sharing moments like this\nwith strangers"
+  }
+ ]
+}

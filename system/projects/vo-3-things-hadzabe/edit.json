@@ -1,0 +1,296 @@
+{
+ "name": "vo-3-things-hadzabe",
+ "reference": "C3RMfpzr-vB (Drew Binsky, '3 things I learned', #1/#2/#3, gold key word, fast opener)",
+ "text": "There's a tribe in Tanzania that still hunts for its food with bows and arrows. So I put on their clothes and went hunting with them, and here are three things I learned. Number one, men and women get different hellos. Number two, the metal on their arrows comes from another tribe, the Datoga. They're blacksmiths, and the Hadzabe are the hunters. Number three, when they find a beehive, they climb the tree, put a hand right into it, and eat the honey on the spot. Oh, and I asked our guide one more thing.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 1.6,
+ "split_over": 999,
+ "target_shot": 0.8,
+ "cap_size": 54,
+ "cap_stroke": 0,
+ "cap_words": 3,
+ "cap_y": 1190,
+ "cap_keys": [
+  "tanzania",
+  "hadzabe",
+  "datoga",
+  "honey",
+  "hellos",
+  "metal",
+  "blacksmiths",
+  "beehive",
+  "craziest",
+  "arrows"
+ ],
+ "cap_key_color": [
+  255,
+  196,
+  30
+ ],
+ "pop_y": 1000,
+ "pop_hide_caps": true,
+ "pops": [
+  {
+   "at": "Number one",
+   "text": "#1",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "Number two",
+   "text": "#2",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "Number three",
+   "text": "#3",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [],
+ "breaths": {},
+ "tail": 4.5,
+ "inserts": [
+  {
+   "after": "different hellos",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6980.MP4",
+   "in": 5.4,
+   "dur": 5.8,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.46,
+     "text": "Ana bawa"
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.9,
+     "text": "and for women we say"
+    },
+    {
+     "t0": 3.95,
+     "t1": 5.75,
+     "text": "ana aya"
+    }
+   ],
+   "why": "SYNC A: the guide in the car teaching the two hellos (Groq words: Bawa 6.04-6.86, and 7.96, women 8.66-8.98, Aya 9.94-11.12)"
+  },
+  {
+   "after": "another tribe, the Datoga",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6979-1.MP4",
+   "in": 13.45,
+   "dur": 1.55,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "text": "No, Datoga tribe don't hunt"
+    }
+   ],
+   "why": "SYNC B: the guide, 'No, Datoga tribe don't hunt.' (Groq: No 13.50, hunt ends 14.90)"
+  },
+  {
+   "after": "one more thing",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6191.MP4",
+   "in": 0.15,
+   "dur": 4.35,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.0,
+     "text": "Am I the craziest tourist"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.72,
+     "text": "you've ever met?"
+    },
+    {
+     "t0": 1.72,
+     "t1": 2.42,
+     "text": "Yeah. Why?"
+    },
+    {
+     "t0": 2.42,
+     "t1": 3.05,
+     "text": "They said so"
+    },
+    {
+     "t0": 3.05,
+     "t1": 4.3,
+     "text": "because the way you dress"
+    }
+   ],
+   "why": "SYNC C, the end: Tal asks the guide, the guide answers (Groq: Am 0.24, dress ends ~4.44, the next 'The way I dress?' follows)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6186.MP4",
+   "in": 26.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "HOOK: Tal crouched in Hadzabe skins among dozens of hunters with bows and their dogs (wide; his mouth not readable)"
+  },
+  {
+   "at": "with bows and arrows",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6202.MOV",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a Hadzabe hunter with his bow in the bush"
+  },
+  {
+   "at": "So I put on",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6204.MP4",
+   "in": 15.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in the skins, holding a bow, out in the bush (seen from his camera, far, not speaking)"
+  },
+  {
+   "at": "and went hunting",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/africa drone/DJI_0055.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the drone over the bush trail (Apr 10, the hunting day)"
+  },
+  {
+   "at": "and here are three",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6186.MP4",
+   "in": 99.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the whole group with bows, Tal standing with them (wide)"
+  },
+  {
+   "at": "Number one",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6137.MP4",
+   "in": 9.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking up to the Hadzabe men (POV), #1",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6980.MP4",
+   "in": 5.4,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "SYNC A, the guide",
+   "insert": 0
+  },
+  {
+   "at": "Number two",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6202.MOV",
+   "in": 18.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a hunter coming back with a bird and his bow, #2"
+  },
+  {
+   "at": "comes from another",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6979-1.MP4",
+   "in": "RUNIN:1",
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the guide, run straight into his own sync (his lips move ~1 s under the VO before he stops to listen to Tal's off-camera question)",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6979-1.MP4",
+   "in": 13.45,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "SYNC B, the guide",
+   "insert": 1
+  },
+  {
+   "at": "They're blacksmiths",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6202.MOV",
+   "in": 4.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the hunter with his bow ('the Hadzabe are the hunters')"
+  },
+  {
+   "at": "Number three",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7046-1.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a man climbing to the beehive, #3"
+  },
+  {
+   "at": "they climb the tree",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6184.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "men in the tree at the hive"
+  },
+  {
+   "at": "put a hand right",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7053.MP4",
+   "in": 13.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the men in the tree working the hive"
+  },
+  {
+   "at": "and eat the honey",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7053.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the group below eating the honey"
+  },
+  {
+   "at": "Oh, and I asked",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6192.MP4",
+   "in": 9.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in the skins walking with the guide (side-on, mouth not visible)",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6191.MP4",
+   "in": 0.15,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "SYNC C, the guide answers: the way you dress",
+   "insert": 2,
+   "rot": "transpose=1"
+  }
+ ],
+ "allow_short": true
+}

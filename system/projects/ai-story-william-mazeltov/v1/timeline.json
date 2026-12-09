@@ -1,0 +1,786 @@
+{
+"T": {
+"b0": [
+0.0,
+2.16,
+2.41
+],
+"b1a": [
+2.41,
+7.1,
+7.1
+],
+"b1b": [
+7.1,
+21.96,
+22.08
+],
+"g0": [
+22.08,
+22.73,
+22.73
+],
+"g": [
+22.73,
+25.88,
+26.08
+],
+"b2": [
+26.08,
+35.78,
+35.83
+],
+"b3": [
+35.83,
+48.63,
+48.68
+],
+"b4": [
+48.68,
+54.03,
+54.38
+],
+"end": [
+54.379999999999995,
+57.58,
+57.58
+]
+},
+"shots": [
+[
+0.0,
+2.41,
+"V",
+"b_b0_0.mp4@0",
+"tall50",
+"",
+"b0"
+],
+[
+2.41,
+3.86,
+"P",
+"will.jpg",
+62,
+"whip title:the_story_behind|I_GOTTA|FEELING",
+"b1a"
+],
+[
+3.86,
+5.26,
+"P",
+"dj.jpg",
+50,
+"whip",
+"b1a"
+],
+[
+5.26,
+7.1,
+"P",
+"mendelevich.jpg",
+50,
+"whip",
+"b1a"
+],
+[
+7.1,
+8.91,
+"V",
+"b_b1b_0.mp4@0",
+"tall50",
+"whip",
+"b1b"
+],
+[
+8.91,
+10.56,
+"P",
+"sher.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+10.56,
+12.01,
+"P",
+"barmitzvah.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+12.01,
+13.71,
+"V",
+"t1.mp4@0",
+"tall50",
+"",
+"b1b"
+],
+[
+13.71,
+15.91,
+"P",
+"kool.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+15.91,
+17.46,
+"P",
+"sledge.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+17.46,
+18.61,
+"P",
+"chic.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+18.61,
+19.81,
+"P",
+"g_party.jpg",
+50,
+"whip",
+"b1b"
+],
+[
+19.81,
+22.08,
+"V",
+"b_b1b_0.mp4@12.71",
+"tall50",
+"whip",
+"b1b"
+],
+[
+22.08,
+22.73,
+"P",
+"g_beat.jpg",
+50,
+"whip",
+"g0"
+],
+[
+22.73,
+24.31,
+"V",
+"b_g_0.mp4@0.05",
+"tall50",
+"",
+"g"
+],
+[
+24.31,
+26.08,
+"P",
+"guetta2.jpg",
+50,
+"whip",
+"g"
+],
+[
+26.08,
+27.63,
+"V",
+"b_b2_0.mp4@0",
+"tall50",
+"",
+"b2"
+],
+[
+27.63,
+29.53,
+"P",
+"g_bedroom.jpg",
+50,
+"whip",
+"b2"
+],
+[
+29.53,
+31.08,
+"V",
+"t2.mp4@0",
+"tall50",
+"whip",
+"b2"
+],
+[
+31.08,
+32.58,
+"V",
+"b_b2_0.mp4@5.0",
+"tall50",
+"",
+"b2"
+],
+[
+32.58,
+34.58,
+"V",
+"t3.mp4@0",
+"tall50",
+"",
+"b2"
+],
+[
+34.58,
+35.83,
+"V",
+"b_b2_0.mp4@8.5",
+"tall50",
+"",
+"b2"
+],
+[
+35.83,
+38.28,
+"V",
+"b_b3_0.mp4@0",
+"tall50",
+"",
+"b3"
+],
+[
+38.28,
+40.82,
+"V",
+"t4.mp4@0",
+"tall50",
+"",
+"b3"
+],
+[
+40.82,
+42.22,
+"P",
+"g_cups.jpg",
+50,
+"whip title:the_chorus|FILL_UP|MY_CUP",
+"b3"
+],
+[
+42.22,
+44.44,
+"P",
+"g_glass.jpg",
+50,
+"whip",
+"b3"
+],
+[
+44.44,
+45.78,
+"V",
+"b_b3_0.mp4@8.61",
+"tall50",
+"whip",
+"b3"
+],
+[
+45.78,
+47.53,
+"V",
+"t5.mp4@0",
+"tall50",
+"",
+"b3"
+],
+[
+47.53,
+48.68,
+"V",
+"b_b3_0.mp4@11.70",
+"tall50",
+"",
+"b3"
+],
+[
+48.68,
+50.28,
+"V",
+"b_b4_0.mp4@0",
+"tall50",
+"",
+"b4"
+],
+[
+50.28,
+52.06,
+"V",
+"t6.mp4@0",
+"tall50",
+"",
+"b4"
+],
+[
+52.06,
+53.87,
+"V",
+"w1.mp4@0",
+"tall50",
+"",
+"b4"
+],
+[
+53.87,
+54.38,
+"P",
+"toast.jpg",
+12,
+"whip shim",
+"b4"
+],
+[
+54.38,
+57.58,
+"P",
+"toast.jpg",
+12,
+"",
+"end"
+]
+],
+"caps": [
+[
+0.14,
+"<span class=\"k\">Mazel Tov</span>",
+"b0",
+0.14
+],
+[
+0.62,
+"is what",
+"b0",
+null
+],
+[
+1.1,
+"we wanted",
+"b0",
+null
+],
+[
+1.58,
+"to do.",
+"b0",
+null
+],
+[
+3.93,
+"we would play",
+"b1a",
+null
+],
+[
+4.77,
+"like <span class=\"k\">huge</span>",
+"b1a",
+5.07
+],
+[
+5.65,
+"<span class=\"k\">weddings.</span>",
+"b1a",
+5.65
+],
+[
+7.14,
+"I noticed that",
+"b1b",
+null
+],
+[
+7.8,
+"between weddings,",
+"b1b",
+null
+],
+[
+8.94,
+"celebrative events,",
+"b1b",
+null
+],
+[
+10.44,
+"<span class=\"k\">bar mitzvahs,</span>",
+"b1b",
+10.44
+],
+[
+11.2,
+"<span class=\"k\">bat mitzvahs,</span>",
+"b1b",
+11.2
+],
+[
+11.84,
+"there&rsquo;s like",
+"b1b",
+null
+],
+[
+12.19,
+"a certain",
+"b1b",
+null
+],
+[
+12.6,
+"<span class=\"k\">playlist</span>",
+"b1b",
+12.6
+],
+[
+13.14,
+"that plays.",
+"b1b",
+null
+],
+[
+14.36,
+"They&rsquo;re playing",
+"b1b",
+null
+],
+[
+14.879999999999999,
+"<span class=\"k\">Celebration.</span>",
+"b1b",
+14.879999999999999
+],
+[
+15.54,
+"They&rsquo;re playing",
+"b1b",
+null
+],
+[
+16.52,
+"<span class=\"k\">We Are Family,</span>",
+"b1b",
+16.52
+],
+[
+17.42,
+"<span class=\"k\">Good Times.</span>",
+"b1b",
+17.42
+],
+[
+18.759999999999998,
+"I&rsquo;m like,",
+"b1b",
+null
+],
+[
+19.11,
+"yo,",
+"b1b",
+null
+],
+[
+19.46,
+"I need a song",
+"b1b",
+null
+],
+[
+20.52,
+"that goes",
+"b1b",
+null
+],
+[
+21.34,
+"in <span class=\"k\">there.</span>",
+"b1b",
+21.560000000000002
+],
+[
+22.08,
+"So I just",
+"g0",
+null
+],
+[
+22.81,
+"laid down",
+"g",
+null
+],
+[
+23.25,
+"a mumble",
+"g",
+null
+],
+[
+23.75,
+"over a beat",
+"g",
+null
+],
+[
+24.41,
+"that <span class=\"k\">David Guetta</span>",
+"g",
+24.59
+],
+[
+25.11,
+"sent me.",
+"g",
+null
+],
+[
+26.18,
+"My friend",
+"b2",
+null
+],
+[
+26.619999999999997,
+"<span class=\"k\">Benjamin,</span>",
+"b2",
+26.619999999999997
+],
+[
+27.34,
+"we made",
+"b2",
+null
+],
+[
+28.04,
+"our first demo",
+"b2",
+null
+],
+[
+28.68,
+"in his <span class=\"k\">bedroom.</span>",
+"b2",
+28.979999999999997
+],
+[
+29.08,
+"And his dad,",
+"b2",
+null
+],
+[
+30.52,
+"<span class=\"k\">Ami,</span>",
+"b2",
+30.52
+],
+[
+31.22,
+"were really",
+"b2",
+null
+],
+[
+31.619999999999997,
+"nice to us.",
+"b2",
+null
+],
+[
+32.56,
+"And I always",
+"b2",
+null
+],
+[
+32.98,
+"wanted to, like,",
+"b2",
+null
+],
+[
+33.62,
+"tell Ami,",
+"b2",
+null
+],
+[
+34.66,
+"<span class=\"k\">thank you.</span>",
+"b2",
+34.66
+],
+[
+35.85,
+"So I&rsquo;m like,",
+"b3",
+null
+],
+[
+36.29,
+"yo,",
+"b3",
+null
+],
+[
+36.64,
+"check this out,",
+"b3",
+null
+],
+[
+36.99,
+"I got",
+"b3",
+null
+],
+[
+37.34,
+"this song,",
+"b3",
+null
+],
+[
+38.57,
+"And the chorus,",
+"b3",
+null
+],
+[
+39.91,
+"this is",
+"b3",
+null
+],
+[
+40.26,
+"for your <span class=\"k\">dad.</span>",
+"b3",
+40.37
+],
+[
+42.21,
+"<span class=\"k\">Mazel Tov.</span>",
+"b3",
+42.21
+],
+[
+43.61,
+"He&rsquo;s like,",
+"b3",
+null
+],
+[
+44.87,
+"well,",
+"b3",
+null
+],
+[
+45.29,
+"it&rsquo;s fill up",
+"b3",
+null
+],
+[
+46.19,
+"my cup,",
+"b3",
+null
+],
+[
+46.65,
+"<span class=\"k\">L&rsquo;chaim,</span>",
+"b3",
+46.65
+],
+[
+47.25,
+"bro.",
+"b3",
+null
+],
+[
+47.629999999999995,
+"Not",
+"b3",
+null
+],
+[
+47.98,
+"<span class=\"k\">Mazel Tov.</span>",
+"b3",
+47.79
+],
+[
+48.7,
+"How about",
+"b4",
+null
+],
+[
+49.08,
+"fill up",
+"b4",
+null
+],
+[
+49.74,
+"my cup,",
+"b4",
+null
+],
+[
+50.62,
+"<span class=\"k\">Mazel Tov,</span>",
+"b4",
+50.62
+],
+[
+51.6,
+"<span class=\"k\">L&rsquo;chaim.</span>",
+"b4",
+51.6
+],
+[
+52.28,
+"He&rsquo;s like,",
+"b4",
+null
+],
+[
+52.66,
+"yeah,",
+"b4",
+null
+],
+[
+53.01,
+"that&rsquo;ll <span class=\"k\">work.</span>",
+"b4",
+52.92
+],
+[
+53.64,
+"<span class=\"k\">Yeah.</span>",
+"b4",
+53.64
+]
+],
+"DUR": 57.58
+}

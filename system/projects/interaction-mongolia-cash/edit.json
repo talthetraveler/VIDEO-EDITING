@@ -1,0 +1,162 @@
+{
+ "why_this_one": "Viral-clip pass 2026-11-11. Mongolia, 2025-07-20 (GoPro, Ulaanbaatar): Tal holds a handful of cash, 'almost half a million in the local currency, almost a millionaire in this country', which is about 150 US dollars for the restaurant videos he made, then his next plan. First frame is the cash in his hand. GX012785 carries a wrong rotation tag (-180, the frame is upright raw), so its beats are 'noauto'. Dead air removed by three jump cuts (20.55->20.83, 22.90->23.50, 32.70->33.10), all inside silences. B-roll: 0808 (the phone and restaurant table), 0812 (the street), 0803 (the restaurant interior), same day, no face on any of them.",
+ "title": "pov: you film restaurant videos in Mongolia and get paid half a million 🇲🇳",
+ "title_lines": [
+  "pov: you film restaurant videos in Mongolia",
+  "and get paid half a million"
+ ],
+ "title_options": [
+  "pov: you film restaurant videos in Mongolia and get paid half a million 🇲🇳",
+  "I'm almost a millionaire in Mongolia 🇲🇳",
+  "150 dollars of video work turned into half a million in Mongolia 🇲🇳"
+ ],
+ "post_caption": "Almost a millionaire.",
+ "flag": "mongolia",
+ "src": {
+  "2785": "A:/COPY 12/a mongolia/gopro vlogf/GX012785.MP4",
+  "0808": "A:/COPY 12/a mongolia/gopro vlogf/GX012808.MP4",
+  "0812": "A:/COPY 12/a mongolia/gopro vlogf/GX012812.MP4",
+  "0803": "A:/COPY 12/a mongolia/gopro vlogf/GX012803.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2785",
+   "in": 2.68,
+   "out": 10.6,
+   "x": 0.5,
+   "why": "HOOK: the cash in his hand, 'just like that I got all this cash, almost half a million ... almost a millionaire in this country'. In 0.12 before the first word; out in the 10.47-10.71 gap",
+   "say": [
+    "All right,",
+    "and just like that",
+    "I got all this cash",
+    "almost",
+    "half a million",
+    "in the local currency",
+    "so I'm almost",
+    "a millionaire",
+    "in this country"
+   ],
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 10.6,
+   "out": 14.0,
+   "x": 0.5,
+   "why": "'It's around 150 US dollars for all the videos I made them' over the phone and the restaurant table, B-roll 0808 (table, no face). Out in the 13.92-14.07 gap",
+   "say": [
+    "It's around",
+    "150 US dollars",
+    "for all the videos",
+    "I made them"
+   ],
+   "picture": {
+    "clip": "0808",
+    "in": 7.0,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 0
+   },
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 14.0,
+   "out": 20.55,
+   "x": 0.5,
+   "why": "back to the place he has been staying for free, making them videos. Out in the 20.30-20.95 gap",
+   "say": [
+    "All right,",
+    "I'm arriving back",
+    "to the hostel",
+    "where I stayed",
+    "~uh",
+    "been staying",
+    "for free",
+    "at making",
+    "them videos",
+    "and stuff",
+    "and then"
+   ],
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 20.83,
+   "out": 22.9,
+   "x": 0.5,
+   "why": "'I think I'm gonna fly to China' over the street, B-roll 0812 (the street, no face). In 0.12 before 'I' (20.95); out after 'China' before the 22.67-23.62 pause (the dead air is cut)",
+   "say": [
+    "I think I'm gonna",
+    "fly to China"
+   ],
+   "picture": {
+    "clip": "0812",
+    "in": 5.0,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 0
+   },
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 23.5,
+   "out": 29.52,
+   "x": 0.5,
+   "why": "the next adventure: hitchhike to Pakistan, then India. The 0.67 s pause after 'Pakistan' stays. The dangling 'and' at 29.2 runs into the next beat's sound, nothing is cut there",
+   "say": [
+    "and hitchhike",
+    "all the way",
+    "to Pakistan",
+    "and then",
+    "we go to India",
+    "so tune in",
+    "for that adventure",
+    "and"
+   ],
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 29.52,
+   "out": 32.7,
+   "x": 0.5,
+   "why": "'a couple of restaurants, more food for free' over the restaurant interior, B-roll 0803 (no face). Out right after 'making', before the 32.55-33.23 pause",
+   "say": [
+    "I think I'm gonna go",
+    "to a couple restaurants",
+    "get some more food",
+    "for free making"
+   ],
+   "picture": {
+    "clip": "0803",
+    "in": 12.8,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 0
+   },
+   "rotate": 180
+  },
+  {
+   "clip": "2785",
+   "in": 33.1,
+   "out": 36.5,
+   "x": 0.5,
+   "why": "ends on 'let's see where I end up next'. In 0.12 before 'videos' (33.23); out in the 36.33-36.50 gap",
+   "say": [
+    "videos",
+    "maybe get some money",
+    "and let's see",
+    "where I end up next"
+   ],
+   "rotate": 180
+  }
+ ],
+ "name": "interaction-mongolia-cash",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0
+}

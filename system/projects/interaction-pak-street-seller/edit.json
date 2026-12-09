@@ -1,0 +1,232 @@
+{
+ "name": "interaction-pak-street-seller",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A seller says one customer in half an hour, Tal takes over, plays a street salesman on a crowd, then buys one himself in a real haggle.",
+ "title": "pov: you help a street seller in Pakistan 🇵🇰",
+ "title_lines": [
+  "pov: you help a street seller",
+  "in Pakistan"
+ ],
+ "title_options": [
+  "pov: you help a street seller in Pakistan 🇵🇰",
+  "Good quality. Good, cheers man. 🇵🇰",
+  "pov: you become a street seller in Pakistan 🇵🇰"
+ ],
+ "post_caption": "No one is buying.",
+ "flag": "pakistan",
+ "src": {
+  "0071": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250811182319_0071_D.MP4",
+  "0074": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250811182608_0074_D.MP4",
+  "0081": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250811183503_0081_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0071",
+   "in": 0.0,
+   "out": 14.25,
+   "why": "the problem, in his own broken English",
+   "say": [
+    "How much?",
+    "500 rupees",
+    "Are people buying it today?",
+    "~No, please",
+    "~What?",
+    "No one is buying?",
+    "Yeah, people are buying it",
+    "After half an hour",
+    "one customer comes here",
+    "and takes one massage"
+   ]
+  },
+  {
+   "clip": "0071",
+   "in": 21.32,
+   "out": 27.35,
+   "why": "the offer",
+   "say": [
+    "Okay, I help you sell",
+    "I don't want, but\nI help you sell it",
+    "Thank you so much"
+   ]
+  },
+  {
+   "clip": "0074",
+   "in": 11.66,
+   "out": 17.25,
+   "why": "on the street: Tal the salesman",
+   "say": [
+    "Hello, want to try?",
+    "Very good",
+    "I make for you good price"
+   ]
+  },
+  {
+   "clip": "0074",
+   "in": 17.95,
+   "out": 24.7,
+   "why": "the patter",
+   "say": [
+    "How much?",
+    "Original price, 650",
+    "Original price",
+    "I give you 500 rupees"
+   ]
+  },
+  {
+   "clip": "0074",
+   "in": 28.75,
+   "out": 32.4,
+   "why": "the customer pushes back",
+   "say": [
+    "400",
+    "400 is too low bro"
+   ]
+  },
+  {
+   "clip": "0074",
+   "in": 37.2,
+   "out": 43.65,
+   "why": "the joke",
+   "say": [
+    "500 cash",
+    "500 cash now, not tomorrow",
+    "Tomorrow 550"
+   ]
+  },
+  {
+   "clip": "0071",
+   "in": 61.95,
+   "out": 66.68,
+   "why": "the crowd's faces and Tal's grin with the seller. Starts after the young passer-by at 60 s and well after the 'for women not allowed' stretch",
+   "denoise": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "0081",
+   "in": 33.05,
+   "out": 35.25,
+   "why": "now Tal is the customer"
+  },
+  {
+   "clip": "0081",
+   "in": 44.72,
+   "out": 46.15,
+   "why": "first price"
+  },
+  {
+   "clip": "0081",
+   "in": 51.3,
+   "out": 53.85,
+   "why": "the haggle"
+  },
+  {
+   "clip": "0081",
+   "in": 59.7,
+   "out": 62.0,
+   "why": "sold"
+  },
+  {
+   "clip": "0081",
+   "in": 64.85,
+   "out": 66.22,
+   "why": "good quality. Stops before 'you buy for your wife?', which starts at 66.3"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0071",
+   "t0": 61.98,
+   "t1": 62.85,
+   "text": "Someone is shocked"
+  },
+  {
+   "clip": "0071",
+   "t0": 62.9,
+   "t1": 63.9,
+   "text": "Someone is very scared"
+  },
+  {
+   "clip": "0071",
+   "t0": 63.95,
+   "t1": 64.95,
+   "text": "Shocked, like in a shock"
+  },
+  {
+   "clip": "0071",
+   "t0": 65.0,
+   "t1": 66.6,
+   "text": "Hey man, why are you\ntouching me?"
+  },
+  {
+   "clip": "0081",
+   "t0": 33.1,
+   "t1": 34.5,
+   "text": "So how much I should pay you?"
+  },
+  {
+   "clip": "0081",
+   "t0": 34.8,
+   "t1": 35.25,
+   "text": "You tell me"
+  },
+  {
+   "clip": "0081",
+   "t0": 59.75,
+   "t1": 60.5,
+   "text": "400?"
+  },
+  {
+   "clip": "0081",
+   "t0": 60.6,
+   "t1": 61.0,
+   "text": "Yeah"
+  },
+  {
+   "clip": "0081",
+   "t0": 61.02,
+   "t1": 61.95,
+   "text": "Sold"
+  },
+  {
+   "clip": "0081",
+   "t0": 44.8,
+   "t1": 45.35,
+   "text": "What you gonna give me?"
+  },
+  {
+   "clip": "0081",
+   "t0": 45.4,
+   "t1": 46.1,
+   "text": "425"
+  },
+  {
+   "clip": "0081",
+   "t0": 51.35,
+   "t1": 52.05,
+   "text": "410"
+  },
+  {
+   "clip": "0081",
+   "t0": 52.1,
+   "t1": 53.05,
+   "text": "400"
+  },
+  {
+   "clip": "0081",
+   "t0": 53.1,
+   "t1": 53.8,
+   "text": "410"
+  },
+  {
+   "clip": "0081",
+   "t0": 65.0,
+   "t1": 66.15,
+   "text": "Good quality"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/portrait.jpg",
+   "pos": "50% 22%",
+   "kicker": "A story of courage",
+   "head": "Tokyo told him no.\n[He wrote the visas anyway]",
+   "body": "In 1940 Japanese consul *Chiune Sugihara* faced Jewish refugees in Kaunas, Lithuania. He issued [over 2,100] transit visas, reportedly writing them by hand.",
+   "credit": "Archival portrait · Public domain (Wikimedia Commons)"
+  },
+  {
+   "photo": "photos/consulate-office.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The choice",
+   "head": "Jewish refugees begged him for help.\n[Tokyo refused three times]",
+   "body": "His ministry said visa holders needed a final destination visa. His wife *Yukiko* later said: “We talked about the visas before he issued them.”",
+   "credit": "Sugihara's consular office, now a museum in Kaunas · Adam Jones, CC BY-SA 2.0"
+  },
+  {
+   "photo": "photos/visa-1940.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "Six weeks",
+   "head": "He wrote visas from July to August 1940.\n[Some days for 18 hours]",
+   "body": "From July 18 to August 28, 1940 he kept writing, until the consulate closed. Estimates say about [6,000] Jewish refugees were saved.",
+   "credit": "A transit visa issued by Sugihara, 1940 · Huddyhuddy, Public domain"
+  },
+  {
+   "photo": "photos/israel-1969.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The cost",
+   "head": "He lost his diplomatic career.\n[Decades later he visited Israel]",
+   "body": "Japan asked him to resign in [1947]. In 1969 he visited Israel, where a street in Netanya now carries his name.",
+   "credit": "Sugihara (left) with his son in Israel, 1969 — a later photo · 杉原伸生, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/yad-vashem-plaque.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "Remembered",
+   "head": "Yad Vashem honoured him in 1984.\n[Japan restored his honour in 2000]",
+   "body": "He was named one of the Righteous Among the Nations. He died in 1986, aged 86, and his family accepted the award for him.",
+   "credit": "His plaque at Yad Vashem, Jerusalem · Yoshi Canopus, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "One signature\n[saved thousands.]",
+   "size": 150,
+   "body": "“There is nothing wrong in saving many people's lives.”\n\nHe chose people over orders."
+  }
+ ]
+}

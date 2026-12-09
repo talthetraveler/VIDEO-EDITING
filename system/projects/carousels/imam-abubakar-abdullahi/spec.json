@@ -1,0 +1,45 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/imam_interview_frame.jpg",
+   "pos": "45% 35%",
+   "kicker": "A Muslim imam in Nigeria",
+   "head": "Gunmen came for his Christian neighbors.\n[This imam hid 262 of them]",
+   "body": "In June 2018, attackers struck mostly Christian villages in Plateau State. *Imam Abubakar Abdullahi* opened his mosque and his home to everyone who ran.",
+   "credit": "Interview frame, 2019 · U.S. Embassy Nigeria video, via This Is Africa"
+  },
+  {
+   "photo": "photos/imam_profile_barnabas.jpg",
+   "pos": "70% 30%",
+   "kicker": "The village of Nghar",
+   "head": "His mosque stood on land\n[Christians had given]",
+   "body": "*Abubakar Abdullahi* led the mosque in Nghar, Plateau State. He said the area's non-Muslim natives gave the land, \"because of the trust and understanding between us.\"",
+   "credit": "Portrait, undated · Barnabas Aid",
+   "fit": "group"
+  },
+  {
+   "photo": "photos/imam_closeup_newsexpress.jpg",
+   "pos": "50% 30%",
+   "kicker": "23 June 2018",
+   "head": "He hid women and children\n[in his own home]",
+   "body": "Attackers hit about ten villages in Barkin Ladi. The women and children sheltered in his house, the men in the mosque: [262 people] in all, per CNN.",
+   "credit": "Portrait, undated · News Express Nigeria",
+   "fit": "group"
+  },
+  {
+   "photo": "photos/imam_portrait_gazette.jpg",
+   "pos": "45% 30%",
+   "kicker": "At the door",
+   "head": "He pleaded with the attackers\n[until they left]",
+   "body": "Asked to hand over his neighbors, he refused. \"I kept pleading with them and I even started to cry and eventually they left,\" he later said.",
+   "credit": "Portrait, undated · Gazette Nigeria"
+  },
+  {
+   "final": true,
+   "head": "They gave\nhim land.\n[He gave\nthem life.]",
+   "size": 130,
+   "body": "In 2019 the US gave him its International Religious Freedom Award. He died on 15 January 2026 in Jos: \"We must embrace diversity as God created us.\""
+  }
+ ]
+}

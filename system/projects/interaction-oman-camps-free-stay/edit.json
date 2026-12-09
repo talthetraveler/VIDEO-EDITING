@@ -1,0 +1,175 @@
+{
+ "why_this_one": "Viral-clip pass 2026-11-11. Oman, 2025-08-18, remote beach island (GoPro): Tal explains in one take how he messaged every camp and two said yes, a free stay at each, meals included. Hook is the first line, 'Let me explain something crazy'. One continuous take (no jump cuts); the audio floor of this clip is already clean (about -60 dB). Cut at the 38.5 s gap after 'just like that'; the kitesurf coda ('not much wind, unlucky') is dropped. B-roll is Tal's own footage of the same beach and camp (0672 hammock hut and sunbeds, 0674 the meal); its sound is never used.",
+ "title": "pov: you message every camp on a remote Omani island and two of them say yes 🇴🇲",
+ "title_lines": [
+  "pov: you message every camp on a remote",
+  "Omani island and two of them say yes"
+ ],
+ "title_options": [
+  "pov: you message every camp on a remote Omani island and two of them say yes 🇴🇲",
+  "let me explain something crazy: free stays on a remote island in Oman 🇴🇲",
+  "I reached out to all the camps and this is what happened 🇴🇲"
+ ],
+ "post_caption": "Let me explain something crazy.",
+ "flag": "oman",
+ "src": {
+  "0676": "A:/COPY 12/oman/gopro vlog/DJI_20250818172852_0676_D.MP4",
+  "0672": "A:/COPY 12/oman/gopro vlog/DJI_20250818161930_0672_D.MP4",
+  "0674": "A:/COPY 12/oman/gopro vlog/DJI_20250818165528_0674_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0676",
+   "in": 0.6,
+   "out": 2.1,
+   "x": 0.55,
+   "why": "HOOK on his face: 'Let me explain something crazy'. In 0.12 before 'let' (0.72); out in the 1.90-2.31 gap",
+   "say": [
+    "Let me explain",
+    "something crazy",
+    "~Basically,"
+   ]
+  },
+  {
+   "clip": "0676",
+   "in": 2.1,
+   "out": 7.4,
+   "x": 0.55,
+   "why": "'Basically I reached out to all the camps here on this remote place' over the beach and the hut, B-roll 0672 (clean, no face). Split at the 6.99-7.98 gap; sound runs on",
+   "say": [
+    "I reached out",
+    "to all the camps",
+    "here",
+    "on this",
+    "~like",
+    "remote place",
+    "that I'm at"
+   ],
+   "picture": {
+    "clip": "0672",
+    "in": 8.8,
+    "x": 0.2,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0676",
+   "in": 7.4,
+   "out": 13.13,
+   "x": 0.55,
+   "why": "'I reached out to this camp ... that camp over there': he points at the camp in frame. Out in the 12.99-13.27 gap",
+   "say": [
+    "And I reached out",
+    "to this camp",
+    "and I reached out",
+    "to that camp",
+    "You see,",
+    "that camp over there"
+   ]
+  },
+  {
+   "clip": "0676",
+   "in": 13.13,
+   "out": 17.58,
+   "x": 0.55,
+   "why": "the offer: free stay for two nights and 60 US dollars (his words). Out in the 17.48-17.69 gap",
+   "say": [
+    "offered me",
+    "a free stay",
+    "for two nights",
+    "and 60 US dollars"
+   ]
+  },
+  {
+   "clip": "0676",
+   "in": 17.58,
+   "out": 21.95,
+   "x": 0.55,
+   "why": "'free two-night stay ... to make videos for them' over the camp's meal, B-roll 0674 (plate, dining area, no face). Out in the 21.85-22.06 gap",
+   "say": [
+    "which is around",
+    "30 local currency",
+    "So free two nights",
+    "I have over there"
+   ],
+   "picture": {
+    "clip": "0674",
+    "in": 5.2,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0676",
+   "in": 21.95,
+   "out": 31.67,
+   "x": 0.55,
+   "why": "the second camp: free stay for four nights. One take, face on camera. Out in the 31.54-31.8 gap",
+   "say": [
+    "~um",
+    "to make videos",
+    "for them",
+    "and this one",
+    "I have free stay",
+    "~uh",
+    "to make videos",
+    "for also",
+    "So that one",
+    "~I have",
+    "I have free stay",
+    "for four nights",
+    "here",
+    "~uh"
+   ]
+  },
+  {
+   "clip": "0676",
+   "in": 31.67,
+   "out": 35.07,
+   "x": 0.55,
+   "why": "'sixty dollars at one place' over the shore, B-roll 0672 (sunbeds on the sand; his shoulder is at the right edge, so x 0.2 crops it out). Out in the 34.96-35.18 gap",
+   "say": [
+    "60 dollars",
+    "at one place",
+    "and",
+    "~uh"
+   ],
+   "picture": {
+    "clip": "0672",
+    "in": 14.1,
+    "x": 0.2,
+    "hdr": false,
+    "rotate": 0
+   }
+  },
+  {
+   "clip": "0676",
+   "in": 35.07,
+   "out": 38.7,
+   "x": 0.55,
+   "why": "PAYOFF on his face: free at the other place, all meals included, 'just like that'. Ends on the line, not on the kitesurf coda. Out in the 38.47-38.84 gap",
+   "say": [
+    "free at another place",
+    "All meals included",
+    "Everything",
+    "Just like that"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0676",
+   "t0": 2.35,
+   "t1": 2.85,
+   "text": "Basically,"
+  }
+ ],
+ "name": "interaction-oman-camps-free-stay",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0
+}

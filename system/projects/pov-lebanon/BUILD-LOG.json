@@ -1,0 +1,542 @@
+{
+  "built": "2026-11-21T14:27:05.259Z",
+  "total_s": 57.28,
+  "out": "POV_LEBANON_V1.mp4",
+  "layout": "vertical",
+  "title": "HE IS FROM LEBANON 🇱🇧\nAND LIVES IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-05b034ddb52afe9f",
+      2.372,
+      5.43,
+      0.5,
+      "Hey, excuse me. Sorry. Are you from Israel? No, I'm from Lebanon.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      5.43,
+      10.268,
+      0.5,
+      "You're from Lebanon? Yeah. Wow, amazing. How long have you been in Israel for? 11 years now.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      12.587,
+      14.28,
+      0.5,
+      "And are you Jewish? No, I'm Christian.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      14.28,
+      18.66,
+      0.5,
+      "Wait, you're a Christian that lives in Israel and from Lebanon. And do you feel safe?",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      18.685,
+      22.239,
+      0.5,
+      "Of course. This is the best place to be, if you ask me.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      22.948,
+      27.44,
+      0.5,
+      "Why do you feel safe here in Israel? Tell me. Because this is the only place for me.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      40.501,
+      44.848,
+      0.5,
+      "me as a christian as a gay it's the only place in the middle east where i can feel safe",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      44.848,
+      52.529,
+      0.5,
+      "wait so you feel safe in israel yeah you feel safer in israel than anywhere else in the world for me if you ask me for those places i have visited yes",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      59.94,
+      67.177,
+      0.5,
+      "You feel safer in Israel as a Christian than in Europe? Of course.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      73.042,
+      79.59,
+      0.5,
+      "And a lot of people hate Israel because they just see the news and the media. So what would you tell them? I would tell them to come and visit and see for themselves.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      79.601,
+      85.89,
+      0.5,
+      "I feel like a lot of people hate Israel because they've never actually been here. And I wish more people could visit us and not hate us.",
+      null,
+      {}
+    ],
+    [
+      "local-05b034ddb52afe9f",
+      89.88,
+      93.04,
+      0.5,
+      "So nice to meet you, bro. You too. Yana, I'll see you around. Take care.",
+      null,
+      {
+        "keep": true
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"}],10,false,null,null,null,[\"Lebanon\",\"11 years\",\"Christian\",\"safe\",\"best place\",\"only place\",\"Mediterranean\",\"Europe\",\"visit\",\"yourself\",\"meet you\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.1,
+      "text": "Hey excuse me\nSorry"
+    },
+    {
+      "beat": "01",
+      "at": 1.1,
+      "to": 2.31,
+      "text": "Are you from Israel"
+    },
+    {
+      "beat": "01",
+      "at": 2.31,
+      "to": 3.058,
+      "text": "No I'm from Lebanon"
+    },
+    {
+      "beat": "02",
+      "at": 0.07,
+      "to": 1.11,
+      "text": "You're from Lebanon\nYeah"
+    },
+    {
+      "beat": "02",
+      "at": 1.11,
+      "to": 2.09,
+      "text": "Wow amazing"
+    },
+    {
+      "beat": "02",
+      "at": 2.09,
+      "to": 2.56,
+      "text": "How long have you"
+    },
+    {
+      "beat": "02",
+      "at": 2.56,
+      "to": 3.65,
+      "text": "been in Israel for"
+    },
+    {
+      "beat": "02",
+      "at": 4.26,
+      "to": 4.838,
+      "text": "11 years now"
+    },
+    {
+      "beat": "03",
+      "at": 0.12,
+      "to": 1.18,
+      "text": "And are you Jewish"
+    },
+    {
+      "beat": "03",
+      "at": 1.18,
+      "to": 1.693,
+      "text": "No I'm Christian"
+    },
+    {
+      "beat": "04",
+      "at": 0.1,
+      "to": 1.27,
+      "text": "Wait you're a Christian"
+    },
+    {
+      "beat": "04",
+      "at": 1.27,
+      "to": 2.22,
+      "text": "that lives in Israel"
+    },
+    {
+      "beat": "04",
+      "at": 2.22,
+      "to": 3.06,
+      "text": "and from Lebanon"
+    },
+    {
+      "beat": "04",
+      "at": 3.06,
+      "to": 3.53,
+      "text": "And do you"
+    },
+    {
+      "beat": "04",
+      "at": 3.53,
+      "to": 4.36,
+      "text": "feel safe"
+    },
+    {
+      "beat": "05",
+      "at": 0.12,
+      "to": 1.3,
+      "text": "Of course"
+    },
+    {
+      "beat": "05",
+      "at": 1.3,
+      "to": 2.37,
+      "text": "This is the best"
+    },
+    {
+      "beat": "05",
+      "at": 2.37,
+      "to": 2.83,
+      "text": "place to be"
+    },
+    {
+      "beat": "05",
+      "at": 2.83,
+      "to": 3.554,
+      "text": "if you ask me"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.4,
+      "text": "Why do you"
+    },
+    {
+      "beat": "06",
+      "at": 0.4,
+      "to": 0.85,
+      "text": "feel safe"
+    },
+    {
+      "beat": "06",
+      "at": 0.85,
+      "to": 1.74,
+      "text": "here in Israel"
+    },
+    {
+      "beat": "06",
+      "at": 1.74,
+      "to": 2.68,
+      "text": "Tell me\nBecause this"
+    },
+    {
+      "beat": "06",
+      "at": 2.68,
+      "to": 3.14,
+      "text": "is the only"
+    },
+    {
+      "beat": "06",
+      "at": 3.14,
+      "to": 4.47,
+      "text": "place for me"
+    },
+    {
+      "beat": "07",
+      "at": 0.34,
+      "to": 1.18,
+      "text": "as a christian"
+    },
+    {
+      "beat": "07",
+      "at": 1.18,
+      "to": 1.91,
+      "text": "as a gay"
+    },
+    {
+      "beat": "07",
+      "at": 1.91,
+      "to": 2.39,
+      "text": "it's the only"
+    },
+    {
+      "beat": "07",
+      "at": 2.39,
+      "to": 3.35,
+      "text": "place in the middle"
+    },
+    {
+      "beat": "07",
+      "at": 3.35,
+      "to": 3.67,
+      "text": "east where i"
+    },
+    {
+      "beat": "07",
+      "at": 3.67,
+      "to": 4.347,
+      "text": "can feel safe"
+    },
+    {
+      "beat": "08",
+      "at": 0.09,
+      "to": 0.77,
+      "text": "wait so you feel"
+    },
+    {
+      "beat": "08",
+      "at": 0.77,
+      "to": 1.6,
+      "text": "safe in israel"
+    },
+    {
+      "beat": "08",
+      "at": 1.6,
+      "to": 2.34,
+      "text": "yeah you feel"
+    },
+    {
+      "beat": "08",
+      "at": 2.34,
+      "to": 2.92,
+      "text": "safer in israel"
+    },
+    {
+      "beat": "08",
+      "at": 2.92,
+      "to": 3.48,
+      "text": "than anywhere else"
+    },
+    {
+      "beat": "08",
+      "at": 3.48,
+      "to": 4.79,
+      "text": "in the world"
+    },
+    {
+      "beat": "08",
+      "at": 4.79,
+      "to": 5.11,
+      "text": "for me if"
+    },
+    {
+      "beat": "08",
+      "at": 5.11,
+      "to": 5.57,
+      "text": "you ask me"
+    },
+    {
+      "beat": "08",
+      "at": 5.57,
+      "to": 6.26,
+      "text": "for those places"
+    },
+    {
+      "beat": "08",
+      "at": 6.26,
+      "to": 7.66,
+      "text": "i have visited yes"
+    },
+    {
+      "beat": "09",
+      "at": 0.12,
+      "to": 0.5,
+      "text": "You feel"
+    },
+    {
+      "beat": "09",
+      "at": 0.5,
+      "to": 1.54,
+      "text": "safer in Israel"
+    },
+    {
+      "beat": "09",
+      "at": 1.54,
+      "to": 2.25,
+      "text": "as a Christian"
+    },
+    {
+      "beat": "09",
+      "at": 2.25,
+      "to": 3.09,
+      "text": "than in Europe"
+    },
+    {
+      "beat": "09",
+      "at": 6.54,
+      "to": 7.237,
+      "text": "Of course"
+    },
+    {
+      "beat": "10",
+      "at": 0.12,
+      "to": 0.48,
+      "text": "And a lot"
+    },
+    {
+      "beat": "10",
+      "at": 0.48,
+      "to": 1.27,
+      "text": "of people hate Israel"
+    },
+    {
+      "beat": "10",
+      "at": 1.27,
+      "to": 1.93,
+      "text": "because they just"
+    },
+    {
+      "beat": "10",
+      "at": 1.93,
+      "to": 2.42,
+      "text": "see the news"
+    },
+    {
+      "beat": "10",
+      "at": 2.42,
+      "to": 2.92,
+      "text": "and the media"
+    },
+    {
+      "beat": "10",
+      "at": 2.92,
+      "to": 3.41,
+      "text": "So what would you"
+    },
+    {
+      "beat": "10",
+      "at": 3.41,
+      "to": 4.44,
+      "text": "tell them"
+    },
+    {
+      "beat": "10",
+      "at": 4.44,
+      "to": 4.76,
+      "text": "I would tell"
+    },
+    {
+      "beat": "10",
+      "at": 4.76,
+      "to": 5.13,
+      "text": "them to come"
+    },
+    {
+      "beat": "10",
+      "at": 5.13,
+      "to": 5.77,
+      "text": "and visit and see"
+    },
+    {
+      "beat": "10",
+      "at": 5.77,
+      "to": 6.548,
+      "text": "for themselves"
+    },
+    {
+      "beat": "11",
+      "at": 0.12,
+      "to": 1.09,
+      "text": "I feel"
+    },
+    {
+      "beat": "11",
+      "at": 1.09,
+      "to": 1.39,
+      "text": "like a lot"
+    },
+    {
+      "beat": "11",
+      "at": 1.39,
+      "to": 2.33,
+      "text": "of people hate Israel"
+    },
+    {
+      "beat": "11",
+      "at": 2.33,
+      "to": 2.94,
+      "text": "because they've never"
+    },
+    {
+      "beat": "11",
+      "at": 2.94,
+      "to": 3.98,
+      "text": "actually been here"
+    },
+    {
+      "beat": "11",
+      "at": 3.98,
+      "to": 4.73,
+      "text": "And I wish more people"
+    },
+    {
+      "beat": "11",
+      "at": 4.73,
+      "to": 5.66,
+      "text": "could visit us"
+    },
+    {
+      "beat": "11",
+      "at": 5.66,
+      "to": 6.289,
+      "text": "and not hate us"
+    },
+    {
+      "beat": "12",
+      "at": 0.12,
+      "to": 0.47,
+      "text": "So nice"
+    },
+    {
+      "beat": "12",
+      "at": 0.47,
+      "to": 1.08,
+      "text": "to meet you bro"
+    },
+    {
+      "beat": "12",
+      "at": 1.08,
+      "to": 2.15,
+      "text": "You too\nYalla"
+    },
+    {
+      "beat": "12",
+      "at": 2.15,
+      "to": 2.7,
+      "text": "I'll see you around"
+    },
+    {
+      "beat": "12",
+      "at": 2.7,
+      "to": 3.16,
+      "text": "Take care"
+    }
+  ]
+}

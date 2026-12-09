@@ -1,0 +1,206 @@
+{
+ "name": "vo-present-tense-traveling",
+ "format": "no-money-voiceover, Tal's own DT77olYDAJI beat (present tense)",
+ "references_used": [
+  "DT77olYDAJI (Tal's own)"
+ ],
+ "text": "I'm traveling around the world with no money, living with tribes in Africa and nomads in Mongolia, trading videos for every meal and every bed, and honestly, it's exhausting.\nI walk up to businesses, negotiate deals, and get rejected again and again until one says yes, from luxury hotels for free to abandoned houses.\nI hitchhike, ride my skateboard, or even get around on a horse.\nAnd I'm the most last-minute person.\nOne week I'm riding the most dangerous train in the world, and the next I'm skateboarding through Jordan with a backpack and no plan.\nI get stuck in bad situations all the time, but strangers keep helping me, nearly 50 countries in, and I'm not stopping.\nRight now I'm on the side of a road, thumb out, with no idea where I'm sleeping tonight.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "voice_take": "A (Tal 2026-11-15): take E at speed 1.16, pauses capped 0.30 s",
+ "gap_max": 0.3,
+ "gap_in": 0.3,
+ "look": "B",
+ "target_shot": 0.9,
+ "split_vid": 1.2,
+ "cap_font": "C:/Users/taldo/Downloads/videos to edit/assets/brand/fonts/BarlowCondensed-BlackItalic.ttf",
+ "cap_size": 100,
+ "cap_color": [
+  242,
+  188,
+  0
+ ],
+ "cap_upper": true,
+ "cap_words": 3,
+ "cap_stroke": 3,
+ "cap_y": 996,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802191346_0076_D.MP4",
+   "in": 1.0,
+   "why": "HOOK: Tal skating, selfie, his face"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6222.MP4",
+   "in": 12.0,
+   "why": "Tal crouched with the Hadzabe (adults)",
+   "at": "living with tribes"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012440.MP4",
+   "in": 1.0,
+   "why": "handshake at a nomad family's yurt door",
+   "at": "nomads in Mongolia",
+   "x": 0.3
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8831.MP4",
+   "in": 2.0,
+   "why": "food for free for a promo video, Taiwan",
+   "at": "trading videos",
+   "x": 0.62
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_7065.MP4",
+   "in": 3.0,
+   "why": "free hotel in the mountains for a promo video",
+   "at": "every bed"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00412.JPG",
+   "in": 0,
+   "why": "backpacks into a dark room at night",
+   "at": "honestly, it's exhausting",
+   "x": 0.4
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "in": 0.5,
+   "why": "the receptionist at the counter",
+   "at": "I walk up"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011961.MP4",
+   "in": 8.0,
+   "why": "his offer to the owner in person",
+   "at": "negotiate deals",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+   "in": 14.0,
+   "why": "at the desk, pitching",
+   "at": "get rejected",
+   "x": 0.55
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3710.MP4",
+   "in": 0.7,
+   "why": "his grin right after the yes",
+   "at": "until one says yes"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250822123853_0779_D.MP4",
+   "in": 3.0,
+   "why": "the hotel pool he stayed at",
+   "at": "from luxury hotels",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5484.MP4",
+   "in": 0.3,
+   "why": "the abandoned house he slept in, Oman",
+   "at": "abandoned houses"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815114926_0360_D.MP4",
+   "in": 3.0,
+   "why": "a ride from a stranger on a motorbike",
+   "at": "I hitchhike",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011819.MP4",
+   "in": 3.0,
+   "why": "Tal skating the road",
+   "at": "ride my skateboard",
+   "x": 0.55
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20241009_172401_00_369/VID_20241009_172401_00_369_9x16_960.mp4",
+   "in": 6.62,
+   "why": "Tal on horseback, Georgia",
+   "at": "on a horse"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091400_0315_D.MP4",
+   "in": 5.2,
+   "why": "skateboard outside the airport",
+   "at": "most last-minute",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "in": 21.5,
+   "why": "standing on the iron ore train",
+   "at": "most dangerous train",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011822.MP4",
+   "in": 0.3,
+   "why": "skating in Jordan",
+   "at": "skateboarding through Jordan",
+   "x": 0.4
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 9.6,
+   "why": "backpack and board in the Jordan desert",
+   "at": "with a backpack",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011820.MP4",
+   "in": 1.0,
+   "why": "the Jordan flag, the road ahead",
+   "at": "and no plan",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6057.MP4",
+   "in": 0.5,
+   "why": "hiding under a tarp",
+   "at": "I get stuck"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+   "in": 0.2,
+   "why": "in a stranger's truck bed",
+   "at": "strangers keep helping"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5855.MP4",
+   "in": 9.0,
+   "why": "Angel's Pool, Victoria Falls",
+   "at": "nearly 50 countries"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0035.MP4",
+   "in": 0.3,
+   "why": "the road on, Pakistan mountains",
+   "at": "I'm not stopping",
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815113835_0352_D.MP4",
+   "in": 3.0,
+   "why": "thumb out at the roadside",
+   "at": "Right now",
+   "x": 0.75
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925233550_0103_D.MP4",
+   "in": 0.5,
+   "why": "night, backpack on, by the plane: the close",
+   "at": "no idea where",
+   "x": 0.5
+  }
+ ],
+ "tail": 0.6
+}

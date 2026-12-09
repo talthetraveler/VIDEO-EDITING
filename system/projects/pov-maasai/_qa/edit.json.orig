@@ -1,0 +1,218 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "masai": "Maasai",
+  "tanzania": "Tanzania",
+  "achseli": "achshav"
+ },
+ "title": "POV: MEETING A MAASAI\nFROM TANZANIA IN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_MAASAI_RAW.mp4",
+ "beats": [
+  [
+   "local-90fdf03c7bdefe9d",
+   0.101,
+   7.47,
+   0.5,
+   "hey excuse me sorry are you from israel uh no where are you from you're from tanzania nice",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   7.47,
+   13.94,
+   0.5,
+   "to meet you bro i love your style thank you what is this this is my this is my way my culture",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.399,
+    "y": 0.375
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   19.8,
+   27.779,
+   0.5,
+   "you're part of the maasai tribe what are you doing in israel i just visit and enjoy the city",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.494,
+    "y": 0.416
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   28.392,
+   31.258,
+   0.5,
+   "Are you Jewish? I am not.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   31.283,
+   32.588,
+   0.5,
+   "Are you Christian? Yes.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   32.561,
+   34.519,
+   0.5,
+   "Wow, amazing. Welcome home, brother.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   34.582,
+   38.96,
+   0.5,
+   "Bro, you know, what surprised you the most when you came here for the first time?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   39.902,
+   48.38,
+   0.5,
+   "What surprised me is really how the city is. Amazing things and I love hummus.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.524,
+    "y": 0.428
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   48.302,
+   49.74,
+   0.5,
+   "You love hummus? Yes.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   52.65,
+   56.239,
+   0.5,
+   "do you have friends that are Jewish? Yes, I have.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.594,
+    "y": 0.393
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   59.882,
+   62.72,
+   0.5,
+   "What is your message to the world?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   66.661,
+   70.935,
+   0.5,
+   "Leave the social media. Leave the social media? Yeah. Just spread positivity? Yes.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.502,
+    "y": 0.407
+   }
+  ],
+  [
+   "local-90fdf03c7bdefe9d",
+   71.591,
+   77.564,
+   0.5,
+   "you're my brother. I love you. Welcome home. Israel is your home. Thank you very much. Bye, brother. Shabbat shalom.",
+   null,
+   {
+    "nocap": true
+   }
+  ]
+ ]
+}

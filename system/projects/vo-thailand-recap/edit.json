@@ -1,0 +1,309 @@
+{
+ "name": "vo-thailand-recap",
+ "text": "And with two days left, I thought I'd lost. It started on an island called Koh Lipe, where a few videos got me a ticket to Krabi. In Krabi, the restaurant owner and I barely shared any English, but somehow it was a done deal, food for a video, and a bed worked the same way. The boat to Hong Lagoon I couldn't get for free, so I paid for it, and then I ended up driving it. In Khao Sok, a jungle camp gave me a dome for a few nights, for videos, and in Bangkok, Toy decided to trust me, and the plates just kept coming. So then New Year's in Pai, and at two in the morning, my camera was gone. Every hostel said no. But then one hotel said yes. Thailand. I lost a camera, and kept the bet.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "two days left, I thought",
+   "text": "2 DAYS LEFT",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "In Krabi",
+   "text": "KRABI",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "In Khao Sok",
+   "text": "KHAO SOK",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "New Year's in Pai",
+   "text": "PAI",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "two in the morning",
+   "text": "2 AM",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "Koh Lipe",
+   "text": "KOH LIPE",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+   "in": 0.0,
+   "dur": 3.95,
+   "post": 0.15,
+   "why": "SYNC cold open, his own words in Chiang Rai: the one-month no-paid-bed challenge (IMG_5233 was too soft)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.3,
+     "text": "I did a challenge"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.4,
+     "text": "to travel around Thailand for one month"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.95,
+     "text": "without paying for accommodation"
+    }
+   ]
+  },
+  {
+   "after": "ended up driving it",
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 235.8,
+   "dur": 3.2,
+   "why": "SYNC the paid boat turns into him at the wheel",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.2,
+     "text": "I'm driving the boat"
+    },
+    {
+     "t0": 1.2,
+     "t1": 1.9,
+     "text": "right now"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.2,
+     "text": "Let's go!"
+    }
+   ]
+  },
+  {
+   "after": "my camera was gone",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5137.MP4",
+   "in": 4.45,
+   "dur": 3.65,
+   "why": "SYNC the low point, said on the morning: camera lost, sunrise beautiful",
+   "caps": [
+    {
+     "t0": 0.15,
+     "t1": 0.95,
+     "text": "I lost my camera"
+    },
+    {
+     "t0": 2.15,
+     "t1": 3.65,
+     "text": "At least the sunrise is very beautiful"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+   "in": 4.1,
+   "dur": 5.85,
+   "why": "SYNC the stakes in his words, the night in Chiang Rai: he might have to pay",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.9,
+     "text": "It's currently 9 p.m."
+    },
+    {
+     "t0": 1.55,
+     "t1": 3.1,
+     "text": "I'm in Chiang Rai, Thailand"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.7,
+     "text": "and I think I might have to pay"
+    },
+    {
+     "t0": 4.7,
+     "t1": 5.85,
+     "text": "for accommodation"
+    }
+   ]
+  },
+  {
+   "after": "one hotel said yes",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+   "in": 0.44,
+   "dur": 2.36,
+   "why": "SYNC the yes, confirmed out loud",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.95,
+     "text": "I don't pay, correct?"
+    },
+    {
+     "t0": 1.5,
+     "t1": 1.9,
+     "text": "Yes"
+    },
+    {
+     "t0": 1.9,
+     "t1": 2.36,
+     "text": "Okay, perfect"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+   "in": 0.0
+  },
+  {
+   "at": "And with two days left",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0801.MP4",
+   "in": 6.0,
+   "why": "the far north from the drone, where it nearly fell apart"
+  },
+  {
+   "at": "It started on an island",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0640.MP4",
+   "in": 1.0,
+   "why": "Koh Lipe from the drone: the island, the beach"
+  },
+  {
+   "at": "In Krabi, the restaurant owner",
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 129.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "the restaurant owner he made the food-for-video deal with (burned captions cropped)"
+  },
+  {
+   "at": "but somehow it was a done deal",
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 145.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "the deal done at the restaurant"
+  },
+  {
+   "at": "and a bed worked the same way",
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 106.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "Tal thanking the hostel for the free bed (sharp; the Pai bed clip was soft)"
+  },
+  {
+   "at": "The boat to Hong Lagoon",
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 249.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "the longtail into the lagoon"
+  },
+  {
+   "at": "and then I ended up driving it",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0699.MP4",
+   "in": 1.0,
+   "why": "the longtail from above, Tal at the back"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Thailamd/long form/youtube edit - krabi.mov",
+   "in": 253.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "his live 'I'm driving the boat' over the lagoon wide (the close-up selfie was too tight)"
+  },
+  {
+   "at": "In Khao Sok",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0703.MP4",
+   "in": 1.0,
+   "why": "the jungle dome camp"
+  },
+  {
+   "at": "and in Bangkok, Toy",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4544.MP4",
+   "in": 0.3,
+   "why": "Tal with Toy, the Bangkok restaurant owner"
+  },
+  {
+   "at": "and the plates just kept coming",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4561.MP4",
+   "in": 1.0,
+   "why": "plates on the table"
+  },
+  {
+   "at": "So then New Year's in Pai",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5023.MP4",
+   "in": 0.2,
+   "why": "New Year's lantern in Pai"
+  },
+  {
+   "at": "and at two in the morning",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5139.MOV",
+   "in": 0.0,
+   "why": "muddy feet on the skateboard, the morning after"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5137.MP4",
+   "in": 4.45
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+   "in": 4.1
+  },
+  {
+   "at": "Every hostel said no",
+   "clip": "A:/COPY 12/Thailamd/drone videos/DJI_0801.MP4",
+   "in": 2.0,
+   "why": "the town at night's end, every hostel a no, then the one yes"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+   "in": 0.44
+  },
+  {
+   "at": "Thailand. I lost a camera",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4569.MP4",
+   "in": 1.3,
+   "why": "close on people, sharp: Tal with Toy and a friend, smiling, on the verdict line (the hotel-room clip was a blurry curtain)"
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "cold open on his own challenge line, then the month as one chain with place pops; syncs at each turn (driving the boat, camera lost, might have to pay, the yes), ending on the verdict line over his face in the free room",
+ "notes": "Dropped for length/clips: the scooter girl (face not cleared), the scorpion, and the paid night train (no clip that doesn't show his name on the ticket). The Krabi long form has burned captions at 0.78-0.9 H; shots from it use zoom 1.3, y=0. IMG_5141 never used.",
+ "pop_hide_caps": true
+}

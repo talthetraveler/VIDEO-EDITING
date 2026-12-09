@@ -1,0 +1,302 @@
+{
+ "name": "vo-cao-bang-the-man-with-nothing",
+ "text": "The day before the Vietnamese New Year, a farmer I'd just met in Cao Bang invited me into his home, so I asked him what makes him happy. It started at lunch with a local I'd met that morning, when my friend called out to a farmer walking by with all his supplies on his back. He sat down with us, and he told us he was fifty-six, and he farms these fields. So then he invited us to his home. No mattress, a floor of rock, and the chickens and the fire right inside. So my friend asked him what makes him happy. So they can go out, welcome the new spring, and be happy. So before I left, I gave him a little money. It wasn't much, but I hope it helped. It wasn't about what he had, it was about who he had. Follow for more.",
+ "look": "A",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "voice_take": "A (Tal 2026-11-10): eleven_multilingual_v2, stability 0.30, style 0.45, speed 1.05",
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 300,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "references_used": [
+  "DWWh0BmDmny",
+  "yt-cnmS5H2Lwiw"
+ ],
+ "pops": [
+  {
+   "at": "Vietnamese New Year",
+   "text": "TET",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 300
+  },
+  {
+   "at": "fifty-six",
+   "text": "56",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  }
+ ],
+ "sfx": [
+  {
+   "at": "fifty-six",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "inserts": [
+  {
+   "after": "supplies on his back",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8425.MOV",
+   "in": 0.0,
+   "dur": 7.05,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.95,
+     "text": "What did you say to him?"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.6,
+     "text": "Come here"
+    },
+    {
+     "t0": 4.5,
+     "t1": 7.0,
+     "text": "and take a break"
+    }
+   ],
+   "why": "SYNC 1, the invitation that starts it: Tal asks his friend what he shouted, the friend answers come here and take a break, over the farmer walking toward them with his load; the 1.9 s gap after come here is the real exchange (kept on purpose, not a missed trim)"
+  },
+  {
+   "after": "he farms these fields",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8433.MOV",
+   "in": 0.0,
+   "dur": 8.9,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.0,
+     "text": "Five kids"
+    },
+    {
+     "t0": 2.0,
+     "t1": 5.4,
+     "text": "Two boys, three girls"
+    },
+    {
+     "t0": 7.2,
+     "t1": 7.95,
+     "text": "Is making money hard?"
+    },
+    {
+     "t0": 7.95,
+     "t1": 8.9,
+     "text": "Hard"
+    }
+   ],
+   "why": "SYNC 2, the man in his own words (Rule 0): five kids, two boys three girls, then the friend's question and his one-word answer. Vietnamese, captions are my translation (wording unverified); out after Kho 8.82, before the next phrase"
+  },
+  {
+   "after": "invited us to his home",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8457.MOV",
+   "in": 6.9,
+   "dur": 5.55,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.62,
+     "text": "This is the floor"
+    },
+    {
+     "t0": 1.62,
+     "t1": 3.1,
+     "text": "and that's his bed right there"
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.5,
+     "text": "It's a very different life"
+    }
+   ],
+   "why": "SYNC 3, Tal inside the home, said gently on camera; in 0.06 s before This (6.96), out after life (12.40)"
+  },
+  {
+   "after": "what makes him happy",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8436.MOV",
+   "in": 19.5,
+   "dur": 7.25,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.9,
+     "text": "It's Tet"
+    },
+    {
+     "t0": 0.9,
+     "t1": 3.2,
+     "text": "and for the kids"
+    },
+    {
+     "t0": 3.2,
+     "t1": 5.0,
+     "text": "I buy each of them"
+    },
+    {
+     "t0": 5.0,
+     "t1": 7.2,
+     "text": "a set of clothes"
+    }
+   ],
+   "why": "SYNC 4, THE PAYOFF in his own voice: asked what makes a person happy, he answers with his kids' Tet clothes. Vietnamese (la ngay Tet ... cho tre con ... mua ... mot bo quan ao), captions my translation, wording unverified; in at la ngay 19.56, out after ao 26.76"
+  },
+  {
+   "after": "I hope it helped",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8477.MP4",
+   "in": 2.85,
+   "dur": 4.3,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.55,
+     "text": "Come on"
+    },
+    {
+     "t0": 2.95,
+     "t1": 3.6,
+     "text": "Come on, thank you"
+    },
+    {
+     "t0": 3.6,
+     "t1": 4.25,
+     "text": "Thank you"
+    }
+   ],
+   "why": "SYNC 5, the gift on camera: the notes in Tal's hand, the man reaching to take them, thank you; shown because it is on tape (brief), kept short. Clip is recorded sideways, rotated upright"
+  }
+ ],
+ "tail": 0.6,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8458.MP4",
+   "in": 0.2,
+   "why": "HOOK: Tal and the farmer sitting side by side in his home, both smiling (Tal visible on camera, house rule)",
+   "layout": "middle"
+  },
+  {
+   "at": "invited me into his",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8444.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "why": "walking behind him up the path to his home"
+  },
+  {
+   "at": "so I asked him",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8432.MOV",
+   "in": 9.0,
+   "x": 0.72,
+   "why": "his face, the mountain with the hole behind him: the man the question is for"
+  },
+  {
+   "at": "It started at lunch",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8424.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "why": "the lunch: local New Year food the friend brought out; the line runs on into SYNC 1, whose picture is the farmer walking with his load"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8425.MOV",
+   "in": 0.0,
+   "x": 0.75,
+   "why": "SYNC 1"
+  },
+  {
+   "at": "He sat down with",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8431.MOV",
+   "in": 2.0,
+   "x": 0.8,
+   "why": "him sitting with them, God's Eye mountain behind"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8433.MOV",
+   "in": 0.0,
+   "x": 0.6,
+   "why": "SYNC 2, his kids"
+  },
+  {
+   "at": "So then he invited",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8442.MP4",
+   "in": 1.0,
+   "x": 0.45,
+   "why": "his house from outside, the water tank"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8457.MOV",
+   "in": 6.9,
+   "x": 0.5,
+   "why": "SYNC 3, the floor and the bed"
+  },
+  {
+   "at": "No mattress a floor",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8469.MP4",
+   "in": 13.8,
+   "why": "the bed, no mattress (his own tour of it)"
+  },
+  {
+   "at": "and the chickens and",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8469.MP4",
+   "in": 23.5,
+   "why": "the fire inside the house, the wife by it (same tour take, 9 s later, cut on the line change: a different shot of the room, not a jump on one framing)"
+  },
+  {
+   "at": "So my friend asked",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8436.MOV",
+   "in": 2.4,
+   "x": 0.7,
+   "why": "same interview take, the friend asking the question (his Vietnamese under the VO is the real question), timed to run into SYNC 4"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8436.MOV",
+   "in": 19.5,
+   "x": 0.7,
+   "why": "SYNC 4, the payoff"
+  },
+  {
+   "at": "So they can go",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8466.MOV",
+   "in": 3.0,
+   "why": "his smile by the fire (the line he went on to say, in VO)"
+  },
+  {
+   "at": "So before I left",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8477.MP4",
+   "in": 0.3,
+   "rot": "transpose=2",
+   "why": "the notes in Tal's hand, same take as SYNC 5, timed to run into it"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8477.MP4",
+   "in": 2.85,
+   "rot": "transpose=2",
+   "why": "SYNC 5, the gift"
+  },
+  {
+   "at": "It wasn't about what",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8458.MP4",
+   "in": 0.2,
+   "why": "close: the two of them together again, smiling, the hook picture as a bookend, on his own line (from his long-form VO)",
+   "layout": "middle"
+  }
+ ],
+ "style_notes": "BRIEF-vo5 + VO-STYLE-SPEC s10/s11: single story, warm, the man's own words carry the facts and the payoff (Rule 0), no pity framing, no kids in close shots, look A, captions low 0.70 H"
+}

@@ -1,5 +1,25 @@
 # FORMAT — POV STREET (greetings & questions)
 
+## CURRENT RECIPE (2026-12-05) — POV many strangers (greetings, questions, giving out things). Evidence below.
+
+One stranger with a full conversation is `pov-walk-up.md` (its recipe is the POV default); helping one person is
+`pov-kindness.md`. This file is the COMPILATION, and its newest measurement of his own work is section 7 (2026-11-29).
+
+1. **One stranger per ~1.2-2 s** (15-40 cuts/min, measured at scene threshold 0.20), one exchange per shot, a question
+   and its answer never split. Alternate the greeting (Shabbat Shalom <-> Salam Aleikum); never two similar people in a
+   row; everyone happy; end on the warmest reaction, never a walking shot. 30-60 s.
+2. **Open on a face already mid-approach, with speech at 0.00 s.** "What makes you happy" style: the question re-asked
+   fresh for every person.
+3. **Title:** white rounded box, black CAPS, flag emoji inline ("ASKING PEOPLE IN ISRAEL 🇮🇱 / WHAT MAKES THEM HAPPY"),
+   held to the first cut on a montage (`make-title.py`).
+4. **Captions:** YELLOW ALL CAPS `capColor [252, 254, 0]` (not the measured mustard, LESSONS 286), heavy geometric bold,
+   thin dark outline, 1-2 words, y 0.75-0.78, one caption on screen at a time.
+5. **Sound:** live voice, **no music**; DPDFNet cleanup. Optional "FOLLOW FOR MORE" box at the end of a montage, or the
+   1 s gold SA outro on a Social Accords post.
+6. One 1.3-1.5x punch-in on a name or the key reveal; one held silent look. No grade.
+
+---
+
 **This is Tal's signature format.** Meta Ray-Ban POV, first person, hand visible
 reaching into frame. He walks up to a stranger, says one thing, and the whole
 video is what their face does next.
@@ -147,8 +167,62 @@ more cuts; the 536K is one take. **What both share is the religion in the
 title, not the pacing.** Across his last 10, the top four each name a religion
 or a Jewish holiday up front (a pattern to test, n=10).
 
-**Caption colour, resolved by format:** white here and in THE STANDARD
-(2026-09-24); gold stays for the greeting compilation it was measured on.
-**Open question for Tal:** the 536K's lowercase serif breaks THE STANDARD's
-uppercase sans, and the pipeline has no serif style. Default stays white
-uppercase sans until he says otherwise.
+*(The 2026-09-28 "caption colour: white here ... until he says otherwise" paragraph moved to `../archive/SUPERSEDED-2026-12-05.md` #P3. Tal settled it: section 6 below (karaoke, 2026-11-20) and `pov-walk-up.md` section 0 look C (2026-11-26).)*
+
+## 6. KARAOKE CAPTIONS — the house look for street-stop POV (Tal 2026-11-20, supersedes section 3 here)
+
+Tal, sending his own Social Accords reel `Df8FR3ro9e5` ("POV: Meeting a Christian ✝️ in Israel 🇮🇱", 137 s, the pastor
+bringing 500 pastors): *"Make captions like this!!! Watch this"*. Copy + frames in
+`assets/references/caption-yellow-Df8FR3ro9e5/` (sheet_1fps.jpg = every second; frames/ = full-res stills).
+
+MEASURED on the 720x1280 download, scaled to 1080x1920:
+- ONE line, 2-4 words, ALL CAPS, heavy round sans (Montserrat ExtraBold matches), white, soft dark shadow, no hard
+  outline. The word being spoken is YELLOW (~255,222,0); the rest of the line stays white. Line centre at y 0.67.
+  "YOU'RE BRINGING 500" spans ~78% of the width = a ~74 px face.
+- Punctuation: ? and ! stay ("PASTORS TO ISRAEL?"); commas and full stops go ("SO YOU ARE A").
+- When a photo card sits in the lower half (archive shots, dated "1967 / Dr. King plans a pilgrimage..."), the
+  caption moves to the TOP (y ~0.22) for those seconds.
+- Big number pops for a spoken figure: "30" huge yellow + "TIMES" small white, centred, replacing the caption.
+- Info card: small white rounded card, black bold "500 PASTORS" + grey sub-line "One trip to Israel · Nov 2026".
+- Title box here: white rounded, black BOLD ITALIC sentence case, top (y ~0.08), emoji inline. (His Japan reel uses
+  the caps title instead - both are his; the caps one is what he asked for on 2026-11-20.)
+
+BUILT: `"captionStyle": "karaoke", "capY": 0.67, "capSize": 74, "capColor": [255, 222, 0]` in edit.json ->
+`phrase-captions.py` splits each hand phrase into <= 4-word lines (`karaokeWords`) and times every word from the
+WhisperX-aligned transcript (proportional by length when the words do not line up), `render-caption.py
+render_karaoke` draws one PNG per word. First used on G (Black Jew) V3 and Nigeria PhD V3. NOT built yet: the number
+pops, info cards, photo cards and caption-to-top move.
+
+**2026-11-26 UPDATE - the single-subject walk-up now lives in `pov-walk-up.md` section 0** (three of his posts
+measured as THE target: the 123K Nissim reel, this pastor reel, the teachers reel). Karaoke gained options there:
+`"karaokeCase": "spoken"`, `"karaokeItalic"`, `"karaokeOutline"` and a per-phrase `"sub"` (the small Arabic line).
+Number pops are now built (`"pops"` in edit.json, `phrase-captions.py`); the info / quote / photo cards and the
+caption-to-top move are still not. For a walk-up, read `pov-walk-up.md` first; this file stays the guide for the
+greeting compilations (sections 1-4).
+
+## 7. HIS THREE VIRAL META-GLASSES EDITS, measured 2026-11-29 (newest measurement of his own work: wins where it differs)
+
+Tal, 2026-11-29: *"I love this video so much. It went so viral ... the raw clips for this video are from meta videos on meta glasses ... you can make something similar."* Measured by a reference-analyzer agent and copy-video-style style cards: contact sheets at 1 fps, PySceneDetect + ffmpeg scene scores (they agree within ~2 cuts), Groq word timings, EBU R128, demucs. Working files are in `assets/references/tal-viral-2026-11-29/_look/`, the style cards in `A:/CLAUDE WORK/copy-style/tal-viral-*`. Raw clips: `A:/FROM LAPTOP/Downloads/VIDEOS OF META/` (iCloud names `video-NNNN_singular_display`, `od_video-...`).
+
+| | **copy_9259D55F** (5 Jun, 41.7 s) | **copy_82D9F275** (13 Jun, 89.3 s) | **copy_87328655** (2 Jun, 180 s) |
+|---|---|---|---|
+| what | "Shabbat Shalom" greeting montage, ~17 strangers on the beach | "POV: MEETING A MUSLIM ☪️ IN ISRAEL 🇮🇱", Khamis (14) at his grandfather's bakery | "POV: MEETING AN ARAB CHRISTIAN ✝️ IN ISRAEL 🇮🇱", Cesar, a stylist |
+| cuts | 27 / ~39 per min, median 1.18 s, one stranger per shot | ~18 per min, median 2.65 s, jump cuts in one take; punch-ins ~1.3-1.5x at ~7-10 s and ~13 s | ~11 per min, median 4.0 s, longest 25.4 s |
+| speech | 88 wpm (greetings) | **200 wpm, longest pause 0.52 s** | 207 wpm, one held 3.7 s silent look |
+| hook | "Shabbat Shalom" x3 over women in hijab smiling, at 0.00 s | "Assalamu alaikum. I heard you guys are the best bakery in Israel." at 0.00 s | **cold open** of Tal's sharpest question, 3.5 s ("As an Arab Christian living in Israel, do you feel any racism?"), replayed in sequence later |
+| title | black text in a **white rounded box** (Instagram text tool), 0.155-0.225 H, held to the first cut (2.2 s) | same box, 0.23-0.29 H, held 6 s | same box, 3 lines, 0.125-0.285 H, held 3.8 s |
+| captions | **mustard-gold ALL CAPS** (about RGB 205,170,70), heavy geometric (Montserrat Black look), thin dark outline, 1-2 words, ~0.75 H, quick fades | the outlier: small white sentence case with soft shadow, 2 words, 0.68-0.73 | gold caps like 9259, ~0.78 H, cap height ~3.9% |
+| name card | - | "KHAMIS" in big white caps, ~5.5% H, at 0.64 | - |
+| ending | "FOLLOW FOR MORE" in the white box, 2 s | warm line, "that's the future of the Middle East"; no end card | cut at Instagram's 180 s cap mid-thought; no end card |
+| sound | -18.2 LUFS, **no music**: street sound 12 LU under the voice | -19.8 LUFS, bed 18 LU under (room tone or very quiet music: unknown) | -18.7 LUFS, final = raw audio at 0 dB, no music |
+| logo | none | none | none |
+
+**Source map, copy_87328655** (audio-matched, matcher control-tested 1.000 on a known window): video-2610 0.5-4.5 (the cold open) -> 2627 in 12 pieces -> 2622 in 7 -> 2632 in 5 -> 2610 again -> 2632 102.8-111.8. Kept 180 of 428 s (42%). **video-2603 is NOT in it**, though Tal remembered it was: it is an unused take of the same man.
+
+**What they share, and why they likely held (inferred):** speech from 0.00 s; the identity contrast in the title in the first second; the stranger looks into the glasses and Tal's hand reaches in; Tal plays the outsider ("I see videos saying ...") so the stranger refutes it on camera, the share trigger; pauses cut hard (~200 wpm); a warm last line.
+
+**Recipe for a new Meta-glasses edit in this look:**
+- Story 85-120 s, ending on the strongest warm line, not on the clock. Montage ~40 s, one stranger per ~1.2 s, never two similar people in a row.
+- Cold-open Tal's sharpest identity question (3-4 s, replayed later), then the approach. Pay the title's identity off within 10 s.
+- Title "POV: MEETING A [IDENTITY] [emoji] IN ISRAEL 🇮🇱" in a white rounded box, black text, ~0.13-0.29 H, held 3-6 s (a montage: to the first cut).
+- YELLOW ALL CAPS captions (`capColor [252, 254, 0]`, NOT the measured mustard 205,170,70, which Tal called orange, LESSONS 286), 1-2 words, at 0.75-0.78; the name as a big white caps card. No music, live voice about -18 LUFS. "FOLLOW FOR MORE" box only on a montage. One 1.3-1.5x punch-in on the name or the key reveal, and one held silent look.

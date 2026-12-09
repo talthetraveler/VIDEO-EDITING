@@ -1,0 +1,145 @@
+{
+ "name": "survive-series-intro",
+ "format": "no-money-voiceover, series intro in the 'Can I survive a day in ___' grammar (ig-refs-2026-11-17 section L / L+, ref DccHBfIKiUv)",
+ "reference": "DccHBfIKiUv (title look: word-chunked cream/yellow serif, top third, no small caption while it is up)",
+ "text": "Can I survive two years traveling the world with no money? Well, in this series you're gonna see how I go all around the world without paying for a single thing, only by using my camera and making videos of businesses. I don't have Instagram followers, but I know how to make videos and edit them with CapCut templates, and within five minutes I can have a professional video for a business, so follow me as I go on this challenge.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.2
+ },
+ "gap_max": 0.1,
+ "gap_in": 0.04,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "tail": 0.6,
+ "pops": [],
+ "sfx": [
+  {
+   "at": "I don't have Instagram followers",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/profile-card/out/survive-intro-profile.sfx.wav",
+   "off": -0.06,
+   "db": -4,
+   "len": 2.06
+  }
+ ],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 2.0,
+   "nocaps": true,
+   "why": "Q4 'two years ... the world': world montage 1/2, the iron ore train across the Sahara (Mauritania)"
+  },
+  {
+   "at": "traveling the world with",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0145.MP4",
+   "in": 8.0,
+   "x": 0.85,
+   "nocaps": true,
+   "why": "Q4 world montage 2/2: his thumb out on the road (Egypt) = traveling with no money"
+  },
+  {
+   "at": "Well, in this series",
+   "clip": "A:/COPY 12/oman/iCloud Photos/dji_mimo_20250816_132638_20250816142639_1755410580432_video.MOV",
+   "in": 4.0,
+   "why": "'in this series': Tal skating an empty Oman road, wide, his face too small to read lips"
+  },
+  {
+   "at": "a single thing",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 3.0,
+   "why": "'a single thing': the table of free dishes in Beijing (vo-five-meals-one-video)"
+  },
+  {
+   "at": "only by using my camera",
+   "clip": "A:/COPY 12/indonesia/sony clips/00039.mp4",
+   "in": 1.0,
+   "x": 0.5,
+   "why": "'using my camera': his hand launching the drone toward a waterfall, Indonesia (no speech in the clip)"
+  },
+  {
+   "at": "and making videos of businesses",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808103301_0641_D.MP4",
+   "in": 4.0,
+   "x": 0.1,
+   "why": "'making videos of businesses': Tal bent over his camera filming a hotel room, Pakistan (his line 'start doing some videos here' ends at 3.2 s, before the in-point)"
+  },
+  {
+   "at": "I don't have Instagram followers",
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/profile-card/out/survive-intro-profile.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "gfx-kit profile-card: a generic profile card (no Instagram UI/logo, no handle, no numbers), NO FOLLOWERS stamp slams on 'followers'"
+  },
+  {
+   "at": "but I know how",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152259_0016_D.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "why": "'I know how to make videos': his hand filming a restaurant's dishes on his phone, Beijing (vo-china-v5)"
+  },
+  {
+   "at": "and edit them with",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727172518_0034_D.MP4",
+   "in": 6.0,
+   "x": 0.48,
+   "why": "'edit them with CapCut templates': his phone with CapCut open, Beijing; his own words in this clip: 'I open CapCut, which is free to use. I use a template' (picture only, muted)"
+  },
+  {
+   "at": "and within five minutes",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/survive-series-intro-gfx/promo_grid.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "'within five minutes ... a professional video for a business': 9 of his real business promos pop up into a 3x3 wall (gfx/promo_grid.py)"
+  },
+  {
+   "at": "Follow me as I go",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 10.0,
+   "why": "END: his grin on the lip of Victoria Falls, bright and sharp; his only words in the take ('Look at this place') end at 1.74 s, so no lip-flap"
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 0.265,
+   "text": "can I",
+   "style": "hook"
+  },
+  {
+   "t0": 0.225,
+   "t1": 0.781,
+   "text": "can I\nsurvive",
+   "style": "hook"
+  },
+  {
+   "t0": 0.741,
+   "t1": 1.197,
+   "text": "two years",
+   "style": "hook"
+  },
+  {
+   "t0": 1.157,
+   "t1": 1.766,
+   "text": "traveling\nthe world",
+   "style": "hook"
+  },
+  {
+   "t0": 1.726,
+   "t1": 2.572,
+   "text": "with no\nmoney?",
+   "style": "hook"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "total": 18.27,
+ "cuts": [
+  0.0,
+  1.5,
+  3.0,
+  4.5,
+  5.73,
+  6.73,
+  8.0,
+  9.0,
+  10.0,
+  11.0,
+  12.27,
+  13.5,
+  15.0,
+  16.27,
+  18.27
+ ],
+ "beats": [
+  " 0 KEEP DJI_20250802142009_0042_D.MP4@0.8 1.50s luma 76 clip 19.7s hdr False | frame 1 = the pov: Tal landing between the mountains, title on",
+  " 1 KEEP C0035.MP4@2.4 1.50s luma 94 clip 4.5s hdr False | Tal on his board under the peaks, title on",
+  " 2 KEEP DJI_20250801215215_0011_D.MP4@23.3 1.50s luma 107 clip 29.1s hdr False | the man who says 'I am your friend', smiling",
+  " 3 KEEP DJI_20250802192807_0082_D.MP4@2.5 1.25s luma 97 clip 19.3s hdr False | the family that squeezed him into their car",
+  " 4 KEEP DJI_20250803005719_0130_D.MP4@4.5 1.00s luma 113 clip 15.2s hdr False | the food a stranger brought out",
+  " 5 KEEP DJI_20250804194753_0291_D.MP4@21.5 1.25s luma 89 clip 29.0s hdr False | hitching a motorbike on his skateboard, Passu peaks",
+  " 6 KEEP DJI_20250804181227_0270_D.MP4@5.5 1.00s luma 89 clip 9.9s hdr False | a driver laughing: 'making it too easy to hitchhike Pakistan'",
+  " 7 KEEP DJI_20250803190511_0164_D.MP4@13.5 1.00s luma 99 clip 18.6s hdr False | the street they hitch on, Ryan",
+  " 8 KEEP DJI_20250804204617_0296_D.MP4@5.5 1.00s luma 102 clip 27.3s hdr False | Irfan on the skateboard by the road",
+  " 9 KEEP DJI_20250806160630_0450_D.MP4@2.6 1.25s luma 90 clip 6.6s hdr False | 'rich in the heart': the laugh",
+  "10 KEEP DJI_20250806183702_0476_D.MP4@9.5 1.25s luma 112 clip 21.5s hdr False | first foreigners they ever met: the group photo",
+  "11 KEEP DJI_20250803221013_0191_D.MP4@31.0 1.50s luma 122 clip 36.9s hdr False | the zipline man's handshake, 'I never forget you' (warmest, near the end)",
+  "12 KEEP C0054.MP4@6.0 1.25s luma 186 clip 13.5s hdr False | arm raised on a rock, the peaks",
+  "13 KEEP C0035.MP4@0.2 2.00s luma 108 clip 4.5s hdr False | bookend: back on the board under the peaks"
+ ]
+}

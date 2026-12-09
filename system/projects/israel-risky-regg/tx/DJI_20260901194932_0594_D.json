@@ -1,0 +1,1 @@
+{"task":"transcribe","language":"English","duration":0.106687504,"text":" you","words":[{"word":"you","start":0,"end":0.14}],"segments":[{"id":0,"seek":0,"start":0,"end":0.08,"text":" you","tokens":[50365,291,50369],"temperature":0,"avg_logprob":-0.68348265,"compression_ratio":0.33333334,"no_speech_prob":0.9272461}],"x_groq":{"id":"req_01m801d3jbe2qbp33pekc94gra"}}

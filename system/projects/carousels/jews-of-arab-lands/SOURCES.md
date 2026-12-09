@@ -1,0 +1,25 @@
+# Jews of Arab lands carousel - sources
+
+Note: Tal said "Liberia" - not an Arab country, not included.
+Cover (Tal's wording): number-led, no "Arab countries" framing.
+
+## Facts
+- COVER ~850,000: US House Resolution 185 (110th Congress, passed 2008) says approx. 850,000 Jews displaced from Arab countries since 1948: https://jewishvirtuallibrary.org/jsource/US-Israel/HRes185.html and https://www.jta.org/2008/04/04/default/house-recognizes-jews-from-arab-lands ; Israeli Foreign Ministry says more than 850,000 Jews in Arab countries and Iran at the time: https://embassies.gov.il/eu/NewsAndEvents/Pages/Jewish-refugees-expelled-from-Arab-lands-and-from-Iran.aspx . It is an advocacy/government estimate, not a single academic count. Wikipedia (https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world) says ~900,000 left Muslim-majority countries (incl. Iran, Turkey); ~800,000 lived in Arab world in 1948. Cover says "About".
+- IRAQ Farhud 1-2 June 1941, "at least 180 Jews killed"; March 1950 law: emigration allowed if citizenship renounced (denaturalisation act); 10 March 1951 assets frozen; airlift 120,000-130,000 to Israel; 150,000 Jews in 1948: https://en.wikipedia.org/wiki/Jewish_exodus_from_Iraq and https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world
+- LIBYA riots 1945 (5-7 Nov, over 140 Jews killed), 1948, 1967 (over 4,000 evacuated to Italy): https://en.wikipedia.org/wiki/1945_anti-Jewish_riots_in_Tripolitania , https://en.wikipedia.org/wiki/1967_Tripoli_pogrom , https://yadvashem.org/articles/general/the-jews-of-libya , https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world
+- EGYPT 1956-57: 23,000-25,000 of ~42,500 left; "forced to sign declarations that they were voluntarily emigrating and agreed to the confiscation of their assets"; arrests: https://en.wikipedia.org/wiki/1956%E2%80%931957_exodus_and_expulsions_from_Egypt ; also https://jewishstudies.washington.edu/global-judaism/how-we-remember-forced-migration-jews-egypt-1956/ . Remaining: 5 known in 2022 (infobox), Cairo 3 (Dec 2022): https://en.wikipedia.org/wiki/History_of_the_Jews_in_Egypt
+- YEMEN Operation Magic Carpet 16 Dec 1948 - 24 Sep 1950, ~49,000 airlifted from Aden; ~1 Jew left in Yemen per UN, March 2022: https://en.wikipedia.org/wiki/Operation_Magic_Carpet_(Yemen)
+- MOROCCO 250,000-265,000 Jews in 1948; Algeria ~130,000 to France late 1961-summer 1962 (~10,000 to Israel): https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world . Wikipedia notes no large-scale expulsion in Morocco/Algeria/Tunisia - hence "left in waves".
+- TODAY: Iraq 3-4 Jews (2020-21, weak blog source on Wikipedia); Jewish Agency estimated ~27,000 Jews remain in Arab AND Muslim countries in 2023 (includes Iran/Turkey, so not used on slide).
+
+## Photos (all downloaded from Commons via thumbnail/original with honest UA)
+- yemenites-aden-airport-1949.jpg: https://commons.wikimedia.org/wiki/File:Yemenites_at_Aden_airport.jpg - Zoltan Kluger, GPO, public domain, 1949; caption "Yemenite Jews wait at the Aden airport to be taken to Israel".
+- yemenite-family-desert-aden-1949.jpg: https://commons.wikimedia.org/wiki/File:Yemenites_go_to_Aden.jpg - Zoltan Kluger, GPO, PD; caption "Jewish Yemenite family walking through the desert to a reception camp set up by the Joint near Aden".
+- iraqi-immigrants-lod-1950.jpg: https://commons.wikimedia.org/wiki/File:IMMIGRANTS_FROM_IRAQ_ARRIVING_VIA_NIICOSIA_IN_CYPRUS_AT_LOD_AIRPORT.jpg - Hans Pinn, GPO, PD, taken 11 Sep 1950.
+- iraqi-youth-farhud-1941.jpg: https://commons.wikimedia.org/wiki/File:Iraqi_Jews_reach_British_Mandatory_Palestine_after_the_Farhud_pogrom_in_Baghdad_of_1941.jpg - Moshe Baruch, PD (source Beit Hatfutsot). Only a 960x675 thumbnail could be downloaded (original 1104x776; Commons 429). Below the 700px short-side rule.
+- tripoli-hara-1930.jpg: https://commons.wikimedia.org/wiki/File:Tripoli,_Quartiere_ebraico_%22Hara%22.jpg - unknown author, PD, c.1930, 1024x721 (the old print has a torn border).
+- alexandria-batmitzvah.jpg: https://commons.wikimedia.org/wiki/File:Egyptian_Alexandria_Jewish_girls_during_BatMitzva.jpg - Nebi Daniel Association / Maurice Studio, CC BY 3.0, "before 1967", 1150x770. Shows the community, NOT the 1956 expulsion.
+- morocco-jewish-museum-casablanca.jpg: https://commons.wikimedia.org/wiki/File:Moroccan_Jewish_Museum,_Casablanca_Morocco.jpg - Osama Shukir Muhammed Amin, CC BY-SA 4.0, 1920px thumbnail of a 4288x2848 original; entrance sign of the Moroccan Jewish Museum (modern).
+- alexandria-eliyahu-hanavi-synagogue.jpg: https://commons.wikimedia.org/wiki/File:Eliyahu_Hanavi_Synagogue_in_Alexandria.jpg - Moshirah, public domain, 2005; bottom 50px blue strip cropped off.
+
+- olim-from-morocco-haifa-1954.jpg (slide 7, replaced the Casablanca museum sign 2026-11-23) - Fritz Cohen / Israel GPO, public domain, 24 Sept 1954, 'Newcomers on board ship see friends from Morocco at Haifa Port. Moroccan immigrants.' - https://commons.wikimedia.org/wiki/File:Olim_from_morocco.jpg

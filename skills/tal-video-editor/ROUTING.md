@@ -8,6 +8,19 @@ This is the one table that decides. Load it for every edit. Everything in it was
 threshold **0.20** — not 0.30, which undercounts badly (it reported Jack Jones
 at 35 cuts/min when the real figure is 103.8).
 
+## 0. THE FIVE STYLES TAL EDITS IN (Tal, 2026-12-05, in his words)
+
+*"We edit videos in a couple styles."* Decide which one from what he hands over:
+
+| he hands over | style | preset |
+|---|---|---|
+| a SCRIPT + footage HE shot (him talking + his B-roll) | **NAS Daily style** | `formats/nas-explainer.md` (target: his own "Tal x nvidia in ISRAEL") |
+| a topic/story, no footage of his: AI narrator over found footage, AI shots, maps, graphics | **AI explainer** | `formats/ai-explainer.md` + `formats/ai-story-reel.md` |
+| a real kindness/hope story found online, AI narrator + the real people's voices (Yossi Uzan, Flight 1073, Thaha & Sarah) | **AI story** | `formats/ai-story-reel.md` |
+| Meta-glasses / first-person street footage | **POV** | `formats/pov-walk-up.md`, `pov-kindness.md`, `pov-meta-glasses.md` |
+| him (or someone) talking to camera, cut with a lot of B-roll of what is said | **Talking to camera + B-roll** | `formats/voiceover-broll.md` (top box) — reference **`Ddg_B1-gXCf`** (@montanatucker, measured 2026-12-05: 42 cuts/min, A-roll 32 %, receipt cards over blurred A-roll, the other side's own quote clips); `talking-head.md` only if the take should be held |
+
+
 ---
 
 ## 1. WHAT IS THIS FOOTAGE? → style → cut rate

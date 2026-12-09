@@ -1,0 +1,38 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 8,
+ "text": " At that moment sir, I was fighting for my life.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 8,
+   "text": " At that moment sir, I was fighting for my life.",
+   "tokens": [
+    50365,
+    1711,
+    300,
+    1623,
+    4735,
+    11,
+    286,
+    390,
+    5237,
+    337,
+    452,
+    993,
+    13,
+    50765
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.3374762,
+   "compression_ratio": 0.85714287,
+   "no_speech_prob": 0.03753662
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxnsqejv86x9cfr7j18af"
+ }
+}

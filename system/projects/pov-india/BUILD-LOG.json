@@ -1,0 +1,546 @@
+{
+  "built": "2026-11-21T14:11:58.503Z",
+  "total_s": 63.83,
+  "out": "POV_INDIA_V1.mp4",
+  "layout": "vertical",
+  "title": "SHE IS FROM INDIA 🇮🇳\nAND LIVES IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-91080bbe9f1b8fe0",
+      1.609,
+      5.377,
+      0.5,
+      "Hey, excuse me, sorry. Where are you from? I'm from India.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      5.929,
+      9.4,
+      0.5,
+      "And what are you doing in Israel? Well, I'm a Jew from India.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      9.4,
+      11.93,
+      0.5,
+      "Wait, you are Jewish from India? Yeah.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      11.9,
+      14.79,
+      0.5,
+      "You're the first Indian Jew I've ever met. Nice to meet you. Nice to meet you too.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      14.961,
+      25.198,
+      0.5,
+      "And why do you live in Israel? Well, I decided to move here because I'm Jewish and I wanted to be close to Judaism. And it is the safest place for Jews to live in at the moment.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      36.261,
+      45.573,
+      0.5,
+      "And what's your favorite part about Israel? Well, look at the beach. That's my favorite part of Israel and the beautiful people.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      48.041,
+      56.135,
+      0.5,
+      "A lot of people, they hate Israel because they don't know the people. Right, so I would suggest they get a flight and come to Israel and experience Israel for themselves.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      85.32,
+      92.385,
+      0.5,
+      "And what I would like to tell everybody is, you know, we are as humans as everybody else. We're just humans that just need to live in peace.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      92.385,
+      101.173,
+      0.5,
+      "And you know, most people here on the beach right now just want to live. They don't want war. They don't want to raise their kids in pop shelters. They want as routine as possible.",
+      null,
+      {}
+    ],
+    [
+      "local-91080bbe9f1b8fe0",
+      103.745,
+      111.452,
+      0.5,
+      "Well, I hope I can visit you in India one day. Well, come with me. I'm hopefully flying soon. Yeah, maybe I'll come to India with you. Yala! Yala, let's go.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"},{\"match\":\"pop shelters\",\"to\":\"bomb shelters\"}],10,false,null,null,null,[\"India\",\"Jew\",\"Jewish\",\"first\",\"Judaism\",\"safest\",\"beach\",\"beautiful\",\"flight\",\"different\",\"love\",\"humans\",\"peace\",\"India\",\"Yala\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.41,
+      "text": "Hey excuse me sorry"
+    },
+    {
+      "beat": "01",
+      "at": 1.41,
+      "to": 2.7,
+      "text": "Where are you from"
+    },
+    {
+      "beat": "01",
+      "at": 2.7,
+      "to": 3.75,
+      "text": "I'm from India"
+    },
+    {
+      "beat": "02",
+      "at": 0.12,
+      "to": 0.58,
+      "text": "And what are you"
+    },
+    {
+      "beat": "02",
+      "at": 0.58,
+      "to": 1.51,
+      "text": "doing in Israel"
+    },
+    {
+      "beat": "02",
+      "at": 1.51,
+      "to": 2.81,
+      "text": "Well I'm a Jew"
+    },
+    {
+      "beat": "02",
+      "at": 2.81,
+      "to": 3.471,
+      "text": "from India"
+    },
+    {
+      "beat": "03",
+      "at": 0.04,
+      "to": 1.03,
+      "text": "Wait you are Jewish"
+    },
+    {
+      "beat": "03",
+      "at": 1.03,
+      "to": 2.51,
+      "text": "from India? Yeah"
+    },
+    {
+      "beat": "04",
+      "at": 0.09,
+      "to": 0.52,
+      "text": "You're the first"
+    },
+    {
+      "beat": "04",
+      "at": 0.52,
+      "to": 0.74,
+      "text": "Indian Jew"
+    },
+    {
+      "beat": "04",
+      "at": 0.74,
+      "to": 1.54,
+      "text": "I've ever met"
+    },
+    {
+      "beat": "05",
+      "at": 0.12,
+      "to": 0.49,
+      "text": "And why do you"
+    },
+    {
+      "beat": "05",
+      "at": 0.49,
+      "to": 1.5,
+      "text": "live in Israel"
+    },
+    {
+      "beat": "05",
+      "at": 1.5,
+      "to": 2.6,
+      "text": "Well I decided"
+    },
+    {
+      "beat": "05",
+      "at": 2.6,
+      "to": 4.01,
+      "text": "to move here"
+    },
+    {
+      "beat": "05",
+      "at": 4.01,
+      "to": 5.27,
+      "text": "because I'm Jewish"
+    },
+    {
+      "beat": "05",
+      "at": 5.27,
+      "to": 5.69,
+      "text": "and I wanted"
+    },
+    {
+      "beat": "05",
+      "at": 5.69,
+      "to": 6.22,
+      "text": "to be close"
+    },
+    {
+      "beat": "05",
+      "at": 6.22,
+      "to": 7.18,
+      "text": "to Judaism"
+    },
+    {
+      "beat": "05",
+      "at": 7.18,
+      "to": 7.44,
+      "text": "And it"
+    },
+    {
+      "beat": "05",
+      "at": 7.44,
+      "to": 8.03,
+      "text": "is the safest"
+    },
+    {
+      "beat": "05",
+      "at": 8.03,
+      "to": 9.01,
+      "text": "place for Jews"
+    },
+    {
+      "beat": "05",
+      "at": 9.01,
+      "to": 9.29,
+      "text": "to live"
+    },
+    {
+      "beat": "05",
+      "at": 9.29,
+      "to": 10.22,
+      "text": "in at the moment"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.79,
+      "text": "And what's your favorite"
+    },
+    {
+      "beat": "06",
+      "at": 0.79,
+      "to": 1.92,
+      "text": "part about Israel"
+    },
+    {
+      "beat": "06",
+      "at": 1.92,
+      "to": 2.63,
+      "text": "Well"
+    },
+    {
+      "beat": "06",
+      "at": 2.63,
+      "to": 3.64,
+      "text": "look at the beach"
+    },
+    {
+      "beat": "06",
+      "at": 3.64,
+      "to": 4.74,
+      "text": "That's my favorite"
+    },
+    {
+      "beat": "06",
+      "at": 6.13,
+      "to": 8.13,
+      "text": "part of Israel"
+    },
+    {
+      "beat": "06",
+      "at": 8.13,
+      "to": 9.29,
+      "text": "and the beautiful people"
+    },
+    {
+      "beat": "07",
+      "at": 0.12,
+      "to": 0.7,
+      "text": "A lot of people"
+    },
+    {
+      "beat": "07",
+      "at": 0.7,
+      "to": 1.31,
+      "text": "they hate Israel"
+    },
+    {
+      "beat": "07",
+      "at": 1.31,
+      "to": 1.75,
+      "text": "because they don't"
+    },
+    {
+      "beat": "07",
+      "at": 1.75,
+      "to": 2.66,
+      "text": "know the people"
+    },
+    {
+      "beat": "07",
+      "at": 2.66,
+      "to": 3.38,
+      "text": "Right so I"
+    },
+    {
+      "beat": "07",
+      "at": 3.38,
+      "to": 5.25,
+      "text": "would suggest they"
+    },
+    {
+      "beat": "07",
+      "at": 5.25,
+      "to": 5.87,
+      "text": "get a flight"
+    },
+    {
+      "beat": "07",
+      "at": 5.87,
+      "to": 6.61,
+      "text": "and come to Israel"
+    },
+    {
+      "beat": "07",
+      "at": 6.61,
+      "to": 7.18,
+      "text": "and experience"
+    },
+    {
+      "beat": "07",
+      "at": 7.18,
+      "to": 8.094,
+      "text": "Israel for themselves"
+    },
+    {
+      "beat": "08",
+      "at": 0.12,
+      "to": 0.56,
+      "text": "And what"
+    },
+    {
+      "beat": "08",
+      "at": 0.56,
+      "to": 0.9,
+      "text": "I would like"
+    },
+    {
+      "beat": "08",
+      "at": 0.9,
+      "to": 2.53,
+      "text": "to tell everybody is"
+    },
+    {
+      "beat": "08",
+      "at": 2.53,
+      "to": 3.05,
+      "text": "you know"
+    },
+    {
+      "beat": "08",
+      "at": 3.05,
+      "to": 4.04,
+      "text": "we are as humans"
+    },
+    {
+      "beat": "08",
+      "at": 4.04,
+      "to": 5.5,
+      "text": "as everybody else"
+    },
+    {
+      "beat": "08",
+      "at": 5.5,
+      "to": 5.87,
+      "text": "We're just"
+    },
+    {
+      "beat": "08",
+      "at": 5.87,
+      "to": 6.47,
+      "text": "humans that just"
+    },
+    {
+      "beat": "08",
+      "at": 6.47,
+      "to": 6.82,
+      "text": "need to live"
+    },
+    {
+      "beat": "08",
+      "at": 6.82,
+      "to": 7.065,
+      "text": "in peace"
+    },
+    {
+      "beat": "09",
+      "at": 0.08,
+      "to": 0.92,
+      "text": "And you know"
+    },
+    {
+      "beat": "09",
+      "at": 0.92,
+      "to": 1.83,
+      "text": "most people here"
+    },
+    {
+      "beat": "09",
+      "at": 1.83,
+      "to": 2.23,
+      "text": "on the beach"
+    },
+    {
+      "beat": "09",
+      "at": 2.23,
+      "to": 2.69,
+      "text": "right now just"
+    },
+    {
+      "beat": "09",
+      "at": 2.69,
+      "to": 3,
+      "text": "want to live"
+    },
+    {
+      "beat": "09",
+      "at": 3,
+      "to": 3.92,
+      "text": "They don't want war"
+    },
+    {
+      "beat": "09",
+      "at": 3.92,
+      "to": 4.18,
+      "text": "They don't"
+    },
+    {
+      "beat": "09",
+      "at": 4.18,
+      "to": 4.55,
+      "text": "want to raise"
+    },
+    {
+      "beat": "09",
+      "at": 4.55,
+      "to": 4.95,
+      "text": "their kids"
+    },
+    {
+      "beat": "09",
+      "at": 4.95,
+      "to": 6.2,
+      "text": "in bomb shelters"
+    },
+    {
+      "beat": "09",
+      "at": 6.2,
+      "to": 8.09,
+      "text": "They want as routine"
+    },
+    {
+      "beat": "09",
+      "at": 8.09,
+      "to": 8.788,
+      "text": "as possible"
+    },
+    {
+      "beat": "10",
+      "at": 0.12,
+      "to": 0.52,
+      "text": "Well I hope"
+    },
+    {
+      "beat": "10",
+      "at": 0.52,
+      "to": 0.97,
+      "text": "I can visit"
+    },
+    {
+      "beat": "10",
+      "at": 0.97,
+      "to": 1.41,
+      "text": "you in India"
+    },
+    {
+      "beat": "10",
+      "at": 1.41,
+      "to": 2.2,
+      "text": "one day\nWell"
+    },
+    {
+      "beat": "10",
+      "at": 2.2,
+      "to": 2.71,
+      "text": "come with me"
+    },
+    {
+      "beat": "10",
+      "at": 2.71,
+      "to": 3.63,
+      "text": "I'm hopefully flying soon"
+    },
+    {
+      "beat": "10",
+      "at": 3.63,
+      "to": 4.44,
+      "text": "Yeah maybe I'll"
+    },
+    {
+      "beat": "10",
+      "at": 4.44,
+      "to": 5.01,
+      "text": "come to India"
+    },
+    {
+      "beat": "10",
+      "at": 5.01,
+      "to": 5.71,
+      "text": "with you"
+    },
+    {
+      "beat": "10",
+      "at": 5.71,
+      "to": 7.707,
+      "text": "Yalla!\nlet's go"
+    }
+  ]
+}

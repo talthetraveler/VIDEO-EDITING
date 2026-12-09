@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/sagi-liri-shahar-hospital-room.jpg",
+   "fit": "group",
+   "kicker": "A story of a lifesaving match",
+   "head": "A stranger saved her life.\n[Years later she was in his wedding]",
+   "body": "In 2006, *Sagi Dovev* donated bone marrow to a little girl he had never met. *Liri Ben Meir* is now 19, a soldier, and part of his family.",
+   "credit": "Photo: Yuval Chen · Ynet"
+  },
+  {
+   "photo": "photos/liri-as-child.jpg",
+   "pos": "50% 40%",
+   "kicker": "The beginning",
+   "head": "She was diagnosed with a rare disease as a baby.\n[It took doctors a long time to name it]",
+   "body": "Around her first birthday, *Liri* was diagnosed with HLH. Chemotherapy was not enough, and doctors told her family to search for a bone marrow donor.",
+   "credit": "Childhood photo of Liri · Ynet"
+  },
+  {
+   "photo": "photos/sagi-and-liri-cafe.jpg",
+   "pos": "50% 35%",
+   "kicker": "The match",
+   "head": "A teenage volunteer had joined the registry.\n[In 2006 he became her match]",
+   "body": "*Sagi* joined Ezer Mizion's registry as a teen volunteer. In December 2006 he matched Liri. A year after the donation, in [December 2007], they finally met.",
+   "credit": "Later photo of Sagi and Liri, not from the donation · Ynet"
+  },
+  {
+   "photo": "photos/liri-at-sagi-wedding.jpg",
+   "fit": "group",
+   "kicker": "The bond",
+   "head": "She walked as a bridesmaid at his wedding.\n[He became family]",
+   "body": "Liri's mother *Sharon* says Sagi is [\"much more than the one who saved Liri\"] and has become a member of their family.",
+   "credit": "Photo of Liri at Sagi's wedding, from a printed photo · Ynet"
+  },
+  {
+   "photo": "photos/sagi-trains-wounded-soldier.jpg",
+   "fit": "group",
+   "kicker": "Today",
+   "head": "He still gives back every day.\n[His nephew donated too]",
+   "body": "*Sagi* trains wounded soldiers in rehabilitation. His nephew *Shahar* donated to a woman with leukemia in October 2024, days before his first daughter was born.",
+   "credit": "Sagi training a wounded soldier · Ynet"
+  },
+  {
+   "final": true,
+   "head": "Once a\ndonor,\n[always\na donor.]",
+   "size": 170,
+   "body": "That is how Sagi Dovev puts it.\n\nOne swab can give a stranger years."
+  }
+ ]
+}

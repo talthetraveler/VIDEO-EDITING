@@ -1,0 +1,303 @@
+{
+ "name": "vo-traveled-the-world-no-money",
+ "format": "no-money-voiceover, DfUCjrqIrTL variant (VO-STYLE-SPEC appendix)",
+ "references_used": [
+  "DfUCjrqIrTL",
+  "vo-china-v5 (settings)"
+ ],
+ "text": "I traveled the world with no money, to nearly fifty countries, and so many nights, I had no idea where I was sleeping. So on my first night in Taiwan, every hostel I tried was full, so a girl I'd met on the plane posted that I had nowhere to stay, and her English teacher picked me up after midnight with snacks from Seven-Eleven. Then one night in Turkey, I asked twenty hotels for a bed in exchange for a video, but close to midnight, one finally said yes, and in the morning, I found out I'd slept in a treehouse. In Thailand, I tried to go a whole month without paying for a bed, and with two days left, but then one more hotel said yes. And in Georgia, I stopped to say hi to two old women by the road. So no, it wasn't always a yes, but there was almost always a stranger. So join me as I travel the world with no money.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "Traveling the world with no money",
+ "hook_key": "MONEY",
+ "hook_color": "yellow",
+ "hook_y": 420,
+ "pop_y": 900,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "pops": [
+  {
+   "at": "night in Taiwan",
+   "text": "TAIWAN",
+   "color": "white",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "twenty hotels",
+   "text": "20 HOTELS",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "in a treehouse",
+   "text": "A TREEHOUSE",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "In Thailand",
+   "text": "THAILAND",
+   "color": "white",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "in Georgia",
+   "text": "GEORGIA",
+   "color": "white",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "from Seven-Eleven.",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8699.MP4",
+   "in": 6.3,
+   "dur": 2.3,
+   "why": "SYNC 1, his reaction to the stranger who picked him up after midnight: 'You are the nicest person I've ever met.' In before 'You' (6.42), out at 8.60 after 'met' (8.56), before a trailing 'you' that Groq stretches over 8.56-9.48",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.06,
+     "text": "You are the nicest"
+    },
+    {
+     "t0": 1.06,
+     "t1": 2.3,
+     "text": "person I've ever met"
+    }
+   ]
+  },
+  {
+   "after": "in exchange for a video,",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.05,
+   "dur": 3.15,
+   "why": "SYNC 2, the problem in his own face at night: 'So far, every single one has said no.' In before 'So' (14.16); 'no.' starts 16.32 and Groq stretches it to 17.92, out at 17.20 in that tail",
+   "caps": [
+    {
+     "t0": 0.11,
+     "t1": 1.75,
+     "text": "So far every single"
+    },
+    {
+     "t0": 1.75,
+     "t1": 3.15,
+     "text": "one has said no"
+    }
+   ]
+  },
+  {
+   "after": "with two days left,",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5233.MP4",
+   "in": 10.9,
+   "dur": 2.55,
+   "why": "SYNC 3 + FACE ANCHOR 2 (~50%): the stakes, 'And I think I might have to pay for accommodation.' In before 'And' (10.98), out after 'accommodation.' (13.32)",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.42,
+     "text": "And I think I"
+    },
+    {
+     "t0": 1.42,
+     "t1": 1.94,
+     "text": "might have to pay"
+    },
+    {
+     "t0": 1.94,
+     "t1": 2.55,
+     "text": "for accommodation"
+    }
+   ]
+  },
+  {
+   "after": "one more hotel said yes.",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+   "in": 0.5,
+   "dur": 1.9,
+   "why": "SYNC 4, the yes on tape: 'I don't pay, correct?' / 'Yes.' In before 'I' (0.58), out after 'Yes.' (2.38)",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 0.82,
+     "text": "I don't pay"
+    },
+    {
+     "t0": 0.82,
+     "t1": 1.9,
+     "text": "correct? Yes"
+    }
+   ]
+  },
+  {
+   "after": "by the road.",
+   "clip": "A:/COPY 12/georgia/phone clips/IMG_9936.MP4",
+   "in": 26.2,
+   "dur": 7.75,
+   "why": "SYNC 5, the LIVE HOLD (DfUCjrqIrTL's singing hold at ~80%): 'Thank you. Madloba.' then their voices, then 'She's giving me walnuts.' The 1.5 s between is the women talking, kept on purpose (a hold, not a missed trim). Out before 'Oh my god' (34.98); never reaches 'America' (44.9). 'Madloba' [CHECK by ear]",
+   "caps": [
+    {
+     "t0": 0.18,
+     "t1": 0.48,
+     "text": "Thank you"
+    },
+    {
+     "t0": 1.06,
+     "t1": 2.43,
+     "text": "Madloba (thank you)"
+    },
+    {
+     "t0": 3.8,
+     "t1": 7.71,
+     "text": "She's giving me walnuts"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/georgia/phone clips/IMG_1576.MP4",
+   "in": 0.5,
+   "why": "HOOK + FACE ANCHOR 1 + title on top: Tal skating a sunny street in Georgia, mid-sentence to camera, while 'I traveled the world with no money' is said"
+  },
+  {
+   "at": "to nearly fifty countries",
+   "clip": "A:/COPY 12/georgia/drone clips/DJI_20241001055822_0191_D.MP4",
+   "in": 1.0,
+   "why": "the road on the map: a drone over a mountain road and river, the scale of 'nearly fifty countries'"
+  },
+  {
+   "at": "and so many nights",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 20.0,
+   "why": "the night itself: Tal under a streetlight with his whole bag, the moment he says 'I have no idea where I'm staying yet' (muted under the VO). Luma 80-90 here; the same take's sync comes 20 s later, never adjacent"
+  },
+  {
+   "at": "So on my first night",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8698.MP4",
+   "in": 11.5,
+   "x": 0.65,
+   "why": "Taiwan, that night: Tal on a lit street after the hostels said no"
+  },
+  {
+   "at": "so a girl I'd met",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8693.MP4",
+   "in": 5.5,
+   "why": "Tal lying on the hotel lobby floor the same night ('asking this hotel if I can sleep in the lobby'): nowhere to stay, shown"
+  },
+  {
+   "at": "and her English teacher",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8696.MP4",
+   "in": 0.3,
+   "why": "12:30 AM on the side of the road, waiting for the teacher"
+  },
+  {
+   "at": "with snacks from",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8699.MP4",
+   "in": "RUNIN:0",
+   "why": "same take as SYNC 1, timed to run straight into it: the teacher on the scooter, then the ride"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8699.MP4",
+   "in": 6.3,
+   "why": "SYNC 1. The picture is the motion-blurred scooter ride (his face is not in frame); kept because it is the real moment he says it"
+  },
+  {
+   "at": "Then one night in",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7292.MP4",
+   "in": 0.5,
+   "why": "Turkey, near midnight: Tal's selfie on the hotel hunt (muted: never play its 'they're gonna be paying me'). In at 0.5 where it's lit (luma 56); it darkens by 6 s"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.05,
+   "why": "SYNC 2, the twenty no's in his own face. No run-in shot: this take is luma 30-34 until 13.5 s"
+  },
+  {
+   "at": "but close to midnight",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7294.MP4",
+   "in": 1.5,
+   "why": "the yes: Tal in the wooden room he got ('So I just found a hotel to work with... This is my room... I'm in the forest')"
+  },
+  {
+   "at": "and in the morning",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0137.MP4",
+   "in": 0.5,
+   "why": "the reveal: the treehouse with the bed inside, by daylight"
+  },
+  {
+   "at": "In Thailand, I tried",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+   "in": 1.0,
+   "why": "Chiang Rai the same night, under the Happy New Year mural ('every hostel says no', picture only). One shot for the whole setup: the SYNC 3 take is luma 27-33 before 11 s, too dark for a run-in"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5233.MP4",
+   "in": 10.9,
+   "why": "SYNC 3 + FACE ANCHOR 2 (~50%), the stakes in his face (luma 38-59 in the window)"
+  },
+  {
+   "at": "but then one more",
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5238.MP4",
+   "in": 0.5,
+   "why": "walking up to the hotel under its fairy lights ('just found a place to stay for free')"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+   "in": 0.5,
+   "why": "SYNC 4, the two women at the desk saying yes"
+  },
+  {
+   "at": "And in Georgia, I",
+   "clip": "A:/COPY 12/georgia/phone clips/IMG_9936.MP4",
+   "in": "RUNIN:4",
+   "why": "same take as SYNC 5, timed to run straight into it: the walnuts already in his hand by the road"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/georgia/phone clips/IMG_9936.MP4",
+   "in": 26.2,
+   "why": "SYNC 5, the live hold. The picture is his POV: the women's hands and the walnuts, not their faces"
+  },
+  {
+   "at": "So no, it wasn't",
+   "clip": "A:/COPY 12/georgia/sony clips/C1055.MP4",
+   "in": 10.5,
+   "x": 0.21,
+   "why": "the verdict on his laughing face, in the car right after the babushkas ('they were so friendly to us')"
+  },
+  {
+   "at": "So join me as",
+   "clip": "A:/COPY 12/georgia/phone clips/IMG_1576.MP4",
+   "in": 9.5,
+   "why": "FACE ANCHOR 3 + CTA, bookend to the hook: Tal and his skateboard in the sun, 9 s further into the hook's take"
+  }
+ ],
+ "voice_take": "A (Tal 2026-11-10): eleven_multilingual_v2, stability 0.30, style 0.45, speed 1.05",
+ "strategy": "DfUCjrqIrTL shape: claim hook + title on shot 1 -> four countries, each a VO setup into a short sync (Taiwan, Turkey, Thailand), Georgia as the live hold -> verdict + CTA repeating the claim. No country or moment from vo-flew-around-the-world-no-money / vo-this-is-tal / vo-world-average-cost / vo-world-dangerous.",
+ "style_notes": "VO-STYLE-SPEC s10 + s11 + DfUCjrqIrTL variant; 'nearly fifty countries' is the only count."
+}

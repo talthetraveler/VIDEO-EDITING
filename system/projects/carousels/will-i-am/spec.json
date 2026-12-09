@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/commons-willi-ces2026.jpg",
+   "pos": "50% 42%",
+   "kicker": "A story of friendship",
+   "head": "He isn't Jewish.\n[He told Jews: we love you]",
+   "body": "Black Eyed Peas frontman *will.i.am* grew up around Israeli friends. At a New Year's Eve concert in Poland, he stopped to send love to the Jewish community.",
+   "credit": "Later photograph, CES 2026 · Xuthoria, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/commons-willi-davos2023.jpg",
+   "pos": "50% 12%",
+   "kicker": "The beginning",
+   "head": "His early friends\n[included Israelis]",
+   "body": "His first girlfriend was Israeli, he told the AP. Early on, the group made music in an Israeli friend's bedroom and joined that family's [Shabbat dinners].",
+   "credit": "Later photograph, Davos 2023 · World Economic Forum, CC BY 2.0"
+  },
+  {
+   "photo": "photos/ap-willi-jerusalem-2021.jpg",
+   "pos": "50% 40%",
+   "kicker": "Jerusalem, 2021",
+   "head": "Some urged him to cancel.\n[He went anyway]",
+   "body": "Before his Jerusalem show, he said: \"Do I turn my back on people that live here because of politics?\" He added there are \"beautiful people\" in Palestine too.",
+   "credit": "Press event, Jerusalem, Nov. 2021 · AP"
+  },
+  {
+   "photo": "photos/jpost-bep-2022.jpg",
+   "pos": "20% 30%",
+   "kicker": "Poland, New Year's Eve",
+   "head": "He sent love\n[to the Jewish community]",
+   "body": "On New Year's Eve 2022 in Poland, on a broadcast to 8.3 million, he said: \"The Jewish community — we love you.\" Then the band played \"Where Is The Love?\"",
+   "credit": "Same band, different 2022 show (Las Vegas) · Reuters / Jerusalem Post"
+  },
+  {
+   "final": true,
+   "head": "Say it.\nMean it.\n[Show unity.]",
+   "size": 170,
+   "body": "He is not Jewish, and never pretended to be. He simply showed up, and said it out loud."
+  }
+ ]
+}

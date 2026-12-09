@@ -1,0 +1,116 @@
+{
+ "name": "interaction-oman-bedouins-midnight",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A night with no plan: 10:30 pm, nowhere to sleep, a stranger stops, jokes 'Are you famous? 50-50', and the night ends at a tea table. One unbroken run. The 'no video' exchange in 0465 is left out (Tal 2026-11-08: the man was fine being filmed).",
+ "title": "pov: it's midnight in the Omani desert, you have nowhere to sleep, and Bedouins pull over 🇴🇲",
+ "title_lines": [
+  "pov: it's midnight in the Omani desert, you have",
+  "nowhere to sleep, and Bedouins pull over"
+ ],
+ "title_options": [
+  "nowhere to sleep in the Omani desert at midnight 🇴🇲",
+  "pov: it's midnight in the Omani desert, you have nowhere to sleep, and Bedouins pull over 🇴🇲",
+  "Are you famous? 50-50 🇴🇲",
+  "pov: Bedouins pull over at midnight in Oman 🇴🇲"
+ ],
+ "post_caption": "Are you famous? Fifty-fifty.",
+ "flag": "oman",
+ "src": {
+  "0465": "A:/COPY 12/oman/gopro vlog/DJI_20250815233119_0465_D.MP4",
+  "0466": "A:/COPY 12/oman/gopro vlog/DJI_20250815233259_0466_D.MP4",
+  "0467": "A:/COPY 12/oman/gopro vlog/DJI_20250815233936_0467_D.MP4",
+  "0468": "A:/COPY 12/oman/gopro vlog/DJI_20250815234539_0468_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0465",
+   "in": 2.0,
+   "out": 11.4,
+   "why": "the stakes in his own words: no idea where to sleep, 10:30, a hunt for a free place",
+   "say": [
+    "I got no idea",
+    "where I'm going to sleep tonight",
+    "It's around 10:30",
+    "I got another 40 minutes left",
+    "of hitchhiking for today",
+    "And then it's time to go on a hunt",
+    "to find a place to sleep for free"
+   ]
+  },
+  {
+   "clip": "0465",
+   "in": 21.3,
+   "out": 38.3,
+   "why": "a car stops: greetings, 'no problem', thanks",
+   "say": [
+    "Salam alaikum",
+    "Hello, my friend",
+    "I am fine",
+    "Alhamdulillah",
+    "Where are you going?",
+    "No problem",
+    "Where are you going?",
+    "No problem",
+    "How many kilometers?",
+    "No problem, anything",
+    "Anything?",
+    "Thank you"
+   ]
+  },
+  {
+   "clip": "0465",
+   "in": 52.6,
+   "out": 56.8,
+   "why": "the man, lit at the car door: 'Are you Bedouin? Yes, my friend, Bedouin.' Stops before the filming question that follows",
+   "say": [
+    "Bedouin?",
+    "Yes, my friend, Bedouin"
+   ]
+  },
+  {
+   "clip": "0466",
+   "in": 0.0,
+   "out": 8.9,
+   "why": "inside the car: the joke. 'This camera. Are you famous? 50-50.'",
+   "say": [
+    "Come to Lashkar",
+    "Yes. Yes, my friend",
+    "This camera",
+    "Camera?",
+    "Are you famous?",
+    "50-50"
+   ]
+  },
+  {
+   "clip": "0467",
+   "in": 0.0,
+   "out": 7.4,
+   "why": "his line and his laugh in the back of the car",
+   "say": [
+    "Got picked up by some",
+    "Bedouins right now",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0468",
+   "in": 0.0,
+   "out": 10.6,
+   "why": "the payoff: tea, 'Bedouin hospitality', ends on 'it's super nice'",
+   "say": [
+    "I just met these Bedouins",
+    "and they invited me",
+    "to have some tea with them",
+    "This is Bedouin hospitality",
+    "Look at this place",
+    "It's out here in Oman",
+    "It's super nice"
+   ]
+  }
+ ]
+}

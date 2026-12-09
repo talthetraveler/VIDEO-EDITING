@@ -1,0 +1,41 @@
+{
+ "name": "interaction-ecuador-stuck-at-night",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal 2026-11-09: 'I'm stuck in the middle of the night'. Ecuador, Montanita, the night of an Ecuador football game: he is out with a family he met on a boat, no taxis or buses, an hour from home, everyone glued to the match; at the end the family drives him back. Not the built Amazon 'stuck on a branch' or 'night arrival' reels (different clips, different story). Picture is soft and dark (Sony indoors at night): face in frame in every talking beat, final car ride is nearly black.",
+ "title": "Stuck an hour from home in Ecuador, a family I'd just met drove me back \ud83c\uddea\ud83c\udde8",
+ "title_lines": ["Stuck an hour from home in Ecuador,", "a family I'd just met drove me back"],
+ "title_options": [
+  "pov: no taxis, no buses, an hour from home in Ecuador \ud83c\uddea\ud83c\udde8",
+  "you never know who you're going to speak to \ud83c\uddea\ud83c\udde8"
+ ],
+ "post_caption": "You never know who you're going to speak to.",
+ "flag": "ecuador",
+ "src": {
+  "513": "A:/COPY 12/Ecuador/sony videos/00513.MTS",
+  "517": "A:/COPY 12/Ecuador/sony videos/00517.MTS",
+  "518": "A:/COPY 12/Ecuador/sony videos/00518.MTS",
+  "522": "A:/COPY 12/Ecuador/sony videos/00522.MTS",
+  "524": "A:/COPY 12/Ecuador/sony videos/00524.MTS"
+ },
+ "beats": [
+  {"clip": "513", "in": 0.0, "out": 11.8, "why": "hook: face on frame 1, no taxis or buses, no way home",
+   "say": ["So I went out to eat with his family", "but right now I don't know", "how I'm going to get home", "because there's no taxis", "or buses available.", "So I'm going to figure out", "something to do.", "I don't know what I'm going to do yet.", "Let's see."]},
+  {"clip": "517", "in": 6.3, "out": 9.4, "why": "the girl playing with him while the match is on",
+   "say": ["I'm just hanging out with this girl.", "She's playing with me."]},
+  {"clip": "517", "in": 15.45, "out": 21.8, "why": "it's an hour away, toddler waving",
+   "say": ["I don't know.", "I'm going to figure out", "how I'm going to get home", "because I've got to do that.", "It's an hour away."]},
+  {"clip": "518", "in": 0.0, "out": 5.9, "why": "two minutes left, game tied, still nowhere to sleep",
+   "say": ["There's two minutes left", "and the game is tied.", "I don't know where", "I'm going to sleep still.", "I'm just hanging out", "with this kid still."]},
+  {"clip": "518", "in": 7.7, "out": 12.65, "why": "hoping someone takes him after the game",
+   "say": ["Hopefully I can find someone", "to take me after this game.", "Game's intense.", "Game's tied up."]},
+  {"clip": "522", "in": 9.55, "out": 13.5, "why": "the bar goes quiet on the TV: Ecuador is about to win",
+   "say": ["I think Ecuador", "is about to win the game."]},
+  {"clip": "524", "in": 0.0, "out": 15.0, "why": "payoff: the family dropped him off an hour away; it started with talking to their daughter. Ends on the lesson",
+   "say": ["Alright, so that family", "just dropped me off.", "Like, that was crazy.", "I had, like, no ride.", "It was an hour away.", "They just decided to help me,", "and it just literally started", "from me speaking to their daughter.", "So, you never know", "who you're going to speak to.", "That's what I say."]}
+ ]
+}

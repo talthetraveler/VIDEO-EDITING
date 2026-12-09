@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/drip_button_dripper.jpg",
+   "pos": "50% 50%",
+   "kicker": "Five world-changing ideas",
+   "head": "These inventions changed the world.\n[Can you guess where?]",
+   "body": "They were all born in the same small country. You would never guess which one.",
+   "credit": "Illustrative photo: drip irrigation in a greenhouse · Borisshin, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/drip_cover_cabbage.jpg",
+   "pos": "50% 50%",
+   "kicker": "Invention 1",
+   "head": "Drip irrigation\n[feeds the world]",
+   "body": "Engineer Simcha Blass and his son developed the modern plastic dripper in the 1960s. By 2012, [10+ million hectares] of farmland used drip or micro-irrigation.",
+   "credit": "Illustrative photo: drip line in a crop field · Josef Schlaghecken, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/bandage_packaging.jpg",
+   "pos": "50% 45%",
+   "kicker": "Invention 2",
+   "head": "The Emergency Bandage\n[stops bleeding]",
+   "body": "Medic Bernard Bar-Natan designed the Emergency Bandage after seeing decades-old dressings in army stock. Around [1.5 to 2 million] are sold every year.",
+   "credit": "Photo of the product in its packaging · Struppig taucher, CC BY 4.0"
+  },
+  {
+   "photo": "photos/capsule_endoscopy1.jpg",
+   "pos": "40% 40%",
+   "kicker": "Invention 3",
+   "head": "You can\n[swallow a camera]",
+   "body": "Engineer Gavriel Iddan's pill-sized camera was cleared by the FDA in 2001, so doctors can see the small intestine without surgery. Over [3.5 million] procedures so far.",
+   "credit": "Capsule endoscopy recorder fitted to a patient (not Iddan's lab) · Janak Bhatta, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/arnon.jpg",
+   "pos": "50% 30%",
+   "kicker": "Invention 4",
+   "head": "A drug now treats\n[multiple sclerosis]",
+   "body": "Scientists Michael Sela, Ruth Arnon and Dvora Teitelbaum created the molecule behind Copaxone. Approved by the FDA in 1996, it passed [1 million patient-years] of use by 2010.",
+   "credit": "Prof. Ruth Arnon, co-developer of Copaxone (portrait, not the drug) · Weizmann Institute, public domain"
+  },
+  {
+   "photo": "photos/mobileye_car.jpg",
+   "pos": "50% 50%",
+   "kicker": "Invention 5",
+   "head": "Cars can now\n[see the road]",
+   "body": "Prof. Amnon Shashua's company, founded in 1999, builds the vision chips behind driver-assist safety systems, now in over [140 million] vehicles.",
+   "credit": "A car equipped with Mobileye technology, IAA 2023 · Matti Blume, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "Every one\nof them came\nfrom\n[Israel.]",
+   "size": 170,
+   "body": "A small country with a lot of big ideas, and a world that uses them every day."
+  }
+ ]
+}

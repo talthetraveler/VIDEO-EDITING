@@ -1,0 +1,331 @@
+{
+ "name": "vo-mongolia-porsche-route",
+ "reference": "DHNBJnjo3C5 (Luke Deakin, 'Right now I'm walking from England to Vietnam, and this is the route'): G3 journey reel, the route drawn on a map while the VO names it, then the journey",
+ "text": "A company in Mongolia offered us a free Porsche for our road trip, and this is the route we drove. From Ulaanbaatar, all the way west to Ölgii, and back. But before we even picked it up, it broke down. The next morning, it was fixed. We drove west for days, past rivers and lakes, to the eagle hunters, and into the Altai mountains. On the way back, it broke down again. We made it back to the capital anyway, and the videos paid off.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 52,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "cap_upper": true,
+ "cap_keys": [
+  "porsche",
+  "mongolia",
+  "route",
+  "ulaanbaatar",
+  "west",
+  "eagle",
+  "hunters",
+  "altai",
+  "broke",
+  "capital",
+  "videos",
+  "free"
+ ],
+ "cap_key_color": [
+  60,
+  140,
+  255
+ ],
+ "breaths": {},
+ "tail": 10.85,
+ "pops": [],
+ "sfx": [
+  {
+   "at": "and this is the route",
+   "off": -0.06,
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/mongolia-route.sfx.wav",
+   "db": -6,
+   "len": 5.7
+  }
+ ],
+ "allow_short": true,
+ "inserts": [
+  {
+   "after": "it broke down",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012167.MP4",
+   "in": 35.0,
+   "dur": 6.2,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.2,
+     "text": "It was unfortunate"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.7,
+     "text": "We were supposed to have a car, like a Porsche"
+    },
+    {
+     "t0": 2.7,
+     "t1": 4.5,
+     "text": "for free for like a week"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.4,
+     "text": "And now we're hitchhiking"
+    },
+    {
+     "t0": 5.4,
+     "t1": 6.15,
+     "text": "a big difference"
+    }
+   ],
+   "why": "LIVE 1: Tal with Uri on the roadside after the Porsche fell through, 2025-07-08 (Groq 35.04-41.20)"
+  },
+  {
+   "after": "it was fixed",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012239.MP4",
+   "in": 2.6,
+   "dur": 6.05,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 2.4,
+     "text": "The Porsche is going to be here in around 10 minutes"
+    },
+    {
+     "t0": 2.4,
+     "t1": 4.34,
+     "text": "and we're starting the adventure"
+    },
+    {
+     "t0": 5.18,
+     "t1": 6.0,
+     "text": "of the road trip"
+    }
+   ],
+   "why": "LIVE 2: bags packed, the fixed Porsche on its way, 2025-07-09 05:37 (Groq 2.62-8.60)"
+  },
+  {
+   "after": "into the Altai mountains",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012609.MP4",
+   "in": 0.05,
+   "dur": 6.95,
+   "caps": [
+    {
+     "t0": 0.03,
+     "t1": 1.29,
+     "text": "Alright, now I'm being serious"
+    },
+    {
+     "t0": 1.29,
+     "t1": 3.03,
+     "text": "I think this is the most beautiful view"
+    },
+    {
+     "t0": 3.03,
+     "t1": 5.81,
+     "text": "I've seen maybe in my life"
+    },
+    {
+     "t0": 5.81,
+     "t1": 6.9,
+     "text": "but definitely in Mongolia"
+    }
+   ],
+   "why": "LIVE 3: in the car in the Altai, 2025-07-15 (Groq 0.08-6.96)"
+  },
+  {
+   "after": "it broke down again",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012694.MP4",
+   "in": 14.86,
+   "dur": 8.1,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.66,
+     "text": "But as we were driving right now"
+    },
+    {
+     "t0": 2.28,
+     "t1": 4.14,
+     "text": "the car broke down"
+    },
+    {
+     "t0": 4.14,
+     "t1": 5.44,
+     "text": "So we're on the side of the highway"
+    },
+    {
+     "t0": 5.44,
+     "t1": 6.76,
+     "text": "in the middle of nowhere"
+    },
+    {
+     "t0": 6.76,
+     "t1": 8.05,
+     "text": "Car's broken"
+    }
+   ],
+   "why": "LIVE 4: by the broken car on the steppe road, 2025-07-17 (Groq 14.86-22.94)"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012694.MP4",
+   "in": 41.25,
+   "dur": 4.05,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "text": "We're like a thousand kilometers away"
+    },
+    {
+     "t0": 1.99,
+     "t1": 4.0,
+     "text": "from the capital"
+    }
+   ],
+   "why": "LIVE 5 (Groq 41.20-45.28; the swear at 39.2 and the friend's lines in between are skipped)"
+  },
+  {
+   "after": "the videos paid off",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012785.MP4",
+   "in": 3.2,
+   "dur": 10.4,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.72,
+     "text": "And just like that, I got all this cash"
+    },
+    {
+     "t0": 1.72,
+     "t1": 4.64,
+     "text": "almost half a million in the local currency"
+    },
+    {
+     "t0": 4.64,
+     "t1": 7.28,
+     "text": "so I'm almost a millionaire in this country"
+    },
+    {
+     "t0": 7.28,
+     "t1": 9.2,
+     "text": "It's around 150 US dollars"
+    },
+    {
+     "t0": 9.2,
+     "t1": 10.36,
+     "text": "for all the videos I made them"
+    }
+   ],
+   "why": "LIVE 6 / END: the cash for the videos, back in Ulaanbaatar (Groq 3.20-13.56)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012255.MP4",
+   "in": 8.5,
+   "why": "HOOK: the Porsche (Cayenne badge, Mongolian plate) at the camp"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/mongolia-route.mp4",
+   "in": 0.0,
+   "at": "and this is the route",
+   "gfx": true,
+   "nosplit": true,
+   "why": "MAP: dotted land, title MONGOLIA, pin ULAANBAATAR, route draws west to OLGII while the VO names the route"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012204.MP4",
+   "in": 0.3,
+   "at": "But before we even",
+   "why": "the empty steppe at dusk, the first day (no car)"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012167.MP4",
+   "in": 35.0,
+   "why": "LIVE 1"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012648.MP4",
+   "in": 4.0,
+   "at": "The next morning, it",
+   "why": "inside the Porsche, hands on the wheel"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012239.MP4",
+   "in": 2.6,
+   "why": "LIVE 2"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012405.MP4",
+   "in": 4.0,
+   "at": "We drove west for",
+   "why": "camera on the car: mirror and the desert road"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012599.MP4",
+   "in": 7.0,
+   "at": "past rivers and lakes",
+   "why": "the car fording a river"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 4.5,
+   "at": "to the eagle hunters",
+   "why": "an eagle on a stone cairn at the eagle hunters' camp"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012351.MP4",
+   "in": 2.5,
+   "at": "and into the Altai",
+   "why": "desert mountains through the window (CINEMATIC)"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012609.MP4",
+   "in": 0.05,
+   "why": "LIVE 3"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012408.MP4",
+   "in": 4.0,
+   "at": "On the way back",
+   "why": "the car door open on the steppe"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012694.MP4",
+   "in": 14.86,
+   "rot": "transpose=1",
+   "why": "LIVE 4 (sideways take, rotated 90 deg clockwise: sky was on the left)"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012694.MP4",
+   "in": 41.25,
+   "rot": "transpose=1",
+   "why": "LIVE 5"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012414.MP4",
+   "in": 20.0,
+   "at": "We made it back",
+   "why": "the wide steppe under a big sky (CINEMATIC)"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012785.MP4",
+   "in": 3.2,
+   "rot": "hflip,vflip",
+   "why": "LIVE 6 / END (upside-down take, turned 180 deg)"
+  }
+ ]
+}

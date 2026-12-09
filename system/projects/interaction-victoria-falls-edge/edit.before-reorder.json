@@ -1,0 +1,99 @@
+{
+ "name": "interaction-victoria-falls-edge",
+ "format": "no-money-interaction",
+ "title": "pov: you sit on the edge of Victoria Falls",
+ "title_lines": [
+  "sitting on the edge",
+  "of Victoria Falls"
+ ],
+ "title_options": [
+  "pov: you sit on the edge of Victoria Falls",
+  "I sat on the edge of the biggest waterfall in the world (Devil's Pool)"
+ ],
+ "post_caption": "Right on the lip of Victoria Falls.",
+ "flag": "none",
+ "title_y": 232,
+ "title_hold": 3.5,
+ "src": {
+  "5857": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+  "5856": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+  "c164": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0164.MP4"
+ },
+ "beats": [
+  {
+   "clip": "5857",
+   "in": 4.4,
+   "out": 7.0,
+   "why": "HOOK: phone over the lip, the white water going over, the rainbow, nothing below it",
+   "say": []
+  },
+  {
+   "clip": "c164",
+   "in": 0.0,
+   "out": 6.7,
+   "x": 0.4,
+   "why": "the guide, face to camera: 'Steven, you ready? Action time'",
+   "say": [
+    "Yo bro,",
+    "this is my guide.",
+    "What's your name?",
+    "Steven.",
+    "Steven, you ready?",
+    "I'm very ready.",
+    "Action time.",
+    "Action time?",
+    "Yeah."
+   ]
+  },
+  {
+   "clip": "c164",
+   "in": 10.0,
+   "out": 12.3,
+   "x": 0.78,
+   "zoom": 1.25,
+   "why": "the ask: can I hold you? Guide laughing",
+   "say": [
+    "So can I hold you?",
+    "Yeah, whatever."
+   ]
+  },
+  {
+   "clip": "5856",
+   "in": 10.2,
+   "out": 14.8,
+   "why": "Tal at the lip, drop behind him: sitting on the edge of the waterfall",
+   "say": [
+    "Look at this place.",
+    "I'm right now here",
+    "sitting on the edge",
+    "of the waterfalls."
+   ]
+  },
+  {
+   "clip": "5856",
+   "in": 15.2,
+   "out": 17.0,
+   "why": "camera rolls over the edge, the drop and the rock",
+   "say": []
+  },
+  {
+   "clip": "5856",
+   "in": 17.0,
+   "out": 21.2,
+   "zoom": 1.25,
+   "why": "payoff: in the middle of Victoria Falls, Crazy",
+   "say": [
+    "In the middle",
+    "of Victoria Falls.",
+    "Crazy."
+   ]
+  },
+  {
+   "clip": "5857",
+   "in": 8.2,
+   "out": 10.4,
+   "why": "warmest second: his laugh at the lip",
+   "say": []
+  }
+ ]
+}

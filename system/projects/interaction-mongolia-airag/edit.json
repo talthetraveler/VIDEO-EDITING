@@ -1,0 +1,99 @@
+{
+ "name": "interaction-mongolia-airag",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0,
+ "why_this_one": "Food scan 2026-11-10, rank 3. The Kazakh family's yurt in western Mongolia (GoPro, 2025-07-13, 11:58-12:09): Tal arrives with a famous wrestler ('we're the first tourists to visit here'), says he's going to drink airag, then inside the yurt a man teaches him 'rahmet' (thank you), hands him the bowl ('Drink it. Drink it.'), names it ('This is a horse milk') and Tal answers 'It's good'. The reply to 'Do you like it?' closes the reel. Same family visit as interaction-mongolia-first-tourist, but none of its clips (that reel uses GX012516/17/24, the conversation about tourists; this one is the drink). Not used: GX012509 (dark, and stored sideways), GX012505 (the airag is offered outdoors, nothing drunk on camera), GX012511 ('no alcohol, haram' exchange), GX012512 (wife joke). GX012510's Groq words were collapsed (one word spanning 10 s), so it was re-transcribed in two ranges and the cuts set from energy dips.",
+ "title": "pov: a family in Mongolia teaches you to say thank you, then hands you horse milk 🇲🇳",
+ "title_lines": [
+  "pov: a family in Mongolia teaches you",
+  "\"thank you\", then hands you horse milk"
+ ],
+ "title_options": [
+  "pov: a family in Mongolia teaches you to say thank you, then hands you horse milk 🇲🇳",
+  "I tried horse milk in a Kazakh yurt in Mongolia 🇲🇳",
+  "we're the first tourists they've ever had, so they gave us horse milk 🇲🇳"
+ ],
+ "post_caption": "Thank you is rahmet.",
+ "flag": "mongolia",
+ "src": {
+  "2504": "A:/COPY 12/a mongolia/gopro vlogf/GX012504.MP4",
+  "2508": "A:/COPY 12/a mongolia/gopro vlogf/GX012508.MP4",
+  "2510": "A:/COPY 12/a mongolia/gopro vlogf/GX012510.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2504",
+   "in": 0.64,
+   "out": 8.1,
+   "x": 0.62,
+   "why": "HOOK: Tal's selfie beside the wrestler on frame 1, 'We're the first tourists to visit here'. In 0.12 before 'This' (0.76). Out after the other voice's 'What's that? Look.' (7.98) rather than inside it, so nobody is cut off; that line is left uncaptioned (speaker and words unsure). x 0.62: the crop spans about 0.30-0.80 of the width, so Tal (face ~0.40) and the wrestler (face ~0.78) are both in",
+   "say": [
+    "This is a Mongolian wrestler",
+    "Very famous",
+    "~And right now we just arrived",
+    "~We're the first tourists",
+    "~to visit here"
+   ]
+  },
+  {
+   "clip": "2508",
+   "in": 0.0,
+   "out": 8.0,
+   "rotate": 90,
+   "x": 0.5,
+   "why": "the promise: 'Now we're gonna go drink some airag, which is the horse milk', Tal to camera. The take is stored sideways: transpose=1 (rotate 90) tested upright on a frame at 4 s. Groq wrote 'Arak'; the word is airag (his own spelling in the corpus). Out at 8.0, where the level falls off after 'milk' (7.48). CAPTION TIMING UNVERIFIED: wind covers the whole take (-15 to -25 dB, no gaps), Groq gives 'Now we're' 0.0-4.3 s, so 'Now we're gonna go drink' may sit on screen during a hesitation ('uh' in the corpus)",
+   "say": [
+    "Now we're gonna go drink",
+    "some airag,",
+    "which is the horse milk"
+   ]
+  },
+  {
+   "clip": "2510",
+   "in": 0.0,
+   "out": 34.9,
+   "x": 0.3,
+   "why": "the payoff, one unbroken take inside the yurt, held because the faces do the work: the family at the table, Tal learning 'rahmet', the man handing him the bowl ('Drink it. Drink it.'), 'This is a horse milk', Tal drinking (frames 18-34) and answering 'It's good' to 'Do you like it?'. x 0.3 keeps Tal (left) and the man (centre) both in the crop. Out in the -55 dB gap after 'It's good' (34.48), before 'Are you hungry?' (35.34). 'What is it? It's a hot milk' (21.5-25.3) and 'Water' (28.8) are left uncaptioned: unclear words and speaker",
+   "say": [
+    "Thank you is rahmet",
+    "Rahmet",
+    "Rahmet",
+    "What is that?",
+    "Drink it",
+    "Drink it",
+    "Rahmet",
+    "Okay",
+    "This is a horse milk",
+    "Yeah",
+    "It's good",
+    "~What is it? It's a hot milk",
+    "Do you like it?",
+    "~Water",
+    "It's good"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "2504",
+   "t0": 4.42,
+   "t1": 5.42,
+   "text": "And right now\nwe just arrived"
+  },
+  {
+   "clip": "2504",
+   "t0": 5.44,
+   "t1": 6.0,
+   "text": "We're the first tourists"
+  },
+  {
+   "clip": "2504",
+   "t0": 6.0,
+   "t1": 7.12,
+   "text": "to visit here"
+  }
+ ]
+}

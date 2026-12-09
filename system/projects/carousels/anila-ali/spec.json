@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/cam-western-wall-dec2025.jpg",
+   "pos": "50% 28%",
+   "kicker": "A story of courage",
+   "head": "She was born a Muslim in Pakistan.\n[Now she stands up for Jews]",
+   "body": "*Anila Ali* fights antisemitism and leads Muslims to meet Jewish communities. Some in her own community turned on her. She kept going.",
+   "credit": "Photo: Combat Antisemitism Movement (CAM) · Western Wall, Dec 2025"
+  },
+  {
+   "photo": "photos/cam-img1006.jpeg",
+   "pos": "50% 40%",
+   "kicker": "The turn",
+   "head": "She mediated between\n[Muslim and Jewish students]",
+   "body": "After 9/11 she founded a Muslim women's council. She also spent [10 years] mediating between Muslim and Jewish students at UC Irvine.",
+   "credit": "Later photograph — her Dec 2025 delegation · CAM"
+  },
+  {
+   "photo": "photos/cam-img1043.jpeg",
+   "pos": "50% 35%",
+   "kicker": "The journeys",
+   "head": "She keeps taking\n[Muslims to Jerusalem]",
+   "body": "In [May 2022] she led Pakistani expats to meet Israel's president. In [December 2025] she led 13 Muslim Americans for a week of meetings.",
+   "credit": "Photo: CAM · delegation at the Knesset, Dec 2025"
+  },
+  {
+   "photo": "photos/cam-wa-2026.jpeg",
+   "pos": "50% 55%",
+   "kicker": "The price",
+   "head": "She lit a menorah\n[in Tel Aviv]",
+   "body": "She says she lost friends after standing with Jews in [2023]. In Tel Aviv in 2025 she lit Hanukkah candles anyway. \"Silence was never an option.\"",
+   "credit": "Photo: CAM · Tel Aviv, Dec 2025"
+  },
+  {
+   "final": true,
+   "head": "Silence\nwas never\n[an option.]",
+   "size": 170,
+   "body": "A Muslim woman from Pakistan who decided that staying quiet about hate was not an option."
+  }
+ ]
+}

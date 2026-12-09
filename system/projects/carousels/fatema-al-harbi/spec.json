@@ -1,0 +1,35 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/jewishinsider-campus-tour-panel-2026.jpg",
+   "pos": "0% 30%",
+   "kicker": "A story of courage",
+   "head": "This Bahraini woman\n[fights all forms of hate]",
+   "body": "*Fatema Al Harbi* went to Israel in [2020] to see it for herself. Back home she faced a backlash and lost friends. She kept speaking.",
+   "credit": "Fatema Al Harbi (left) with Noa Tishby and Jonathan Elkhoury, 2026 · Courtesy, Jewish Insider"
+  },
+  {
+   "photo": "photos/jns-delegation-machane-yehuda-market.jpg",
+   "pos": "60% 40%",
+   "kicker": "An unexpected welcome",
+   "head": "Strangers shouted\n[\"Welcome!\"]",
+   "body": "Back home she was called \"the girl who went to Israel.\" On a second trip in [2021], shoppers in Jerusalem mobbed her group for selfies.",
+   "credit": "Bahraini delegation at Machane Yehuda market, Oct 2021 (individuals not named) · Josh Hasten, JNS"
+  },
+  {
+   "photo": "photos/jns-delegation-yad-vashem-group.jpg",
+   "pos": "50% 55%",
+   "kicker": "Facing history",
+   "head": "She stood inside\n[Yad Vashem]",
+   "body": "On the same trip she visited Israel's Holocaust memorial. Since [2022] she has spoken out against Holocaust denial in the Arab world.",
+   "credit": "Bahraini delegation at Yad Vashem, Oct 2021 (individuals not named) · Josh Hasten, JNS"
+  },
+  {
+   "final": true,
+   "head": "Curiosity\n[beat fear.]",
+   "size": 170,
+   "body": "She still lives in Bahrain, and says most people there want peace.\n\nOne visit changed her mind. Her voice is changing others."
+  }
+ ]
+}

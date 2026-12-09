@@ -1,0 +1,70 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "video": "src/DgdfeojO_c7.mp4", "crop": "1080:604:0:657", "from": 0.0, "to": 6.7,
+   "kicker": "A seat at the table",
+   "head": "He spreads hate about Jews.\n[A rabbi invited him to Shabbat]",
+   "body": "Podcaster *Myron Gaines* has denied the Holocaust's death toll on campus stages. A rabbi took the mic with [one question].",
+   "credit": "Video: @yehudisoflo on Instagram",
+   "caps": [[0.0, 0.8, "A Jewish rabbi?"], [0.8, 3.6, "Every single time."],
+            [3.6, 4.8, "Question for you."], [4.8, 6.7, "Do you want to come to [Shabbat dinner?]"]]
+  },
+  {
+   "video": "src/DgdfeojO_c7.mp4", "crop": "1080:604:0:657", "from": 6.75, "to": 21.95,
+   "kicker": "The answer",
+   "head": "He had never been to one.\n[He still said no]",
+   "body": "Asked what happens at a Shabbat dinner, *Gaines* guessed: [\"eating food and spinning dreidels.\"]",
+   "credit": "Video: @yehudisoflo on Instagram",
+   "caps": [[6.75, 8.1, "No, no, no, thank you."], [8.1, 9.1, "But why no?"],
+            [9.1, 10.1, "I appreciate the invite."], [10.1, 10.7, "Wait, no, for real."],
+            [10.7, 11.9, "Have you ever been to a [Shabbat dinner?]"], [11.9, 13.5, "No. [Never.]"],
+            [13.5, 16.1, "What do you think a Shabbat dinner is?"], [16.1, 17.5, "I don't know."],
+            [17.5, 18.7, "Probably where you guys are eating food"], [18.7, 19.4, "and spinning dreidels."],
+            [19.4, 21.95, "You're [more than welcome.]"]]
+  },
+  {
+   "video": "src/DgdfeojO_c7.mp4", "crop": "1080:604:0:657", "from": 21.5, "to": 40.6,
+   "kicker": "The table",
+   "head": "So the rabbi described his Friday night.\n[Challah, wine and his kids]",
+   "body": "*Gaines* said he had issues with Israel. The rabbi set that aside and talked about [candles, laughs and family].",
+   "credit": "Video: @yehudisoflo on Instagram",
+   "caps": [[21.5, 23.1, "Yeah, no, I'm okay."], [23.1, 24.6, "But I appreciate the..."],
+            [24.6, 27.0, "But I'm just curious, why not?"], [27.0, 29.6, "I'm not a fan of the State of Israel."],
+            [29.6, 31.5, "I have a lot of issues."], [31.5, 34.0, "Aside, yeah, like a Shabbat meal,"],
+            [34.0, 36.3, "we just have a nice [challah,]"], [36.3, 38.0, "nice [wine,] nice conversations,"],
+            [38.0, 39.3, "good laughs, my [kids] are running around"], [39.3, 40.6, "lighting the [Shabbat candles.]"]]
+  },
+  {
+   "video": "src/DgdfeojO_c7.mp4", "crop": "1080:604:0:657", "from": 40.6, "to": 50.0,
+   "kicker": "Still invited",
+   "head": "He made a Mossad joke.\n[The door stayed open]",
+   "body": "The rabbi answered: [\"It's just me and my wife. It's my wife's cooking.\"]",
+   "credit": "Video: @yehudisoflo on Instagram",
+   "caps": [[40.6, 42.4, "I appreciate the invite, but no."], [42.4, 43.0, "No setup. That's for real."],
+            [43.0, 43.4, "[You're invited.]"], [43.4, 44.3, "Yeah, Mossad's gonna be there?"],
+            [44.3, 46.1, "It's just me and [my wife.]"], [46.1, 46.8, "It's my wife's cooking."],
+            [46.8, 48.3, "Yeah, no, I appreciate the invite, man, but no."],
+            [48.3, 49.6, "Okay. But you've never done it before?"], [49.6, 50.0, "No."]]
+  },
+  {
+   "video": "src/DgdfeojO_c7.mp4", "crop": "1080:604:0:657", "from": 50.0, "to": 66.0,
+   "kicker": "Genuinely curious",
+   "head": "He asked one honest question.\n[About Jews, not Israel]",
+   "body": "If you have never sat at a Shabbat table, the rabbi asked, [what shapes your view of Jewish life?]",
+   "credit": "Video: @yehudisoflo on Instagram",
+   "caps": [[50.0, 52.6, "So I'm just asking, genuinely curious."], [52.6, 54.3, "Forget the State of Israel."],
+            [54.3, 56.5, "Just your experience of [Jews.]"],
+            [56.5, 59.1, "What is it like if you never entered a Shabbat meal,"],
+            [59.1, 60.3, "never been to a [Shabbat table,]"],
+            [60.3, 63.0, "or any holiday, or any Jewish service?"],
+            [63.0, 64.9, "So what informs your perspective"], [64.9, 66.0, "about [Jewish practice?]"]]
+  },
+  {
+   "final": true,
+   "head": "He said\nno.\n[The table\nis still\nset.]",
+   "size": 128,
+   "body": "A man who mocks Jews was offered a seat at a rabbi's Shabbat table, with his wife's cooking and his kids lighting the candles.\n\nVideo: @yehudisoflo"
+  }
+ ]
+}

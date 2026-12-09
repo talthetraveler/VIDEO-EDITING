@@ -1,0 +1,251 @@
+{
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "pop_y": 330,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "name": "vo-day-one-world",
+ "text": "This is day one of traveling the world with no money. I landed in Oman hungry, with nothing in my pocket, and no idea where I was going to sleep, and I said so right there on camera. So I skated out of the airport, hitched a ride into the city with a man from Bangladesh, and walked into the first coffee shop I saw. I got a couple of nos, but then I walked into a healthy restaurant, told the owner what I do, and offered to make him a video. A little while later, I was sitting there with food in front of me, and I told the camera this. So then I took my lunch to go, got paid for the video, and went back to hitchhiking, and this is what I said next. That was day one, and follow for more.",
+ "hook": "Day one, no money",
+ "hook_key": "ONE",
+ "inserts": [
+  {
+   "after": "right there on camera",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 4.3,
+   "dur": 5.3,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.0,
+     "text": "where I'm gonna sleep,"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.66,
+     "text": "what I'm gonna do,"
+    },
+    {
+     "t0": 1.66,
+     "t1": 3.14,
+     "text": "but I got no money,"
+    },
+    {
+     "t0": 3.14,
+     "t1": 4.94,
+     "text": "literally zero dollars."
+    }
+   ],
+   "why": "SYNC 1: Tal at the airport: no food, no bed, zero dollars (Groq 4.40-9.24)"
+  },
+  {
+   "after": "I told the camera this",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815103608_0339_D.MP4",
+   "in": 8.55,
+   "dur": 5.8,
+   "caps": [
+    {
+     "t0": 0.09,
+     "t1": 1.13,
+     "text": "I have food,"
+    },
+    {
+     "t0": 2.75,
+     "t1": 3.85,
+     "text": "I have a smoothie"
+    },
+    {
+     "t0": 3.85,
+     "t1": 5.53,
+     "text": "and I'm getting paid."
+    }
+   ],
+   "why": "SYNC 2: Tal at the table: food, a smoothie, getting paid (Groq 8.64-14.08; the 1.6 s pause inside is real)"
+  },
+  {
+   "after": "this is what I said next",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815103757_0340_D.MP4",
+   "in": 0.5,
+   "dur": 4.4,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.38,
+     "text": "You don't need money"
+    },
+    {
+     "t0": 1.38,
+     "t1": 1.84,
+     "text": "to go travel."
+    },
+    {
+     "t0": 1.92,
+     "t1": 2.78,
+     "text": "You just need a passion,"
+    },
+    {
+     "t0": 2.78,
+     "t1": 4.06,
+     "text": "and I have it."
+    }
+   ],
+   "why": "SYNC 3: Tal: you don't need money, you need a passion (Groq 0.60-4.56)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 0.3,
+   "why": "HOOK + face anchor: Tal at the Oman airport door, hungry"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091400_0315_D.MP4",
+   "in": 5.2,
+   "at": "I landed in Oman",
+   "why": "Tal on his skateboard outside the airport, \"right now on my skateboard\""
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 2.0,
+   "at": "and no idea where",
+   "why": "same take as SYNC 1, runs into it"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091127_0314_D.MP4",
+   "in": 4.3,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091441_0316_D.MP4",
+   "in": 2.0,
+   "at": "So I skated out",
+   "why": "leaving in the first car: his green board across the seat"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091645_0317_D.MP4",
+   "in": 3.0,
+   "at": "hitched a ride into the city",
+   "why": "in the car with the man from Bangladesh"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815100028_0324_D.MP4",
+   "in": 6.0,
+   "at": "first coffee shop",
+   "why": "the coffee shop counter"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101458_0330_D.MP4",
+   "in": 1.0,
+   "at": "I got a couple of nos",
+   "why": "Tal on the street: I gotta close this restaurant"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815112227_0345_D.MP4",
+   "in": 3.0,
+   "at": "but then I walked into",
+   "why": "the healthy restaurant sign, Tal outside"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+   "in": 10.0,
+   "at": "told the owner what I do",
+   "why": "Tal pitching the owner"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+   "in": 40.0,
+   "at": "offered to make him",
+   "why": "the pitch continues"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815103608_0339_D.MP4",
+   "in": 0.5,
+   "at": "A little while later",
+   "why": "same take as SYNC 2: Tal at the table, runs into it"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815103608_0339_D.MP4",
+   "in": 8.55,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815112227_0345_D.MP4",
+   "in": 22.0,
+   "at": "So then I took my lunch",
+   "why": "outside with the takeaway lunch"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815112227_0345_D.MP4",
+   "in": 12.0,
+   "at": "got paid for the video",
+   "why": "Tal says he was paid"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815114926_0360_D.MP4",
+   "in": 3.0,
+   "at": "went back to hitchhiking",
+   "why": "hitchhiking on the road"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815103757_0340_D.MP4",
+   "in": 0.5,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815112227_0345_D.MP4",
+   "in": 27.0,
+   "at": "That was day one",
+   "why": "close: Tal outside, hot day"
+  }
+ ],
+ "pops": [
+  {
+   "at": "in Oman",
+   "text": "OMAN",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "got paid for the video",
+   "text": "GOT PAID",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "at": "in Oman",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "got paid for the video",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  }
+ ],
+ "allow_short": true
+}

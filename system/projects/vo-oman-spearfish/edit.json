@@ -1,0 +1,232 @@
+{
+ "name": "vo-oman-spearfish",
+ "format": "no-money-voiceover T96 'does it actually work?' (ref DY6x8Cvjrjr)",
+ "references_used": [
+  "DY6x8Cvjrjr"
+ ],
+ "source": "Tal's Oman GoPro clips 20 Aug 2025 (0687-0698), Oman corpus",
+ "text": "These two Omani guys hunt with nothing but a spear. But does it actually work? Let's find out. I'd just met them on the beach in Bar Al Hikman. They were going fishing, so I tagged along. No rods. No nets. Just a spear, the flats, and a lot of walking. They read the water for movement. Then one quick strike. Did they get it? One spear. One lobster. Pretty sure it's a crab. Honestly? They did all the work. But it actually works.",
+ "pronounce": {
+  "Hikman": "Hikmahn",
+  "Omani": "Oh-mahni"
+ },
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.0
+ },
+ "voice_take": "E settings at speed 1.0 (calm documentary narrator, like the reference)",
+ "gap_max": 0.5,
+ "gap_in": 0.15,
+ "breaths": {
+  "Let's find out.": 0.3,
+  "Honestly?": 0.35
+ },
+ "look": "A",
+ "allow_short": true,
+ "target_shot": 1.5,
+ "split_vid": 2.2,
+ "cap_size": 50,
+ "cap_words": 3,
+ "cap_y": 1300,
+ "pops": [
+  {
+   "at": "it actually works.",
+   "text": "it actually works.",
+   "color": "yellow",
+   "dur": 1.4
+  }
+ ],
+ "pop_hide_caps": true,
+ "tail": 1.0,
+ "inserts": [
+  {
+   "after": "a lot of walking.",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820133428_0688_D.MP4",
+   "in": 11.4,
+   "dur": 3.65,
+   "why": "live: he has no idea what they're hunting",
+   "caps": [
+    {
+     "t0": 0.14,
+     "t1": 1.2,
+     "text": "I don't know what"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.2,
+     "text": "we're looking for"
+    },
+    {
+     "t0": 2.2,
+     "t1": 2.9,
+     "text": "Maybe lobster?"
+    },
+    {
+     "t0": 2.9,
+     "t1": 3.65,
+     "text": "I don't know. No idea"
+    }
+   ]
+  },
+  {
+   "after": "for movement.",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134521_0693_D.MP4",
+   "in": 0.0,
+   "dur": 3.4,
+   "why": "live: they spot one",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.1,
+     "text": "Wait, I think they"
+    },
+    {
+     "t0": 1.1,
+     "t1": 1.85,
+     "text": "actually see a lobster"
+    },
+    {
+     "t0": 1.92,
+     "t1": 3.4,
+     "text": "Maybe we'll get some lunch"
+    }
+   ]
+  },
+  {
+   "after": "Did they get it?",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135644_0697_D.MP4",
+   "in": 2.0,
+   "dur": 4.75,
+   "why": "live: the payoff in his words, cut before 'This is Sharmuta' (7.2)",
+   "caps": [
+    {
+     "t0": 0.18,
+     "t1": 1.2,
+     "text": "Yeah, we got"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.4,
+     "text": "one lobster"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.6,
+     "text": "Hunter-gatherer life"
+    },
+    {
+     "t0": 3.6,
+     "t1": 4.7,
+     "text": "on this island"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820133151_0687_D.MP4",
+   "in": 3.4,
+   "why": "HOOK: the spear, a man running the sand with it"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134811_0695_D.MP4",
+   "in": 3.0,
+   "at": "But does it actually work",
+   "why": "two men walking the shallows"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134559_0694_D.MP4",
+   "in": 0.5,
+   "at": "Let's find out",
+   "why": "Tal, shirtless, to camera"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820133151_0687_D.MP4",
+   "in": 17.5,
+   "at": "I'd just met them",
+   "why": "one of them with the spear"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820133151_0687_D.MP4",
+   "in": 22.5,
+   "at": "They were going fishing",
+   "why": "Tal with the man behind him"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135020_0696_D.MP4",
+   "in": 5.0,
+   "at": "No rods. No nets.",
+   "why": "Tal holding the spear"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134559_0694_D.MP4",
+   "in": 7.0,
+   "at": "the flats, and a lot of walking",
+   "why": "walking out onto the flats"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820133428_0688_D.MP4",
+   "in": 11.4
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134811_0695_D.MP4",
+   "in": 6.0,
+   "at": "They read the water",
+   "why": "a man reading the water"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134521_0693_D.MP4",
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134811_0695_D.MP4",
+   "in": 26.0,
+   "at": "Then one quick strike",
+   "why": "the strike",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134811_0695_D.MP4",
+   "in": 35.5,
+   "at": "Did they get it?",
+   "why": "the lobster comes up on the spear",
+   "nosplit": true
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135644_0697_D.MP4",
+   "in": 2.0
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135803_0698_D.MP4",
+   "in": 29.5,
+   "at": "One spear. One lobster.",
+   "why": "the man holding the spear up with the catch"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135644_0697_D.MP4",
+   "in": 4.0,
+   "at": "Pretty sure it's a crab",
+   "nosplit": true,
+   "why": "the catch close on the spear: a blue crab (render 1 check, 2026-11-20)"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820134811_0695_D.MP4",
+   "in": 42.0,
+   "at": "Honestly? They did all the work.",
+   "why": "the two men with the catch"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250820135644_0697_D.MP4",
+   "in": 9.5,
+   "at": "But it actually works",
+   "nosplit": true,
+   "why": "END: Tal laughing with the spear and the man"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "name": "interaction-small-house",
+ "format": "no-money-interaction",
+ "title": "pov: you have tea with a Bedouin in Jordan 🇯🇴",
+ "title_lines": [
+  "pov: you have tea with",
+  "a Bedouin in Jordan"
+ ],
+ "title_options": [
+  "pov: you have tea with a Bedouin in Jordan 🇯🇴",
+  "he doesn't want a bigger house 🇯🇴",
+  "pov: a Bedouin explains happiness in Jordan 🇯🇴"
+ ],
+ "post_caption": "This house small but happy.",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "beats": [
+  {
+   "clip": "0272",
+   "in": 10.43,
+   "out": 19.62,
+   "x": [
+    [
+     0,
+     0.6
+    ],
+    [
+     4.3,
+     0.6
+    ],
+    [
+     4.9,
+     0.1
+    ],
+    [
+     9.3,
+     0.1
+    ]
+   ],
+   "why": "opens inside it: his hands make the small house while he says it; the man answers and raises his hands"
+  },
+  {
+   "clip": "0272",
+   "in": 22.19,
+   "out": 25.54,
+   "x": 0.1,
+   "why": "the man's own broken English, arm out showing where everyone sleeps. Stops before he asks a name, which is the Talal exchange"
+  },
+  {
+   "clip": "0272",
+   "in": 34.53,
+   "out": 36.75,
+   "x": 0.1,
+   "why": "picks up after the Talal lines; the idea said back and the man's yes"
+  },
+  {
+   "clip": "0272",
+   "in": 80.37,
+   "out": 85.0,
+   "x": 0.1,
+   "why": "turn: he tries to say what he does not want"
+  },
+  {
+   "clip": "0272",
+   "in": 86.15,
+   "out": 98.75,
+   "x": 0.1,
+   "why": "the misunderstanding that resolves: big? money? house? I didn't like house. Simple. 1.1 s of silence removed before it"
+  },
+  {
+   "clip": "0272",
+   "in": 127.85,
+   "out": 134.66,
+   "x": 0.25,
+   "why": "payoff at his tent: he points at it, the line, then he is in frame. Stops before the police talk starts at 134.77"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "0272",
+   "t0": 10.55,
+   "t1": 11.75,
+   "text": "This house"
+  },
+  {
+   "clip": "0272",
+   "t0": 12.01,
+   "t1": 12.9,
+   "text": "small"
+  },
+  {
+   "clip": "0272",
+   "t0": 13.16,
+   "t1": 14.4,
+   "text": "but happy"
+  },
+  {
+   "clip": "0272",
+   "t0": 14.5,
+   "t1": 15.1,
+   "text": "Yeah"
+  },
+  {
+   "clip": "0272",
+   "t0": 15.5,
+   "t1": 16.25,
+   "text": "And big"
+  },
+  {
+   "clip": "0272",
+   "t0": 16.36,
+   "t1": 17.3,
+   "text": "but happy"
+  },
+  {
+   "clip": "0272",
+   "t0": 17.45,
+   "t1": 18.95,
+   "text": "But maybe"
+  },
+  {
+   "clip": "0272",
+   "t0": 22.3,
+   "t1": 23.55,
+   "text": "mama sleep here"
+  },
+  {
+   "clip": "0272",
+   "t0": 24.02,
+   "t1": 25.53,
+   "text": "and family sleep here"
+  },
+  {
+   "clip": "0272",
+   "t0": 34.65,
+   "t1": 35.15,
+   "text": "All happy"
+  },
+  {
+   "clip": "0272",
+   "t0": 35.17,
+   "t1": 36.25,
+   "text": "in this small house"
+  },
+  {
+   "clip": "0272",
+   "t0": 36.27,
+   "t1": 36.74,
+   "text": "Yeah, yeah"
+  },
+  {
+   "clip": "0272",
+   "t0": 80.49,
+   "t1": 81.45,
+   "text": "I nothing"
+  },
+  {
+   "clip": "0272",
+   "t0": 82.0,
+   "t1": 82.6,
+   "text": "maybe"
+  },
+  {
+   "clip": "0272",
+   "t0": 82.75,
+   "t1": 83.9,
+   "text": "love"
+  },
+  {
+   "clip": "0272",
+   "t0": 86.25,
+   "t1": 86.8,
+   "text": "Big?"
+  },
+  {
+   "clip": "0272",
+   "t0": 88.13,
+   "t1": 88.8,
+   "text": "Money?"
+  },
+  {
+   "clip": "0272",
+   "t0": 88.9,
+   "t1": 89.75,
+   "text": "Tent?"
+  },
+  {
+   "clip": "0272",
+   "t0": 90.17,
+   "t1": 90.95,
+   "text": "House?"
+  },
+  {
+   "clip": "0272",
+   "t0": 91.0,
+   "t1": 92.65,
+   "text": "I didn't like"
+  },
+  {
+   "clip": "0272",
+   "t0": 92.93,
+   "t1": 94.1,
+   "text": "You don't like house?"
+  },
+  {
+   "clip": "0272",
+   "t0": 94.15,
+   "t1": 95.1,
+   "text": "I didn't like house"
+  },
+  {
+   "clip": "0272",
+   "t0": 95.35,
+   "t1": 96.05,
+   "text": "This good"
+  },
+  {
+   "clip": "0272",
+   "t0": 96.07,
+   "t1": 96.85,
+   "text": "Very nice"
+  },
+  {
+   "clip": "0272",
+   "t0": 96.87,
+   "t1": 97.45,
+   "text": "This nice"
+  },
+  {
+   "clip": "0272",
+   "t0": 97.47,
+   "t1": 98.05,
+   "text": "Simple"
+  },
+  {
+   "clip": "0272",
+   "t0": 98.1,
+   "t1": 98.74,
+   "text": "Yeah, yeah"
+  },
+  {
+   "clip": "0272",
+   "t0": 128.38,
+   "t1": 129.1,
+   "text": "Look, Bedouin"
+  },
+  {
+   "clip": "0272",
+   "t0": 129.95,
+   "t1": 130.8,
+   "text": "I see, I see"
+  },
+  {
+   "clip": "0272",
+   "t0": 131.05,
+   "t1": 131.75,
+   "text": "It's nice"
+  },
+  {
+   "clip": "0272",
+   "t0": 132.0,
+   "t1": 133.2,
+   "text": "Bedouin not love money"
+  },
+  {
+   "clip": "0272",
+   "t0": 134.08,
+   "t1": 134.65,
+   "text": "Yeah, yeah"
+  }
+ ],
+ "src": {
+  "0272": "A:/COPY 12/Jordan q/Meta ray/IMG_0272.MOV"
+ },
+ "built_with_before": "A:/CLAUDE WORK/reels/jordan-interaction/build.py (moved to shorts/tools/build.py 2026-11-02 for clean speech; src added)"
+}

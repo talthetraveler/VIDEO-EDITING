@@ -1,0 +1,31 @@
+{
+ "name": "interaction-egypt-goat",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Egypt, July 2018, Sinai (Sony). At a Bedouin family's home Tal haggles for a goat ('one goat is 5,000, I have 20, can you make me a good price?'), chases the goats, jokes 'he doesn't like me, I'm American', catches a baby goat, gives it back, they settle at 50 pounds, and the host answers 'tomorrow I come back with chicken for you... I invite you'. Different moment from the built interaction-egypt-bedouin (tea in the home); only the same family. Who says 'I invite you' is not clear from the audio, so captions carry no speaker.",
+ "title": "I tried to haggle for a goat at a Bedouin home in Egypt \ud83c\uddea\ud83c\uddec",
+ "title_lines": ["I tried to haggle for a goat", "at a Bedouin home in Egypt"],
+ "title_options": [
+  "pov: you offer a Bedouin $20 for his goat in Egypt \ud83c\uddea\ud83c\uddec",
+  "he doesn't like me, I'm American: haggling for a goat in Egypt \ud83c\uddea\ud83c\uddec"
+ ],
+ "post_caption": "Tomorrow I come back with chicken for you. I invite you.",
+ "flag": "egypt",
+ "src": {"738": "A:/COPY 12/Egypt/sony vidoes vlog/C0738.MP4"},
+ "beats": [
+  {"clip": "738", "in": 2.5, "out": 27.6, "why": "hook: Tal and the host laughing at the door of a Bedouin home, then the haggle",
+   "say": ["So right now we just arrived here", "to some home of a Bedouin.", "This is your home?", "~Yes.", "And over here", "he has a lot of goats.", "Check the goats.", "How much one goat?", "One goat is 5,000.", "I have 20.", "Can you make me a good price?", "Come on.", "Yalla.", "I give you 20 now,", "2,000 tomorrow.", "Okay.", "I catch one goat.", "You can take small one."]},
+  {"clip": "738", "in": 43.6, "out": 55.2, "why": "chasing the goats: he doesn't like me, I'm American",
+   "say": ["He doesn't want me.", "He doesn't like me.", "I'm American.", "He doesn't like the Americans.", "~The goat only likes you."]},
+  {"clip": "738", "in": 74.0, "out": 79.3, "why": "he catches the goat",
+   "say": ["I catch the goat.", "You can take now."]},
+  {"clip": "738", "in": 101.3, "out": 106.6, "why": "gives it back, settles on 50 pounds",
+   "say": ["Okay, I give it back.", "Okay, 50 pounds."]},
+  {"clip": "738", "in": 125.2, "out": 132.4, "why": "warm end: come back tomorrow with chicken, I invite you",
+   "say": ["Tomorrow I come back", "with chicken for you.", "Okay.", "I can eat with you.", "~Really?", "I invite you.", "Okay."]}
+ ]
+}

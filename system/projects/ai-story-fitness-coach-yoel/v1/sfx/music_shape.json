@@ -1,0 +1,40 @@
+{
+ "flat_md5": "7708849e6d4a08889ab214c957b02695",
+ "out_md5": "e88f4379883a81e625fd7bde221d0671",
+ "cues": [
+  [
+   "level",
+   "h1",
+   -2
+  ],
+  [
+   "boom",
+   "h1@Yoel"
+  ],
+  [
+   "thin",
+   "n1",
+   "n4.end"
+  ],
+  [
+   "riser",
+   "n8",
+   1.2
+  ],
+  [
+   "drop",
+   "n8",
+   "gpa@keep"
+  ],
+  [
+   "return",
+   "gpa@keep",
+   -2
+  ],
+  [
+   "cut",
+   "n12.end"
+  ]
+ ],
+ "auto": false
+}

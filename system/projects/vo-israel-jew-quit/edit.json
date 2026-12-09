@@ -1,0 +1,465 @@
+{
+ "name": "vo-israel-jew-quit",
+ "version": "v2 (2026-11-22, Tal's restructure: hook 'I moved to Israel because', 60+ countries with flags, content for businesses + hitchhiking, 'I had to hide', then the story; his Dead Sea vlog line). v1 kept as edit.v1.json",
+ "format": "no-money-voiceover: STORY SHAPE DUGKCA7jDwC (his own 'I moved to Israel because'), LOOK Df-aXQqBK-J (calm, one lowercase word, letterboxed opener, one italic card)",
+ "page": "ISRAEL page (Tal's own request): personal, nothing political, no war",
+ "text": "I moved to Israel because for two years, I traveled to over sixty countries with no money. Egypt. Jordan. Pakistan. Oman. I hitchhiked to get around, and I made content for businesses in exchange for food and a bed. Strangers drove me across deserts. Families I'd known for an hour gave me their beds. But everywhere I went, I had to hide who I really was. So I became Talal. Even in the homes that opened their doors to me, I was hiding. After the craziest two years of my life, I didn't want to hide anymore. So I moved to Israel. The one place I can just be Tal. I still love the world, and I'm not done exploring it. But now, when someone asks who I am, I tell them.",
+ "look": "",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.35,
+ "gap_in": 0.22,
+ "breaths": {
+  "Pakistan.": 0.3,
+  "Oman.": 0.15
+ },
+ "tail": 1.4,
+ "target_shot": 1.9,
+ "split_vid": 2.8,
+ "split_over": 3.0,
+ "cap_font": "C:/Windows/Fonts/segoeuib.ttf",
+ "cap_size": 66,
+ "cap_stroke": 0,
+ "cap_words": 1,
+ "cap_lower": true,
+ "cap_y": 925,
+ "cap_keys": [],
+ "inserts": [
+  {
+   "after": "who I really was.",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250817231318_0643_D.MP4",
+   "in": 5.42,
+   "dur": 3.45,
+   "pre": 0.12,
+   "post": 0.2,
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 0.24,
+     "text": "people"
+    },
+    {
+     "t0": 0.24,
+     "t1": 0.54,
+     "text": "just"
+    },
+    {
+     "t0": 0.54,
+     "t1": 0.8,
+     "text": "host"
+    },
+    {
+     "t0": 0.8,
+     "t1": 0.86,
+     "text": "me"
+    },
+    {
+     "t0": 0.86,
+     "t1": 0.96,
+     "text": "in"
+    },
+    {
+     "t0": 0.96,
+     "t1": 1.08,
+     "text": "their"
+    },
+    {
+     "t0": 1.08,
+     "t1": 1.14,
+     "text": "homes"
+    },
+    {
+     "t0": 1.14,
+     "t1": 1.64,
+     "text": "i"
+    },
+    {
+     "t0": 1.64,
+     "t1": 1.96,
+     "text": "mean"
+    },
+    {
+     "t0": 1.96,
+     "t1": 2.08,
+     "text": "little"
+    },
+    {
+     "t0": 2.08,
+     "t1": 2.24,
+     "text": "do"
+    },
+    {
+     "t0": 2.24,
+     "t1": 2.36,
+     "text": "they"
+    },
+    {
+     "t0": 2.36,
+     "t1": 2.54,
+     "text": "know"
+    },
+    {
+     "t0": 2.54,
+     "t1": 2.72,
+     "text": "that"
+    },
+    {
+     "t0": 2.72,
+     "t1": 2.86,
+     "text": "i'm"
+    },
+    {
+     "t0": 2.86,
+     "t1": 3.4,
+     "text": "jewish"
+    }
+   ],
+   "why": "SYNC Tal's own voice in the Oman host's room (raw GoPro): 'people just host me in their homes. I mean, little do they know that I'm Jewish'"
+  },
+  {
+   "after": "became Talal.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011868.MP4",
+   "in": 3.42,
+   "dur": 5.25,
+   "pre": 0.1,
+   "post": 0.2,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.2,
+     "text": "what's"
+    },
+    {
+     "t0": 0.2,
+     "t1": 0.36,
+     "text": "your"
+    },
+    {
+     "t0": 0.36,
+     "t1": 1.1,
+     "text": "name?"
+    },
+    {
+     "t0": 1.1,
+     "t1": 1.9,
+     "text": "anas"
+    },
+    {
+     "t0": 1.9,
+     "t1": 2.33,
+     "text": "talal"
+    },
+    {
+     "t0": 4.02,
+     "t1": 4.32,
+     "text": "talal"
+    },
+    {
+     "t0": 4.32,
+     "t1": 5.1,
+     "text": "halal"
+    }
+   ],
+   "why": "SYNC Jordan, night, in the car with Anas: 'What's your name? Anas. Talal. Talal Halal.' (captions set from the render's loudness; one unclear word uncaptioned)"
+  },
+  {
+   "after": "just be Tal.",
+   "clip": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901150144_0526_D.MP4",
+   "in": 0.0,
+   "dur": 6.05,
+   "pre": 0.1,
+   "post": 0.2,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.78,
+     "text": "welcome"
+    },
+    {
+     "t0": 0.78,
+     "t1": 1.22,
+     "text": "to"
+    },
+    {
+     "t0": 1.22,
+     "t1": 1.52,
+     "text": "the"
+    },
+    {
+     "t0": 1.52,
+     "t1": 1.84,
+     "text": "lowest"
+    },
+    {
+     "t0": 1.84,
+     "t1": 2.22,
+     "text": "point"
+    },
+    {
+     "t0": 2.22,
+     "t1": 2.46,
+     "text": "on"
+    },
+    {
+     "t0": 2.46,
+     "t1": 3.34,
+     "text": "earth"
+    },
+    {
+     "t0": 3.34,
+     "t1": 3.64,
+     "text": "this"
+    },
+    {
+     "t0": 3.64,
+     "t1": 4.06,
+     "text": "is"
+    },
+    {
+     "t0": 4.06,
+     "t1": 4.3,
+     "text": "the"
+    },
+    {
+     "t0": 4.3,
+     "t1": 4.56,
+     "text": "dead"
+    },
+    {
+     "t0": 4.56,
+     "t1": 4.72,
+     "text": "sea"
+    },
+    {
+     "t0": 4.72,
+     "t1": 5.18,
+     "text": "in"
+    },
+    {
+     "t0": 5.18,
+     "t1": 6.0,
+     "text": "israel"
+    }
+   ],
+   "why": "SYNC Tal's own vlog line at the Dead Sea (Risky Regg day, Sept 2026): 'Welcome to the lowest point on earth. This is the Dead Sea in Israel.' Camera recorded sideways: rotated"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/open_ta.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "HOOK 'I moved to Israel because': Tel Aviv beach from the drone, letterboxed (LOOK ref opener)"
+  },
+  {
+   "at": "I traveled to over",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/open_lb.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "'sixty countries with no money': letterboxed, Tal thumb out on the Sinai highway at golden hour"
+  },
+  {
+   "at": "Egypt",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/flag_egypt.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "FLAG (Tal: 'put the flags'): running toward the Sinai mountains"
+  },
+  {
+   "at": "Jordan",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/flag_jordan.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "FLAG: selfie in the Jordan desert"
+  },
+  {
+   "at": "Pakistan",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/flag_pakistan.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "FLAG: Passu Cones"
+  },
+  {
+   "at": "Oman",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/flag_oman.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "FLAG: skating an empty Oman road"
+  },
+  {
+   "at": "I hitchhiked to get",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132557_0497_D.MP4",
+   "in": 13.5,
+   "why": "'I hitchhiked': alone on an empty Oman road, thumb out"
+  },
+  {
+   "at": "and I made content",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7350.MP4",
+   "in": 0.2,
+   "why": "'content for businesses': pizza dough in the air at the place he traded a video with (Ecuador)"
+  },
+  {
+   "at": "in exchange for food",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802034857_0023_D.MP4",
+   "in": 17.3,
+   "x": 0.55,
+   "why": "'food and a bed': dinner with his Lahore host, Tal grinning (the Ethiopia food shot was too dark to read)"
+  },
+  {
+   "at": "Strangers drove me",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091645_0317_D.MP4",
+   "in": 3.0,
+   "x": 0.45,
+   "why": "'Strangers drove me': grinning in the car with the man from Bangladesh, Oman"
+  },
+  {
+   "at": "across deserts",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012105.MP4",
+   "in": 19.0,
+   "x": 0.5,
+   "why": "'across deserts': a pickup on the Wadi Rum road"
+  },
+  {
+   "at": "Families I'd known",
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0136.MOV",
+   "in": 4.5,
+   "why": "'Families': laughing with the family in the striped tent, Jordan (adults)"
+  },
+  {
+   "at": "gave me their beds",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "why": "'gave me their beds': the Bedouin host at his door, Sinai"
+  },
+  {
+   "at": "But everywhere I went",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802023616_0018_D.MP4",
+   "in": 48.0,
+   "x": 0.5,
+   "why": "'everywhere I went': Lahore arrivals hall full of strangers"
+  },
+  {
+   "at": "I had to hide",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/vo-israel-jew-quit/gfx/card2.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "why": "the card (Tal: 'I had to pretend who I really was. I had to hide'): 'I had to / hide / who I / really was', italic hide"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250817231318_0643_D.MP4",
+   "in": 5.42,
+   "x": 0.4,
+   "why": "SYNC 'little do they know that I'm Jewish'"
+  },
+  {
+   "at": "So I became Talal",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011868.MP4",
+   "in": "RUNIN:1",
+   "x": 0.6,
+   "why": "same take runs into the sync line"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011868.MP4",
+   "in": 3.42,
+   "x": 0.6,
+   "why": "SYNC 'Talal. Talal Halal.'"
+  },
+  {
+   "at": "Even in the homes",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0810.MP4",
+   "in": 19.0,
+   "x": 0.5,
+   "why": "'homes that opened their doors': tea on the fire with the Bedouins"
+  },
+  {
+   "at": "I was hiding",
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0128.MOV",
+   "in": 2.0,
+   "why": "'I was hiding': only his shadow, skating the desert road"
+  },
+  {
+   "at": "After the craziest",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816162155_0531_D.MP4",
+   "in": 8.0,
+   "why": "'the craziest two years': hanging off the cargo ship, Oman"
+  },
+  {
+   "at": "I didn't want to hide",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08719.JPG",
+   "in": 0,
+   "why": "'I didn't want to hide anymore': arms up on the empty road (photo)"
+  },
+  {
+   "at": "So I moved to Israel",
+   "clip": "A:/COPY 12/israel/Drone vids of israel/DJI_20240822093011_0057_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "nosplit": true,
+   "why": "'So I moved to Israel': Tel Aviv beach and skyline"
+  },
+  {
+   "at": "The one place",
+   "clip": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901144338_0516_D.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "nosplit": true,
+   "why": "'just be Tal': floating in the Dead Sea, thumbs up"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901150144_0526_D.MP4",
+   "in": 0.0,
+   "rot": "transpose=2",
+   "x": 0.5,
+   "why": "SYNC 'Welcome to the lowest point on earth. This is the Dead Sea in Israel.'"
+  },
+  {
+   "at": "I still love the world",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08798.JPG",
+   "in": 0,
+   "why": "'I still love the world': laughing in the back of a truck (Egypt photo)"
+  },
+  {
+   "at": "and I'm not done",
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 6.6,
+   "why": "'not done exploring': back on the road (Rhodes)"
+  },
+  {
+   "at": "But now, when someone",
+   "clip": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901220224_0616_D.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "nosplit": true,
+   "why": "'when someone asks who I am': waving, grinning, Israel at night"
+  },
+  {
+   "at": "I tell them",
+   "clip": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901195212_0596_D.MP4",
+   "in": 0.1,
+   "x": 0.45,
+   "nosplit": true,
+   "why": "END 'I tell them': the big laugh; kids appear later in the take (from 5 s), never reached"
+  }
+ ]
+}

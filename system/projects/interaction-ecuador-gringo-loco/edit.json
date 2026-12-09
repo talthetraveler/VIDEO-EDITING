@@ -1,0 +1,37 @@
+{
+ "name": "interaction-ecuador-gringo-loco",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal's own phrase (2026-11-09): 'yo soy gringo loco'. Ecuador, June 2024, skateboard in hand: he hangs onto a family's electric scooter shouting 'vamos, loco', then on another day shirtless gets a taxi to stop, grabs a truck and a red car, and a local says 'Mira, el gringo loco' (look, the crazy gringo). Two different days (June 15 scooter, June 24 truck/car), so the title does not claim one ride.",
+ "title": "In Ecuador they call me el gringo loco \ud83c\uddea\ud83c\udde8",
+ "title_lines": ["In Ecuador they call me", "el gringo loco"],
+ "title_options": [
+  "pov: you hang onto strangers' rides across Ecuador on a skateboard \ud83c\uddea\ud83c\udde8",
+  "I held onto every ride in Ecuador and they said look, the crazy gringo \ud83c\uddea\ud83c\udde8"
+ ],
+ "post_caption": "Mira, el gringo loco. (Look, the crazy gringo.)",
+ "flag": "ecuador",
+ "src": {
+  "5934": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+  "6452": "A:/COPY 12/Ecuador/iphone clips/IMG_6452.MP4",
+  "6454": "A:/COPY 12/Ecuador/iphone clips/IMG_6454.MP4",
+  "6453": "A:/COPY 12/Ecuador/iphone clips/IMG_6453.MP4"
+ },
+ "beats": [
+  {"clip": "5934", "in": 0.0, "out": 17.9, "x": 0.5, "why": "hook: his laughing face on frame 1, holding onto the back of a family's scooter in Ecuador, 'vamos, loco'",
+   "say": ["I'm in the middle of Ecuador", "and I'm just holding on", "to the back of these people.", "Vamos!", "I'm so loco!", "Vamos, cuidado!", "Motorizado loco!", "~Motorizado loco!", "Vamos, vamos!", "~It's now getting around.", "Let's go!"]},
+  {"clip": "6452", "in": 0.0, "out": 6.2, "x": 0.5, "why": "another day: no shirt, skateboard, looking for the next ride",
+   "say": ["All right, right now", "I'm in the middle of Ecuador.", "I got nothing.", "Literally, I don't even have a shirt.", "I got my skateboard.", "Let's see how high I get home."]},
+  {"clip": "6454", "in": 0.0, "out": 5.9, "x": 0.5, "why": "the taxi stops and he grabs on",
+   "say": ["I got the taxi to stop.", "Let's go.", "~Yooo!", "Vamos, chicos!"]},
+  {"clip": "6453", "in": 22.55, "out": 30.0, "x": 0.5, "zoom": 1.25, "y": 0.35, "why": "payoff: riding alongside a red car, a local says 'Mira, el gringo loco'; ends laughing",
+   "say": ["~Vamos, vamos, mas rapido, no te preocupes", "~Mira, el gringo loco"]}
+ ],
+ "extra": [
+  {"clip": "6453", "t0": 22.7, "t1": 24.5, "text": "Faster, faster,\ndon't worry", "orig": "Vamos, vamos, mas rapido, no te preocupes (translation unverified)"},
+  {"clip": "6453", "t0": 26.15, "t1": 29.6, "text": "Look,\nthe crazy gringo", "orig": "Mira, el gringo loco"}
+ ]
+}

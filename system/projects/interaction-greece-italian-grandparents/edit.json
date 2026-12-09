@@ -1,0 +1,96 @@
+{
+ "name": "interaction-greece-italian-grandparents",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Thumb out on a Greek beach road, a van of Italian grandparents stops, nobody shares a language, and they end up singing Bella Ciao. Ends on his own recap line from the beach.",
+ "title": "a van of Italian grandparents picked me up hitchhiking in Greece and we didn't share a single language",
+ "title_lines": [
+  "a van of Italian grandparents picked me up",
+  "hitchhiking in Greece and we shared no language"
+ ],
+ "title_options": [
+  "pov: you hitchhike in Greece and a van of Italian grandparents stops",
+  "they started singing Bella Ciao with me"
+ ],
+ "post_caption": "They started singing Bella Ciao with me.",
+ "flag": "greece",
+ "src": {
+  "0003": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+  "0005": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922130157_0005_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0003",
+   "in": 0.85,
+   "out": 10.9,
+   "why": "hook: 'let's see who picks me up', thumb out, 'got a ride'",
+   "say": [
+    "Alright, let's see",
+    "who picks me up.",
+    "Trying to hitchhike",
+    "down the beach.",
+    "Got a ride."
+   ]
+  },
+  {
+   "clip": "0003",
+   "in": 13.64,
+   "out": 16.5,
+   "why": "he gets in: hello, ciao",
+   "say": [
+    "Hello.",
+    "How are you?",
+    "Ciao."
+   ]
+  },
+  {
+   "clip": "0003",
+   "in": 40.3,
+   "out": 47.0,
+   "why": "where are you from: Italy",
+   "say": [
+    "Where are you from?",
+    "No, no, no,",
+    "it's Italian.",
+    "Italian?",
+    "Italian.",
+    "Ah, thank you."
+   ]
+  },
+  {
+   "clip": "0003",
+   "in": 57.6,
+   "out": 63.45,
+   "why": "the singing: 'Bella ciao ciao ciao. I'll sing it for you' (large-model reading of the final audio)",
+   "say": [
+    "Bella ciao,",
+    "ciao, ciao.",
+    "I'll sing it for you."
+   ]
+  },
+  {
+   "clip": "0005",
+   "in": 0.6,
+   "out": 13.5,
+   "why": "his recap on the beach, ends on 'singing Bella Ciao with me'",
+   "say": [
+    "Just hitchhiked with",
+    "a bunch of grandparents",
+    "from Italy.",
+    "That was funny.",
+    "They were all just",
+    "laughing at me.",
+    "They were very confused.",
+    "We didn't speak a single",
+    "of the same language,",
+    "but that was funny.",
+    "They were singing",
+    "Bella Ciao with me."
+   ]
+  }
+ ]
+}

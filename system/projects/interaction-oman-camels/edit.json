@@ -1,0 +1,171 @@
+{
+ "name": "interaction-oman-camels",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The cargo ship he named himself: a stranger's car gets him on board, the camels are really on deck, the same man drives him off the other side.",
+ "title": "pov: you hitchhike a cargo ship in Oman with camels 🇴🇲",
+ "title_lines": [
+  "pov: you hitchhike a cargo ship",
+  "in Oman with camels"
+ ],
+ "title_options": [
+  "pov: you hitchhike a cargo ship in Oman with camels 🇴🇲",
+  "there's camels on the boat too 🇴🇲",
+  "pov: you are a tourist in Oman 🇴🇲"
+ ],
+ "post_caption": "There's camels on the boat too.",
+ "flag": "oman",
+ "src": {
+  "0520": "A:/COPY 12/oman/gopro vlog/DJI_20250816145823_0520_D.MP4",
+  "0522": "A:/COPY 12/oman/gopro vlog/DJI_20250816151820_0522_D.MP4",
+  "0523": "A:/COPY 12/oman/gopro vlog/DJI_20250816155225_0523_D.MP4",
+  "0524": "A:/COPY 12/oman/gopro vlog/DJI_20250816155309_0524_D.MP4",
+  "0533": "A:/COPY 12/oman/gopro vlog/DJI_20250816170206_0533_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0520",
+   "in": 1.57,
+   "out": 6.6,
+   "layout": "fill",
+   "x": 0.5,
+   "why": "the hook on the pier, first word on the first frame",
+   "say": [
+    "I'm trying to hitchhike",
+    "this boat right now",
+    "Let me just get on it",
+    "and hop on the back of a car"
+   ]
+  },
+  {
+   "clip": "0520",
+   "in": 29.38,
+   "out": 37.75,
+   "nocap": true,
+   "why": "the ask at the car window and the reply, one unit",
+   "denoise": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "0522",
+   "in": 20.76,
+   "out": 37.0,
+   "why": "how he got on, his own words, one long take. FLAG: residents only, he went anyway",
+   "say": [
+    "And basically what I did is",
+    "I got in the car",
+    "of some stranger",
+    "right before he got on the boat",
+    "because only Oman residents",
+    "are allowed to get on this boat",
+    "so only if you're from Oman",
+    "but I just got in",
+    "No one said anything",
+    "We're on the boat",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0523",
+   "in": 0.3,
+   "out": 10.2,
+   "why": "the camels, seen on deck",
+   "say": [
+    "I have successfully\nhitchhiked a boat in Oman",
+    "and there's camels",
+    "on the boat too",
+    "coming with us",
+    "So yeah",
+    "let's go"
+   ]
+  },
+  {
+   "clip": "0524",
+   "in": 0.5,
+   "out": 14.5,
+   "why": "out at sea, one take",
+   "say": [
+    "I'm hitchhiking a cargo ship",
+    "right now in Oman",
+    "I jumped on the back of a car",
+    "to get on it",
+    "So I'm getting the ride for free",
+    "And we're heading to an island",
+    "in Oman called Masirah",
+    "all the way down there",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0533",
+   "in": 0.6,
+   "out": 15.15,
+   "why": "arrival, the man who took him is shown, the camels get off too",
+   "say": [
+    "Finally made it to the island",
+    "So we're getting off the boat",
+    "right now and then",
+    "I gotta go hitchhiking",
+    "But I'm with this amazing guy",
+    "that took me",
+    "He's the guy that took me",
+    "Amazing",
+    "And we're heading off",
+    "Those are the camels",
+    "they're getting off the boat too"
+   ],
+   "highpass": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "0533",
+   "in": 47.05,
+   "out": 50.3,
+   "why": "end on a laugh",
+   "say": [
+    "I love island life",
+    "but I'm so tired"
+   ]
+  }
+ ],
+ "fix": {
+  "Masira": "Masirah",
+  "getting off the boat to": "getting off the boat too"
+ },
+ "extra": [
+  {
+   "clip": "0520",
+   "t0": 29.45,
+   "t1": 30.6,
+   "text": "Salam alaikum"
+  },
+  {
+   "clip": "0520",
+   "t0": 30.6,
+   "t1": 31.1,
+   "text": "How are you?"
+  },
+  {
+   "clip": "0520",
+   "t0": 31.1,
+   "t1": 33.1,
+   "text": "You go Masirah?"
+  },
+  {
+   "clip": "0520",
+   "t0": 33.1,
+   "t1": 34.6,
+   "text": "Can I come with you?"
+  },
+  {
+   "clip": "0520",
+   "t0": 34.75,
+   "t1": 36.3,
+   "text": "Okay, no problem"
+  }
+ ]
+}

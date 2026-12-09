@@ -1,0 +1,305 @@
+{
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "pop_y": 330,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "name": "vo-know-before-oman",
+ "text": "This is everything you need to know about visiting Oman. First, is it safe? This is what I said the moment I landed. In August, it is really, really hot, so be ready for that. To get around, I hitchhiked, and this is how it works. Don't skip Wadi Shab. You cross the water on a little boat, and this is what I'd tell you about the boat guy. After that, it's about a forty-five minute hike, and then roughly a twenty minute swim to the cave. And if you have the time, go to Masirah Island, which took me about six hours of hitchhiking, and then a boat, and this is what I said when I got on. So Oman is safe, hot, and full of people who will stop for you. Follow for more.",
+ "hook": "Visiting Oman?",
+ "hook_key": "OMAN",
+ "inserts": [
+  {
+   "after": "the moment I landed",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091400_0315_D.MP4",
+   "in": 0.5,
+   "dur": 4.5,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 2.48,
+     "text": "Oman is a safe country,"
+    },
+    {
+     "t0": 2.48,
+     "t1": 3.0,
+     "text": "I think,"
+    },
+    {
+     "t0": 3.0,
+     "t1": 3.46,
+     "text": "so we're gonna hitchhike"
+    },
+    {
+     "t0": 3.46,
+     "t1": 4.22,
+     "text": "out of the airport."
+    }
+   ],
+   "why": "SYNC 1: Tal leaving the airport: Oman is a safe country, I think (Groq 0.60-4.72; his own hedge kept)"
+  },
+  {
+   "after": "this is how it works",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132718_0500_D.MP4",
+   "in": 0.65,
+   "dur": 7.9,
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 1.27,
+     "text": "When you're hitchhiking"
+    },
+    {
+     "t0": 1.27,
+     "t1": 3.07,
+     "text": "in a country that doesn't speak English,"
+    },
+    {
+     "t0": 3.07,
+     "t1": 5.83,
+     "text": "you gotta not speak to them with words,"
+    },
+    {
+     "t0": 6.21,
+     "t1": 6.51,
+     "text": "kind of,"
+    },
+    {
+     "t0": 6.51,
+     "t1": 7.63,
+     "text": "and just tell them where you're going."
+    }
+   ],
+   "why": "SYNC 2: Tal on the road: in a country that does not speak English, tell them where you're going (Groq 0.72-8.28)"
+  },
+  {
+   "after": "about the boat guy",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145316_0373_D.MP4",
+   "in": 4.95,
+   "dur": 3.4,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.03,
+     "text": "If you're coming here to Wadi,"
+    },
+    {
+     "t0": 1.03,
+     "t1": 2.13,
+     "text": "you gotta come with this guy."
+    },
+    {
+     "t0": 2.13,
+     "t1": 3.09,
+     "text": "Best tour guide."
+    }
+   ],
+   "why": "SYNC 3: Tal with the Wadi Shab boatman (Groq 5.00-8.04)"
+  },
+  {
+   "after": "when I got on",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816155225_0523_D.MP4",
+   "in": 0.3,
+   "dur": 5.9,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 2.2,
+     "text": "I have successfully hitchhiked a boat"
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.16,
+     "text": "in Oman"
+    },
+    {
+     "t0": 3.16,
+     "t1": 5.04,
+     "text": "and there's camels on the boat too,"
+    },
+    {
+     "t0": 5.04,
+     "t1": 5.62,
+     "text": "coming with us."
+    }
+   ],
+   "why": "SYNC 4: Tal on the cargo boat with camels to Masirah Island (Groq 0.36-5.92)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815114331_0356_D.MP4",
+   "in": 3.0,
+   "why": "HOOK + face anchor: Tal talking on the road in Oman, palms behind him"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815113835_0352_D.MP4",
+   "in": 3.0,
+   "at": "First, is it safe",
+   "why": "Tal hitchhiking at the roadside"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815091400_0315_D.MP4",
+   "in": 0.5,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815113815_0351_D.MP4",
+   "in": 3.0,
+   "at": "In August",
+   "why": "the empty hot road, hand out"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132842_0502_D.MP4",
+   "in": 6.0,
+   "at": "To get around",
+   "why": "hitchhiking on an empty road"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132718_0500_D.MP4",
+   "in": 0.65,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815144647_0366_D.MP4",
+   "in": 5.0,
+   "at": "Don't skip Wadi Shab",
+   "why": "arriving at the Wadi Shab car park under the bridge"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145636_0375_D.MP4",
+   "in": 8.0,
+   "at": "You cross the water",
+   "why": "the little boat across the water"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815145316_0373_D.MP4",
+   "in": 4.95,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815150353_0379_D.MP4",
+   "in": 5.0,
+   "at": "After that, it's about",
+   "why": "Tal in the canyon"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815153214_0385_D.MP4",
+   "in": 4.0,
+   "at": "and then roughly a twenty",
+   "why": "Tal swimming in the green water"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816145823_0520_D.MP4",
+   "in": 8.0,
+   "at": "And if you have the time",
+   "why": "the port and the cargo ship"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816145307_0518_D.MP4",
+   "in": 10.0,
+   "at": "which took me about six",
+   "why": "another hitchhiked ride on the road"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816162155_0531_D.MP4",
+   "in": 8.0,
+   "at": "and then a boat",
+   "why": "Tal on the cargo ship"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816155225_0523_D.MP4",
+   "in": 0.3,
+   "why": "SYNC 4"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816155309_0524_D.MP4",
+   "in": 12.0,
+   "at": "So Oman is safe",
+   "why": "Tal at the ship rail, sea behind"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816162228_0532_D.MP4",
+   "in": 10.0,
+   "at": "Follow for more",
+   "why": "close: Tal looking out to sea"
+  }
+ ],
+ "pops": [
+  {
+   "at": "really, really hot",
+   "text": "HOT",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "forty-five minute hike",
+   "text": "45 MIN HIKE",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "twenty minute swim",
+   "text": "20 MIN SWIM",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "about six hours",
+   "text": "6 HOURS",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "at": "really, really hot",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "forty-five minute hike",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  },
+  {
+   "at": "twenty minute swim",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  },
+  {
+   "at": "about six hours",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  }
+ ],
+ "allow_short": true
+}

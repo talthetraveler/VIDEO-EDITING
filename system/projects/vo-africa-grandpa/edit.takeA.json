@@ -1,0 +1,280 @@
+{
+ "name": "vo-africa-grandpa",
+ "script": "vo-scripts-FINAL.md #19, re-told in v5 past tense with 3 live syncs added (176 agencies, they said yes, the cheetah, the helicopter surprise). PRIVATE-RULES: nothing says who his family are; no names on screen. copy_83487 (Malaysia call) has burned captions, so it is NOT used. 'Grandpa had never been to Africa' cut for length.",
+ "text": "What happens if you take your eighty-two-year-old grandpa to Africa without booking a single hotel? It started when a guy I'd met in Malaysia asked me to plan a trip to Africa for him and his dad, so I wrote to safari companies, offering videos. So then I called my grandpa, then my mom, then my dad. The two of us flew to Ethiopia a day early, with no plan, and a family in the street waved us into their home and put a big round of their flatbread in front of him. That night I sat him down in a hotel lobby and skated off to find us a bed, offering one video. Then we went on safari in Tanzania. After a full day of safari, I found him working out. At a school, the kids lined up to greet him, and they kept saying respect. But then I realised I hadn't booked anything for Victoria Falls, so I called places off Google until two in the morning. By the end, we had an apartment, and a helicopter. So I put a blindfold on him at the helipad, and when it came off, he was about to fly over Victoria Falls. The companies never paid me for those videos. They gave my family a vacation instead. I've made a lot of deals. That's the one I'd keep.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "I took my 82-year-old grandpa across Africa",
+ "hook_key": "82-YEAR-OLD",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "two in the morning",
+   "text": "2 AM",
+   "color": "yellow",
+   "dur": 1.1
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "offering videos",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0002.MP4",
+   "in": 10.72,
+   "dur": 7.76,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.2,
+     "text": "After reaching out"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.76,
+     "text": "to 176 different"
+    },
+    {
+     "t0": 2.76,
+     "t1": 4.3,
+     "text": "tour agencies in Tanzania,"
+    },
+    {
+     "t0": 4.3,
+     "t1": 6.2,
+     "text": "I was able to get a free safari"
+    },
+    {
+     "t0": 6.2,
+     "t1": 7.76,
+     "text": "for six days."
+    }
+   ]
+  },
+  {
+   "after": "offering one video",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0067.MP4",
+   "in": 0.6,
+   "dur": 2.85,
+   "caps": [
+    {
+     "t0": 0.6,
+     "t1": 2.0,
+     "text": "I can't believe they said yes."
+    },
+    {
+     "t0": 2.0,
+     "t1": 2.85,
+     "text": "That's crazy."
+    }
+   ]
+  },
+  {
+   "after": "on safari in Tanzania",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0463.MP4",
+   "in": 0.0,
+   "dur": 3.2,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.2,
+     "text": "I cannot believe a cheetah"
+    },
+    {
+     "t0": 1.2,
+     "t1": 3.2,
+     "text": "just jumped on our car, bro."
+    }
+   ]
+  },
+  {
+   "after": "and a helicopter",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0193.MP4",
+   "in": 0.15,
+   "dur": 6.2,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.3,
+     "text": "Alright, so right now"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.4,
+     "text": "I'm bringing my grandpa"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.5,
+     "text": "on the helicopter tour."
+    },
+    {
+     "t0": 3.5,
+     "t1": 5.35,
+     "text": "He has no idea he's going on the helicopter."
+    },
+    {
+     "t0": 5.35,
+     "t1": 6.2,
+     "text": "It's a surprise."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00363.JPG",
+   "in": 0,
+   "why": "hook: grandpa's face, Addis street"
+  },
+  {
+   "at": "without booking a single",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00372.JPG",
+   "in": 0,
+   "why": "grandpa in the market, no hotel booked"
+  },
+  {
+   "at": "It started when a guy",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/africa drone/DJI_0015.MP4",
+   "in": 0.1,
+   "why": "the Africa trip itself: safari jeep on a dirt road"
+  },
+  {
+   "at": "so I wrote to safari",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/africa drone/DJI_0022.MP4",
+   "in": 1.0,
+   "why": "safari country, elephants on the plain (was VO over his talking selfie)"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0002.MP4",
+   "in": 10.72,
+   "why": "sync: 176 agencies, a free safari for six days - the fact in his words"
+  },
+  {
+   "at": "So then I called my",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0200.MP4",
+   "in": 25.0,
+   "why": "grandpa and family (flash-forward to the helipad)"
+  },
+  {
+   "at": "The two of us flew",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00360.JPG",
+   "in": 0,
+   "why": "grandpa walking Addis with a local (photo)"
+  },
+  {
+   "at": "and a family in the street",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00354.JPG",
+   "in": 0,
+   "why": "the Addis street (photo)"
+  },
+  {
+   "at": "and put a big round",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0056.MP4",
+   "in": 41.0,
+   "why": "the food in front of him, Tal and grandpa in the home"
+  },
+  {
+   "at": "That night I sat him",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00412.JPG",
+   "in": 0,
+   "why": "backpacks in the hotel, the night he went looking for a bed (photo; was his talking selfie)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0067.MP4",
+   "in": 0.6,
+   "why": "sync: they said yes (night, dim)"
+  },
+  {
+   "at": "Then we went on safari",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6667.MP4",
+   "in": 5.26,
+   "why": "on safari, picture runs continuous into the cheetah",
+   "cont": "into"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6667.MP4",
+   "in": 7.6,
+   "why": "the cheetah on the car, with Tal's own line from C0463 over it"
+  },
+  {
+   "at": "After a full day",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0487.MP4",
+   "in": 1.0,
+   "why": "grandpa working out"
+  },
+  {
+   "at": "At a school",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0662.MP4",
+   "in": 4.0,
+   "why": "the school kids in line"
+  },
+  {
+   "at": "But then I realised",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0222.MP4",
+   "in": 12.0,
+   "why": "Victoria Falls itself, the place he hadn't booked"
+  },
+  {
+   "at": "so I called places",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0896.MP4",
+   "in": 2.0,
+   "why": "on the phone to places off Google, 2 AM pop"
+  },
+  {
+   "at": "By the end",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/DCIM/100MSDCF/DSC01384.JPG",
+   "in": 0,
+   "why": "Tal at the helicopter"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0193.MP4",
+   "in": 0.15,
+   "why": "sync: the helicopter surprise, Tal and grandpa on camera - the turn"
+  },
+  {
+   "at": "So I put a blindfold",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0195.MP4",
+   "in": 2.0,
+   "why": "the blindfold at the helipad"
+  },
+  {
+   "at": "he was about to fly",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0222.MP4",
+   "in": 1.0,
+   "why": "Victoria Falls from the air"
+  },
+  {
+   "at": "The companies never paid",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/DCIM/100MSDCF/DSC01390.JPG",
+   "in": 0,
+   "why": "the family at the helicopter - the vacation"
+  },
+  {
+   "at": "I've made a lot",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0200.MP4",
+   "in": 28.0,
+   "why": "close on grandpa's face at the helipad, ends on the line"
+  }
+ ],
+ "gfx_plan": "After the re-voice: replace shot 'so I wrote to safari' (DJI_0022) with gfx-kit phone-scroll-list (number 176, label TOUR AGENCIES / MESSAGED IN TANZANIA, blur_names true), duration = that shot's span + 0.10; it lands right before his own 176 sync (C0002), exactly as the README example. Add its sfx stem (off -0.06, len = duration + 0.8).",
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>"
+}

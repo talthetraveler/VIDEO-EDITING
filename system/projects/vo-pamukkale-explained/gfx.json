@@ -1,0 +1,89 @@
+[
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6953.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_open.mp4",
+  "dur": 5.0,
+  "z0": 1.0,
+  "z1": 1.07
+ },
+ {
+  "kind": "arrow",
+  "src": "A:/COPY 12/Turkey/drone clipas/DJI_0973.MP4",
+  "ss": 1.0,
+  "dur": 5.0,
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_terraces.mp4",
+  "arrow": {
+   "ax": 560,
+   "ay": 1150,
+   "dir": "ur",
+   "t": 0.3
+  }
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6929.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_shoes.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ },
+ {
+  "kind": "arrow",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6919.MP4",
+  "ss": 0.3,
+  "dur": 4.5,
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_theater.mp4",
+  "arrow": {
+   "ax": 450,
+   "ay": 900,
+   "dir": "ur",
+   "t": 0.3
+  }
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6903.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_antique.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ },
+ {
+  "kind": "arrow",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6902.MP4",
+  "ss": 0.0,
+  "dur": 2.95,
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_columns.mp4",
+  "arrow": {
+   "ax": 720,
+   "ay": 1300,
+   "dir": "ur",
+   "t": 0.3
+  }
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6925.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_sun.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6933.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_crowd.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6946.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/pam_close.mp4",
+  "dur": 4.5,
+  "z0": 1.0,
+  "z1": 1.07
+ }
+]

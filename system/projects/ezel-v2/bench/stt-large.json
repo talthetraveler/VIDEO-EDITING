@@ -1,0 +1,420 @@
+{
+ "language": "English",
+ "duration": 38.733312,
+ "segments": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "You look well better, honestly. Thank you very much.",
+   "avg_logprob": -0.419,
+   "no_speech_prob": 0.161
+  },
+  {
+   "start": 14,
+   "end": 16,
+   "text": "Do you feel yourself? I feel so much better bro.",
+   "avg_logprob": -0.419,
+   "no_speech_prob": 0.161
+  },
+  {
+   "start": 16,
+   "end": 19,
+   "text": "Are you excited to see yourself? I am actually, yeah.",
+   "avg_logprob": -0.419,
+   "no_speech_prob": 0.161
+  },
+  {
+   "start": 22,
+   "end": 25,
+   "text": "If you don't like it let me know, yeah? I will.",
+   "avg_logprob": -0.419,
+   "no_speech_prob": 0.161
+  },
+  {
+   "start": 25,
+   "end": 27,
+   "text": "Yeah man, banging that bro.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 27,
+   "end": 27.5,
+   "text": "Yeah?",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 27.5,
+   "end": 28,
+   "text": "Yeah.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 28,
+   "end": 29,
+   "text": "Sound bomb.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 29,
+   "end": 29.5,
+   "text": "You feel better?",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 29.5,
+   "end": 31,
+   "text": "I feel a lot better man.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 31,
+   "end": 32,
+   "text": "Appreciate it, thank you.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  },
+  {
+   "start": 32,
+   "end": 33,
+   "text": "No problem.",
+   "avg_logprob": -0.423,
+   "no_speech_prob": 0.15
+  }
+ ],
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 5.62
+  },
+  {
+   "word": "look",
+   "start": 5.62,
+   "end": 7.48
+  },
+  {
+   "word": "well",
+   "start": 7.48,
+   "end": 7.5
+  },
+  {
+   "word": "better,",
+   "start": 7.5,
+   "end": 7.52
+  },
+  {
+   "word": "honestly.",
+   "start": 7.52,
+   "end": 7.54
+  },
+  {
+   "word": "Thank",
+   "start": 7.54,
+   "end": 7.56
+  },
+  {
+   "word": "you",
+   "start": 7.56,
+   "end": 7.58
+  },
+  {
+   "word": "very",
+   "start": 7.58,
+   "end": 7.6
+  },
+  {
+   "word": "much.",
+   "start": 7.6,
+   "end": 7.62
+  },
+  {
+   "word": "Do",
+   "start": 13.9,
+   "end": 14.08
+  },
+  {
+   "word": "you",
+   "start": 14.08,
+   "end": 14.1
+  },
+  {
+   "word": "feel",
+   "start": 14.1,
+   "end": 14.28
+  },
+  {
+   "word": "yourself?",
+   "start": 14.28,
+   "end": 14.78
+  },
+  {
+   "word": "I",
+   "start": 14.78,
+   "end": 15.08
+  },
+  {
+   "word": "feel",
+   "start": 15.08,
+   "end": 15.26
+  },
+  {
+   "word": "so",
+   "start": 15.26,
+   "end": 15.58
+  },
+  {
+   "word": "much",
+   "start": 15.58,
+   "end": 15.78
+  },
+  {
+   "word": "better",
+   "start": 15.78,
+   "end": 16.08
+  },
+  {
+   "word": "bro.",
+   "start": 16.08,
+   "end": 16.44
+  },
+  {
+   "word": "Are",
+   "start": 16.36,
+   "end": 16.6
+  },
+  {
+   "word": "you",
+   "start": 16.6,
+   "end": 16.62
+  },
+  {
+   "word": "excited",
+   "start": 16.62,
+   "end": 16.9
+  },
+  {
+   "word": "to",
+   "start": 16.9,
+   "end": 17.06
+  },
+  {
+   "word": "see",
+   "start": 17.06,
+   "end": 17.2
+  },
+  {
+   "word": "yourself?",
+   "start": 17.2,
+   "end": 17.58
+  },
+  {
+   "word": "I",
+   "start": 17.58,
+   "end": 17.72
+  },
+  {
+   "word": "am",
+   "start": 17.72,
+   "end": 17.92
+  },
+  {
+   "word": "actually,",
+   "start": 17.92,
+   "end": 18.38
+  },
+  {
+   "word": "yeah.",
+   "start": 18.38,
+   "end": 19.26
+  },
+  {
+   "word": "If",
+   "start": 21.98,
+   "end": 22.42
+  },
+  {
+   "word": "you",
+   "start": 22.42,
+   "end": 22.48
+  },
+  {
+   "word": "don't",
+   "start": 22.48,
+   "end": 22.6
+  },
+  {
+   "word": "like",
+   "start": 22.6,
+   "end": 22.86
+  },
+  {
+   "word": "it",
+   "start": 22.86,
+   "end": 23.02
+  },
+  {
+   "word": "let",
+   "start": 23.02,
+   "end": 23.06
+  },
+  {
+   "word": "me",
+   "start": 23.06,
+   "end": 23.2
+  },
+  {
+   "word": "know,",
+   "start": 23.2,
+   "end": 23.38
+  },
+  {
+   "word": "yeah?",
+   "start": 23.38,
+   "end": 23.6
+  },
+  {
+   "word": "I",
+   "start": 23.6,
+   "end": 23.74
+  },
+  {
+   "word": "will.",
+   "start": 23.74,
+   "end": 25.38
+  },
+  {
+   "word": "Yeah",
+   "start": 25.34,
+   "end": 25.56
+  },
+  {
+   "word": "man,",
+   "start": 25.56,
+   "end": 26.32
+  },
+  {
+   "word": "banging",
+   "start": 26.32,
+   "end": 26.74
+  },
+  {
+   "word": "that",
+   "start": 26.74,
+   "end": 26.96
+  },
+  {
+   "word": "bro.",
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "word": "Yeah?",
+   "start": 26.5,
+   "end": 27.52
+  },
+  {
+   "word": "Yeah.",
+   "start": 27.28,
+   "end": 28.38
+  },
+  {
+   "word": "Sound",
+   "start": 28.32,
+   "end": 28.78
+  },
+  {
+   "word": "bomb.",
+   "start": 28.78,
+   "end": 28.96
+  },
+  {
+   "word": "You",
+   "start": 28.5,
+   "end": 29.08
+  },
+  {
+   "word": "feel",
+   "start": 29.08,
+   "end": 29.3
+  },
+  {
+   "word": "better?",
+   "start": 29.3,
+   "end": 29.64
+  },
+  {
+   "word": "I",
+   "start": 29.66,
+   "end": 29.94
+  },
+  {
+   "word": "feel",
+   "start": 29.94,
+   "end": 30.02
+  },
+  {
+   "word": "a",
+   "start": 30.02,
+   "end": 30.28
+  },
+  {
+   "word": "lot",
+   "start": 30.28,
+   "end": 30.36
+  },
+  {
+   "word": "better",
+   "start": 30.36,
+   "end": 30.68
+  },
+  {
+   "word": "man.",
+   "start": 30.68,
+   "end": 31.48
+  },
+  {
+   "word": "Appreciate",
+   "start": 30.7,
+   "end": 31.28
+  },
+  {
+   "word": "it,",
+   "start": 31.28,
+   "end": 31.5
+  },
+  {
+   "word": "thank",
+   "start": 31.5,
+   "end": 31.7
+  },
+  {
+   "word": "you.",
+   "start": 31.7,
+   "end": 31.9
+  },
+  {
+   "word": "No",
+   "start": 31.5,
+   "end": 32.12
+  },
+  {
+   "word": "problem.",
+   "start": 32.12,
+   "end": 33.48
+  }
+ ],
+ "provider": "groq",
+ "model": "whisper-large-v3",
+ "rate_limit": {
+  "remaining_requests": "199999",
+  "remaining_seconds": null,
+  "reset": "432ms"
+ },
+ "elapsed_s": 1.01
+}

@@ -1,0 +1,35 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/windsorlife-hug2.jpg",
+   "pos": "50% 20%",
+   "kicker": "MD Motivator",
+   "head": "He quit medical school\n[to give hugs to strangers]",
+   "body": "*Zachery Dereniowski* stood blindfolded on Canadian street corners offering flowers and hugs. Today his kindness videos reach [tens of millions] of followers.",
+   "credit": "Photo: Windsor Life magazine, courtesy of MDMotivator (early street video, c. 2020-21)"
+  },
+  {
+   "photo": "photos/windsorlife-contents.jpg",
+   "pos": "50% 25%",
+   "kicker": "The low point",
+   "head": "He was alone in Sydney\n[and ready to quit]",
+   "body": "Pandemic lockdown, a breakup and a torn ACL left him isolated in medical school. He has said two strangers who sat and listened outside the Opera House changed his life.",
+   "credit": "Later photograph, Windsor, Ontario - not from Sydney - Windsor Life, courtesy of MDMotivator"
+  },
+  {
+   "photo": "photos/windsorlife-hug1.jpg",
+   "pos": "50% 60%",
+   "kicker": "The turn",
+   "head": "A man in a wheelchair\n[gave him a quarter]",
+   "body": "In Harlem he asked a stranger named Michael for a quarter for the bus. Michael gave it. Zach's followers later raised about [$100,000] for him.",
+   "credit": "Street hug from his early videos - face not visible, Harlem not confirmed - Windsor Life"
+  },
+  {
+   "final": true,
+   "head": "Kindness\nis [cool.]",
+   "size": 170,
+   "body": "His nonprofit, Kindness Is Cool, says it has given away nearly $10 million to people in need."
+  }
+ ]
+}

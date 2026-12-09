@@ -1,0 +1,156 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  }
+ ],
+ "title": "HE IS FROM NIGERIA 🇳🇬\nAND LIVES IN ISRAEL 🇮🇱",
+ "captionKeys": [
+  "Nigerian",
+  "2010",
+  "Christian",
+  "amazing",
+  "safe",
+  "problem",
+  "free",
+  "democracy",
+  "security",
+  "white",
+  "love",
+  "smile",
+  "racism",
+  "meet you"
+ ],
+ "beats": [
+  [
+   "local-ec0eb48f2d6e1895",
+   0.242,
+   6.479,
+   0.5,
+   "Hey, excuse me. Sorry, brother. Are you from Israel? No, actually I'm Nigerian.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   6.442,
+   10.332,
+   0.5,
+   "Oh, nice to meet you. Nice to meet you. How long have you been in Israel for? Since 2010.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   10.641,
+   12.96,
+   0.5,
+   "Wow, and are you Jewish? No, I'm a Christian.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   12.881,
+   16.609,
+   0.5,
+   "And even though you're a Christian, what is it like being in Israel? It is amazing.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   16.54,
+   19.339,
+   0.5,
+   "You feel safe as a Christian in Israel? Very, very safe.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   19.46,
+   29.5,
+   0.5,
+   "A lot of people don't know that in Israel you can be Christian and it's safe. Well, that's their problem because as a Christian, I feel very safe. And I believe that a lot of my Christian brothers here share the same sentiment.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   52.66,
+   62.165,
+   0.5,
+   "And today, were you surprised to see this gay pride festival? I wasn surprised because I know Israel is a place where you free There is democracy here freedom to do anything",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   71.17,
+   84.63,
+   0.5,
+   "what's their favorite part about Israel? My favorite part, first of all, is the security. Israel doesn't care if you're black, if you're white. It doesn't matter who you are. You're secure, first of all. And also the love and the acceptance from every person.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   84.591,
+   88.772,
+   0.5,
+   "everybody you meet in the street ask for directions with a smile really they help you",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   110.473,
+   112.77,
+   0.5,
+   "You don't feel any racism in Israel as a Christian?",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   112.692,
+   118.58,
+   0.5,
+   "As a Christian, no. Really? If I feel racism, it's an individual thing. Not because I'm a Christian.",
+   null,
+   {}
+  ],
+  [
+   "local-ec0eb48f2d6e1895",
+   119.371,
+   121.567,
+   0.5,
+   "Amazing, bro. Nice to meet you. Thank you very much.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_NIGERIA_V1.mp4"
+}

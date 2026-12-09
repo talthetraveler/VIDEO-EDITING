@@ -1,0 +1,109 @@
+{
+ "name": "interaction-cuba-giving-2",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A bag of donations from the US walked up to a farm family in the Cuban mountains: batteries, clothes, a backpack. Tal says plainly there is no more medicine, and promises to bring it next time. The grandmother's smile closes it.",
+ "title": "I brought a bag of donations to a family in the Cuban mountains 🇨🇺",
+ "title_lines": [
+  "I brought a bag of donations",
+  "to a family in the Cuban mountains"
+ ],
+ "title_options": [
+  "pov: you walk into a farm in Cuba with a bag of things they can't get 🇨🇺",
+  "in Cuba they have almost nothing, so I came with a bag 🇨🇺"
+ ],
+ "post_caption": "Something is something.",
+ "flag": "cuba",
+ "src": {
+  "C0339": "A:/COPY 12/cuba/sony clips/C0339.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0339",
+   "in": 8.95,
+   "out": 19.4,
+   "x": 0.5,
+   "why": "hook: a bag full of donations, going to give it to the guy I visited, then the mountains",
+   "say": [
+    "And now we got a bag",
+    "full of donations",
+    "and I'm gonna go give it",
+    "to this guy that I visited earlier.",
+    "And then I'm going to",
+    "the other guy in the mountains.",
+    "Let's go."
+   ]
+  },
+  {
+   "clip": "C0339",
+   "in": 35.4,
+   "out": 44.2,
+   "x": 0.5,
+   "why": "arriving at the house: a donation for your family",
+   "say": [
+    "How are you? All good?",
+    "Nice to meet you.",
+    "I have a donation",
+    "for your family.",
+    "It's for you."
+   ]
+  },
+  {
+   "clip": "C0339",
+   "in": 52.2,
+   "out": 58.2,
+   "x": 0.5,
+   "why": "batteries and shirts",
+   "say": [
+    "There are batteries",
+    "for you,",
+    "shirts."
+   ]
+  },
+  {
+   "clip": "C0339",
+   "in": 59.9,
+   "out": 65.8,
+   "x": 0.5,
+   "why": "a shirt for you and your family",
+   "say": [
+    "This is a shirt",
+    "for you and your family."
+   ]
+  },
+  {
+   "clip": "C0339",
+   "in": 97.4,
+   "out": 107.4,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in: the backpack, and her answer, how beautiful",
+   "orig": "Y esa mochila es tambien para ti, para ayudar con las cosas. Eso puedo guardar para cuando venga al hospital. Que bonita.",
+   "say": [
+    "And that backpack",
+    "is also for you,",
+    "to help with things.",
+    "I can keep that for",
+    "when I come to the hospital.",
+    "How beautiful."
+   ]
+  },
+  {
+   "clip": "C0339",
+   "in": 113.4,
+   "out": 119.8,
+   "x": 0.5,
+   "why": "no more medicine now, but I will bring more when I come back",
+   "orig": "Ahora, perdon, no hay mas medicina, pero si yo regreso, yo voy con mas medicina.",
+   "say": [
+    "Sorry, there is no more",
+    "medicine right now,",
+    "but if I come back,",
+    "I will bring more medicine."
+   ]
+  }
+ ]
+}

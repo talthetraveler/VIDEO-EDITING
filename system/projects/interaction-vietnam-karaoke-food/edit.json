@@ -1,0 +1,89 @@
+{
+ "name": "interaction-vietnam-karaoke-food",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Kindness passed on: Tal gives the food a Vietnamese family gave him to a group singing karaoke at Tet (daytime, not night: the frames are daylight). Sequel to interaction-vietnam-tet (the family who fed him). FIX 2026-11-10: (1) order is now the capture order by iPhone file number, 8565 -> 8566 -> 8568 (the 'made' tags run backwards and cannot be trusted); the old ending put 8565's 'Oh, thank you, thank you' after the food, but 8565 was filmed BEFORE he brought the food, so it read as a thank-you for food it was not; it now opens the reel as the greeting it was. (2) captions no independent pass heard are gone: 'Take it, take it', 'They're all asking for some taste' (one engine heard 'success', the other 'six cents': left uncaptioned), 'Ah, okay, okay', 'Okay, okay'. (3) 'Number one, Vietnam!' with the man's thumbs-up close face is back in. 8565 is stored sideways and is rotated upright.",
+ "title": "pov: a family gave you food in Vietnam, so you give it to strangers singing karaoke 🇻🇳",
+ "title_lines": [
+  "pov: a family fed you in Vietnam, so you give",
+  "the food to strangers singing karaoke"
+ ],
+ "title_options": [
+  "I passed on the food I was given in Vietnam 🇻🇳",
+  "pov: a family gave you food in Vietnam, so you give it to strangers singing karaoke 🇻🇳",
+  "Kindness at New Year in Vietnam 🇻🇳"
+ ],
+ "post_caption": "Someone fed me, so I passed it on.",
+ "flag": "vietnam",
+ "src": {
+  "8566": "A:/COPY 12/Vietnam/iphone clips/IMG_8566.MP4",
+  "8568": "A:/COPY 12/Vietnam/iphone clips/IMG_8568.MP4",
+  "8565": "A:/COPY 12/Vietnam/iphone clips/IMG_8565.MP4"
+ },
+ "beats": [
+  {
+   "clip": "8565",
+   "in": 0.0,
+   "out": 2.6,
+   "rotate": 270,
+   "why": "hook: frame 1 is the man's face close, 'Happy New Year, bro!'. First in capture order (IMG number), so it opens as the greeting it was",
+   "say": [
+    "Happy New Year, bro!"
+   ]
+  },
+  {
+   "clip": "8566",
+   "in": 3.2,
+   "out": 10.58,
+   "why": "he pulled over at the karaoke and gives them the food the other family gave him. Out in the dip after 'for you' (energy -36 dB at 10.56), before 'Oh, f***' (10.72-11.0, located by an isolated Groq pass)",
+   "say": [
+    "I pulled over right here",
+    "These people are doing some karaoke",
+    "And the same food",
+    "that the other family gave me",
+    "I'm gonna give to them",
+    "For you,",
+    "for you"
+   ]
+  },
+  {
+   "clip": "8566",
+   "in": 11.05,
+   "out": 13.8,
+   "why": "'Number one! Number one, Vietnam!' with the man's thumbs-up close face. Starts in the dip after the swear (-45 dB at 11.04)",
+   "say": [
+    "Number one!",
+    "Number one, Vietnam!"
+   ]
+  },
+  {
+   "clip": "8566",
+   "in": 16.3,
+   "out": 21.4,
+   "why": "'I bring for you food', the man reaches for the bag",
+   "say": [
+    "I bring for you food",
+    "Okay, wait, wait",
+    "No problem"
+   ]
+  },
+  {
+   "clip": "8568",
+   "in": 0.0,
+   "out": 9.0,
+   "why": "they try it: 'Have some. It's very good.' Ends on the food being shared, the warmest second",
+   "say": [
+    "I eat, I eat",
+    "Don't worry",
+    "Good",
+    "For you, for you",
+    "Have some",
+    "It's very good"
+   ]
+  }
+ ]
+}

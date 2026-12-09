@@ -1,0 +1,17 @@
+# Geeta and the Edhi Foundation - sources
+Facts
+- Deaf and mute, about 11, crossed into Pakistan; found by Pakistan border troops alone; handed to Edhi Foundation (a charity running homes for orphans), named Geeta; accounts of how she crossed differ; flew to New Delhi 26 Oct 2015, aged 23, after ~12 years; "I am very happy" etc.; Salman Khan film Bajrangi Bhaijaan helped accelerate action; India declared her a citizen in Aug 2015: https://www.cbsnews.com/news/woman-named-geeta-back-in-india-12-years-after-straying-into-pakistan/ (CBS/AP, 26 Oct 2015)
+- 13 years stay, Faisal Edhi: stayed 13 years, time to go home; early 20s; Reuters photo credits: https://www.nbcnews.com/news/world/geeta-returns-india-13-years-after-wandering-across-border-n451356
+- Escorted to Delhi by Bilquis Edhi, Saba and Saad Edhi; Faisal Edhi: "She is not really separating from us"; "After all, she is an Indian citizen"; Modi thanked the Edhi family and announced Rs 10 million: https://www.dawn.com/news/1215497
+- Packed gifts in Karachi (sari for mother, clothes for 7 brothers and 4 sisters), gold jewellery set from Bilquis Edhi, silver set from Faisal Edhi on Raksha Bandhan; five Edhi family members accompanied her; "stranded 13 years": https://tribune.com.pk/story/979125/entertainment (Yusra Salim, 26 Oct 2015)
+- Edhi Foundation declined Modi's Rs 1 crore (reported also as Rs 10 million / ~$150,000): "principles and dignity"; spokesman Anwar Kazmi: not policy to take donations from heads of state; same care as other children: https://www.dawn.com/news/1215734/edhi-declines-indian-pm-modis-donation
+- 2021: Pakistani media citing Bilquis Edhi said she was reunited with her mother in Maharashtra; Indian report cautious ("may have ended"); NO DNA test done as of 12 Mar 2021: https://gulfnews.com/world/asia/india/repatriated-from-pakistan-hearing-impaired-geeta-reunited-with-mother-1.1615532558577
+- Sources disagree: age at crossing 9-11; years in Pakistan 12-13; Bilquis said found at a railway station (Gulf News); used cautious "about 11 / about 12 years / 12 or 13".
+Photos
+- President-Mukherjee-Edhi-officials-2.jpg (cover): https://commons.wikimedia.org/wiki/File:Ms._Geeta_along_with_the_officials_from_Edhi_Foundation,_meeting_the_President,_Shri_Pranab_Mukherjee,_at_Rashtrapati_Bhavan,_in_New_Delhi_on_October_27,_2015_(1).jpg - caption names Geeta; Government of India, GODL-India. 1920x1449.
+- PM-Modi-Geeta-2.jpg: https://commons.wikimedia.org/wiki/File:Ms._Geeta,_a_differently-abled_Indian_woman_who_accidentally_crossed_over_to_Pakistan,_a_decade_ago,_meeting_the_Prime_Minister,_Shri_Narendra_Modi_after_her_return_to_India_(1).jpg - PMO India, GODL-India. 1920x1048.
+- (unused, same event) President-Mukherjee-Edhi-officials-1.jpg, PM-Modi-Geeta-1.jpg, PM-Modi-Geeta-3.jpg - Commons, GODL-India.
+- reuters-arrival-delhi.jpg: CBS News page above (Reuters, 26 Oct 2015; red tunic/scarf matches CBS text). Only 1200x630.
+- express-tribune-packing.jpg: https://i.tribune.com.pk/media/images/979125-geeta-1445817737/979125-geeta-1445817737-640x480.webp from the Express Tribune article above ("PHOTO: EXPRESS"). Only 640x425 (LOW RES).
+- edhi-bilquis-afp-2004.jpg, edhi-with-girls-ap.jpg: NPR https://www.npr.org/sections/parallels/2016/07/08/485279862/abdul-sattar-edhi-known-as-pakistans-mother-teresa-dies-at-88 (AFP / AP); reused from system/projects/carousels/abdul-sattar-edhi. Neither shows Geeta.
+- Rejected: Bilquis Edhi (cropped) Commons file (462x518 too small).

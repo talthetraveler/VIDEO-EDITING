@@ -1,0 +1,88 @@
+{
+ "name": "interaction-india-cow-poop",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A temple in India: he gets a mark on his forehead, asks what it is, and the answer is cow poop. His reaction is the joke. Tal asked for this scene by name.",
+ "title": "the temple put this on my forehead. then I asked what it was 🇮🇳",
+ "title_lines": [
+  "the temple put this on my forehead.",
+  "then I asked what it was"
+ ],
+ "title_options": [
+  "pov: you ask what they put on your forehead at a temple in India 🇮🇳",
+  "this is cow poop? 🇮🇳"
+ ],
+ "post_caption": "This is cow poop?",
+ "flag": "india",
+ "src": {
+  "0996": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0996.MP4",
+  "0997": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0997.MP4",
+  "0999": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0999.MP4",
+  "0001": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0001.MP4",
+  "0002": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0002.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0002",
+   "in": 1.92,
+   "out": 7.9,
+   "why": "cold open per Tal: 'this is cow poop?' yes, it will cure it",
+   "say": [
+    "No, this is cow poop?",
+    "Yes.",
+    "And this is like",
+    "it will cure it."
+   ]
+  },
+  {
+   "clip": "0996",
+   "in": 1.55,
+   "out": 7.6,
+   "why": "how it started: entering the temple where cameras are not allowed",
+   "say": [
+    "So I'm entering the temple right now.",
+    "No phones or cameras allowed,",
+    "but I'm gonna do it."
+   ]
+  },
+  {
+   "clip": "0997",
+   "in": 0.0,
+   "out": 3.5,
+   "why": "a local offers to teach him to pray",
+   "say": [
+    "Thank you, bro.",
+    "You can teach me how",
+    "to pray and everything."
+   ]
+  },
+  {
+   "clip": "0999",
+   "in": 0.0,
+   "out": 3.4,
+   "why": "the camera comes out",
+   "say": [
+    "I'm not supposed to be",
+    "with my phone or camera",
+    "right now,",
+    "but here it is."
+   ]
+  },
+  {
+   "clip": "0001",
+   "in": 0.0,
+   "out": 4.62,
+   "why": "the mark is on, he is delighted: clean ending",
+   "say": [
+    "I look good.",
+    "I look a holy guy now.",
+    "Holy, holy.",
+    "Yes."
+   ]
+  }
+ ]
+}

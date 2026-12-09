@@ -1,0 +1,53 @@
+{
+ "name": "interaction-ecuador-warning",
+ "format": "no-money-interaction",
+ "why_this_one": "A person plants the fear, not him: the guide calmly says how remote it is, how long, who is out there, and that nobody knows if he comes back.",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "deint": true,
+ "title": "pov: a jungle guide tells you what could happen 🇪🇨",
+ "title_lines": [
+  "pov: a jungle guide tells",
+  "you what could happen"
+ ],
+ "title_options": [
+  "pov: a jungle guide tells you what could happen 🇪🇨",
+  "You don't know if I come back alive? 🇪🇨",
+  "the most remote jungle in Ecuador 🇪🇨"
+ ],
+ "post_caption": "You don't know if I come back alive? Yes, you don't know.",
+ "flag": "ecuador",
+ "src": {
+  "00325": "A:/COPY 12/Ecuador/sony videos/00325.MTS",
+  "00327": "A:/COPY 12/Ecuador/sony videos/00327.MTS",
+  "00328": "A:/COPY 12/Ecuador/sony videos/00328.MTS"
+ },
+ "beats": [
+  {
+   "clip": "00325",
+   "in": 0.0,
+   "out": 17.4,
+   "why": "Right to Bameno: the most remote jungle, eleven or twelve hours. Marcelo line after 17.7 left out"
+  },
+  {
+   "clip": "00327",
+   "in": 0.0,
+   "out": 28.5,
+   "why": "the uncontacted territory, in the guide's own words. Family story from 29 s left out"
+  },
+  {
+   "clip": "00328",
+   "in": 0.0,
+   "out": 6.45,
+   "why": "the ending: you don't know if I come back alive? Yes, you don't know"
+  }
+ ],
+ "fix": {},
+ "drop": [],
+ "tal_notes": [
+  "2026-11-08 Tal: keep the guide's 'if they see you, they spear you' line. Bameyno -> Bameno (place name) for the final."
+ ]
+}

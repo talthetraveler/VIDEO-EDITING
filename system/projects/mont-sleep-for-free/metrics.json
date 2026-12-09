@@ -1,0 +1,28 @@
+{
+ "total": 16.03,
+ "cuts": [
+  0.0,
+  1.53,
+  3.07,
+  4.57,
+  6.1,
+  7.63,
+  9.17,
+  10.67,
+  11.93,
+  13.47,
+  16.03
+ ],
+ "beats": [
+  " 0 KEEP copy_3DF30299-7C66-44DC-A36F-984CA722F43A.MOV@6.2 1.53s luma 84 clip 13.0s hdr False | OPENER under the title: the Paolyn houseboat lagoon from above (Philippines)",
+  " 1 KEEP copy_3DF30299-7C66-44DC-A36F-984CA722F43A.MOV@8.72 1.53s luma 67 clip 13.0s hdr False | the Paolyn houseboat (second half of the opener, own shot)",
+  " 2 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MOV@17.9 1.53s luma 117 clip 22.6s hdr False | Wadi Rum dome tent bed (Jordan)",
+  " 3 KEEP copy_B14E0728-83D7-4A4D-8476-A7ED8CC66AFC.MOV@1.5 1.53s luma 134 clip 12.5s hdr False | vineyard cabin hot tub (Georgia)",
+  " 4 KEEP copy_CBAB2B54-1C4F-420F-B3AF-8CD42FE75DB9.MP4@18.7 1.53s luma 69 clip 31.2s hdr False | Ngai Lung homestay valley (Vietnam)",
+  " 5 KEEP copy_F0541C1A-06BD-47FB-B569-98A4436EE43D.MOV@23.59 1.53s luma 145 clip 27.4s hdr False | pool slide (Indonesia)",
+  " 6 KEEP copy_67FFD775-E907-4A87-8815-EDCA2AC75AB3.MOV@6.7 1.53s luma 99 clip 22.9s hdr False | Kas hotel pool and bay (Turkey)",
+  " 7 KEEP copy_12103303-DAFC-49EE-8B4F-41724675D9C0.mov@13.65 1.27s luma 136 clip 22.9s hdr False | Whale Camp on the beach (Oman)",
+  " 8 KEEP copy_0BE56C99-F6A0-451F-9A59-20F567E87E6B.MOV@4.6 1.53s luma 143 clip 15.2s hdr True | dome room (Thailand)",
+  " 9 KEEP copy_49769363-001E-4CEE-9032-8BDD13F7A0D0.MP4@25.4 2.54s luma 123 clip 47.7s hdr False | END: Tal waving from the Trang An homestay (Vietnam)"
+ ]
+}

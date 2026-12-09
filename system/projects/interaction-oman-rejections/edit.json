@@ -1,0 +1,154 @@
+{
+ "name": "interaction-oman-rejections",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "His first morning in Oman, starving: a coffee shop says bye-bye, a restaurant says not now, he says it out loud, 'I got rejected, I'm super hungry', then an owner on the phone says the free meal is not an issue. Ends on his laugh with the food in front of him.",
+ "title": "pov: you land in Oman and every restaurant says no 🇴🇲",
+ "title_lines": [
+  "pov: you land in Oman",
+  "and every restaurant",
+  "says no"
+ ],
+ "title_options": [
+  "pov: you land in Oman and every restaurant says no 🇴🇲",
+  "I got rejected. I'm super hungry 🇴🇲",
+  "finally it worked 🇴🇲"
+ ],
+ "post_caption": "I got rejected a couple of times, but finally it worked.",
+ "flag": "oman",
+ "src": {
+  "0325": "A:/COPY 12/oman/gopro vlog/DJI_20250815100248_0325_D.MP4",
+  "0327": "A:/COPY 12/oman/gopro vlog/DJI_20250815100905_0327_D.MP4",
+  "0329": "A:/COPY 12/oman/gopro vlog/DJI_20250815101224_0329_D.MP4",
+  "0332": "A:/COPY 12/oman/gopro vlog/DJI_20250815101630_0332_D.MP4",
+  "0335": "A:/COPY 12/oman/gopro vlog/DJI_20250815102324_0335_D.MP4",
+  "0339": "A:/COPY 12/oman/gopro vlog/DJI_20250815103608_0339_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0325",
+   "in": 0.36,
+   "out": 2.6,
+   "zoom": 1.0,
+   "x": 0.4,
+   "y": 0.45,
+   "why": "opens inside the first no: the two men at the coffee shop counter, 'Okay, bye bye' as he turns to leave",
+   "say": [
+    "Okay, bye bye."
+   ]
+  },
+  {
+   "clip": "0325",
+   "in": 5.84,
+   "out": 10.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "his face outside, low angle",
+   "say": [
+    "Alright, got my first rejection.",
+    "Now I'm on to the next place."
+   ]
+  },
+  {
+   "clip": "0327",
+   "in": 2.82,
+   "out": 8.9,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the second restaurant. The corpus has the man saying 'No, no, no, no' at the head and 'No here. Come under' after 'It's free'; Groq hears neither, so they are not captioned. Picture is the camera on his lap: weakest shot in the reel",
+   "say": [
+    "I understand.",
+    "I'm asking you.",
+    "I want to make a video here.",
+    "It's free.",
+    "What?"
+   ]
+  },
+  {
+   "clip": "0329",
+   "in": 0.04,
+   "out": 6.2,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "the low point in his own words, face sharp under the blue canopy. Whole file",
+   "say": [
+    "I got rejected.",
+    "Now I gotta go to the next place.",
+    "I'm hungry.",
+    "I'm super hungry."
+   ]
+  },
+  {
+   "clip": "0332",
+   "in": 34.82,
+   "out": 46.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.35,
+   "why": "third place: the staff put the owner on the phone. Tal's pitch, phone at his ear, face sharp. 'Talal' is the name he uses in Oman (cleared, nothing negative around it)",
+   "say": [
+    "So my name is Talal.",
+    "I'm from the United States",
+    "and I work around the world",
+    "and I make videos for\nthe best healthy restaurants.",
+    "And I just arrived\nto your restaurant",
+    "and I love it.",
+    "~I love what you guys do here."
+   ]
+  },
+  {
+   "clip": "0332",
+   "in": 154.62,
+   "out": 166.48,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.35,
+   "why": "the yes, in the owner's voice through the phone. Ends on 'completely okay'; 'because' follows at once, so the tail is short",
+   "say": [
+    "but the reason\nmy price is so low",
+    "is because this\nincludes a free meal.",
+    "Okay, yeah, of course.",
+    "The meal being free,\nit's not an issue.",
+    "Like it's completely okay"
+   ]
+  },
+  {
+   "clip": "0335",
+   "in": 0.0,
+   "out": 6.7,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "his face, hand on his head, laughing. Whole file. Says he is paid: the title never says free or zero",
+   "say": [
+    "That's actually crazy.",
+    "So they're literally paying me",
+    "and I'm getting free food.",
+    "I just got rejected\na couple of times,",
+    "but finally it worked.",
+    "Let's go."
+   ]
+  },
+  {
+   "clip": "0339",
+   "in": 0.0,
+   "out": 9.9,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "the food and the smoothie on the table. Stops on 'I have food', before 'I'm getting paid' and the hitchhiking line",
+   "say": [
+    "Literally like 10 minutes ago,",
+    "I was starving.",
+    "I just arrived to Oman.",
+    "I had no food.",
+    "I had nothing.",
+    "And now everything worked out.",
+    "I have food."
+   ]
+  }
+ ]
+}

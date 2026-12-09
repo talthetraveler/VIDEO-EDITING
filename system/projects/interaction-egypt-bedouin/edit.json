@@ -1,0 +1,66 @@
+{
+"name": "interaction-egypt-bedouin",
+"format": "no-money-interaction",
+"why_this_one": "The whole idea in the host's own broken English: anyone can come here, eat with us, and when they try to leave he says this is guest for home.",
+"layout": "middle",
+"title_style": "pill",
+"title": "pov: you are a tourist in Egypt 🇪🇬",
+"title_lines": [
+"pov: you are a",
+"tourist in Egypt"
+],
+"title_options": [
+"pov: you are a tourist in Egypt 🇪🇬",
+"anyone can come here 🇪🇬",
+"pov: a Bedouin opens his home to you in Egypt 🇪🇬"
+],
+"post_caption": "Anyone can come here, eat with us.",
+"flag": "egypt",
+"title_y": 498,
+"title_hold": 0,
+"src": {
+"C0762": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+"C0764": "A:/COPY 12/Egypt/sony vidoes vlog/C0764.MP4",
+"C0765": "A:/COPY 12/Egypt/sony vidoes vlog/C0765.MP4",
+"C0809": "A:/COPY 12/Egypt/sony vidoes vlog/C0809.MP4",
+"C0811": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4"
+},
+"beats": [
+{
+"clip": "C0762",
+"in": 0.0,
+"out": 3.9,
+"why": "opens on the invite itself at the door"
+},
+{
+"clip": "C0764",
+"in": 0.0,
+"out": 23.0,
+"why": "the question and the answer: open the home for all people"
+},
+{
+"clip": "C0809",
+"in": 11.1,
+"out": 16.0,
+"why": "by the fire, you happy? I'm so happy"
+},
+{
+"clip": "C0765",
+"in": 14.2,
+"out": 24.9,
+"why": "the thank-you, returned. The chocolate and vanilla joke before it is left out"
+},
+{
+"clip": "C0811",
+"in": 0.0,
+"out": 16.2,
+"why": "payoff: they try to leave and he will not have it, this is guest for home"
+}
+],
+"fix": {
+"Yes, this hospital": "Yes, this hospitality",
+"love it, it": "I love it, it",
+"love it, it makes": "I love it, it makes"
+},
+"drop": []
+}

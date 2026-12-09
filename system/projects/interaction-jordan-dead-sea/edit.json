@@ -1,0 +1,93 @@
+{
+ "title": "slept on the Dead Sea beach in Jordan and woke up covered in mud 🇯🇴",
+ "title_lines": [
+  "slept on the Dead Sea beach in Jordan",
+  "and woke up covered in mud"
+ ],
+ "title_options": [
+  "pov: you sleep on the Dead Sea beach in Jordan with no tent 🇯🇴",
+  "I floated in the Dead Sea at sunrise after sleeping on the sand 🇯🇴"
+ ],
+ "post_caption": "No tent, no mattress, no regrets.",
+ "flag": "jordan",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "1891": "A:/COPY 12/Jordan q/goprp VLOG/GX011891.MP4",
+  "1892": "A:/COPY 12/Jordan q/goprp VLOG/GX011892.MP4",
+  "1898": "A:/COPY 12/Jordan q/goprp VLOG/GX011898.MP4"
+ },
+ "why_this_one": "Jordan side only; the footage is his travel partner's GoPro (Tal is the voice he talks to and appears at the end). The border and Israel talk in GX011891 (after 11 s and after 157 s), the 'shouting' complaint, and the swearing are cut. A Jordanian flag is on the truck in GX011898.",
+ "beats": [
+  {
+   "clip": "1891",
+   "in": 0.0,
+   "out": 4.2,
+   "x": 0.45,
+   "why": "hook: first frame his face on the beach, no sleep",
+   "say": [
+    "What a crazy day",
+    "we just slept up there",
+    "in the beach"
+   ]
+  },
+  {
+   "clip": "1891",
+   "in": 85.8,
+   "out": 96.5,
+   "x": 0.45,
+   "why": "the Dead Sea at sunrise, he floats",
+   "say": [
+    "Our shirts are all black",
+    "because of the sand",
+    "and I can feel",
+    "the lightness",
+    "I can float now"
+   ]
+  },
+  {
+   "clip": "1891",
+   "in": 136.4,
+   "out": 150.1,
+   "x": 0.5,
+   "why": "the sun comes up after four freezing hours",
+   "say": [
+    "How beautiful is this world",
+    "Now, finally, the sun",
+    "We've been waiting",
+    "for the sun for four hours",
+    "waiting in the freezing cold",
+    "Here we are"
+   ]
+  },
+  {
+   "clip": "1892",
+   "in": 12.5,
+   "out": 23.2,
+   "x": 0.5,
+   "why": "mud all over him",
+   "say": [
+    "I'm gonna clean up",
+    "clean myself a bit",
+    "my hair",
+    "make sure not to hit my eyes",
+    "just mud all over me"
+   ]
+  },
+  {
+   "clip": "1898",
+   "in": 78.0,
+   "out": 87.0,
+   "x": 0.43,
+   "why": "ends on the invitation home",
+   "say": [
+    "Yo, I guess we just got",
+    "invited to their family house",
+    "People here are very warm",
+    "and there you go, bro"
+   ]
+  }
+ ],
+ "name": "interaction-jordan-dead-sea",
+ "format": "no-money-interaction"
+}

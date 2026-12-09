@@ -1,0 +1,271 @@
+{
+ "_brief": "Tal 2026-11-26: edit his iCloud POV walk-ups in exactly the style of his three reference reels; title 'Meeting a ___ in Israel'.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "luts": {
+  "local-12e9452396c86ce3": "../../assets-luts/iphone-hlg-hable-to-apple.cube",
+  "local-47f01c831bd67688": "../../assets-luts/iphone-hlg-hable-to-apple.cube"
+ },
+ "captionFix": {
+  "Mubeen": "Mubin",
+  "Ikhar": "Echad",
+  "Yaffa": "Jaffa",
+  "canada": "Canada",
+  "pakistan": "Pakistan",
+  "india": "India",
+  "taliban": "Taliban",
+  "9-11": "9/11",
+  "israel": "Israel",
+  "jews": "Jews",
+  "christians": "Christians",
+  "muslims": "Muslims",
+  "haifa": "Haifa",
+  "jerusalem": "Jerusalem"
+ },
+ "pops": [
+  {
+   "beat": 10,
+   "word": "media",
+   "pill": "It's not what you see",
+   "hold": 2.2,
+   "replace": true
+  }
+ ],
+ "title": "POV: MEETING A FORMER\nJIHADI IN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.22,
+ "out": "POV_MUBIN_HOOK_RAW.mp4",
+ "beats": [
+  [
+   "local-12e9452396c86ce3",
+   39.5,
+   42.72,
+   0.5,
+   "it starts with me being a terrorism supporter. You used to support terrorism?",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.454,
+    "y": 0.432
+   }
+  ],
+  [
+   "local-12e9452396c86ce3",
+   3.836,
+   8.98,
+   0.5,
+   "Hi, Salamu Alaikum. Nice to meet you, brother. What's your name? Mubeen. Where are you from? Canada.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   0.224,
+   2.34,
+   0.5,
+   "Wait, so what brought you to Israel, man?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   2.761,
+   6.65,
+   0.5,
+   "It's a complicated story, but I used to be a terrorism supporter.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.399,
+    "y": 0.392
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   8.981,
+   18.05,
+   0.5,
+   "I was a supporter of the global jihadi cause. In 1995, I went to India and Pakistan. In Pakistan, I met the Taliban. I became enamored by them.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.388,
+    "y": 0.364
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   22.3,
+   31.57,
+   0.5,
+   "Then 9-11 happened. That really made me rethink my commitment to the cause. I would move to Syria to study Arabic and Islamic studies",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.443,
+    "y": 0.349
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   41.622,
+   44.58,
+   0.5,
+   "So I spent two years there, de-radicalized, came back to Canada.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-12e9452396c86ce3",
+   71.888,
+   76.655,
+   0.5,
+   "was recruited by the intelligence service, worked undercover, you can actually look me up.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.384,
+    "y": 0.419
+   }
+  ],
+  [
+   "local-12e9452396c86ce3",
+   76.96,
+   79.95,
+   0.5,
+   "You worked as an undercover agent? Yeah, I was an undercover operator.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   82.292,
+   91.09,
+   0.5,
+   "And, you know, when you look on the media, you see every Muslim as a terrorist. But at the end of the day, most Muslim people are good. Like most Jews are. I mean, there's good and bad everywhere.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   157.867,
+   161.689,
+   0.5,
+   "muslims and jews are cousins you know you my brother",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   265.25,
+   272.03,
+   0.5,
+   "And Jews, Christians, Muslims, it's like a model society. People get along. You'll never see this on social media.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.469,
+    "y": 0.617
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   293.133,
+   296.069,
+   0.5,
+   "Send a message to any Jewish person watching this.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   296.732,
+   300.489,
+   0.5,
+   "Shema Yisrael, Adonai Eloheinu, Adonai Ikhar. Habibi.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.55,
+    "y": 0.595
+   }
+  ],
+  [
+   "local-47f01c831bd67688",
+   300.951,
+   304.632,
+   0.5,
+   "Assalamu alaikum. Nice to meet you, brother. Welcome home. Habibi.",
+   null,
+   {
+    "nocap": true
+   }
+  ]
+ ]
+}

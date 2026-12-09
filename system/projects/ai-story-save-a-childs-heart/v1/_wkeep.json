@@ -1,0 +1,773 @@
+[
+{
+"seg": "h1",
+"words": [
+{
+"word": "Born",
+"start": 0.02
+},
+{
+"word": "in",
+"start": 0.24
+},
+{
+"word": "Gaza.",
+"start": 0.42
+}
+]
+},
+{
+"seg": "h2",
+"words": [
+{
+"word": "A",
+"start": 0.1
+},
+{
+"word": "Jewish",
+"start": 0.22
+},
+{
+"word": "doctor",
+"start": 0.4
+},
+{
+"word": "saved",
+"start": 0.88
+},
+{
+"word": "his",
+"start": 1.26
+},
+{
+"word": "life.",
+"start": 1.42
+},
+{
+"word": "This",
+"start": 2
+},
+{
+"word": "is",
+"start": 2.5
+},
+{
+"word": "Adam's",
+"start": 2.62
+},
+{
+"word": "story.",
+"start": 3.06
+}
+]
+},
+{
+"seg": "n1",
+"words": [
+{
+"word": "Adam",
+"start": 0.04
+},
+{
+"word": "was",
+"start": 0.26
+},
+{
+"word": "five",
+"start": 0.46
+},
+{
+"word": "months",
+"start": 0.68
+},
+{
+"word": "old,",
+"start": 0.96
+},
+{
+"word": "he",
+"start": 1.52
+},
+{
+"word": "has",
+"start": 1.86
+},
+{
+"word": "Down",
+"start": 2
+},
+{
+"word": "syndrome",
+"start": 2.2
+},
+{
+"word": "and",
+"start": 2.58
+},
+{
+"word": "two",
+"start": 2.9
+},
+{
+"word": "holes",
+"start": 3.06
+},
+{
+"word": "in",
+"start": 3.3
+},
+{
+"word": "his",
+"start": 3.48
+},
+{
+"word": "heart.",
+"start": 3.62
+}
+]
+},
+{
+"seg": "b1",
+"words": [
+{
+"word": "I",
+"start": 0.1
+},
+{
+"word": "was",
+"start": 0.26
+},
+{
+"word": "shocked.",
+"start": 0.56
+},
+{
+"word": "It's",
+"start": 1.28
+},
+{
+"word": "hard,",
+"start": 1.56
+},
+{
+"word": "very",
+"start": 1.96
+},
+{
+"word": "hard",
+"start": 2.36
+},
+{
+"word": "for",
+"start": 2.56
+},
+{
+"word": "me",
+"start": 2.78
+},
+{
+"word": "to",
+"start": 3.02
+},
+{
+"word": "have",
+"start": 3.4
+},
+{
+"word": "a",
+"start": 3.58
+},
+{
+"word": "baby",
+"start": 3.76
+},
+{
+"word": "with",
+"start": 4.06
+},
+{
+"word": "this",
+"start": 4.42
+},
+{
+"word": "disease.",
+"start": 5.4
+}
+]
+},
+{
+"seg": "n2",
+"words": [
+{
+"word": "Every",
+"start": 0.02
+},
+{
+"word": "week,",
+"start": 0.24
+},
+{
+"word": "kids",
+"start": 0.7
+},
+{
+"word": "like",
+"start": 0.86
+},
+{
+"word": "him",
+"start": 1.1
+},
+{
+"word": "cross",
+"start": 1.24
+},
+{
+"word": "into",
+"start": 1.52
+},
+{
+"word": "Israel",
+"start": 1.72
+},
+{
+"word": "to",
+"start": 2.04
+},
+{
+"word": "a",
+"start": 2.5
+},
+{
+"word": "free",
+"start": 2.62
+},
+{
+"word": "heart",
+"start": 2.8
+},
+{
+"word": "clinic",
+"start": 3.06
+},
+{
+"word": "run",
+"start": 3.36
+},
+{
+"word": "by",
+"start": 3.66
+},
+{
+"word": "Save",
+"start": 3.84
+},
+{
+"word": "a",
+"start": 4.12
+},
+{
+"word": "Child's",
+"start": 4.26
+},
+{
+"word": "Heart.",
+"start": 4.56
+}
+]
+},
+{
+"seg": "n3",
+"words": [
+{
+"word": "The",
+"start": 0
+},
+{
+"word": "charity",
+"start": 0.16
+},
+{
+"word": "pays",
+"start": 0.46
+},
+{
+"word": "for",
+"start": 0.86
+},
+{
+"word": "everything.",
+"start": 1.04
+},
+{
+"word": "Dr.",
+"start": 1.56
+},
+{
+"word": "Lior",
+"start": 2.46
+},
+{
+"word": "Sassen's",
+"start": 2.6
+},
+{
+"word": "team",
+"start": 3.08
+},
+{
+"word": "had",
+"start": 3.34
+},
+{
+"word": "to",
+"start": 3.66
+},
+{
+"word": "stop",
+"start": 3.78
+},
+{
+"word": "Adam's",
+"start": 4.06
+},
+{
+"word": "heart",
+"start": 4.46
+},
+{
+"word": "and",
+"start": 4.44
+},
+{
+"word": "let",
+"start": 5.12
+},
+{
+"word": "a",
+"start": 5.24
+},
+{
+"word": "machine",
+"start": 5.38
+},
+{
+"word": "pump",
+"start": 5.72
+},
+{
+"word": "his",
+"start": 6
+},
+{
+"word": "blood.",
+"start": 6.18
+}
+]
+},
+{
+"seg": "b3",
+"words": [
+{
+"word": "Me",
+"start": 0.14
+},
+{
+"word": "and",
+"start": 0.2
+},
+{
+"word": "my",
+"start": 0.24
+},
+{
+"word": "colleague",
+"start": 0.5
+},
+{
+"word": "doctors",
+"start": 0.76
+},
+{
+"word": "here",
+"start": 1.68
+},
+{
+"word": "are",
+"start": 1.85
+},
+{
+"word": "brothers,",
+"start": 2.04
+},
+{
+"word": "working",
+"start": 3.28
+},
+{
+"word": "as",
+"start": 5.4
+},
+{
+"word": "a",
+"start": 5.5
+},
+{
+"word": "team.",
+"start": 5.62
+}
+]
+},
+{
+"seg": "n4",
+"words": [
+{
+"word": "Then",
+"start": 0.02
+},
+{
+"word": "COVID",
+"start": 0.24
+},
+{
+"word": "closed",
+"start": 0.54
+},
+{
+"word": "the",
+"start": 0.94
+},
+{
+"word": "borders.",
+"start": 1.1
+},
+{
+"word": "Months",
+"start": 1.66
+},
+{
+"word": "later,",
+"start": 2.2
+},
+{
+"word": "Adam",
+"start": 2.62
+},
+{
+"word": "came",
+"start": 2.96
+},
+{
+"word": "back",
+"start": 3.22
+},
+{
+"word": "for",
+"start": 3.44
+},
+{
+"word": "a",
+"start": 3.64
+},
+{
+"word": "second",
+"start": 3.74
+},
+{
+"word": "surgery.",
+"start": 3.98
+}
+]
+},
+{
+"seg": "b4",
+"words": [
+{
+"word": "Adam",
+"start": 0
+},
+{
+"word": "is",
+"start": 0.3
+},
+{
+"word": "okay.",
+"start": 0.48
+},
+{
+"word": "His",
+"start": 1.08
+},
+{
+"word": "heart",
+"start": 1.3
+},
+{
+"word": "is",
+"start": 1.46
+},
+{
+"word": "beating",
+"start": 1.76
+},
+{
+"word": "better.",
+"start": 3.32
+},
+{
+"word": "I'd",
+"start": 4.14
+},
+{
+"word": "like",
+"start": 5.06
+},
+{
+"word": "to",
+"start": 5.16
+},
+{
+"word": "thank",
+"start": 5.36
+},
+{
+"word": "every",
+"start": 5.74
+},
+{
+"word": "singer",
+"start": 6.14
+},
+{
+"word": "soon.",
+"start": 6.82
+}
+]
+},
+{
+"seg": "n5",
+"words": [
+{
+"word": "Founded",
+"start": 0.02
+},
+{
+"word": "by",
+"start": 0.38
+},
+{
+"word": "Dr.",
+"start": 0.52
+},
+{
+"word": "Ami",
+"start": 0.96
+},
+{
+"word": "Cohen",
+"start": 1.16
+},
+{
+"word": "in",
+"start": 1.4
+},
+{
+"word": "1995,",
+"start": 1.62
+},
+{
+"word": "the",
+"start": 2.9
+},
+{
+"word": "charity",
+"start": 2.92
+},
+{
+"word": "has",
+"start": 3.2
+},
+{
+"word": "treated",
+"start": 3.46
+},
+{
+"word": "more",
+"start": 3.72
+},
+{
+"word": "than",
+"start": 4.02
+},
+{
+"word": "8,500",
+"start": 4.12
+},
+{
+"word": "children",
+"start": 5.06
+},
+{
+"word": "from",
+"start": 5.68
+},
+{
+"word": "75",
+"start": 6.16
+},
+{
+"word": "countries.",
+"start": 6.58
+},
+{
+"word": "About",
+"start": 7.94
+},
+{
+"word": "half",
+"start": 8.16
+},
+{
+"word": "are",
+"start": 8.48
+},
+{
+"word": "Palestinian.",
+"start": 8.66
+}
+]
+},
+{
+"seg": "b2",
+"words": [
+{
+"word": "We",
+"start": 0.04
+},
+{
+"word": "are",
+"start": 0.18
+},
+{
+"word": "treating",
+"start": 0.28
+},
+{
+"word": "patients",
+"start": 0.48
+},
+{
+"word": "from",
+"start": 0.92
+},
+{
+"word": "Gaza",
+"start": 1.1
+},
+{
+"word": "since",
+"start": 1.42
+},
+{
+"word": "seven",
+"start": 2.02
+},
+{
+"word": "child's",
+"start": 2.92
+},
+{
+"word": "heart",
+"start": 3.32
+},
+{
+"word": "was",
+"start": 3.48
+},
+{
+"word": "incepted.",
+"start": 3.7
+},
+{
+"word": "For",
+"start": 4.18
+},
+{
+"word": "us,",
+"start": 4.88
+},
+{
+"word": "it's",
+"start": 5.38
+},
+{
+"word": "very",
+"start": 5.7
+},
+{
+"word": "normal",
+"start": 5.88
+},
+{
+"word": "to",
+"start": 6.24
+},
+{
+"word": "treat",
+"start": 6.52
+},
+{
+"word": "a",
+"start": 6.9
+},
+{
+"word": "child",
+"start": 7.28
+},
+{
+"word": "because",
+"start": 7.64
+},
+{
+"word": "we",
+"start": 8
+},
+{
+"word": "consider",
+"start": 8.26
+},
+{
+"word": "a",
+"start": 8.68
+},
+{
+"word": "child",
+"start": 8.88
+},
+{
+"word": "is",
+"start": 9.1
+},
+{
+"word": "a",
+"start": 9.32
+},
+{
+"word": "child",
+"start": 9.44
+},
+{
+"word": "is",
+"start": 9.64
+},
+{
+"word": "a",
+"start": 9.82
+},
+{
+"word": "child.",
+"start": 9.94
+}
+]
+}
+]

@@ -1,5 +1,160 @@
 # FORMAT — AI STORY REEL (a narrated true story, built from found pictures, no camera)
 
+## CURRENT RECIPE (2026-12-05) — AI story. Read this first; every dated box and section below is evidence.
+
+**Input:** a real kindness or hope story found online, told by an AI narrator WITH the real people's own voices
+(ROUTING.md section 0: Yossi Uzan, Flight 1073, Thaha & Sarah). A THING explained (a deal, a mechanism) is
+`ai-explainer.md`. **Template:** `system/projects/ai-story-yossi-uzan/v1/story.py` (format B, `LOOK = "deploy"`, the
+George narrator at 1.1); newest build `ai-story-thaha-sarah/v2`. Engine: `ai-story-kit` (story.py -> `engine.py` ->
+`musicshape.py` -> `build1.sh` / `queue.sh`). **No paper collage, no old-engine `title:` / `arrow:` / `map:` flags**
+(LESSONS 2026-12-04: "Not with the VFX ... not the paper collage").
+
+1. **Pictures:** find the story's TV news package or the creator's own film first (the sit-down interview + B-roll);
+   with a package, ZERO AI pictures. AI only where no camera existed: a realistic film still, hands and backs, never a
+   generated face of a real person. Credit real footage on screen.
+2. **Hook:** written with `toolbox/tal-scriptwriting/SKILL.md` section 2 (a named shape, real numbers, a concrete
+   contrast). **The most surprising picture of the story goes in the hook** and the body does not repeat it
+   (Hanukkah V3). When the narrator says "this man" / "this woman", **that person is ON SCREEN on the word**, popping in
+   as a cut-out (silhouette flash on frames P, P+3, P+5; `_pop/make_pop.sh`; flag `pop1`); never the white smear
+   transitions. Hook segments voiced as one take are named `h1`, `h2`, `h3` ...
+3. **Shape:** cold open on a real line or the real action sound -> the narrator sets the stakes -> backstory ->
+   "Until one day..." -> the real people carry the turn and the ending. When a bite lands a surprising line the
+   narrator confirms it ("Yes, you heard that right") and lets it breathe. Look for the kindness on the other side of
+   the story, said only as far as a source supports it.
+4. **A bite = the speaker on camera, in sync.** Open on their face, then B-roll. Phone audio over B-roll is not a bite:
+   find an on-camera recording in any language and caption it in English. Look at the mouths to see who talks before
+   cropping. Check every bite's out-point against the next speaker's first word.
+5. **On the word:** a place = a map + its flag pop (`cuts:cut_xx`); a spoken number = a graphic that acts it out (an
+   altimeter counting down), its caption hidden with `~`; a headline money figure = a black card with the big Anton
+   word (Buffett V2); the picture under a story title starts with the title or before it. No stock pictures of
+   anonymous aid children; no Palestinian flag.
+6. **Captions:** `CAPLOOK = "arno"` (+ `GOLD = "#E0B056"`): his Arno & Mubin title block - a white serif caps line over a
+   gold Anton word, both fitted to the same width. **Mid-frame (y 1180) on every shot; top only on the hook's pop-in
+   shots** (`captop`). The identity may be the gold word only in the matched-pair pop-in hook ("THIS / MUSLIM MAN").
+   A white card gets `nocap`. A translated bite: spread the English words evenly, never trust Groq's times on it.
+   Stories without `CAPLOOK` fall back to the HOUSE LOOK below (white sentence case + one big Anton key word).
+7. **Voice:** ElevenLabs George (take E settings). After ANY change to a line in `L`, delete that segment's
+   `vo/<seg>.wav` and `vo/el_<seg>.mp3`; transcribe the FINISHED file and read it against `L` before sending.
+8. **Sound + end:** `MUSIC = "house"`, shaped by `musicshape.py` cues; logo top right; the gold SA outro, **1 s**.
+9. **Length:** ~66 s (Yossi 1:06). **Gates:** blackcheck, glitchcheck, the finished-audio transcript, and LOOK at the
+   ending frames (a big word that never appears is invisible to every automated check).
+
+---
+
+> **CUT-OUT POP-IN HOOK, 2026-12-05 (Tal, on Thaha & Sarah V1: "this Muslim man, then it should show him ... a nice effect
+> of him popping in ... I don't like the effects ... with the glitches ... but you can see how he pops in").** Reference: his
+> own Social Accords cut *Arno & Mubin* (screen recording, `assets/references/arno-mubin-popin-2026-12-05/`). Measured at 30 fps:
+> the background of the person's world shows alone for ~4 frames, then the PERSON, cut out (background removed), lands on it;
+> a white-hot silhouette flash (the cut-out lifted to near white, detail faintly visible) on the landing frame P, again on P+3
+> and P+5, normal in between. No scale pop, no slide. Each person gets their own shot; the two-shot comes after ("BUT NOW").
+> **Rule: when the narrator says "this man" / "this woman", the person is ON SCREEN on that word, popping in like this.** A hook
+> that names someone over B-roll of something else (V1: candles under "This Muslim man") reads wrong.
+> **Do NOT copy** the white smear/glitch transitions between his shots: Tal said he does not like them.
+> Build: `npx hyperframes remove-background <9:16 or region clip> -o cut.mov` (CPU, ~1.8 s a frame at 720x1280), then
+> `system/projects/ai-story-thaha-sarah/v1/_pop/make_pop.sh <bg> <bg start> <bg crop> <cut.mov> <x> <y> <P> <out.mp4>`
+> (darkened, lightly blurred background; flash frames P, P+3, P+5) and put the result in CLIPS; flag `pop1` on the second
+> person's shot adds the pop sound 3 frames in (the video's opening pop covers the first). Pick a source where the WHOLE head
+> is in frame: a head touching the top edge cuts out with a flat top. Use the person smaller than full frame so their world
+> shows around them. First use: Thaha & Sarah V2 (Thaha on his Jew Town street, Sarah laughing under the Shalom sign).
+
+> **SOCIAL-EXPERIMENT STORY, 2026-12-05 (Tal: "Like this. Deeply study"), the second half of the same request.** Reference:
+> @nobilmotivique `DS-Viv5jv9Z` "This Homeless Man Gave Away All Of His Money" (42.5K likes, 1 Jan 2026; credits "Deno 10k (YT)"),
+> copy + `words.txt` + `sheet.jpg` (2 fps) + `frames6.jpg` + `spec.png` + `cuts.txt` in `assets/references/ig-DS-Viv5jv9Z-2026-12-05/`.
+> **Watched frame by frame, transcribed, spectrum read.**
+> - **Measured:** 58.7 s, 28 shots = **29 cuts/min**, -14.1 LUFS (IG-normalised). The narrator holds ~40% of the runtime and the
+>   real people ~60%. Every picture comes from one YouTuber's video, 16:9 cut to vertical with a finish on top: soft glow, a dark
+>   blurred floor across the bottom third, warm/pink and teal tints per shot.
+> - **Shape:** (1) COLD OPEN on a real line ("I'm on my way over there right now"); (2) the narrator states the STAKES as a
+>   question ("ran a social experiment to see if this homeless man will steal $1,000 or give it back"); (3) suspicion builds in
+>   short narrated beats, intercut with the YouTuber's own whispered lines ("We'll watch him a little bit longer, bro");
+>   (4) the turn line: "But instead of keeping the money, he did something no one expected"; (5) the reveal, narrated over
+>   proof shots (he buys supplies and hands them to other homeless people); (6) the REAL confrontation plays out ~25 s with
+>   no narrator: a fake-out ("I'm finna call the police" ... "No, I'm just kidding") then the reward ("It's $1,000, bro"); it ends
+>   on the man's reaction.
+> - **Devices worth taking:** a hand-drawn RED CIRCLE around the key object (the dropped cash) for ~0.5 s; a one-frame pink/white
+>   colour flash on the fake-out; captions that include stage directions in asterisks (*pulls out money*) when the action is the
+>   point; music full under the narrator and pulled down under the dialogue (spectrum: the high band drops out every time the
+>   real people talk).
+> - **Same as the news-package box below:** 2-3 word white caps with one coloured glowing key word, centred ~50%, a centre-bottom
+>   watermark (theirs "NM", ours the SA logo top right). Both accounts are "motivation" pages re-cutting someone else's viral
+>   footage under a fair-use note. **Our rule stays:** credit the source on screen, our own captions and look, real voices first.
+> - **What the two references add up to (the recipe for the next one):** find a kindness moment that already has VIDEO of the
+>   real people (a news package or the creator's own film); cold open on a real line or the real action sound; the narrator
+>   sets the stakes, carries the backstory and says "Until one day..." / "he did something no one expected"; give the real
+>   people the turn and the ending, and let their dialogue run long when it is the payoff.
+
+> **NEWS-PACKAGE STORY, 2026-12-05 (Tal: "I love this video, how it does like the AI storytelling ... the AI voice storytelling
+> ... it found all the B-rolls and the clips ... find a story similar ... kindness or hopeful moments ... with our own captions").**
+> Reference: @bolt.motivation `DgLqSBnuVA5` "He Just Wanted A Bigger Family" (4.7K likes, 25 Nov 2026), copy + `words.txt` +
+> `sheet.jpg` (2 fps) + `cuts.txt` in `assets/references/ig-DgLqSBnuVA5-2026-12-05/`. **Watched frame by frame and transcribed.**
+> - **Measured:** 56.5 s, 23 shots = **24 cuts/min** (median ~2.3 s), ~200 wpm, no pause over 0.4 s. No AI pictures at all:
+>   every shot is from ONE real TV news package (the boy, the mom's sit-down interview, the neighbours, home video), 16:9
+>   cropped to vertical with a blurred band filling the bottom. The narrator is an AI voice; the real people say the feelings.
+> - **Shape (copy this):** (1) hook = the ACTION on screen with its real sound: the boy's own "HEY!" + "This little boy waved
+>   and said hey to every single person who walked past his house"; (2) a real bite that explains it (mom: "he wakes up every day
+>   excited to say hi"); (3) the backstory in one line (parents split, grandparents far away); (4) the WANT ("all he wanted was a
+>   bigger family"); (5) "Until one day..." the turn; (6) escalation (the neighbours came, one raced him on her mobility scooter);
+>   (7) tension ("But his mom barely knew any of these people") answered by HER voice ("I just saw that my son was happy");
+>   (8) payoff (they came to his games, his birthday); (9) it ENDS on real dialogue, no narrator: "He loves you." "I love you too."
+> - **Captions:** 2-3 word white bold caps with a soft glow, centred ~60% height, ONE key word per line in a colour that changes
+>   line to line (green, orange, purple, yellow). Ours: the house look (white + gold key word), never their rainbow.
+>   Their lightning-bolt watermark sits centre-bottom; ours is the SA logo top right.
+> - **What we take:** the news-package source (search YouTube/Google for the story's TV segment first: ABC/GMA/Inside Edition/
+>   local news usually have the sit-down interview + B-roll), the hook-on-the-action open, "Until one day", the tension line
+>   answered by a real voice, and the ending on the subjects' own words with the music under. This is our format B (the Yossi
+>   Uzan build) with ZERO AI pictures when the package exists; AI only fills a gap.
+
+
+> **3D / ANIMATED STORY REFS, 2026-11-24 (Tal: "I like these AI storytelling videos ... Blender ... so you can make videos
+> like this").** Four reels in `assets/references/ai-stories-2026-11-24/` (contact sheets `*/sheet_even.jpg`, words + shots
+> per folder), measured with `reference-shots.mjs` + an even 48-frame sheet each. All ~176-180 wpm narrators.
+> | reel | likes (age) | len | picture | hook |
+> |---|---|---|---|---|
+> | Dr. Jonna Cohen, SZA `DSudOsyjbSi` | **442K** (11 mo) | 50 s | HUMAN host on green screen over real photos, clips, tweet screenshots; 35 shots | contrast: "You've seen what happens when men hoard power. Here's what happened when a woman shared it." Ends "Tag them below!" |
+> | GeoGlobeTales, Nauru `DgAlmPgMz2S` | 79K (3 d) | 86 s | satellite-map zooms + flat AI cartoon characters in a comic skit + glowing green counters + 3D props (passport, cash) | "a country you've probably never heard of" + a 15 s comic cold open ("let's buy SEVEN!"), then "Think this is a joke?" |
+> | LÈGATUS, INS Drakon `DgDJ4H9uUI3` | 8.4K (1 d) | 124 s | ONE continuous true-3D scene (Blender-type): a grey submarine on a radial wire grid, labels, measured dimensions, cutaways, Eiffel Tower depth scale, Israel map; ~no cuts | mystery: "a tower so big they refuse to say what's inside it" |
+> | Marshall G, Entebbe `Df0m2u6hVdK` | 2.7K (1 wk) | 180 s | low-poly flat-shaded 3D toy world (planes, hangar, people, Idi Amin), a new set every ~3-4 s, maps, calendar/counter props | open loop: the Mercedes disguise "had a flaw no one on board knew about", then back to the start |
+> Captions: Drakon/Nauru/SZA = small white sentence case low-centre, key word/number in yellow (Drakon), glowing green numbers
+> (Nauru), yellow-green italic serif glow (SZA). Entebbe = karaoke line at the TOP with a blue box on the spoken word, black
+> place/date tags bottom-left, dark counter pills ("100+ SOLDIERS", "48 FREED").
+> **What wins:** likes follow the human, not the 3D. The 442K one is a face telling a kindness story with a values hook and a
+> "tag them" ending; the most expensive-looking (Drakon, Entebbe) are the weakest so far, and 124-180 s is long. The
+> transferable parts: (1) the open-loop hook that promises a reveal; (2) a comic re-enactment cold open (Nauru); (3) every number
+> is an object on screen (counter, calendar, scale); (4) place = map zoom, never a street still (Tal's rule, LESSONS 252).
+> **Tools:** Blender 5.3 installed 2026-11-24 (winget `BlenderFoundation.Blender`), driven headless by Python (`blender -b -P`),
+> Eevee on the RTX 3050 Ti (4 GB). Reachable: the Entebbe toy-3D look (all primitives) and Drakon-style object explainers when
+> the object is a CC model (Poly Haven / Sketchfab CC-BY). Not reachable: sculpted characters. Nauru-style cartoon people =
+> an image model (OpenArt, once connected), animated in HyperFrames. **Never a generated face for a real person** unless Tal says so.
+> **Tal also said (2026-11-24): the will.i.am V3 title card on top ("HOW A JEWISH TOAST / SHAPED 'I GOTTA FEELING'") is good**
+> — podcast.py `HEADLINE`; use it on podcast clips by default.
+
+> **HOUSE PASS BUILT, 2026-11-24 (Tal: "do the house style pass on all of them").** Measured in
+> `assets/references/refs-2026-11-23b/ANALYSIS-house-style.md`, now the engines' default:
+> captions = a small white sentence-case phrase (Helvetica/Arial 80 px, top 1150) that CUTS ON, no pop; a KEYS / starred word becomes one
+> big white Anton word stacked under it (230 px max, top 1262), cut on its own word with a low thud, at most one per 3.5 s, and a
+> phrase ends on its key word; titles/punch/kinetic = white Anton with a hard 6 px #D2AE6E offset shadow at x 150, y 360, 0.12 s
+> blur-in + a soft swoosh; logo = left-aligned 22/38/38 px at x 722, top 88, ACCORDS #CD9F3C (base.css); light leak (white burn +
+> orange/rainbow fringe, 0.36 s, riser ending on it) into maps/kinetic/sides and into the subject's bites (engine); whip (0.24 s
+> smear + whoosh) into B-roll photos; faint 45-degree halftone on B-roll photos only; `MUSIC = "house"` = ~12 dB under in the
+> hook, ~19 under after, silent 0.8 s before each punch and under the last line; gold SA outro joined after. Not done yet: AI
+> recreation shots (needs Higgsfield or similar; never a fake face of a real person without that being Tal's call), music track
+> change at the act change, the Arabic gold line.
+>
+> **HOUSE LOOK, 2026-11-23 night (overrides the caption and ending rules below).** Tal sent his own two finished Social
+> Accords edits as THE look: *Oasis of Peace* and *Dr. Yahunda V3* (`assets/references/refs-2026-11-23b/oasis`, `/yahunda`;
+> analysis `ANALYSIS-house-style.md` when it lands), plus 14 reels (`ANALYSIS-ai-stories.md`, `ANALYSIS-diploact-tal.md`,
+> `ANALYSIS-social-accords.md`). What is built into `ai-story-kit/podcast.py` and `engine.py` (LOOK "deploy"):
+> - **Captions:** white sentence-case Inter 600 ~60 px, soft shadow, **centred at ~60% height**, built word by word; each word
+>   appears on its own start and slides up 24 px over 0.25 s (DiploAct's measured motion: no scale, no fade). One gold key word.
+> - **Title words / punch blocks / kinetic items:** Anton (upright heavy condensed caps), like his "IS NOT", "THEY BUILT THIS VILLAGE".
+> - **Logo:** the THE SOCIAL ACCORDS wordmark top right (Tal may send a new logo file).
+> - **Ending:** his gold SA logo outro, **1 s** (Tal 2026-11-26: "the ending screens should only be one second"; was 5 s), joined after the render (`append-outro.sh`; `queue.sh` renders one project at a time).
+> - **B-roll:** every shot on its word (LESSONS 252). Places: `geo` maps with the place named in gold. A photo of the speaker while
+>   he talks: `inset` (small framed photo). Contrast lines: `sides` (left dark / right light). Pride lines: `flag`. Opening: `OPEN`
+>   punch-in with flash + hit. No cream wash between shots.
+> - His Yahunda edit uses AI recreations of the subject's own story (prison, release, family) between interview bites, flash and
+>   light-leak transitions, a small sentence line with ONE big condensed key word stacked under it (GANGSTER, 24 YEARS, LOVE).
+
 Tal, 2026-10-05: *"overall should be the ultimate video that can be very similar
 to this [instagram.com/thecommaeffect] ... you can literally combine all the
 things you know about video editing, and HyperFrames and everything to recreate
@@ -58,6 +213,152 @@ folder is in git). Rebuild with
   "Ribas" for Brabus), so the words are right and the spellings are not.
 - Loudness of every one is about -14 LUFS, which is Instagram, not them
   (LESSONS 58). It says nothing about their mix.
+
+## 0b. THE JEWISH BUSINESS REPORT LOOK — both reels looked at (2026-11-23)
+
+Tal sent two @jewishbusinessreport reels and said *"can u make a video like this"*:
+Sivan's Kitchen `Dd3wxLQttl0` (15.9K likes) and Lox Club `DdbcjHet2Bo` (12.5K likes).
+Copies (720p, not in git) are in `assets/references/ig-Dd3wxLQttl0/` and `ig-DdbcjHet2Bo/`,
+each with `words.json` (Groq) and `sheet.jpg` (one frame a second). **I looked at both
+sheets.** Before this, Sivan had been read from its transcript only.
+
+| | Sivan's Kitchen | Lox Club |
+|---|---|---|
+| length | 27.8s | 28.4s |
+| shots | 19 (41/min) | 22 (46/min) |
+| words / wpm | 101 / 218 | 114 / 241 |
+| white word cards | 3: "200 followers", "Sivan's Kitchen,", "6.5m views." | 2: "Jus[t a joke]" typed in, "LoxClub" |
+| a shot used twice | the opening donut bite comes back at "Now the same Friday kitchen" | the thumbs-up-in-bed and car shots both come back |
+| last picture | her at the stove again, on "around the world." | the Lox Club door: the product, on the last word |
+
+What makes it look like them, and is different from our Tal Story / Comma look:
+
+- **Calm, not loud.** There are no pills, no arrows, no counters and no punch-ins. Nearly every
+  shot is the subject's own photo or short social clip, held 1-1.5s, often with no motion at all.
+  The narrator does the work.
+- **Captions:** a white serif in sentence case (`cap-jbr` in `ai-story-kit/captions.css`),
+  2-3 words, the narrator's exact phrase, centred at about 58-63% of the height, with a soft
+  shadow and no box. The caption is a fragment that changes with the words.
+- **White word cards:** a plain white frame with one small black serif phrase in the centre
+  (about 70px at 1080 wide; the type is small and the white does the work). These are the
+  numbers and the names: the starting number, the brand name, the big result. A whoosh plays
+  on the cut into each one. One card types itself in letter by letter.
+- **Logo:** "JEWISH / BUSINESS / REPORT" stacked small at the top left, about 50% opacity on the
+  white cards. For us that is THE SOCIAL ACCORDS (standing rule, see memory and LESSONS 106).
+- **Script:** the hook is one sentence holding the whole arc with a number or a twist ("went from
+  200 followers to over 2 million" / "got dumped, made a fake dating app as a joke, and
+  accidentally started a company"). Then the backstory in short past-tense steps, the turn with
+  a number, and a **"Now..." line that returns to the opening picture**. There's no "Meet
+  [Name]", no call to action and no end card. It ends on the meaning line.
+- **Length:** 28s and about 100-115 words, which is shorter than every other account here.
+  At this length the voice runs at 220-240 wpm, so ElevenLabs speed 1.12 won't be fast enough
+  on its own. Close every gap.
+- **Sound:** a soft music bed under the voice (measured, not listened to).
+
+Rights (CLAUDE.md 1, LESSONS 105): their pictures are the subject's own Instagram. Ours come
+from Tal's footage, Commons/public-domain material, or a subject who agreed to be in it.
+
+## 0e. BUILDERS OF THE MIDDLE EAST: PARASTOO AHMADI (2026-11-26) — same STORY, never the same LOOK
+Tal: *"study every detail: SFX, VFX, captions, colors, everything, logo, ending screen"* ... *"Don't copy the exact same as
+builders ... It cannot look the same ... we're gonna make the same similar story."* Measured: 32 shots / 48.6 s (39.5 cuts/min),
+164 wpm, AI-video hook (woman at a mic, red wall, whip shadow), her real concert, stock caning footage that looks Indonesian
+(misleading), a 3-frame RGB-smear glitch into B&W, a UN segment, white captions + yellow Arabic line, logo top right, ends on
+"Share this." Full study: `assets/references/ig-DgK4cCHNUBT-2026-11-25/ANALYSIS.md`.
+**The rule this set:** when Tal hands over another creator's reel to "make one like it", take the STORY and its proof, then build
+it entirely in the house look with our own devices; change the hook picture, the caption look, the transitions and the ending.
+**Never** borrow their signature shot, and never use footage from somewhere else as if it were the place in the story.
+Our build: `system/projects/ai-story-parastoo/v1/` — Tal's hook ("THIS WOMAN", gold arrow on her REAL face), her real voice
+and written statement from her own concert, AI only where no camera was, her own band's instrumental as the bed, dropping out when
+her voice comes in (the Abraham's Daughters music-drop rule).
+
+## 0d. ABRAHAM'S DAUGHTERS "CORRECTION 6" — storytelling Tal praised (2026-11-25; RE-MEASURED WITH AUDIO 2026-11-26)
+**2026-11-26: the real file was downloaded (540x960 proxy from his share) and studied in full** — every shot, captions, VFX frame
+counts, colour per section, SFX/music with stems: `assets/references/abrahams-daughters-c6-2026-11-25/STUDY.md` (supersedes the
+frames-only notes below where they disagree). Tal: *"it's a NAS Daily video, it's very cool."* The recipe, measured:
+- 81 shots = 30.5/min, median 1.70 s; 191 wpm; no gap between words over 0.20 s. Pace by emotion: facts 40-53 shots/min
+  (0.27-0.67 s per image, one image per noun), grief ~19/min with 4 s holds, the thesis on one take with 6-8 frame eased punch-ins.
+- Hook: a face in frame 1, a country flag by 0.8 s, a number by 2 s, the problem asked as a question; the real subject held back
+  until a "wait, there's more to the story" turn (15-20 s).
+- Every country spoken gets a flag ON the word (2-frame pop, or sliding behind the cut-out speaker over 3 frames) with a soft pop.
+- Two caption layers: small white sentence case (2.4% letter height, centred at 64%, hard swap); key lines in heavy condensed caps,
+  white lead-in + lemon #F6F929 payoff at 7-15% height, built word by word, ~every 9 s, only on structural lines, quoting exactly.
+- Anything the crew did not shoot gets scanlines + a red/blue split; the past is graded by its emotion (happy memory warm and
+  ~2x saturated; loss near-B&W, dark, rounded corners).
+- Sound: music 9-17 dB under the voice (quietest under the hook and the sad parts); whooshes rise 0.13-0.33 s and peak on the frame
+  the visual lands; ~23 sounds for ~80 shots (on reveals and zooms, not every cut); the music DROPS OUT for 1.3-1.6 s under the
+  key exchange; a hit + bass entry on the thesis; ends on a question to the viewer, music cut on the last frame, no logo.
+- Tal's two notes on it, confirmed: Morocco is the only country with no flag; the yellow line says BE WEAK where she says "stay weak",
+  and that payoff word has no sound accent. Rule: every yellow payoff word gets a sound, and key lines quote the speaker exactly.
+Tal: *"Nice editing storytelling."* 159 s hosted mini-doc. The shape: **stakes as a number in 5 s** over news footage -> **"But..."
+turn by 10 s** -> **"there's more to the story"** hinge -> place title ("WE ARE HERE IN ISRAEL") -> the why in the subject's own
+words, every phrase pictured -> people introduced one by one -> **a demo that proves the point** -> backstories **asked on camera**
+("And where were you born?") with **AI recreations of the past in a sepia/desaturated grade** -> thesis in **yellow caps, one line
+per screen** -> end on the whole group. **Flag pop on every country of origin** (his note on it: "Morocco flag" was missing).
+Full beat table and caveats: `assets/references/abrahams-daughters-c6-2026-11-25/ANALYSIS.md`.
+**Built from it (LESSONS 265):** a place that is named gets a drone/aerial VIDEO (Veo from a Nano Banana aerial), and a thing
+that is named can POP on as a sticker cut-out: `makecut.py` + the `cuts:` flag.
+
+## 0c. DEPLOYTLV "THE STORY" — the look Tal wants in Social Accords yellow (2026-11-23)
+
+Tal sent `DfMFQO6t4B9` (Alexandr Wang and the HRT interns, 50.2s, 8.8K likes) together with
+the Waze reel `DeClc4-tpzR`. His words: *"Can we copy something similar to theirs? ...
+obviously in our own colors, which is the social accords colors, which is yellow ... they
+actually found real shots and pictures of them online, and then like things that they said."*
+Copy in `assets/references/ig-DfMFQO6t4B9/` (not in git) with `words.json`, `sheet.jpg` (one
+frame a second) and `open.jpg` (two a second, first 12s). **I looked at both sheets.**
+
+Measured: 50.2s, 28 shots (33/min), 133 words of narrator after a 7s real quote (about 170 wpm),
+no pauses in the narration.
+
+> **RE-STUDIED 2026-11-23 evening (6 reels, frame strips, stems; `assets/references/podcast-refs-2026-11-23/ANALYSIS-deploytlv.md`).
+> Corrections to this section:**
+> - **AI images:** none in 6 reels. Mood shots are real moving news or stock video.
+> - **Proof:** every number sits on a dated clipping or tilted screenshot laid over the moving picture,
+>   with a red or yellow highlighter. It is never a card of its own.
+> - **Cuts:** hard cuts, with at most one special transition per reel (the photo-stack slam: 4-5 prints
+>   drop in one by one).
+> - **Name tag:** black caps on orange plus a monospaced role chip, shown once, on the first clip. It pops in.
+> - **Captions:** about 2.1-2.3% of frame height at about 61%. The account uses at least four caption looks.
+> - **Length and ending:** 48-60 s. The last line is an ironic callback over the FIRST picture again, then a
+>   1.7 s typed logo card. No moral on a card.
+> - **Narrator:** in 4 of 6 reels it is very likely ElevenLabs George, the same voice we use (speaker
+>   match 0.84-0.95; same-person control 0.59-0.97, different people 0.34 or less).
+> - **Account:** it sells a Claude Code course, and its reels are uploaded in scheduled batches. A
+>   semi-automated pipeline with a human picking the stories; Claude is plausible, not proven.
+> - **Our Faiq/Dalia gaps:** 34% and 21% AI collage, whips on most cuts, a windowed A-roll, no on-screen
+>   sources, 71-82 s, a moralising end card.
+
+**The skeleton, beat by beat:**
+1. **Cold open on the subject's own voice.** 0-7s is a real interview clip, Wang saying "Just
+   invest into the interns. All the interns get seed checks." This is lip-synced, not narrated.
+   It's the hook, and it's a line the rest of the video pays off.
+2. **The narrator reframes it** over a studio portrait: "That's Meta's AI chief, with a $100 billion
+   tip for his old boss."
+3. Backstory over real photos (the intern group photo, a portrait at 19), company **logo tiles**
+   for every company named, a **real headline or number screenshot with a source chip** for
+   every figure ($48 billion: Reuters; "no venture money": Fortune; 20 billion: CoinDesk chart).
+4. Each new person enters on **their own clip with a name tag**, and the same intern group
+   photo returns at the payoff ("a hundred billion dollars").
+5. **An ironic one-line ending** over a warm photo: "Great tip. It's just 10 years late." Then a
+   0.7s brand end card.
+
+**The look, and what changes for us:**
+
+| element | DeployTLV | Social Accords version |
+|---|---|---|
+| header, top left, small | `DEPLOY | THE STORY` | `THE SOCIAL ACCORDS` (standing rule, three stacked lines; LESSONS 106) |
+| captions | bold white condensed caps, small (about 44px at 1080), centred at about 60%, one phrase at a time | the same, with our font |
+| key word | black on a **yellow highlight box** ("SEED CHECKS", "HUNDRED BILLION", "TOP") | already our gold #FACC27, so keep it as is |
+| name tag | orange box, white caps name, small mono line under it ("CHIEF AI OFFICER, META") | **gold box, black caps name**, small white mono role line |
+| logo tile | white rounded square on charcoal #151515, caption under it | the same; the tile is the shot for every company or organisation named |
+| proof | screenshot of the real headline or chart on charcoal, an orange "SOURCE" chip plus the outlet name, bottom left | gold chip |
+| photo too wide for 9:16 | photo in the top 60%, a blurred copy of itself filling the bottom | the same |
+| transition | three photos stacked like prints and shuffled off to the side, used once ("with a hundred billion dollar tip") | the same, once per video at most |
+| end card | solid orange, `DEPLOY.` + tagline, 0.7s | solid gold, THE SOCIAL ACCORDS |
+
+**Rules carried over:** the subject speaks on camera for their own lines (LESSONS 105), and every
+number gets a source on screen (section 5 ledger). AI shots (Agnes, back on 2026-11-23) cover only
+what no real picture shows: hands, places, a mood. They never stand in for the person.
 
 ## 1. THE SCRIPT — the same skeleton in all five accounts
 
@@ -595,27 +896,7 @@ the script a picture of that event (generate a faceless still if none exists).
 - Every strong object in a frame is explained by the script or the shot goes.
 
 
-Tal: *"you choose the best or whatever you want, to make our own style."*
-Chosen, and built in `system/projects/ai-story-kit/captions.css` (sample:
-`ai-story-kit/tal/tal-story-style.mp4`). It has not been used on a real video
-or approved on one yet; treat his first reaction as the real test.
-
-It is the Comma Effect's system in his colours, not their red:
-
-| piece | class | what |
-|---|---|---|
-| caption | `cap-tal` | white rounded pill, black Montserrat 800 caps, 48px, 2-3 words, key phrase only, at 65% height |
-| the number / the turn | `cap-tal gold` | the same pill in his gold `#FACC27` |
-| name card | `cap-tal-name` | the name in white Cormorant Garamond, a gold tag line under it |
-| a real quote | `cap-tal-quote` | white italic EB Garamond (the Jewish Business Report feel), key words on a gold highlight |
-| big number | `cap-tal-big` | the figure huge in gold over a darkened shot |
-| article proof | `hl-gold` | the DeployTLV re-typeset article, highlight wipe in gold |
-
-Why these: the pill reads on any picture without an outline, white and gold
-are already his (LOOK-AND-SOUND: gold `#FACC27`), the serif is kept for names
-and real quotes so a quote looks different from narration, and nothing here is
-another account's colour. Script in the Venture voice, music 14 dB under the
-voice, a whoosh only on designed transitions.
+*(The 2026-10-05 "TAL STORY" caption pill system (`cap-tal`: white/gold pill, Montserrat 800 caps, 65 % height) moved to `../archive/SUPERSEDED-2026-12-05.md` #A1. Replaced by the HOUSE LOOK (2026-11-23, top of this file) and now `CAPLOOK = "arno"` (2026-12-05, CURRENT RECIPE).)*
 
 ## 3a. VOICE, MUSIC, SFX — measured, not listened to
 
@@ -663,18 +944,7 @@ shifted at random.
   are, not what they are. The other ten reels were not split.
 
 **What we have to make them with:**
-- **Voice, free and local:** `npx hyperframes tts` (Kokoro). Installed and
-  working on this machine as of 2026-10-05 (`pip install kokoro-onnx soundfile`
-  was the missing piece). Male voices: `am_adam` (116 Hz, 199 wpm at speed 1.1,
-  the closest to Venture/TNG), `am_michael` (117 Hz, 170 wpm), `bm_george`
-  (British, 134 Hz, 181 wpm). Kokoro leaves 15-17 pauses of 0.3-0.6s per 45s;
-  close them with ffmpeg `silenceremove` to match the references.
-- **Voice, Groq:** the key already in `system/.env` lists
-  `canopylabs/orpheus-v1-english` (an open-source model), but it answers
-  "requires terms acceptance". Tal has to accept that himself at
-  console.groq.com; it is not something to click for him.
-- **Voice, paid:** ElevenLabs (`system/scripts/generate-voiceover.ts`), no key
-  set.
+- **Voice:** *(the 2026-10-05 Kokoro / Groq-Orpheus / "ElevenLabs, no key set" bullets moved to `../archive/SUPERSEDED-2026-12-05.md` #A3; current: ElevenLabs, section 9 and the CURRENT RECIPE.)*
 - **SFX:** 19 sounds in `skills/tal-video-editor/assets/sfx/` (three whooshes,
   riser, two bass impacts, pop, click, typing, chime, sparkle, glitches).
   Starting map until the references' own SFX are measured: `riser` or
@@ -682,7 +952,7 @@ shifted at random.
   `typing` under a typed name, `click-soft` per digit on a year roller, `pop`
   on a cut-out appearing, `impact-bass-1` once on the biggest number. Under the
   voice, never over it.
-- **Mix:** voice on top, music 14 dB under it (the Comma / Venture mix).
+- **Mix:** *(the 2026-10-05 "music 14 dB under" line moved to `../archive/SUPERSEDED-2026-12-05.md` #A4; current: `MUSIC = "house"` (HOUSE PASS, top) shaped by `ai-story-kit/musicshape.py`.)*
 - **SFX rule for our build:** a short whoosh on designed transitions and
   cards (the Venture habit), nothing on plain cuts (the Comma habit).
 
@@ -693,8 +963,7 @@ shifted at random.
   "Instead of X, he Y", three numbers, "Today... proving that...".
 - **Length:** 60-75s (about 210-240 words) by default; 100s+ only when the
   story has a second obstacle.
-- **Captions:** the Comma red pill, key phrase only, one at a time. On a Tal
-  story swap red for his own colour once he picks one.
+- **Captions:** *(the 2026-10-05 "Comma red pill" line moved to `../archive/SUPERSEDED-2026-12-05.md` #A2; current: CURRENT RECIPE, `CAPLOOK = "arno"`.)*
 - **Open:** portrait + drawn arrow (Comma), then the number behind the building
   (Venture).
 - **Name:** light-leak into the serif name card (Comma).
@@ -735,14 +1004,10 @@ hand-building any effect in section 3 (light leaks, counters, grids are the
 kind of thing it already has).
 
 1. Script to the skeleton, word count from the length.
-2. **Voice:** `npx hyperframes tts` (Kokoro, runs locally, free). The command
-   exists on this machine; no voice has been generated or judged yet. The
-   ElevenLabs pipeline (`system/scripts/generate-voiceover.ts`) is the upgrade
-   if Tal wants a specific voice. Target 170-200 wpm with no gaps: generate,
-   then close every pause over 0.3s.
+2. **Voice:** ElevenLabs (section 9; CURRENT RECIPE). *(The 2026-10-05 Kokoro step moved to `../archive/SUPERSEDED-2026-12-05.md` #A5.)*
 3. Word timings from the finished voice (whisper) decide every cut and caption.
 4. One picture per 4 words; each effect is a sub-composition.
-5. **Music is Tal's**: deliver with the voice on its own track and leave room.
+5. **Music:** `MUSIC = "house"` + `musicshape.py`. *(The 2026-10-05 "Music is Tal's" step moved to `../archive/SUPERSEDED-2026-12-05.md` #A6.)*
 6. Preview in chat, he approves, then Frame.io.
 
 **State on 2026-10-05:** first one built: Daryl Davis, four versions in one day
@@ -823,3 +1088,9 @@ The account was on the free tier when tested: 10,000 characters a month (a
 56-second script is about 580), and **music generation was refused: "Music
 API is not available for free users."** Check
 `GET /v1/user/subscription` before promising music.
+
+> **2026-11-24 — "APPLY THIS LEVEL OF EDITING" (Tal, after his Sheikh Musa reel):** `assets/references/sheikh-musa-2026-11-24/ANALYSIS.md`.
+> Two people in one frame = tight single on each speaker with a WHIP PAN between them (`pan`), their lines as WHOLE big captions
+> (`!` phrase: white Anton, gold offset shadow, same size), a light-leak `flash` out of the hook, a whoosh on every transition, a
+> bass music bed that never drops out, B-roll on nearly every line, ~40 cuts a minute counting flashes. AI recreations only for the
+> past nobody filmed. A picture appears once (LESSONS 261).

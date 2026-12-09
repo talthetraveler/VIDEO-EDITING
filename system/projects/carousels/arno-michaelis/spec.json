@@ -1,0 +1,35 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/wolfman-arno1.jpg",
+   "pos": "75% 40%",
+   "kicker": "A story of transformation",
+   "head": "He was a neo-Nazi.\n[Now he stands up for Jews]",
+   "body": "For about [seven years] *Arno Michaelis* fronted Centurion, a Milwaukee white-power band that sold over 20,000 records. Kindness from the people he hated pulled him out.",
+   "credit": "Portrait, 2018 · A Peace of My Mind / Wolfman Productions"
+  },
+  {
+   "photo": "photos/jns-arno1.jpg",
+   "pos": "50% 22%",
+   "kicker": "An unexpected connection",
+   "head": "He received kindness\n[he hadn't earned]",
+   "body": "His Jewish boss kept him on despite his swastika tattoos. A Black coworker shared his sandwich. *Arno* said they were kind \"[when I needed it most].\"",
+   "credit": "Later photo, speaking near Philadelphia, 2025 · Yakov Binyamin Turmelle / Jewish Exponent"
+  },
+  {
+   "photo": "photos/cam-arno.jpg",
+   "pos": "50% 20%",
+   "kicker": "From hatred to helping",
+   "head": "He left the movement.\n[Now he fights hate]",
+   "body": "A single parent of an [18-month-old] daughter, *Arno* quit in 1994. In 2011 he co-founded Life After Hate. In 2025 he told a Jewish audience they are not alone.",
+   "credit": "Virginia Summit Against Antisemitism, Norfolk, 2024 · Brian Callan / Thirty Three Photography"
+  },
+  {
+   "final": true,
+   "head": "Hate is\nlearned.\n[So is\nlove.]",
+   "size": 160,
+   "body": "Today he works beside Pardeep Kaleka, whose father was killed in the 2012 Oak Creek Sikh temple shooting.\n\nTogether they founded Serve2Unite."
+  }
+ ]
+}

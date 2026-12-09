@@ -1,0 +1,403 @@
+{
+ "name": "vo-five-meals-one-video",
+ "text": "I've been to nearly fifty countries, almost never paying for food, and these are five meals I got just by making a video. Number five, India, where a restaurant said no at first, until I asked them what they had to lose. Number four, Sri Lanka, on the day we landed with no money. Number three, Thailand, where a restaurant owner in Bangkok named Toy decided to trust me, and the plates just kept coming. Number two, Taiwan, at a famous sushi place. And number one, China, where a restaurant in Beijing said yes. So which one would you go for?",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 3,
+ "cap_size": 46,
+ "cap_y": 1190,
+ "cap_stroke": 0,
+ "hook": "5 MEALS I PAID FOR WITH A VIDEO",
+ "hook_key": "VIDEO",
+ "hook_color": "yellow",
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "Number five",
+   "text": "#5 INDIA",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "Number four",
+   "text": "#4 SRI LANKA",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "Number three",
+   "text": "#3 THAILAND",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "Number two",
+   "text": "#2 TAIWAN",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "number one",
+   "text": "#1 CHINA",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  }
+ ],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "had to lose.",
+   "clip": "A:/COPY 12/India/phone clips/IMG_1441.MP4",
+   "in": 1.0,
+   "dur": 6.9,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "India in his own words (Groq 0.98-7.86): 'I just secured free food for the next three days. So two meals a day, so that's six meals all for free.'",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.85,
+     "text": "I just secured free food"
+    },
+    {
+     "t0": 1.85,
+     "t1": 3.2,
+     "text": "for the next three days"
+    },
+    {
+     "t0": 3.2,
+     "t1": 4.35,
+     "text": "two meals a day"
+    },
+    {
+     "t0": 4.35,
+     "t1": 5.65,
+     "text": "so that's six meals"
+    },
+    {
+     "t0": 5.65,
+     "t1": 6.9,
+     "text": "all for free"
+    }
+   ]
+  },
+  {
+   "after": "with no money.",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823111912_0862_D.MP4",
+   "in": 0.4,
+   "dur": 5.55,
+   "pre": 0.12,
+   "post": 0.0,
+   "why": "Sri Lanka, Galle, his words (Groq 0.46-5.90)",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 0.7,
+     "text": "Literally pulled up"
+    },
+    {
+     "t0": 0.7,
+     "t1": 2.28,
+     "text": "to this restaurant"
+    },
+    {
+     "t0": 2.28,
+     "t1": 2.9,
+     "text": "closed the deal"
+    },
+    {
+     "t0": 2.9,
+     "t1": 4.3,
+     "text": "and we got all this food"
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.55,
+     "text": "for free right now"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823111912_0862_D.MP4",
+   "in": 7.7,
+   "dur": 2.15,
+   "post": 0.12,
+   "why": "'And we're getting paid just like that' (Groq 7.74-9.80)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 0.92,
+     "text": "And we're getting paid"
+    },
+    {
+     "t0": 0.92,
+     "t1": 2.15,
+     "text": "just like that"
+    }
+   ]
+  },
+  {
+   "after": "famous sushi place.",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9141.MP4",
+   "in": 12.95,
+   "dur": 5.6,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "Taiwan, his words: 'This is literally the best sushi I've ever had in my life, and I'm eating it for free' (speech starts at 13.0 by audio energy; Groq word times in this clip are off, caption timing approximate)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.9,
+     "text": "This is literally"
+    },
+    {
+     "t0": 0.9,
+     "t1": 1.9,
+     "text": "the best sushi"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.7,
+     "text": "I've ever had in my life"
+    },
+    {
+     "t0": 3.7,
+     "t1": 4.6,
+     "text": "and I'm eating it"
+    },
+    {
+     "t0": 4.6,
+     "t1": 5.6,
+     "text": "for free"
+    }
+   ]
+  },
+  {
+   "after": "Beijing said yes.",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 2.0,
+   "dur": 4.5,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "China, Beijing, his words (Groq 2.08-6.46): 'Now we have one, two, three, four, five, six, almost seven dishes for free'",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.48,
+     "text": "Now we have one, two,"
+    },
+    {
+     "t0": 1.48,
+     "t1": 3.08,
+     "text": "three, four, five, six,"
+    },
+    {
+     "t0": 3.08,
+     "t1": 3.92,
+     "text": "almost seven dishes"
+    },
+    {
+     "t0": 3.92,
+     "t1": 4.5,
+     "text": "for free"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: the table of free dishes in Beijing"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9147.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "sushi close-up, Taiwan",
+   "at": "and these are five"
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4562.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a flaming wok in Bangkok",
+   "at": "just by making a"
+  },
+  {
+   "clip": "A:/COPY 12/India/phone clips/IMG_1446.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "India: night street crowd",
+   "at": "Number five, India"
+  },
+  {
+   "clip": "A:/COPY 12/India/phone clips/IMG_1440.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in India under the trees (wide, check lips)",
+   "at": "until I asked them"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/India/phone clips/IMG_1441.MP4",
+   "in": 1.0
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823100733_0858_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Sri Lanka, day one: hitchhiking in a stranger's car",
+   "at": "Number four, Sri Lanka"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823111912_0862_D.MP4",
+   "in": 0.4
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823111912_0862_D.MP4",
+   "in": 7.7
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4555.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Toy's restaurant garden, Bangkok",
+   "at": "Number three, Thailand"
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4569.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal and Toy posing, both grinning",
+   "at": "named Toy"
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4544.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Toy at the restaurant",
+   "at": "decided to trust"
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4561.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "pad thai on the table",
+   "at": "and the plates"
+  },
+  {
+   "clip": "A:/COPY 12/Thailamd/iphone clips/IMG_4565.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "another dish",
+   "at": "kept coming"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9139.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the sushi kitchen",
+   "at": "Number two, Taiwan"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9144.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the sushi chef at work",
+   "at": "at a famous"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9141.MP4",
+   "in": 12.95
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727151957_0013_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the chef in the Beijing restaurant",
+   "at": "And number one, China"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727153858_0020_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a dish arriving at the table",
+   "at": "where a restaurant in"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 2.0
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727163821_0031_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the kitchen, the dessert being made",
+   "at": "So which one"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9140.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "END: eel nigiri close-up",
+   "at": "would you go for"
+  }
+ ],
+ "allow_short": true
+}

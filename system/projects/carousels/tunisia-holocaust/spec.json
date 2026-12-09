@@ -1,0 +1,52 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/removing-yellow-badge-tunisia-1943.jpg",
+   "pos": "90% 40%",
+   "kicker": "North Africa, 1940-43",
+   "head": "These young Jews wore yellow stars.\n[This was Tunisia, not Europe]",
+   "body": "The Holocaust reached North Africa's [500,000 Jews]. Here, Allied soldiers watch Jewish youths in Tunisia take their stars off, spring 1943.",
+   "credit": "Press photo, a Tunisian village, March-April 1943 · USHMM / Wikimedia Commons, public domain"
+  },
+  {
+   "photo": "photos/margalith-ghozlan-class-saint-eugene-1946.jpg",
+   "pos": "50% 40%",
+   "fit": "group",
+   "kicker": "Algeria, 1940",
+   "head": "Vichy Algeria expelled Jewish children from school.\n[Margalith was about six]",
+   "body": "In 1940 Vichy France stripped Algeria's Jews of citizenship and pushed Jewish pupils out of schools. *Margalith Ghozlan* was expelled. A neighbour taught her [violin and piano] instead.",
+   "credit": "Margalith (2nd row, first child) back at school in 1946, not 1941 · USHMM, courtesy of Margalith Ghozlan Gafni"
+  },
+  {
+   "photo": "photos/josef-cheraki-forced-labour-c1942.jpg",
+   "pos": "50% 28%",
+   "kicker": "Algiers, 1941-42",
+   "head": "Josef Cheraki was sent to a labour camp.\n[His boys had to wear stars]",
+   "body": "In 1941 *Josef Cheraki* lost his job and his son Alfred was expelled from school. Boys threw [stones] at his sons. Then Josef was sent to forced labour.",
+   "credit": "Josef Cheraki, portrait taken while enlisted for forced labour, c. 1942 · USHMM, courtesy of Denise Layani"
+  },
+  {
+   "photo": "photos/terese-cohen-with-nadia-and-marcel-tunis-c1929.jpg",
+   "pos": "50% 38%",
+   "kicker": "Tunisia, November 1942",
+   "head": "Then Nazi Germany occupied Tunisia.\n[The SS took family homes]",
+   "body": "Tunisia's [100,000 Jews] lived under the SS for six months. More than 5,000 men went to labour camps. *The Cohen family* got 24 hours to leave their home.",
+   "credit": "Terese Cohen with Nadia and Marcel, before the war (c. 1929) · USHMM, courtesy of Nadia Cohen Franco"
+  },
+  {
+   "photo": "photos/khaled-abdul-wahab-1936.jpg",
+   "pos": "45% 25%",
+   "kicker": "Mahdia, Tunisia",
+   "head": "An Arab landowner heard a German's plan.\n[He took Jewish families in]",
+   "body": "*Khaled Abdul-Wahab* learned a soldier planned to take a Jewish mother, Odette Boukris. He moved about [two dozen Jews], half of them children, to his farm for four months.",
+   "credit": "Khaled Abdul-Wahab in New York, 1936, not wartime · Carl Van Vechten, Library of Congress, public domain"
+  },
+  {
+   "final": true,
+   "head": "Courage\n[has no religion.]",
+   "size": 170,
+   "body": "In 2007 he became the first Arab nominated as [Righteous Among the Nations]. Yad Vashem declined, saying the Germans knew the families were there.\n\nHis daughter Faiza: \"My father opened his home to Jews.\""
+  }
+ ]
+}

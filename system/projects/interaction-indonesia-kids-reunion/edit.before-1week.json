@@ -1,0 +1,93 @@
+{
+ "name": "interaction-indonesia-kids-reunion",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "flag": "indonesia",
+ "why_this_one": "Bromo goodbye ('See you in Jakarta!', 'I promise'), a black '5 months later' card, then the September 2024 Jakarta mall reunion with the boys. Reunion audio is live but meant to sit under music; coordinator lays music.",
+ "title": "three kids in Indonesia made me promise to visit them, so I did",
+ "title_lines": [
+  "three kids in Indonesia made me",
+  "promise to visit them, so I did"
+ ],
+ "title_options": [
+  "the kids who made me promise to come back",
+  "pov: three kids in Indonesia make you promise to visit them 🇮🇩"
+ ],
+ "post_caption": "They made me promise to come back. Five months later, I did.",
+ "src": {
+  "4563": "A:/COPY 12/indonesia/sony clips/IMG_4563.MP4",
+  "card": "A:/CLAUDE WORK/reels/shorts/work/indonesia-kids-reunion/card_5months.mp4",
+  "5784": "A:/COPY 12/indonesia/phone clips/IMG_5784.MP4",
+  "5786": "A:/COPY 12/indonesia/phone clips/IMG_5786.MP4",
+  "5793": "A:/COPY 12/indonesia/phone clips/IMG_5793.MP4",
+  "5795": "A:/COPY 12/indonesia/phone clips/IMG_5795.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4563",
+   "in": 0.0,
+   "out": 6.0,
+   "why": "hook: a boy in a red jeep window, 'See you in Jakarta!' on the first frame",
+   "say": [
+    "See you in Jakarta!",
+    "See you in Jakarta!",
+    "Bye bye!",
+    "See you in Jakarta!"
+   ]
+  },
+  {
+   "clip": "4563",
+   "in": 20.98,
+   "out": 27.15,
+   "why": "the promise: 'I promise you have to meet me... I promise!' (speaker not certain, UNSURE). Runs to the end of the clip",
+   "say": [
+    "See you in Jakarta!",
+    "I promise you",
+    "have to meet me!",
+    "I promise you!",
+    "Don't worry!",
+    "I promise!",
+    "I'm so happy to message you!"
+   ]
+  },
+  {
+   "clip": "card",
+   "in": 0.0,
+   "out": 1.2,
+   "why": "black card, white text '5 months later' (April to Sept 10 2024), fades in/out. Not a caption."
+  },
+  {
+   "clip": "5784",
+   "in": 0.0,
+   "out": 8.0,
+   "why": "MUSIC-LED reunion: walking through the Jakarta mall, the boys beside him",
+   "music_led": true
+  },
+  {
+   "clip": "5786",
+   "in": 0.0,
+   "out": 4.0,
+   "why": "MUSIC-LED: boys on the escalator",
+   "music_led": true
+  },
+  {
+   "clip": "5793",
+   "in": 0.0,
+   "out": 3.4,
+   "why": "MUSIC-LED: selfie cheek to cheek",
+   "music_led": true
+  },
+  {
+   "clip": "5795",
+   "in": 10.0,
+   "out": 19.0,
+   "why": "MUSIC-LED payoff: grin selfie, ends on the biggest laugh",
+   "music_led": true
+  }
+ ],
+ "music_led_note": "beats flagged music_led: live sound is mall noise; mute/duck to the bed at delivery. BPM not gridded (raw clips, not a beat montage).",
+ "optional_vo_script": "These kids in Indonesia made me promise to visit them... so five months later, I did."
+}

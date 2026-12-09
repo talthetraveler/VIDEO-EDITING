@@ -1,0 +1,88 @@
+{
+ "title": "a whole herd of cows closed the mountain road in Georgia 🇬🇪",
+ "title_lines": [
+  "a whole herd of cows closed",
+  "the mountain road in Georgia"
+ ],
+ "title_options": [
+  "pov: you rent a car in Georgia and the cows have right of way 🇬🇪",
+  "I became a shepherd on a mountain road in Georgia 🇬🇪"
+ ],
+ "post_caption": "Worth the detour.",
+ "flag": "georgia",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0725": "A:/COPY 12/georgia/phone clips/IMG_0725.MP4",
+  "0726": "A:/COPY 12/georgia/phone clips/IMG_0726.MP4",
+  "0728": "A:/COPY 12/georgia/phone clips/IMG_0728.MP4",
+  "0737": "A:/COPY 12/georgia/phone clips/IMG_0737.MP4"
+ },
+ "why_this_one": "the herd, the drive-by, the payoff line. The crude line about the cows (0728, 0737) is cut. IMG order = chronology (the folder clock runs backwards).",
+ "beats": [
+  {
+   "clip": "0728",
+   "in": 7.3,
+   "out": 9.95,
+   "x": 0.5,
+   "why": "hook: the herd on the road, a line he means",
+   "say": [
+    "Bro, these cows are",
+    "literally scared",
+    "for their life"
+   ]
+  },
+  {
+   "clip": "0725",
+   "in": 9.4,
+   "out": 15.2,
+   "x": 0.5,
+   "why": "the herd fills the whole road, a truck waits",
+   "say": [
+    "What is going on here?",
+    "We're literally watching",
+    "the Great Migration."
+   ]
+  },
+  {
+   "clip": "0726",
+   "in": 0.0,
+   "out": 2.2,
+   "x": 0.5,
+   "why": "the payoff of the detour",
+   "say": [
+    "It was worth",
+    "coming back",
+    "just for this."
+   ]
+  },
+  {
+   "clip": "0737",
+   "in": 0.0,
+   "out": 8.1,
+   "x": 1.0,
+   "y": 0.45,
+   "zoom": 1.15,
+   "why": "a man leans out of the window and herds them",
+   "say": [
+    "Hey!",
+    "~hey hey hey",
+    "You're like,"
+   ]
+  },
+  {
+   "clip": "0737",
+   "in": 8.1,
+   "out": 10.2,
+   "x": 1.0,
+   "y": 0.45,
+   "zoom": 1.3,
+   "why": "punch-in on the line",
+   "say": [
+    "I'm a shepherd now."
+   ]
+  }
+ ],
+ "name": "interaction-georgia-shepherd",
+ "format": "no-money-interaction"
+}

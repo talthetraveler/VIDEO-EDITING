@@ -1,0 +1,124 @@
+{
+ "slides": [
+  {
+   "top": {
+    "img": "iran2/diana_bike.jpg",
+    "fx": 0.5,
+    "fy": 0.5,
+    "quote": false,
+    "text": "Motorcycle licences for women made headlines in Iran. There's one condition: cover your hair.",
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran2/dl/diana_stuff.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Diana Bahador, “Baby Rider”",
+    "text": "She was 19 when the Islamic Republic's security forces killed her during protests in January."
+   }
+  },
+  {
+   "words": {
+    "img": "iran/P2_tehran_keshavarz_blvd_2022_CCBYSA.jpg",
+    "size": 54,
+    "dark": 0.45,
+    "lines": [
+     [
+      "In Iran under the Islamic Republic's religious laws, women still face arrest and violence for refusing to cover their hair.",
+      380
+     ],
+     [
+      "Those laws violate their rights every day.",
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "words": {
+    "img": "iran2/dl/Womenelection1963.jpg",
+    "size": 50,
+    "dark": 0.42,
+    "lines": [
+     [
+      "Now rewind.",
+      150
+     ],
+     [
+      "In 1963, under the Pahlavis, Iranian women were already voting and taking their seats in parliament.",
+      300
+     ],
+     [
+      "Before the Islamic Republic came to power in 1979, women didn't have to cover their hair to walk out the front door.",
+      640
+     ],
+     [
+      "The regime took that choice away. Now it wants credit for offering women a licence on its terms.",
+      1000
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "IN CASE YOU FORGOT PARASTOO AHMADI",
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "text": "I can sing onstage and share it online."
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Parastoo Ahmadi",
+    "text": "She recorded a concert without wearing the compulsory hijab and shared it online. The Islamic Republic flogged her and four members of her concert team. 74 lashes each."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "fx": 0.5,
+    "fy": 0.4,
+    "text": "I get to choose who I date."
+   },
+   "bottom": {
+    "img": "iran2/dl/sogand_iranwire.jpg",
+    "fx": 0.78,
+    "fy": 0.35,
+    "name": "Sogand Sayadi, 16",
+    "text": "When her school found out she was seeing someone, staff called her father, who disapproved. She told them he would kill her if they let him take her home. Her father killed her, and he attended her funeral."
+   }
+  },
+  {
+   "words": {
+    "img": "iran2/dl/sogand_alg.jpg",
+    "fx": 0.82,
+    "size": 52,
+    "dark": 0.5,
+    "lines": [
+     [
+      "Under the Islamic Republic's penal code, a father who kills his child is exempt from the punishment for murder.",
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "3 / CATCHING A FLIGHT",
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p18.jpg",
+    "fx": 0.45,
+    "fy": 0.3,
+    "text": "Before I book a flight, I check when my passport expires."
+   },
+   "bottom": {
+    "img": "iran2/dl/Iranian_Biometric_Passport_Cover.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "name": "Iran's passport law",
+    "text": "Under the passport law the Iranian regime still enforces, a married woman generally needs her husband's written permission to get a passport."
+   }
+  }
+ ]
+}

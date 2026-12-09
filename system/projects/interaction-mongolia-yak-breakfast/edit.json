@@ -1,0 +1,75 @@
+{
+ "name": "interaction-mongolia-yak-breakfast",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0,
+ "why_this_one": "Food scan 2026-11-10, rank 5. The morning after a free night in a family's yurt in central Mongolia (GoPro, 2025-07-10, 03:12-03:16 UTC): Tal in open steppe says the family invited them for breakfast, walks into their yurt ('You eat? ... Tea.'), and everything on the table is made from yak milk, the host naming the urum (clotted cream). Short, warm, literal: every food word has its picture. Kept short (about 39 s) because there is nothing more to it, and padding was ruled out (Tal, 2026-11-11). Not used: GX012269 (contains a swear), GX012270 (Hebrew talk about a paid lunch offer).",
+ "title": "pov: a nomad family in Mongolia invites you in for a yak milk breakfast 🇲🇳",
+ "title_lines": [
+  "pov: a nomad family in Mongolia invites",
+  "you in for a yak milk breakfast"
+ ],
+ "title_options": [
+  "pov: a nomad family in Mongolia invites you in for a yak milk breakfast 🇲🇳",
+  "everything on this table is made of yak milk 🇲🇳",
+  "breakfast with a family in the middle of nowhere in Mongolia 🇲🇳"
+ ],
+ "post_caption": "Everything is made out of yak milk.",
+ "flag": "mongolia",
+ "src": {
+  "2267": "A:/COPY 12/a mongolia/gopro vlogf/GX012267.MP4",
+  "2268": "A:/COPY 12/a mongolia/gopro vlogf/GX012268.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2267",
+   "in": 12.45,
+   "out": 38.55,
+   "x": 0.5,
+   "why": "HOOK and walk-in as one continuous action (no jump inside the take): Tal's selfie in empty steppe on frame 1, 'We're just in the middle of nowhere ... they invited us for some breakfast', the walk to the yurt, and the host's welcome inside ('You eat? ... Tea.'). In at the -50 dB gap before 'We're' (12.60); out at the 38.44 dip after 'Tea' (38.26), before a knock at 38.75. 'Thank you' hand-timed 30.05-30.9 from the energy (speech 30.1-30.65; Groq stretched 'you' to 32.4)",
+   "say": [
+    "We're just in the middle of nowhere",
+    "And the family",
+    "that we were staying at,",
+    "they invited us",
+    "for some breakfast",
+    "Mongolian lifestyle",
+    "Hello",
+    "~Thank you",
+    "You eat?",
+    "You eat?",
+    "You eat?",
+    "Okay",
+    "Tea"
+   ]
+  },
+  {
+   "clip": "2268",
+   "in": 0.6,
+   "out": 13.05,
+   "x": 0.5,
+   "why": "the payoff, shown as it is named: Tal with the bowl of yak-milk tea (frames 0-4), the table (frame 6), and the host on camera naming the urum, then Tal's 'Good'. In 0.25 before the first energy (0.85; Groq stretched 'We're' over 0-0.98); out at the -43 dB dip 13.07 after 'Good' (12.48)",
+   "say": [
+    "We're having some tea",
+    "made out of yak milk",
+    "There's some food",
+    "Everything is made",
+    "out of yak milk",
+    "You know this food?",
+    "This is the urum",
+    "Urum",
+    "Good"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "2267",
+   "t0": 30.05,
+   "t1": 30.9,
+   "text": "Thank you"
+  }
+ ]
+}

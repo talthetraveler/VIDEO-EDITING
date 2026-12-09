@@ -1,0 +1,19 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DBoEAFJKcwt.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0002.MP4",
+   "ss": 21.0,
+   "dur": 5.3,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay.png"
+  }
+ ]
+}

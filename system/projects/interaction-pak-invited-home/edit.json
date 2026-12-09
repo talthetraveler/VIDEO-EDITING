@@ -1,0 +1,121 @@
+{
+ "name": "interaction-pak-invited-home",
+ "format": "no-money-interaction",
+ "why_this_one": "Speed: a stranger on the side of the road invites them to his house, they ride down into the valley and are sitting at his home minutes later.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: a stranger invites you to his house twenty minutes after you meet him 🇵🇰",
+ "title_lines": [
+  "pov: a stranger invites you to his",
+  "house twenty minutes after you meet"
+ ],
+ "title_options": [
+  "pov: a stranger invites you to his house twenty minutes after you meet him 🇵🇰",
+  "just like that, a stranger invited us to his house 🇵🇰",
+  "pov: you are a tourist in Pakistan 🇵🇰"
+ ],
+ "post_caption": "Just like that, a stranger just invited us to his house.",
+ "flag": "pakistan",
+ "title_y": 420,
+ "title_hold": 0,
+ "src": {
+  "0296": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204617_0296_D.MP4",
+  "0297": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204856_0297_D.MP4",
+  "0304": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804205502_0304_D.MP4",
+  "0305": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804205537_0305_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0296",
+   "in": 3.3,
+   "out": 12.3,
+   "why": "opens on his first words (All right, so we're on the side of the road). Stops before the name; in moved to 3.3 s: the first 1.6 s of the old cut was wind with no speech",
+   "say": [
+    "All right",
+    "so we're just on",
+    "the side of the",
+    "road in front of",
+    "Pasu Cones",
+    "one of the most",
+    "beautiful areas in the",
+    "world",
+    "And we met this",
+    "Pakistani guy who's 20",
+    "years old"
+   ]
+  },
+  {
+   "clip": "0296",
+   "in": 17.1,
+   "out": 27.2,
+   "why": "we're going to my house first. So you just invite strangers to your house like that? The Pakistani way. Name exchange left out",
+   "say": [
+    "We're going to my\nhouse first",
+    "So you just invite",
+    "strangers to your house",
+    "like that?",
+    "I mean",
+    "that's a Pakistani way",
+    "isn't it?",
+    "Is it the first",
+    "time that you invite",
+    "foreigners to your house?",
+    "No, not really"
+   ]
+  },
+  {
+   "clip": "0297",
+   "in": 0.0,
+   "out": 3.5,
+   "why": "just like that, a stranger invited us",
+   "say": [
+    "Just like that,\na stranger just invited",
+    "us to his house"
+   ]
+  },
+  {
+   "clip": "0297",
+   "in": 6.1,
+   "out": 13.4,
+   "why": "skateboard down into the valley, no idea where we're heading. A friend's name at 3.5 s left out",
+   "say": [
+    "the way there,\nI'm gonna use my",
+    "skateboard.\nAnd yeah",
+    "we're gonna go down",
+    "into this valley",
+    "No idea where we're",
+    "heading"
+   ]
+  },
+  {
+   "clip": "0304",
+   "in": 0.0,
+   "out": 10.3,
+   "why": "arrival: look at this view, beautiful home, salam",
+   "say": [
+    "All right,\nwe just arrived at",
+    "this guy's house",
+    "Oh, hello",
+    "Check it out",
+    "Look at this view\nfrom his house",
+    "Wow, beautiful home you",
+    "have.\nOh, salam"
+   ]
+  },
+  {
+   "clip": "0305",
+   "in": 0.0,
+   "out": 7.3,
+   "why": "sit sit sit, the best view in the world. Ends on that line: what follows is quiet murmur and a question cut by the clip end",
+   "say": [
+    "Sit",
+    "Sit.\nSit",
+    "Your view is amazing",
+    "You have the best",
+    "view in the world"
+   ]
+  }
+ ],
+ "fix": {},
+ "drop": []
+}

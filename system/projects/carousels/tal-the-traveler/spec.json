@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/toi-georgia-horse.jpeg",
+   "pos": "50% 25%",
+   "kicker": "A traveler's story",
+   "head": "He left home at eighteen.\n[He had no plan, just a camera]",
+   "body": "*Tal Dooreck Aloni* grew up in South Florida. On his 18th birthday he stepped off a yacht in France and began traveling alone, [30+ countries] in about a year.",
+   "credit": "Photo: courtesy Tal Dooreck Aloni / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-siargao.jpeg",
+   "pos": "50% 40%",
+   "kicker": "No money",
+   "head": "He paid for his trips\n[with videos, not money]",
+   "body": "He made promo videos for hotels and restaurants in exchange for beds and meals. \"I traveled for a year, and I never paid for a single hotel,\" he said.",
+   "credit": "Photo: courtesy Tal Dooreck Aloni / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-georgia-mountain.jpeg",
+   "pos": "50% 50%",
+   "kicker": "Helping",
+   "head": "He found that helping people\n[made him happiest]",
+   "body": "He raised more than [$8,000 in 24 hours] for the Waorani people of Ecuador and used it to buy supplies. \"Helping people is what really makes me happy.\"",
+   "credit": "Photo: courtesy Tal Dooreck Aloni / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-skate-trucks.jpeg",
+   "pos": "60% 30%",
+   "kicker": "A hard truth",
+   "head": "In Muslim countries he hid\n[that he was Israeli]",
+   "body": "He traveled as \"Talal\" for safety. \"I was afraid someone might try to hurt me just because I was Israeli,\" he told Ynet in 2026.",
+   "credit": "Photo: courtesy Tal Dooreck Aloni / The Times of Israel"
+  },
+  {
+   "photo": "photos/haifa-imam-interview.jpg",
+   "pos": "50% 30%",
+   "kicker": "Today",
+   "head": "Now he lives in Tel Aviv.\n[He asks strangers about their lives]",
+   "body": "He films conversations with Muslims, Christians, Jews and Druze across Israel. \"Meeting a Christian in Israel\" reached [7.9 million views], per his site.",
+   "credit": "An imam he interviewed in a Haifa mosque · from Tal's own video, @talthetraveler"
+  },
+  {
+   "final": true,
+   "head": "He shows the stories\n[headlines don't.]",
+   "size": 140,
+   "body": "Tal, 2026: \"Today, I don't want to hide who I am anymore.\""
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/before-gang-photo-aish.jpg",
+   "pos": "50% 30%",
+   "kicker": "A story of second chances",
+   "head": "He was a gang member sentenced to 24 years in prison.\n[Now he is a Hasidic Jew]",
+   "body": "In 2002 he planned a robbery of drug dealers and got [24 years]. Today *Dr. Yehudah Pryce* is an Orthodox Jew who helps people leaving prison.",
+   "credit": "Earlier photo · Aish.com"
+  },
+  {
+   "photo": "photos/tefillin-mishpacha.jpg",
+   "pos": "50% 30%",
+   "kicker": "An unexpected discovery",
+   "head": "Behind bars,\n[he found Judaism]",
+   "body": "Around 2010 he began studying with a prison rabbi. *Yehudah* taught himself Hebrew and served as the Jewish chapel clerk for [six years].",
+   "credit": "Later photo, in tallit and tefillin · Levi Lehman / Mishpacha"
+  },
+  {
+   "photo": "photos/western-wall-aish.jpg",
+   "pos": "50% 30%",
+   "kicker": "Freedom",
+   "head": "After 16 years, he\n[prayed at the Western Wall]",
+   "body": "Released in October 2018 after more than [16 years], *Yehudah* completed his Orthodox conversion in June 2020 and later prayed at the Western Wall.",
+   "credit": "Later photo, at the Western Wall · Aish.com"
+  },
+  {
+   "photo": "photos/now-smiling-aclu.jpg",
+   "pos": "50% 28%",
+   "kicker": "From a cell to a classroom",
+   "head": "He earned two degrees,\n[then a doctorate]",
+   "body": "A BA in sociology in 2019, a master's in social work from USC in 2020, then a [doctorate] from Simmons. *Yehudah* traded Pelican Bay for the classroom.",
+   "credit": "Bio photo · ACLU of Southern California"
+  },
+  {
+   "photo": "photos/bookshelf-aish.jpg",
+   "pos": "50% 25%",
+   "kicker": "Giving back",
+   "head": "Now he helps others\n[come home]",
+   "body": "Today *Dr. Yehudah Pryce* is a licensed clinical social worker and psychotherapist who works with people coming home from prison. He served [16 years] himself.",
+   "credit": "Recent photo · Aish.com"
+  },
+  {
+   "final": true,
+   "head": "A sentence\nis not\n[the end.]",
+   "size": 160,
+   "body": "Yehudah Pryce cannot undo his crime.\n\nBut his story shows people can change, and a second chance is worth giving."
+  }
+ ]
+}

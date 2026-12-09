@@ -1,0 +1,170 @@
+[
+{
+"clip": "ferry",
+"t0": 0,
+"t1": 2.42,
+"text": "Excuse me, how are you?"
+},
+{
+"clip": "ferry",
+"t0": 2.44,
+"t1": 3.16,
+"text": "Nice to meet you."
+},
+{
+"clip": "ferry",
+"t0": 4.5,
+"t1": 6.22,
+"text": "Hey, I'm wondering,\nyou do Blue Cave tours?"
+},
+{
+"clip": "ferry",
+"t0": 6.24,
+"t1": 6.52,
+"text": "Yes, we have."
+},
+{
+"clip": "ferry",
+"t0": 6.54,
+"t1": 9.08,
+"text": "Okay, so I want to come\nmake a video for you guys"
+},
+{
+"clip": "ferry",
+"t0": 9.1,
+"t1": 10.48,
+"text": "in exchange for\na free ferry ride."
+},
+{
+"clip": "ferry",
+"t0": 10.5,
+"t1": 11.48,
+"text": "Okay, yes."
+},
+{
+"clip": "ferry",
+"t0": 11.5,
+"t1": 12.48,
+"text": "Is this okay with you?"
+},
+{
+"clip": "ferry",
+"t0": 12.5,
+"t1": 13.18,
+"text": "Deal, man."
+},
+{
+"clip": "onboard",
+"t0": 0,
+"t1": 2.06,
+"text": "I got the ferry ride"
+},
+{
+"clip": "arrive",
+"t0": 0,
+"t1": 1.3,
+"text": "I just arrived to this Greek island."
+},
+{
+"clip": "arrive",
+"t0": 1.32,
+"t1": 2.48,
+"text": "I got a free ferry ride,"
+},
+{
+"clip": "arrive",
+"t0": 2.5,
+"t1": 3.64,
+"text": "and now I need to find someone"
+},
+{
+"clip": "arrive",
+"t0": 3.66,
+"t1": 6.04,
+"text": "to take me to the blue caves."
+},
+{
+"clip": "arrive",
+"t0": 6.06,
+"t1": 7.58,
+"text": "Let's do it."
+},
+{
+"clip": "boat",
+"t0": 0.04,
+"t1": 0.62,
+"text": "Hello, how are you?"
+},
+{
+"clip": "boat",
+"t0": 0.64,
+"t1": 2.1,
+"text": "Tal, nice to meet you."
+},
+{
+"clip": "boat",
+"t0": 2.5,
+"t1": 4.82,
+"text": "I'm wondering if I can\nmake a video for you"
+},
+{
+"clip": "boat",
+"t0": 4.84,
+"t1": 5.98,
+"text": "and you take me boat tour."
+},
+{
+"clip": "boat",
+"t0": 6,
+"t1": 6.98,
+"text": "This is okay for you?"
+},
+{
+"clip": "boat",
+"t0": 7,
+"t1": 8.14,
+"text": "I make you one minute video."
+},
+{
+"clip": "boat",
+"t0": 8.16,
+"t1": 8.98,
+"text": "Okay."
+},
+{
+"clip": "boat",
+"t0": 9,
+"t1": 9.98,
+"text": "We have deal?"
+},
+{
+"clip": "boat",
+"t0": 10,
+"t1": 10.98,
+"text": "Video, video."
+},
+{
+"clip": "boat",
+"t0": 11,
+"t1": 12.86,
+"text": "Video of boat."
+},
+{
+"clip": "boat",
+"t0": 12.88,
+"t1": 13.74,
+"text": "Yes."
+},
+{
+"clip": "boat",
+"t0": 13.76,
+"t1": 14.04,
+"text": "Deal."
+},
+{
+"clip": "boat",
+"t0": 14.06,
+"t1": 15.64,
+"text": "Thank you, brother."
+}
+]

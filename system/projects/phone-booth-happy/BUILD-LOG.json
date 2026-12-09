@@ -1,0 +1,198 @@
+{
+  "built": "2026-11-17T16:58:30.574Z",
+  "total_s": 83.31,
+  "out": "PHONE_BOOTH_HAPPY_V2_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "7bd46818-7460-4b57-b5bc-4adfbe6cdd1b",
+      3.329,
+      10.735,
+      0.5,
+      "HOOK: My mom is the strongest woman I know, she's my whole world. Mom, I love you.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "993313ed-ab53-4bd8-93f6-c52609c945b3",
+      6.9,
+      12.7,
+      0.5,
+      "To smile at people in the street or just be kind to them",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "26ae7d74-298e-4e1d-96d4-1e345b8b218a",
+      0.75,
+      5.759,
+      0.5,
+      "Being with my kids and traveling with them",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "eda96a97-cf05-43ce-bc21-d26c071e186d",
+      2.85,
+      9.775,
+      0.5,
+      "Shabbat with my family, with my friends, and here in Israel",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.6,
+          1.6
+        ],
+        "x": 0.47,
+        "y": 0.66
+      }
+    ],
+    [
+      "e16385db-75f0-4d14-85b7-3004df3ff7f0",
+      6.382,
+      15.8,
+      0.5,
+      "My grandson coming home safe from the army; the grandkids and kids healthy",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "43856887-fa63-403a-b414-326f7bea139a",
+      5.731,
+      9.958,
+      0.5,
+      "Being around nature and positive people",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "43856887-fa63-403a-b414-326f7bea139a",
+      21.05,
+      25.508,
+      0.5,
+      "If you're having a hard day, just look up, look at the sky, look at the trees",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42,
+        "keepIn": true
+      }
+    ],
+    [
+      "2b4e138d-4194-45f0-962d-3b0ad995d1d5",
+      10.718,
+      21.9,
+      0.5,
+      "Seeing people happy, doing well, helping each other - that's how life looks beautiful",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "e4d3ebf7-f474-47dd-a745-f48a9cf5fdce",
+      0.7,
+      14.9,
+      0.5,
+      "Every morning we wake up and breathe... be good, smile, listen to music, scream! Love you",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "c11e783c-50b0-4f17-bcfc-67d3d65fe607",
+      0.6,
+      9.299,
+      0.5,
+      "Israel makes me happy. Shalom Israel, shalom the whole world.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ],
+    [
+      "f3b7840b-0ac2-4bc5-8adc-658c89618b2d",
+      0.121,
+      6.104,
+      0.5,
+      "END: By the way, I'm from Colombia and my husband is Swedish. Shalom Israel.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.55,
+        "y": 0.42
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,\"vertical\",false,false,null,null,\"classic\",0.66,null,10,false,null,null,null,null,null,108,{},null]",
+  "captions": []
+}

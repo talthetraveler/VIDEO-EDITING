@@ -1,0 +1,326 @@
+{
+ "name": "vo-mercato-grandpa",
+ "reference": "DdJ1Wf3gwBN",
+ "text": "I'd landed in Ethiopia that morning, with my eighty-two-year-old grandpa and nowhere to sleep that night, so our guide took us straight into the Mercato. And everywhere we looked, someone was carrying something. Then our guide walked us through the spice section, and told us how big this place really is. Anything has value here, old computers, scrap metal, even plastic, which they turn into shoes. Then we sat down for coffee, with all the locals around us. And later that day, a family that was celebrating invited me and my grandpa into their home, and put a whole meal in front of us. So our guide asked them if a tourist had ever eaten with them like this. And that was our first day in Africa.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 48,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "hook": "Africa's largest market, with my grandpa",
+ "hook_key": "GRANDPA",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "tail": 0.8,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0015.MP4",
+   "in": 1.05,
+   "dur": 5.05,
+   "post": 0.1,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.8,
+     "text": "Alright guys,"
+    },
+    {
+     "t0": 0.8,
+     "t1": 2.1,
+     "text": "welcome to the largest"
+    },
+    {
+     "t0": 2.1,
+     "t1": 4.1,
+     "text": "open-air market in Africa!"
+    },
+    {
+     "t0": 4.1,
+     "t1": 5.0,
+     "text": "Let's go!"
+    }
+   ]
+  },
+  {
+   "after": "carrying something",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0009.MP4",
+   "in": 2.85,
+   "dur": 4.95,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.3,
+     "text": "We're seeing people"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.4,
+     "text": "carrying stuff on their backs."
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.5,
+     "text": "Fridges on their back,"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.9,
+     "text": "literally."
+    }
+   ]
+  },
+  {
+   "after": "this place really is",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0023.MP4",
+   "in": 9.35,
+   "dur": 5.2,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.6,
+     "text": "Like 7,000 business entities"
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.0,
+     "text": "and 30,000 employees"
+    },
+    {
+     "t0": 3.0,
+     "t1": 5.1,
+     "text": "found in here."
+    }
+   ]
+  },
+  {
+   "after": "eaten with them like this",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0059.MP4",
+   "in": 6.2,
+   "dur": 6.3,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.55,
+     "text": "So you say it's the first time"
+    },
+    {
+     "t0": 1.55,
+     "t1": 2.75,
+     "text": "they invite a guest,"
+    },
+    {
+     "t0": 2.75,
+     "t1": 3.7,
+     "text": "like a tourist in their house."
+    },
+    {
+     "t0": 4.25,
+     "t1": 6.25,
+     "text": "That's an amazing experience for me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0015.MP4",
+   "in": 1.05,
+   "why": "SYNC open: Tal and the guide at the market gate, his own entry line (copies the reference's 'I am about to enter')"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0010.MP4",
+   "in": 0.3,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Addis street, the market district",
+   "at": "I'd landed in Ethiopia"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/100MSDCF/DSC00372.JPG",
+   "in": 0,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "grandpa at the chicken cages in the market (photo)",
+   "at": "with my eighty-two-year-old grandpa"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5599.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "market street, vertical iPhone",
+   "at": "and nowhere to sleep"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0036.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal walking into the market alleys from behind (entering)",
+   "at": "so our guide took us"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0013.MP4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a man with a tower of blue barrels on his head (camera was turned: rotated)",
+   "at": "And everywhere we looked",
+   "rot": "transpose=2"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0009.MP4",
+   "in": 2.85,
+   "why": "SYNC: fridges on their backs, Tal's line"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0024.MP4",
+   "in": 9.0,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the guide in the packed market lane",
+   "at": "Then our guide walked"
+  },
+  {
+   "at": "and told us how",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0017.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a man carrying a big box through the market (rotated)",
+   "rot": "transpose=2"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0023.MP4",
+   "in": 9.35,
+   "why": "SYNC: the guide's numbers, 7,000 businesses and 30,000 workers (his fact, his voice)"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5603.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a stack of blue jerrycans carried down the road, vertical",
+   "at": "Anything has value here"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0041.MP4",
+   "in": 1.0,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "stacks of old computer towers",
+   "at": "old computers"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0032.MP4",
+   "in": 1.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "plastic goods stall in a market lane",
+   "at": "even plastic, which they"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0033.MP4",
+   "in": 1.0,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "grandpa drinking coffee in the market",
+   "at": "Then we sat down"
+  },
+  {
+   "at": "And later that day",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0050.MP4",
+   "in": 2.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the family's celebration procession with umbrellas, grandpa with them"
+  },
+  {
+   "at": "invited me and my",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0054.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking into the family's home"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5609.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "grandpa eating injera from the shared plate, vertical",
+   "at": "and put a whole meal"
+  },
+  {
+   "at": "So our guide asked",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0056.MP4",
+   "in": 41.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the meal in front of Tal and grandpa"
+  },
+  {
+   "at": "if a tourist had",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0057.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the room: the family, the guide and Tal laughing",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0057.MP4",
+     "in": 3.0
+    }
+   ]
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0059.MP4",
+   "in": 6.2,
+   "why": "SYNC: Tal hears it's the first time they've had a tourist in their home"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5609.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "end: grandpa eating, sharp, warm",
+   "at": "And that was our"
+  }
+ ],
+ "allow_short": true
+}

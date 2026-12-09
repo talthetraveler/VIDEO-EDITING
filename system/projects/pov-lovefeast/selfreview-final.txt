@@ -1,0 +1,100 @@
+
+SELF-REVIEW  POV_LOVEFEAST_V1.mp4  48.2s
+
+1. CONTACT SHEET -> projects\pov-lovefeast\_review\SHEET.jpg   (LOOK AT IT — framing, decapitation, overlapping text)
+
+2. CAPTIONS — read every line. If a line does not make sense, it is wrong.
+
+     0.0s  local-e867c765abaeb279  excuse me i'm sorry to bother you i have a question where are you guys from from nigeria from nigeria  <-- CHECK
+             ! word repeated back-to-back — possible stutter artefact
+     6.5s  local-e867c765abaeb279  and you guys are christians yes
+     8.4s  local-e867c765abaeb279  how many days have you been in Israel 16 years
+    13.9s  local-e867c765abaeb279  and why is everyone dressed up today what is it
+    17.6s  local-e867c765abaeb279  love feast yeah for the christian we we share gifts really loved ones before the christmas  <-- CHECK
+             ! word repeated back-to-back — possible stutter artefact
+    23.7s  local-e867c765abaeb279  it's funny because people think that in israel you cannot be christian you can only be jewish no no no it's not like that  <-- CHECK
+             ! word repeated back-to-back — possible stutter artefact
+             ! three very short tokens in a row — possible garbled run
+    30.1s  local-e867c765abaeb279  you feel safe as a very safe this is one of the most safest place
+    35.5s  local-e867c765abaeb279  and a woman from africa it's safe to live in israel
+    38.5s  local-e867c765abaeb279  and you feel you get the same rights you get treated the same
+    41.8s  local-e867c765abaeb279  they treat us the same since we are walking we are okay
+    44.3s  local-e867c765abaeb279  We are so happy to have you here in Israel. You're welcome. You are welcome here. Always.
+
+   55 captions, 4 flagged as possible ASR errors.
+
+2b. RENDERED CAPTIONS (50) — exactly what is on screen, in order:
+
+   01   0.12-1.96   excuse me i'm
+   01   1.96-2.81   sorry to bother YOU
+   01   2.81-3.35   I HAVE A QUESTION
+   01   3.35-3.67   where are you
+   01   3.67-4.47   guys from
+   01   5.30-6.54   nigeria from nigeria
+   02   0.11-0.55   and you guys
+   02   0.55-1.87   are christians yes
+   03   0.00-0.82   how
+   03   0.82-1.40   many days have you
+   03   1.40-2.36   been in Israel
+   03   4.87-5.47   16 years
+   04   0.00-1.47   and why
+   04   1.47-1.93   is everyone
+   04   1.93-3.11   dressed up today
+   04   3.11-3.75   what is it
+   05   0.00-1.01   love feast yeah
+   05   1.01-1.82   for the christian
+   05   1.82-4.06   WE SHARE GIFTS
+   05   4.06-4.87   really loved ones
+   05   4.87-6.11   before the christmas
+   06   0.05-0.77   it's funny because
+   06   0.77-1.38   people think
+   06   1.38-2.54   that in israel
+   06   2.54-3.54   you cannot be christian
+   06   3.54-4.01   you can only
+   06   4.01-5.27   be jewish no no  <-- CHECK
+   06   5.27-6.38   it's not like that
+   07   0.05-0.73   you feel safe
+   07   0.73-3.28   VERY SAFE
+   07   3.28-3.96   this is one
+   07   3.96-4.16   of the
+   07   4.16-5.40   most safest place
+   08   0.64-1.46   A WOMAN FROM AFRICA
+   08   1.46-2.13   it's safe to live
+   08   2.13-2.97   in israel
+   09   0.12-0.38   and you
+   09   0.38-0.88   feel you get
+   09   0.88-2.01   the same rights
+   09   2.01-2.27   you get
+   09   2.27-3.27   treated the same
+   10   0.00-0.50   they treat us
+   10   0.50-1.08   the same since
+   10   1.08-1.76   we are walking
+   10   1.76-2.52   we are okay
+   11   0.12-0.73   We are so happy
+   11   0.73-1.05   to have you
+   11   1.05-2.06   here in Israel
+   11   2.06-2.86   You're welcome
+   11   2.86-3.85   You are welcome here Always
+
+   50 rendered captions, 1 flagged.
+
+3. BOUNDARY + AUDIO VERIFICATION
+  01  local-e867c765abaeb279 7.433->13.978  clean
+  02  local-e867c765abaeb279 13.978->15.844
+        ends mid-thought on "yes" — next spoken word is "how" at 15.89 (0.05s later)
+  03  local-e867c765abaeb279 35.1->40.569
+        ends mid-thought on "years" — next spoken word is "are" at 40.66 (0.09s later)
+  04  local-e867c765abaeb279 50.76->54.51
+        ends mid-thought on "it" — next spoken word is "what" at 54.53 (0.02s later)
+  05  local-e867c765abaeb279 59.12->65.229  clean
+  06  local-e867c765abaeb279 65.229->71.614  clean
+  07  local-e867c765abaeb279 71.614->77.018  clean
+  08  local-e867c765abaeb279 76.999->79.987
+        ends mid-thought on "israel" — next spoken word is "yeah" at 80.09 (0.10s later)
+  09  local-e867c765abaeb279 81.254->84.524  clean
+  10  local-e867c765abaeb279 84.93->87.455
+        ends mid-thought on "okay" — next spoken word is "yeah" at 87.50 (0.04s later)
+  11  local-e867c765abaeb279 88.783->92.635  clean
+5 issue(s) — FIX BEFORE SENDING.
+
+DO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.

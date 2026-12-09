@@ -1,0 +1,32 @@
+[
+{
+"t0": 0.0,
+"t1": 0.265,
+"text": "can I",
+"style": "hook"
+},
+{
+"t0": 0.225,
+"t1": 0.781,
+"text": "can I\nsurvive",
+"style": "hook"
+},
+{
+"t0": 0.741,
+"t1": 1.197,
+"text": "two years",
+"style": "hook"
+},
+{
+"t0": 1.157,
+"t1": 1.766,
+"text": "traveling\nthe world",
+"style": "hook"
+},
+{
+"t0": 1.726,
+"t1": 2.572,
+"text": "with no\nmoney?",
+"style": "hook"
+}
+]

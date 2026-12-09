@@ -1,0 +1,116 @@
+{
+ "name": "interaction-japan-train-run",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Dead phone, five minutes to the train, a student offers to show him and runs the whole way. His recap first, then the run, then 'only in Japan'.",
+ "title": "pov: you are late for your train in Tokyo and a stranger runs with you 🇯🇵",
+ "title_lines": [
+  "pov: you are late for your train in Tokyo",
+  "and a stranger runs with you"
+ ],
+ "title_options": [
+  "he ran with me through Tokyo so I wouldn't miss my train 🇯🇵",
+  "pov: you are a tourist in Tokyo 🇯🇵"
+ ],
+ "post_caption": "Yo, so I needed to get my train. I didn't have any battery.",
+ "flag": "japan",
+ "src": {
+  "4211": "A:/COPY 12/japan/iphone clips/IMG_4211.MP4",
+  "4205": "A:/COPY 12/japan/iphone clips/IMG_4205.MOV",
+  "4209": "A:/COPY 12/japan/iphone clips/IMG_4209.MP4",
+  "4210": "A:/COPY 12/japan/iphone clips/IMG_4210.MP4",
+  "4207": "A:/COPY 12/japan/iphone clips/IMG_4207.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4211",
+   "in": 0.0,
+   "out": 7.9,
+   "why": "hook: both faces, the whole story in his words, 'Let's go, Japanese style'",
+   "say": [
+    "Yo, so I needed",
+    "to get my train.",
+    "I didn't have",
+    "any battery.",
+    "This guy was like,",
+    "let me show you.",
+    "And we started running",
+    "because the train was leaving",
+    "in five minutes.",
+    "Let's go,",
+    "Japanese style."
+   ]
+  },
+  {
+   "clip": "4205",
+   "in": 12.55,
+   "out": 19.2,
+   "hdr": true,
+   "why": "the run: 'the train leaves in 10 minutes and the walk is 4 minutes'",
+   "say": [
+    "Okay, we make it.",
+    "The train leaves",
+    "in 10 minutes",
+    "and the walk",
+    "is 4 minutes.",
+    "Oh my god bro."
+   ]
+  },
+  {
+   "clip": "4209",
+   "in": 0.2,
+   "out": 1.5,
+   "why": "'We run, bro.' his face",
+   "say": [
+    "We run, bro."
+   ]
+  },
+  {
+   "clip": "4210",
+   "in": 0.0,
+   "out": 9.5,
+   "why": "he trains him for tomorrow's table tennis game while they run",
+   "say": [
+    "Bro, I train you",
+    "for tomorrow",
+    "for table tennis.",
+    "Training.",
+    "Training.",
+    "You have table tennis",
+    "game tomorrow?",
+    "Yeah, I have to win.",
+    "To win, bro.",
+    "We start the training",
+    "now, bro."
+   ]
+  },
+  {
+   "clip": "4207",
+   "in": 6.0,
+   "out": 12.1,
+   "why": "the arrival: 'you really just decided to run with me to make it to my train'",
+   "say": [
+    "Bro, you really just decided",
+    "to run with me",
+    "to make it to my train",
+    "to show me."
+   ]
+  },
+  {
+   "clip": "4207",
+   "in": 12.1,
+   "out": 15.5,
+   "x": 0.9,
+   "y": 0.35,
+   "zoom": 1.25,
+   "why": "punch-in on the laugh: 'only in Japan bro'. Ends on his laugh",
+   "say": [
+    "Only in Japan,",
+    "bro."
+   ]
+  }
+ ]
+}

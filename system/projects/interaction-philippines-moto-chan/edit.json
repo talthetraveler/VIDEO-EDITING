@@ -1,0 +1,14 @@
+{
+ "name": "interaction-philippines-moto-chan",
+ "format": "no-money-interaction",
+ "layout": "fill", "title_style": "pill", "pill_size": 48, "title_y": 236, "title_hold": 0,
+ "why_this_one": "Tal 2026-11-12 named IMG_2481 'an amazing short form clip'. He was skateboarding, asked a stranger on a motorbike for a ride, and the man took him all the way to his hotel. Hook is the ride itself (IMG_2480, both smiling on the bike), then Tal tells it with the driver next to him.",
+ "title": "I asked a stranger for a ride while skateboarding in the Philippines",
+ "title_lines": ["I asked a stranger for a ride", "while skateboarding in the Philippines"],
+ "flag": "philippines",
+ "src": {"a": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2480.MOV", "b": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2481.MP4"},
+ "beats": [
+  {"clip": "a", "in": 0.0, "out": 2.2, "nocap": true, "why": "hook: on the back of his bike, both smiling"},
+  {"clip": "b", "in": 0.0, "out": 26.3, "why": "the story in his words, the driver beside him, ends on 'follow him now'"}
+ ]
+}

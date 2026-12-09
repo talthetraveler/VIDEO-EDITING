@@ -1,0 +1,261 @@
+{
+ "title": "the rafting was closed, so we hiked to a hot spring and got lost 🇹🇼",
+ "title_lines": [
+  "the rafting was closed, so we hiked",
+  "to a hot spring and got lost"
+ ],
+ "title_options": [
+  "pov: the rafting is closed so you hike to a hot spring anyway 🇹🇼",
+  "stranded on a mountain in Taiwan with no trail 🇹🇼"
+ ],
+ "post_caption": "We thought it was a short walk.",
+ "flag": "taiwan",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0141": "A:/COPY 12/taiwan/iphone clips/IMG_0141.MP4",
+  "9944": "A:/COPY 12/taiwan/iphone clips/IMG_9944.MP4",
+  "9951": "A:/COPY 12/taiwan/iphone clips/IMG_9951.MP4",
+  "0174": "A:/COPY 12/taiwan/iphone clips/IMG_0174.MP4",
+  "9970": "A:/COPY 12/taiwan/iphone clips/IMG_9970.MP4"
+ },
+ "why_this_one": "rafting closed, strangers drive them, a sketchy trail to a hot spring, lost, helicopter talk, back on the road. Order by content (IMG numbers), not the corpus clock which runs backwards in this folder. Companions only speak English on the chosen spans.",
+ "beats": [
+  {
+   "clip": "0141",
+   "in": 0.0,
+   "out": 13.8,
+   "x": [
+    [
+     0.0,
+     0.92
+    ],
+    [
+     1.4,
+     0.9
+    ],
+    [
+     1.9,
+     0.7
+    ],
+    [
+     2.6,
+     0.72
+    ],
+    [
+     3.5,
+     0.76
+    ],
+    [
+     6.0,
+     0.74
+    ],
+    [
+     8.0,
+     0.8
+    ],
+    [
+     9.0,
+     0.68
+    ],
+    [
+     10.2,
+     0.55
+    ],
+    [
+     11.0,
+     0.5
+    ],
+    [
+     12.0,
+     0.62
+    ],
+    [
+     13.8,
+     0.6
+    ]
+   ],
+   "why": "hook: the rafting is closed, strangers offer a ride anywhere; his face is in frame from 1.2 s",
+   "say": [
+    "So the rafting",
+    "ended up being closed",
+    "and I was just walking",
+    "and these random people",
+    "just offered us",
+    "to take us",
+    "They're like",
+    "where are you going?",
+    "And we're like",
+    "we don't know",
+    "they're like",
+    "we can take you",
+    "anywhere",
+    "So we got in",
+    "and they're taking us",
+    "to his hotel"
+   ]
+  },
+  {
+   "clip": "9944",
+   "in": 0.95,
+   "out": 5.95,
+   "x": [
+    [
+     0.95,
+     0.98
+    ],
+    [
+     1.8,
+     0.85
+    ],
+    [
+     3.0,
+     0.7
+    ],
+    [
+     4.0,
+     0.75
+    ],
+    [
+     5.0,
+     0.66
+    ],
+    [
+     6.0,
+     0.75
+    ]
+   ],
+   "why": "where they are heading: a hot spring down a sketchy trail",
+   "say": [
+    "All right, so we're going down",
+    "this sketchy trail right now",
+    "trying to make it",
+    "to the hot spring."
+   ]
+  },
+  {
+   "clip": "9951",
+   "in": 0.0,
+   "out": 6.55,
+   "x": 0.6,
+   "why": "the sandal strap gives out, his hands fixing it; the joke before it gets serious",
+   "say": [
+    "So my shoe",
+    "just ripped again",
+    "It ripped two months ago",
+    "but last time it ripped",
+    "I held it together",
+    "by a screw",
+    "But now that came off"
+   ]
+  },
+  {
+   "clip": "0174",
+   "in": 0.0,
+   "out": 10.3,
+   "x": [
+    [
+     0.0,
+     0.98
+    ],
+    [
+     0.9,
+     0.97
+    ],
+    [
+     1.8,
+     0.66
+    ],
+    [
+     8.0,
+     0.64
+    ],
+    [
+     10.3,
+     0.5
+    ]
+   ],
+   "why": "lost on the trail: the turn of the story, his face and his friend behind him",
+   "say": [
+    "We got lost on the trail",
+    "we're so tired",
+    "And we flew the drone",
+    "right now to go check",
+    "how far the river is",
+    "It's far",
+    "So we decided",
+    "we gotta go all the way",
+    "back up this steep hike"
+   ]
+  },
+  {
+   "clip": "0174",
+   "in": 10.3,
+   "out": 18.05,
+   "x": 0.6,
+   "zoom": 1.25,
+   "why": "punch-in on the helicopter line, the stakes",
+   "say": [
+    "And we're thinking",
+    "if we don't make it",
+    "we're calling emergency help",
+    "to send a helicopter",
+    "because right now",
+    "it doesn't look",
+    "like we're making it"
+   ]
+  },
+  {
+   "clip": "0174",
+   "in": 23.5,
+   "out": 31.0,
+   "x": 0.6,
+   "why": "the climb back up, rocks falling, his laugh",
+   "say": [
+    "Wow, this is bad, bro",
+    "This is bad",
+    "And rocks flew down",
+    "Woo!"
+   ]
+  },
+  {
+   "clip": "9970",
+   "in": 16.55,
+   "out": 20.6,
+   "x": [
+    [
+     4.0,
+     0.45
+    ],
+    [
+     4.95,
+     0.35
+    ],
+    [
+     5.45,
+     0.15
+    ],
+    [
+     6.45,
+     0.2
+    ],
+    [
+     7.45,
+     0.63
+    ],
+    [
+     8.05,
+     0.6
+    ]
+   ],
+   "why": "ends on the line: made it back to the road, worst thing he has done",
+   "say": [
+    "That was horrible",
+    "One of the worst things",
+    "I've ever done"
+   ]
+  }
+ ],
+ "name": "interaction-taiwan-rafting-closed",
+ "format": "no-money-interaction"
+}

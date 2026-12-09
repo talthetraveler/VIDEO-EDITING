@@ -1,0 +1,91 @@
+{
+ "name": "interaction-mauritania-driver-gives-money",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The money runs the wrong way: the truck driver he hitchhiked with offers HIM money 'until we meet again', Tal refuses, then turns to camera: 'this guy's trying to give me money... I'll never take money from the local, but this is crazy'. Opens inside the offer. Wallah/shukran kept as spoken (UNSURE only in the sense that who says 'no problem' is not clear from audio).",
+ "title": "a truck driver in Mauritania tried to give ME money 🇲🇷",
+ "title_lines": [
+  "a truck driver in Mauritania tried",
+  "to give ME money"
+ ],
+ "title_options": [
+  "pov: a truck driver in Mauritania tries to give YOU money 🇲🇷",
+  "I hitchhiked in Mauritania and the driver offered me money",
+  "never taking money from the local, but this is crazy"
+ ],
+ "post_caption": "If you need money, I will give you money.",
+ "flag": "mauritania",
+ "src": {
+  "0499": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0499.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0499",
+   "in": 3.45,
+   "out": 5.55,
+   "layout": "fill",
+   "x": 0.36,
+   "y": 0.5,
+   "why": "hook: driver's face, first word on frame one: 'If you need money, I will give you money'",
+   "say": [
+    "If you need money,",
+    "I will give you money"
+   ]
+  },
+  {
+   "clip": "0499",
+   "in": 5.55,
+   "out": 13.4,
+   "layout": "fill",
+   "x": [
+    [
+     0,
+     0.36
+    ],
+    [
+     5.0,
+     0.36
+    ],
+    [
+     7.0,
+     0.46
+    ]
+   ],
+   "y": 0.5,
+   "zoom": 1.2,
+   "why": "punch-in on 'until we meet again'; Tal refuses, no no no, thank you",
+   "say": [
+    "and by God,",
+    "I will give you money",
+    "until we meet again,",
+    "no problem.",
+    "No, no, no, no, no,",
+    "money, no problem,",
+    "no problem.",
+    "Wallah, wallah.",
+    "Thank you."
+   ]
+  },
+  {
+   "clip": "0499",
+   "in": 13.4,
+   "out": 21.55,
+   "layout": "middle",
+   "why": "Tal's face to camera: this guy's trying to give me money; ends on 'but this is crazy'",
+   "say": [
+    "Shukran, shukran.",
+    "Wallah.",
+    "Bro, this guy's",
+    "trying to give me money.",
+    "What?",
+    "No, I'll never take",
+    "money from the local,",
+    "but this is crazy."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "name": "interaction-closed-border",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal's top pick: a border that closed at 4, it's 5:30, he talks his way through, the gates are shut on the far side, and the reason it worked lands near the end.",
+ "title": "pov: the border is closed and you're the only one they let through 🇲🇷",
+ "title_lines": [
+  "pov: the border is closed and",
+  "you're the only one they let through"
+ ],
+ "title_options": [
+  "pov: the border is closed and you're the only one they let through 🇲🇷",
+  "they said it was impossible 🇲🇷",
+  "the gates are closed 🇲🇷"
+ ],
+ "post_caption": "They said it was impossible.",
+ "flag": "mauritania",
+ "src": {
+  "303": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_171357_00_303/VID_20250317_171357_00_303.mp4",
+  "306": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_172601_00_306/VID_20250317_172601_00_306.mp4",
+  "308": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_173509_00_308/VID_20250317_173509_00_308.mp4",
+  "309": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_173640_00_309/VID_20250317_173640_00_309.mp4",
+  "311": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_173817_00_311/VID_20250317_173817_00_311.mp4",
+  "314": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_174253_00_314/VID_20250317_174253_00_314.mp4",
+  "316": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_174612_00_316/VID_20250317_174612_00_316.mp4",
+  "317": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250317_175339_00_317/VID_20250317_175339_00_317.mp4"
+ },
+ "beats": [
+  {
+   "clip": "303",
+   "in": 0.35,
+   "out": 7.68,
+   "why": "the problem and the excuse",
+   "say": [
+    "All right, so I just crossed\\ninto Morocco right now",
+    "but the border is closed",
+    "I was able to convince them",
+    "that they need to let me through",
+    "because I have a flight"
+   ]
+  },
+  {
+   "clip": "306",
+   "in": 0.66,
+   "out": 12.9,
+   "why": "5:30, closed at 4. Stops before the bribe line, which starts about 13.2 s",
+   "say": [
+    "The chief of the police officer",
+    "was able to let me in\\nthrough the border",
+    "It's 5:30",
+    "It closes at 4",
+    "I was able to cross in",
+    "Anything's possible if you\\ntalk your way through it"
+   ]
+  },
+  {
+   "clip": "308",
+   "in": 0.5,
+   "out": 8.0,
+   "why": "alone in no man's land",
+   "say": [
+    "I'm the only one that got\\nthis authorization",
+    "Literally me right now\\nin no man's land",
+    "The only one to be here",
+    "I mean, this is crazy"
+   ]
+  },
+  {
+   "clip": "309",
+   "in": 0.2,
+   "out": 9.8,
+   "why": "the far gates are shut",
+   "say": [
+    "Just arrived here\\nbut it's closed",
+    "The gates are closed",
+    "We gotta find a way to open it",
+    "Maybe I have to"
+   ]
+  },
+  {
+   "clip": "311",
+   "in": 0.0,
+   "out": 11.15,
+   "why": "the officer calls his boss",
+   "say": [
+    "All right, trying to cross\\nthese gates right now",
+    "It's closed, but he's\\ncalling his boss right now",
+    "That's the police officer over there",
+    "Let's see if it works out for me",
+    "This needs to work out",
+    "This place is all closed up"
+   ]
+  },
+  {
+   "clip": "314",
+   "in": 0.0,
+   "out": 6.2,
+   "why": "the turn: there is no flight. FLAG. Re-aimed, the default showed an empty road",
+   "say": [
+    "I told them that I have\\na flight tonight",
+    "but they're checking in the system",
+    "Hopefully this works out",
+    "because I don't have a flight"
+   ]
+  },
+  {
+   "clip": "316",
+   "in": 0.33,
+   "out": 7.45,
+   "why": "through",
+   "say": [
+    "Okay",
+    "I got through the border",
+    "Wait, wait, wait, wait"
+   ]
+  },
+  {
+   "clip": "317",
+   "in": 0.0,
+   "out": 10.2,
+   "why": "his line. Re-aimed 3.5 to 8.5 s, he spins round the camera",
+   "say": [
+    "Getting escorted by the police\\nright now to the office",
+    "They said it was impossible",
+    "but I did it",
+    "That's what I do",
+    "I try to do the impossible"
+   ]
+  }
+ ],
+ "extra": []
+}

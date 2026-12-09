@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/jn-1968-mexico.jpg",
+   "pos": "50% 38%",
+   "kicker": "A story of survival",
+   "head": "He survived the Holocaust.\n[Then he survived the Munich massacre]",
+   "body": "*Shaul Ladany* was [eight] when he entered Bergen-Belsen. At 36 he escaped the [1972 Munich] attack. Today he still walks every day.",
+   "credit": "1968 Olympic photograph, Mexico City · Jewish News (photographer not credited)"
+  },
+  {
+   "photo": "photos/jn-belsen-childphoto.jpg",
+   "pos": "30% 30%",
+   "kicker": "The beginning",
+   "head": "His home was bombed\n[when he was five]",
+   "body": "A German bomb hit his Belgrade home in [1941]. At eight he was sent to Bergen-Belsen, where his mother shared her [scant rations] to keep her children alive.",
+   "credit": "Later photograph: Ladany beside his childhood portrait at a Bergen-Belsen exhibit · Jewish News (photographer not credited)"
+  },
+  {
+   "photo": "photos/worldathletics-fritz-cohen.jpg",
+   "pos": "50% 20%",
+   "kicker": "The walker",
+   "head": "He went from Belgrade\n[to a world record]",
+   "body": "*Ladany* reached Israel at twelve, became an engineer, and won [28 Israeli titles]. In 1972 he set a 50-mile world best of [7:23:50].",
+   "credit": "1969 Maccabiah podium, Ladany centre · © Fritz Cohen via World Athletics"
+  },
+  {
+   "photo": "photos/toi-ap-2020-shoes.jpg",
+   "pos": "55% 15%",
+   "kicker": "Munich, 1972",
+   "head": "He got out\n[alive that night]",
+   "body": "Asleep in the Israeli quarters on [5 September 1972], *Ladany* was woken, slipped out the back and raised the alarm. [Five] team members escaped.",
+   "credit": "Taken in 2020, not in 1972: Ladany holds his 1972 Olympic shoes · Ariel Schalit / AP via Times of Israel"
+  },
+  {
+   "photo": "photos/nbc-ap-2022-belsen.jpg",
+   "pos": "92% 55%",
+   "kicker": "Going back",
+   "head": "He returned\n[to Belsen]",
+   "body": "At 86, *Ladany* stood again at Bergen-Belsen, then went on to Munich for the [50th anniversary]. Both places, he says, \"forged my character.\"",
+   "credit": "Bergen-Belsen, 3 Sept 2022 · Markus Schreiber / AP via NBC Washington"
+  },
+  {
+   "photo": "photos/jpost-afp-2016-omer.jpg",
+   "pos": "25% 25%",
+   "kicker": "Today",
+   "head": "He still walks\n[every day]",
+   "body": "On every birthday *Ladany* walks a kilometre per year of his life: [83 km at 83]. \"I will continue to walk as long as I can.\"",
+   "credit": "Ladany walking in Omer, 2016 · Jack Guez / AFP via Jerusalem Post"
+  },
+  {
+   "final": true,
+   "head": "He lived.\nHe walked.\n[He\nremembers.]",
+   "size": 170,
+   "body": "He survived a camp and an attack, then kept walking, and kept showing up for the friends he lost."
+  }
+ ]
+}

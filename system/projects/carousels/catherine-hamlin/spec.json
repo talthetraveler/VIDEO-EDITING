@@ -1,0 +1,53 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/hamlin-portrait-ausaid-2009.jpg",
+   "pos": "50% 35%",
+   "kicker": "A doctor's story",
+   "head": "She came to Ethiopia for three years.\n[She stayed for sixty-one.]",
+   "body": "*Catherine Hamlin*, a doctor from Sydney, arrived in Addis Ababa in 1959 on a [three-year contract]. She died there in 2020, aged 96.",
+   "credit": "Later photograph, Addis Ababa, 2009 · Lucy Horodny / AusAID, CC BY 2.0"
+  },
+  {
+   "photo": "photos/hamlin-young-doctors-gebru.jpg",
+   "kicker": "The beginning",
+   "head": "She answered a medical journal advert in 1958.\n[It asked for a midwifery teacher]",
+   "body": "*Catherine* and her husband *Reginald*, a New Zealander, took the job in Addis Ababa. They had never seen an obstetric fistula before.",
+   "credit": "Later photograph, with young African doctors · Samuel Gebru, CC BY 2.0",
+   "fit": "group",
+   "top": "10%"
+  },
+  {
+   "photo": "photos/hamlin-hospital-ausaid-2009-a.jpg",
+   "pos": "45% 30%",
+   "kicker": "The turn",
+   "head": "She met women with an injury nobody could fix.\n[Little treatment existed there]",
+   "body": "Days of obstructed labour can leave a woman with a fistula. A colleague warned the couple: \"The fistula patients will break your hearts.\"",
+   "credit": "With a patient, 2009 · Lucy Horodny / AusAID, CC BY 2.0"
+  },
+  {
+   "photo": "photos/recovering-woman.jpg",
+   "pos": "55% 25%",
+   "kicker": "A hospital",
+   "head": "They opened a hospital where repair surgery is free.\n[It was the first of its kind]",
+   "body": "The Addis Ababa Fistula Hospital opened in the mid-1970s and is described as the [world's first modern fistula hospital]. Poor women are treated free.",
+   "credit": "A recovering patient, not named · Australian Dept. of Foreign Affairs and Trade, CC BY 4.0"
+  },
+  {
+   "photo": "photos/hamlin-midwives-ausaid-2009.jpg",
+   "kicker": "Today",
+   "head": "More than 60,000 women have been treated.\n[Hamlin now trains midwives too]",
+   "body": "Six Hamlin hospitals now stand across Ethiopia. The Hamlin College of Midwives opened in 2007 and had [170 graduates] by late 2019.",
+   "credit": "With trainee midwives, 2009 · Lucy Horodny / AusAID, CC BY 2.0",
+   "fit": "group",
+   "top": "10%"
+  },
+  {
+   "final": true,
+   "head": "She came\nto teach.\n[She stayed to heal.]",
+   "size": 150,
+   "body": "Catherine Hamlin died on 18 March 2020. Mamitu Gashe, the former patient, was at her bedside."
+  }
+ ]
+}

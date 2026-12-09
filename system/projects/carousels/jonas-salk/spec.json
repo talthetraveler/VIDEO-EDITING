@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/copenhagen-airport.jpg",
+   "pos": "50% 30%",
+   "head": "He beat polio.\n[Then he gave the vaccine away]",
+   "body": "*Jonas Salk*, a Jewish immigrants' son from New York, announced a polio vaccine on [April 12, 1955]. He never patented it and earned no money from it.",
+   "credit": "Salk at Copenhagen airport, 1950s-60s · SAS Scandinavian Airlines (public domain)",
+   "kicker": "A story of giving"
+  },
+  {
+   "photo": "photos/ms-1956-b.jpg",
+   "pos": "50% 50%",
+   "head": "A million children\n[joined the test]",
+   "body": "In 1954 about [one million children], the “polio pioneers,” tested the vaccine. Salk had already vaccinated his own children in 1953.",
+   "credit": "Vaccination clinic, 1956 — not Salk's trial · Mississippi Dept. of Archives and History",
+   "kicker": "The great test"
+  },
+  {
+   "photo": "photos/roosevelt-oconnor.jpg",
+   "pos": "50% 70%",
+   "head": "Ordinary people\n[paid for it with dimes]",
+   "body": "The March of Dimes drew [100 million contributors] and 7 million volunteers. The foundation went into debt to fund the final research.",
+   "credit": "Salk with Eleanor Roosevelt and Basil O'Connor, Warm Springs, Georgia · U.S. National Archives",
+   "kicker": "A nation chipped in"
+  },
+  {
+   "photo": "photos/schiphol-1955.jpg",
+   "pos": "50% 40%",
+   "head": "Could you patent\n[the sun?]",
+   "body": "Asked about a patent, Salk is quoted: “There is no patent – can you patent the sun?” U.S. polio cases fell from 45,000 a year to [910] by 1962.",
+   "credit": "First Salk vaccine shipment at Schiphol, 1957 — Salk not pictured · Anefo / Nationaal Archief (CC0)",
+   "kicker": "The famous answer"
+  },
+  {
+   "photo": "photos/ben-gurion-1959.jpg",
+   "pos": "50% 45%",
+   "head": "He met Ben-Gurion\n[in Jerusalem]",
+   "body": "As a boy Salk went to Hebrew school and wore tefillin daily. He embraced [tikkun olam], repairing the world, and visited Jerusalem in [1959].",
+   "credit": "With David Ben-Gurion, Jerusalem, May 1, 1959 · Fritz Cohen, Israel Government Press Office (public domain)",
+   "kicker": "His Jewish roots"
+  },
+  {
+   "final": true,
+   "head": "Repair\nthe world.\n[He did.]",
+   "size": 170,
+   "body": "Salk never patented his vaccine and earned no money from it.\n\nHe treated healing as something to share."
+  }
+ ]
+}

@@ -1,0 +1,678 @@
+{
+"T": {
+"b0": [
+0.0,
+7.15,
+7.4
+],
+"n1": [
+7.4,
+11.115,
+11.315
+],
+"b1": [
+11.315,
+13.345,
+13.595
+],
+"n2": [
+13.595,
+22.233,
+22.433
+],
+"n3": [
+22.433,
+26.798,
+27.048
+],
+"b3": [
+27.048,
+31.348,
+31.648
+],
+"n4": [
+31.648,
+39.915,
+40.165
+],
+"n5": [
+40.165,
+49.128,
+49.378
+],
+"b4": [
+49.378,
+56.558,
+56.908
+],
+"n6": [
+56.908,
+61.97,
+62.22
+],
+"n7": [
+62.22,
+67.746,
+68.146
+],
+"end": [
+68.145872,
+71.35,
+71.35
+]
+},
+"shots": [
+[
+0.0,
+2.1,
+"V",
+"b_b0_0.mp4@0",
+"tall50",
+"",
+"b0"
+],
+[
+2.1,
+4.1,
+"V",
+"b_b0_0.mp4@2.1",
+"tall50",
+"z1.15",
+"b0"
+],
+[
+4.1,
+6.0,
+"V",
+"b_b0_0.mp4@4.1",
+"tall50",
+"",
+"b0"
+],
+[
+6.0,
+7.4,
+"P",
+"dangoor.jpg",
+50,
+"whip",
+"b0"
+],
+[
+7.4,
+9.55,
+"V",
+"faiq_a.mp4@0",
+"tall50",
+"whip title:former_Iraqi_MP|FAIQ|AL-SHEIKH_ALI",
+"n1"
+],
+[
+9.55,
+11.31,
+"V",
+"faiq_a.mp4@2.4",
+"tall50",
+"z1.15",
+"n1"
+],
+[
+11.31,
+12.23,
+"V",
+"b_b1_0.mp4@0",
+"tall50",
+"whip",
+"b1"
+],
+[
+12.23,
+13.6,
+"P",
+"tigris.jpg",
+50,
+"whip",
+"b1"
+],
+[
+13.6,
+15.8,
+"P",
+"g_exile.jpg",
+50,
+"whip tag:2,600 YEARS",
+"n2"
+],
+[
+15.8,
+17.57,
+"P",
+"sunset.jpg",
+50,
+"whip",
+"n2"
+],
+[
+17.57,
+19.78,
+"P",
+"greatsyn.jpg",
+50,
+"whip",
+"n2"
+],
+[
+19.78,
+22.43,
+"P",
+"dangoor.jpg",
+30,
+"whip z1.12 title:Baghdad,_early_1900s|1_IN_3|WAS_JEWISH",
+"n2"
+],
+[
+22.43,
+24.74,
+"P",
+"g_tik.jpg",
+50,
+"whip title:Iraq&rsquo;s_first_finance_minister|JEWISH",
+"n3"
+],
+[
+24.74,
+27.05,
+"P",
+"g_chamber.jpg",
+50,
+"whip",
+"n3"
+],
+[
+27.05,
+28.5,
+"V",
+"b_b3_0.mp4@0",
+"tall50",
+"whip",
+"b3"
+],
+[
+28.5,
+30.05,
+"P",
+"g_ledger.jpg",
+50,
+"whip",
+"b3"
+],
+[
+30.05,
+31.65,
+"V",
+"b_b3_0.mp4@3.0",
+"tall50",
+"z1.15",
+"b3"
+],
+[
+31.65,
+34.2,
+"P",
+"g_nightstreet.jpg",
+50,
+"whip grey title:June_1941|THE_FARHUD",
+"n4"
+],
+[
+34.2,
+36.08,
+"P",
+"farhudboat.jpg",
+50,
+"whip grey",
+"n4"
+],
+[
+36.08,
+38.12,
+"P",
+"g_door.jpg",
+50,
+"whip",
+"n4"
+],
+[
+38.12,
+40.16,
+"P",
+"g_door.jpg",
+50,
+"z1.2",
+"n4"
+],
+[
+40.16,
+42.93,
+"P",
+"imm1951.jpg",
+50,
+"whip title:by_1952|120,000|HAD_LEFT",
+"n5"
+],
+[
+42.93,
+44.77,
+"P",
+"lod.jpg",
+40,
+"whip",
+"n5"
+],
+[
+44.77,
+47.07,
+"P",
+"g_passport.jpg",
+50,
+"whip",
+"n5"
+],
+[
+47.07,
+49.38,
+"P",
+"g_suitcases.jpg",
+50,
+"whip tag:PROPERTY FROZEN",
+"n5"
+],
+[
+49.38,
+51.68,
+"V",
+"b_b4_0.mp4@0",
+"tall50",
+"whip",
+"b4"
+],
+[
+51.68,
+53.68,
+"V",
+"b_b4_0.mp4@2.3",
+"tall50",
+"z1.15",
+"b4"
+],
+[
+53.68,
+55.28,
+"V",
+"b_b4_0.mp4@4.3",
+"tall50",
+"",
+"b4"
+],
+[
+55.28,
+56.91,
+"P",
+"g_keys.jpg",
+50,
+"whip",
+"b4"
+],
+[
+56.91,
+59.83,
+"P",
+"g_emptysyn.jpg",
+50,
+"whip title:by_2021|A_HANDFUL|OF_JEWS_LEFT",
+"n6"
+],
+[
+59.83,
+62.22,
+"P",
+"sunset.jpg",
+50,
+"whip z1.15",
+"n6"
+],
+[
+62.22,
+64.42,
+"V",
+"faiq_b.mp4@0",
+"tall50",
+"whip",
+"n7"
+],
+[
+64.42,
+66.28,
+"P",
+"school59.jpg",
+50,
+"whip shim",
+"n7"
+],
+[
+66.28,
+68.15,
+"P",
+"school59.jpg",
+50,
+"z1.15",
+"n7"
+],
+[
+68.15,
+71.35,
+"P",
+"school59.jpg",
+50,
+"",
+"end"
+]
+],
+"caps": [
+[
+0.1,
+"The&nbsp;most&nbsp;<span class=\"k\">refined,</span>",
+"b0",
+0.1
+],
+[
+0.72,
+"the&nbsp;most&nbsp;<span class=\"k\">beautiful,</span>",
+"b0",
+0.72
+],
+[
+1.7,
+"the&nbsp;<span class=\"k\">greatest,</span>",
+"b0",
+1.7
+],
+[
+2.62,
+"the&nbsp;<span class=\"k\">finest,</span>",
+"b0",
+2.62
+],
+[
+3.5,
+"the&nbsp;<span class=\"k\">gentlest</span>",
+"b0",
+3.5
+],
+[
+4.76,
+"community in&nbsp;Iraq:",
+"b0",
+null
+],
+[
+6.16,
+"it&rsquo;s the&nbsp;<span class=\"k\">Jews.</span>",
+"b0",
+6.4
+],
+[
+9.540000000000001,
+"of Iraq&rsquo;s <span class=\"k\">parliament.</span>",
+"n1",
+10.14
+],
+[
+11.354999999999999,
+"What&rsquo;s&nbsp;wrong&nbsp;with the&nbsp;<span class=\"k\">Jews?</span>",
+"b1",
+11.754999999999999
+],
+[
+12.254999999999999,
+"I&rsquo;m <span class=\"k\">Iraqi.</span>",
+"b1",
+12.514999999999999
+],
+[
+13.615,
+"Iraq&rsquo;s Jewish community",
+"n2",
+null
+],
+[
+14.695,
+"goes back",
+"n2",
+null
+],
+[
+15.155000000000001,
+"about <span class=\"k\">2,600 years,</span>",
+"n2",
+15.395000000000001
+],
+[
+16.595,
+"to the",
+"n2",
+null
+],
+[
+17.315,
+"Babylonian <span class=\"k\">exile.</span>",
+"n2",
+17.855
+],
+[
+18.175,
+"In the early 1900s,",
+"n2",
+null
+],
+[
+24.733,
+"So were members",
+"n3",
+null
+],
+[
+25.573,
+"of its <span class=\"k\">parliament.</span>",
+"n3",
+25.913
+],
+[
+27.148,
+"They never <span class=\"k\">attacked anyone.</span>",
+"b3",
+27.887999999999998
+],
+[
+28.328,
+"See&nbsp;for&nbsp;yourself:",
+"b3",
+null
+],
+[
+28.887999999999998,
+"the court records,",
+"b3",
+null
+],
+[
+30.067999999999998,
+"and&nbsp;the <span class=\"k\">police&nbsp;stations.</span>",
+"b3",
+30.907999999999998
+],
+[
+34.788,
+"About <span class=\"k\">180</span>",
+"n4",
+35.568
+],
+[
+36.268,
+"were killed.",
+"n4",
+null
+],
+[
+36.868,
+"Some were <span class=\"k\">saved</span>",
+"n4",
+37.728
+],
+[
+38.008,
+"by their",
+"n4",
+null
+],
+[
+38.368,
+"Muslim <span class=\"k\">neighbours.</span>",
+"n4",
+38.708
+],
+[
+44.545,
+"had left.",
+"n5",
+null
+],
+[
+45.565,
+"They had to",
+"n5",
+null
+],
+[
+45.945,
+"give up their",
+"n5",
+null
+],
+[
+46.405,
+"<span class=\"k\">citizenship,</span>",
+"n5",
+46.405
+],
+[
+47.144999999999996,
+"and their property",
+"n5",
+null
+],
+[
+47.865,
+"was <span class=\"k\">frozen.</span>",
+"n5",
+48.144999999999996
+],
+[
+49.538,
+"We&nbsp;removed&nbsp;them, <span class=\"k\">deported&nbsp;them,</span>",
+"b4",
+50.138
+],
+[
+50.878,
+"sent&nbsp;them&nbsp;off to&nbsp;<span class=\"k\">Israel.</span>",
+"b4",
+51.678
+],
+[
+52.298,
+"We&nbsp;uprooted&nbsp;them",
+"b4",
+null
+],
+[
+53.018,
+"from their&nbsp;<span class=\"k\">roots,</span>",
+"b4",
+53.198
+],
+[
+53.638,
+"and&nbsp;we&nbsp;<span class=\"k\">stole their&nbsp;property,</span>",
+"b4",
+53.638
+],
+[
+54.998,
+"movable and <span class=\"k\">immovable.</span>",
+"b4",
+55.778
+],
+[
+59.908,
+"of Jews",
+"n6",
+null
+],
+[
+60.408,
+"were left in Iraq.",
+"n6",
+null
+],
+[
+62.24,
+"And now,",
+"n7",
+null
+],
+[
+62.699999999999996,
+"a former",
+"n7",
+null
+],
+[
+63.14,
+"Iraqi lawmaker",
+"n7",
+null
+],
+[
+64.0,
+"on Arab television,",
+"n7",
+null
+],
+[
+64.92,
+"calling them",
+"n7",
+null
+],
+[
+65.84,
+"the <span class=\"k\">finest</span>",
+"n7",
+65.96
+],
+[
+66.26,
+"community",
+"n7",
+null
+],
+[
+66.72,
+"in Iraq.",
+"n7",
+null
+]
+],
+"DUR": 71.35
+}

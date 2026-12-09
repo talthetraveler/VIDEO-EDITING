@@ -1,0 +1,80 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 8.600000512,
+ "text": " Darbada is just there. And I was still getting beaten up. He just opened the door and ran away.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 2,
+   "text": " Darbada is just there.",
+   "tokens": [
+    50365,
+    7803,
+    65,
+    1538,
+    307,
+    445,
+    456,
+    13,
+    50465
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.9232114,
+   "compression_ratio": 1.1294118,
+   "no_speech_prob": 0.052703857
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2,
+   "end": 4,
+   "text": " And I was still getting beaten up.",
+   "tokens": [
+    50465,
+    400,
+    286,
+    390,
+    920,
+    1242,
+    17909,
+    493,
+    13,
+    50565
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.9232114,
+   "compression_ratio": 1.1294118,
+   "no_speech_prob": 0.052703857
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 6,
+   "end": 8.599999,
+   "text": " He just opened the door and ran away.",
+   "tokens": [
+    50665,
+    634,
+    445,
+    5625,
+    264,
+    2853,
+    293,
+    5872,
+    1314,
+    13,
+    50795
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.9232114,
+   "compression_ratio": 1.1294118,
+   "no_speech_prob": 0.052703857
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxwn9e5sv3dze95qgj193"
+ }
+}

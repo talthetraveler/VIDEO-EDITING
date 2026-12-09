@@ -1,0 +1,37 @@
+{
+ "name": "interaction-mongolia-car-dies",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The car dies in the Mongolian steppe, a stranger steps in, calls himself 'big boss', and only later they realise he is not even a mechanic: he just came to help and wants nothing. Tal's own live reaction ends it.",
+ "title": "our car died in Mongolia and a stranger who isn't even a mechanic fixed it 🇲🇳",
+ "title_lines": ["our car died in Mongolia and a stranger", "who isn't even a mechanic fixed it"],
+ "title_options": [
+  "pov: your car breaks down in Mongolia and a stranger steps in 🇲🇳",
+  "he said he was the big boss 🇲🇳",
+  "Mongolia: he wasn't a mechanic, he just wanted to help"
+ ],
+ "post_caption": "He wasn't even a mechanic. He just decided to help us.",
+ "flag": "mongolia",
+ "src": {
+  "a": "A:/COPY 12/a mongolia/gopro vlogf/GX012336.MP4",
+  "b": "A:/COPY 12/a mongolia/gopro vlogf/GX012337.MP4",
+  "c": "A:/COPY 12/a mongolia/gopro vlogf/GX012338.MP4",
+  "d": "A:/COPY 12/a mongolia/gopro vlogf/GX012340.MP4"
+ },
+ "beats": [
+  {"clip": "a", "in": 0.0, "out": 9.9, "why": "the car stops pulling mid-drive",
+   "say": ["Just when everything seemed", "to be going perfectly,", "the car is not working", "so well right now.", "I'm putting gas,", "trying to make it drive faster", "and it won't go."]},
+  {"clip": "b", "in": 0.0, "out": 13.35, "why": "a Mongolian man checks the engine: big problem or small problem",
+   "say": ["So we met this Mongolian guy", "who's driving the car right now.", "He's gonna check out the problem.", "You see?", "Problem.", "Yes.", "Big problem or small problem?", "No big problem.", "Small problem."]},
+  {"clip": "c", "in": 9.6, "out": 18.28, "why": "'I'm big boss', the running joke",
+   "say": ["Then we go to Ulgii.", "I'm a Mongolian guy.", "I'm a big boss.", "You're a big boss?", "Big boss.", "This big boss.", "Very big boss?", "Huge boss.", "Big boss?"]},
+  {"clip": "d", "in": 0.0, "out": 10.95, "why": "the reveal: he doesn't even work at the garage",
+   "say": ["Bro, I just realized", "we came to the mechanic shop", "and we thought this guy works here.", "He's not even working here,", "he just came to help us.", "You're not a mechanic?", "No mechanic.", "Just helping us.", "I'm big boss."]},
+  {"clip": "d", "in": 17.95, "out": 22.3, "why": "ends on the warmest line: he just decided to help",
+   "say": ["I thought we had to pay him", "for this shop,", "but no,", "he just decided to help us."]}
+ ]
+}

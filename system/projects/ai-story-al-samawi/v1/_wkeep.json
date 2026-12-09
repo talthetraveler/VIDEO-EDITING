@@ -1,0 +1,845 @@
+[
+{
+"seg": "b0",
+"words": [
+{
+"word": "And",
+"start": 0
+},
+{
+"word": "I've",
+"start": 0.14
+},
+{
+"word": "been",
+"start": 0.28
+},
+{
+"word": "told",
+"start": 0.42
+},
+{
+"word": "that",
+"start": 0.66
+},
+{
+"word": "Jews",
+"start": 0.94
+},
+{
+"word": "want",
+"start": 1.3
+},
+{
+"word": "to",
+"start": 1.6
+},
+{
+"word": "kill",
+"start": 1.76
+},
+{
+"word": "us.",
+"start": 1.88
+},
+{
+"word": "And",
+"start": 2.06
+},
+{
+"word": "I",
+"start": 2.66
+},
+{
+"word": "really",
+"start": 2.76
+},
+{
+"word": "believed",
+"start": 2.96
+},
+{
+"word": "on",
+"start": 3.34
+},
+{
+"word": "it.",
+"start": 3.54
+}
+]
+},
+{
+"seg": "n1",
+"words": [
+{
+"word": "That's",
+"start": 0.04
+},
+{
+"word": "Mohammed",
+"start": 0.34
+},
+{
+"word": "al-Samawi",
+"start": 0.56
+},
+{
+"word": "from",
+"start": 1.3
+},
+{
+"word": "Yemen.",
+"start": 1.64
+},
+{
+"word": "Years",
+"start": 2.64
+},
+{
+"word": "later,",
+"start": 2.88
+},
+{
+"word": "when",
+"start": 3.28
+},
+{
+"word": "war",
+"start": 3.4
+},
+{
+"word": "came,",
+"start": 3.64
+},
+{
+"word": "Jews",
+"start": 4.2
+},
+{
+"word": "helped",
+"start": 4.44
+},
+{
+"word": "save",
+"start": 4.74
+},
+{
+"word": "his",
+"start": 5.02
+},
+{
+"word": "life.",
+"start": 5.22
+},
+{
+"word": "This",
+"start": 5.98
+},
+{
+"word": "is",
+"start": 6.18
+},
+{
+"word": "his",
+"start": 6.34
+},
+{
+"word": "story.",
+"start": 6.52
+}
+]
+},
+{
+"seg": "n2",
+"words": [
+{
+"word": "At",
+"start": 0
+},
+{
+"word": "23,",
+"start": 0.2
+},
+{
+"word": "he",
+"start": 0.82
+},
+{
+"word": "swapped",
+"start": 0.9
+},
+{
+"word": "gifts",
+"start": 1.2
+},
+{
+"word": "with",
+"start": 1.54
+},
+{
+"word": "a",
+"start": 1.74
+},
+{
+"word": "Christian",
+"start": 1.88
+},
+{
+"word": "teacher,",
+"start": 2.16
+},
+{
+"word": "a",
+"start": 2.8
+},
+{
+"word": "Quran",
+"start": 3.2
+},
+{
+"word": "for",
+"start": 3.42
+},
+{
+"word": "a",
+"start": 3.68
+},
+{
+"word": "Bible,",
+"start": 3.8
+}
+]
+},
+{
+"seg": "b1",
+"words": [
+{
+"word": "So",
+"start": 0
+},
+{
+"word": "I",
+"start": 0.24
+},
+{
+"word": "started",
+"start": 0.36
+},
+{
+"word": "reading",
+"start": 0.64
+},
+{
+"word": "the",
+"start": 0.98
+},
+{
+"word": "Torah,",
+"start": 1.26
+},
+{
+"word": "but",
+"start": 1.9
+},
+{
+"word": "I",
+"start": 2.42
+},
+{
+"word": "started",
+"start": 2.56
+},
+{
+"word": "reading",
+"start": 2.72
+},
+{
+"word": "the",
+"start": 2.94
+},
+{
+"word": "Torah",
+"start": 3.1
+},
+{
+"word": "mostly",
+"start": 3.32
+},
+{
+"word": "because",
+"start": 3.82
+},
+{
+"word": "I",
+"start": 4.2
+},
+{
+"word": "want",
+"start": 4.4
+},
+{
+"word": "to",
+"start": 4.62
+},
+{
+"word": "understand",
+"start": 4.76
+},
+{
+"word": "why",
+"start": 5.2
+},
+{
+"word": "there",
+"start": 5.94
+},
+{
+"word": "is",
+"start": 6.2
+},
+{
+"word": "such",
+"start": 6.26
+},
+{
+"word": "hate.",
+"start": 6.54
+},
+{
+"word": "And",
+"start": 7.02
+},
+{
+"word": "that's",
+"start": 7.16
+},
+{
+"word": "the",
+"start": 7.52
+},
+{
+"word": "moment",
+"start": 8.16
+},
+{
+"word": "that",
+"start": 8.4
+},
+{
+"word": "changed",
+"start": 8.72
+},
+{
+"word": "my",
+"start": 9
+},
+{
+"word": "life.",
+"start": 9.16
+},
+{
+"word": "Yeah.",
+"start": 10.12
+}
+]
+},
+{
+"seg": "n3",
+"words": [
+{
+"word": "Then,",
+"start": 0.02
+},
+{
+"word": "in",
+"start": 0.4
+},
+{
+"word": "2015,",
+"start": 0.48
+},
+{
+"word": "war",
+"start": 1.84
+},
+{
+"word": "reached",
+"start": 2
+},
+{
+"word": "Yemen.",
+"start": 2.28
+},
+{
+"word": "He",
+"start": 3
+},
+{
+"word": "was",
+"start": 3.14
+},
+{
+"word": "trapped",
+"start": 3.28
+},
+{
+"word": "in",
+"start": 3.52
+},
+{
+"word": "Aden.",
+"start": 3.76
+}
+]
+},
+{
+"seg": "b2",
+"words": [
+{
+"word": "Extreme",
+"start": 0
+},
+{
+"word": "groups",
+"start": 0.36
+},
+{
+"word": "surrounded",
+"start": 0.76
+},
+{
+"word": "my",
+"start": 1.64
+},
+{
+"word": "apartment",
+"start": 2.02
+},
+{
+"word": "and",
+"start": 3.58
+},
+{
+"word": "I",
+"start": 4.22
+},
+{
+"word": "didn't",
+"start": 4.3
+},
+{
+"word": "know",
+"start": 4.48
+},
+{
+"word": "what",
+"start": 4.64
+},
+{
+"word": "to",
+"start": 4.78
+},
+{
+"word": "do.",
+"start": 4.92
+}
+]
+},
+{
+"seg": "n4",
+"words": [
+{
+"word": "He",
+"start": 0.02
+},
+{
+"word": "wrote",
+"start": 0.16
+},
+{
+"word": "to",
+"start": 0.34
+},
+{
+"word": "everyone",
+"start": 0.48
+},
+{
+"word": "he",
+"start": 0.76
+},
+{
+"word": "knew.",
+"start": 1
+},
+{
+"word": "Four",
+"start": 1.86
+},
+{
+"word": "people",
+"start": 2.08
+},
+{
+"word": "he",
+"start": 2.38
+},
+{
+"word": "barely",
+"start": 2.56
+},
+{
+"word": "knew",
+"start": 2.82
+},
+{
+"word": "answered.",
+"start": 3.14
+},
+{
+"word": "Three",
+"start": 4.06
+},
+{
+"word": "Jewish,",
+"start": 4.28
+},
+{
+"word": "one",
+"start": 4.96
+},
+{
+"word": "Christian,",
+"start": 5.1
+},
+{
+"word": "from",
+"start": 5.7
+},
+{
+"word": "Tel",
+"start": 5.96
+},
+{
+"word": "Aviv,",
+"start": 6.2
+},
+{
+"word": "San",
+"start": 6.8
+},
+{
+"word": "Francisco,",
+"start": 7.04
+},
+{
+"word": "Oxford",
+"start": 7.92
+},
+{
+"word": "and",
+"start": 8.22
+},
+{
+"word": "New",
+"start": 8.48
+},
+{
+"word": "York.",
+"start": 8.68
+},
+{
+"word": "A",
+"start": 9.72
+},
+{
+"word": "fishing",
+"start": 9.88
+},
+{
+"word": "boat",
+"start": 10.1
+},
+{
+"word": "carried",
+"start": 10.36
+},
+{
+"word": "him",
+"start": 10.68
+},
+{
+"word": "out.",
+"start": 10.86
+}
+]
+},
+{
+"seg": "b3",
+"words": [
+{
+"word": "In",
+"start": 0.02
+},
+{
+"word": "a",
+"start": 0.28
+},
+{
+"word": "matter",
+"start": 0.72
+},
+{
+"word": "of",
+"start": 0.92
+},
+{
+"word": "two",
+"start": 1.24
+},
+{
+"word": "weeks,",
+"start": 1.8
+},
+{
+"word": "they",
+"start": 2.32
+},
+{
+"word": "were",
+"start": 2.9
+},
+{
+"word": "able",
+"start": 3.04
+},
+{
+"word": "to",
+"start": 3.26
+},
+{
+"word": "help",
+"start": 3.42
+},
+{
+"word": "me",
+"start": 3.6
+},
+{
+"word": "out",
+"start": 3.74
+},
+{
+"word": "to",
+"start": 3.92
+},
+{
+"word": "escape",
+"start": 4.08
+},
+{
+"word": "from",
+"start": 4.28
+},
+{
+"word": "them.",
+"start": 4.58
+}
+]
+},
+{
+"seg": "n6",
+"words": [
+{
+"word": "He",
+"start": 0.02
+},
+{
+"word": "rebuilt",
+"start": 0.18
+},
+{
+"word": "his",
+"start": 0.52
+},
+{
+"word": "life",
+"start": 0.76
+},
+{
+"word": "in",
+"start": 1
+},
+{
+"word": "America.",
+"start": 1.16
+},
+{
+"word": "He",
+"start": 2.08
+},
+{
+"word": "wrote",
+"start": 2.24
+},
+{
+"word": "The",
+"start": 2.46
+},
+{
+"word": "Fox",
+"start": 2.62
+},
+{
+"word": "Hunt",
+"start": 2.82
+},
+{
+"word": "and",
+"start": 3.06
+},
+{
+"word": "founded",
+"start": 3.6
+},
+{
+"word": "the",
+"start": 3.92
+},
+{
+"word": "Abrahamic",
+"start": 4.08
+},
+{
+"word": "House,",
+"start": 4.64
+},
+{
+"word": "where",
+"start": 5.1
+},
+{
+"word": "young",
+"start": 5.56
+},
+{
+"word": "people",
+"start": 5.76
+},
+{
+"word": "of",
+"start": 6.04
+},
+{
+"word": "different",
+"start": 6.24
+},
+{
+"word": "faiths",
+"start": 6.52
+},
+{
+"word": "live",
+"start": 6.52
+},
+{
+"word": "together.",
+"start": 7.18
+}
+]
+},
+{
+"seg": "b5",
+"words": [
+{
+"word": "Small",
+"start": 0
+},
+{
+"word": "things",
+"start": 0.22
+},
+{
+"word": "just",
+"start": 0.72
+},
+{
+"word": "by",
+"start": 1.04
+},
+{
+"word": "saying",
+"start": 1.24
+},
+{
+"word": "yes,",
+"start": 1.54
+},
+{
+"word": "maybe",
+"start": 2.12
+},
+{
+"word": "change",
+"start": 2.72
+},
+{
+"word": "the",
+"start": 3.06
+},
+{
+"word": "whole",
+"start": 3.3
+},
+{
+"word": "world.",
+"start": 3.6
+}
+]
+},
+{
+"seg": "n7",
+"words": [
+{
+"word": "He",
+"start": 0
+},
+{
+"word": "was",
+"start": 0.14
+},
+{
+"word": "taught",
+"start": 0.28
+},
+{
+"word": "to",
+"start": 0.48
+},
+{
+"word": "fear",
+"start": 0.66
+},
+{
+"word": "them,",
+"start": 0.86
+},
+{
+"word": "they",
+"start": 1.32
+},
+{
+"word": "saved",
+"start": 1.42
+},
+{
+"word": "his",
+"start": 1.68
+},
+{
+"word": "life.",
+"start": 1.86
+}
+]
+}
+]

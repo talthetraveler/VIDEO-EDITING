@@ -1,0 +1,65 @@
+{
+ "beats": [
+  [
+   "local-b0ca750ba40bc835",
+   1.54,
+   8.49,
+   0.5,
+   "you know Jews people think that Jews came only from Europe, but no my family they came from Yeme"
+  ],
+  [
+   "local-91798d87c02d3bac",
+   21.38,
+   36.72,
+   0.5,
+   "it was very very hard because some of them died on the way it was hard way in the desert no wate"
+  ],
+  [
+   "local-91798d87c02d3bac",
+   45.52,
+   55.05,
+   0.5,
+   "from Yemen to Adan in Yemen and from Adan they fly to Cyprus and from Cyprus they came here to"
+  ],
+  [
+   "local-b0ca750ba40bc835",
+   28.85,
+   38.46,
+   0.5,
+   "My family came here with nothing. They left everything They there. took all the money, they took"
+  ],
+  [
+   "local-b6341893c8d00bf0",
+   16.86,
+   22.95,
+   0.5,
+   "And my dream is to go to visit in Yemen to see where my parents was."
+  ],
+  [
+   "local-b6341893c8d00bf0",
+   24.2,
+   29.68,
+   0.5,
+   "Why can't you go? Tell me. I cannot go. I can't go to Yemen because we are not"
+  ],
+  [
+   "local-b6341893c8d00bf0",
+   0.74,
+   11.09,
+   0.5,
+   "I wanted to know that the best people is the Yemen Jewish. They are very, very nice people. They"
+  ]
+ ],
+ "title": "Meeting an Arab Jew\nfrom Yemen",
+ "out": "YEMEN_STORY_V1.mp4",
+ "captionFix": [
+  {
+   "match": "Adan",
+   "to": "Aden"
+  },
+  {
+   "match": "everything They there.",
+   "to": "everything there. They"
+  }
+ ]
+}

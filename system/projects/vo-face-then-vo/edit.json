@@ -1,0 +1,326 @@
+{
+ "name": "vo-face-then-vo",
+ "text": "So I met Peter over breakfast in China, and it turned out he was riding his bicycle around the world. No joke. So he told his wife, But in twenty seventeen, he actually did it. He started in Malaysia, and a year later he'd made it all the way to France. But then he had to fly home, so he left the bike behind. So then he flew back, got on, and kept going, through England, across America, and this year, the final stage, from Tokyo all the way home to Malaysia. So I asked him his least favorite country.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "He's 64 and cycling around the world",
+ "hook_key": "64",
+ "hook_color": "yellow",
+ "hook_y": 1000,
+ "hook_dur": 3.3,
+ "pop_y": 1000,
+ "pops": [],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3731.MP4",
+   "in": 11.75,
+   "dur": 6.8,
+   "post": 0.05,
+   "why": "face opener in sync: Peter's own claim, age is just a number",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.2,
+     "text": "Age is just a number"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.4,
+     "text": "I have a friend"
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.8,
+     "text": "who is still cycling"
+    },
+    {
+     "t0": 4.8,
+     "t1": 6.7,
+     "text": "at 75"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 5.98,
+   "dur": 3.45,
+   "post": 0.12,
+   "why": "his name and age from him (Rule 0)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.2,
+     "text": "I'm Peter"
+    },
+    {
+     "t0": 1.3,
+     "t1": 3.4,
+     "text": "I'm 64 years old now"
+    }
+   ]
+  },
+  {
+   "after": "told his wife",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 37.8,
+   "dur": 8.8,
+   "why": "the plan and the joke, in his words: 'when I retire I want to see the world on the bicycles' -> 'your dad is having a midlife crisis'",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.0,
+     "text": "when I retire"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.96,
+     "text": "I want to see the world"
+    },
+    {
+     "t0": 1.96,
+     "t1": 3.1,
+     "text": "on the bicycles"
+    },
+    {
+     "t0": 3.12,
+     "t1": 4.5,
+     "text": "I was so excited"
+    },
+    {
+     "t0": 4.52,
+     "t1": 5.6,
+     "text": "My wife called the kids"
+    },
+    {
+     "t0": 6.1,
+     "t1": 6.9,
+     "text": "come"
+    },
+    {
+     "t0": 7.0,
+     "t1": 7.9,
+     "text": "your dad is having"
+    },
+    {
+     "t0": 7.9,
+     "t1": 8.8,
+     "text": "a midlife crisis"
+    }
+   ]
+  },
+  {
+   "after": "the bike behind",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 153.62,
+   "dur": 2.75,
+   "why": "five years, said by him",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.4,
+     "text": "So my bicycle"
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.0,
+     "text": "was kept there"
+    },
+    {
+     "t0": 2.0,
+     "t1": 2.75,
+     "text": "for five years"
+    }
+   ]
+  },
+  {
+   "after": "least favorite country",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3734.MP4",
+   "in": 9.9,
+   "dur": 7.3,
+   "post": 0.0,
+   "why": "his verdict on the world",
+   "caps": [
+    {
+     "t0": 0.16,
+     "t1": 1.2,
+     "text": "None"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.0,
+     "text": "None. None"
+    },
+    {
+     "t0": 2.0,
+     "t1": 2.9,
+     "text": "Every country"
+    },
+    {
+     "t0": 2.9,
+     "t1": 4.7,
+     "text": "they are good and bad"
+    },
+    {
+     "t0": 4.7,
+     "t1": 6.2,
+     "text": "but every country"
+    },
+    {
+     "t0": 6.2,
+     "t1": 7.3,
+     "text": "for me is fantastic"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3733.MP4",
+   "in": 45.25,
+   "dur": 4.7,
+   "post": 0.0,
+   "why": "the face at the end, last word to Peter (out before Tal's reaction at 50.1)",
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 1.95,
+     "text": "I may have the cheapest breakfast"
+    },
+    {
+     "t0": 1.95,
+     "t1": 2.8,
+     "text": "in the world"
+    },
+    {
+     "t0": 2.8,
+     "t1": 4.7,
+     "text": "but I have a million dollar view"
+    }
+   ]
+  }
+ ],
+ "tail": 12.299999999999999,
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3731.MP4",
+   "in": 11.75
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 5.98
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3725.MP4",
+   "in": 0.2,
+   "at": "So I met Peter",
+   "why": "the breakfast table where they met"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 0.3,
+   "at": "and it turned out",
+   "why": "Peter listening while Tal asks his story (mouth closed: no lip flap); out before his 'well, basically' at 3.28 s"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3725.MP4",
+   "in": 2.7,
+   "at": "So he told his",
+   "why": "the breakfast again, bridging into his line"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 37.8
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-malaysia-france.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "at": "But in twenty seventeen",
+   "why": "gfx-kit map-route: Malaysia to France, the first stage (his words, IMG_3727 103-110 s)"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3733.MP4",
+   "in": 0.2,
+   "at": "But then he had",
+   "why": "Peter listening to Tal's question (no lip flap)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+   "in": 153.62
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-france-usa.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "at": "So then he flew",
+   "why": "gfx-kit map-route: France, England, across America to Boston (IMG_3727 157-184 s)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-tokyo-malaysia.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "at": "and this year",
+   "why": "gfx-kit map-route: the final stage, Tokyo home to Malaysia (IMG_3727 189-198 s)"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3734.MP4",
+   "in": 7.72,
+   "at": "So I asked him",
+   "why": "the question asked at the table, plays straight into the answer"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3734.MP4",
+   "in": 9.9
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3733.MP4",
+   "in": 45.25
+  }
+ ],
+ "sfx": [
+  {
+   "at": "But in twenty seventeen",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-malaysia-france.sfx.wav",
+   "off": -0.06,
+   "len": 6.3,
+   "db": -4
+  },
+  {
+   "at": "So then he flew",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-france-usa.sfx.wav",
+   "off": -0.06,
+   "len": 4.9,
+   "db": -4
+  },
+  {
+   "at": "and this year",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/peter-tokyo-malaysia.sfx.wav",
+   "off": -0.06,
+   "len": 4.55,
+   "db": -4
+  }
+ ],
+ "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+ "pop_hide_caps": true
+}

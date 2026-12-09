@@ -1,0 +1,325 @@
+{
+  "built": "2026-10-28T09:28:19.121Z",
+  "total_s": 64.37,
+  "out": "YEMEN_STORY_V1.mp4",
+  "layout": "vertical",
+  "title": "Meeting an Arab Jew\nfrom Yemen",
+  "beats": [
+    [
+      "local-b0ca750ba40bc835",
+      1.72,
+      8.49,
+      0.5,
+      "you know Jews people think that Jews came only from Europe, but no my family they came from Yeme"
+    ],
+    [
+      "local-91798d87c02d3bac",
+      21.66,
+      36.72,
+      0.5,
+      "it was very very hard because some of them died on the way it was hard way in the desert no wate"
+    ],
+    [
+      "local-91798d87c02d3bac",
+      45.22,
+      54.7,
+      0.5,
+      "from Yemen to Adan in Yemen and from Adan they fly to Cyprus and from Cyprus they came here to"
+    ],
+    [
+      "local-b0ca750ba40bc835",
+      28.9,
+      38.46,
+      0.5,
+      "My family came here with nothing. They left everything They there. took all the money, they took"
+    ],
+    [
+      "local-b6341893c8d00bf0",
+      16.86,
+      22.95,
+      0.5,
+      "And my dream is to go to visit in Yemen to see where my parents was."
+    ],
+    [
+      "local-b6341893c8d00bf0",
+      24.2,
+      29.25,
+      0.5,
+      "Why can't you go? Tell me. I cannot go. I can't go to Yemen because we are not"
+    ],
+    [
+      "local-b6341893c8d00bf0",
+      0.74,
+      11.09,
+      0.5,
+      "I wanted to know that the best people is the Yemen Jewish. They are very, very nice people. They"
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,null,null,null,null,null,null,[{\"match\":\"Adan\",\"to\":\"Aden\"},{\"match\":\"everything They there.\",\"to\":\"everything there. They\"}],null,null,null,null,null,null,null,null,{},null]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0,
+      "to": 1.13,
+      "text": "people think"
+    },
+    {
+      "beat": "01",
+      "at": 1.13,
+      "to": 2.15,
+      "text": "that Jews came"
+    },
+    {
+      "beat": "01",
+      "at": 2.15,
+      "to": 3.16,
+      "text": "only from Europe"
+    },
+    {
+      "beat": "01",
+      "at": 3.16,
+      "to": 4.02,
+      "text": "but no"
+    },
+    {
+      "beat": "01",
+      "at": 4.02,
+      "to": 5.57,
+      "text": "my family they"
+    },
+    {
+      "beat": "01",
+      "at": 5.57,
+      "to": 6.77,
+      "text": "came from Yemen"
+    },
+    {
+      "beat": "02",
+      "at": 0,
+      "to": 1.34,
+      "text": "was very very hard"
+    },
+    {
+      "beat": "02",
+      "at": 1.34,
+      "to": 3.24,
+      "text": "because some of them died"
+    },
+    {
+      "beat": "02",
+      "at": 3.24,
+      "to": 4.24,
+      "text": "on the way"
+    },
+    {
+      "beat": "02",
+      "at": 4.24,
+      "to": 5.63,
+      "text": "it was hard"
+    },
+    {
+      "beat": "02",
+      "at": 5.63,
+      "to": 7.53,
+      "text": "way in the desert"
+    },
+    {
+      "beat": "02",
+      "at": 7.53,
+      "to": 9.11,
+      "text": "no water no nothing it"
+    },
+    {
+      "beat": "02",
+      "at": 9.11,
+      "to": 10.63,
+      "text": "was a long"
+    },
+    {
+      "beat": "02",
+      "at": 10.63,
+      "to": 12.26,
+      "text": "long time so they walk"
+    },
+    {
+      "beat": "02",
+      "at": 12.26,
+      "to": 13.21,
+      "text": "all the time"
+    },
+    {
+      "beat": "02",
+      "at": 13.21,
+      "to": 14.07,
+      "text": "all the"
+    },
+    {
+      "beat": "02",
+      "at": 14.07,
+      "to": 15.81,
+      "text": "way they walk they"
+    },
+    {
+      "beat": "03",
+      "at": 0,
+      "to": 1.18,
+      "text": "exactly from Yemen"
+    },
+    {
+      "beat": "03",
+      "at": 1.18,
+      "to": 2.76,
+      "text": "to Aden in Yemen"
+    },
+    {
+      "beat": "03",
+      "at": 2.76,
+      "to": 3.94,
+      "text": "and from Aden"
+    },
+    {
+      "beat": "03",
+      "at": 3.94,
+      "to": 4.98,
+      "text": "they fly"
+    },
+    {
+      "beat": "03",
+      "at": 4.98,
+      "to": 6.35,
+      "text": "to Cyprus"
+    },
+    {
+      "beat": "03",
+      "at": 6.35,
+      "to": 9.16,
+      "text": "and from Cyprus they came here to"
+    },
+    {
+      "beat": "04",
+      "at": 0.13,
+      "to": 1.13,
+      "text": "family came"
+    },
+    {
+      "beat": "04",
+      "at": 1.13,
+      "to": 2.62,
+      "text": "here with nothing"
+    },
+    {
+      "beat": "04",
+      "at": 2.62,
+      "to": 4.35,
+      "text": "They left everything there"
+    },
+    {
+      "beat": "04",
+      "at": 4.35,
+      "to": 6.17,
+      "text": "They took all the money"
+    },
+    {
+      "beat": "04",
+      "at": 6.17,
+      "to": 7.27,
+      "text": "they took everything"
+    },
+    {
+      "beat": "04",
+      "at": 7.27,
+      "to": 8.78,
+      "text": "They came here only"
+    },
+    {
+      "beat": "05",
+      "at": 0.13,
+      "to": 1.38,
+      "text": "And my dream"
+    },
+    {
+      "beat": "05",
+      "at": 1.38,
+      "to": 2.2,
+      "text": "is to go"
+    },
+    {
+      "beat": "05",
+      "at": 2.2,
+      "to": 3.3,
+      "text": "to visit in Yemen"
+    },
+    {
+      "beat": "05",
+      "at": 3.3,
+      "to": 4.12,
+      "text": "to see where"
+    },
+    {
+      "beat": "05",
+      "at": 4.12,
+      "to": 5.46,
+      "text": "my parents was"
+    },
+    {
+      "beat": "06",
+      "at": 0.2,
+      "to": 1.38,
+      "text": "Why can't you go? Tell me"
+    },
+    {
+      "beat": "06",
+      "at": 1.38,
+      "to": 1.97,
+      "text": "I cannot go"
+    },
+    {
+      "beat": "06",
+      "at": 1.97,
+      "to": 3.67,
+      "text": "I can't go to Yemen"
+    },
+    {
+      "beat": "06",
+      "at": 3.67,
+      "to": 5.48,
+      "text": "because we are not allowed"
+    },
+    {
+      "beat": "07",
+      "at": 0.09,
+      "to": 1.37,
+      "text": "I wanted to know"
+    },
+    {
+      "beat": "07",
+      "at": 1.37,
+      "to": 2.26,
+      "text": "that the best people"
+    },
+    {
+      "beat": "07",
+      "at": 2.26,
+      "to": 4.66,
+      "text": "is the Yemen Jewish"
+    },
+    {
+      "beat": "07",
+      "at": 4.66,
+      "to": 6.15,
+      "text": "They are very very nice people"
+    },
+    {
+      "beat": "07",
+      "at": 6.15,
+      "to": 7.63,
+      "text": "They are happy\nThey like to sing"
+    },
+    {
+      "beat": "07",
+      "at": 7.63,
+      "to": 10.35,
+      "text": "even if the situation is very hard"
+    }
+  ]
+}

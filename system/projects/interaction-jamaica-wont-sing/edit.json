@@ -1,0 +1,83 @@
+{
+ "name": "interaction-jamaica-wont-sing",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal begs a local to sing on a friend's beat and he refuses, every way he can. 20 minutes later a different man (plaid shirt, captain's hat) sings One Love when asked. Title says so. His face is above the frame top in 0347 before 50 s, so only 52-80 s is used. FLAG: One Love and Is This Love are real songs, a few lines.",
+ "title": "pov: you ask a Jamaican man to sing on your friend's beat and he says no. The next man sang One Love 🇯🇲",
+ "title_lines": [
+  "pov: you ask a Jamaican man to sing on your",
+  "friend's beat and he says no. The next man sang One Love"
+ ],
+ "title_options": [
+  "He refused to sing, the next man sang One Love 🇯🇲",
+  "pov: you ask a Jamaican man to sing on your friend's beat and he says no. The next man sang One Love 🇯🇲",
+  "We asked every Jamaican we met to sing on this beat 🇯🇲"
+ ],
+ "post_caption": "He would not sing. The next man did.",
+ "flag": "jamaica",
+ "src": {
+  "0347": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125201224_0347_D.MP4",
+  "0360": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125203206_0360_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0347",
+   "in": 52.4,
+   "out": 66.9,
+   "why": "hook on the man himself (face in frame, hat and beard): 'You want me to sing like an original song?', 'Sing any song you want', 'me can't sing none of them'. Replaces the 8-36 s stretch where his face is above the top edge of the source frame",
+   "say": [
+    "You want me to sing",
+    "like an original song?",
+    "Yeah",
+    "Sing any song you want",
+    "Oh, oh, oh",
+    "Me, me, me, me",
+    "no, me can't sing",
+    "none of them",
+    "Try one,",
+    "try one,",
+    "try one",
+    "No, me can't sing",
+    "none of them"
+   ]
+  },
+  {
+   "clip": "0347",
+   "in": 69.7,
+   "out": 79.8,
+   "why": "refusal six, 'me in a mood now', ends laughing: 'All right, no problem. Yeah, man.'",
+   "say": [
+    "Anything?",
+    "Me, me not",
+    "Is this love,",
+    "is this love",
+    "that I'm feeling?",
+    "No, me in a mood now",
+    "Me can't sing now",
+    "All right, no problem",
+    "Yeah, man"
+   ]
+  },
+  {
+   "clip": "0360",
+   "in": 14.0,
+   "out": 32.0,
+   "why": "a different man, twenty minutes later, same ask: 'Bob Marley. Sing, sing' and he sings One Love, ending on 'Blessings, blessings all the time'",
+   "say": [
+    "One love,",
+    "let's get together",
+    "and we all have fun",
+    "One heart,",
+    "one love",
+    "Let's get together",
+    "and we all have fun",
+    "Blessings,",
+    "blessings all the time"
+   ]
+  }
+ ]
+}

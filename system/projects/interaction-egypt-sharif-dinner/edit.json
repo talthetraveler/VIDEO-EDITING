@@ -1,0 +1,33 @@
+{
+ "name": "interaction-egypt-sharif-dinner",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Egypt, July 2018 (Sony). Tal and Ryan, hitchhiking on almost no money, are invited by a man they just met (Sharif) to a fish and shrimp dinner. He is on camera, laughing, shaking hands, and tells the camera 'for Egypt, come and see, it's the best place'. Not built before (short-form-plan #137, queued).",
+ "title": "A stranger in Egypt invited us to dinner: 'come and see' \ud83c\uddea\ud83c\uddec",
+ "title_lines": ["A stranger in Egypt invited us", "to dinner: 'come and see'"],
+ "title_options": [
+  "pov: you're broke in Egypt and a man you just met feeds you fish and shrimp \ud83c\uddea\ud83c\uddec",
+  "Egypt: 'only in Egypt this happens' \ud83c\uddea\ud83c\uddec"
+ ],
+ "post_caption": "For Egypt, come and see. It's the best place.",
+ "flag": "egypt",
+ "src": {
+  "1096": "A:/COPY 12/Egypt/sony vidoes vlog/C1096.MP4",
+  "1097": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+  "1101": "A:/COPY 12/Egypt/sony vidoes vlog/C1101.MP4"
+ },
+ "beats": [
+  {"clip": "1096", "in": 0.0, "out": 6.1, "why": "the invite: met this local guy, he invited us to eat with him, fish and shrimps",
+   "say": ["Met this local guy right now", "and he's invited us", "to eat with him.", "We're going to have", "fish and shrimps."]},
+  {"clip": "1097", "in": 0.0, "out": 10.35, "why": "Sharif, on camera, laughing: 'amazing man', he invited us to dinner, 'only in Egypt this happens'",
+   "say": ["This is the amazing man", "that we met.", "Sharif.", "Sharif.", "Amazing man.", "And he invited us", "to join us for some dinner.", "Only in Egypt", "this happens."]},
+  {"clip": "1097", "in": 12.8, "out": 20.5, "why": "his answer to 'what do you want to say about Egypt': come and see",
+   "say": ["What do you want to say", "for people about Egypt?", "For Egypt, come and see.", "I cannot tell more.", "It's the best place.", "They have to come and see."]},
+  {"clip": "1101", "in": 0.35, "out": 13.0, "why": "the meal, Sharif's thumbs up, 'enjoy your meal' - warm end",
+   "say": ["Wow, Ryan enjoying", "some local food.", "I met this man", "a few hours ago.", "Thank you, my friend.", "Thank you.", "Enjoy your meal.", "Thank you."]}
+ ]
+}

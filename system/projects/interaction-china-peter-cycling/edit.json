@@ -1,0 +1,122 @@
+{
+ "name": "interaction-china-peter-cycling",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Peter, 64, cycling around the world, answers 'what do you tell people who are scared to travel': age is a number, small steps, get out of the comfort zone, cheapest breakfast / million-dollar view. One person, his own words, four clips. First 15 s of IMG_3727 only (name and age); nothing from the part about his wife.",
+ "title": "I asked a 64 year old who cycles around the world how to stop being scared 🇨🇳",
+ "title_lines": [
+  "I asked a 64 year old who cycles",
+  "around the world how to stop being scared"
+ ],
+ "title_options": [
+  "pov: you ask a 64 year old cyclist why people are scared to travel 🇨🇳",
+  "age is just a number, a 64 year old cycling the world told me 🇨🇳"
+ ],
+ "post_caption": "I may have the cheapest breakfast in the world, but I have a million dollar view.",
+ "flag": "china",
+ "src": {
+  "3727": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+  "3731": "A:/COPY 12/china/iphone clips/IMG_3731.MP4",
+  "3732": "A:/COPY 12/china/iphone clips/IMG_3732.MP4",
+  "3733": "A:/COPY 12/china/iphone clips/IMG_3733.MP4"
+ },
+ "beats": [
+  {
+   "clip": "3727",
+   "in": 5.98,
+   "out": 9.76,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "hook: who he is, after Tal's 'what do you do'. Stops at 'now', before 'I started planning my ride' and everything after (his wife is later in this clip)",
+   "say": [
+    "I'm Peter.",
+    "I'm 64",
+    "years old now."
+   ]
+  },
+  {
+   "clip": "3731",
+   "in": 11.72,
+   "out": 13.05,
+   "x": 0.5,
+   "y": 0.3,
+   "zoom": 1.25,
+   "why": "punch-in on the key line: 'age is just a number' (Tal's question about people who think they're too old or young is cut; the title carries it)",
+   "say": [
+    "Age is just",
+    "a number."
+   ]
+  },
+  {
+   "clip": "3731",
+   "in": 14.58,
+   "out": 23.5,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the proof: a friend still cycling at 75, 30 years on the bicycle. Ends before his second 'Age is just a number'",
+   "say": [
+    "I have a friend",
+    "who is still cycling",
+    "at 75,",
+    "and she has been traveling",
+    "over 30 years",
+    "on the bicycle."
+   ]
+  },
+  {
+   "clip": "3732",
+   "in": 13.18,
+   "out": 26.8,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "small steps: one cup of coffee, then the beach, then further. Starts at 'you do a small step', ends after 'oh that's fantastic'",
+   "say": [
+    "You do",
+    "a small step.",
+    "You don't have to",
+    "cycle across the state",
+    "~or across",
+    "Just here,",
+    "cycle down to",
+    "Kuala Lumpur,",
+    "have a cup of coffee.",
+    "Oh, that's nice.",
+    "Then cycle down",
+    "to the beach to camp.",
+    "Oh, that's fantastic."
+   ]
+  },
+  {
+   "clip": "3733",
+   "in": 42.08,
+   "out": 48.3,
+   "x": 0.4,
+   "y": 0.4,
+   "why": "the closer: sunrise, a cup of coffee, the cheapest breakfast",
+   "say": [
+    "You have a cup",
+    "of coffee,",
+    "~looking at",
+    "I may have the",
+    "cheapest breakfast",
+    "in the world,"
+   ]
+  },
+  {
+   "clip": "3733",
+   "in": 48.3,
+   "out": 50.5,
+   "x": 0.4,
+   "y": 0.35,
+   "zoom": 1.25,
+   "why": "punch-in on the payoff and the end: 'a million dollar view'. Cut before Tal's 'holy shit' so it ends on the line",
+   "say": [
+    "but I have a",
+    "million dollar view."
+   ]
+  }
+ ]
+}

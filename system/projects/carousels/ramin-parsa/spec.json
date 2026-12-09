@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/jpost-parsa-childhood-iran.jpg",
+   "pos": "50% 35%",
+   "kicker": "A story of survival",
+   "head": "He was persecuted as a Christian in Iran.\n[Now he helps Jews]",
+   "body": "*Ramin Parsa* says he got death threats and was stabbed after leaving Islam. He fled Iran. Today he cooks for Israelis.",
+   "credit": "Childhood photo, courtesy of Parsa · via The Jerusalem Post"
+  },
+  {
+   "photo": "photos/jpost-parsa-with-child.jpg",
+   "pos": "60% 30%",
+   "kicker": "The turn",
+   "head": "He lost faith in Islam.\n[Then he found Jesus]",
+   "body": "At 19, *Parsa* says, he watched Christian TV and prayed on the third broadcast. That choice, he says, brought death threats and a stabbing.",
+   "credit": "Later photograph, at home in Israel · Sam Halpern, The Jerusalem Post"
+  },
+  {
+   "photo": "photos/jpost-parsa-2026-oct.jpg",
+   "pos": "58% 20%",
+   "kicker": "The escape",
+   "head": "He was smuggled\n[out of Iran]",
+   "body": "Parsa says he reached Turkey in 2006, lived two years as a refugee, then got to the US in [2008] and became a citizen in 2015.",
+   "credit": "Photo: Sam Halpern · The Jerusalem Post"
+  },
+  {
+   "photo": "photos/ain-parsa-soldiers.jpg",
+   "pos": "100% 30%",
+   "kicker": "What he does now",
+   "head": "He cooked for\n[1,500 people a day]",
+   "body": "After October 7, *Parsa* says his kitchen fed about [1,500] Israelis a day. It gives them \"hope that not everybody hates them,\" he says.",
+   "credit": "Undated photo with soldiers · via All Israel News"
+  },
+  {
+   "final": true,
+   "head": "He fled\nIran.\n[He cooks\nin Israel.]",
+   "size": 150,
+   "body": "The teenager once beaten at a checkpoint in Iran now spends his days feeding strangers."
+  }
+ ]
+}

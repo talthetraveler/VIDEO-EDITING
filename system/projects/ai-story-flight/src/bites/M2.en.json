@@ -1,0 +1,117 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 12.64999936,
+ "text": " There was a moment when I realized that if I hadn't done anything, because I was late, I had so much work that I had to go down, and at that time I said that if I didn't get up,",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 4.2999997,
+   "text": " There was a moment when I realized that if I hadn't done anything,",
+   "tokens": [
+    50365,
+    821,
+    390,
+    257,
+    1623,
+    562,
+    286,
+    5334,
+    300,
+    498,
+    286,
+    8782,
+    380,
+    1096,
+    1340,
+    11,
+    50580
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.60635054,
+   "compression_ratio": 1.4354838,
+   "no_speech_prob": 0.1237793
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.2999997,
+   "end": 5.5,
+   "text": " because I was late,",
+   "tokens": [
+    50580,
+    570,
+    286,
+    390,
+    3469,
+    11,
+    50640
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.60635054,
+   "compression_ratio": 1.4354838,
+   "no_speech_prob": 0.1237793
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 5.5,
+   "end": 8.84,
+   "text": " I had so much work that I had to go down,",
+   "tokens": [
+    50640,
+    286,
+    632,
+    370,
+    709,
+    589,
+    300,
+    286,
+    632,
+    281,
+    352,
+    760,
+    11,
+    50807
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.60635054,
+   "compression_ratio": 1.4354838,
+   "no_speech_prob": 0.1237793
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 8.84,
+   "end": 12.66,
+   "text": " and at that time I said that if I didn't get up,",
+   "tokens": [
+    50807,
+    293,
+    412,
+    300,
+    565,
+    286,
+    848,
+    300,
+    498,
+    286,
+    994,
+    380,
+    483,
+    493,
+    11,
+    50998
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.60635054,
+   "compression_ratio": 1.4354838,
+   "no_speech_prob": 0.1237793
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxr79eyrttb79revqz1xw"
+ }
+}

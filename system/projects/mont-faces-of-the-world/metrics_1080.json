@@ -1,0 +1,29 @@
+{
+ "total": 13.3,
+ "bpm": 80,
+ "beat1": 0.167,
+ "cuts": [
+  0.0,
+  3.167,
+  4.667,
+  6.167,
+  7.667,
+  9.167,
+  10.667,
+  13.3
+ ],
+ "title_pops": [
+  0.167,
+  0.917,
+  2.042
+ ],
+ "beats": [
+  " 0 KEEP C0583.MP4@1.0 1.58s luma 83 hdr False | Cuba: old woman close-up, true 59.94 fps retimed to 0.5x (30 fps slow-mo); OPENER + title | gain 0.99",
+  " 1 KEEP DSC03227.mp4@0.0 1.50s luma 133 hdr False | Thailand: woman in straw hat (still, 5% push-in) | gain 0.80",
+  " 2 KEEP DSC08490.mp4@0.0 1.50s luma 126 hdr False | Georgia: woman in headscarf, smiling | gain 0.80",
+  " 3 KEEP C1682.MP4@3.5 0.90s luma 65 hdr False | Indonesia: old man smoking, 4K 25p calm close-up at 0.6x (the cigarette man Tal named) | gain 1.26",
+  " 4 KEEP DSC02409.mp4@0.0 1.50s luma 104 hdr False | India: bearded fruit seller | gain 0.80",
+  " 5 KEEP IMG_2320.mp4@0.0 1.50s luma 121 hdr False | Mongolia: old eagle hunter with eagle | gain 0.80",
+  " 6 KEEP DSC06405.mp4@0.0 2.62s luma 127 hdr False | Cuba: farmer with a cigar, final hold 2.6 s (stills are 3 s long) | gain 0.80"
+ ]
+}

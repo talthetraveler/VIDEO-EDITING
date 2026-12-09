@@ -1,0 +1,221 @@
+{
+ "name": "vo-ban-gioc-swim-to-china",
+ "reference": "DcO47ZOu8uN (map hook) + C-wtC14P9_0 (caps, coloured key words)",
+ "text": "It's called Ban Gioc. And the river under it is the border. Even the boats are split in two. And then,",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 52,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "cap_upper": true,
+ "cap_keys": [
+  "china",
+  "vietnam",
+  "ban",
+  "gioc",
+  "border",
+  "flag",
+  "swimming",
+  "boats",
+  "chinese",
+  "vietnamese",
+  "waterfall"
+ ],
+ "cap_key_color": [
+  235,
+  50,
+  45
+ ],
+ "breaths": {},
+ "tail": 7.1,
+ "pops": [],
+ "sfx": [
+  {
+   "t": 0.0,
+   "off": 0.0,
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/bangioc-map.sfx.wav",
+   "db": -6,
+   "len": 6.6
+  }
+ ],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8481.MP4",
+   "in": 19.9,
+   "dur": 5.55,
+   "caps": [
+    {
+     "t0": 0.14,
+     "t1": 1.1,
+     "text": "I'm going to a waterfall"
+    },
+    {
+     "t0": 1.7,
+     "t1": 2.9,
+     "text": "and the waterfall is"
+    },
+    {
+     "t0": 3.1,
+     "t1": 3.95,
+     "text": "half in China"
+    },
+    {
+     "t0": 3.95,
+     "t1": 5.3,
+     "text": "half in Vietnam"
+    }
+   ],
+   "why": "HOOK in his own live voice (Rule 0), riding toward the falls; the picture is the map, not his face"
+  },
+  {
+   "after": "is the border",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8500.MP4",
+   "in": 3.82,
+   "dur": 5.13,
+   "caps": [
+    {
+     "t0": 0.18,
+     "t1": 1.3,
+     "text": "Right there, that's China"
+    },
+    {
+     "t0": 1.64,
+     "t1": 2.6,
+     "text": "You can see the flag"
+    },
+    {
+     "t0": 3.54,
+     "t1": 5.05,
+     "text": "It is like swimming distance"
+    }
+   ],
+   "why": "SYNC 2: on the riverbank, China across the water, the flag; his words"
+  },
+  {
+   "after": "split in two",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 10.38,
+   "dur": 5.87,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.9,
+     "text": "Those boats that you can take"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.5,
+     "text": "that's on the Vietnamese side"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.7,
+     "text": "Those boats you can take"
+    },
+    {
+     "t0": 4.7,
+     "t1": 5.8,
+     "text": "are on the Chinese side"
+    }
+   ],
+   "why": "SYNC 3: the two sets of boats, one per country, pointed out by him"
+  },
+  {
+   "after": "And then",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 16.3,
+   "dur": 2.4,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.9,
+     "text": "And now check this out"
+    },
+    {
+     "t0": 0.92,
+     "t1": 2.3,
+     "text": "The moment you've been waiting for"
+    }
+   ],
+   "why": "SYNC 4: the turn into the reveal, his words"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8502.MOV",
+   "in": 2.0,
+   "dur": 4.2,
+   "caps": [],
+   "why": "the payoff: the whole falls, vertical, locked, its own water sound; ends the reel on the wide"
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/bangioc-map.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "MAP HOOK: dotted map of the far north of Vietnam, pin Ha Giang, route draws to Ban Gioc while he says half in China, half in Vietnam"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8506.MOV",
+   "in": 6.0,
+   "at": "It's called Ban",
+   "x": 0.6,
+   "why": "pan across the rocks onto the falls"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8508.MP4",
+   "in": 1.0,
+   "at": "And the river under",
+   "x": 0.5,
+   "why": "the turquoise river under the falls"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8500.MP4",
+   "in": 3.82,
+   "x": 0.45,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8501.MOV",
+   "in": 2.0,
+   "at": "Even the boats",
+   "x": 0.5,
+   "why": "static wide of the falls and the river"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 10.38,
+   "x": 0.55,
+   "why": "SYNC 3"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 16.3,
+   "x": 0.55,
+   "why": "SYNC 4"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8502.MOV",
+   "in": 2.0,
+   "why": "PAYOFF"
+  }
+ ]
+}

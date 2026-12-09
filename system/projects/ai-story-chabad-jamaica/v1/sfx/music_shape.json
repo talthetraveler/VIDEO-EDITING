@@ -1,0 +1,40 @@
+{
+ "flat_md5": "21781fc5342bca734cf0094553856000",
+ "out_md5": "d2fb4fd971034ae9afb5bc4c362008ad",
+ "cues": [
+  [
+   "boom",
+   "h3@Raskin"
+  ],
+  [
+   "thin",
+   "n1",
+   "n6.end"
+  ],
+  [
+   "riser",
+   "n7@Hurricane",
+   1.2
+  ],
+  [
+   "drop",
+   "n7@Hurricane",
+   "n9",
+   -4
+  ],
+  [
+   "cut",
+   "r2"
+  ],
+  [
+   "return",
+   "n13",
+   -4
+  ],
+  [
+   "cut",
+   "n13.end"
+  ]
+ ],
+ "auto": false
+}

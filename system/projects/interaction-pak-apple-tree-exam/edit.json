@@ -1,0 +1,135 @@
+{
+ "title": "took my university exam under a stranger's apple tree in Pakistan 🇵🇰",
+ "title_lines": [
+  "took my university exam under",
+  "a stranger's apple tree in Pakistan"
+ ],
+ "title_options": [
+  "pov: you have an exam in one hour and you're hitchhiking in Pakistan 🇵🇰",
+  "a stranger set up a table and chairs for my exam 🇵🇰"
+ ],
+ "post_caption": "You are my guest.",
+ "flag": "pakistan",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0590": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807145005_0590_D.MP4",
+  "0599": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807162245_0599_D.MP4",
+  "0609": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807185146_0609_D.MP4",
+  "0610": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807185259_0610_D.MP4",
+  "0611": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807185336_0611_D.MP4",
+  "0612": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807185415_0612_D.MP4",
+  "0614": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807205430_0614_D.MP4"
+ },
+ "why_this_one": "exam in an hour, hitch, a stranger brings chairs and a table, apples, exam done. No exam content shown. 'Thank you ChatGPT' (0614) and the black night clip 0613 are left out. 0609 and 0612 carry a sideways tag and are rotated upright.",
+ "beats": [
+  {
+   "clip": "0590",
+   "in": 0.35,
+   "out": 6.7,
+   "x": 0.38,
+   "why": "hook: face first frame, an exam in one hour and four hours of road",
+   "say": [
+    "All right, so now we got a hitchhike",
+    "We got like four hours",
+    "of hitchhiking",
+    "I got a university exam",
+    "in like one hour"
+   ]
+  },
+  {
+   "clip": "0599",
+   "in": 5.0,
+   "out": 13.4,
+   "x": 0.35,
+   "why": "the line that sells it, a painted Pakistani truck behind him",
+   "say": [
+    "So I've got to stop somewhere",
+    "on the way",
+    "probably to take",
+    "my university exam",
+    "That's what it looks like",
+    "when a 20 year old",
+    "is traveling around the world",
+    "during college"
+   ]
+  },
+  {
+   "clip": "0609",
+   "in": 0.0,
+   "out": 11.9,
+   "x": 0.5,
+   "rotate": 90,
+   "why": "a stranger says come with me",
+   "say": [
+    "Alright, so we found this man",
+    "that I think he has a hotspot",
+    "for us to use",
+    "We asked him",
+    "and he just said",
+    "come with me",
+    "So we're just following",
+    "this man down",
+    "We just arrived here"
+   ]
+  },
+  {
+   "clip": "0610",
+   "in": 0.2,
+   "out": 9.4,
+   "x": 0.5,
+   "why": "he refuses help: you are my guest",
+   "say": [
+    "I help you!",
+    "What? No!",
+    "You are my guest!",
+    "Come on, bro!",
+    "This guy",
+    "is such a legend!"
+   ]
+  },
+  {
+   "clip": "0611",
+   "in": 3.0,
+   "out": 9.4,
+   "x": 0.5,
+   "why": "a chair and table under the trees",
+   "say": [
+    "He just pulled up",
+    "with some chairs",
+    "and some table for us",
+    "I guess I'll be doing my exam",
+    "from this view right now"
+   ]
+  },
+  {
+   "clip": "0612",
+   "in": 0.0,
+   "out": 3.35,
+   "x": 0.5,
+   "rotate": 270,
+   "why": "the apple tree",
+   "say": [
+    "Just casually picking some apples",
+    "right now",
+    "from this guy's tree"
+   ]
+  },
+  {
+   "clip": "0614",
+   "in": 0.0,
+   "out": 6.7,
+   "x": 0.35,
+   "why": "ends on the finished exam, warm",
+   "say": [
+    "And after a long time",
+    "and with the help",
+    "of my new Pakistani friend",
+    "I finished my exam",
+    "Hopefully I did well"
+   ]
+  }
+ ],
+ "name": "interaction-pak-apple-tree-exam",
+ "format": "no-money-interaction"
+}

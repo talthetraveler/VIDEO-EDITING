@@ -1,0 +1,5 @@
+# Casey Neistat
+- Interview on "Created" (Jon Youshaei), recorded 2 Nov 2024, flag, quotes ("I've never been one to hold my tongue", "I know what it's like to be treated differently because I'm Jewish", "Israel has every right to exist", "You gotta show the love"), vlog "Jew" 7(Oct 2023) "barbarism" -> Algemeiner, Shiryn Ghermezian, 7 Nov 2024 https://www.algemeiner.com/2024/11/07/famed-youtuber-pauses-interview-confront-anti-israel-protesters-outside-nyc-office-israeli-flag/
+- Same view "both things", Tel Aviv visit/summit (UNUSED, single-source blog, dates inconsistent) -> https://jewlicious.com/2026/06/casey-neistat-nas-daily-summit-tel-aviv/
+Photos (Wikimedia Commons; file pages https://commons.wikimedia.org/wiki/File:<name>) - ALL EARLIER PHOTOS, not from the events described. Licences need confirming (SXSW 2017 set believed CC BY 2.0, Casey_at_TechCrunch unverified) - NOT YET DOWNLOADED, Wikimedia 429.
+- Casey_Neistat_@_SXSW_2017_(33163232330|33002098790|33418035221|32732368133).jpg, Casey_at_TechCrunch.jpg

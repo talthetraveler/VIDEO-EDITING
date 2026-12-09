@@ -1,0 +1,379 @@
+{
+ "name": "vo-china-v5",
+ "text": "The average week in China costs about seven hundred dollars, and I spent zero, because my camera paid for it. So the first night, I walked into this hostel, offered to make them a video in exchange for two nights free, and they said yes, and they even paid me on top! So then I spent the night there, and when I woke up the next morning, I already had food lined up, because a burger place had said yes too. A couple days later, a restaurant brought out almost seven dishes for us, but we still had no idea where we were sleeping that night. And the video only took me like two minutes on my phone, so honestly, nobody was losing here. The next day, even the noodles were free, I don't make the rules. So then I tried hitchhiking in China, but someone actually stopped, and by the end, I had money I'd made in China, so technically, I never spent a cent of my own. So the average week is seven hundred dollars, and mine cost a few videos.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "seven hundred dollars",
+   "text": "$700",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 300
+  },
+  {
+   "at": "two nights free",
+   "text": "2 NIGHTS FREE",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  },
+  {
+   "at": "paid me on top",
+   "text": "PAID ON TOP",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  },
+  {
+   "at": "seven dishes",
+   "text": "7 DISHES",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 330
+  },
+  {
+   "at": "two minutes",
+   "text": "2 MINUTES",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  },
+  {
+   "at": "noodles were free",
+   "text": "FREE NOODLES",
+   "color": "yellow",
+   "dur": 0.8,
+   "y": 300
+  },
+  {
+   "at": "hitchhiking in",
+   "text": "HITCHHIKING",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 280
+  },
+  {
+   "at": "made in China",
+   "text": "MADE IN CHINA",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  },
+  {
+   "at": "week is seven hundred",
+   "text": "$700",
+   "color": "yellow",
+   "dur": 0.9,
+   "y": 300
+  },
+  {
+   "at": "mine cost",
+   "text": "A FEW VIDEOS",
+   "color": "yellow",
+   "dur": 1.3,
+   "y": 1350
+  }
+ ],
+ "sfx": [
+  {
+   "at": "seven hundred dollars",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  },
+  {
+   "at": "two nights free",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "walked into this hostel",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3706.MP4",
+   "in": 10.58,
+   "dur": 4.37,
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.13,
+     "text": "Hi. My name is Tal."
+    },
+    {
+     "t0": 1.13,
+     "t1": 1.89,
+     "text": "I was looking to speak"
+    },
+    {
+     "t0": 1.89,
+     "t1": 3.67,
+     "text": "to you because I travel"
+    },
+    {
+     "t0": 3.67,
+     "t1": 4.37,
+     "text": "around the world."
+    }
+   ],
+   "why": "the real ask at the hostel desk: Tal introducing himself in sync; in 0.12 s before \"Hi\" (Groq 10.70), out in the -41 dB dip before \"I'm\" (clip 14.97)"
+  },
+  {
+   "after": "burger place had said yes too",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "in": 2.25,
+   "dur": 5.41,
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 0.95,
+     "text": "We're here at this restaurant."
+    },
+    {
+     "t0": 1.25,
+     "t1": 2.65,
+     "text": "They're giving us this burger."
+    },
+    {
+     "t0": 3.23,
+     "t1": 4.17,
+     "text": "Two burgers for free"
+    },
+    {
+     "t0": 4.17,
+     "t1": 5.41,
+     "text": "in exchange for a video"
+    }
+   ],
+   "why": "the burger deal said by Tal on camera at the restaurant (the fact belongs in sync, so the VO never names the two burgers); in after the tail of \"now\" (2.24), out in the dip after \"video\" (7.66), before \"which I'm gonna come tomorrow for\""
+  },
+  {
+   "after": "even the noodles were free",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728135925_0091_D.MP4",
+   "in": 1.95,
+   "dur": 4.5,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.92,
+     "text": "We got them for free."
+    },
+    {
+     "t0": 0.92,
+     "t1": 2.36,
+     "text": "So getting food for free"
+    },
+    {
+     "t0": 2.36,
+     "t1": 3.1,
+     "text": "always tastes better"
+    },
+    {
+     "t0": 3.1,
+     "t1": 4.45,
+     "text": "than when you pay for it."
+    }
+   ],
+   "why": "his own joke over the free noodles; sets up the VO \"I don't make the rules\"; out in silence (clip 6.45)"
+  },
+  {
+   "after": "tried hitchhiking in China",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729071353_0110_D.MP4",
+   "in": 3.39,
+   "dur": 3.01,
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.1,
+     "text": "First time doing this,"
+    },
+    {
+     "t0": 1.96,
+     "t1": 2.38,
+     "text": "I'm not sure"
+    },
+    {
+     "t0": 2.38,
+     "t1": 3.01,
+     "text": "if it's gonna work"
+    }
+   ],
+   "why": "the doubt before the payoff, in his voice by the road; the leading \"Um\" + 0.5 s of air cut (in 3.39, 0.12 s before \"first\"); the 1.2 s pause after \"doing this\" is KEPT on purpose as real hesitation, not a missed trim"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3656.MP4",
+   "in": 0.9,
+   "why": "HOOK + face anchor 1: Tal on a stranger's scooter in China while the stake (the $700 week) is said; sky on top holds the $700 pop"
+  },
+  {
+   "at": "and I spent zero",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152259_0016_D.MP4",
+   "in": 9.0,
+   "why": "\"my camera paid for it\" over his hand filming a restaurant's dishes on his phone: what pays, shown"
+  },
+  {
+   "at": "So the first night",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3706.MP4",
+   "in": 8.307,
+   "why": "same take as the ask, timed to run straight into SYNC 1 (no jump inside the take): walking up to the desk and asking is one action"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3706.MP4",
+   "in": 10.58,
+   "why": "SYNC 1, the ask in his own voice"
+  },
+  {
+   "at": "offered to make them",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "in": 0.5,
+   "why": "setup: the receptionist at the counter while the offer is told"
+  },
+  {
+   "at": "in exchange for two",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3711.MP4",
+   "in": 0.0,
+   "why": "checking in at the counter (\"checking in right now\"); ceiling space holds the 2 NIGHTS FREE pop"
+  },
+  {
+   "at": "and they said yes",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3710.MP4",
+   "in": 0.7,
+   "why": "the turn on his face: his grin outside right after \"he just said yes ... paying me\"; the yes and paid-on-top land here"
+  },
+  {
+   "at": "So then I spent",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3716.MP4",
+   "in": 0.3,
+   "why": "the bunk room he got: \"spent the night there\""
+  },
+  {
+   "at": "and when I woke",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3698.MP4",
+   "in": 4.3,
+   "why": "setup for the turn: Tal walking out on the street in daylight, \"woke up the next morning\""
+  },
+  {
+   "at": "I already had food",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3776.MP4",
+   "in": 3.5,
+   "why": "the NEXT DAY for real (26 Jul): back at the burger place with the friends from the night before, so \"food lined up\" is shown; wide framing so it does not read as a jump into the burger close-up"
+  },
+  {
+   "at": "because a burger place",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "in": 0.131,
+   "why": "same take as SYNC 2, timed to run straight into it"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "in": 2.25,
+   "why": "SYNC 2, the burger deal in his words (the VO never says \"two burgers\", the sync owns the fact)"
+  },
+  {
+   "at": "A couple days later",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727151615_0011_D.MP4",
+   "in": 5.0,
+   "why": "setup: walking into the restaurant (his \"so we're just walking in right now\"), the walk-in Tal asked for"
+  },
+  {
+   "at": "almost seven dishes",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152921_0019_D.MP4",
+   "in": 0.3,
+   "why": "him counting the dishes on the table: proof of \"almost seven\""
+  },
+  {
+   "at": "but we still had",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727203154_0058_D.MP4",
+   "in": 0.5,
+   "why": "FACE ANCHOR 2 (~53-57%): his selfie that night at the hostel, \"deciding our next plans\", the stakes beat"
+  },
+  {
+   "at": "And the video only",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727172518_0034_D.MP4",
+   "in": 5.0,
+   "why": "CapCut template on his phone, same day: proves \"two minutes on my phone\""
+  },
+  {
+   "at": "so honestly nobody was",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728132121_0083_D.MP4",
+   "in": 3.5,
+   "why": "the next day (28 Jul): pitching a restaurant through his phone translator, the exchange that makes \"nobody was losing\" true; carries \"The next day\""
+  },
+  {
+   "at": "even the noodles were",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728135925_0091_D.MP4",
+   "in": 0.731,
+   "why": "same take as SYNC 3, timed to run straight into it"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728135925_0091_D.MP4",
+   "in": 1.95,
+   "why": "SYNC 3, his free-noodles joke; the shot DELIBERATELY holds past the sync onto the bowl close-up under \"I don't make the rules\" (not a missed cut)"
+  },
+  {
+   "at": "So then I tried",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729071353_0110_D.MP4",
+   "in": 1.08,
+   "why": "same roadside take as SYNC 4, timed to run straight into it"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729071353_0110_D.MP4",
+   "in": 3.39,
+   "why": "SYNC 4, the doubt before the payoff; the 1.2 s pause inside it is kept on purpose"
+  },
+  {
+   "at": "but someone actually stopped",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729081654_0116_D.MP4",
+   "in": 0.3,
+   "why": "the payoff: the driver who stopped, unloading the bags at the white car"
+  },
+  {
+   "at": "I had money",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730223343_0215_D.MP4",
+   "in": 0.5,
+   "why": "the night clip where he says \"I have money that I made in China\": the source of the line"
+  },
+  {
+   "at": "so technically I never",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3716.MP4",
+   "in": 6.5,
+   "why": "resolution: the free bunk room grin (\"living the good life\"); 40 s away from its first use, never adjacent"
+  },
+  {
+   "at": "So the average week is",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3656.MP4",
+   "in": 6.0,
+   "why": "bookend to the hook: back on the scooter; sky holds the $700 pop again"
+  },
+  {
+   "at": "and mine cost a",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152259_0016_D.MP4",
+   "in": 0.3,
+   "why": "FACE ANCHOR 3, the close: Tal and his friend grinning to camera at a free meal, on the last line (never a reaction with no line)"
+  }
+ ],
+ "voice_take": "A (Tal 2026-11-10): eleven_multilingual_v2, stability 0.30, style 0.45, speed 1.05",
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "style_notes": "VO-STYLE-SPEC s10 (Tal) + s11 (approved): one shot per idea, no jump inside a take, 4 syncs carry the story, face anchors hook / 53-57% / close, eased keyword pops in each shot's empty space with the caption off under them, captions low (cap_y 1344 = 0.70 H), no flashes or whips, ends on the line"
+}

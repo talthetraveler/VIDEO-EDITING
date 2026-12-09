@@ -1,0 +1,297 @@
+{
+ "name": "vo-dont-talk-to-strangers-pakistan",
+ "reference": "DeNY94KzZ4h (GoWithCole, 'Do not talk to strangers in New Zealand... but if you do')",
+ "text": "Do not talk to strangers in Pakistan. But if you message one on WhatsApp, he might drive forty-five minutes to pick you up at the airport, take you out to eat, and pay for your hotel, all for a few videos. But remember, don't talk to strangers. Because if you skate down a mountain road in the north, a truck might let you jump on the back. Another stranger invites you for chai, and eight people squeeze into one car to make room for you. Fifteen hours of rides later, a man from your last car takes you to dinner, and won't let you pay. Then he finds you a motorbike to meet your friend. But talking to people you don't know is bad, right? So when a guy your friend met at a restaurant invites you to sleep at his house, you go. And in the morning, he brings out a whole meal. So maybe the rule is wrong.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 3.4,
+ "split_over": 999,
+ "target_shot": 2.4,
+ "cap_font": "C:/Windows/Fonts/impact.ttf",
+ "cap_size": 74,
+ "cap_stroke": 5,
+ "cap_upper": true,
+ "cap_words": 3,
+ "cap_y": 1150,
+ "cap_keys": [
+  "strangers",
+  "stranger",
+  "whatsapp",
+  "airport",
+  "eat",
+  "hotel",
+  "truck",
+  "chai",
+  "eight",
+  "dinner",
+  "pay",
+  "motorbike",
+  "bad",
+  "house",
+  "meal",
+  "wrong",
+  "pulao",
+  "mother",
+  "friend"
+ ],
+ "hook": "Do not talk to strangers",
+ "hook_key": "STRANGERS",
+ "hook_color": "yellow",
+ "hook_y": 300,
+ "pops": [],
+ "sfx": [],
+ "breaths": {
+  "But remember": 0.45,
+  "But talking to people": 0.45
+ },
+ "tail": 2.9,
+ "inserts": [
+  {
+   "after": "brings out a whole meal",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 14.5,
+   "dur": 4.4,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.8,
+     "text": "Chicken pulao"
+    },
+    {
+     "t0": 1.75,
+     "t1": 2.95,
+     "text": "I especially asked my mother"
+    },
+    {
+     "t0": 2.97,
+     "t1": 4.3,
+     "text": "to make it for you guys"
+    }
+   ],
+   "why": "SYNC 1: the host, in his own voice: chicken pulao, I especially asked my mother to make it for you guys (word times from interaction-pak-stranger-home captions.json: chicken 14.62, guys ends 18.75; 'Thank you' starts 19.62)"
+  },
+  {
+   "after": "the rule is wrong",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802034857_0023_D.MP4",
+   "in": 0.25,
+   "dur": 2.1,
+   "pre": 0.15,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 0.65,
+     "text": "A stranger"
+    },
+    {
+     "t0": 0.65,
+     "t1": 1.3,
+     "text": "is just a friend"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.08,
+     "text": "you haven't met before"
+    }
+   ],
+   "why": "SYNC 2, the last line, Tal on his first night in Lahore with the man who picked him up (Groq words: A 0.36 ... before. ends ~2.2-2.4; 'This' follows)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802023616_0018_D.MP4",
+   "in": 84.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "HOOK: Lahore airport arrivals hall packed with strangers, POV (no face), title DO NOT TALK TO STRANGERS"
+  },
+  {
+   "at": "But if you message",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802023616_0018_D.MP4",
+   "in": 19.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "POV skating through the terminal, phone with the stranger's photo in his hand"
+  },
+  {
+   "at": "he might drive",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802023756_0019_D.MP4",
+   "in": 1.2,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "following the man who came to pick him up (garland) out through the crowd"
+  },
+  {
+   "at": "take you out to eat",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802034857_0023_D.MP4",
+   "in": 17.3,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE 1: the restaurant that night; the host is talking, Tal listens grinning (not speaking)"
+  },
+  {
+   "at": "and pay for your hotel",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802051054_0026_D.MP4",
+   "in": 9.5,
+   "x": 0.7,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the hotel room the man paid for, the host at the door"
+  },
+  {
+   "at": "But remember",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802181333_0062_D.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "refrain 1 over the road north through the mountains from a hitchhiked car (no face)"
+  },
+  {
+   "at": "Because if you skate",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802172703_0056_D.MP4",
+   "in": 1.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "POV skating down the road near Skardu, arm out"
+  },
+  {
+   "at": "a truck might let you",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802172703_0056_D.MP4",
+   "in": 24.3,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the truck ahead, his hand grabbing the rail to jump on the back"
+  },
+  {
+   "at": "Another stranger invites you",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803202147_0182_D.MP4",
+   "in": 12.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "chai with the men who picked them up hitchhiking, the cups on the red table, Ryan opposite (Aug 3; the Aug 2 chai clip 0061 is Tal talking to camera)"
+  },
+  {
+   "at": "and eight people squeeze",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+   "in": 12.5,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the packed car: the men who moved around for him, the driver (Tal's face out of frame)"
+  },
+  {
+   "at": "Fifteen hours of rides",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005114_0129_D.MP4",
+   "in": 5.0,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Gilgit restaurant at night, the man from the last car walking in"
+  },
+  {
+   "at": "and won't let you pay",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803011809_0131_D.MP4",
+   "in": 1.5,
+   "x": 0.9,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the meal on the table and the man who paid (Tal cropped out on the left)"
+  },
+  {
+   "at": "Then he finds you",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803013220_0132_D.MP4",
+   "in": 3.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the moto taxi he got them at night"
+  },
+  {
+   "at": "But talking to people",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802200900_0095_D.MP4",
+   "in": 27.0,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "refrain 2: another truck pulling over for him on the road"
+  },
+  {
+   "at": "So when a guy",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803033053_0136_D.MP4",
+   "in": 13.5,
+   "x": 0.68,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Pakistani friends Ryan met in Gilgit, sitting on the floor that night (Tal cropped out on the left)"
+  },
+  {
+   "at": "invites you to sleep",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803050617_0147_D.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking into the stranger's house at night, the hallway"
+  },
+  {
+   "at": "at his house",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803050931_0148_D.MP4",
+   "in": 0.3,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the room they slept in: the host and the mattresses on the floor"
+  },
+  {
+   "at": "And in the morning",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 9.5,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the morning: the pot of pulao on the floor, the host behind it"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 14.5,
+   "x": 0.95,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "SYNC 1, the host"
+  },
+  {
+   "at": "So maybe the rule",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802023616_0018_D.MP4",
+   "in": 48.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "bookend: the Lahore arrivals hall full of strangers again"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802034857_0023_D.MP4",
+   "in": 0.25,
+   "x": 0.36,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "SYNC 2, Tal's own line"
+  }
+ ],
+ "allow_short": true
+}

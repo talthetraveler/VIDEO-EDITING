@@ -1,0 +1,336 @@
+{
+ "name": "vo-this-is-tal",
+ "text": "This is Tal. He left Miami at seventeen with a backpack, a skateboard and a camera, and he's crossed nearly fifty countries, almost never paying for food, a bed or a ride. Wait. How does that work? So he asks. A hotel gets a video, and he gets a bed. And his thumb does the rest. Strangers feed him, drive him, and wave him into their homes. In Albania, he messaged a car rental company about making content, In Ecuador, he skated toward the Amazon, holding onto the back of whatever was moving, and a family deep in the jungle took him in, and an elder handed him a blowgun. He messaged a hundred and seventy-six tour agencies, and that's how his eighty-two-year-old grandpa ended up in Africa, with a cheetah jumping on their car. At Victoria Falls, he called tour companies, offering videos, and he ended up sitting on the edge of the waterfall. None of it was luck. He just asked, and he had something to give. Oh, and yeah... that's me.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {
+  "Oh, and yeah": 0.6
+ },
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "seventeen",
+   "text": "17",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "In Albania",
+   "text": "ALBANIA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "In Ecuador",
+   "text": "ECUADOR",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "eighty-two-year-old",
+   "text": "82",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "At Victoria Falls",
+   "text": "VICTORIA FALLS",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "at": "He messaged a hundred",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/phone-scroll-list/out/v4-tal176.sfx.wav",
+   "off": -0.06,
+   "db": 0,
+   "len": 4.4
+  }
+ ],
+ "inserts": [
+  {
+   "after": "into their homes",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 2.76,
+   "dur": 3.81,
+   "why": "a stranger says his own line (Rule 0): the host and his dinner for guests",
+   "caps": [
+    {
+     "t0": 1.3,
+     "t1": 2.8,
+     "text": "dinner for us"
+    },
+    {
+     "t0": 2.8,
+     "t1": 3.81,
+     "text": "This is for guests"
+    }
+   ]
+  },
+  {
+   "after": "about making content",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925152356_0082_D.MP4",
+   "in": 0.0,
+   "dur": 5.05,
+   "why": "the result in his own words, daylight, sharp (the night Porsche clips read near-black); out before the money line",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.4,
+     "text": "So that's how I got"
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.76,
+     "text": "a free Porsche"
+    },
+    {
+     "t0": 2.76,
+     "t1": 4.16,
+     "text": "for the next three days"
+    },
+    {
+     "t0": 4.16,
+     "t1": 5.05,
+     "text": "with my best friends"
+    }
+   ]
+  },
+  {
+   "after": "him a blowgun",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "in": 57.36,
+   "dur": 3.6,
+   "why": "his real voice at the peak, the first plant for the reveal; the face anchor near the middle",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.6,
+     "text": "I hit it on my first try"
+    },
+    {
+     "t0": 1.6,
+     "t1": 2.4,
+     "text": "No way!"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.6,
+     "text": "Oh my God!"
+    }
+   ]
+  },
+  {
+   "after": "offering videos",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0896.MP4",
+   "in": 172.72,
+   "dur": 5.77,
+   "why": "his real voice at 2 am: the yes after a night of calls, the second plant",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.42,
+     "text": "It's 2 in the morning"
+    },
+    {
+     "t0": 1.42,
+     "t1": 2.94,
+     "text": "I've been calling places"
+    },
+    {
+     "t0": 2.94,
+     "t1": 3.44,
+     "text": "all night"
+    },
+    {
+     "t0": 3.44,
+     "t1": 5.0,
+     "text": "Finally, just got a place"
+    },
+    {
+     "t0": 5.0,
+     "t1": 5.77,
+     "text": "to say yes"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2772.MP4",
+   "in": 4.4,
+   "why": "hook: his face turning to the lens in the desert"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0192.MP4",
+   "in": 0.0,
+   "at": "He left Miami",
+   "why": "Miami from the air, named as it's said"
+  },
+  {
+   "clip": "A:/COPY 12/EUROPE TRIP GRADUATION/paris.. south of france/sony videos/MAH00125.MP4",
+   "in": 0.5,
+   "at": "with a backpack",
+   "why": "feet on the board, the start"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "in": 0.5,
+   "at": "and he's crossed",
+   "why": "the iron ore train, the scale of the trip"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0087.MP4",
+   "in": 9.3,
+   "at": "almost never paying",
+   "why": "a tajine lands on the table: food"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132557_0497_D.MP4",
+   "in": 13.5,
+   "at": "a bed or a ride",
+   "why": "thumb out on an empty road: a ride"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2788.MP4",
+   "in": 6.0,
+   "at": "Wait",
+   "why": "Tal walking the empty desert road, arm out: the question on a real shot"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728132121_0083_D.MP4",
+   "in": 6.0,
+   "at": "So he asks",
+   "why": "Tal with his phone out, making the ask (sharp; the iPhone hostel clips were soft)"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "in": 0.5,
+   "at": "and he gets a bed",
+   "why": "the payoff bed: the glass dome he got by messaging hotels"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0145.MP4",
+   "in": 7.5,
+   "at": "And his thumb",
+   "why": "thumb out"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+   "in": 0.0,
+   "at": "Strangers feed him",
+   "why": "a car full of smiling locals"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0052.MP4",
+   "in": 0.0,
+   "at": "and wave him into",
+   "why": "the Ethiopian family waving him in"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 2.76
+  },
+  {
+   "clip": "A:/COPY 12/albania/drone/DJI_0369.MP4",
+   "in": 3.0,
+   "at": "In Albania",
+   "why": "Albania drone (the laptop shot showed a readable email + phone number)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925152356_0082_D.MP4",
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "in": 0.0,
+   "at": "In Ecuador",
+   "why": "the skate tow"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "in": 9.5,
+   "at": "and a family deep",
+   "why": "Tal with the Waorani elder, both grinning, daylight (the night hut shots read near-black)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00097 (1).MTS",
+   "in": 1.2,
+   "at": "and an elder handed",
+   "why": "the elder and the blowgun"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "in": 57.36
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/phone-scroll-list/out/v4-tal176.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nocaps": true,
+   "nosplit": true,
+   "at": "He messaged a hundred",
+   "why": "gfx-kit phone scroll: 176 tour agencies messaged (his own number, Tanzania)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/tal_grandpa.mp4",
+   "in": 0.0,
+   "at": "and that's how his",
+   "why": "the payoff: his grandpa in an Addis Ababa street (his own photo DSC00363, slow push; C0056 was soft and dark)"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6667.MP4",
+   "in": 7.6,
+   "at": "with a cheetah",
+   "why": "the cheetah on the roof"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "in": 2.6,
+   "at": "At Victoria Falls",
+   "why": "the falls"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0896.MP4",
+   "in": 172.72
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "in": 12.0,
+   "at": "and he ended up",
+   "why": "him on the edge of the falls, the visual peak"
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925152419_0083_D.MP4",
+   "in": 0.0,
+   "at": "None of it was luck",
+   "why": "him pitching a hotel: the method"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 8.4,
+   "at": "Oh, and yeah",
+   "why": "the reveal: his grin into the lens on the lip of the falls"
+  }
+ ],
+ "pop_hide_caps": true,
+ "allow_short": true
+}

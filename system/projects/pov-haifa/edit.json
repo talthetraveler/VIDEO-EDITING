@@ -1,0 +1,108 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  },
+  {
+   "match": "I don hate",
+   "exact": true,
+   "to": "I don't hate"
+  }
+ ],
+ "title": "HE IS MUSLIM ☪️ AND LIVES\nIN HAIFA, ISRAEL 🇮🇱",
+ "captionKeys": [
+  "hate",
+  "Love",
+  "love for all",
+  "hatred for none",
+  "Muslim",
+  "everybody",
+  "extremists",
+  "media",
+  "alike",
+  "future",
+  "respect",
+  "trust",
+  "peace",
+  "together",
+  "common"
+ ],
+ "beats": [
+  [
+   "local-be9ee337887fb068",
+   44.183,
+   53.81,
+   0.5,
+   "What message do you want to send to anyone that spreads hate? Love. Love for all. That's what our founder said. Love for all, hatred for none.",
+   null,
+   {}
+  ],
+  [
+   "local-be9ee337887fb068",
+   88.362,
+   94.742,
+   0.5,
+   "And as a Muslim, do you hate other religions? I don hate anybody I said love for all I love everybody",
+   null,
+   {}
+  ],
+  [
+   "local-be9ee337887fb068",
+   95.183,
+   106.858,
+   0.5,
+   "Because a lot of people seriously they think of Muslims they only think about the extremists what they see on the media And when they think of Jews they think only what they see on the media. We are more alike than different",
+   null,
+   {}
+  ],
+  [
+   "local-be9ee337887fb068",
+   25.121,
+   34.06,
+   0.5,
+   "How do you see the future of the Middle East? I think the future depends on how we see each other and how we respect each other.",
+   null,
+   {}
+  ],
+  [
+   "local-be9ee337887fb068",
+   40.62,
+   44.1,
+   0.5,
+   "And we can create peace among every people in this nation.",
+   null,
+   {}
+  ],
+  [
+   "local-be9ee337887fb068",
+   1.004,
+   8.48,
+   0.5,
+   "I think as soon as we get together and get to know each other, I think we realize that we have something a lot in common.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_HAIFA_V1.mp4"
+}

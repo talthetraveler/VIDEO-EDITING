@@ -1,0 +1,67 @@
+{
+ "flat_md5": "679530d8d35fb205d530784f48fb781f",
+ "out_md5": "2d2355b5c04af776f17563b20c634692",
+ "cues": [
+  [
+   "thin",
+   "n1",
+   "n5.end"
+  ],
+  [
+   "boom",
+   "n3@Saladin"
+  ],
+  [
+   "boom",
+   "n4@Joudehs"
+  ],
+  [
+   "gap",
+   "n6",
+   0.35
+  ],
+  [
+   "level",
+   "n6",
+   -1
+  ],
+  [
+   "boom",
+   "n6@Nuseibehs"
+  ],
+  [
+   "level",
+   "w1",
+   -5
+  ],
+  [
+   "level",
+   "n8",
+   0
+  ],
+  [
+   "boom",
+   "n8@Adeeb"
+  ],
+  [
+   "level",
+   "j1",
+   -5
+  ],
+  [
+   "level",
+   "n9",
+   -1
+  ],
+  [
+   "level",
+   "j2",
+   -4
+  ],
+  [
+   "cut",
+   "j2.end"
+  ]
+ ],
+ "auto": false
+}

@@ -1,0 +1,374 @@
+{
+ "name": "negotiation-compilation",
+ "format": "no-money-interaction",
+ "reference": "Tal's brief 2026-11-18 (asks, then yeses, then the places); same family as sleep-free-hotel-rejections (ig-refs section N)",
+ "why_this_one": "Tal: 'a compilation of all the negotiations ... can I make you a video? can I make you a video? then yes yes yes yes, then all the places'. Act 1: ten asks in ten countries. Act 2: nine yeses. Act 3: what they bought. Ends on his own line on a horse tour in Mongolia.",
+ "title": "I asked businesses in 16 countries: can I make you a video?",
+ "title_lines": [
+  "I asked businesses in",
+  "16 countries:",
+  "can I make you a video?"
+ ],
+ "title_options": [
+  "I asked businesses in 16 countries: can I make you a video?",
+  "Can I make you a video? (16 countries)"
+ ],
+ "post_caption": "You don't need money to travel the world. You just need a passion.",
+ "flag": "none",
+ "title_hold": 0,
+ "src": {
+  "cn": "A:/COPY 12/china/gopro vlog/DJI_20250727151957_0013_D.MP4",
+  "ph": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2082.MP4",
+  "gr": "A:/COPY 12/Greece/360 vids/temp_video_1697029542228.mp4",
+  "pkh": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803235024_0216_D.MP4",
+  "th": "A:/COPY 12/Thailamd/iphone clips/IMG_4541.MP4",
+  "in": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20231027_171629_00_533/aim7.mp4",
+  "mn": "A:/COPY 12/a mongolia/gopro vlogf/GX012788.MP4",
+  "id": "A:/COPY 12/indonesia/phone clips/IMG_3721.MP4",
+  "ec": "A:/COPY 12/Ecuador/sony videos/00530.MTS",
+  "tw": "A:/COPY 12/taiwan/iphone clips/IMG_9301.MP4",
+  "lk": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250824190851_0141_D.MP4",
+  "pkr": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804001341_0223_D.MP4",
+  "eg": "A:/COPY 12/Egypt/sony vidoes vlog/C1560.MP4",
+  "phatv": "A:/COPY 12/PHILLIPINES/phone clips/IMG_2074.MP4",
+  "vn": "A:/COPY 12/Vietnam/iphone clips/IMG_7065.MP4",
+  "la": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_6363.MP4",
+  "om": "A:/COPY 12/oman/gopro vlog/DJI_20250815145534_0374_D.MP4",
+  "inh": "A:/COPY 12/India/phone clips/IMG_0679.MP4",
+  "jo": "A:/COPY 12/Jordan q/goprp VLOG/GX012240.MP4",
+  "lkf": "A:/COPY 12/sri lanka/iCloud Photos/IMG_6949.MP4",
+  "idb": "A:/COPY 12/indonesia/phone clips/IMG_3724.MP4",
+  "mnh": "A:/COPY 12/a mongolia/gopro vlogf/GX012492.MP4"
+ },
+ "beats": [
+  {
+   "clip": "cn",
+   "in": 28.64,
+   "out": 30.4,
+   "x": 0.5,
+   "why": "HOOK, China, a restaurant: his face and the manager's in frame from frame 1, the whole ask in one breath. Out before 'What do you think?'",
+   "say": [
+    "I make you a video",
+    "and you give us\nfood for free."
+   ]
+  },
+  {
+   "clip": "ph",
+   "in": 6.38,
+   "out": 9.66,
+   "why": "Philippines, an ATV company: his face in profile, the full ask. Out before 'I will do it for you for free'",
+   "say": [
+    "I want to make for you",
+    "a promotion video",
+    "for your ATV company."
+   ]
+  },
+  {
+   "clip": "gr",
+   "in": 3.66,
+   "out": 6.2,
+   "why": "Greece (Kastellorizo harbour, per interaction-greece-two-deals): a boat-tour captain, both men in frame. Starts on 'I can', after 'I'm wondering if'",
+   "say": [
+    "I can make a video for you",
+    "and you take me boat tour."
+   ]
+  },
+  {
+   "clip": "pkh",
+   "in": 26.15,
+   "out": 29.0,
+   "x": 0.15,
+   "why": "Pakistan, a hotel: his face close, the owner at the desk behind him. x pushed left onto his face",
+   "say": [
+    "And we wanna make here",
+    "a promotion video\nfor your hotel."
+   ]
+  },
+  {
+   "clip": "th",
+   "in": 33.8,
+   "out": 36.26,
+   "layout": "middle",
+   "why": "Thailand (Khao San, Bangkok): at the counter with the man in the cap. Landscape clip, full frame in the middle. Out before 'so what I do' A short 'so' at the tail (35.9-36.2, uncaptioned) is kept whole rather than cut in half",
+   "say": [
+    "I want to make a video",
+    "for the restaurant"
+   ]
+  },
+  {
+   "clip": "in",
+   "in": 11.06,
+   "out": 13.62,
+   "why": "India, a jeep driver: both in frame (our 9:16 reframe of his 360 clip). His broken-English ask",
+   "say": [
+    "I make you video for Jeep,",
+    "and you give me for free?"
+   ]
+  },
+  {
+   "clip": "mn",
+   "in": 26.3,
+   "out": 28.12,
+   "x": 0.85,
+   "why": "Mongolia, a restaurant: the owner in pink at the counter, x pushed right onto him. Out before 'that can be used'",
+   "say": [
+    "And I want to make",
+    "a video for the restaurant"
+   ]
+  },
+  {
+   "clip": "id",
+   "in": 1.46,
+   "out": 3.28,
+   "why": "Indonesia, a boat to Bali: his face, the ask to a boatman. Out before the other voice",
+   "say": [
+    "I make for you",
+    "the video promotion"
+   ]
+  },
+  {
+   "clip": "ec",
+   "in": 17.56,
+   "out": 19.3,
+   "layout": "middle",
+   "deint": true,
+   "why": "Ecuador, a restaurant: his face and the owner in the cap. Sony 60i, deinterlaced, full frame in the middle",
+   "say": [
+    "I will make a reel for you."
+   ]
+  },
+  {
+   "clip": "tw",
+   "in": 2.46,
+   "out": 5.5,
+   "why": "Taiwan, a go-kart track counter: his voice, the staff at the desk (phone POV, his face not in frame). The only Taiwan beat. Out in the 5.48 dip before 'and post it'",
+   "say": [
+    "And in exchange,\nI will make you",
+    "a promotional video",
+    "and give you the video"
+   ]
+  },
+  {
+   "clip": "cn",
+   "in": 31.3,
+   "out": 33.18,
+   "x": 0.55,
+   "why": "China: the manager says yes, smiling. Same clip as the hook, never adjacent to it",
+   "say": [
+    "Oh yeah, I think so."
+   ]
+  },
+  {
+   "clip": "lk",
+   "in": 10.97,
+   "out": 14.0,
+   "layout": "middle",
+   "why": "Sri Lanka, a restaurant: 'Done. Perfect. Deal.' and the handshake with the waiter (frame 13.4-13.9). The man on the chest cam has short straight hair: likely his travel friend, not Tal; the deal is theirs together. Captions hand-timed from the level trace (Groq put 'Perfect' before 'Done')"
+  },
+  {
+   "clip": "ph",
+   "in": 17.3,
+   "out": 19.3,
+   "why": "Philippines: the ATV man's yes to the beat-2 ask",
+   "say": [
+    "Okay, sure.",
+    "It works?",
+    "Yes."
+   ]
+  },
+  {
+   "clip": "pkr",
+   "in": 9.88,
+   "out": 12.5,
+   "x": 0.45,
+   "why": "Pakistan, a hotel: the owner across the table settles it at one reel for one night. Starts right after Tal's 'content?' (loud to 9.84); her voice is quieter, 10-13 dB over the room",
+   "say": [
+    "One reel, one night's stay",
+    "is perfectly fine."
+   ]
+  },
+  {
+   "clip": "in",
+   "in": 13.9,
+   "out": 15.75,
+   "why": "India: the jeep deal and the handshake (frame 15.4)",
+   "say": [
+    "This is deal?",
+    "Let's do it, bro."
+   ]
+  },
+  {
+   "clip": "eg",
+   "in": 6.93,
+   "out": 8.4,
+   "layout": "middle",
+   "why": "Egypt, a hotel: one night for one video, 'Yes. Deal.' Landscape, full frame in the middle",
+   "say": [
+    "Yes. Deal."
+   ]
+  },
+  {
+   "clip": "id",
+   "in": 9.7,
+   "out": 13.15,
+   "x": 0.15,
+   "y": 0.3,
+   "zoom": 1.5,
+   "why": "Indonesia: the boatman says yes. Zoomed 1.5x, pushed up-left to crop out a thumb in the lower right corner",
+   "say": [
+    "You take me?",
+    "Yes, we will do it."
+   ]
+  },
+  {
+   "clip": "gr",
+   "in": 12.62,
+   "out": 14.95,
+   "why": "Greece: the captain, 'Yes. Deal.', and Tal's 'Thank you, brother'. Out in the quiet after 'brother'. Captions hand-timed from the level trace: Yes 12.80-13.04, Deal 13.28-13.72, thanks 14.20-14.84"
+  },
+  {
+   "clip": "ec",
+   "in": 25.24,
+   "out": 27.94,
+   "layout": "middle",
+   "deint": true,
+   "why": "Ecuador: 'Perfect. Deal.'",
+   "say": [
+    "And that's it.",
+    "Perfect. Deal."
+   ]
+  },
+  {
+   "clip": "phatv",
+   "in": 0.3,
+   "out": 4.66,
+   "why": "Philippines payoff: on the ATV, grinning, helmet on",
+   "say": [
+    "I'm on this ATV right now",
+    "for free",
+    "by making a\npromotional video."
+   ]
+  },
+  {
+   "clip": "vn",
+   "in": 0.0,
+   "out": 4.3,
+   "why": "Vietnam payoff: the hotel pool, mountains behind him",
+   "say": [
+    "I'm staying here for free",
+    "by shooting a promotional video",
+    "for a hotel."
+   ]
+  },
+  {
+   "clip": "la",
+   "in": 4.25,
+   "out": 7.62,
+   "why": "Laos payoff: the table of food, then him and a friend",
+   "say": [
+    "We got all this food for free",
+    "by making them\na promotional video."
+   ]
+  },
+  {
+   "clip": "om",
+   "in": 0.0,
+   "out": 3.6,
+   "x": 0.6,
+   "why": "Oman payoff (Wadi Shab): on the pier, the boats behind him",
+   "say": [
+    "All right, so I got",
+    "the boat ride for free",
+    "by making some videos."
+   ]
+  },
+  {
+   "clip": "inh",
+   "in": 1.56,
+   "out": 5.6,
+   "why": "India payoff: the hotel he talked his way into",
+   "say": [
+    "I'm staying at one of\nthe nicest hotels in India",
+    "for free.",
+    "I'm making them a video."
+   ]
+  },
+  {
+   "clip": "jo",
+   "in": 0.28,
+   "out": 2.6,
+   "x": 0.55,
+   "why": "Jordan payoff: on the horse from the stable deal (GX012238)",
+   "say": [
+    "Alright, so I'm on\nthe horse right now."
+   ]
+  },
+  {
+   "clip": "lkf",
+   "in": 0.25,
+   "out": 4.75,
+   "why": "Sri Lanka payoff: his face, then the plates",
+   "say": [
+    "Yo, right now we just got",
+    "all this food for free",
+    "just by making some videos\nfor this place.",
+    "Check it out."
+   ]
+  },
+  {
+   "clip": "idb",
+   "in": 10.8,
+   "out": 13.4,
+   "why": "Indonesia payoff: the fast boat he secured with a promo video",
+   "say": [
+    "Check this out.",
+    "Look at this boat right here."
+   ]
+  },
+  {
+   "clip": "mnh",
+   "in": 17.02,
+   "out": 26.95,
+   "x": 0.55,
+   "why": "ENDING, Mongolia: on the horse tour in the steppe, his warmest line to camera",
+   "say": [
+    "This tour I'm doing for free\nby creating content.",
+    "That's how you do it.",
+    "You don't need money\nto travel the world.",
+    "You just need a passion."
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "lk",
+   "t0": 11.0,
+   "t1": 12.8,
+   "text": "Done. Perfect. Deal."
+  },
+  {
+   "clip": "lk",
+   "t0": 12.9,
+   "t1": 13.85,
+   "text": "Okay, easy."
+  },
+  {
+   "clip": "gr",
+   "t0": 12.78,
+   "t1": 13.24,
+   "text": "Yes."
+  },
+  {
+   "clip": "gr",
+   "t0": 13.26,
+   "t1": 14.05,
+   "text": "Deal."
+  },
+  {
+   "clip": "gr",
+   "t0": 14.18,
+   "t1": 14.92,
+   "text": "Thank you, brother."
+  }
+ ]
+}

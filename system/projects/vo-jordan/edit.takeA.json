@@ -1,0 +1,266 @@
+{
+ "name": "vo-jordan",
+ "script": "vo-scripts-FINAL.md #15, re-told in v5 past tense. The opening 'I broke my arm' sync is dropped: Groq could not hear it under the GoPro wind (three tries) and the clip swears right after. The Bedouin-tent and 'This house small' beats are cut for length. IMG_0264 (camels) shows a boy, so its picture is not used; DSC03012 camels instead. The beach-night clips are black, so that beat plays over the next morning's Dead Sea footage (Dale, shirtless at the water).",
+ "text": "My friend Dale broke his arm in Jordan, and the man who paid at the hospital was a stranger who'd given me a ride. But let me back up. We were crossing Jordan on skateboards with no plan, and a family squeezed us into their van, boards on our laps, and on the way, this came up. So that night we slept on the beach by the Dead Sea. And when we woke up freezing, a man who looks out for people on that beach built us a fire. The next morning, a Bedouin gave us candy and took us to his farm. And then came the hill. Dale skated one way, I went the other, and then a text came. So a man stopped, drove me to the hospital, and ran in with me. They wanted dinars for the cast, and all we had was dollars. So Dale signed the papers and called it his first music contract. Then, with one arm, he still wanted Petra, where a man offered me two camels for my glasses. And in Wadi Rum, a driver told me I was his brother. So that line in the van was right. The destination was never Petra.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "My friend broke his arm in Jordan",
+ "hook_key": "ARM",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "by the Dead Sea",
+   "text": "DEAD SEA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "They wanted dinars",
+   "text": "DINARS",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "he still wanted Petra",
+   "text": "PETRA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "And in Wadi Rum",
+   "text": "WADI RUM",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "this came up",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011843.MP4",
+   "in": 7.95,
+   "dur": 4.05,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.05,
+     "text": "This is what we're for."
+    },
+    {
+     "t0": 1.55,
+     "t1": 2.9,
+     "text": "You're the destination."
+    },
+    {
+     "t0": 2.9,
+     "t1": 4.05,
+     "text": "Not Wadi Rum, not Petra."
+    }
+   ]
+  },
+  {
+   "after": "by the Dead Sea",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011881.MP4",
+   "in": 16.1,
+   "dur": 1.9,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.07,
+     "text": "It ain't much, okay,"
+    },
+    {
+     "t0": 1.07,
+     "t1": 1.88,
+     "text": "but it's honest work."
+    }
+   ]
+  },
+  {
+   "after": "all we had was dollars",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011997.MP4",
+   "in": 6.7,
+   "dur": 2.52,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.95,
+     "text": "We didn't have cash on us."
+    },
+    {
+     "t0": 1.98,
+     "t1": 2.52,
+     "text": "He paid for us."
+    }
+   ]
+  },
+  {
+   "after": "I was his brother",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012169.MP4",
+   "in": 39.0,
+   "dur": 5.85,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.14,
+     "text": "You are my brother."
+    },
+    {
+     "t0": 1.14,
+     "t1": 2.5,
+     "text": "That's what I think about."
+    },
+    {
+     "t0": 2.5,
+     "t1": 4.46,
+     "text": "From another mother?"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.8,
+     "text": "From my blood."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011995.MP4",
+   "in": 3.0,
+   "why": "hook: the hospital, Dale's arm in the cast"
+  },
+  {
+   "at": "and the man who paid",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011995.MP4",
+   "in": 5.52,
+   "why": "continuous: the hospital bill desk",
+   "cont": "after"
+  },
+  {
+   "at": "But let me back up",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011926.MP4",
+   "in": 2.0,
+   "why": "the two of them skating the desert road"
+  },
+  {
+   "at": "and a family squeezed",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9872.MOV",
+   "in": 18.0,
+   "why": "in the van, a board on his lap"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011843.MP4",
+   "in": 7.95,
+   "why": "sync: 'You're the destination' - the thesis, said by the man in the van"
+  },
+  {
+   "at": "So that night we slept",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011891.MP4",
+   "in": 18.0,
+   "why": "the morning after on the Dead Sea beach, Dale's face (the night clips GX011881/GX011883 are black, mean luma under 25)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011891.MP4",
+   "in": 20.82,
+   "why": "sound: 'honest work' from GX011881 over the continuing GX011891 picture",
+   "cont": "after"
+  },
+  {
+   "at": "And when we woke up",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011892.MP4",
+   "in": 5.0,
+   "why": "Dead Sea at sunrise. The fire itself is too dark to show, so the line plays over the lit morning (LESSONS 185)"
+  },
+  {
+   "at": "The next morning, a Bedouin",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0464.MOV",
+   "in": 3.0,
+   "why": "the candy handed over in the car"
+  },
+  {
+   "at": "and took us to his farm",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9952.MOV",
+   "in": 39.0,
+   "why": "the Bedouin farm"
+  },
+  {
+   "at": "And then came the hill",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011981.MP4",
+   "in": 1.0,
+   "why": "Dale at the top of the hill (picture only; its audio swears)"
+  },
+  {
+   "at": "So a man stopped",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011993.MP4",
+   "in": 12.0,
+   "why": "Tal at the hospital (quieter stretch)"
+  },
+  {
+   "at": "They wanted dinars",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011995.MP4",
+   "in": 9.1,
+   "why": "the hospital, later in the take"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011997.MP4",
+   "in": 6.7,
+   "why": "sync: he paid for us - the payoff of the hook"
+  },
+  {
+   "at": "So Dale signed",
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4339.MOV",
+   "in": 2.0,
+   "why": "payoff: Dale signing the papers (his 'music contract')"
+  },
+  {
+   "at": "Then, with one arm",
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02908.JPG",
+   "in": 0,
+   "why": "Petra, the Treasury (photo)"
+  },
+  {
+   "at": "where a man offered",
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02920.JPG",
+   "in": 0,
+   "why": "a camel at Petra (photo)"
+  },
+  {
+   "at": "And in Wadi Rum",
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02956.JPG",
+   "in": 0,
+   "why": "Tal with the Wadi Rum driver (photo)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012169.MP4",
+   "in": 39.0,
+   "why": "sync: 'from my blood' - the driver, face anchor"
+  },
+  {
+   "at": "So that line in the van",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012169.MP4",
+   "in": 45.06,
+   "why": "close on the driver and Tal, continuous after the sync (in from dry run)",
+   "cont": "after"
+  }
+ ],
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>"
+}

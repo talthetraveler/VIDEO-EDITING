@@ -1,0 +1,196 @@
+{
+ "name": "crazy-moments-vlog",
+ "format": "no-money-interaction",
+ "reference": "Tal's brief 2026-11-18: 'crazy things I did, like cool vlogs, I'm right now here, I'm doing this, any vlogs or funny moments with locals'",
+ "why_this_one": "Ten of his craziest and funniest live moments with locals, one per country, each opening on his own present-tense vlog line where one exists. Live sound, title on top for the whole reel.",
+ "title": "My craziest moments with locals around the world",
+ "title_lines": [
+  "My craziest moments",
+  "with locals around",
+  "the world"
+ ],
+ "title_options": [
+  "My craziest moments with locals around the world",
+  "Things that only happen when you travel with no plan"
+ ],
+ "post_caption": "Locals heard me screaming, so now they came up here.",
+ "flag": "none",
+ "title_hold": 0,
+ "src": {
+  "ec": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+  "cn": "A:/COPY 12/china/gopro vlog/DJI_20250727220111_0064_D.MP4",
+  "in": "A:/COPY 12/India/sony clips/C0454.MP4",
+  "eg": "A:/COPY 12/Egypt/iCloud Photos/IMG_0492.MP4",
+  "pk": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806225927_0537_D.MP4",
+  "mn": "A:/COPY 12/a mongolia/gopro vlogf/GX012510.MP4",
+  "om": "A:/COPY 12/oman/gopro vlog/DJI_20250815233936_0467_D.MP4",
+  "jm": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125201224_0347_D.MP4",
+  "es": "A:/COPY 12/albania/gopro vlog/DJI_20250930155214_0028_D.MP4",
+  "vn": "A:/COPY 12/Vietnam/iphone clips/IMG_8120.MOV"
+ },
+ "beats": [
+  {
+   "clip": "ec",
+   "in": 0.0,
+   "out": 4.95,
+   "x": 0.5,
+   "say": [
+    "I'm in the middle of Ecuador right now",
+    "and I'm just holding on",
+    "to the back of these people.",
+    "Vamos!"
+   ],
+   "why": "HOOK, Ecuador: his face on frame 1, holding on to the back of a motorbike on his skateboard, the vlog line in his own words. From interaction-ecuador-gringo-loco beat 0, cut after 'Vamos!'"
+  },
+  {
+   "clip": "cn",
+   "in": 5.98,
+   "out": 14.1,
+   "layout": "middle",
+   "say": [
+    "This number one police officer in China",
+    "What do you want to say",
+    "to my friends in the USA?",
+    "Hello, hello, hello, bro."
+   ],
+   "why": "China, a train station: he puts a police officer on camera and the officer greets America, both grinning (interaction-china-police beat 0, trimmed before the 'I love you' exchange)"
+  },
+  {
+   "clip": "in",
+   "in": 5.2,
+   "out": 16.2,
+   "x": [
+    [
+     4.0,
+     0.38
+    ],
+    [
+     8.8,
+     0.42
+    ],
+    [
+     15.0,
+     0.45
+    ]
+   ],
+   "say": [
+    "Oh my god!",
+    "It's okay",
+    "It's okay",
+    "Relax, relax",
+    "Oh no",
+    "Oh no"
+   ],
+   "why": "India, safari jeep: a herd of wild elephants walks right past. Unchanged from interaction-india-elephants-wild beat 3 (its x track included)"
+  },
+  {
+   "clip": "eg",
+   "in": 3.1,
+   "out": 11.6,
+   "say": [
+    "Ready?",
+    "~Yeah.",
+    "Hello,",
+    "my name is Borat.",
+    "This is my home.",
+    "Enter, please.",
+    "Welcome, welcome.",
+    "That's my home."
+   ],
+   "why": "Egypt, a Bedouin village: the host's 'my name is Borat, this is my home' welcome, then Tal walks in through the hole in the wall. From interaction-egypt-borat-welcome beat 0"
+  },
+  {
+   "clip": "pk",
+   "in": 32.85,
+   "out": 42.4,
+   "layout": "middle",
+   "say": [
+    "We're singing right now",
+    "some American music",
+    "with this Pakistani man",
+    "Now we're gonna sing Adele",
+    "Hello, it's me",
+    "I've been"
+   ],
+   "why": "Pakistan, at night on the watermelon seller's cart: the two of them singing Adele. Cut before the headlight flare at 43-44 s"
+  },
+  {
+   "clip": "mn",
+   "in": 15.8,
+   "out": 21.4,
+   "x": 0.3,
+   "say": [
+    "This is a horse milk",
+    "Yeah",
+    "It's good"
+   ],
+   "why": "Mongolia, inside a ger with a Kazakh family: the bowl of airag handed over, then he drinks it (frames 16.5, 20.5)"
+  },
+  {
+   "clip": "om",
+   "in": 0.0,
+   "out": 5.95,
+   "layout": "middle",
+   "say": [
+    "Got picked up by some",
+    "Bedouins right now",
+    "Let's go"
+   ],
+   "why": "Oman, midnight: in the back of the Bedouins' car, his line and his laugh. From interaction-oman-bedouins-midnight beat 4"
+  },
+  {
+   "clip": "jm",
+   "in": 69.7,
+   "out": 79.8,
+   "layout": "middle",
+   "say": [
+    "Anything?",
+    "Me, me not",
+    "Is this love,",
+    "is this love",
+    "that I'm feeling?",
+    "No, me in a mood now",
+    "Me can't sing now",
+    "All right, no problem",
+    "Yeah, man"
+   ],
+   "why": "Jamaica: Tal sings Bob Marley at him and he still refuses, grinning. From interaction-jamaica-wont-sing beat 1"
+  },
+  {
+   "clip": "es",
+   "in": 0.0,
+   "out": 7.26,
+   "x": 0.5,
+   "say": [
+    "Hello, excuse me.",
+    "You're driving this way?",
+    "Yes.",
+    "I can hold on to you",
+    "with skateboard?",
+    "Okay.",
+    "Where are you from?",
+    "I'm from Bangladesh."
+   ],
+   "why": "Spain, Barcelona: he asks a delivery driver if he can hold on with his skateboard, and the man says okay. From interaction-skate-hold-on-barcelona beat 0, cut after 'I'm from Bangladesh'. Out at 7.26, in the dip before his 'Ah'"
+  },
+  {
+   "clip": "vn",
+   "in": 0.0,
+   "out": 8.2,
+   "layout": "middle",
+   "hdr": true,
+   "say": [
+    "Locals heard me screaming",
+    "so now they came up here",
+    "and they thought",
+    "I was hurt",
+    "but I was just screaming",
+    "because of the view",
+    "and now they're taking",
+    "photos of me.",
+    "Let's go!"
+   ],
+   "why": "ENDING, Vietnam: on a mountain top in the cloud, the locals who ran up because he screamed at the view, now taking photos with him. Ends on his 'Let's go!'"
+  }
+ ]
+}

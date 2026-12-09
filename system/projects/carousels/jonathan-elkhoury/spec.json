@@ -1,0 +1,52 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/elkhoury-jewishjournal-2019.jpg",
+   "pos": "62% 30%",
+   "kicker": "A refugee at nine",
+   "head": "His family fled Lebanon when he was nine.\n[He grew up to speak for minorities]",
+   "body": "*Jonathan Elkhoury* was born a Lebanese Christian in a family tied to the South Lebanon Army. Today he speaks about minority rights and Lebanon.",
+   "credit": "Later photograph, 2019 · Jewish Journal"
+  },
+  {
+   "photo": "photos/elkhoury-azjp-ben-gurion.jpg",
+   "pos": "50% 30%",
+   "kicker": "The goodbye",
+   "head": "His father served in the SLA.\n[So the family had to flee]",
+   "body": "After Israel left Lebanon in [2000], his father went ahead. The rest followed through Cyprus in 2001. He was told it was a vacation. [\"Everyone was crying.\"]",
+   "credit": "Later photograph at Ben Gurion Airport, not from 2001 · AZ Jewish Post / CAMERA"
+  },
+  {
+   "photo": "photos/elkhoury-pipedream-2016.jpg",
+   "pos": "55% 22%",
+   "kicker": "Starting over",
+   "head": "Jewish teachers took turns teaching him Hebrew.\n[He grew up in Haifa]",
+   "body": "He says local Arab schools turned the family away as traitors. Jewish schools welcomed him. In 2006 he got his Israeli ID: [\"this is my home now.\"]",
+   "credit": "Later photograph, 2016 talk · Tamar Ashdot-Bari / Pipe Dream"
+  },
+  {
+   "photo": "photos/elkhoury-jpost-2017-zvi.jpg",
+   "pos": "50% 22%",
+   "kicker": "His own path",
+   "head": "He told his Christian family he was gay.\n[He says they went into the closet with him]",
+   "body": "He left home for three years to study in Acre, giving them time. Then he chose [two years of national service] at Haifa's Rambam hospital.",
+   "credit": "Later photograph, 2017 · Sean Zvi / Jerusalem Post"
+  },
+  {
+   "photo": "photos/elkhoury-commons-wilf-levy.jpg",
+   "fit": "group",
+   "top": "10%",
+   "kicker": "Today",
+   "head": "Today he speaks for minorities.\n[He wants honest conversation]",
+   "body": "He founded the Minorities Project and has toured US campuses. [\"What's shameful is the unwillingness to engage in discussion.\"]",
+   "credit": "Photo: Dudu Shay · CC BY-SA 4.0 · book event, centre, with Eylon Levy and Einat Wilf"
+  },
+  {
+   "final": true,
+   "head": "A boy\nwho fled.\n[A voice\ntoday.]",
+   "size": 170,
+   "body": "Jonathan Elkhoury still lives in Israel and speaks for Arab Christians, minorities and honest dialogue.\n\nPeople can leave home and still find one."
+  }
+ ]
+}

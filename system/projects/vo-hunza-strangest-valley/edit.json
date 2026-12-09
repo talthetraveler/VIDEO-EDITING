@@ -1,0 +1,239 @@
+{
+ "name": "vo-hunza-strangest-valley",
+ "reference": "DIeKtGDJ8Qq",
+ "text": "This is the strangest valley in the world. And the most beautiful. Hunza, in the north of Pakistan. This lake didn't exist until 2010. A landslide blocked the river, and the water had nowhere to go. Now you cross it by speedboat. These peaks are called the Passu Cones. To get over the river, you walk on planks with gaps between them. Follow the road to the very end. And back down in the valley,",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 48,
+ "cap_stroke": 4,
+ "cap_words": 4,
+ "cap_keys": [
+  "2010",
+  "ATM",
+  "Cones",
+  "Hunza",
+  "Passu",
+  "beautiful",
+  "begging",
+  "border",
+  "crime",
+  "end",
+  "gaps",
+  "landslide",
+  "planks",
+  "speedboat",
+  "strangest",
+  "zero"
+ ],
+ "breaths": {},
+ "hook": "The strangest valley in the world",
+ "hook_key": "STRANGEST",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "tail": 6.2,
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "the Passu Cones",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804185002_0275_D.MP4",
+   "in": 7.06,
+   "dur": 4.9,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.95,
+     "text": "this town we're in"
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.88,
+     "text": "has a zero percent crime rate"
+    },
+    {
+     "t0": 2.88,
+     "t1": 4.85,
+     "text": "and begging is not allowed"
+    }
+   ],
+   "why": "SYNC 1, the fact in Tal's own words (Rule 0), in the car arriving at Passu. His claim, unverified (NOTES)"
+  },
+  {
+   "after": "to the very end",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250805200919_0360_D.MP4",
+   "in": 0.7,
+   "dur": 3.15,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.0,
+     "text": "Welcome to the"
+    },
+    {
+     "t0": 1.0,
+     "t1": 3.05,
+     "text": "Pakistan-Chinese border"
+    }
+   ],
+   "why": "SYNC 2, Tal arrives at the border gate on his skateboard"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250805201148_0366_D.MP4",
+   "in": 0.0,
+   "dur": 4.4,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.55,
+     "text": "I'm right now at"
+    },
+    {
+     "t0": 1.55,
+     "t1": 4.3,
+     "text": "the world's highest ATM"
+    }
+   ],
+   "why": "SYNC 3, the ATM in frame, his own words; out before 'located in Pakistan'"
+  },
+  {
+   "after": "down in the valley",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804151818_0244_D.MP4",
+   "in": 0.0,
+   "dur": 5.75,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "text": "So this is the town of Hunza"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.9,
+     "text": "I literally think"
+    },
+    {
+     "t0": 2.9,
+     "t1": 3.8,
+     "text": "one of the most beautiful"
+    },
+    {
+     "t0": 3.8,
+     "t1": 5.6,
+     "text": "towns in the world"
+    }
+   ],
+   "why": "SYNC 4, the ending in his own voice: pays off the hook's 'most beautiful' (Rule 14); selfie in Hunza's main street, sharp"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_094012_0177_1754460159817_video.MP4",
+   "in": 0.3,
+   "why": "HOOK: the Passu Cones spires from the drone, the most 'wait, what' frame he has"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/dji_mimo_20250806_165024_20250806165024_1754482189749_video.MOV",
+   "in": 6.5,
+   "at": "And the most beautiful",
+   "why": "Tal on the speedboat bow, arms out, turquoise water (not speaking)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804194753_0291_D.MP4",
+   "in": 20.5,
+   "at": "Hunza, in the north",
+   "x": 0.55,
+   "why": "the valley road, poplars, a motorbike, peaks behind"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/copy_AFDEE707-E673-49A4-B6C9-7B7FCF8E5B7D.MP4",
+   "in": 11.0,
+   "at": "This lake didn't exist",
+   "why": "the turquoise lake with the boats, wide"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_162248_0204_1754481985102_video.MP4",
+   "in": 2.0,
+   "at": "A landslide blocked",
+   "why": "the cliff wall above the lake (the landslide side)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/IMG_4481.MOV",
+   "in": 0.8,
+   "at": "and the water had",
+   "why": "the lake filling the valley, from the road"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/copy_AFDEE707-E673-49A4-B6C9-7B7FCF8E5B7D.MP4",
+   "in": 2.5,
+   "at": "Now you cross it",
+   "why": "speedboat spray, close"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_094012_0177_1754460159817_video.MP4",
+   "in": 4.5,
+   "at": "These peaks are called",
+   "why": "the cones again, later in the drone move"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804185002_0275_D.MP4",
+   "in": 7.06,
+   "x": 0.38,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806133502_0413_D.MP4",
+   "in": 1.0,
+   "at": "To get over the river",
+   "x": 0.5,
+   "why": "the plank bridge over the river, someone crossing"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806133415_0411_D.MP4",
+   "in": 2.5,
+   "at": "planks with gaps",
+   "x": 0.5,
+   "why": "POV: his feet on the planks, the gaps and the water below"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804184922_0274_D.MP4",
+   "in": 1.0,
+   "at": "Follow the road",
+   "x": 0.6,
+   "why": "the highway running on into the mountains"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250805200919_0360_D.MP4",
+   "in": 0.7,
+   "x": 0.5,
+   "why": "SYNC 2"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250805201148_0366_D.MP4",
+   "in": 0.0,
+   "x": 0.6,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804151818_0244_D.MP4",
+   "insert": 3,
+   "in": 0.0,
+   "x": 0.3,
+   "why": "SYNC 4"
+  }
+ ]
+}

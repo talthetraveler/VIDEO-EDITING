@@ -1,0 +1,35 @@
+{
+"name": "interaction-pak-horse-carriage",
+"format": "no-money-interaction",
+"why_this_one": "He picks the vehicle: a horse carriage on Independence Day night. Skateboard in hand, holding on behind, his live laugh, the street moving out of the way.",
+"layout": "middle",
+"title_style": "pill",
+"title": "pov: you hitchhike on the back of a horse carriage in Pakistan 🇵🇰",
+"title_lines": ["pov: you hitchhike on the back of", "a horse carriage in Pakistan"],
+"title_options": [
+"pov: you hitchhike on the back of a horse carriage in Pakistan 🇵🇰",
+"hitchhiking a horse in Pakistan on Independence Day 🇵🇰",
+"best way to get around Pakistan 🇵🇰"
+],
+"post_caption": "Which vehicle am I gonna choose to hitchhike? We're hitchhiking a horse right now.",
+"flag": "pakistan",
+"title_y": 420,
+"title_hold": 0,
+"src": {
+"0237": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814201042_0237_D.MP4",
+"0238": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814201101_0238_D.MP4",
+"0268": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814203824_0268_D.MP4",
+"0269": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814203904_0269_D.MP4",
+"0273": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814204105_0273_D.MP4"
+},
+"beats": [
+{"clip":"0237","in":0.0,"out":2.5,"why":"opens on his first words: which vehicle am I going to choose to hitchhike?"},
+{"clip":"0237","in":6.85,"out":9.0,"why":"we're hitchhiking a horse right now"},
+{"clip":"0238","in":0.2,"out":7.4,"why":"holding on to the back of a horse carriage with a skateboard: the way to get around in Pakistan"},
+{"clip":"0268","in":0.7,"out":9.4,"why":"Independence Day, everyone moving around"},
+{"clip":"0273","in":3.5,"out":8.5,"why":"no car, packed streets: a skateboard and a horse"},
+{"clip":"0269","in":3.1,"out":7.6,"why":"ends on the warmest second: I love it"}
+],
+"fix": {},
+"drop": []
+}

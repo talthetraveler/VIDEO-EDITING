@@ -1,0 +1,124 @@
+{
+ "name": "interaction-ecuador-night-arrival",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Ten hours on a boat, no map, no food, a little scared, and the only thing that saves it is the man from the village. Ends on a family's lights in the jungle.",
+ "deint": true,
+ "title": "pov: it's night in the Amazon and you have no map 🇪🇨",
+ "title_lines": [
+  "pov: it's night in the Amazon",
+  "and you have no map"
+ ],
+ "title_options": [
+  "pov: it's night in the Amazon and you have no map 🇪🇨",
+  "I'm a little bit scared, I can't lie 🇪🇨",
+  "They're all staring at me 🇪🇨"
+ ],
+ "post_caption": "I'm a little bit scared, I can't lie.",
+ "flag": "ecuador",
+ "src": {
+  "00030": "A:/COPY 12/Ecuador/sony videos/00030 (1).MTS",
+  "00031": "A:/COPY 12/Ecuador/sony videos/00031 (1).MTS",
+  "00032": "A:/COPY 12/Ecuador/sony videos/00032 (1).MTS",
+  "00033": "A:/COPY 12/Ecuador/sony videos/00033 (1).MTS"
+ },
+ "beats": [
+  {
+   "clip": "00030",
+   "in": 1.95,
+   "out": 9.95,
+   "why": "getting dark, no flashlight",
+   "say": [
+    "This journey is not for anyone",
+    "I mean, we're like eight hours in",
+    "We still haven't arrived yet",
+    "It's getting dark",
+    "We don't have a flashlight"
+   ]
+  },
+  {
+   "clip": "00031",
+   "in": 12.45,
+   "out": 15.55,
+   "why": "almost 10 hours; soft picture, he holds the camera too close",
+   "say": [
+    "We've been on this boat",
+    "for almost 10 hours already"
+   ]
+  },
+  {
+   "clip": "00032",
+   "in": 10.9,
+   "out": 22.85,
+   "why": "night, rain, no food, no map, hood up",
+   "say": [
+    "So we've entered the night time",
+    "I mean, it's getting pretty late",
+    "It's raining right now",
+    "We don't have any food left",
+    "We're almost at the village, I think",
+    "but we have no map"
+   ]
+  },
+  {
+   "clip": "00032",
+   "in": 28.7,
+   "out": 37.3,
+   "why": "thank God for this guy",
+   "say": [
+    "Thank God I'm with this guy",
+    "He's from this village",
+    "He said he knows where we're going",
+    "I mean, I hope so",
+    "because I have no idea where I am"
+   ]
+  },
+  {
+   "clip": "00032",
+   "in": 45.0,
+   "out": 50.0,
+   "why": "a little bit scared",
+   "say": [
+    "I'm a little bit scared",
+    "I can't lie",
+    "but I think we're almost there"
+   ]
+  },
+  {
+   "clip": "00033",
+   "in": 0.0,
+   "out": 9.7,
+   "why": "they arrive, everyone staring",
+   "say": [
+    "We just arrived at our destination",
+    "I mean, in the middle of nowhere",
+    "we saw some light",
+    "and we just approached it",
+    "and I think we ended up\\nat his family's house",
+    "They're all staring at me"
+   ]
+  },
+  {
+   "clip": "00033",
+   "in": 23.3,
+   "out": 24.95,
+   "nocap": true,
+   "why": "the lights"
+  }
+ ],
+ "fix": {
+  "so we've entered": "So we've entered"
+ },
+ "extra": [
+  {
+   "clip": "00033",
+   "t0": 23.35,
+   "t1": 24.9,
+   "text": "You can see some light"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "name": "mont-jordan-skate",
+ "frame_io_name": "POV YOU SKATEBOARD ACROSS JORDAN WITH NO PLAN.mp4",
+ "title_lines": [
+  "POV: you skateboard across",
+  "Jordan with no plan"
+ ],
+ "title_y": 380,
+ "beats": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011923.MP4",
+   "in": 32,
+   "hb": 6,
+   "why": "HOOK: skater rolls past the lens, flag in the other hand"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011927.MP4",
+   "in": 8,
+   "hb": 3,
+   "why": "Tal running on the road with the Jordan flag"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011928.MP4",
+   "in": 30,
+   "hb": 3,
+   "why": "empty road, yellow line"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011920.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "friend walks to camera with the board"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011990.MP4",
+   "in": 0.9,
+   "hb": 2,
+   "why": "TURN: his hand fills the lens (covered ~0.75-1.75 s); cut on the covered frame"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011979.MP4",
+   "in": 15,
+   "hb": 3,
+   "why": "REVEAL: desert road, skater far down it"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011981.MP4",
+   "in": 40,
+   "hb": 3,
+   "why": "winding road"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011982.MP4",
+   "in": 22,
+   "hb": 3,
+   "why": "kneeling with the board"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 12,
+   "hb": 3,
+   "why": "Tal selfie in Wadi Rum"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012087.MP4",
+   "in": 2,
+   "hb": 2,
+   "why": "orange rock and a bedouin hut"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012089.MP4",
+   "in": 6,
+   "hb": 3,
+   "why": "the ride: jeep selfie, red shirt"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012090.MP4",
+   "in": 8,
+   "hb": 2,
+   "why": "jeep, thumbs up"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011928.MP4",
+   "in": 20,
+   "hb": 5,
+   "why": "END: empty road to the vanishing point"
+  }
+ ],
+ "bpm": 100,
+ "song_ref": "C-0yIm-ykQo",
+ "song_start": 0.26,
+ "song_file": "assets/references/C-0yIm-ykQo/song-from-0.26.m4a",
+ "music": {
+  "mood": "C-0y own song, already cut at its 0.26 s grid offset",
+  "bpm": 100,
+  "note": "half-beat 0.30 s = 9 frames; lay from t=0 with refsong.sh (the file is pre-trimmed)"
+ },
+ "references_used": [
+  "C-0yIm-ykQo",
+  "DCJ9miNxCxz",
+  "DH579seyGPO"
+ ],
+ "format": "formats/aesthetic-beat-montage.md",
+ "title_hold": 3.6,
+ "flag": "none",
+ "look": "A",
+ "superseded": "replaces mont-jordan-aesthetic (split by Tal 2026-11-12)"
+}

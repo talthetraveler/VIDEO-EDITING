@@ -1,0 +1,86 @@
+[
+{
+"t0": 0.0,
+"t1": 0.5,
+"text": "can I",
+"style": "hook"
+},
+{
+"t0": 0.5,
+"t1": 1.1,
+"text": "can I\nsurvive",
+"style": "hook"
+},
+{
+"t0": 1.1,
+"t1": 1.65,
+"text": "2 years",
+"style": "hook"
+},
+{
+"t0": 1.65,
+"t1": 2.2,
+"text": "2 years\ntraveling",
+"style": "hook"
+},
+{
+"t0": 2.2,
+"t1": 2.75,
+"text": "the world",
+"style": "hook"
+},
+{
+"t0": 2.75,
+"t1": 3.4,
+"text": "the world\nwith no money?",
+"style": "hook"
+},
+{
+"t0": 8.733,
+"t1": 11.267,
+"text": "greece",
+"style": "counter"
+},
+{
+"t0": 11.267,
+"t1": 15.333,
+"text": "philippines",
+"style": "counter"
+},
+{
+"t0": 15.333,
+"t1": 21.333,
+"text": "taiwan",
+"style": "counter"
+},
+{
+"t0": 21.333,
+"t1": 23.433,
+"text": "india",
+"style": "counter"
+},
+{
+"t0": 23.433,
+"t1": 28.033,
+"text": "oman",
+"style": "counter"
+},
+{
+"t0": 28.033,
+"t1": 31.167,
+"text": "thailand",
+"style": "counter"
+},
+{
+"t0": 31.167,
+"t1": 35.933,
+"text": "jordan",
+"style": "counter"
+},
+{
+"t0": 35.933,
+"t1": 45.6,
+"text": "albania",
+"style": "counter"
+}
+]

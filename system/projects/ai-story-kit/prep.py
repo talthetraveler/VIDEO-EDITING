@@ -7,7 +7,7 @@ sys.path.insert(0, os.getcwd())
 import story as S
 os.makedirs("vo", exist_ok=True)
 os.makedirs("src", exist_ok=True)
-VF = "scale=-2:720,setsar=1"
+VF = getattr(S, "PREP_VF", "scale=-2:720,setsar=1")          # a story may keep a higher resolution (Parastoo: 1080p source, 2026-11-26)
 
 
 def vd(f):

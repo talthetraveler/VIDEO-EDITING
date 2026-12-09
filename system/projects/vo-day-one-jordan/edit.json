@@ -1,0 +1,284 @@
+{
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "pop_y": 330,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "name": "vo-day-one-jordan",
+ "text": "This is day one of traveling Jordan with no money. We started the morning on the side of a desert road with no ride and no plan, and a man stopped and gave us all his water. So then another driver said yes when we asked for a lift to Petra, and we rode up through the mountains until we finally made it there, and I said this. I'd already messaged a hotel and offered to make videos in exchange for a place to sleep, so we climbed up to meet the owner, and I told the camera how it was going to work. On the way, a Bedouin made us chai and gave us chocolates, and when we finally got there, I told the owner exactly what I'd make him. He said yes, and that night, he cooked dinner for us the old Bedouin way, in a hole in the ground, so we went to sleep with full stomachs and a roof over our heads. That was day one, and follow for more.",
+ "hook": "Day one, no money",
+ "hook_key": "ONE",
+ "inserts": [
+  {
+   "after": "and I said this",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011936.MP4",
+   "in": 0.05,
+   "dur": 7.4,
+   "caps": [
+    {
+     "t0": 0.03,
+     "t1": 2.45,
+     "text": "Welcome to Petra,"
+    },
+    {
+     "t0": 2.45,
+     "t1": 4.55,
+     "text": "one of the craziest places"
+    },
+    {
+     "t0": 4.55,
+     "t1": 6.45,
+     "text": "I've ever been to in my life."
+    },
+    {
+     "t0": 6.45,
+     "t1": 7.25,
+     "text": "Look at this place."
+    }
+   ],
+   "why": "SYNC 1: Tal arriving at Petra, in the car (Groq 0.08-7.26)"
+  },
+  {
+   "after": "how it was going to work",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 9.2,
+   "dur": 5.25,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.3,
+     "text": "He said that we could"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.1,
+     "text": "stay there for the night,"
+    },
+    {
+     "t0": 2.1,
+     "t1": 2.8,
+     "text": "but we should come"
+    },
+    {
+     "t0": 2.8,
+     "t1": 3.78,
+     "text": "meet him in person first"
+    },
+    {
+     "t0": 3.78,
+     "t1": 4.5,
+     "text": "and tell him what"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.2,
+     "text": "we're gonna offer him."
+    }
+   ],
+   "why": "SYNC 2: Tal on the climb: the hotel owner said to come meet him and say what they offer (Groq 9.28-14.2)"
+  },
+  {
+   "after": "exactly what I'd make him",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011961.MP4",
+   "in": 5.3,
+   "dur": 6.1,
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 0.96,
+     "text": "I will make"
+    },
+    {
+     "t0": 0.96,
+     "t1": 1.7,
+     "text": "one video"
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.16,
+     "text": "from the hotel"
+    },
+    {
+     "t0": 3.16,
+     "t1": 4.48,
+     "text": "with my camera,"
+    },
+    {
+     "t0": 4.48,
+     "t1": 5.76,
+     "text": "showing everything."
+    }
+   ],
+   "why": "SYNC 3: Tal's offer to the owner in person (Groq 5.66-11.06)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 1.0,
+   "why": "HOOK + face anchor: Tal selfie in the Jordan desert"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011929.MP4",
+   "in": 58.0,
+   "at": "We started the morning",
+   "why": "the empty desert road, car door open"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011929.MP4",
+   "in": 8.0,
+   "at": "and a man stopped",
+   "why": "packing the car with their boards"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011932.MP4",
+   "in": 12.0,
+   "at": "So then another driver",
+   "why": "Tal and his friend in the car"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011932.MP4",
+   "in": 3.0,
+   "at": "and we rode up through",
+   "why": "mountains out the car window"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011936.MP4",
+   "in": 0.05,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011961.MP4",
+   "in": 30.0,
+   "at": "I'd already messaged",
+   "why": "the hotel lounge"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 4.0,
+   "at": "so we climbed up",
+   "why": "walking up in the desert, boards in hand"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 9.2,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011953.MP4",
+   "in": 80.0,
+   "at": "On the way, a Bedouin",
+   "why": "resting on the rocks on the climb"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011948.MP4",
+   "in": 5.0,
+   "at": "and gave us chocolates",
+   "why": "his friend in the desert after the chai"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011951.MP4",
+   "in": 10.0,
+   "at": "and when we finally got there",
+   "why": "the valley road up to the hotel"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011961.MP4",
+   "in": 5.3,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011966.MP4",
+   "in": 3.0,
+   "at": "He said yes",
+   "why": "the dinner plate on the counter"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011971.MP4",
+   "in": 10.0,
+   "at": "the old Bedouin way",
+   "why": "the host explaining the zarb"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011961.MP4",
+   "in": 60.0,
+   "at": "so we went to sleep",
+   "why": "the hotel lounge at night",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011971.MP4",
+     "in": 30.0
+    }
+   ]
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 24.0,
+   "at": "That was day one",
+   "why": "close: Tal and his friend in the desert"
+  }
+ ],
+ "pops": [
+  {
+   "at": "lift to Petra",
+   "text": "PETRA",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "a place to sleep",
+   "text": "A PLACE TO SLEEP",
+   "color": "yellow",
+   "dur": 1.2,
+   "y": 330
+  },
+  {
+   "at": "in a hole in the ground",
+   "text": "COOKED UNDERGROUND",
+   "color": "yellow",
+   "dur": 1.3,
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "at": "lift to Petra",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "a place to sleep",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "in a hole in the ground",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  }
+ ],
+ "allow_short": true
+}

@@ -1,0 +1,163 @@
+{
+ "name": "interaction-egypt-camp-owner",
+ "format": "no-money-interaction",
+ "why_this_one": "He offers a deal, a video and a review. The camp owner refuses every version, and the next morning cooks breakfast for them: you made this all for us? You are most welcome.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: a camp owner in Egypt refuses every deal, then cooks you breakfast 🇪🇬",
+ "title_lines": [
+  "pov: a camp owner in Egypt refuses",
+  "every deal, then cooks you breakfast"
+ ],
+ "title_options": [
+  "pov: a camp owner in Egypt refuses every deal, then cooks you breakfast 🇪🇬",
+  "it is not about the money 🇪🇬",
+  "Who said Egypt is full of scammers? 🇪🇬"
+ ],
+ "post_caption": "It is not about the money, it is not about the video, it is not about the review.",
+ "flag": "egypt",
+ "title_y": 360,
+ "title_hold": 0,
+ "src": {
+  "C2047": "A:/COPY 12/Egypt/sony vidoes vlog/C2047.MP4",
+  "C1860": "A:/COPY 12/Egypt/sony vidoes vlog/C1860.MP4",
+  "C1865": "A:/COPY 12/Egypt/sony vidoes vlog/C1865.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C2047",
+   "in": 0.0,
+   "out": 2.85,
+   "why": "opens on his first words: this is the final deal",
+   "crop": [
+    2560,
+    1440,
+    640,
+    720
+   ],
+   "say": [
+    "This is the final deal"
+   ]
+  },
+  {
+   "clip": "C2047",
+   "in": 27.2,
+   "out": 37.8,
+   "why": "the offer: we shake hands, we hug, and if you don't like it I pay the price you want",
+   "crop": [
+    2560,
+    1440,
+    640,
+    720
+   ],
+   "say": [
+    "if you like the video",
+    "you like the review",
+    "we shake hands",
+    "we hug each other",
+    "we both leave happy",
+    "If you don't like\nthe video",
+    "you're not satisfied",
+    "I pay you the\nprice you want"
+   ]
+  },
+  {
+   "clip": "C2047",
+   "in": 42.7,
+   "out": 44.7,
+   "why": "the owner: okay, sounds good",
+   "crop": [
+    2560,
+    1440,
+    640,
+    720
+   ],
+   "say": [
+    "Okay, sounds good",
+    "I tell you what"
+   ]
+  },
+  {
+   "clip": "C2047",
+   "in": 52.8,
+   "out": 83.2,
+   "why": "the refusal in his own words: it is not about the money, the video, the review. Ends on: can I offer something? Yes",
+   "crop": [
+    2560,
+    1440,
+    640,
+    720
+   ],
+   "say": [
+    "guests to make them review",
+    "I don't pay money",
+    "for you.\nDon't pay me?",
+    "No, it is the same",
+    "That I will not",
+    "take money from you",
+    "because you write me",
+    "a good review",
+    "If I don't take money",
+    "I will not take",
+    "money even if you",
+    "make the review or not",
+    "This is",
+    "Regardless",
+    "Yeah",
+    "You want the review\nto be genuine",
+    "Yeah, it is not",
+    "about the money",
+    "it is not about",
+    "the video,\nit is not about",
+    "the review",
+    "You know what?",
+    "Can I offer something",
+    "to end this?",
+    "Yes"
+   ]
+  },
+  {
+   "clip": "C1860",
+   "in": 0.45,
+   "out": 5.15,
+   "why": "payoff, next morning same camp: you made this all for us? Only for us? Yeah. A name at 0 s and the dog/name talk left out",
+   "say": [
+    "you made this all",
+    "for us?",
+    "Yes",
+    "Only for us?",
+    "Yes"
+   ]
+  },
+  {
+   "clip": "C1860",
+   "in": 8.8,
+   "out": 11.0,
+   "why": "thank you so much. You're welcome",
+   "say": [
+    "Thank you so much",
+    "You're welcome"
+   ]
+  },
+  {
+   "clip": "C1865",
+   "in": 357.5,
+   "out": 363.95,
+   "why": "ends on the warmest line: we really want to say thank you for the hospitality, you are most welcome. The pay talk after it is left out",
+   "say": [
+    "we really want to",
+    "say thank you for",
+    "the hospitality you showed",
+    "us you are most",
+    "welcome"
+   ]
+  }
+ ],
+ "fix": {
+  "welcome and": "welcome",
+  "You're This": "You're welcome"
+ },
+ "drop": [
+  "This is the Egyptian"
+ ]
+}

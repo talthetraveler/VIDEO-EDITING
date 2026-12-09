@@ -1,0 +1,157 @@
+{
+ "name": "interaction-ecuador-food-for-tribe",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Buy the food, load the boat, hear the tribe say thank you. Tal's own words, no donor name, no ask.",
+ "title": "I bought food and supplies for a remote Amazon tribe 🇪🇨",
+ "title_lines": [
+  "I bought food and supplies",
+  "for a remote Amazon tribe"
+ ],
+ "title_options": [
+  "pov: you bring supplies to the most remote tribe in Ecuador 🇪🇨",
+  "what a remote Amazon tribe said when the boat arrived 🇪🇨"
+ ],
+ "post_caption": "It is not just about donating. It is about showing up.",
+ "flag": "ecuador",
+ "src": {
+  "6347": "A:/COPY 12/Ecuador/iphone clips/IMG_6347.MP4",
+  "6395": "A:/COPY 12/Ecuador/iphone clips/IMG_6395.MP4",
+  "6428": "A:/COPY 12/Ecuador/iphone clips/IMG_6428.MP4",
+  "6434": "A:/COPY 12/Ecuador/iphone clips/IMG_6434.MP4",
+  "6340": "A:/COPY 12/Ecuador/iphone clips/IMG_6340.MP4"
+ },
+ "beats": [
+  {
+   "clip": "6347",
+   "in": 1.12,
+   "out": 12.9,
+   "why": "hook: days in the jungle with a remote tribe, the donations, now the store",
+   "say": [
+    "I just spent",
+    "the past couple of days",
+    "in the middle of the",
+    "Amazon jungle",
+    "with this remote tribe.",
+    "We got a couple",
+    "of donations",
+    "that really went a long way.",
+    "And right now",
+    "we're at the store,",
+    "we're buying them",
+    "supplies to help them out."
+   ]
+  },
+  {
+   "clip": "6340",
+   "in": 0.0,
+   "out": 3.95,
+   "x": 0.5,
+   "why": "first stop: school supplies",
+   "say": [
+    "We just arrived",
+    "to our first stop.",
+    "We're gonna get them",
+    "some school supplies",
+    "right now."
+   ]
+  },
+  {
+   "clip": "6340",
+   "in": 9.75,
+   "out": 14.95,
+   "x": 0.5,
+   "why": "whiteboards, markers, games",
+   "say": [
+    "And now we're gonna get them",
+    "some whiteboards,",
+    "some markers and stuff,",
+    "some games."
+   ]
+  },
+  {
+   "clip": "6395",
+   "in": 0.0,
+   "out": 5.5,
+   "why": "food and rice",
+   "say": [
+    "All right,",
+    "right now we're",
+    "here at the store.",
+    "We're getting them",
+    "some food.",
+    "We're getting them",
+    "some rice."
+   ]
+  },
+  {
+   "clip": "6428",
+   "in": 0.0,
+   "out": 5.2,
+   "why": "loading the boat",
+   "say": [
+    "Right now we're getting",
+    "all the stuff",
+    "loaded up on the boat.",
+    "It's going to be",
+    "sent to Bameno.",
+    "Thank you for everyone",
+    "who donated."
+   ]
+  },
+  {
+   "clip": "6434",
+   "in": 0.0,
+   "out": 11.3,
+   "why": "the tribe, on the canoe: thank you for what we bought",
+   "orig": "Gracias por la donacion para la familia. Gracias por todo eso que hemos comprado. Esta llena la canoa. Nos vamos a llevar, vamos a navegar 12 horas.",
+   "say": [
+    "Thank you for the donation",
+    "for the family.",
+    "Thank you for everything",
+    "we bought.",
+    "The canoe is full.",
+    "We are going to sail",
+    "12 hours."
+   ]
+  },
+  {
+   "clip": "6434",
+   "in": 11.3,
+   "out": 16.5,
+   "zoom": 1.25,
+   "x": 0.5,
+   "why": "punch-in: thank you to Tal, we are so happy",
+   "orig": "Gracias a ustedes, gracias a Tal. Estamos bien contentos de haber sido de su apoyo.",
+   "say": [
+    "Thank you,",
+    "thank you Tal.",
+    "We are so happy",
+    "to have your support."
+   ]
+  },
+  {
+   "clip": "6434",
+   "in": 16.5,
+   "out": 27.4,
+   "why": "what did you buy: pots, rice, plates, brooms. Ends on 'Buenisimo, gracias'",
+   "orig": "Y que compraste aqui? Compramos ollas, arroz, platos, escobas y mucho mas. No se que contar. Buenisimo, gracias.",
+   "say": [
+    "And what did you",
+    "buy here?",
+    "Pots,",
+    "rice,",
+    "plates,",
+    "brooms",
+    "and much more.",
+    "I don't know",
+    "what to say.",
+    "Wonderful,",
+    "thank you."
+   ]
+  }
+ ]
+}

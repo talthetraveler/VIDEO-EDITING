@@ -1,0 +1,5221 @@
+{
+  "id": "11daa6c3-3ea6-462e-a814-38184327e7e2",
+  "name": "IMG_9265.mov",
+  "bucket": "(root)",
+  "source": {
+    "frameio_file_id": "11daa6c3-3ea6-462e-a814-38184327e7e2",
+    "filename": "IMG_9265.mov",
+    "folder": "(root)",
+    "size_mb": 526.6,
+    "version_key": "11daa6c3-3ea6-462e-a814-38184327e7e2:526.6:96552344"
+  },
+  "duration": 502.93,
+  "audio": {
+    "mean_db": -26.5,
+    "max_db": -0.9
+  },
+  "language": "Hebrew",
+  "segments": [
+    {
+      "start": 0,
+      "end": 5.84,
+      "text": "היי עדן, אני שמעתי לסיפור שלך שיש לך סרטן ואת לא מוותרת",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 5.84,
+      "end": 9.92,
+      "text": "אז רציתי לבוא לשמוע על הסיפור שלך",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 9.92,
+      "end": 11.92,
+      "text": "אוקיי",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 11.92,
+      "end": 13.6,
+      "text": "אני יכול ללושבת ולשמוע?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 13.6,
+      "end": 19.04,
+      "text": "בטח, אז אני עדינכן עוד 30 ואני מתמודדת עם מילכמיה כבר שנה",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 19.04,
+      "end": 22.32,
+      "text": "איבאתי אימא שלי לפני שנה גם",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 22.32,
+      "end": 25.04,
+      "text": "מה? איבאתי אימא שלך לפני שנה?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 25.04,
+      "end": 28.24,
+      "text": "כן, תוך כזה שאני יכולה בהרחלה שלי",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 28.24,
+      "end": 32.24,
+      "text": "וזה מאוד קשה",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 32.24,
+      "end": 34.24,
+      "text": "כמה זמן היה לה... איך היא נפטרה?",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 34.24,
+      "end": 37.24,
+      "text": "היא נפטרה ממחלת סרטן",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 37.24,
+      "end": 39.24,
+      "text": "היא נפטרה ממחלת סרטן?",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 39.24,
+      "end": 40.24,
+      "text": "כן",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 40.24,
+      "end": 41.24,
+      "text": "כמה זמן היה לה סרטן?",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 41.24,
+      "end": 43.24,
+      "text": "17 שנה, אתם עוד ידע",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 43.24,
+      "end": 45.24,
+      "text": "היא עוד 17 שנה והיא לא ביטרה",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 45.24,
+      "end": 47.24,
+      "text": "כן, היא לא ביטרה",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 47.24,
+      "end": 48.24,
+      "text": "ואת לא מוותרת",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 48.24,
+      "end": 52.24,
+      "text": "היו לה גם ימים טובים, כאילו זמנים טובים",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 52.24,
+      "end": 55.24,
+      "text": "וגם זמנים פחות",
+      "avg_logprob": -0.182,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 55.24,
+      "end": 62.24,
+      "text": "ונפצריה מרשלנות רפואית גם, כי היא נהיה לה הרבה רשלנויות שעשווה.",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 62.24,
+      "end": 71.24,
+      "text": "אבל אני חושב, אני לא נותן את זה להשפיע עליי יותר בידי, כאילו לא ליפול.",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 71.24,
+      "end": 72.24,
+      "text": "את לא הולך ליפול?",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 72.24,
+      "end": 72.74,
+      "text": "לא.",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 72.74,
+      "end": 73.74,
+      "text": "למה לא?",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 73.74,
+      "end": 83.74,
+      "text": "כי אני מצחה להיות חזקה בשביל כולם ובשביל עצמי, בשביל המשפחה שלי.",
+      "avg_logprob": -0.312,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 83.74,
+      "end": 85.74,
+      "text": "ומה החלום שלך?",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 85.74,
+      "end": 89.74,
+      "text": "אחר שזה לגלל גביה ורקשי את עצמי",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 89.74,
+      "end": 93.74,
+      "text": "באמת",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 93.74,
+      "end": 97.74,
+      "text": "אני רוצה לעצמי לבחלה הזאת ולעסוק במה שאני אוהבת",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 97.74,
+      "end": 101.74,
+      "text": "למדתי את ספרונאי ואולי וזה אני רוצה לעסוק בזה אפילו",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 101.74,
+      "end": 103.74,
+      "text": "אחרי, את רוצה לעמוד בזה?",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 103.74,
+      "end": 104.74,
+      "text": "כן",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 104.74,
+      "end": 108.74,
+      "text": "וזה שם",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 108.74,
+      "end": 111.74,
+      "text": "קודם אני אבוי ועד אני אתחיל חיל את החיים שלי",
+      "avg_logprob": -0.393,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 111.74,
+      "end": 118.74,
+      "text": "אני מחכה לתרופה כלשהי עכשיו בדרך את הארץ",
+      "avg_logprob": -0.338,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 118.74,
+      "end": 132.31,
+      "text": "",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 134.15,
+      "end": 135.15,
+      "text": "ומה...",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 136.97,
+      "end": 139.97,
+      "text": "בוא נגיד שעכשיו מיליון אנשים רואים את הסרטון הזה",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 139.97,
+      "end": 142.97,
+      "text": "מה היא תרוצה להגיד להם?",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 145.47,
+      "end": 148.47,
+      "text": "מה היא תרוצה שהם יעשו ומה היא תרוצה שהם יגיד להם?",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 148.47,
+      "end": 150.19,
+      "text": "שיספעלו",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 150.19,
+      "end": 152.19,
+      "text": "מה החלום שלך?",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 152.19,
+      "end": 154.19,
+      "text": "על זה",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 154.19,
+      "end": 158.19,
+      "text": "שתתעלו ו...",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 158.19,
+      "end": 162.19,
+      "text": "ושבואו לבקר אני נורא אשמח",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 162.19,
+      "end": 164.19,
+      "text": "את רוצה שאנשים יבואו לבקר אותך?",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 164.19,
+      "end": 166.19,
+      "text": "כן, אני נורא אשמח",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 166.19,
+      "end": 168.19,
+      "text": "זה מסמך עוד אך שאנשים יבוקרים אותך",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 168.19,
+      "end": 170.19,
+      "text": "אבל... כן",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 170.19,
+      "end": 172.19,
+      "text": "אני מסמך אותי",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 172.19,
+      "end": 174.19,
+      "text": "יש אנשים מבקרים אותי",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 174.19,
+      "end": 178.19,
+      "text": "אבל אני נורא",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 178.19,
+      "end": 182.19,
+      "text": "זה מה שתפללו אליי",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 182.19,
+      "end": 186.19,
+      "text": "מה תגידי לי על השם? מה השם?",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 186.19,
+      "end": 188.19,
+      "text": "אלה בכן בת מראב",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 188.19,
+      "end": 191.19,
+      "text": "שאנשים התפללו שאת תהיה לך רפואה שלמה?",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 191.19,
+      "end": 193.19,
+      "text": "כן",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 193.19,
+      "end": 195.19,
+      "text": "כן",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 195.19,
+      "end": 203.19,
+      "text": "והאם יש משהו שאת רוצה להגיד לעולם איזה מסר",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 203.19,
+      "end": 206.19,
+      "text": "שאת חושבת שאנשים צריכים לדעת?",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 206.19,
+      "end": 211.79,
+      "text": "ש... לא להירים ידיים שקשה",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 211.79,
+      "end": 218.79,
+      "text": "ואפשר כזאת לפקוט ולעדת",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 218.79,
+      "end": 223.79,
+      "text": "קצת להיות בעצרות וזה, אבל לא ישאה למטה",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 223.79,
+      "end": 227.39,
+      "text": "לדעת להירים את עצבך למעלה",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 227.39,
+      "end": 229.79,
+      "text": "ואז יודעת איך לעשות את זה?",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 229.79,
+      "end": 230.79,
+      "text": "כן",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 230.79,
+      "end": 234.39,
+      "text": "כן, ממש ככה",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 234.39,
+      "end": 237.77,
+      "text": "מה מה מה שואטה?",
+      "avg_logprob": -1.666,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 241.39,
+      "end": 245.69,
+      "text": "מה דיור שואתה הנה?",
+      "avg_logprob": -1.666,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 245.69,
+      "end": 256.47,
+      "text": "",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 257.47,
+      "end": 259.47,
+      "text": "לא יודעת",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 261.47,
+      "end": 264.47,
+      "text": "וזה שם יבואו",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 264.47,
+      "end": 267.47,
+      "text": "את רוצה שהאנשים יבואו לבקר אותך?",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 267.47,
+      "end": 269.47,
+      "text": "כן",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 269.47,
+      "end": 271.47,
+      "text": "אני לא אשמח",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 272.47,
+      "end": 273.47,
+      "text": "כן",
+      "avg_logprob": -0.449,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 273.47,
+      "end": 276.47,
+      "text": "ואת רוצה שהם יביאו לך מתנות?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 276.47,
+      "end": 280.47,
+      "text": "זה יכול להיות נכמד, אבל לא חייבים",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 280.47,
+      "end": 282.47,
+      "text": "איזה מתנה את רוצה?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 282.47,
+      "end": 285.47,
+      "text": "אני מתנת, שאתה פתבר ראש אני רוצה",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 288.47,
+      "end": 290.47,
+      "text": "את הכי אוהבת מוזיקה, נכון?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 290.47,
+      "end": 292.47,
+      "text": "באמת מוזיקה אני אוהבת...",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 292.47,
+      "end": 294.47,
+      "text": "מה את אוהבת?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 294.47,
+      "end": 296.47,
+      "text": "אני אוהבת דיסני סטיץ'",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 296.47,
+      "end": 299.47,
+      "text": "כמו שאתה רואה את סיפאטי סטיץ'",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 299.47,
+      "end": 300.47,
+      "text": "מה זה סטיץ'ים?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 300.47,
+      "end": 302.47,
+      "text": "הנה, את אוהבת כל סטיץ'",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 302.47,
+      "end": 304.47,
+      "text": "סטיץ'",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 304.47,
+      "end": 306.47,
+      "text": "זה את אוהבת?",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 306.47,
+      "end": 308.47,
+      "text": "כן, סטיץ'",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 308.47,
+      "end": 310.47,
+      "text": "ו...",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 312.47,
+      "end": 314.47,
+      "text": "ממש אוהבת",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 314.47,
+      "end": 316.47,
+      "text": "ו...",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 316.47,
+      "end": 318.47,
+      "text": "את אוהבת מוזיקה?",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 318.47,
+      "end": 320.47,
+      "text": "היית רוצה שנשים יבואו לבקר",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 320.47,
+      "end": 322.47,
+      "text": "וישאירו לך מוזיקה?",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 322.47,
+      "end": 324.47,
+      "text": "כן",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 324.47,
+      "end": 326.47,
+      "text": "כן",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 326.47,
+      "end": 328.47,
+      "text": "כן, כמה בחורים שהיו פה",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 328.47,
+      "end": 330.47,
+      "text": "זה המקסים",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 330.47,
+      "end": 332.47,
+      "text": "לא שמח אותך.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 335.47,
+      "end": 336.47,
+      "text": "לא שלא היה שכו.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 336.47,
+      "end": 338.47,
+      "text": "זה סיפור מתורף, זה באמת.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 338.47,
+      "end": 340.47,
+      "text": "אז בי את הסרטון עכשיו, אני משוק.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 340.47,
+      "end": 342.47,
+      "text": "אני...",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 342.47,
+      "end": 344.47,
+      "text": "אני לא יודע.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 344.47,
+      "end": 346.47,
+      "text": "אני פעם ראשונה שאני פוגש",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 346.47,
+      "end": 348.47,
+      "text": "מישהי... את פעם... את",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 348.47,
+      "end": 350.47,
+      "text": "האישה הראשונה בחיים שלי שאני",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 350.47,
+      "end": 352.47,
+      "text": "פוגש שיש לה סרטן. את יודעת את זה?",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 352.47,
+      "end": 354.47,
+      "text": "אני אף פעם לא פגשתי",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 354.47,
+      "end": 356.47,
+      "text": "עם מישהי חולה עם סרטן.",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 356.47,
+      "end": 358.47,
+      "text": "וזה נוגע לי בלב",
+      "avg_logprob": -0.29,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 358.47,
+      "end": 365.85,
+      "text": "בגלל, פשוט מפני כמה שנים את היית כמו אני, בריאה. ופשוט יום אחד כל השתנה.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 365.85,
+      "end": 383.74,
+      "text": "",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 383.74,
+      "end": 384.56,
+      "text": "לא",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 384.56,
+      "end": 385.66,
+      "text": "את לא מבטרת",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 385.66,
+      "end": 386.66,
+      "text": "לא",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 388.04,
+      "end": 389.16,
+      "text": "לא מבטרת",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 389.82,
+      "end": 392.78,
+      "text": "אני לא יודעת לקחת לי את החיים",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 393.78,
+      "end": 394.32,
+      "text": "לא",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 394.32,
+      "end": 395.62,
+      "text": "את לא יכולה",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 395.62,
+      "end": 401.4,
+      "text": "נתתי לי איזה קצת... היה לי משבר קצת כן, פרושה או...",
+      "avg_logprob": -0.491,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 401.4,
+      "end": 403.4,
+      "text": "מה תמצאי לזה יותר מדי מקום?",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 404.4,
+      "end": 405.4,
+      "text": "אסור",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 405.4,
+      "end": 406.4,
+      "text": "אסור",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 406.4,
+      "end": 407.4,
+      "text": "אסור",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 407.4,
+      "end": 408.4,
+      "text": "כן",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 408.4,
+      "end": 409.4,
+      "text": "צריך תמיד ל?",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 409.4,
+      "end": 410.4,
+      "text": "ואז למה?",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 410.4,
+      "end": 411.4,
+      "text": "ול?",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 411.4,
+      "end": 412.4,
+      "text": "להאמין",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 412.4,
+      "end": 413.4,
+      "text": "ול?",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 413.4,
+      "end": 414.4,
+      "text": "לחייך",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 414.4,
+      "end": 415.4,
+      "text": "לחייך",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 415.4,
+      "end": 416.4,
+      "text": "תמיד",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 416.4,
+      "end": 418.4,
+      "text": "אני משמח אותי שאת מחייכת",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 418.4,
+      "end": 419.4,
+      "text": "כן",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 419.4,
+      "end": 422.4,
+      "text": "צריך רק לחייך ולהאמין באלוהים",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 422.4,
+      "end": 426.4,
+      "text": "ושאזרו לך, שאנשים יבואו לבקר אותך",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 426.4,
+      "end": 427.4,
+      "text": "והתפלולו בשבילך",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 427.4,
+      "end": 428.4,
+      "text": "כן",
+      "avg_logprob": -0.204,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 428.4,
+      "end": 435.24,
+      "text": "אני עכשיו מצלם את הסרטון פה ואני מקווה מי שרואה את הסרטון הזה ש...",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 435.24,
+      "end": 439.12,
+      "text": "שיעזור לך, ויתפלא בשבילך ויבוא לבקר בשבילך.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 439.12,
+      "end": 440.12,
+      "text": "אמן.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 440.12,
+      "end": 441.12,
+      "text": "אמן.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 441.12,
+      "end": 442.12,
+      "text": "אדן, אוהבים אותך.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 442.12,
+      "end": 443.56,
+      "text": "תודה רבה, אתה.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 443.56,
+      "end": 445.56,
+      "text": "באמת, באמת אוהבים אותך ו...",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 445.56,
+      "end": 448.4,
+      "text": "אני יודע שזה בצב מאוד קשה.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 448.4,
+      "end": 452.12,
+      "text": "אני לא יכול לדמיין כמה קשה זה, באמת אני לא יכול.",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 452.12,
+      "end": 455.56,
+      "text": "אבל באמת, שאלוהים...",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 455.56,
+      "end": 460,
+      "text": "את פשוט צריכה להישאר חזק",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 460,
+      "end": 460.62,
+      "text": "באמת",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 460.62,
+      "end": 462.04,
+      "text": "יש לך את זה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 462.04,
+      "end": 465.56,
+      "text": "אני רשתר",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 465.56,
+      "end": 466.68,
+      "text": "מה?",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 467.14,
+      "end": 468.02,
+      "text": "אני רשתר",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 468.02,
+      "end": 468.34,
+      "text": "אני רשתר",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 468.34,
+      "end": 470.14,
+      "text": "אתה רשתר",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 470.14,
+      "end": 471.14,
+      "text": "אתה SPEAK ENGLISH",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 471.14,
+      "end": 473.56,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 473.56,
+      "end": 474.36,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 474.36,
+      "end": 475.08,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 475.08,
+      "end": 475.72,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 475.72,
+      "end": 475.96,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 475.96,
+      "end": 475.96,
+      "text": "",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 475.96,
+      "end": 476.28,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 476.28,
+      "end": 476.62,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 476.62,
+      "end": 476.62,
+      "text": "",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 476.62,
+      "end": 477.18,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 477.18,
+      "end": 478.62,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 478.62,
+      "end": 479.18,
+      "text": "תודה",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 479.18,
+      "end": 480.88,
+      "text": "who is your dream person to meet?",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 481.6,
+      "end": 482.86,
+      "text": "I don't know",
+      "avg_logprob": -0.823,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 482.86,
+      "end": 485.86,
+      "text": "אני רוצה לברשת",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 491.86,
+      "end": 492.86,
+      "text": "אני לא יודע",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 492.86,
+      "end": 493.86,
+      "text": "מה, מי את רוצה לברשת?",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 493.86,
+      "end": 494.86,
+      "text": "עכשיו אני יכול להקרח",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 494.86,
+      "end": 495.86,
+      "text": "מי שאת רוצה?",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 495.86,
+      "end": 496.86,
+      "text": "מי את רוצה לברש?",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 500.86,
+      "end": 501.86,
+      "text": "אני רוצה לברשת",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    },
+    {
+      "start": 501.86,
+      "end": 502.92,
+      "text": "יאו יקד",
+      "avg_logprob": -0.595,
+      "no_speech_prob": 0
+    }
+  ],
+  "words": [
+    {
+      "word": "היי",
+      "start": 1.48,
+      "end": 1.76
+    },
+    {
+      "word": "עדן,",
+      "start": 1.76,
+      "end": 2.58
+    },
+    {
+      "word": "אני",
+      "start": 2.58,
+      "end": 2.68
+    },
+    {
+      "word": "שמעתי",
+      "start": 2.68,
+      "end": 3.14
+    },
+    {
+      "word": "לסיפור",
+      "start": 3.14,
+      "end": 3.6
+    },
+    {
+      "word": "שלך",
+      "start": 3.6,
+      "end": 3.86
+    },
+    {
+      "word": "שיש",
+      "start": 3.86,
+      "end": 4.14
+    },
+    {
+      "word": "לך",
+      "start": 4.14,
+      "end": 4.26
+    },
+    {
+      "word": "סרטן",
+      "start": 4.26,
+      "end": 4.72
+    },
+    {
+      "word": "ואת",
+      "start": 4.72,
+      "end": 4.98
+    },
+    {
+      "word": "לא",
+      "start": 4.98,
+      "end": 5.14
+    },
+    {
+      "word": "מוותרת",
+      "start": 5.14,
+      "end": 5.76
+    },
+    {
+      "word": "אז",
+      "start": 5.66,
+      "end": 6.44
+    },
+    {
+      "word": "רציתי",
+      "start": 6.44,
+      "end": 6.76
+    },
+    {
+      "word": "לבוא",
+      "start": 6.76,
+      "end": 7.2
+    },
+    {
+      "word": "לשמוע",
+      "start": 7.2,
+      "end": 8.62
+    },
+    {
+      "word": "על",
+      "start": 8.62,
+      "end": 9.04
+    },
+    {
+      "word": "הסיפור",
+      "start": 9.04,
+      "end": 9.4
+    },
+    {
+      "word": "שלך",
+      "start": 9.4,
+      "end": 9.74
+    },
+    {
+      "word": "אוקיי",
+      "start": 11.14,
+      "end": 11.54
+    },
+    {
+      "word": "אני",
+      "start": 11.9,
+      "end": 12.2
+    },
+    {
+      "word": "יכול",
+      "start": 12.2,
+      "end": 12.44
+    },
+    {
+      "word": "ללושבת",
+      "start": 12.44,
+      "end": 12.94
+    },
+    {
+      "word": "ולשמוע?",
+      "start": 12.94,
+      "end": 13.54
+    },
+    {
+      "word": "בטח,",
+      "start": 13.54,
+      "end": 14.4
+    },
+    {
+      "word": "אז",
+      "start": 14.4,
+      "end": 14.5
+    },
+    {
+      "word": "אני",
+      "start": 14.5,
+      "end": 14.74
+    },
+    {
+      "word": "עדינכן",
+      "start": 14.74,
+      "end": 15.26
+    },
+    {
+      "word": "עוד",
+      "start": 15.26,
+      "end": 15.46
+    },
+    {
+      "word": "30",
+      "start": 15.46,
+      "end": 15.74
+    },
+    {
+      "word": "ואני",
+      "start": 15.74,
+      "end": 17.08
+    },
+    {
+      "word": "מתמודדת",
+      "start": 17.08,
+      "end": 17.54
+    },
+    {
+      "word": "עם",
+      "start": 17.54,
+      "end": 17.66
+    },
+    {
+      "word": "מילכמיה",
+      "start": 17.66,
+      "end": 18.14
+    },
+    {
+      "word": "כבר",
+      "start": 18.14,
+      "end": 18.42
+    },
+    {
+      "word": "שנה",
+      "start": 18.42,
+      "end": 18.94
+    },
+    {
+      "word": "איבאתי",
+      "start": 19.72,
+      "end": 20.2
+    },
+    {
+      "word": "אימא",
+      "start": 20.2,
+      "end": 20.56
+    },
+    {
+      "word": "שלי",
+      "start": 20.56,
+      "end": 20.82
+    },
+    {
+      "word": "לפני",
+      "start": 20.82,
+      "end": 21.26
+    },
+    {
+      "word": "שנה",
+      "start": 21.26,
+      "end": 21.66
+    },
+    {
+      "word": "גם",
+      "start": 21.66,
+      "end": 21.96
+    },
+    {
+      "word": "מה?",
+      "start": 22.92,
+      "end": 23.28
+    },
+    {
+      "word": "איבאתי",
+      "start": 23.28,
+      "end": 23.88
+    },
+    {
+      "word": "אימא",
+      "start": 23.88,
+      "end": 24.06
+    },
+    {
+      "word": "שלך",
+      "start": 24.06,
+      "end": 24.26
+    },
+    {
+      "word": "לפני",
+      "start": 24.26,
+      "end": 24.52
+    },
+    {
+      "word": "שנה?",
+      "start": 24.52,
+      "end": 24.96
+    },
+    {
+      "word": "כן,",
+      "start": 24.92,
+      "end": 25.58
+    },
+    {
+      "word": "תוך",
+      "start": 25.58,
+      "end": 25.72
+    },
+    {
+      "word": "כזה",
+      "start": 25.72,
+      "end": 26.06
+    },
+    {
+      "word": "שאני",
+      "start": 26.06,
+      "end": 26.44
+    },
+    {
+      "word": "יכולה",
+      "start": 26.44,
+      "end": 26.88
+    },
+    {
+      "word": "בהרחלה",
+      "start": 26.88,
+      "end": 27.48
+    },
+    {
+      "word": "שלי",
+      "start": 27.48,
+      "end": 27.88
+    },
+    {
+      "word": "וזה",
+      "start": 29.16,
+      "end": 30.88
+    },
+    {
+      "word": "מאוד",
+      "start": 30.88,
+      "end": 31.12
+    },
+    {
+      "word": "קשה",
+      "start": 31.12,
+      "end": 31.68
+    },
+    {
+      "word": "כמה",
+      "start": 32.24,
+      "end": 32.6
+    },
+    {
+      "word": "זמן",
+      "start": 32.6,
+      "end": 32.82
+    },
+    {
+      "word": "היה",
+      "start": 32.82,
+      "end": 33.02
+    },
+    {
+      "word": "לה...",
+      "start": 33.02,
+      "end": 33.32
+    },
+    {
+      "word": "איך",
+      "start": 33.32,
+      "end": 33.6
+    },
+    {
+      "word": "היא",
+      "start": 33.6,
+      "end": 33.74
+    },
+    {
+      "word": "נפטרה?",
+      "start": 33.74,
+      "end": 34.26
+    },
+    {
+      "word": "היא",
+      "start": 34.64,
+      "end": 34.88
+    },
+    {
+      "word": "נפטרה",
+      "start": 34.88,
+      "end": 35.34
+    },
+    {
+      "word": "ממחלת",
+      "start": 35.34,
+      "end": 36.12
+    },
+    {
+      "word": "סרטן",
+      "start": 36.12,
+      "end": 36.62
+    },
+    {
+      "word": "היא",
+      "start": 37.04,
+      "end": 37.64
+    },
+    {
+      "word": "נפטרה",
+      "start": 37.64,
+      "end": 38.2
+    },
+    {
+      "word": "ממחלת",
+      "start": 38.2,
+      "end": 38.66
+    },
+    {
+      "word": "סרטן?",
+      "start": 38.66,
+      "end": 39.22
+    },
+    {
+      "word": "כן",
+      "start": 39.16,
+      "end": 39.46
+    },
+    {
+      "word": "כמה",
+      "start": 39.98,
+      "end": 40.28
+    },
+    {
+      "word": "זמן",
+      "start": 40.28,
+      "end": 40.44
+    },
+    {
+      "word": "היה",
+      "start": 40.44,
+      "end": 40.6
+    },
+    {
+      "word": "לה",
+      "start": 40.6,
+      "end": 40.7
+    },
+    {
+      "word": "סרטן?",
+      "start": 40.7,
+      "end": 41.14
+    },
+    {
+      "word": "17",
+      "start": 41.12,
+      "end": 41.52
+    },
+    {
+      "word": "שנה,",
+      "start": 41.52,
+      "end": 42.76
+    },
+    {
+      "word": "אתם",
+      "start": 42.76,
+      "end": 43
+    },
+    {
+      "word": "עוד",
+      "start": 43,
+      "end": 43.1
+    },
+    {
+      "word": "ידע",
+      "start": 43.1,
+      "end": 43.34
+    },
+    {
+      "word": "היא",
+      "start": 43.88,
+      "end": 44.06
+    },
+    {
+      "word": "עוד",
+      "start": 44.06,
+      "end": 44.2
+    },
+    {
+      "word": "17",
+      "start": 44.2,
+      "end": 44.6
+    },
+    {
+      "word": "שנה",
+      "start": 44.6,
+      "end": 44.98
+    },
+    {
+      "word": "והיא",
+      "start": 44.98,
+      "end": 45.16
+    },
+    {
+      "word": "לא",
+      "start": 45.16,
+      "end": 45.24
+    },
+    {
+      "word": "ביטרה",
+      "start": 45.24,
+      "end": 45.56
+    },
+    {
+      "word": "כן,",
+      "start": 45.62,
+      "end": 45.88
+    },
+    {
+      "word": "היא",
+      "start": 45.88,
+      "end": 45.98
+    },
+    {
+      "word": "לא",
+      "start": 45.98,
+      "end": 46.16
+    },
+    {
+      "word": "ביטרה",
+      "start": 46.16,
+      "end": 46.64
+    },
+    {
+      "word": "ואת",
+      "start": 47.52,
+      "end": 47.8
+    },
+    {
+      "word": "לא",
+      "start": 47.8,
+      "end": 47.94
+    },
+    {
+      "word": "מוותרת",
+      "start": 47.94,
+      "end": 48.4
+    },
+    {
+      "word": "היו",
+      "start": 47.74,
+      "end": 48.96
+    },
+    {
+      "word": "לה",
+      "start": 48.96,
+      "end": 49.12
+    },
+    {
+      "word": "גם",
+      "start": 49.12,
+      "end": 49.22
+    },
+    {
+      "word": "ימים",
+      "start": 49.22,
+      "end": 49.54
+    },
+    {
+      "word": "טובים,",
+      "start": 49.54,
+      "end": 50.52
+    },
+    {
+      "word": "כאילו",
+      "start": 50.52,
+      "end": 50.74
+    },
+    {
+      "word": "זמנים",
+      "start": 50.74,
+      "end": 51.18
+    },
+    {
+      "word": "טובים",
+      "start": 51.18,
+      "end": 51.7
+    },
+    {
+      "word": "וגם",
+      "start": 52.78,
+      "end": 53.32
+    },
+    {
+      "word": "זמנים",
+      "start": 53.32,
+      "end": 53.8
+    },
+    {
+      "word": "פחות",
+      "start": 53.8,
+      "end": 54.42
+    },
+    {
+      "word": "ונפצריה",
+      "start": 55.54,
+      "end": 56.64
+    },
+    {
+      "word": "מרשלנות",
+      "start": 56.64,
+      "end": 57.22
+    },
+    {
+      "word": "רפואית",
+      "start": 57.22,
+      "end": 57.8
+    },
+    {
+      "word": "גם,",
+      "start": 57.8,
+      "end": 58.26
+    },
+    {
+      "word": "כי",
+      "start": 58.26,
+      "end": 58.4
+    },
+    {
+      "word": "היא",
+      "start": 58.4,
+      "end": 58.62
+    },
+    {
+      "word": "נהיה",
+      "start": 58.62,
+      "end": 58.78
+    },
+    {
+      "word": "לה",
+      "start": 58.78,
+      "end": 58.92
+    },
+    {
+      "word": "הרבה",
+      "start": 58.92,
+      "end": 60.32
+    },
+    {
+      "word": "רשלנויות",
+      "start": 60.32,
+      "end": 61.08
+    },
+    {
+      "word": "שעשווה.",
+      "start": 61.08,
+      "end": 61.88
+    },
+    {
+      "word": "אבל",
+      "start": 63.66,
+      "end": 64
+    },
+    {
+      "word": "אני",
+      "start": 64,
+      "end": 65.34
+    },
+    {
+      "word": "חושב,",
+      "start": 65.34,
+      "end": 65.62
+    },
+    {
+      "word": "אני",
+      "start": 65.62,
+      "end": 65.72
+    },
+    {
+      "word": "לא",
+      "start": 65.72,
+      "end": 65.96
+    },
+    {
+      "word": "נותן",
+      "start": 65.96,
+      "end": 66.68
+    },
+    {
+      "word": "את",
+      "start": 66.68,
+      "end": 66.92
+    },
+    {
+      "word": "זה",
+      "start": 66.92,
+      "end": 67.02
+    },
+    {
+      "word": "להשפיע",
+      "start": 67.02,
+      "end": 67.56
+    },
+    {
+      "word": "עליי",
+      "start": 67.56,
+      "end": 67.88
+    },
+    {
+      "word": "יותר",
+      "start": 67.88,
+      "end": 68.08
+    },
+    {
+      "word": "בידי,",
+      "start": 68.08,
+      "end": 68.72
+    },
+    {
+      "word": "כאילו",
+      "start": 68.72,
+      "end": 70.04
+    },
+    {
+      "word": "לא",
+      "start": 70.04,
+      "end": 70.34
+    },
+    {
+      "word": "ליפול.",
+      "start": 70.34,
+      "end": 71.04
+    },
+    {
+      "word": "את",
+      "start": 71.24,
+      "end": 71.48
+    },
+    {
+      "word": "לא",
+      "start": 71.48,
+      "end": 71.62
+    },
+    {
+      "word": "הולך",
+      "start": 71.62,
+      "end": 71.84
+    },
+    {
+      "word": "ליפול?",
+      "start": 71.84,
+      "end": 72.36
+    },
+    {
+      "word": "לא.",
+      "start": 72.26,
+      "end": 72.72
+    },
+    {
+      "word": "למה",
+      "start": 72.24,
+      "end": 73.36
+    },
+    {
+      "word": "לא?",
+      "start": 73.36,
+      "end": 73.66
+    },
+    {
+      "word": "כי",
+      "start": 74.2,
+      "end": 74.6
+    },
+    {
+      "word": "אני",
+      "start": 74.6,
+      "end": 78.26
+    },
+    {
+      "word": "מצחה",
+      "start": 78.26,
+      "end": 78.56
+    },
+    {
+      "word": "להיות",
+      "start": 78.56,
+      "end": 78.7
+    },
+    {
+      "word": "חזקה",
+      "start": 78.7,
+      "end": 79.26
+    },
+    {
+      "word": "בשביל",
+      "start": 79.26,
+      "end": 79.54
+    },
+    {
+      "word": "כולם",
+      "start": 79.54,
+      "end": 79.88
+    },
+    {
+      "word": "ובשביל",
+      "start": 79.88,
+      "end": 80.38
+    },
+    {
+      "word": "עצמי,",
+      "start": 80.38,
+      "end": 81.88
+    },
+    {
+      "word": "בשביל",
+      "start": 81.88,
+      "end": 82.28
+    },
+    {
+      "word": "המשפחה",
+      "start": 82.28,
+      "end": 82.94
+    },
+    {
+      "word": "שלי.",
+      "start": 82.94,
+      "end": 83.52
+    },
+    {
+      "word": "ומה",
+      "start": 83.9,
+      "end": 84.2
+    },
+    {
+      "word": "החלום",
+      "start": 84.2,
+      "end": 84.58
+    },
+    {
+      "word": "שלך?",
+      "start": 84.58,
+      "end": 85.04
+    },
+    {
+      "word": "אחר",
+      "start": 86.06,
+      "end": 86.4
+    },
+    {
+      "word": "שזה",
+      "start": 86.4,
+      "end": 86.8
+    },
+    {
+      "word": "לגלל",
+      "start": 86.8,
+      "end": 87.22
+    },
+    {
+      "word": "גביה",
+      "start": 87.22,
+      "end": 87.7
+    },
+    {
+      "word": "ורקשי",
+      "start": 87.7,
+      "end": 88.56
+    },
+    {
+      "word": "את",
+      "start": 88.56,
+      "end": 88.66
+    },
+    {
+      "word": "עצמי",
+      "start": 88.66,
+      "end": 89.26
+    },
+    {
+      "word": "באמת",
+      "start": 90.22,
+      "end": 92.78
+    },
+    {
+      "word": "אני",
+      "start": 94.76,
+      "end": 95
+    },
+    {
+      "word": "רוצה",
+      "start": 95,
+      "end": 95.14
+    },
+    {
+      "word": "לעצמי",
+      "start": 95.14,
+      "end": 95.38
+    },
+    {
+      "word": "לבחלה",
+      "start": 95.38,
+      "end": 95.8
+    },
+    {
+      "word": "הזאת",
+      "start": 95.8,
+      "end": 96.08
+    },
+    {
+      "word": "ולעסוק",
+      "start": 96.08,
+      "end": 96.44
+    },
+    {
+      "word": "במה",
+      "start": 96.44,
+      "end": 96.74
+    },
+    {
+      "word": "שאני",
+      "start": 96.74,
+      "end": 96.92
+    },
+    {
+      "word": "אוהבת",
+      "start": 96.92,
+      "end": 97.24
+    },
+    {
+      "word": "למדתי",
+      "start": 98.06,
+      "end": 98.58
+    },
+    {
+      "word": "את",
+      "start": 98.58,
+      "end": 98.74
+    },
+    {
+      "word": "ספרונאי",
+      "start": 98.74,
+      "end": 99.34
+    },
+    {
+      "word": "ואולי",
+      "start": 99.34,
+      "end": 99.64
+    },
+    {
+      "word": "וזה",
+      "start": 99.64,
+      "end": 100.16
+    },
+    {
+      "word": "אני",
+      "start": 100.16,
+      "end": 100.34
+    },
+    {
+      "word": "רוצה",
+      "start": 100.34,
+      "end": 100.7
+    },
+    {
+      "word": "לעסוק",
+      "start": 100.7,
+      "end": 101.16
+    },
+    {
+      "word": "בזה",
+      "start": 101.16,
+      "end": 101.4
+    },
+    {
+      "word": "אפילו",
+      "start": 101.4,
+      "end": 101.82
+    },
+    {
+      "word": "אחרי,",
+      "start": 102.42,
+      "end": 102.68
+    },
+    {
+      "word": "את",
+      "start": 102.68,
+      "end": 102.76
+    },
+    {
+      "word": "רוצה",
+      "start": 102.76,
+      "end": 102.98
+    },
+    {
+      "word": "לעמוד",
+      "start": 102.98,
+      "end": 103.2
+    },
+    {
+      "word": "בזה?",
+      "start": 103.2,
+      "end": 103.62
+    },
+    {
+      "word": "כן",
+      "start": 103.24,
+      "end": 104.24
+    },
+    {
+      "word": "וזה",
+      "start": 105.5,
+      "end": 107.78
+    },
+    {
+      "word": "שם",
+      "start": 107.78,
+      "end": 108.42
+    },
+    {
+      "word": "קודם",
+      "start": 109.18,
+      "end": 109.46
+    },
+    {
+      "word": "אני",
+      "start": 109.46,
+      "end": 109.68
+    },
+    {
+      "word": "אבוי",
+      "start": 109.68,
+      "end": 110.12
+    },
+    {
+      "word": "ועד",
+      "start": 110.12,
+      "end": 110.46
+    },
+    {
+      "word": "אני",
+      "start": 110.46,
+      "end": 110.58
+    },
+    {
+      "word": "אתחיל",
+      "start": 110.58,
+      "end": 110.88
+    },
+    {
+      "word": "חיל",
+      "start": 110.88,
+      "end": 111.04
+    },
+    {
+      "word": "את",
+      "start": 111.04,
+      "end": 111.16
+    },
+    {
+      "word": "החיים",
+      "start": 111.16,
+      "end": 111.54
+    },
+    {
+      "word": "שלי",
+      "start": 111.54,
+      "end": 111.92
+    },
+    {
+      "word": "אני",
+      "start": 115.16,
+      "end": 115.4
+    },
+    {
+      "word": "מחכה",
+      "start": 115.4,
+      "end": 115.74
+    },
+    {
+      "word": "לתרופה",
+      "start": 115.74,
+      "end": 116.3
+    },
+    {
+      "word": "כלשהי",
+      "start": 116.3,
+      "end": 116.96
+    },
+    {
+      "word": "עכשיו",
+      "start": 116.96,
+      "end": 117.62
+    },
+    {
+      "word": "בדרך",
+      "start": 117.62,
+      "end": 118.1
+    },
+    {
+      "word": "את",
+      "start": 118.1,
+      "end": 118.3
+    },
+    {
+      "word": "הארץ",
+      "start": 118.3,
+      "end": 118.76
+    },
+    {
+      "word": "והחנה",
+      "start": 120.46,
+      "end": 121.38
+    },
+    {
+      "word": "היא",
+      "start": 121.38,
+      "end": 121.7
+    },
+    {
+      "word": "נחושה",
+      "start": 121.7,
+      "end": 122.38
+    },
+    {
+      "word": "לסלת",
+      "start": 122.38,
+      "end": 123.14
+    },
+    {
+      "word": "תרופות",
+      "start": 123.14,
+      "end": 123.74
+    },
+    {
+      "word": "אני",
+      "start": 124.64,
+      "end": 126.88
+    },
+    {
+      "word": "מקווה",
+      "start": 126.88,
+      "end": 127.3
+    },
+    {
+      "word": "מאוד",
+      "start": 127.29,
+      "end": 127.57
+    },
+    {
+      "word": "שיתגע",
+      "start": 127.57,
+      "end": 128.13
+    },
+    {
+      "word": "במירות",
+      "start": 128.13,
+      "end": 128.75
+    },
+    {
+      "word": "וזה",
+      "start": 128.75,
+      "end": 129.01
+    },
+    {
+      "word": "שיתעזור",
+      "start": 129.01,
+      "end": 129.71
+    },
+    {
+      "word": "לי",
+      "start": 129.71,
+      "end": 129.99
+    },
+    {
+      "word": "לתת",
+      "start": 130.45,
+      "end": 130.87
+    },
+    {
+      "word": "מהרחלה",
+      "start": 130.87,
+      "end": 131.45
+    },
+    {
+      "word": "שלי",
+      "start": 131.45,
+      "end": 131.81
+    },
+    {
+      "word": "ומה...",
+      "start": 134.13,
+      "end": 135.13
+    },
+    {
+      "word": "בוא",
+      "start": 136.89,
+      "end": 137.19
+    },
+    {
+      "word": "נגיד",
+      "start": 137.19,
+      "end": 137.77
+    },
+    {
+      "word": "שעכשיו",
+      "start": 137.77,
+      "end": 138.15
+    },
+    {
+      "word": "מיליון",
+      "start": 138.15,
+      "end": 138.59
+    },
+    {
+      "word": "אנשים",
+      "start": 138.59,
+      "end": 138.89
+    },
+    {
+      "word": "רואים",
+      "start": 138.89,
+      "end": 139.11
+    },
+    {
+      "word": "את",
+      "start": 139.11,
+      "end": 139.27
+    },
+    {
+      "word": "הסרטון",
+      "start": 139.27,
+      "end": 139.67
+    },
+    {
+      "word": "הזה",
+      "start": 139.67,
+      "end": 139.87
+    },
+    {
+      "word": "מה",
+      "start": 139.73,
+      "end": 140.09
+    },
+    {
+      "word": "היא",
+      "start": 140.09,
+      "end": 140.21
+    },
+    {
+      "word": "תרוצה",
+      "start": 140.21,
+      "end": 140.49
+    },
+    {
+      "word": "להגיד",
+      "start": 140.49,
+      "end": 140.81
+    },
+    {
+      "word": "להם?",
+      "start": 140.81,
+      "end": 140.97
+    },
+    {
+      "word": "מה",
+      "start": 145.39,
+      "end": 145.69
+    },
+    {
+      "word": "היא",
+      "start": 145.69,
+      "end": 145.75
+    },
+    {
+      "word": "תרוצה",
+      "start": 145.75,
+      "end": 145.97
+    },
+    {
+      "word": "שהם",
+      "start": 145.97,
+      "end": 146.23
+    },
+    {
+      "word": "יעשו",
+      "start": 146.23,
+      "end": 146.47
+    },
+    {
+      "word": "ומה",
+      "start": 146.47,
+      "end": 146.75
+    },
+    {
+      "word": "היא",
+      "start": 146.75,
+      "end": 146.83
+    },
+    {
+      "word": "תרוצה",
+      "start": 146.83,
+      "end": 147.05
+    },
+    {
+      "word": "שהם",
+      "start": 147.05,
+      "end": 147.35
+    },
+    {
+      "word": "יגיד",
+      "start": 147.35,
+      "end": 147.63
+    },
+    {
+      "word": "להם?",
+      "start": 147.63,
+      "end": 148.25
+    },
+    {
+      "word": "שיספעלו",
+      "start": 148.77,
+      "end": 149.83
+    },
+    {
+      "word": "מה",
+      "start": 150.21,
+      "end": 150.73
+    },
+    {
+      "word": "החלום",
+      "start": 150.73,
+      "end": 151.45
+    },
+    {
+      "word": "שלך?",
+      "start": 151.45,
+      "end": 151.99
+    },
+    {
+      "word": "על",
+      "start": 153.01,
+      "end": 153.21
+    },
+    {
+      "word": "זה",
+      "start": 153.21,
+      "end": 153.35
+    },
+    {
+      "word": "שתתעלו",
+      "start": 155.29,
+      "end": 157.21
+    },
+    {
+      "word": "ו...",
+      "start": 157.21,
+      "end": 157.87
+    },
+    {
+      "word": "ושבואו",
+      "start": 159.15,
+      "end": 159.77
+    },
+    {
+      "word": "לבקר",
+      "start": 159.77,
+      "end": 160.23
+    },
+    {
+      "word": "אני",
+      "start": 160.23,
+      "end": 160.33
+    },
+    {
+      "word": "נורא",
+      "start": 160.33,
+      "end": 160.73
+    },
+    {
+      "word": "אשמח",
+      "start": 160.73,
+      "end": 161.45
+    },
+    {
+      "word": "את",
+      "start": 162.57,
+      "end": 163.33
+    },
+    {
+      "word": "רוצה",
+      "start": 163.33,
+      "end": 163.49
+    },
+    {
+      "word": "שאנשים",
+      "start": 163.49,
+      "end": 163.77
+    },
+    {
+      "word": "יבואו",
+      "start": 163.77,
+      "end": 164.15
+    },
+    {
+      "word": "לבקר",
+      "start": 164.15,
+      "end": 164.45
+    },
+    {
+      "word": "אותך?",
+      "start": 164.45,
+      "end": 164.67
+    },
+    {
+      "word": "כן,",
+      "start": 165.19,
+      "end": 165.81
+    },
+    {
+      "word": "אני",
+      "start": 165.81,
+      "end": 165.87
+    },
+    {
+      "word": "נורא",
+      "start": 165.87,
+      "end": 166.25
+    },
+    {
+      "word": "אשמח",
+      "start": 166.25,
+      "end": 166.67
+    },
+    {
+      "word": "זה",
+      "start": 166.79,
+      "end": 167.03
+    },
+    {
+      "word": "מסמך",
+      "start": 167.03,
+      "end": 167.37
+    },
+    {
+      "word": "עוד",
+      "start": 167.37,
+      "end": 167.55
+    },
+    {
+      "word": "אך",
+      "start": 167.55,
+      "end": 167.63
+    },
+    {
+      "word": "שאנשים",
+      "start": 167.63,
+      "end": 167.91
+    },
+    {
+      "word": "יבוקרים",
+      "start": 167.91,
+      "end": 168.29
+    },
+    {
+      "word": "אותך",
+      "start": 168.29,
+      "end": 168.67
+    },
+    {
+      "word": "אבל...",
+      "start": 168.97,
+      "end": 169.73
+    },
+    {
+      "word": "כן",
+      "start": 169.73,
+      "end": 170.43
+    },
+    {
+      "word": "אני",
+      "start": 170.21,
+      "end": 171.15
+    },
+    {
+      "word": "מסמך",
+      "start": 171.15,
+      "end": 171.65
+    },
+    {
+      "word": "אותי",
+      "start": 171.65,
+      "end": 172.13
+    },
+    {
+      "word": "יש",
+      "start": 173.29,
+      "end": 173.59
+    },
+    {
+      "word": "אנשים",
+      "start": 173.59,
+      "end": 173.75
+    },
+    {
+      "word": "מבקרים",
+      "start": 173.75,
+      "end": 174.67
+    },
+    {
+      "word": "אותי",
+      "start": 174.67,
+      "end": 174.69
+    },
+    {
+      "word": "אבל",
+      "start": 176.61,
+      "end": 176.87
+    },
+    {
+      "word": "אני",
+      "start": 176.87,
+      "end": 177.29
+    },
+    {
+      "word": "נורא",
+      "start": 177.29,
+      "end": 177.87
+    },
+    {
+      "word": "זה",
+      "start": 179.99,
+      "end": 180.17
+    },
+    {
+      "word": "מה",
+      "start": 180.17,
+      "end": 180.35
+    },
+    {
+      "word": "שתפללו",
+      "start": 180.35,
+      "end": 181.27
+    },
+    {
+      "word": "אליי",
+      "start": 181.27,
+      "end": 181.67
+    },
+    {
+      "word": "מה",
+      "start": 182.57,
+      "end": 182.91
+    },
+    {
+      "word": "תגידי",
+      "start": 182.91,
+      "end": 184.35
+    },
+    {
+      "word": "לי",
+      "start": 184.35,
+      "end": 184.43
+    },
+    {
+      "word": "על",
+      "start": 184.43,
+      "end": 184.87
+    },
+    {
+      "word": "השם?",
+      "start": 184.87,
+      "end": 185.27
+    },
+    {
+      "word": "מה",
+      "start": 185.27,
+      "end": 185.57
+    },
+    {
+      "word": "השם?",
+      "start": 185.57,
+      "end": 186.43
+    },
+    {
+      "word": "אלה",
+      "start": 185.69,
+      "end": 187.19
+    },
+    {
+      "word": "בכן",
+      "start": 187.19,
+      "end": 187.57
+    },
+    {
+      "word": "בת",
+      "start": 187.57,
+      "end": 187.87
+    },
+    {
+      "word": "מראב",
+      "start": 187.87,
+      "end": 188.41
+    },
+    {
+      "word": "שאנשים",
+      "start": 188.97,
+      "end": 189.35
+    },
+    {
+      "word": "התפללו",
+      "start": 189.35,
+      "end": 189.93
+    },
+    {
+      "word": "שאת",
+      "start": 189.93,
+      "end": 190.25
+    },
+    {
+      "word": "תהיה",
+      "start": 190.25,
+      "end": 190.35
+    },
+    {
+      "word": "לך",
+      "start": 190.35,
+      "end": 190.51
+    },
+    {
+      "word": "רפואה",
+      "start": 190.51,
+      "end": 190.99
+    },
+    {
+      "word": "שלמה?",
+      "start": 190.99,
+      "end": 191.67
+    },
+    {
+      "word": "כן",
+      "start": 191.77,
+      "end": 192.15
+    },
+    {
+      "word": "כן",
+      "start": 194.21,
+      "end": 194.35
+    },
+    {
+      "word": "והאם",
+      "start": 197.05,
+      "end": 198.19
+    },
+    {
+      "word": "יש",
+      "start": 198.19,
+      "end": 198.39
+    },
+    {
+      "word": "משהו",
+      "start": 198.39,
+      "end": 198.79
+    },
+    {
+      "word": "שאת",
+      "start": 198.79,
+      "end": 201.53
+    },
+    {
+      "word": "רוצה",
+      "start": 201.53,
+      "end": 201.97
+    },
+    {
+      "word": "להגיד",
+      "start": 201.97,
+      "end": 202.33
+    },
+    {
+      "word": "לעולם",
+      "start": 202.33,
+      "end": 202.77
+    },
+    {
+      "word": "איזה",
+      "start": 202.77,
+      "end": 203.09
+    },
+    {
+      "word": "מסר",
+      "start": 203.09,
+      "end": 203.55
+    },
+    {
+      "word": "שאת",
+      "start": 203.55,
+      "end": 203.99
+    },
+    {
+      "word": "חושבת",
+      "start": 203.99,
+      "end": 204.39
+    },
+    {
+      "word": "שאנשים",
+      "start": 204.39,
+      "end": 204.85
+    },
+    {
+      "word": "צריכים",
+      "start": 204.85,
+      "end": 205.23
+    },
+    {
+      "word": "לדעת?",
+      "start": 205.23,
+      "end": 205.75
+    },
+    {
+      "word": "ש...",
+      "start": 207.91,
+      "end": 208.61
+    },
+    {
+      "word": "לא",
+      "start": 208.61,
+      "end": 209.95
+    },
+    {
+      "word": "להירים",
+      "start": 209.95,
+      "end": 210.25
+    },
+    {
+      "word": "ידיים",
+      "start": 210.25,
+      "end": 210.65
+    },
+    {
+      "word": "שקשה",
+      "start": 210.65,
+      "end": 211.29
+    },
+    {
+      "word": "ואפשר",
+      "start": 212.95,
+      "end": 214.59
+    },
+    {
+      "word": "כזאת",
+      "start": 214.59,
+      "end": 215.05
+    },
+    {
+      "word": "לפקוט",
+      "start": 215.05,
+      "end": 216.79
+    },
+    {
+      "word": "ולעדת",
+      "start": 216.79,
+      "end": 218.57
+    },
+    {
+      "word": "קצת",
+      "start": 218.67,
+      "end": 219.53
+    },
+    {
+      "word": "להיות",
+      "start": 219.53,
+      "end": 219.77
+    },
+    {
+      "word": "בעצרות",
+      "start": 219.77,
+      "end": 220.61
+    },
+    {
+      "word": "וזה,",
+      "start": 220.61,
+      "end": 221.21
+    },
+    {
+      "word": "אבל",
+      "start": 221.21,
+      "end": 221.41
+    },
+    {
+      "word": "לא",
+      "start": 221.41,
+      "end": 222.51
+    },
+    {
+      "word": "ישאה",
+      "start": 222.51,
+      "end": 223.03
+    },
+    {
+      "word": "למטה",
+      "start": 223.03,
+      "end": 223.63
+    },
+    {
+      "word": "לדעת",
+      "start": 224.69,
+      "end": 225.49
+    },
+    {
+      "word": "להירים",
+      "start": 225.49,
+      "end": 225.81
+    },
+    {
+      "word": "את",
+      "start": 225.81,
+      "end": 225.95
+    },
+    {
+      "word": "עצבך",
+      "start": 225.95,
+      "end": 226.33
+    },
+    {
+      "word": "למעלה",
+      "start": 226.33,
+      "end": 226.99
+    },
+    {
+      "word": "ואז",
+      "start": 228.17,
+      "end": 228.55
+    },
+    {
+      "word": "יודעת",
+      "start": 228.55,
+      "end": 228.85
+    },
+    {
+      "word": "איך",
+      "start": 228.85,
+      "end": 228.93
+    },
+    {
+      "word": "לעשות",
+      "start": 228.93,
+      "end": 229.19
+    },
+    {
+      "word": "את",
+      "start": 229.19,
+      "end": 229.31
+    },
+    {
+      "word": "זה?",
+      "start": 229.31,
+      "end": 229.55
+    },
+    {
+      "word": "כן",
+      "start": 229.65,
+      "end": 230.45
+    },
+    {
+      "word": "כן,",
+      "start": 232.81,
+      "end": 233.19
+    },
+    {
+      "word": "ממש",
+      "start": 233.19,
+      "end": 233.55
+    },
+    {
+      "word": "ככה",
+      "start": 233.55,
+      "end": 234.05
+    },
+    {
+      "word": "מה",
+      "start": 235.77,
+      "end": 236.45
+    },
+    {
+      "word": "מה",
+      "start": 236.45,
+      "end": 236.53
+    },
+    {
+      "word": "מה",
+      "start": 236.53,
+      "end": 236.55
+    },
+    {
+      "word": "שואטה?",
+      "start": 236.55,
+      "end": 237.23
+    },
+    {
+      "word": "מה",
+      "start": 240.89,
+      "end": 244.15
+    },
+    {
+      "word": "דיור",
+      "start": 244.15,
+      "end": 245.91
+    },
+    {
+      "word": "שואתה",
+      "start": 245.91,
+      "end": 246.17
+    },
+    {
+      "word": "הנה?",
+      "start": 246.17,
+      "end": 246.19
+    },
+    {
+      "word": "מה",
+      "start": 245.31,
+      "end": 247.31
+    },
+    {
+      "word": "שיגורים",
+      "start": 247.31,
+      "end": 247.97
+    },
+    {
+      "word": "ככה",
+      "start": 247.97,
+      "end": 248.03
+    },
+    {
+      "word": "להגיד",
+      "start": 248.03,
+      "end": 248.25
+    },
+    {
+      "word": "את",
+      "start": 248.25,
+      "end": 248.27
+    },
+    {
+      "word": "הקולר",
+      "start": 248.27,
+      "end": 248.53
+    },
+    {
+      "word": "ריב?",
+      "start": 248.53,
+      "end": 248.77
+    },
+    {
+      "word": "ואיך",
+      "start": 249.45,
+      "end": 249.97
+    },
+    {
+      "word": "אנשים",
+      "start": 249.97,
+      "end": 250.37
+    },
+    {
+      "word": "יכולים",
+      "start": 250.37,
+      "end": 250.91
+    },
+    {
+      "word": "לעזור",
+      "start": 250.91,
+      "end": 251.23
+    },
+    {
+      "word": "לך",
+      "start": 251.23,
+      "end": 251.49
+    },
+    {
+      "word": "את",
+      "start": 251.49,
+      "end": 251.71
+    },
+    {
+      "word": "זה?",
+      "start": 251.71,
+      "end": 251.87
+    },
+    {
+      "word": "בשביל",
+      "start": 254.79,
+      "end": 255.11
+    },
+    {
+      "word": "שצופים",
+      "start": 255.11,
+      "end": 255.69
+    },
+    {
+      "word": "לא",
+      "start": 257.15,
+      "end": 258.27
+    },
+    {
+      "word": "יודעת",
+      "start": 258.27,
+      "end": 258.89
+    },
+    {
+      "word": "וזה",
+      "start": 261.67,
+      "end": 262.03
+    },
+    {
+      "word": "שם",
+      "start": 262.03,
+      "end": 262.49
+    },
+    {
+      "word": "יבואו",
+      "start": 262.49,
+      "end": 264.13
+    },
+    {
+      "word": "את",
+      "start": 265.17,
+      "end": 265.39
+    },
+    {
+      "word": "רוצה",
+      "start": 265.39,
+      "end": 265.63
+    },
+    {
+      "word": "שהאנשים",
+      "start": 265.63,
+      "end": 265.93
+    },
+    {
+      "word": "יבואו",
+      "start": 265.93,
+      "end": 266.23
+    },
+    {
+      "word": "לבקר",
+      "start": 266.23,
+      "end": 266.59
+    },
+    {
+      "word": "אותך?",
+      "start": 266.59,
+      "end": 267.01
+    },
+    {
+      "word": "כן",
+      "start": 268.11,
+      "end": 268.39
+    },
+    {
+      "word": "אני",
+      "start": 269.75,
+      "end": 269.99
+    },
+    {
+      "word": "לא",
+      "start": 269.99,
+      "end": 270.17
+    },
+    {
+      "word": "אשמח",
+      "start": 270.17,
+      "end": 270.77
+    },
+    {
+      "word": "כן",
+      "start": 273.21,
+      "end": 273.57
+    },
+    {
+      "word": "ואת",
+      "start": 273.47,
+      "end": 274.81
+    },
+    {
+      "word": "רוצה",
+      "start": 274.81,
+      "end": 275.01
+    },
+    {
+      "word": "שהם",
+      "start": 275.01,
+      "end": 275.25
+    },
+    {
+      "word": "יביאו",
+      "start": 275.25,
+      "end": 275.57
+    },
+    {
+      "word": "לך",
+      "start": 275.57,
+      "end": 275.67
+    },
+    {
+      "word": "מתנות?",
+      "start": 275.67,
+      "end": 276.35
+    },
+    {
+      "word": "זה",
+      "start": 276.47,
+      "end": 277.71
+    },
+    {
+      "word": "יכול",
+      "start": 277.71,
+      "end": 277.99
+    },
+    {
+      "word": "להיות",
+      "start": 277.99,
+      "end": 278.17
+    },
+    {
+      "word": "נכמד,",
+      "start": 278.17,
+      "end": 278.89
+    },
+    {
+      "word": "אבל",
+      "start": 278.89,
+      "end": 278.99
+    },
+    {
+      "word": "לא",
+      "start": 278.99,
+      "end": 279.15
+    },
+    {
+      "word": "חייבים",
+      "start": 279.15,
+      "end": 279.83
+    },
+    {
+      "word": "איזה",
+      "start": 280.19,
+      "end": 280.47
+    },
+    {
+      "word": "מתנה",
+      "start": 280.47,
+      "end": 280.81
+    },
+    {
+      "word": "את",
+      "start": 280.81,
+      "end": 280.95
+    },
+    {
+      "word": "רוצה?",
+      "start": 280.95,
+      "end": 281.47
+    },
+    {
+      "word": "אני",
+      "start": 281.97,
+      "end": 282.95
+    },
+    {
+      "word": "מתנת,",
+      "start": 282.95,
+      "end": 283.59
+    },
+    {
+      "word": "שאתה",
+      "start": 283.59,
+      "end": 283.81
+    },
+    {
+      "word": "פתבר",
+      "start": 283.81,
+      "end": 284.15
+    },
+    {
+      "word": "ראש",
+      "start": 284.15,
+      "end": 284.49
+    },
+    {
+      "word": "אני",
+      "start": 284.49,
+      "end": 284.71
+    },
+    {
+      "word": "רוצה",
+      "start": 284.71,
+      "end": 285.27
+    },
+    {
+      "word": "את",
+      "start": 287.97,
+      "end": 289.25
+    },
+    {
+      "word": "הכי",
+      "start": 289.25,
+      "end": 289.49
+    },
+    {
+      "word": "אוהבת",
+      "start": 289.49,
+      "end": 289.67
+    },
+    {
+      "word": "מוזיקה,",
+      "start": 289.67,
+      "end": 290.19
+    },
+    {
+      "word": "נכון?",
+      "start": 290.19,
+      "end": 290.59
+    },
+    {
+      "word": "באמת",
+      "start": 290.73,
+      "end": 291.11
+    },
+    {
+      "word": "מוזיקה",
+      "start": 291.11,
+      "end": 291.85
+    },
+    {
+      "word": "אני",
+      "start": 291.85,
+      "end": 292.03
+    },
+    {
+      "word": "אוהבת...",
+      "start": 292.03,
+      "end": 292.91
+    },
+    {
+      "word": "מה",
+      "start": 293.03,
+      "end": 293.41
+    },
+    {
+      "word": "את",
+      "start": 293.41,
+      "end": 293.65
+    },
+    {
+      "word": "אוהבת?",
+      "start": 293.65,
+      "end": 294.25
+    },
+    {
+      "word": "אני",
+      "start": 294.61,
+      "end": 294.91
+    },
+    {
+      "word": "אוהבת",
+      "start": 294.91,
+      "end": 295.01
+    },
+    {
+      "word": "דיסני",
+      "start": 295.01,
+      "end": 295.55
+    },
+    {
+      "word": "סטיץ'",
+      "start": 295.55,
+      "end": 296.33
+    },
+    {
+      "word": "כמו",
+      "start": 297.11,
+      "end": 297.45
+    },
+    {
+      "word": "שאתה",
+      "start": 297.45,
+      "end": 297.71
+    },
+    {
+      "word": "רואה",
+      "start": 297.71,
+      "end": 297.85
+    },
+    {
+      "word": "את",
+      "start": 297.85,
+      "end": 298.07
+    },
+    {
+      "word": "סיפאטי",
+      "start": 298.07,
+      "end": 298.61
+    },
+    {
+      "word": "סטיץ'",
+      "start": 298.61,
+      "end": 299.13
+    },
+    {
+      "word": "מה",
+      "start": 299.57,
+      "end": 299.81
+    },
+    {
+      "word": "זה",
+      "start": 299.81,
+      "end": 299.95
+    },
+    {
+      "word": "סטיץ'ים?",
+      "start": 299.95,
+      "end": 300.79
+    },
+    {
+      "word": "הנה,",
+      "start": 300.91,
+      "end": 301.29
+    },
+    {
+      "word": "את",
+      "start": 301.29,
+      "end": 301.89
+    },
+    {
+      "word": "אוהבת",
+      "start": 301.89,
+      "end": 302.15
+    },
+    {
+      "word": "כל",
+      "start": 302.15,
+      "end": 302.37
+    },
+    {
+      "word": "סטיץ'",
+      "start": 302.37,
+      "end": 302.85
+    },
+    {
+      "word": "סטיץ'",
+      "start": 302.47,
+      "end": 302.85
+    },
+    {
+      "word": "זה",
+      "start": 304.17,
+      "end": 304.97
+    },
+    {
+      "word": "את",
+      "start": 304.97,
+      "end": 305.13
+    },
+    {
+      "word": "אוהבת?",
+      "start": 305.13,
+      "end": 305.63
+    },
+    {
+      "word": "כן,",
+      "start": 305.97,
+      "end": 306.21
+    },
+    {
+      "word": "סטיץ'",
+      "start": 306.21,
+      "end": 306.83
+    },
+    {
+      "word": "ו...",
+      "start": 308.15,
+      "end": 309.13
+    },
+    {
+      "word": "ממש",
+      "start": 312.41,
+      "end": 313.01
+    },
+    {
+      "word": "אוהבת",
+      "start": 313.01,
+      "end": 313.53
+    },
+    {
+      "word": "ו...",
+      "start": 314.93,
+      "end": 315.69
+    },
+    {
+      "word": "את",
+      "start": 317.09,
+      "end": 317.37
+    },
+    {
+      "word": "אוהבת",
+      "start": 317.37,
+      "end": 317.59
+    },
+    {
+      "word": "מוזיקה?",
+      "start": 317.59,
+      "end": 318.41
+    },
+    {
+      "word": "היית",
+      "start": 318.45,
+      "end": 319.53
+    },
+    {
+      "word": "רוצה",
+      "start": 319.53,
+      "end": 319.87
+    },
+    {
+      "word": "שנשים",
+      "start": 319.87,
+      "end": 320.23
+    },
+    {
+      "word": "יבואו",
+      "start": 320.23,
+      "end": 320.67
+    },
+    {
+      "word": "לבקר",
+      "start": 320.67,
+      "end": 320.95
+    },
+    {
+      "word": "וישאירו",
+      "start": 319.97,
+      "end": 321.81
+    },
+    {
+      "word": "לך",
+      "start": 321.81,
+      "end": 321.91
+    },
+    {
+      "word": "מוזיקה?",
+      "start": 321.91,
+      "end": 322.59
+    },
+    {
+      "word": "כן",
+      "start": 322.43,
+      "end": 323.15
+    },
+    {
+      "word": "כן",
+      "start": 324.09,
+      "end": 324.49
+    },
+    {
+      "word": "כן,",
+      "start": 326.03,
+      "end": 326.49
+    },
+    {
+      "word": "כמה",
+      "start": 326.49,
+      "end": 326.69
+    },
+    {
+      "word": "בחורים",
+      "start": 326.69,
+      "end": 327.17
+    },
+    {
+      "word": "שהיו",
+      "start": 327.17,
+      "end": 327.47
+    },
+    {
+      "word": "פה",
+      "start": 327.47,
+      "end": 327.69
+    },
+    {
+      "word": "זה",
+      "start": 329.33,
+      "end": 329.59
+    },
+    {
+      "word": "המקסים",
+      "start": 329.59,
+      "end": 330.13
+    },
+    {
+      "word": "לא",
+      "start": 330.93,
+      "end": 331.19
+    },
+    {
+      "word": "שמח",
+      "start": 331.19,
+      "end": 331.55
+    },
+    {
+      "word": "אותך.",
+      "start": 331.55,
+      "end": 332.05
+    },
+    {
+      "word": "לא",
+      "start": 335.37,
+      "end": 335.57
+    },
+    {
+      "word": "שלא",
+      "start": 335.57,
+      "end": 335.75
+    },
+    {
+      "word": "היה",
+      "start": 335.75,
+      "end": 335.89
+    },
+    {
+      "word": "שכו.",
+      "start": 335.89,
+      "end": 336.29
+    },
+    {
+      "word": "זה",
+      "start": 336.79,
+      "end": 336.97
+    },
+    {
+      "word": "סיפור",
+      "start": 336.97,
+      "end": 337.37
+    },
+    {
+      "word": "מתורף,",
+      "start": 337.37,
+      "end": 338.07
+    },
+    {
+      "word": "זה",
+      "start": 338.07,
+      "end": 338.13
+    },
+    {
+      "word": "באמת.",
+      "start": 338.13,
+      "end": 338.67
+    },
+    {
+      "word": "אז",
+      "start": 338.39,
+      "end": 338.95
+    },
+    {
+      "word": "בי",
+      "start": 338.95,
+      "end": 339.13
+    },
+    {
+      "word": "את",
+      "start": 339.13,
+      "end": 339.17
+    },
+    {
+      "word": "הסרטון",
+      "start": 339.17,
+      "end": 339.55
+    },
+    {
+      "word": "עכשיו,",
+      "start": 339.55,
+      "end": 339.91
+    },
+    {
+      "word": "אני",
+      "start": 339.91,
+      "end": 340.21
+    },
+    {
+      "word": "משוק.",
+      "start": 340.21,
+      "end": 340.95
+    },
+    {
+      "word": "אני...",
+      "start": 340.13,
+      "end": 341.41
+    },
+    {
+      "word": "אני",
+      "start": 342.35,
+      "end": 342.75
+    },
+    {
+      "word": "לא",
+      "start": 342.75,
+      "end": 342.89
+    },
+    {
+      "word": "יודע.",
+      "start": 342.89,
+      "end": 343.47
+    },
+    {
+      "word": "אני",
+      "start": 344.85,
+      "end": 345.09
+    },
+    {
+      "word": "פעם",
+      "start": 345.09,
+      "end": 345.45
+    },
+    {
+      "word": "ראשונה",
+      "start": 345.45,
+      "end": 345.77
+    },
+    {
+      "word": "שאני",
+      "start": 345.77,
+      "end": 346.03
+    },
+    {
+      "word": "פוגש",
+      "start": 346.03,
+      "end": 346.41
+    },
+    {
+      "word": "מישהי...",
+      "start": 346.43,
+      "end": 347.13
+    },
+    {
+      "word": "את",
+      "start": 347.13,
+      "end": 347.19
+    },
+    {
+      "word": "פעם...",
+      "start": 347.19,
+      "end": 347.49
+    },
+    {
+      "word": "את",
+      "start": 347.49,
+      "end": 348.11
+    },
+    {
+      "word": "האישה",
+      "start": 347.97,
+      "end": 348.95
+    },
+    {
+      "word": "הראשונה",
+      "start": 348.95,
+      "end": 349.47
+    },
+    {
+      "word": "בחיים",
+      "start": 349.47,
+      "end": 349.97
+    },
+    {
+      "word": "שלי",
+      "start": 349.97,
+      "end": 350.15
+    },
+    {
+      "word": "שאני",
+      "start": 350.15,
+      "end": 350.45
+    },
+    {
+      "word": "פוגש",
+      "start": 349.99,
+      "end": 350.85
+    },
+    {
+      "word": "שיש",
+      "start": 350.85,
+      "end": 351.15
+    },
+    {
+      "word": "לה",
+      "start": 351.15,
+      "end": 351.21
+    },
+    {
+      "word": "סרטן.",
+      "start": 351.21,
+      "end": 351.87
+    },
+    {
+      "word": "את",
+      "start": 351.87,
+      "end": 352.03
+    },
+    {
+      "word": "יודעת",
+      "start": 352.03,
+      "end": 352.19
+    },
+    {
+      "word": "את",
+      "start": 352.19,
+      "end": 352.31
+    },
+    {
+      "word": "זה?",
+      "start": 352.31,
+      "end": 352.61
+    },
+    {
+      "word": "אני",
+      "start": 352.43,
+      "end": 353.35
+    },
+    {
+      "word": "אף",
+      "start": 353.35,
+      "end": 353.67
+    },
+    {
+      "word": "פעם",
+      "start": 353.67,
+      "end": 353.89
+    },
+    {
+      "word": "לא",
+      "start": 353.89,
+      "end": 354.03
+    },
+    {
+      "word": "פגשתי",
+      "start": 354.03,
+      "end": 354.49
+    },
+    {
+      "word": "עם",
+      "start": 354.41,
+      "end": 354.61
+    },
+    {
+      "word": "מישהי",
+      "start": 354.61,
+      "end": 354.79
+    },
+    {
+      "word": "חולה",
+      "start": 354.79,
+      "end": 355.03
+    },
+    {
+      "word": "עם",
+      "start": 355.03,
+      "end": 355.13
+    },
+    {
+      "word": "סרטן.",
+      "start": 355.13,
+      "end": 355.73
+    },
+    {
+      "word": "וזה",
+      "start": 356.31,
+      "end": 357.49
+    },
+    {
+      "word": "נוגע",
+      "start": 357.49,
+      "end": 357.77
+    },
+    {
+      "word": "לי",
+      "start": 357.77,
+      "end": 357.93
+    },
+    {
+      "word": "בלב",
+      "start": 357.93,
+      "end": 358.23
+    },
+    {
+      "word": "בגלל,",
+      "start": 358.47,
+      "end": 359.73
+    },
+    {
+      "word": "פשוט",
+      "start": 359.73,
+      "end": 360.01
+    },
+    {
+      "word": "מפני",
+      "start": 360.01,
+      "end": 360.27
+    },
+    {
+      "word": "כמה",
+      "start": 360.27,
+      "end": 360.49
+    },
+    {
+      "word": "שנים",
+      "start": 360.49,
+      "end": 360.89
+    },
+    {
+      "word": "את",
+      "start": 360.89,
+      "end": 361.17
+    },
+    {
+      "word": "היית",
+      "start": 361.17,
+      "end": 361.35
+    },
+    {
+      "word": "כמו",
+      "start": 361.35,
+      "end": 361.63
+    },
+    {
+      "word": "אני,",
+      "start": 361.63,
+      "end": 362.09
+    },
+    {
+      "word": "בריאה.",
+      "start": 362.09,
+      "end": 363.01
+    },
+    {
+      "word": "ופשוט",
+      "start": 363.01,
+      "end": 364.03
+    },
+    {
+      "word": "יום",
+      "start": 364.03,
+      "end": 364.27
+    },
+    {
+      "word": "אחד",
+      "start": 364.27,
+      "end": 364.55
+    },
+    {
+      "word": "כל",
+      "start": 364.55,
+      "end": 365.11
+    },
+    {
+      "word": "השתנה.",
+      "start": 365.11,
+      "end": 365.83
+    },
+    {
+      "word": "ואת",
+      "start": 366.41,
+      "end": 366.63
+    },
+    {
+      "word": "לא",
+      "start": 366.63,
+      "end": 366.79
+    },
+    {
+      "word": "מבטרת.",
+      "start": 366.79,
+      "end": 367.61
+    },
+    {
+      "word": "אבל",
+      "start": 367.61,
+      "end": 368.79
+    },
+    {
+      "word": "זה...",
+      "start": 368.79,
+      "end": 369.95
+    },
+    {
+      "word": "עדן,",
+      "start": 369.95,
+      "end": 371.35
+    },
+    {
+      "word": "את",
+      "start": 371.35,
+      "end": 371.85
+    },
+    {
+      "word": "מבינה",
+      "start": 371.85,
+      "end": 372.13
+    },
+    {
+      "word": "איזה",
+      "start": 372.13,
+      "end": 372.33
+    },
+    {
+      "word": "חזקת?",
+      "start": 372.33,
+      "end": 373.15
+    },
+    {
+      "word": "את",
+      "start": 373.15,
+      "end": 374.57
+    },
+    {
+      "word": "לא",
+      "start": 374.57,
+      "end": 375.67
+    },
+    {
+      "word": "שוכחת",
+      "start": 375.67,
+      "end": 376.23
+    },
+    {
+      "word": "את",
+      "start": 376.23,
+      "end": 376.37
+    },
+    {
+      "word": "זה?",
+      "start": 376.37,
+      "end": 376.65
+    },
+    {
+      "word": "באמת,",
+      "start": 376.21,
+      "end": 377.57
+    },
+    {
+      "word": "בגלל",
+      "start": 377.58,
+      "end": 377.66
+    },
+    {
+      "word": "תחשבי",
+      "start": 377.66,
+      "end": 378.1
+    },
+    {
+      "word": "על",
+      "start": 378.1,
+      "end": 378.28
+    },
+    {
+      "word": "זה.",
+      "start": 378.28,
+      "end": 378.58
+    },
+    {
+      "word": "את",
+      "start": 378.58,
+      "end": 379.18
+    },
+    {
+      "word": "שורדת",
+      "start": 379.18,
+      "end": 380.24
+    },
+    {
+      "word": "מחלה",
+      "start": 380.24,
+      "end": 381.22
+    },
+    {
+      "word": "ואת",
+      "start": 381.22,
+      "end": 381.96
+    },
+    {
+      "word": "לא",
+      "start": 381.96,
+      "end": 382.28
+    },
+    {
+      "word": "מבטרת.",
+      "start": 382.28,
+      "end": 383.8
+    },
+    {
+      "word": "לא",
+      "start": 383.34,
+      "end": 384.18
+    },
+    {
+      "word": "את",
+      "start": 384.06,
+      "end": 384.72
+    },
+    {
+      "word": "לא",
+      "start": 384.72,
+      "end": 384.84
+    },
+    {
+      "word": "מבטרת",
+      "start": 384.84,
+      "end": 385.5
+    },
+    {
+      "word": "לא",
+      "start": 385.3,
+      "end": 385.98
+    },
+    {
+      "word": "לא",
+      "start": 387.9,
+      "end": 388.22
+    },
+    {
+      "word": "מבטרת",
+      "start": 388.22,
+      "end": 388.9
+    },
+    {
+      "word": "אני",
+      "start": 389.76,
+      "end": 389.94
+    },
+    {
+      "word": "לא",
+      "start": 389.94,
+      "end": 390.04
+    },
+    {
+      "word": "יודעת",
+      "start": 390.04,
+      "end": 390.28
+    },
+    {
+      "word": "לקחת",
+      "start": 390.28,
+      "end": 391.38
+    },
+    {
+      "word": "לי",
+      "start": 391.38,
+      "end": 391.6
+    },
+    {
+      "word": "את",
+      "start": 391.6,
+      "end": 392.24
+    },
+    {
+      "word": "החיים",
+      "start": 392.24,
+      "end": 392.62
+    },
+    {
+      "word": "לא",
+      "start": 393.74,
+      "end": 393.98
+    },
+    {
+      "word": "את",
+      "start": 393.82,
+      "end": 394.76
+    },
+    {
+      "word": "לא",
+      "start": 394.76,
+      "end": 394.84
+    },
+    {
+      "word": "יכולה",
+      "start": 394.84,
+      "end": 395.34
+    },
+    {
+      "word": "נתתי",
+      "start": 395.54,
+      "end": 396.48
+    },
+    {
+      "word": "לי",
+      "start": 396.48,
+      "end": 396.62
+    },
+    {
+      "word": "איזה",
+      "start": 396.62,
+      "end": 396.8
+    },
+    {
+      "word": "קצת...",
+      "start": 396.8,
+      "end": 397.66
+    },
+    {
+      "word": "היה",
+      "start": 397.66,
+      "end": 398.54
+    },
+    {
+      "word": "לי",
+      "start": 398.54,
+      "end": 398.7
+    },
+    {
+      "word": "משבר",
+      "start": 398.7,
+      "end": 399.12
+    },
+    {
+      "word": "קצת",
+      "start": 399.12,
+      "end": 399.62
+    },
+    {
+      "word": "כן,",
+      "start": 399.62,
+      "end": 400.18
+    },
+    {
+      "word": "פרושה",
+      "start": 400.18,
+      "end": 400.78
+    },
+    {
+      "word": "או...",
+      "start": 400.78,
+      "end": 401.16
+    },
+    {
+      "word": "מה",
+      "start": 401.74,
+      "end": 401.94
+    },
+    {
+      "word": "תמצאי",
+      "start": 401.94,
+      "end": 402.44
+    },
+    {
+      "word": "לזה",
+      "start": 402.44,
+      "end": 402.62
+    },
+    {
+      "word": "יותר",
+      "start": 402.62,
+      "end": 402.86
+    },
+    {
+      "word": "מדי",
+      "start": 402.86,
+      "end": 403.06
+    },
+    {
+      "word": "מקום?",
+      "start": 403.06,
+      "end": 403.84
+    },
+    {
+      "word": "אסור",
+      "start": 404.62,
+      "end": 405.08
+    },
+    {
+      "word": "אסור",
+      "start": 405.34,
+      "end": 405.92
+    },
+    {
+      "word": "אסור",
+      "start": 406.02,
+      "end": 406.58
+    },
+    {
+      "word": "כן",
+      "start": 407.26,
+      "end": 407.52
+    },
+    {
+      "word": "צריך",
+      "start": 407.9,
+      "end": 408.44
+    },
+    {
+      "word": "תמיד",
+      "start": 408.44,
+      "end": 408.78
+    },
+    {
+      "word": "ל?",
+      "start": 408.78,
+      "end": 409.24
+    },
+    {
+      "word": "ואז",
+      "start": 409.3,
+      "end": 409.74
+    },
+    {
+      "word": "למה?",
+      "start": 409.74,
+      "end": 410.36
+    },
+    {
+      "word": "ול?",
+      "start": 410.72,
+      "end": 411.38
+    },
+    {
+      "word": "להאמין",
+      "start": 411.9,
+      "end": 412.62
+    },
+    {
+      "word": "ול?",
+      "start": 411.9,
+      "end": 413.5
+    },
+    {
+      "word": "לחייך",
+      "start": 412.9,
+      "end": 414.3
+    },
+    {
+      "word": "לחייך",
+      "start": 414.38,
+      "end": 415.04
+    },
+    {
+      "word": "תמיד",
+      "start": 415.16,
+      "end": 415.88
+    },
+    {
+      "word": "אני",
+      "start": 416.52,
+      "end": 416.82
+    },
+    {
+      "word": "משמח",
+      "start": 416.82,
+      "end": 417.2
+    },
+    {
+      "word": "אותי",
+      "start": 417.2,
+      "end": 417.48
+    },
+    {
+      "word": "שאת",
+      "start": 417.48,
+      "end": 417.64
+    },
+    {
+      "word": "מחייכת",
+      "start": 417.64,
+      "end": 418.24
+    },
+    {
+      "word": "כן",
+      "start": 418.3,
+      "end": 418.94
+    },
+    {
+      "word": "צריך",
+      "start": 419.6,
+      "end": 419.94
+    },
+    {
+      "word": "רק",
+      "start": 419.94,
+      "end": 420.18
+    },
+    {
+      "word": "לחייך",
+      "start": 420.18,
+      "end": 420.74
+    },
+    {
+      "word": "ולהאמין",
+      "start": 420.74,
+      "end": 421.32
+    },
+    {
+      "word": "באלוהים",
+      "start": 421.32,
+      "end": 422.88
+    },
+    {
+      "word": "ושאזרו",
+      "start": 423.26,
+      "end": 424.42
+    },
+    {
+      "word": "לך,",
+      "start": 424.42,
+      "end": 425.02
+    },
+    {
+      "word": "שאנשים",
+      "start": 425.02,
+      "end": 425.24
+    },
+    {
+      "word": "יבואו",
+      "start": 425.24,
+      "end": 425.5
+    },
+    {
+      "word": "לבקר",
+      "start": 425.5,
+      "end": 425.88
+    },
+    {
+      "word": "אותך",
+      "start": 425.88,
+      "end": 426.16
+    },
+    {
+      "word": "והתפלולו",
+      "start": 426.2,
+      "end": 427.18
+    },
+    {
+      "word": "בשבילך",
+      "start": 427.18,
+      "end": 427.66
+    },
+    {
+      "word": "כן",
+      "start": 427.58,
+      "end": 428.14
+    },
+    {
+      "word": "אני",
+      "start": 429.28,
+      "end": 429.44
+    },
+    {
+      "word": "עכשיו",
+      "start": 429.44,
+      "end": 429.84
+    },
+    {
+      "word": "מצלם",
+      "start": 429.84,
+      "end": 430.42
+    },
+    {
+      "word": "את",
+      "start": 430.42,
+      "end": 430.52
+    },
+    {
+      "word": "הסרטון",
+      "start": 430.52,
+      "end": 431.26
+    },
+    {
+      "word": "פה",
+      "start": 431.26,
+      "end": 431.5
+    },
+    {
+      "word": "ואני",
+      "start": 431.5,
+      "end": 432.8
+    },
+    {
+      "word": "מקווה",
+      "start": 432.8,
+      "end": 433.18
+    },
+    {
+      "word": "מי",
+      "start": 433.18,
+      "end": 433.36
+    },
+    {
+      "word": "שרואה",
+      "start": 433.36,
+      "end": 433.64
+    },
+    {
+      "word": "את",
+      "start": 433.64,
+      "end": 433.68
+    },
+    {
+      "word": "הסרטון",
+      "start": 433.68,
+      "end": 434.08
+    },
+    {
+      "word": "הזה",
+      "start": 434.08,
+      "end": 434.3
+    },
+    {
+      "word": "ש...",
+      "start": 434.3,
+      "end": 434.92
+    },
+    {
+      "word": "שיעזור",
+      "start": 436.2,
+      "end": 436.58
+    },
+    {
+      "word": "לך,",
+      "start": 436.58,
+      "end": 437.06
+    },
+    {
+      "word": "ויתפלא",
+      "start": 437.06,
+      "end": 437.36
+    },
+    {
+      "word": "בשבילך",
+      "start": 437.36,
+      "end": 437.8
+    },
+    {
+      "word": "ויבוא",
+      "start": 437.8,
+      "end": 438.16
+    },
+    {
+      "word": "לבקר",
+      "start": 438.16,
+      "end": 438.58
+    },
+    {
+      "word": "בשבילך.",
+      "start": 438.58,
+      "end": 439.1
+    },
+    {
+      "word": "אמן.",
+      "start": 439.04,
+      "end": 439.68
+    },
+    {
+      "word": "אמן.",
+      "start": 439.62,
+      "end": 440.34
+    },
+    {
+      "word": "אדן,",
+      "start": 440.72,
+      "end": 441.3
+    },
+    {
+      "word": "אוהבים",
+      "start": 441.3,
+      "end": 441.68
+    },
+    {
+      "word": "אותך.",
+      "start": 441.68,
+      "end": 442.08
+    },
+    {
+      "word": "תודה",
+      "start": 442,
+      "end": 442.42
+    },
+    {
+      "word": "רבה,",
+      "start": 442.42,
+      "end": 442.94
+    },
+    {
+      "word": "אתה.",
+      "start": 442.94,
+      "end": 443.32
+    },
+    {
+      "word": "באמת,",
+      "start": 443.36,
+      "end": 443.88
+    },
+    {
+      "word": "באמת",
+      "start": 443.88,
+      "end": 444.18
+    },
+    {
+      "word": "אוהבים",
+      "start": 444.18,
+      "end": 444.56
+    },
+    {
+      "word": "אותך",
+      "start": 444.56,
+      "end": 444.92
+    },
+    {
+      "word": "ו...",
+      "start": 444.92,
+      "end": 445.36
+    },
+    {
+      "word": "אני",
+      "start": 445.06,
+      "end": 446.18
+    },
+    {
+      "word": "יודע",
+      "start": 446.18,
+      "end": 446.42
+    },
+    {
+      "word": "שזה",
+      "start": 446.42,
+      "end": 446.82
+    },
+    {
+      "word": "בצב",
+      "start": 446.82,
+      "end": 447.2
+    },
+    {
+      "word": "מאוד",
+      "start": 447.2,
+      "end": 447.66
+    },
+    {
+      "word": "קשה.",
+      "start": 447.66,
+      "end": 448.26
+    },
+    {
+      "word": "אני",
+      "start": 448.1,
+      "end": 448.8
+    },
+    {
+      "word": "לא",
+      "start": 448.8,
+      "end": 448.94
+    },
+    {
+      "word": "יכול",
+      "start": 448.94,
+      "end": 449.04
+    },
+    {
+      "word": "לדמיין",
+      "start": 449.04,
+      "end": 449.92
+    },
+    {
+      "word": "כמה",
+      "start": 449.92,
+      "end": 450.38
+    },
+    {
+      "word": "קשה",
+      "start": 450.38,
+      "end": 450.66
+    },
+    {
+      "word": "זה,",
+      "start": 450.66,
+      "end": 450.88
+    },
+    {
+      "word": "באמת",
+      "start": 450.88,
+      "end": 451.12
+    },
+    {
+      "word": "אני",
+      "start": 451.12,
+      "end": 451.36
+    },
+    {
+      "word": "לא",
+      "start": 451.36,
+      "end": 451.46
+    },
+    {
+      "word": "יכול.",
+      "start": 451.46,
+      "end": 451.96
+    },
+    {
+      "word": "אבל",
+      "start": 452.44,
+      "end": 452.7
+    },
+    {
+      "word": "באמת,",
+      "start": 452.7,
+      "end": 454.42
+    },
+    {
+      "word": "שאלוהים...",
+      "start": 454.42,
+      "end": 455.48
+    },
+    {
+      "word": "את",
+      "start": 458.1,
+      "end": 458.34
+    },
+    {
+      "word": "פשוט",
+      "start": 458.34,
+      "end": 458.66
+    },
+    {
+      "word": "צריכה",
+      "start": 458.66,
+      "end": 459.1
+    },
+    {
+      "word": "להישאר",
+      "start": 459.1,
+      "end": 459.48
+    },
+    {
+      "word": "חזק",
+      "start": 459.48,
+      "end": 459.94
+    },
+    {
+      "word": "באמת",
+      "start": 459.98,
+      "end": 460.5
+    },
+    {
+      "word": "יש",
+      "start": 461.26,
+      "end": 461.48
+    },
+    {
+      "word": "לך",
+      "start": 461.48,
+      "end": 461.68
+    },
+    {
+      "word": "את",
+      "start": 461.68,
+      "end": 461.88
+    },
+    {
+      "word": "זה",
+      "start": 461.88,
+      "end": 461.96
+    },
+    {
+      "word": "אני",
+      "start": 463.02,
+      "end": 464.94
+    },
+    {
+      "word": "רשתר",
+      "start": 464.94,
+      "end": 465.4
+    },
+    {
+      "word": "מה?",
+      "start": 466.42,
+      "end": 466.78
+    },
+    {
+      "word": "אני",
+      "start": 467.2,
+      "end": 467.38
+    },
+    {
+      "word": "רשתר",
+      "start": 467.38,
+      "end": 467.92
+    },
+    {
+      "word": "אני",
+      "start": 467.52,
+      "end": 467.54
+    },
+    {
+      "word": "רשתר",
+      "start": 467.54,
+      "end": 467.92
+    },
+    {
+      "word": "אתה",
+      "start": 469.4,
+      "end": 469.5
+    },
+    {
+      "word": "רשתר",
+      "start": 469.5,
+      "end": 470.08
+    },
+    {
+      "word": "אתה",
+      "start": 470.28,
+      "end": 470.48
+    },
+    {
+      "word": "SPEAK",
+      "start": 470.48,
+      "end": 470.56
+    },
+    {
+      "word": "ENGLISH",
+      "start": 470.56,
+      "end": 470.9
+    },
+    {
+      "word": "תודה",
+      "start": 472.68,
+      "end": 473.06
+    },
+    {
+      "word": "תודה",
+      "start": 473.98,
+      "end": 474.2
+    },
+    {
+      "word": "תודה",
+      "start": 473.96,
+      "end": 474.36
+    },
+    {
+      "word": "תודה",
+      "start": 474.82,
+      "end": 475.68
+    },
+    {
+      "word": "תודה",
+      "start": 475.22,
+      "end": 475.7
+    },
+    {
+      "word": "תודה",
+      "start": 475.46,
+      "end": 475.84
+    },
+    {
+      "word": "תודה",
+      "start": 475.78,
+      "end": 476.46
+    },
+    {
+      "word": "תודה",
+      "start": 476.12,
+      "end": 476.5
+    },
+    {
+      "word": "תודה",
+      "start": 478.98,
+      "end": 479.1
+    },
+    {
+      "word": "תודה",
+      "start": 478.52,
+      "end": 479.14
+    },
+    {
+      "word": "who",
+      "start": 478.9,
+      "end": 479.18
+    },
+    {
+      "word": "is",
+      "start": 479.18,
+      "end": 479.66
+    },
+    {
+      "word": "your",
+      "start": 479.66,
+      "end": 479.78
+    },
+    {
+      "word": "dream",
+      "start": 479.78,
+      "end": 480.04
+    },
+    {
+      "word": "person",
+      "start": 480.04,
+      "end": 480.42
+    },
+    {
+      "word": "to",
+      "start": 480.42,
+      "end": 480.64
+    },
+    {
+      "word": "meet?",
+      "start": 480.64,
+      "end": 481.02
+    },
+    {
+      "word": "I",
+      "start": 481.62,
+      "end": 482.14
+    },
+    {
+      "word": "don't",
+      "start": 482.14,
+      "end": 482.42
+    },
+    {
+      "word": "know",
+      "start": 482.42,
+      "end": 482.74
+    },
+    {
+      "word": "אני",
+      "start": 484.28,
+      "end": 484.44
+    },
+    {
+      "word": "רוצה",
+      "start": 484.44,
+      "end": 484.94
+    },
+    {
+      "word": "לברשת",
+      "start": 484.94,
+      "end": 485.58
+    },
+    {
+      "word": "אני",
+      "start": 491.56,
+      "end": 491.92
+    },
+    {
+      "word": "לא",
+      "start": 491.92,
+      "end": 492.26
+    },
+    {
+      "word": "יודע",
+      "start": 492.26,
+      "end": 492.58
+    },
+    {
+      "word": "מה,",
+      "start": 492.96,
+      "end": 493.24
+    },
+    {
+      "word": "מי",
+      "start": 493.24,
+      "end": 493.34
+    },
+    {
+      "word": "את",
+      "start": 493.34,
+      "end": 493.66
+    },
+    {
+      "word": "רוצה",
+      "start": 493.66,
+      "end": 493.84
+    },
+    {
+      "word": "לברשת?",
+      "start": 493.84,
+      "end": 494.14
+    },
+    {
+      "word": "עכשיו",
+      "start": 493.4,
+      "end": 494.32
+    },
+    {
+      "word": "אני",
+      "start": 494.32,
+      "end": 494.5
+    },
+    {
+      "word": "יכול",
+      "start": 494.5,
+      "end": 494.58
+    },
+    {
+      "word": "להקרח",
+      "start": 494.58,
+      "end": 494.86
+    },
+    {
+      "word": "מי",
+      "start": 494.36,
+      "end": 495.1
+    },
+    {
+      "word": "שאת",
+      "start": 495.1,
+      "end": 495.28
+    },
+    {
+      "word": "רוצה?",
+      "start": 495.28,
+      "end": 495.66
+    },
+    {
+      "word": "מי",
+      "start": 495.72,
+      "end": 495.96
+    },
+    {
+      "word": "את",
+      "start": 495.96,
+      "end": 496.06
+    },
+    {
+      "word": "רוצה",
+      "start": 496.06,
+      "end": 496.24
+    },
+    {
+      "word": "לברש?",
+      "start": 496.24,
+      "end": 496.62
+    },
+    {
+      "word": "אני",
+      "start": 500.6,
+      "end": 501.34
+    },
+    {
+      "word": "רוצה",
+      "start": 501.34,
+      "end": 501.4
+    },
+    {
+      "word": "לברשת",
+      "start": 501.4,
+      "end": 501.56
+    },
+    {
+      "word": "יאו",
+      "start": 501.36,
+      "end": 502.04
+    },
+    {
+      "word": "יקד",
+      "start": 502.04,
+      "end": 502.18
+    }
+  ],
+  "silent": false,
+  "provider": "groq",
+  "model": "whisper-large-v3-turbo",
+  "transcribed_at": "2026-09-20T23:29:25.098Z",
+  "mean_avg_logprob": -0.399,
+  "is_translation": false
+}

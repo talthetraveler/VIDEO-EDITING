@@ -1,0 +1,273 @@
+{
+ "name": "caption-year-life-story",
+ "format": "T109 year-stamped life recap, captions + music only (refs DPPK-APD1vX, DYcuwNTMSEf)",
+ "references_used": [
+  "DPPK-APD1vX",
+  "DYcuwNTMSEf",
+  "DPHe1svk772"
+ ],
+ "title_lines": [
+  " "
+ ],
+ "flag": "none",
+ "title_hold": 0.001,
+ "cap_size": 46,
+ "music": "A:/CLAUDE WORK/reels/shorts/music/viral/Young Folks Instrumentals.mp3",
+ "src": {
+  "ecu": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+  "mia1": "A:/COPY 12/miami/all content/DJI_0192.MP4",
+  "mia2": "A:/COPY 12/miami/all content/DJI_0193.MP4",
+  "ferry": "A:/COPY 12/Greece/360 vids/temp_video_1697333166261.mp4",
+  "tur": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+  "ind": "A:/COPY 12/India/phone clips/filtered-AA109ED4-EEEC-49A7-B021-75C65CC31761.mp4",
+  "vie": "A:/COPY 12/Vietnam/iphone clips/IMG_8120.MOV",
+  "phi": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1016.MP4",
+  "jap": "A:/COPY 12/japan/iphone clips/IMG_5901.MOV",
+  "cub": "A:/COPY 12/cuba/iphone clips/IMG_7829.MP4",
+  "egy": "A:/COPY 12/Egypt/sony vidoes vlog/C0738.MP4",
+  "mon": "A:/COPY 12/a mongolia/gopro vlogf/GX012510.MP4",
+  "pak": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+  "chi": "A:/COPY 12/china/iphone clips/IMG_3656.MP4",
+  "alb": "A:/COPY 12/albania/gopro vlog/DJI_20250926002245_0109_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "ecu",
+   "in": 0.0,
+   "out": 2.8,
+   "x": 0.5,
+   "nocap": true,
+   "why": "2 years traveling the world with no money"
+  },
+  {
+   "clip": "ecu",
+   "in": 3.0,
+   "out": 5.4,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Not going to college at 17",
+   "picture": {
+    "clip": "mia1",
+    "in": 0.3,
+    "out": 2.7,
+    "x": 0.5
+   }
+  },
+  {
+   "clip": "ecu",
+   "in": 3.0,
+   "out": 5.3,
+   "x": 0.5,
+   "nocap": true,
+   "why": "My parents said no",
+   "picture": {
+    "clip": "mia2",
+    "in": 13.6,
+    "out": 15.9,
+    "x": 0.5
+   }
+  },
+  {
+   "clip": "ferry",
+   "in": 0.2,
+   "out": 2.5,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Left with two backpacks and a skateboard"
+  },
+  {
+   "clip": "tur",
+   "in": 13.9,
+   "out": 16.0,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Every hotel said no"
+  },
+  {
+   "clip": "ind",
+   "in": 0.3,
+   "out": 2.4,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Lived with a local family in India"
+  },
+  {
+   "clip": "vie",
+   "in": 0.2,
+   "out": 2.1,
+   "x": 0.15,
+   "nocap": true,
+   "why": "Above the clouds in Vietnam"
+  },
+  {
+   "clip": "phi",
+   "in": 0.3,
+   "out": 2.3,
+   "x": 0.5,
+   "nocap": true,
+   "why": "35 rides around one island"
+  },
+  {
+   "clip": "jap",
+   "in": 12.0,
+   "out": 14.3,
+   "x": 0.5,
+   "nocap": true,
+   "why": "My mom flew 20 hours to see me in Japan"
+  },
+  {
+   "clip": "cub",
+   "in": 18.8,
+   "out": 20.8,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Brought supplies to Cuba"
+  },
+  {
+   "clip": "egy",
+   "in": 2.5,
+   "out": 4.3,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Bedouins took me in"
+  },
+  {
+   "clip": "mon",
+   "in": 19.6,
+   "out": 21.4,
+   "x": 0.55,
+   "nocap": true,
+   "why": "Horse milk with nomads"
+  },
+  {
+   "clip": "pak",
+   "in": 0.6,
+   "out": 2.4,
+   "x": 0.5,
+   "nocap": true,
+   "why": "8 strangers made room for me"
+  },
+  {
+   "clip": "chi",
+   "in": 0.9,
+   "out": 2.7,
+   "x": 0.5,
+   "nocap": true,
+   "why": "Strangers became friends"
+  },
+  {
+   "clip": "alb",
+   "in": 0.4,
+   "out": 2.3,
+   "x": 0.5,
+   "nocap": true,
+   "why": "A Porsche for one video"
+  },
+  {
+   "clip": "alb",
+   "in": 12.0,
+   "out": 14.8,
+   "x": 0.5,
+   "nocap": true,
+   "why": "And I'm just getting started"
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 2.8,
+   "text": "2 years traveling the world\nwith no money",
+   "style": "recap"
+  },
+  {
+   "t0": 2.8,
+   "t1": 5.2,
+   "text": "Not going to college at 17",
+   "style": "recap"
+  },
+  {
+   "t0": 5.2,
+   "t1": 7.5,
+   "text": "My parents said no",
+   "style": "recap"
+  },
+  {
+   "t0": 7.5,
+   "t1": 9.8,
+   "text": "Left with two backpacks\nand a skateboard",
+   "style": "recap"
+  },
+  {
+   "t0": 9.8,
+   "t1": 11.9,
+   "text": "Every hotel said no",
+   "style": "recap"
+  },
+  {
+   "t0": 11.9,
+   "t1": 14.0,
+   "text": "Lived with a local family\nin India",
+   "style": "recap"
+  },
+  {
+   "t0": 14.0,
+   "t1": 15.9,
+   "text": "Above the clouds in Vietnam",
+   "style": "recap"
+  },
+  {
+   "t0": 15.9,
+   "t1": 17.9,
+   "text": "35 rides around one island",
+   "style": "recap"
+  },
+  {
+   "t0": 17.9,
+   "t1": 20.2,
+   "text": "My mom flew 20 hours\nto see me in Japan",
+   "style": "recap"
+  },
+  {
+   "t0": 20.2,
+   "t1": 22.2,
+   "text": "Brought supplies to Cuba",
+   "style": "recap"
+  },
+  {
+   "t0": 22.2,
+   "t1": 24.0,
+   "text": "Bedouins took me in",
+   "style": "recap"
+  },
+  {
+   "t0": 24.0,
+   "t1": 25.8,
+   "text": "Horse milk with nomads",
+   "style": "recap"
+  },
+  {
+   "t0": 25.8,
+   "t1": 27.6,
+   "text": "8 strangers made room for me",
+   "style": "recap"
+  },
+  {
+   "t0": 27.6,
+   "t1": 29.4,
+   "text": "Strangers became friends",
+   "style": "recap"
+  },
+  {
+   "t0": 29.4,
+   "t1": 31.3,
+   "text": "A Porsche for one video",
+   "style": "recap"
+  },
+  {
+   "t0": 31.3,
+   "t1": 34.1,
+   "text": "And I'm just getting started",
+   "style": "recap"
+  }
+ ]
+}

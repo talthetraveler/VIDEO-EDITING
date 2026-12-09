@@ -1,0 +1,240 @@
+{
+ "name": "vo-balabac-bluest-water",
+ "reference": "DfH6aLpRbQx",
+ "text": "I came to one of the most remote islands in the Philippines, and didn't expect to find the bluest water I've ever seen. This is Balabac. There were sandbars in the middle of the sea, outrigger boats lined up along the reef, and tiny islands covered in palm trees. We left our bags on the sand, and walked straight into the water. And the whole time, it looked like this.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 48,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "pops": [
+  {
+   "at": "most remote islands",
+   "text": "MOST REMOTE",
+   "color": "white",
+   "dur": 1.0,
+   "y": 430
+  },
+  {
+   "at": "the bluest water",
+   "text": "BLUEST WATER",
+   "color": "yellow",
+   "dur": 1.2,
+   "y": 1000
+  },
+  {
+   "at": "Balabac",
+   "text": "BALABAC",
+   "color": "white",
+   "dur": 1.0,
+   "y": 560
+  },
+  {
+   "at": "sandbars",
+   "text": "SANDBARS",
+   "color": "white",
+   "dur": 0.9,
+   "y": 1150
+  },
+  {
+   "at": "outrigger boats",
+   "text": "BOATS",
+   "color": "white",
+   "dur": 0.9,
+   "y": 420
+  }
+ ],
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "tail": 0.7,
+ "breaths": {},
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "This is Balabac",
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1195.MP4",
+   "in": 0.0,
+   "dur": 4.3,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "text": "I just arrived to one of"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.65,
+     "text": "the most beautiful places in the world."
+    },
+    {
+     "t0": 2.65,
+     "t1": 3.3,
+     "text": "Check this out."
+    },
+    {
+     "t0": 3.3,
+     "t1": 4.25,
+     "text": "This is unreal."
+    }
+   ]
+  },
+  {
+   "after": "covered in palm trees",
+   "clip": "A:/COPY 12/PHILLIPINES/sony clips/C0532.MP4",
+   "in": 11.4,
+   "dur": 6.5,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.3,
+     "text": "For the past three days"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.95,
+     "text": "I've been on a remote island"
+    },
+    {
+     "t0": 2.95,
+     "t1": 4.15,
+     "text": "with a group of strangers"
+    },
+    {
+     "t0": 4.15,
+     "t1": 5.5,
+     "text": "exploring the most beautiful"
+    },
+    {
+     "t0": 5.5,
+     "t1": 6.45,
+     "text": "parts of the Philippines."
+    }
+   ]
+  },
+  {
+   "after": "straight into the water",
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_5035.MP4",
+   "in": 6.7,
+   "dur": 4.75,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 2.25,
+     "text": "If you're coming to the Philippines,"
+    },
+    {
+     "t0": 2.25,
+     "t1": 3.2,
+     "text": "Balabac,"
+    },
+    {
+     "t0": 3.2,
+     "t1": 4.7,
+     "text": "this is the place you gotta visit."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0045.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "opener: aerial of a long white sandbar in turquoise water (vertical)"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0049.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: island, sandbar and reef (vertical)",
+   "at": "and didn't expect"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0066.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: palm island with a pier (vertical)",
+   "at": "This is Balabac"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1195.MP4",
+   "in": 0.0,
+   "why": "SYNC: Tal arriving, 'one of the most beautiful places in the world'"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0056.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: curved sandbar with palms (vertical)",
+   "at": "There were sandbars"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0024.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: rows of outrigger boats on the reef",
+   "at": "outrigger boats lined"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0066.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: palm island with a pier, later in the flight",
+   "at": "and tiny islands"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/PHILLIPINES/sony clips/C0532.MP4",
+   "in": 11.4,
+   "why": "SYNC: three days with a group of strangers"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0172.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial of the cove, clear water on white sand (v2: IMG_1194 was a pocket shot, skin filling the frame)",
+   "at": "We left our bags"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_5035.MP4",
+   "in": 6.7,
+   "why": "SYNC end: 'If you're coming to the Philippines, Balabac, this is the place you gotta visit'"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0045.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: the sandbar again, later in the flight",
+   "at": "And the whole time"
+  }
+ ],
+ "allow_short": true
+}

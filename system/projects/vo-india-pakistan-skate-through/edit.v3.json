@@ -1,0 +1,236 @@
+{
+ "name": "vo-india-pakistan-skate-through",
+ "text": "The Indians told me the Pakistanis would kill me. The Pakistanis told me the Indians would kill me. So I decided to skateboard straight through both of them, without any money, only relying on strangers. In India, a houseboat owner's family put me in touch with a friend in Ooty, and when I called, he said, come stay at my place. In Pakistan, I hitchhiked on a watermelon seller's bike, and we sang Adele the whole way. A driver gave me a ride, and wouldn't take my money. And a man I'd met minutes before took me home, and took me out to dinner that night. Two countries that warned me about each other, and in both, it was strangers who looked after me.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1310,
+ "cap_size": 46,
+ "cap_stroke": 3,
+ "cap_words": 4,
+ "cap_color": [
+  250,
+  232,
+  95
+ ],
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0941.MP4",
+   "in": 18.5,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal with Indian men in Nanjangud (the Indians)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803185320_0161_D.MP4",
+   "in": 0.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal with Pakistani guys on a street (the Pakistanis)",
+   "at": "the Pakistanis would kill me"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814202047_0247_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Independence Day crowd in Lahore",
+   "at": "The Pakistanis told me"
+  },
+  {
+   "clip": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0958.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal greeting a local man in India",
+   "at": "the Indians would kill me"
+  },
+  {
+   "clip": "A:/COPY 12/India/360 reframmed/temp_video_1699673249049.mp4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "India: skating down an empty highway",
+   "at": "So I decided to skateboard"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0037.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Pakistan: skating under the Passu Cones",
+   "at": "straight through both of them"
+  },
+  {
+   "clip": "A:/COPY 12/India/phone clips/IMG_2753.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "India: skating with his bags",
+   "at": "without any money"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804205103_0300_D.MP4",
+   "in": 1.5,
+   "x": 0.65,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Pakistan: towed on the skateboard behind a stranger's motorbike",
+   "at": "only relying on strangers"
+  },
+  {
+   "at": "In India, a houseboat",
+   "clip": "A:/COPY 12/India/sony clips/C0233.MP4",
+   "in": 1.0,
+   "x": 0.95,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the houseboat on the backwater"
+  },
+  {
+   "at": "put me in touch",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0528.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: Ooty, the hill town"
+  },
+  {
+   "at": "and when I called",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 100.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "aerial over Ooty on the way up (Tal's long-form, crop keeps burned captions out)"
+  },
+  {
+   "at": "come stay at my place",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0529.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone onto the hilltop estate in Ooty"
+  },
+  {
+   "at": "In Pakistan, I hitchhiked",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806224739_0535_D.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "POV from the back of the watermelon seller's bike, headlight on the night road",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806224739_0535_D.MP4",
+     "in": 6.0
+    }
+   ]
+  },
+  {
+   "at": "on a watermelon seller's bike",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806224739_0535_D.MP4",
+   "in": 6.0,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE (grinning, not speaking): Tal on the back with the seller"
+  },
+  {
+   "at": "and we sang Adele",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806225927_0537_D.MP4",
+   "in": 41.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "riding on under the street lights, the two of them side by side (faces away)"
+  },
+  {
+   "at": "A driver gave me",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250810135638_0022_D.MP4",
+   "in": 6.0,
+   "x": 0.21,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Lahore: the driver on his motorbike"
+  },
+  {
+   "at": "and wouldn't take my money",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250810135638_0022_D.MP4",
+   "in": 22.0,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the money in Tal's hand, the driver waving it off"
+  },
+  {
+   "at": "And a man I'd met",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "in": 3.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE (grinning): Tal on the skateboard holding onto the man's motorbike"
+  },
+  {
+   "at": "minutes before took me home",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804205537_0305_D.MP4",
+   "in": 4.0,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the path up to the man's house, mountains behind"
+  },
+  {
+   "at": "and took me out to dinner",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250805012200_0310_D.MP4",
+   "in": 2.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the table at dinner that night with the people he met"
+  },
+  {
+   "at": "Two countries that warned me",
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0035.MP4",
+   "in": 2.0,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Pakistan: skating under the Passu Cones"
+  },
+  {
+   "at": "and in both",
+   "clip": "A:/COPY 12/India/phone clips/filtered-AA109ED4-EEEC-49A7-B021-75C65CC31761.mp4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE (grinning, not speaking): Tal outside his host's home in Ooty"
+  }
+ ],
+ "allow_short": true
+}

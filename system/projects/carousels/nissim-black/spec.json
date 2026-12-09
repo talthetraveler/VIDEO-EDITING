@@ -1,0 +1,35 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/Nissim_3.jpg",
+   "pos": "30% 25%",
+   "kicker": "A story of faith",
+   "head": "He was raised Muslim.\n[Now he is an Orthodox Jewish rapper]",
+   "body": "*Nissim Black* grew up in Seattle as Damian Black, the son of two rappers. Raised Muslim, he became Christian at [14], then converted to Orthodox Judaism.",
+   "credit": "Portrait, 2013 · Yaminhashem / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "photo": "photos/Nissim_Black_performing_on_September_7__2026.png",
+   "pos": "50% 30%",
+   "kicker": "The beginning",
+   "head": "Before Nissim,\n[there was D. Black]",
+   "body": "Both of his parents were Seattle rappers. Performing as D. Black, *Nissim* was recording by age [13] and released his first album in 2007.",
+   "credit": "Recent photo, performing in New York, 2026 · Wikimedia Commons user उ, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/Rapper-Nissim-Black.jpg",
+   "pos": "45% 25%",
+   "kicker": "An unexpected sign",
+   "head": "A broken mic\n[came back to life]",
+   "body": "He quit music in 2011. Later, while he prayed for his sick son, a long-broken microphone began working again. *Nissim* took it as a [sign to go back].",
+   "credit": "Later photo, Uman, Ukraine, 2016 · Baalhesed / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "His search\nspanned\n[three faiths.]",
+   "body": "Today Nissim Black lives in Israel, making hip-hop about faith and being both Black and Jewish.\n\nAn honest search can lead somewhere no one expected.",
+   "size": 160
+  }
+ ]
+}

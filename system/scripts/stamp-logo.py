@@ -33,7 +33,8 @@ else:
     im = Image.new("RGBA", (box[2] - box[0] + 2 * s, box[3] - box[1] + 2 * s), (0, 0, 0, 0))
     ImageDraw.Draw(im).text((s - box[0], s - box[1]), text, font=ft, fill=(255, 255, 255, 255), stroke_width=s, stroke_fill=(0, 0, 0, 235))
 im.save(png)
-x, y = W - im.width - round(44 * k), round(96 * k)       # top right; 96 keeps it above a title that starts near y=170
+x, y = W - im.width - round(44 * k), round(float(arg("--y", "96")) * k)   # top right; 96 keeps it above a title that starts near y=170
+# --y: a pill title at titleY 130 starts at y~161, so the default 260-wide mark (92 px tall) sits ON it: use --width 170 --y 40
 a, b = arg("--from", "0"), arg("--to")
 en = f":enable='gte(t,{a})" + (f"*lt(t,{b})'" if b else "'")
 # THE OUTRO. Section 11 (approved 2026-10-21): "after he says bye, every video ends on his animated Social Accords

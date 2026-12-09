@@ -1,0 +1,359 @@
+{
+ "name": "vo-mongolia-no-money",
+ "format": "no-money-voiceover, DfUCjrqIrTL variant (VO-STYLE-SPEC appendix)",
+ "references_used": [
+  "DfUCjrqIrTL",
+  "vo-china-v5 (settings)"
+ ],
+ "text": "I visited Mongolia with no money, and this is how it went. So I messaged every car company in Mongolia, offering to make them videos, and one of them actually gave us a Porsche. So then we drove it west, toward the eagle hunters, but on the way, the car started dying, so a guy jumped in to help us get it to a shop, and it turned out he didn't even work there. So we made it all the way out west, to a family that still hunts with eagles, and at night it got so cold that we made fires out of cow dung. And then we walked up to a yurt to say hi, and it turned out to be the owner's birthday. And at our host's table, I asked if a tourist had ever been in his house before. So join me as I travel the world with no money.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "Visiting Mongolia with no money",
+ "hook_key": "MONGOLIA",
+ "hook_color": "yellow",
+ "hook_y": 420,
+ "pop_y": 900,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "pops": [
+  {
+   "at": "gave us a Porsche",
+   "text": "A FREE PORSCHE",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "toward the eagle hunters",
+   "text": "EAGLE HUNTERS",
+   "color": "white",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "out of cow dung",
+   "text": "COW DUNG FIRE",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "gave us a Porsche.",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012245.MP4",
+   "in": 6.75,
+   "dur": 4.29,
+   "why": "SYNC 1, the striking fact early (DfUCjrqIrTL's 11-cent gas at 6 s): Tal at the Porsche, 'This is the Porsche that we're getting for free, and I'm also getting paid to make videos for them' - the honest version of 'no money'. In before 'this' (6.80), out after 'them' (11.04), before 'so'",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.99,
+     "text": "This is the Porsche"
+    },
+    {
+     "t0": 0.99,
+     "t1": 1.53,
+     "text": "that we're getting for"
+    },
+    {
+     "t0": 1.53,
+     "t1": 2.53,
+     "text": "free and I'm also"
+    },
+    {
+     "t0": 2.53,
+     "t1": 3.65,
+     "text": "getting paid to make"
+    },
+    {
+     "t0": 3.65,
+     "t1": 4.29,
+     "text": "videos for them"
+    }
+   ]
+  },
+  {
+   "after": "didn't even work there.",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012340.MP4",
+   "in": 7.36,
+   "dur": 3.64,
+   "why": "SYNC 2, the turn played for the laugh: 'You're not a mechanic?' / 'No mechanic. Just helping us. I'm big boss.' In before 'You're' (7.42), out after 'boss.' (10.90)",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.0,
+     "text": "You're not a mechanic"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.3,
+     "text": "No mechanic"
+    },
+    {
+     "t0": 1.26,
+     "t1": 2.62,
+     "text": "Just helping us"
+    },
+    {
+     "t0": 2.62,
+     "t1": 3.64,
+     "text": "I'm big boss"
+    }
+   ]
+  },
+  {
+   "after": "out of cow dung.",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012435.MP4",
+   "in": 7.25,
+   "dur": 3.2,
+   "why": "SYNC 3, the cold in his voice: 'It's freezing out here. Just wrapped up in animal fur.' The NEXT line after the cow-poop sync vo-like-DWjeCATkRig used (0.34-4.25), so no repeat. Out before 'like' (10.40)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.61,
+     "text": "It's freezing out here"
+    },
+    {
+     "t0": 1.61,
+     "t1": 2.63,
+     "text": "Just wrapped up in"
+    },
+    {
+     "t0": 2.63,
+     "t1": 3.2,
+     "text": "animal fur"
+    }
+   ]
+  },
+  {
+   "after": "the owner's birthday.",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012445.MP4",
+   "in": 0.0,
+   "dur": 4.95,
+   "why": "SYNC 4, the LIVE HOLD (DfUCjrqIrTL's 6.1 s singing hold at ~80%): the yurt singing 'Happy birthday to you, happy birthday dear boss'. No VO. Out before the 'Genevieve' mishear (4.96)",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.94,
+     "text": "Happy birthday to you"
+    },
+    {
+     "t0": 1.94,
+     "t1": 4.95,
+     "text": "happy birthday dear boss"
+    }
+   ]
+  },
+  {
+   "after": "in his house before.",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012516.MP4",
+   "in": 15.4,
+   "dur": 2.9,
+   "why": "SYNC 5, the payoff in the host side's words: the translator, 'It's the first time of all time.' In before 'It's' (15.50), out at 18.30 after 'time.' (18.26), before the next question ('Does he wish...', which Groq overlaps from 17.50)",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.96,
+     "text": "It's the first time"
+    },
+    {
+     "t0": 1.96,
+     "t1": 2.9,
+     "text": "of all time"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012517.MP4",
+   "in": 0.0,
+   "dur": 4.55,
+   "why": "SYNC 6 + FACE ANCHOR 3: Tal at the table, 'This time is something I will never forget.' Groq's first pass tagged the file Kazakh; re-run with language=en. Groq writes 'forgetting', the caption reads 'forget' [CHECK by ear]",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.3,
+     "text": "This time is something"
+    },
+    {
+     "t0": 2.3,
+     "t1": 4.55,
+     "text": "I will never forget"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012247.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "why": "HOOK + FACE ANCHOR 1 + title on top: Tal grinning in the Porsche with his friends ('the trip begins') while 'I visited Mongolia with no money' is said"
+  },
+  {
+   "at": "So I messaged every",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012147.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "why": "Tal to camera the morning they waited on the car companies ('waiting for one of the companies to respond')"
+  },
+  {
+   "at": "offering to make them",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012240.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "why": "the deal shown: the quick video he made for a business, on his phone ('Look what I made for them')"
+  },
+  {
+   "at": "and one of them actually",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012245.MP4",
+   "in": 4.732,
+   "x": 0.5,
+   "why": "same take as SYNC 1, timed to run straight into it: 'right now the Porsche just arrived' (muted under the VO), Tal pointing at it",
+   "in_spec": "RUNIN:0"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012245.MP4",
+   "in": 6.75,
+   "x": 0.5,
+   "why": "SYNC 1"
+  },
+  {
+   "at": "So then we drove",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012246.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "why": "the Porsche on the steppe and Tal walking to it with his bag: setting off west"
+  },
+  {
+   "at": "but on the way",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012336.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "why": "the problem: Tal at the wheel of the car that won't go ('the car is not working so well right now')"
+  },
+  {
+   "at": "so a guy jumped",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012337.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "why": "the stranger at the wheel, Tal beside him ('this Mongolian guy who's driving the car right now')"
+  },
+  {
+   "at": "and it turned out he",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012340.MP4",
+   "in": 5.366,
+   "x": 0.5,
+   "why": "same take as SYNC 2, timed to run straight into it: Tal at the shop pointing at him ('He's not even working here, he just came to help us', muted)",
+   "in_spec": "RUNIN:1"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012340.MP4",
+   "in": 7.36,
+   "x": 0.5,
+   "why": "SYNC 2"
+  },
+  {
+   "at": "So we made it",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012428.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "why": "arriving at the eagle hunters' yurt, Tal in a fur hat with the host ('the real eagle hunters of Mongolia')"
+  },
+  {
+   "at": "a family that still",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "why": "the eagle on its cairn: 'still hunts with eagles' shown (picture only; vo-like-DWjeCATkRig used this clip's sound)"
+  },
+  {
+   "at": "and at night it",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012524.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "why": "Tal bundled in fur at the eagle hunters' camp under a grey evening sky: the cold. The fire take itself is luma 22-32 before the sync (dropped as dark), so the fire is seen only in SYNC 3"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012435.MP4",
+   "in": 7.25,
+   "x": 0.5,
+   "why": "SYNC 3, the cow-dung fire night (luma ~55)"
+  },
+  {
+   "at": "And then we walked",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012440.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "why": "walking up to the yurt, the handshake at the door ('Salam alaikum... From America')"
+  },
+  {
+   "at": "and it turned out to",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012442.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "why": "the owner's family outside their yurt at dusk, one continuous take into SYNC 4's picture"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012442.MP4",
+   "in": 3.995,
+   "x": 0.5,
+   "why": "SYNC 4 = SOUND OVER A LIT SHOT (LESSONS 185 option 3): the birthday song from GX012445 plays over the 2442 take outside, because the yurt interior is luma 9-21 in every take (2443-2447). Deliberate, not a sync error. 2442 is used only before ~9 s; children stand close by ~15 s",
+   "in_spec": "RUNOUT:3"
+  },
+  {
+   "at": "And at our host's",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012516.MP4",
+   "in": 11.757,
+   "x": 0.5,
+   "rot": "transpose=1",
+   "why": "same take as SYNC 5, timed to run straight into it: Tal at the eagle hunter's table asking the question. The camera was on its side, turned upright with transpose=1",
+   "in_spec": "RUNIN:4"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012516.MP4",
+   "in": 15.4,
+   "x": 0.5,
+   "rot": "transpose=1",
+   "why": "SYNC 5, the translator's answer"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012517.MP4",
+   "in": 0.0,
+   "x": 0.5,
+   "why": "SYNC 6, the hosts round the table as Tal says it"
+  },
+  {
+   "at": "So join me as",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012247.MP4",
+   "in": 7.0,
+   "x": 0.5,
+   "why": "FACE ANCHOR 3 + CTA, bookend to the hook: back in the Porsche ('We're ready, we're ready. Let's go'), 55 s of reel after the hook's use, never adjacent"
+  }
+ ],
+ "voice_take": "A (Tal 2026-11-10): eleven_multilingual_v2, stability 0.30, style 0.45, speed 1.05",
+ "strategy": "DfUCjrqIrTL shape: claim hook + title on shot 1 -> striking-fact sync (the free Porsche) -> the problem (car dies) answered by a stranger -> eagle hunters + cow-dung nights -> live hold (birthday song) -> payoff (first tourist ever) -> CTA repeating the claim.",
+ "style_notes": "VO-STYLE-SPEC s10 + s11 + DfUCjrqIrTL variant; kids off screen or far (PRIVATE-RULES)."
+}

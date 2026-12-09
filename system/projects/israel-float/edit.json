@@ -1,0 +1,79 @@
+{
+ "name": "israel-float",
+ "format": "no-money-interaction (formats/no-money-interaction.md) + VIRAL-PASS, ISRAEL page (Tal 2026-11-21, Risky Regg vlog). A fun place moment, not a kindness one.",
+ "why_this_one": "Reggie (Risky Reg, UK YouTuber, first time in Israel) tries floating in the Dead Sea: 'just don't get your eyes wet', he floats, 'you can't drown in this water', then the salt in the eyes ('ow, that really hurts... my eyes are watering'), and Tal ends floating: 'welcome to the Dead Sea'. Both swears (20.5 and 30.0 in 0511) are outside every beat.",
+ "title_lines": [
+  "Taking a British YouTuber",
+  "to the Dead Sea for the first time"
+ ],
+ "title_options": [
+  "pov: you can't sink in this sea"
+ ],
+ "flag": "israel",
+ "title_hold": 3.5,
+ "cap_size": 56,
+ "src": {
+  "F": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901143605_0511_D.MP4",
+  "O": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901143727_0512_D.MP4",
+  "W": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901143919_0513_D.MP4",
+  "E": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901144454_0517_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "F",
+   "in": 6.55,
+   "out": 9.6,
+   "x": 0.5,
+   "why": "hook: 'check out the floating situation. Let's see if this guy can float.' Reggie standing in the milky water"
+  },
+  {
+   "clip": "F",
+   "in": 10.25,
+   "out": 15.9,
+   "x": 0.45,
+   "why": "'He doesn't believe it. Just don't get your eyes wet. Do not get your eyes in the water.'"
+  },
+  {
+   "clip": "F",
+   "in": 16.0,
+   "out": 20.3,
+   "x": 0.5,
+   "why": "he lies back and floats (silent; the swear at 20.5 is cut)"
+  },
+  {
+   "clip": "F",
+   "in": 24.9,
+   "out": 29.7,
+   "x": 0.5,
+   "why": "'That's so weird. You can't drown in this water. This is the only place in the world you cannot drown.'"
+  },
+  {
+   "clip": "O",
+   "in": 2.2,
+   "out": 5.85,
+   "x": 0.5,
+   "why": "the sting: 'Ow! That really hurts. You go on your belly.'"
+  },
+  {
+   "clip": "E",
+   "in": 0.0,
+   "out": 5.6,
+   "x": 0.5,
+   "why": "'what happened?' 'It's so bad, it's so bad. My eyes are watering now.'"
+  },
+  {
+   "clip": "W",
+   "in": 2.9,
+   "out": 10.2,
+   "x": 0.45,
+   "why": "END: Tal floating, Reggie behind him: 'We are floating right now, in the lowest point on earth. Welcome to the Dead Sea.'"
+  }
+ ],
+ "fix": {
+  "Freddie": "Reggie"
+ },
+ "drop": [
+  "Get me my eyes wet"
+ ],
+ "note_captions": "captions.json is post-edited after autocap: F 26.5-29.7 replaced by three hand-timed lines (Groq ordered them wrong). Re-run the patch if autocap is re-run."
+}

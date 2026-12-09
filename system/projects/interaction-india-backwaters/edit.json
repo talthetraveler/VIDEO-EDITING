@@ -1,0 +1,72 @@
+{
+ "name": "interaction-india-backwaters",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Best of the houseboat days Oct 28-31 2023. The tea/pineapple invite exists only as a flattened, dark fisheye export (no raw) and the lotus boat tour has one line of talk, so neither is used. The reel is his own tour of the free yacht (phone), then the dinner on the 360 raw ('number one chef in all of India').",
+ "title": "I got paid to stay on a luxury houseboat in India 🇮🇳",
+ "title_lines": [
+  "I got paid to stay on a",
+  "luxury houseboat in India"
+ ],
+ "title_options": [
+  "pov: you make a video for a houseboat owner in India and he gives you the yacht 🇮🇳",
+  "this is my job 🇮🇳"
+ ],
+ "post_caption": "This is my job.",
+ "flag": "india",
+ "src": {
+  "ED": "A:/COPY 12/India/phone clips/ED62C619-2470-42D1-B5F9-7A3F4C61C3AA.MP4",
+  "560": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20231029_193832_00_560/aim4.mp4"
+ },
+ "beats": [
+  {
+   "clip": "ED",
+   "in": 0.0,
+   "out": 5.65,
+   "why": "hook: his face, 'this is my job, I'm sitting on a yacht'",
+   "say": [
+    "This is my job.",
+    "I'm sitting on a yacht.",
+    "I'm just taking some photos",
+    "with my camera."
+   ]
+  },
+  {
+   "clip": "ED",
+   "in": 6.3,
+   "out": 23.5,
+   "why": "three chefs, the backwaters, his own bedroom, 'luxury, you know how I do it'. Cut before the room tour tail",
+   "say": [
+    "And I am here.",
+    "I have three chefs",
+    "working for me.",
+    "And over here",
+    "I'm going through",
+    "the backwaters.",
+    "In here I have",
+    "my own private bedroom.",
+    "Luxury.",
+    "You know how I do it."
+   ]
+  },
+  {
+   "clip": "560",
+   "in": 8.4,
+   "out": 13.7,
+   "why": "dinner with the chef: 'number one chef in all of India', thank you brother. Ends warm",
+   "say": [
+    "Dinner time with",
+    "number one chef",
+    "in all of India.",
+    "Thank you brother."
+   ]
+  }
+ ],
+ "tal_notes": [
+  "2026-11-09 Opus: title from Tal's own words (brief 2026-11-07: 'getting paid to sleep on a yacht in India, the backwaters'); 'for free, for one video' was not said on camera."
+ ]
+}

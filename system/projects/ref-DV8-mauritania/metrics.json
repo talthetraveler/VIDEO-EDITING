@@ -1,0 +1,36 @@
+{
+ "total": 18.5,
+ "cuts": [
+  0.0,
+  1.5,
+  3.0,
+  4.27,
+  5.27,
+  6.5,
+  7.73,
+  9.0,
+  10.27,
+  11.5,
+  12.73,
+  14.0,
+  15.27,
+  16.5,
+  18.5
+ ],
+ "beats": [
+  " 0 KEEP C0533.MP4@1.0 1.50s luma 124 clip 20.5s hdr False | frame 1 = the pov: Tal in a local robe, laughing; title on",
+  " 1 KEEP C0524.MP4@2.0 1.50s luma 51 clip 19.5s hdr False | Mario at his truck the first night; title on",
+  " 2 KEEP C0580.MP4@8.6 1.25s luma 56 clip 10.5s hdr False | Mario grinning, Tal driving his car",
+  " 3 KEEP C0564.MP4@4.5 1.00s luma 56 clip 27.0s hdr False | driving onto the beach at night (C0561 was soft: blurdetect 11-22)",
+  " 4 KEEP C0787.MP4@10.5 1.25s luma 194 clip 62.6s hdr False | Mario driving the next day",
+  " 5 KEEP C0769.MP4@0.3 1.25s luma 164 clip 8.0s hdr False | on the back of the truck into the camel market (wide)",
+  " 6 KEEP C0831.MP4@39.5 1.25s luma 50 clip 69.1s hdr False | after the camel-milk sip",
+  " 7 KEEP IMG_3890.MP4@20.0 1.25s luma 105 clip 188.5s hdr False | making tea in a hut with a local, no shared language",
+  " 8 KEEP C0919.MP4@9.5 1.25s luma 173 clip 48.0s hdr False | Suleiman, two hours from strangers to friends",
+  " 9 KEEP C0924.MP4@3.4 1.25s luma 158 clip 22.0s hdr False | arriving in Chinguetti before sunset (in moved past a motion-blurred first frame)",
+  "10 KEEP DJI_20250316102259_0535_D.MP4@3.0 1.25s luma 122 clip 22.4s hdr False | drone: the train across the Sahara",
+  "11 KEEP DJI_20250316102605_0538_D.MP4@5.0 1.25s luma 89 clip 37.6s hdr False | 'makana, makana': laughing with the riders",
+  "12 KEEP DJI_20250316130159_0594_D.MP4@10.0 1.25s luma 112 clip 27.9s hdr False | lying on the ore, a taxi driving beside the train",
+  "13 KEEP DJI_20250316072831_0509_D.mp4@21.5 2.00s luma 130 clip 38.9s hdr False | the ending image: standing on the wagon in the Sahara"
+ ]
+}

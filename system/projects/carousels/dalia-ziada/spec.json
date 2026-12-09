@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/ziada-aish-smiling-frame.jpg",
+   "pos": "50% 20%",
+   "kicker": "A story of change",
+   "head": "She was taught that Jews were enemies.\n[Now she stands with them]",
+   "body": "*Dalia Ziada* grew up Muslim in Cairo. In 2024 she told a German newspaper: “The Jews are not our enemies. We can live together.”",
+   "credit": "Frame from a published video interview · Aish.com"
+  },
+  {
+   "photo": "photos/ziada-casual.jpg",
+   "pos": "50% 30%",
+   "kicker": "Cairo, 2000",
+   "head": "She joined anti-Israel\n[protests as a student]",
+   "body": "This was during the Second Intifada. Sermons and school textbooks, she says, had taught her that Jews were Egypt's historical enemies.",
+   "credit": "Undated personal photo, not from that period · Dalia Ziada, Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "photo": "photos/ziada-aish-portrait.jpg",
+   "pos": "50% 22%",
+   "kicker": "The turning point",
+   "head": "A burning flag\n[opened her eyes]",
+   "body": "When protesters burned the Egyptian flag, she began questioning everything. She taught herself about Israel and Arab-Israeli relations, and became a voice for Muslim-Jewish dialogue.",
+   "credit": "Later photograph, not from the protests · Aish.com"
+  },
+  {
+   "photo": "photos/ziada-aish-seated.jpg",
+   "pos": "50% 25%",
+   "kicker": "Speaking up",
+   "head": "She condemned Oct 7\n[and lost her home]",
+   "body": "Two days after 7 October 2023 she condemned Hamas. Threats and a fatwa followed. On 2 November 2023 she fled Egypt, leaving almost everything behind within five hours.",
+   "credit": "Later photograph, not from 2023 · Aish.com"
+  },
+  {
+   "final": true,
+   "head": "Jews are\nnot our\n[enemies.]",
+   "size": 170,
+   "body": "“Antisemitism came for me too,” she says. Today she calls the Jewish community her second family.\n\nIn 2024–25 she spoke at nearly 60 campuses."
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "name": "vo-cao-bang-cave-with-a-stranger",
+ "text": "A stranger I'd just met in the mountains of Vietnam took me into a cave that no tourists go to. It started at this mountain in Cao Bang, with a giant hole right through the middle. So I sat down next to an older woman outside her house, and then her son walked up to me with an idea. So we rode out on my motorbike, and he led me down a trail to this tiny hole in the rock, and when I asked how anyone ever found it, So then he squeezed through a gap, and I crawled in right after him. And on the other side, the cave just opened up. No entrance fee, no tour, just us. So then he took me to this valley. And when we got back, he sat me down for lunch, the day before the New Year. And it all started by sitting next to his mom. Follow for more.",
+ "look": "A",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "voice_take": "PENDING: coordinator's new pick (D/E/F) replaces take A before this is voiced",
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 300,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "references_used": [
+  "DWg9EfWj4_l",
+  "yt-cnmS5H2Lwiw"
+ ],
+ "pops": [
+  {
+   "at": "no tourists go to",
+   "text": "NO TOURISTS",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 300
+  },
+  {
+   "at": "Cao Bang, with",
+   "text": "CAO BANG",
+   "color": "yellow",
+   "dur": 1.2,
+   "y": 300
+  }
+ ],
+ "sfx": [
+  {
+   "at": "no tourists go to",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.15,
+   "db": -4
+  },
+  {
+   "at": "Cao Bang, with",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "inserts": [
+  {
+   "after": "to me with an idea",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8348.MOV",
+   "in": 3.3,
+   "dur": 4.4,
+   "caps": [
+    {
+     "t0": 0.3,
+     "t1": 1.0,
+     "text": "We can go"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.66,
+     "text": "Okay bro, we go for the cave?"
+    },
+    {
+     "t0": 2.66,
+     "t1": 3.32,
+     "text": "Yeah"
+    },
+    {
+     "t0": 3.32,
+     "t1": 4.38,
+     "text": "Let's go"
+    }
+   ],
+   "why": "SYNC A, the yes: the son's idea and Tal saying yes, his mother sitting in frame (a different take from V5's IMG_8346 sync). Groq stretches We 0.00-3.76, so the in at 3.30 is a guess at the onset; check the first frame's audio"
+  },
+  {
+   "after": "how anyone ever found it",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8354.MP4",
+   "in": 7.3,
+   "dur": 6.35,
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 1.7,
+     "text": "The villagers find this"
+    },
+    {
+     "t0": 1.7,
+     "t1": 4.6,
+     "text": "when they come"
+    },
+    {
+     "t0": 4.6,
+     "t1": 6.3,
+     "text": "to find snake"
+    }
+   ],
+   "why": "SYNC B, the local's own answer (Rule 0): villagers found the cave hunting snakes; in near the real onset of The (Groq stretches it 5.98-7.52), out after snake 13.60"
+  },
+  {
+   "after": "right after him",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8404.MOV",
+   "in": 0.0,
+   "dur": 5.3,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.98,
+     "text": "This local just led me"
+    },
+    {
+     "t0": 0.98,
+     "t1": 2.5,
+     "text": "into this cave right now"
+    },
+    {
+     "t0": 2.5,
+     "t1": 3.86,
+     "text": "We're about to go explore it"
+    },
+    {
+     "t0": 3.86,
+     "t1": 5.25,
+     "text": "Not many tourists come here"
+    }
+   ],
+   "why": "SYNC C, Tal inside, the stakes in his own voice; the take runs on unbroken into the next shot (the cave opening up), so no jump"
+  },
+  {
+   "after": "took me to this valley",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8415.MP4",
+   "in": 0.0,
+   "dur": 5.35,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.7,
+     "text": "I just arrived to"
+    },
+    {
+     "t0": 0.7,
+     "t1": 1.56,
+     "text": "the most beautiful place"
+    },
+    {
+     "t0": 1.56,
+     "t1": 2.4,
+     "text": "in the world"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.6,
+     "text": "I met this local guy"
+    },
+    {
+     "t0": 3.6,
+     "t1": 5.3,
+     "text": "He brought me here"
+    }
+   ],
+   "why": "SYNC D, the valley, the friend himself in frame while Tal says he brought him here"
+  },
+  {
+   "after": "the day before the New Year",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8424.MP4",
+   "in": 1.66,
+   "dur": 7.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.68,
+     "text": "You eat this for the holiday?"
+    },
+    {
+     "t0": 1.68,
+     "t1": 3.26,
+     "text": "Yeah, this is the food"
+    },
+    {
+     "t0": 3.26,
+     "t1": 4.5,
+     "text": "for the new year"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.3,
+     "text": "because tomorrow"
+    },
+    {
+     "t0": 5.3,
+     "t1": 6.98,
+     "text": "is the Tet holiday"
+    }
+   ],
+   "why": "SYNC E, the lunch: Tet food in leaves, the friend explaining tomorrow is Tet (proof of the day-before line)"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8416.MP4",
+   "in": 16.2,
+   "dur": 4.1,
+   "post": 0.25,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.2,
+     "text": "If you're coming to Vietnam"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.4,
+     "text": "you gotta check this place out"
+    },
+    {
+     "t0": 2.4,
+     "t1": 4.05,
+     "text": "and stay at his homestay"
+    }
+   ],
+   "why": "SYNC F, face anchor at the close: Tal giving back, telling people to stay at the stranger's homestay"
+  }
+ ],
+ "tail": 0.6,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8347.MP4",
+   "in": 4.0,
+   "why": "HOOK: Tal grinning next to the stranger's mother outside her house (Tal on camera per house rule; she is where the story starts)",
+   "layout": "middle"
+  },
+  {
+   "at": "It started at this",
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0978 (2).MP4",
+   "in": 1.0,
+   "why": "the mountain with the hole (a different drone clip from V5's DJI_0980/0979)"
+  },
+  {
+   "at": "So I sat down",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8347.MP4",
+   "in": 6.3,
+   "x": 0.4,
+   "why": "the older woman sitting alone outside the house"
+  },
+  {
+   "at": "and then her son",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8348.MOV",
+   "in": 1.0,
+   "x": 0.45,
+   "why": "LEAD-IN, same take as SYNC A (her, close): set in = 3.30 minus this shot's dry-run length so it runs straight into the sync"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8348.MOV",
+   "in": 3.3,
+   "x": 0.45,
+   "why": "SYNC A"
+  },
+  {
+   "at": "So we rode out",
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0985 (2).MP4",
+   "in": 1.0,
+   "why": "his motorbike crossing the meadow (drone)"
+  },
+  {
+   "at": "and he led me",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8352.MP4",
+   "in": 2.2,
+   "x": 0.6,
+   "why": "the stranger at the tiny cave mouth"
+  },
+  {
+   "at": "and when I asked",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8354.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "why": "LEAD-IN, same take as SYNC B: set in = 7.30 minus this shot's dry-run length so it runs straight into the sync"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8354.MP4",
+   "in": 7.3,
+   "x": 0.5,
+   "why": "SYNC B"
+  },
+  {
+   "at": "So then he squeezed",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8361.MP4",
+   "in": 14.0,
+   "x": 0.5,
+   "why": "the crawl through the gap (drop if the dark pass rejects it; the next shot carries the line)",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8352.MP4",
+     "in": 3.6
+    }
+   ]
+  },
+  {
+   "at": "and I crawled in",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8367.MOV",
+   "in": 1.6,
+   "x": 0.5,
+   "why": "Tal crawling in after him, torch-lit; alt = the stranger lying on the lit cave floor if the dark pass rejects it",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8381.MOV",
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8404.MOV",
+   "in": 0.0,
+   "x": 0.55,
+   "why": "SYNC C"
+  },
+  {
+   "at": "And on the other",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8404.MOV",
+   "in": 5.5,
+   "x": 0.5,
+   "why": "the same take carrying on unbroken: the cave opening up with light coming in (payoff picture)"
+  },
+  {
+   "at": "No entrance fee no",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8362.MOV",
+   "in": 5.0,
+   "x": 0.5,
+   "why": "the cave ceiling, no one else there"
+  },
+  {
+   "at": "So then he took",
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0984 (2).MP4",
+   "in": 1.0,
+   "why": "riding out to the valley (drone)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8415.MP4",
+   "in": 0.0,
+   "why": "SYNC D"
+  },
+  {
+   "at": "And when we got",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8347.MP4",
+   "in": 8.3,
+   "x": 0.45,
+   "why": "back at the house where his mother was making the food (Tal in this clip: she's making us some food right now); his face is not in frame, so no lip flap"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8424.MP4",
+   "in": 1.66,
+   "x": 0.5,
+   "why": "SYNC E"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8416.MP4",
+   "in": 16.2,
+   "why": "SYNC F"
+  },
+  {
+   "at": "And it all started",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8347.MP4",
+   "in": 4.0,
+   "why": "bookend to the hook: Tal next to his mom, on the line about her",
+   "layout": "middle"
+  }
+ ],
+ "style_notes": "single focused story; deeper than V5's route reel: the mother, the son's idea, the snake-hunters' cave, the valley, the Tet lunch, and Tal sending people to his homestay. Look A. Not voiced yet (voice on hold)."
+}

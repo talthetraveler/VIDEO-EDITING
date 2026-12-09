@@ -1,0 +1,34 @@
+{
+"name": "interaction-oman-taxi-free",
+"format": "no-money-interaction",
+"why_this_one": "Two short moments from the same day (cards 42 and 51 combined): a driver says get in, you don't have to pay anything, and a few hours later strangers hand him water shoes for free.",
+"layout": "middle",
+"title_style": "pill",
+"title": "pov: strangers in Oman keep giving you things for free 🇴🇲",
+"title_lines": ["pov: strangers in Oman keep", "giving you things for free"],
+"title_options": [
+"pov: strangers in Oman keep giving you things for free 🇴🇲",
+"get in, you don't have to pay anything 🇴🇲",
+"pov: you are a tourist in Oman 🇴🇲"
+],
+"post_caption": "Get in, you don't have to pay anything.",
+"flag": "oman",
+"title_y": 420,
+"title_hold": 0,
+"src": {
+"0355": "A:/COPY 12/oman/gopro vlog/DJI_20250815114105_0355_D.MP4",
+"0356": "A:/COPY 12/oman/gopro vlog/DJI_20250815114331_0356_D.MP4",
+"0367": "A:/COPY 12/oman/gopro vlog/DJI_20250815144748_0367_D.MP4",
+"0368": "A:/COPY 12/oman/gopro vlog/DJI_20250815144837_0368_D.MP4",
+"0369": "A:/COPY 12/oman/gopro vlog/DJI_20250815144906_0369_D.MP4"
+},
+"beats": [
+{"clip":"0355","in":0.0,"out":5.5,"why":"in the car with the driver: I got a ride with this guy, he's giving me a first ride"},
+{"clip":"0356","in":0.35,"out":11.2,"why":"the refusal told by Tal: he was like a taxi, get in, you don't have to pay anything, from the kindness of his heart"},
+{"clip":"0367","in":0.0,"out":3.4,"why":"same day, the market: size? I have big feet. The joke after it left out"},
+{"clip":"0368","in":0.0,"out":6.4,"why":"I got these water shoes, these people just hooked me up. Names after 7 s left out"},
+{"clip":"0369","in":0.0,"out":5.3,"why":"okay, free? Ah, this is good man"}
+],
+"fix": {"2km stretch": "2 km stretch"},
+"drop": []
+}

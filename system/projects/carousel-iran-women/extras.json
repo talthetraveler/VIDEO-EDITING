@@ -1,0 +1,255 @@
+{
+ "slides": [
+  {
+   "words": {
+    "img": "iran/P1_amirkabir_university_protest_2022_CCBYSA.jpg",
+    "fy": 0.55,
+    "dark": 0.7,
+    "size": 74,
+    "lines": [
+     [
+      "Under the shadow of the Islamic regime,",
+      250
+     ],
+     [
+      "Iranian women",
+      640
+     ],
+     [
+      "are not just fighting for their rights.",
+      1040
+     ]
+    ]
+   }
+  },
+  {
+   "words": {
+    "img": "iran/P7_melbourne_solidarity_2022_CCBY2.jpg",
+    "fy": 0.45,
+    "dark": 0.6,
+    "size": 74,
+    "lines": [
+     [
+      "Under the shadow of the Islamic regime,",
+      250
+     ],
+     [
+      "Iranian women",
+      640
+     ],
+     [
+      "are not just fighting for their rights.",
+      1040
+     ]
+    ]
+   }
+  },
+  {
+   "words": {
+    "img": "iran/P2_tehran_keshavarz_blvd_2022_CCBYSA.jpg",
+    "fy": 0.5,
+    "dark": 0.5,
+    "size": 70,
+    "lines": [
+     [
+      "They are fighting for their lives.",
+      110
+     ]
+    ],
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+    "logow": 620,
+    "logoy": 330,
+    "call": "Let’s start using social media for good.",
+    "cally": 1180
+   }
+  },
+  {
+   "words": {
+    "img": "iran/P7_melbourne_solidarity_2022_CCBY2.jpg",
+    "fy": 0.45,
+    "dark": 0.42,
+    "size": 70,
+    "lines": [
+     [
+      "They are fighting for their lives.",
+      110
+     ]
+    ],
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+    "logow": 620,
+    "logoy": 330,
+    "call": "Let’s start using social media for good.",
+    "cally": 1180
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "fy": 0.3,
+    "text": "I don't feel like singing today"
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "fy": 0.3,
+    "fx": 0.5,
+    "name": "Parastoo Ahmadi, singer",
+    "text": "She sang without a hijab to an empty room. She was given 74 lashes."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p05.jpg",
+    "fy": 0.3,
+    "text": "ugh, I have nothing to wear"
+   },
+   "bottom": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Rubina Aminian, 23",
+    "text": "A fashion student. Shot in the back of the head at a protest in January."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p20.jpg",
+    "fy": 0.3,
+    "text": "my sister keeps stealing my clothes",
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Taraneh & Romina Rahimi, 21",
+    "text": "Twin sisters who protested in January. One was sentenced to death, the other to 25 years."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p11.jpg",
+    "fy": 0.3,
+    "text": "I don't feel like going to practice"
+   },
+   "bottom": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "fy": 0.45,
+    "fx": 0.45,
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”"
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p06.jpg",
+    "fy": 0.3,
+    "text": "my boyfriend forgot our anniversary"
+   },
+   "bottom": {
+    "img": "iran/03_marzieh_nayeri_IHR.jpg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Marzieh Nayeri",
+    "text": "Forced to marry at 17. Hanged in August. She said she was defending herself from sexual assault.",
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p08.jpg",
+    "fy": 0.3,
+    "text": "my mom won't stop texting me"
+   },
+   "bottom": {
+    "img": "iran/09_zahra_clean.jpg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Zahra Shahbaz Tabari, 67",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”",
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "fy": 0.3,
+    "text": "I didn't get the promotion",
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/07_narges_mohammadi_VOA_PD.jpg",
+    "fy": 0.4,
+    "fx": 0.5,
+    "name": "Narges Mohammadi",
+    "text": "Won the Nobel Peace Prize. This year, Iran gave her 7.5 more years in prison."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p13.jpeg",
+    "fy": 0.3,
+    "text": "my dad is so overprotective"
+   },
+   "bottom": {
+    "img": "iran/F1_hana_face.jpg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Hana Rakan, 16",
+    "text": "Shot in the head by her own father while she slept.",
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "fy": 0.3,
+    "text": "I can't wait to see my mom this weekend"
+   },
+   "bottom": {
+    "img": "iran/F2_aylar_face.jpg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Aylar Zaherpour, 12",
+    "text": "Shot by her father with a hunting rifle for contacting her mother.",
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "tal/20_mt_hair.png",
+    "fy": 0.3,
+    "text": "I need to get my nails done",
+    "fit": true
+   },
+   "bottom": {
+    "img": "iran/F3_fatemeh_face.jpg",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Fatemeh Soltani, 18",
+    "text": "Stabbed by her father at the nail salon where she worked.",
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p18.jpg",
+    "fy": 0.3,
+    "text": "my mom keeps calling to check where I am"
+   },
+   "bottom": {
+    "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+    "fy": 0.35,
+    "fx": 0.5,
+    "name": "Nika Shakarami, 16",
+    "text": "She went to a protest and never came home. Her family learned she was dead ten days later.",
+    "fit": true,
+    "maxs": 2.0
+   }
+  }
+ ]
+}

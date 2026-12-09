@@ -1,0 +1,13 @@
+{
+ "duration": 3.4,
+ "points": [
+  {"label": "HA GIANG", "lon": 104.984, "lat": 22.823},
+  {"label": "DONG VAN", "lon": 105.361, "lat": 23.279},
+  {"label": "MEO VAC", "lon": 105.409, "lat": 23.163}
+ ],
+ "icon": "none",
+ "title": "THE HA GIANG LOOP",
+ "pad": 0.55,
+ "curve": 0.22,
+ "seed": 3
+}

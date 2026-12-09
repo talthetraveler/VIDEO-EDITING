@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond.ttf"); font-weight: 400 800; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.ttf"); font-weight: 400 800; font-style: italic; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic.ttf"); font-weight: 300 700; font-style: italic; }
+      @font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4.ttf"); font-weight: 200 900; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0d0b0a; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background-color: #0d0b0a;
+        background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 60px 60px; }
+      .clip { position: absolute; inset: 0; }
+      video.footage { width: 1080px; height: 1920px; object-fit: cover; }
+      img.footage { width: 1080px; height: 1920px; object-fit: cover; }   /* 2026-11-23: without this a landscape photo sat at natural size in the top-left, leaving a dark band at the bottom (LESSONS 249) */
+      video.footage.win { inset: auto; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; box-shadow: 0 24px 70px rgba(0,0,0,.6); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+      .dim, .solid { position: absolute; inset: 0; }
+      .dim { background: rgba(8,6,5,.55); }
+      .credit { position: absolute; left: 44px; top: 178px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .14em; color: #fff; background: rgba(0,0,0,.6); padding: 8px 10px; border-radius: 5px; }
+      .credit.lowc { top: 340px; left: 56px; }
+      .leak { position: absolute; inset: -10%; opacity: 0; mix-blend-mode: screen; background: radial-gradient(60% 80% at 30% 50%, rgba(255,214,90,.95) 0%, rgba(250,150,40,.7) 38%, rgba(250,120,30,0) 72%); }
+      .capwrap { position: absolute; left: 0; top: 65%; width: 1080px; height: 0; display: flex; justify-content: center; align-items: center; }
+      .capwrap .cap { position: static; transform: none; }
+      .qw { display: inline-block; opacity: 0; }
+      .cap-tal-quote .hl-gold { text-shadow: none; }
+      .glow { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: linear-gradient(0deg, rgba(250,204,39,.82) 0%, rgba(250,150,40,.42) 38%, rgba(250,150,40,0) 100%); mix-blend-mode: screen; }
+      .arrow { position: absolute; left: 0; top: 0; filter: drop-shadow(0 3px 6px rgba(0,0,0,.5)); }
+      .big-black { top: 47%; font: 800 270px/1 "Montserrat", sans-serif; color: #0b0b0d; letter-spacing: -0.03em; }
+      .nameblocks { position: absolute; left: 0; top: 54%; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+      .nb { display: block; background: #FACC27; padding: 14px 58px 34px; transform-origin: 0 50%; }
+      .nb i { display: block; font: 600 150px/1 "Cormorant Garamond", Georgia, serif; font-style: normal; color: #0b0b0d; }
+      .yearbox { position: absolute; left: 0; top: 520px; width: 1080px; display: flex; justify-content: center; gap: 14px; }
+      .ycol { display: block; width: 190px; height: 250px; overflow: hidden; background: #0b0b0d; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+      .ystrip { display: block; }
+      .ystrip b { display: block; height: 250px; font: 800 210px/250px "Montserrat", sans-serif; color: #FACC27; text-align: center; }
+      .vf { position: absolute; left: 150px; top: 470px; width: 780px; height: 700px; }
+      .vf .c { position: absolute; width: 90px; height: 90px; border: 7px solid #fff; }
+      .vf .tl { left: 0; top: 0; border-right: 0; border-bottom: 0; } .vf .tr { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+      .vf .bl { left: 0; bottom: 0; border-right: 0; border-top: 0; } .vf .br { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+      .vfname { position: absolute; left: 0; top: 1490px; width: 1080px; text-align: center; font: italic 500 104px/1 "EB Garamond", Georgia, serif; color: #fff; }
+      .vfsub { position: absolute; left: 0; top: 1616px; width: 1080px; text-align: center; font: 700 30px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .page { position: absolute; left: 0; top: 0; width: 1080px; padding: 230px 54px 0; color: #17171a; }
+      .meta { display: flex; justify-content: space-between; font: 600 21px/1.4 "Inter", sans-serif; letter-spacing: .16em; color: #4a4a50; padding-bottom: 20px; border-bottom: 2px solid #d9d8dc; }
+      .headline { font: 500 76px/1.14 "EB Garamond", Georgia, serif; padding: 30px 0 34px; border-bottom: 2px solid #d9d8dc; margin-bottom: 36px; }
+      .greek { height: 15px; border-radius: 4px; background: #cfced3; margin-bottom: 26px; }
+      .gap { height: 22px; }
+      .pola { position: absolute; width: 600px; padding: 26px 26px 92px; background: #fff; box-shadow: 0 18px 50px rgba(0,0,0,.32); }
+      .pola img { display: block; width: 548px; height: 411px; object-fit: cover; }
+    
+      /* Recovered 2026-10-12 from the session record after ai-story-daryl-davis/v10/index.html was lost; .wordmark, .strike, .e2 and .e3 base rules were rebuilt by eye. */
+      .who { position: absolute; left: 0; width: 1080px; text-align: center; font: 800 26px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .who span { background: rgba(8,6,5,.78); padding: 10px 16px; border-radius: 8px; }
+      .big-black { color: #0b0b0d; text-shadow: 0 0 40px rgba(250,204,39,.6); }
+      .endwrap { position: absolute; left: 0; top: 560px; width: 1080px; text-align: center; }
+      .e1 { position: relative; display: inline-block; font: 800 150px/0.98 "Inter", sans-serif; letter-spacing: -0.06em; color: #fff; }
+      .strike { position: absolute; left: -3%; top: 50%; width: 106%; height: 16px; margin-top: -8px; background: #FACC27; border-radius: 8px; transform-origin: 0 50%; }
+      .e2 { display: block; margin-top: 30px; font: 900 132px/1 "Montserrat", sans-serif; letter-spacing: -0.04em; color: #FACC27; }
+      .e3 { margin-top: 70px; font-family: "Montserrat", sans-serif; font-weight: 700; }
+      .wordmark { position: absolute; left: 722px; top: 88px; text-align: left; line-height: 1; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 2px 14px rgba(0,0,0,.75); }          /* Tal 2026-11-24 "logo top right obv": the white lines vanished on bright photos, so a firmer shadow */          /* house logo, measured on Tal's Oasis of Peace 2026-11-23 (was right-aligned 17/29/31 px) */
+      .wordmark span { display: block; font-family: "Montserrat", sans-serif; }
+      .wordmark .w1 { font-weight: 400; font-size: 22px; letter-spacing: 0.48em; color: #fff; }
+      .wordmark .w2 { font-weight: 400; font-size: 38px; letter-spacing: 0.40em; color: #fff; margin-top: 9px; }
+      .wordmark .w3 { font-weight: 700; font-size: 38px; letter-spacing: 0.39em; color: #CD9F3C; margin-top: 7px; }
+      .footage.bandbg { filter: blur(28px) brightness(0.42); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+
+      .glab { position: absolute; width: 1000px; text-align: center; font: 900 74px/1 "Montserrat", Arial, sans-serif; letter-spacing: .06em; color: #fff; text-transform: uppercase; text-shadow: 0 4px 18px rgba(0,0,0,.9), 0 0 2px #000; }
+
+      @font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf"); font-weight: 400; }
+      @font-face { font-family: "Barlow Condensed"; src: url("fonts/BarlowCondensed-BlackItalic.ttf"); font-weight: 900; font-style: italic; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .shade2 { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,0) 16%, rgba(0,0,0,0) 50%, rgba(0,0,0,.35) 78%, rgba(0,0,0,.45) 100%); }
+      .washc { background: radial-gradient(120% 90% at 50% 100%, #fff4dc 0%, #f1d9a8 45%, #d98a3a 100%); mix-blend-mode: screen; }
+      .leakx { position: absolute; inset: -20%; background: radial-gradient(55% 70% at 40% 55%, #fffbe8 0%, #ffd35a 30%, #ff6a2a 62%, rgba(200,40,60,0) 85%); mix-blend-mode: screen; }
+      .capd { position: absolute; left: 40px; top: 1150px; width: 1000px; text-align: center; font: 400 80px/1.05 "Helvetica Neue", Arial, sans-serif; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.6), 0 3px 18px rgba(0,0,0,.45); }
+      .kwd { position: absolute; left: 0; width: 1080px; text-align: center; font: 400 230px/0.9 "Anton", sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 4px 14px rgba(0,0,0,.6); white-space: nowrap; }
+      .halftone { position: absolute; inset: -40%; background-image: radial-gradient(circle, rgba(0,0,0,.95) 30%, transparent 33%); background-size: 7px 7px; transform: rotate(45deg); mix-blend-mode: multiply; opacity: .13; }
+      .leakh { position: absolute; inset: -10%; mix-blend-mode: screen; background: linear-gradient(225deg, rgba(255,255,255,1) 0%, rgba(255,248,225,.95) 18%, rgba(255,196,110,.85) 32%, rgba(255,110,60,.55) 46%, rgba(220,60,160,.28) 58%, rgba(80,120,255,.12) 68%, rgba(0,0,0,0) 80%); }
+      .whipx { position: absolute; inset: 0; backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,240,200,.35) 50%, rgba(255,255,255,0)); }
+      .cw { display: inline-block; transform-origin: 50% 70%; }
+      .cw.k { color: #FACC27; }
+      .ntag { position: absolute; left: 110px; top: 1560px; background: #f4f1ea; padding: 22px 34px 20px 34px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+      .ntag .nsq { position: absolute; left: -14px; top: -14px; width: 34px; height: 34px; background: #FACC27; }
+      .ntag b { font: 800 50px/1 "Montserrat", Arial, sans-serif; color: #111; letter-spacing: -0.01em; }
+      .ntag span { font: 600 26px/1 "Inter", Arial, sans-serif; letter-spacing: .12em; color: #666; }
+      .srctag { position: absolute; left: 40px; bottom: 130px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .12em; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.9); opacity: .85; }
+      .khead { position: absolute; left: 150px; width: 880px; top: 360px; text-align: left; font: 400 74px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.01em; color: #fff; text-shadow: 4px 4px 0 #D2AE6E, 0 8px 24px rgba(0,0,0,.5); padding: 0; }
+      .khead span { display: inline-block; margin: 0 8px; }
+      .kitem { position: absolute; left: 150px; width: 930px; top: 560px; text-align: left; font: 400 128px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.005em; color: #fff; text-shadow: 6px 6px 0 #D2AE6E, 0 10px 30px rgba(0,0,0,.45); white-space: nowrap; }
+      .punch { position: absolute; left: 150px; width: 900px; top: 360px; display: flex; flex-direction: column; align-items: flex-start; }
+      .punch .pl { font: 400 118px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.005em; color: #fff; text-transform: uppercase; text-shadow: 6px 6px 0 #D2AE6E, 0 10px 30px rgba(0,0,0,.45); transform-origin: 0 50%; margin-bottom: 14px; }
+      .punch .pbig { font-size: 250px; margin-top: 18px; }
+      .mring { position: absolute; width: 140px; height: 140px; border-radius: 50%; border: 8px solid #FACC27; box-shadow: 0 0 30px rgba(250,204,39,.6); }
+      .mlabel { position: absolute; left: 0; width: 1080px; top: 1010px; text-align: center; font: 900 64px/1 "Montserrat", Arial, sans-serif; letter-spacing: .3em; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.8); }
+      .headl { position: absolute; left: 0; width: 1080px; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+      .headl span { font: 900 46px/1 "Montserrat", Arial, sans-serif; letter-spacing: .01em; color: #0b0b0d; background: #fff; padding: 10px 18px 8px; text-transform: uppercase; }
+      .headl span:nth-child(2) { background: #FACC27; }
+      .polar { position: absolute; background: #f6f2ea; padding: 22px 22px 70px 22px; box-shadow: 0 24px 60px rgba(0,0,0,.6); transform-origin: 50% 60%; }
+      .polar img { display: block; }
+      .ptag { position: absolute; left: 0; right: 0; bottom: 16px; text-align: center; font: italic 900 40px/1 "Barlow Condensed", sans-serif; color: #222; letter-spacing: .04em; text-transform: uppercase; }
+      .side { position: absolute; top: 0; width: 540px; height: 1920px; overflow: hidden; }
+      .side img { position: absolute; left: 0; top: 0; width: 540px; height: 1920px; object-fit: cover; }
+      .sl { left: 0; } .sr { left: 540px; }
+      .sl img { filter: grayscale(.7) contrast(1.1) brightness(.85); }
+      .stint { position: absolute; inset: 0; }
+      .sl2 { background: linear-gradient(180deg, rgba(140,0,0,.28), rgba(0,0,0,.3)); }
+      .sr2 { background: radial-gradient(70% 50% at 50% 45%, rgba(255,220,120,.55), rgba(255,180,60,0) 70%); mix-blend-mode: screen; opacity: .25; }
+      .slab { position: absolute; left: 0; width: 540px; top: 300px; text-align: center; font: 400 92px/1.0 "Anton", "Montserrat", sans-serif; color: #fff; text-transform: uppercase; -webkit-text-stroke: 6px rgba(0,0,0,.8); paint-order: stroke fill; text-shadow: 0 6px 20px rgba(0,0,0,.6); }
+      .slab.gold { color: #FACC27; }
+      .sdiv { position: absolute; left: 536px; top: 0; width: 8px; height: 1920px; background: #FACC27; box-shadow: 0 0 30px rgba(250,204,39,.8); transform-origin: 50% 0; }
+      .flagw { position: absolute; left: 260px; width: 560px; filter: drop-shadow(0 18px 40px rgba(0,0,0,.6)); transform-origin: 50% 50%; }
+      .flagw svg { display: block; border-radius: 6px; }
+      .mlabel.big { font-size: 150px; letter-spacing: .08em; top: 980px; }
+      .papern { position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,.05) 1px, transparent 1px); background-size: 5px 5px; }
+      .cword { position: absolute; left: 0; width: 1080px; top: 50%; transform: translateY(-50%); text-align: center; font: 400 120px/1 "Anton", sans-serif; color: #141414; text-transform: uppercase; white-space: nowrap; }
+      .cnum { position: absolute; left: 0; width: 1080px; top: 760px; text-align: center; font: 400 210px/1 "Anton", sans-serif; color: #FACC27; text-shadow: 0 8px 30px rgba(0,0,0,.6); }
+      .clab { position: absolute; left: 0; width: 1080px; top: 1010px; text-align: center; font: 800 58px/1 "Montserrat", Arial, sans-serif; letter-spacing: .25em; color: #fff; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="41.067" data-width="1080" data-height="1920">
+      <video id="base" class="clip full" src="cut.mp4" data-start="0" data-duration="41.067" data-media-start="0" data-track-index="0" muted playsinline style="transform-origin:50% 30%"></video>
+      <div id="wp0" class="clip" data-start="1.120" data-duration="0.24" data-track-index="17"><div class="whipx" id="wpx0"></div></div>
+      <img id="ph0" class="clip full" src="img/g_rally.jpg" data-start="1.240" data-duration="4.100" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht0" class="clip" data-start="1.240" data-duration="4.100" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt0" class="clip" data-start="1.240" data-duration="4.100" data-track-index="4"><div class="srctag">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="cd1" class="clip" data-start="7.700" data-duration="1.600" data-track-index="5"><div class="solid" style="background:#DEDCDD"></div><div class="papern"></div><div class="cword" id="cw1_0" style="opacity:0;font-size:170px;color:#141414">a</div><div class="cword" id="cw1_1" style="opacity:0;font-size:283px;color:#141414">family</div></div>
+      <div id="wp1" class="clip" data-start="13.473" data-duration="0.24" data-track-index="17"><div class="whipx" id="wpx1"></div></div>
+      <img id="ph2" class="clip full" src="img/g_candles.jpg" data-start="13.593" data-duration="3.700" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht2" class="clip" data-start="13.593" data-duration="3.700" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt2" class="clip" data-start="13.593" data-duration="3.700" data-track-index="4"><div class="srctag">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="wp2" class="clip" data-start="21.447" data-duration="0.24" data-track-index="17"><div class="whipx" id="wpx2"></div></div>
+      <img id="ph3" class="clip full" src="img/g_shabbat.jpg" data-start="21.567" data-duration="3.600" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht3" class="clip" data-start="21.567" data-duration="3.600" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt3" class="clip" data-start="21.567" data-duration="3.600" data-track-index="4"><div class="srctag">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="wp3" class="clip" data-start="29.747" data-duration="0.24" data-track-index="17"><div class="whipx" id="wpx3"></div></div>
+      <img id="ph4" class="clip full" src="img/capitol.jpg" data-start="29.867" data-duration="2.640" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht4" class="clip" data-start="29.867" data-duration="2.640" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4" class="clip" data-start="29.867" data-duration="2.640" data-track-index="4"><div class="srctag">U.S. CAPITOL &middot; PUBLIC DOMAIN</div></div>
+      <div id="shade" class="clip" data-start="0" data-duration="41.067" data-track-index="2"><div class="shade2"></div></div>
+      <div id="nt" class="clip" data-start="0.400" data-duration="2.6" data-track-index="9"><div class="ntag" id="ntg"><i class="nsq"></i><b>MOSAB HASSAN YOUSEF</b><span>SON OF A HAMAS CO-FOUNDER</span></div></div>
+      <div id="hl" class="clip" data-start="0" data-duration="41.067" data-track-index="19"><div class="headl"><span>IT'S NOT A POLITICAL ALLIANCE</span><span>IT'S A FAMILY</span></div></div>
+      <div id="logo" class="clip" data-start="0" data-duration="41.067" data-track-index="20"><div class="wordmark"><span class="w1">THE</span><span class="w2">SOCIAL</span><span class="w3">ACCORDS</span></div></div>
+      <div id="cp0" class="clip" data-start="0.000" data-duration="2.360" data-track-index="10"><div class="capd">The relationship between American</div></div>
+      <div id="cp1" class="clip" data-start="2.380" data-duration="1.060" data-track-index="10"><div class="capd">Jews and</div><div class="kwd" id="kb1" style="font-size:300px;top:1262px;opacity:0">ISRAEL</div></div>
+      <div id="cp2" class="clip" data-start="3.460" data-duration="2.440" data-track-index="10"><div class="capd">is not a</div><div class="kwd" id="kb2" style="font-size:211px;top:1262px;opacity:0">POLITICAL</div></div>
+      <div id="cp3" class="clip" data-start="5.920" data-duration="1.180" data-track-index="10"><div class="capd">alliance.</div></div>
+      <div id="cp4" class="clip" data-start="7.120" data-duration="0.560" data-track-index="10"><div class="capd">It&rsquo;s a</div><div class="kwd" id="kb4" style="font-size:300px;top:1262px;opacity:0">FAMILY</div></div>
+      <div id="cp5" class="clip" data-start="9.640" data-duration="2.440" data-track-index="10"><div class="capd">When slaughtered</div><div class="kwd" id="kb5" style="font-size:211px;top:1262px;opacity:0">JIHADISTS</div></div>
+      <div id="cp6" class="clip" data-start="13.520" data-duration="2.580" data-track-index="10"><div class="capd">and wiped out 22</div></div>
+      <div id="cp7" class="clip" data-start="16.120" data-duration="1.160" data-track-index="10"><div class="capd">Jewish</div><div class="kwd" id="kb7" style="font-size:172px;top:1262px;opacity:0">COMMUNITIES</div></div>
+      <div id="cp8" class="clip" data-start="17.300" data-duration="1.020" data-track-index="10"><div class="capd">to the Jewish community</div></div>
+      <div id="cp9" class="clip" data-start="18.340" data-duration="1.360" data-track-index="10"><div class="capd">in the United</div><div class="kwd" id="kb9" style="font-size:300px;top:1262px;opacity:0">STATES</div></div>
+      <div id="cp10" class="clip" data-start="20.160" data-duration="0.960" data-track-index="10"><div class="capd">this was an attack</div></div>
+      <div id="cp11" class="clip" data-start="21.140" data-duration="1.120" data-track-index="10"><div class="capd">against their</div><div class="kwd" id="kb11" style="font-size:300px;top:1262px;opacity:0">FAMILY</div></div>
+      <div id="cp12" class="clip" data-start="22.280" data-duration="1.700" data-track-index="10"><div class="capd">against their cousins,</div></div>
+      <div id="cp13" class="clip" data-start="24.120" data-duration="1.120" data-track-index="10"><div class="capd">against their</div><div class="kwd" id="kb13" style="font-size:300px;top:1262px;opacity:0">BLOOD</div></div>
+      <div id="cp14" class="clip" data-start="25.260" data-duration="1.060" data-track-index="10"><div class="capd">Were you expecting from</div></div>
+      <div id="cp15" class="clip" data-start="26.340" data-duration="0.640" data-track-index="10"><div class="capd">the Jews in the</div></div>
+      <div id="cp16" class="clip" data-start="27.000" data-duration="0.960" data-track-index="10"><div class="capd">United States to just</div></div>
+      <div id="cp17" class="clip" data-start="27.980" data-duration="0.900" data-track-index="10"><div class="capd">watch and do</div><div class="kwd" id="kb17" style="font-size:271px;top:1262px;opacity:0">NOTHING</div></div>
+      <div id="cp18" class="clip" data-start="28.900" data-duration="1.020" data-track-index="10"><div class="capd">about it?</div></div>
+      <div id="cp19" class="clip" data-start="29.940" data-duration="0.920" data-track-index="10"><div class="capd">They can say to</div></div>
+      <div id="cp20" class="clip" data-start="30.880" data-duration="1.120" data-track-index="10"><div class="capd">their</div><div class="kwd" id="kb20" style="font-size:190px;top:1262px;opacity:0">GOVERNMENT</div></div>
+      <div id="cp21" class="clip" data-start="32.020" data-duration="1.040" data-track-index="10"><div class="capd">we want you to</div></div>
+      <div id="cp22" class="clip" data-start="33.080" data-duration="1.060" data-track-index="10"><div class="capd">help our</div><div class="kwd" id="kb22" style="font-size:271px;top:1262px;opacity:0">COUSINS</div></div>
+      <div id="cp23" class="clip" data-start="34.160" data-duration="2.600" data-track-index="10"><div class="capd">who are facing</div><div class="kwd" id="kb23" style="font-size:211px;top:1262px;opacity:0">TERRORIST</div></div>
+      <div id="cp24" class="clip" data-start="36.780" data-duration="1.020" data-track-index="10"><div class="capd">annihilation.</div></div>
+      <div id="cp25" class="clip" data-start="38.000" data-duration="1.600" data-track-index="10"><div class="capd">It&rsquo;s as legitimate as</div></div>
+      <div id="cp26" class="clip" data-start="39.620" data-duration="0.900" data-track-index="10"><div class="capd">the</div><div class="kwd" id="kb26" style="font-size:237px;top:1262px;opacity:0">UNIVERSE</div></div>
+      <audio id="aud" data-start="0" data-duration="41.067" data-track-index="30" src="mix.wav"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#wpx0", {opacity:0, xPercent:-40}, {opacity:1, xPercent:0, duration:0.12, ease:"power2.in"}, 1.120); tl.to("#wpx0", {opacity:0, xPercent:40, duration:0.12, ease:"power2.out"}, 1.240);
+      tl.fromTo("#ph0", {scale:1.0}, {scale:1.08, duration:4.100, ease:"none"}, 1.240);
+      tl.fromTo("#cw1_0", {opacity:0, filter:"blur(10px)", scale:1.08}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.07}, 8.040);
+      tl.set("#cw1_0", {opacity:0}, 8.140);
+      tl.fromTo("#cw1_1", {opacity:0, filter:"blur(10px)", scale:1.08}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.07}, 8.140);
+      tl.fromTo("#wpx1", {opacity:0, xPercent:-40}, {opacity:1, xPercent:0, duration:0.12, ease:"power2.in"}, 13.473); tl.to("#wpx1", {opacity:0, xPercent:40, duration:0.12, ease:"power2.out"}, 13.593);
+      tl.fromTo("#ph2", {scale:1.0}, {scale:1.08, duration:3.700, ease:"none"}, 13.593);
+      tl.fromTo("#wpx2", {opacity:0, xPercent:-40}, {opacity:1, xPercent:0, duration:0.12, ease:"power2.in"}, 21.447); tl.to("#wpx2", {opacity:0, xPercent:40, duration:0.12, ease:"power2.out"}, 21.567);
+      tl.fromTo("#ph3", {scale:1.0}, {scale:1.08, duration:3.600, ease:"none"}, 21.567);
+      tl.fromTo("#wpx3", {opacity:0, xPercent:-40}, {opacity:1, xPercent:0, duration:0.12, ease:"power2.in"}, 29.747); tl.to("#wpx3", {opacity:0, xPercent:40, duration:0.12, ease:"power2.out"}, 29.867);
+      tl.fromTo("#ph4", {scale:1.0}, {scale:1.08, duration:2.640, ease:"none"}, 29.867);
+      tl.fromTo("#base", {scale:1.30}, {scale:1.0, duration:0.200, ease:"power2.out"}, 0.0);
+      tl.set("#base", {scale:1.12}, 7.700);
+      tl.set("#base", {scale:1.0}, 9.433);
+      tl.set("#base", {scale:1.12}, 17.300);
+      tl.set("#base", {scale:1.0}, 20.067);
+      tl.set("#base", {scale:1.12}, 25.167);
+      tl.set("#base", {scale:1.0}, 29.867);
+      tl.set("#base", {scale:1.12}, 37.800);
+      tl.to("#base", {scale:1.1, duration:0.167, ease:"power2.out"}, 5.410);
+      tl.to("#base", {scale:1.02, duration:0.167, ease:"power2.out"}, 19.030);
+      tl.to("#base", {scale:1.02, duration:0.167, ease:"power2.out"}, 26.970);
+      tl.to("#base", {scale:1.12, duration:0.167, ease:"power2.out"}, 28.870);
+      tl.to("#base", {scale:1.1, duration:0.167, ease:"power2.out"}, 33.650);
+      tl.to("#base", {scale:1.0, duration:0.167, ease:"power2.out"}, 35.870);
+      tl.to("#base", {scale:1.02, duration:0.167, ease:"power2.out"}, 39.770);
+      tl.fromTo("#ntg", {clipPath:"inset(0 100% 0 0)"}, {clipPath:"inset(0 0% 0 0)", duration:0.2, ease:"power2.out"}, 0.400); tl.to("#ntg", {opacity:0, duration:0.15}, 2.820);
+      tl.set("#hl .headl", {opacity:0}, 7.650); tl.set("#hl .headl", {opacity:1}, 9.300);
+      tl.fromTo("#kb1", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 3.020);
+      tl.fromTo("#kb2", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 5.420);
+      tl.fromTo("#kb4", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 8.120);
+      tl.fromTo("#kb5", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 9.780);
+      tl.fromTo("#kb7", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 16.500);
+      tl.fromTo("#kb9", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 19.040);
+      tl.fromTo("#kb11", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 21.660);
+      tl.fromTo("#kb13", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 24.600);
+      tl.fromTo("#kb17", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 28.620);
+      tl.fromTo("#kb20", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 31.040);
+      tl.fromTo("#kb22", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 33.660);
+      tl.fromTo("#kb23", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 35.880);
+      tl.fromTo("#kb26", {opacity:0, filter:"blur(14px)", scale:1.12}, {opacity:1, filter:"blur(0px)", scale:1, duration:0.067}, 39.780);
+      tl.to({}, { duration: 0.01 }, 41.057);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

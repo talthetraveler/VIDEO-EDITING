@@ -1,0 +1,178 @@
+{
+ "name": "mont-drone-only-indonesia",
+ "frame_io_name": "INDONESIA FROM ABOVE.mp4",
+ "format": "formats/country-template-reels.md, recipe 5 (DeyXUv9uY4k cinematic Vietnam, measured; Dfl6Fw9Mt5a one-shot drone pull-back as the alternative)",
+ "references_used": [
+  "DeyXUv9uY4k",
+  "Dfl6Fw9Mt5a"
+ ],
+ "bpm": 128,
+ "look": "film",
+ "band": 1.5,
+ "dark_floor": 40,
+ "music": {
+  "mood": "cinematic, deep bass and a drum fill into the burst, ~128 BPM; the reference may have none (Tal: 'possibly without the bass or music'), so a quiet bed is also fine",
+  "bpm": 128,
+  "beat_grid_needed": true,
+  "note": "8 slow shots of 0.9-2 s then 17 shots of 0.47 s (one beat), like DeyX (slow to 11.2 s then bursts). Letterbox 3:2 band as in the reference."
+ },
+ "title_style": null,
+ "beats": [
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0381.MP4",
+   "in": 2,
+   "hb": 4,
+   "why": "Nusa Penida Kelingking cove"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0467.MP4",
+   "in": 2,
+   "hb": 6,
+   "why": "Rinjani crater lake"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0431.MP4",
+   "in": 1,
+   "hb": 4,
+   "why": "Lombok waterfall aerial"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0430.MP4",
+   "in": 10,
+   "hb": 8,
+   "why": "waterfall, slow descent"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0699.MP4",
+   "in": 3,
+   "hb": 8,
+   "why": "Bromo crater smoke"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0475.MP4",
+   "in": 8,
+   "hb": 7,
+   "why": "Rinjani rim above clouds"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0676.MP4",
+   "in": 4,
+   "hb": 6,
+   "why": "Bromo crater edge"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0752.MP4",
+   "in": 2,
+   "hb": 9,
+   "why": "Tumpak Sewu falls: the last slow one before the drop"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0696.MP4",
+   "in": 5,
+   "hb": 2,
+   "why": "Bromo crater wall"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0692.MP4",
+   "in": 2,
+   "hb": 2,
+   "why": "Bromo ridge"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0750.MP4",
+   "in": 1,
+   "hb": 2,
+   "why": "Tumpak Sewu base"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0693.MP4",
+   "in": 6,
+   "hb": 2,
+   "why": "Bromo stairs from above, crowd tiny"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0674.MP4",
+   "in": 1,
+   "hb": 2,
+   "why": "crater edge"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0753.MP4",
+   "in": 4,
+   "hb": 2,
+   "why": "falls in mist"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0377.MP4",
+   "in": 6,
+   "hb": 2,
+   "why": "Kelingking wide"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0759.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "falls and jungle"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0387.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "Kelingking beach"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0410.MP4",
+   "in": 4,
+   "hb": 2,
+   "why": "black surf"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0764.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "valley mist"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0580.MP4",
+   "in": 10,
+   "hb": 2,
+   "why": "rice terraces"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0553.MP4",
+   "in": 5,
+   "hb": 2,
+   "why": "village from above"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0455.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "Rinjani crater ridge"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0442.MP4",
+   "in": 2,
+   "hb": 2,
+   "why": "waterfall close"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0698.MP4",
+   "in": 2,
+   "hb": 2,
+   "why": "Bromo smoke"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0443.MP4",
+   "in": 10,
+   "hb": 2,
+   "why": "waterfall, walker at the foot"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0459.MP4",
+   "in": 5,
+   "hb": 10,
+   "why": "closing ridge, held"
+  }
+ ]
+}

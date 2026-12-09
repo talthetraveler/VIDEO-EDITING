@@ -1,0 +1,108 @@
+{
+ "name": "interaction-maasai-three-lions",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A Maasai man in the dark says he killed three lions, shows his family on a phone, and ends with 'my home, your home, one' and a fist bump.",
+ "title": "A Maasai man killed three lions, then invited me home 🇹🇿",
+ "title_lines": [
+  "A Maasai man killed three lions,",
+  "then invited me home"
+ ],
+ "title_options": [
+  "pov: a Maasai man says he killed three lions, then invites you home 🇹🇿",
+  "my home, your home, one 🇹🇿"
+ ],
+ "post_caption": "My home, your home, one.",
+ "flag": "tanzania",
+ "src": {
+  "6044": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6044.MP4"
+ },
+ "beats": [
+  {
+   "clip": "6044",
+   "in": 0.95,
+   "out": 12.05,
+   "why": "opens on his face mid-sentence; the lions question and the answer, with the family photo",
+   "say": [
+    "You kill three lions?",
+    "Three lions",
+    "Me, group, with papa",
+    "Maasai",
+    "Your tribe?",
+    "And this, you?",
+    "Yeah"
+   ]
+  },
+  {
+   "clip": "6044",
+   "in": 14.45,
+   "out": 18.8,
+   "why": "family, then his answer about home",
+   "say": [
+    "This, your family?",
+    "Yes",
+    "Your home"
+   ]
+  },
+  {
+   "clip": "6044",
+   "in": 19.9,
+   "out": 23.7,
+   "why": "the ask and the welcome: one unit",
+   "say": [
+    "~I go",
+    "~to your home?",
+    "Yeah, come",
+    "No problem?",
+    "No problem"
+   ]
+  },
+  {
+   "clip": "6044",
+   "in": 34.2,
+   "out": 37.2,
+   "why": "the payoff line",
+   "say": [
+    "My home is your home",
+    "One"
+   ]
+  },
+  {
+   "clip": "6044",
+   "in": 37.2,
+   "out": 40.2,
+   "zoom": 1.25,
+   "y": 0.35,
+   "why": "punch-in on 'one, me, you, one' and the fist bump",
+   "say": [
+    "Me? You?",
+    "One"
+   ]
+  },
+  {
+   "clip": "6044",
+   "in": 43.7,
+   "out": 46.4,
+   "nocap": true,
+   "why": "ends on the laughing"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "6044",
+   "t0": 17.2,
+   "t1": 18.4,
+   "text": "My family's home.\nMaasai."
+  },
+  {
+   "clip": "6044",
+   "t0": 20.0,
+   "t1": 21.8,
+   "text": "I go to your home?"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "name": "interaction-happy-around-the-world",
+ "format": "no-money-interaction (compilation)",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Four strangers in Vietnam, Mauritania, Vietnam and China answer what makes them happy; none says money. One answer each, strongest (Tan, then Peter) third and fourth. Philippines IMG_0701 (face never on screen), Mongolia GX012514 (camera on the yurt ceiling and the answer is the translator's), Mauritania C0786 (blurred profile in a moving car) were dropped.",
+ "title": "I asked strangers around the world what makes them happy",
+ "title_lines": [
+  "I asked strangers around the world",
+  "what makes them happy"
+ ],
+ "title_options": [
+  "pov: you ask strangers in 3 countries what makes them happy, and nobody says money",
+  "nobody said money: what makes strangers happy around the world"
+ ],
+ "post_caption": "Nobody said money.",
+ "flag": "none",
+ "src": {
+  "8047": "A:/COPY 12/Vietnam/iphone clips/IMG_8047.MOV",
+  "0945": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0945.MP4",
+  "8207": "A:/COPY 12/Vietnam/iphone clips/IMG_8207.MOV",
+  "3733": "A:/COPY 12/china/iphone clips/IMG_3733.MP4"
+ },
+ "beats": [
+  {
+   "clip": "8047",
+   "in": 75.5,
+   "out": 79.35,
+   "x": 0.5,
+   "y": 0.3,
+   "why": "Hung, Hmong homestay host, Vietnam: hook. Customers coming to his home make him happy",
+   "say": [
+    "I'm very happy.",
+    "Customer good,",
+    "~customer good",
+    "~money",
+    "No."
+   ],
+   "hdr": true
+  },
+  {
+   "clip": "8047",
+   "in": 79.35,
+   "out": 81.55,
+   "x": 0.3,
+   "y": 0.15,
+   "why": "punch-in on 'no money because I very happy'",
+   "say": [
+    "No money,",
+    "because I",
+    "very happy."
+   ],
+   "hdr": true,
+   "zoom": 1.25
+  },
+  {
+   "clip": "0945",
+   "in": 13.2,
+   "out": 19.25,
+   "x": 0.32,
+   "y": 0.3,
+   "why": "Mauritania desert (2018): family and his job. Wide Sony frame cropped to him",
+   "say": [
+    "What's making",
+    "you happy?",
+    "Yeah,",
+    "first thing,",
+    "my family.",
+    "Second thing,",
+    "my job."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 130.45,
+   "out": 134.5,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "Tan, homestay worker, Vietnam: little money, it makes him happy",
+   "say": [
+    "And it doesn't matter,",
+    "little money,",
+    "it makes you happy?",
+    "Yeah,",
+    "little money."
+   ],
+   "hdr": true
+  },
+  {
+   "clip": "3733",
+   "in": 45.15,
+   "out": 48.3,
+   "x": 0.4,
+   "y": 0.4,
+   "why": "Peter, 64, cycling around the world, China",
+   "say": [
+    "I may have the",
+    "cheapest breakfast",
+    "in the world,"
+   ]
+  },
+  {
+   "clip": "3733",
+   "in": 48.3,
+   "out": 50.5,
+   "x": 0.4,
+   "y": 0.35,
+   "why": "the end: punch-in on the line",
+   "say": [
+    "but I have a",
+    "million dollar view."
+   ],
+   "zoom": 1.25
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/zar-topsecret-comedy-club.png",
+   "pos": "50% 25%",
+   "kicker": "A story of teamwork",
+   "head": "A Jewish creator and a Muslim creator teamed up.\n[They are helping Afghan girls learn]",
+   "body": "*Zar the Star* and *Chef Tova* are New York creators who joined the [Haq Foundation], which works to get Afghan girls into schools abroad.",
+   "credit": "Photo: Zar the Star, via Top Secret Comedy Club"
+  },
+  {
+   "photo": "photos/zar-haq-team.jpg",
+   "pos": "50% 22%",
+   "kicker": "Meet Zar",
+   "head": "She was born in Tajikistan.\n[Now she is a New York comedian]",
+   "body": "*Zar the Star* was born to an Afghan father and raised in Toronto. She is Muslim, and she co-founded the [Haq Foundation] for Afghan girls.",
+   "credit": "Photo: The Haq Foundation (team page)"
+  },
+  {
+   "photo": "photos/tova-haq-team.jpg",
+   "pos": "50% 22%",
+   "kicker": "Meet Tova",
+   "head": "She is a Jewish chef from New York.\n[She became the foundation's voice]",
+   "body": "*Chef Tova* cooks, jokes and shares Jewish life online. As the foundation's spokesperson, she has met the girls and [raised money] for their schooling.",
+   "credit": "Photo: The Haq Foundation (team page)"
+  },
+  {
+   "photo": "photos/girls-classroom-2002.jpg",
+   "pos": "50% 52%",
+   "kicker": "Why it matters",
+   "head": "2.4 million Afghan girls\n[can't go to school]",
+   "body": "Afghanistan is the only country on earth that bars girls from secondary school. UNESCO counts [2.4 million] girls excluded over five years of Taliban rule.",
+   "credit": "Archival photo, 2002 — not taken during the ban · Alejandro Chicheri / World Food Programme"
+  },
+  {
+   "photo": "photos/haq-hyde-park-protest.jpg",
+   "pos": "50% 40%",
+   "kicker": "What they built",
+   "head": "Together they raised\n[over $30,000 for the girls]",
+   "body": "The foundation they work with reports [10 girls] already accepted to schools abroad, five of them in Hungary, and 100+ girls in weekly classes.",
+   "credit": "Haq Foundation event, Hyde Park, London, July 2026 — attendees, not the founders · The Haq Foundation"
+  },
+  {
+   "final": true,
+   "head": "Two faiths.\nOne goal.\n[Every girl\nlearns.]",
+   "size": 150,
+   "body": "Haq means a right. Zar and Tova believe education is one."
+  }
+ ]
+}

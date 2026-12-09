@@ -1,0 +1,158 @@
+{
+ "name": "vo-indonesia-no-plan-muslim",
+ "text": "What happens when you land in a Muslim country during Ramadan with no plan and no money? My first evening in Bali, I saw men sitting on the ground, sharing food. I opened the gate. They were breaking the fast. One of them handed me a plate. A driver waved at me and called me Messi. Kids ran out at night to say salam. A family waved us into their home and fed us on the floor. I ended up with a little boy on my shoulders. That's what no plan looks like in a Muslim country. Strangers become family.",
+ "gap_max": 0.4,
+ "gap_in": 0.22,
+ "breaths": {
+  "That's what no plan": 1.0
+ },
+ "shots": [
+  {
+   "clip": "A:/COPY 12/indonesia/sony clips/IMG_4585.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "during Ramadan",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/indo-np/photo_2573.mp4",
+   "in": 0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "with no plan",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2926.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "My first evening",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/indo-np/photo_2572.mp4",
+   "in": 0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "sharing food",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/indo-np/photo_2573.mp4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.3
+  },
+  {
+   "at": "They were breaking",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/indo-np/photo_2572.mp4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.25
+  },
+  {
+   "at": "One of them handed",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_5438.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "A driver waved",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2594.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "called me Messi",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2594.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.25
+  },
+  {
+   "at": "Kids ran out",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_3286.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "A family waved",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1627.MP4",
+   "in": 1.5,
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": "and fed us",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1630.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "I ended up",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1637.MP4",
+   "in": 3.5,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "on my shoulders",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1637.MP4",
+   "in": 7.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.25
+  },
+  {
+   "at": "That's what no plan",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_5440.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": "Strangers become",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1637.MP4",
+   "in": 9.0,
+   "x": 0.6,
+   "y": 0.5
+  }
+ ],
+ "pops": [
+  {
+   "at": "Ramadan",
+   "text": "RAMADAN",
+   "color": "yellow"
+  },
+  {
+   "at": "Messi",
+   "text": "MESSI"
+  },
+  {
+   "at": "shoulders",
+   "text": "SHOULDERS"
+  },
+  {
+   "at": "become family",
+   "text": "FAMILY",
+   "color": "yellow"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "kind": "sting",
+   "off": 0
+  },
+  {
+   "at": "That's what no plan",
+   "kind": "thud",
+   "off": -0.1
+  }
+ ]
+}

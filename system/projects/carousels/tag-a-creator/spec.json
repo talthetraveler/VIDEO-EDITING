@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/loay-alshareef.jpg",
+   "pos": "55% 30%",
+   "kicker": "Voices that bring people together",
+   "head": "These creators speak up against all forms of hate.\n[Tag one you follow]",
+   "body": "They grew up on different sides of old divides. Now they use their platforms to build bridges and spread positivity.",
+   "credit": "Loay Alshareef · courtesy, via Jewish Insider"
+  },
+  {
+   "photo": "photos/luai-ahmed.jpg",
+   "pos": "50% 30%",
+   "kicker": "Luai Ahmed",
+   "head": "He grew up in Yemen.\n[Now he speaks out against hate]",
+   "body": "*Luai Ahmed* is a Yemeni-Swedish journalist and creator. He talks openly about unlearning the hatred of Jews he grew up around.",
+   "credit": "Courtesy · The Jerusalem Post"
+  },
+  {
+   "photo": "photos/jonathan-elkhoury.jpg",
+   "pos": "62% 30%",
+   "kicker": "Jonathan Elkhoury",
+   "head": "His family fled Lebanon.\n[Now he speaks up for minorities]",
+   "body": "*Jonathan Elkhoury* is a Lebanese Christian who grew up in Haifa. He speaks about minority rights, LGBTQ+ inclusion and honest conversation.",
+   "credit": "2019 · Jewish Journal"
+  },
+  {
+   "photo": "photos/abraham-hamra.jpg",
+   "pos": "50% 18%",
+   "kicker": "Abraham Hamra",
+   "head": "He is a Syrian Jew and a former refugee.\n[He posts in three languages]",
+   "body": "*Abraham Hamra* speaks Hebrew, Arabic and English online, and says Jews from Arab lands should not stay silent.",
+   "credit": "Headshot · The Israel Connection podcast"
+  },
+  {
+   "photo": "photos/dalia-ziada.jpg",
+   "pos": "50% 20%",
+   "kicker": "Dalia Ziada",
+   "head": "She was taught that Jews were enemies.\n[Now she stands with them]",
+   "body": "*Dalia Ziada* is an Egyptian writer who has spoken at nearly 60 campuses, calling for Muslims and Jews to live together.",
+   "credit": "Frame from a published interview · Aish.com"
+  },
+  {
+   "photo": "photos/taryn-thomas.jpg",
+   "pos": "50% 25%",
+   "kicker": "Taryn Thomas",
+   "head": "She changed her mind in public.\n[She lost friends and kept going]",
+   "body": "*Taryn Thomas* was a pro-Palestine activist at Stanford. Now she speaks about Black-Jewish solidarity and listening to the other side.",
+   "credit": "Jerusalem, later photograph · supplied"
+  },
+  {
+   "final": true,
+   "head": "Tag a\ncreator\n[below.]",
+   "size": 170,
+   "body": "Who do you follow that speaks up against all forms of hate and spreads positivity?\n\nTag them in the comments."
+  }
+ ]
+}

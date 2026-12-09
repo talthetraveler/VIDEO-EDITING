@@ -1,0 +1,105 @@
+# Hanukkah - why Muslims are lighting it too. AI explainer, V1, 2026-12-05 (Hanukkah 2026: sundown 4 Dec -> nightfall 12 Dec).
+# Tal: "a high quality AI explainer video about Hanukkah ... how Muslims around the world are also lighting Hanukkah ... the darkness
+# and spreading light and the story of Hanukkah". Research + sources: A:/CLAUDE WORK/hanukkah/RESEARCH.md, clips.md; facts: script.md.
+# Flags on every country named (Tal's notes on Birhan, Nvidia, Flight 1073). Look: Tal's Arno captions (CAPLOOK arno, middle of frame), real news footage of each lighting, public-domain art for the history.
+# Sensitivities (RESEARCH.md): no Bondi attack, no Ahmed al-Ahmed (pending charge), no politicians' signing footage, no Nasrallah
+# shot (CBN 2017 1:44-1:50), never a political flag.
+C = "A:/CLAUDE WORK/hanukkah/clips/"
+BAH = C + "bahrain_jews_muslims__FNKF6nG1zvk.mp4"      # Bahrain palace, 24 Dec 2016 (re-upload; landscape 10-30 s)
+BAHF = C + "bahrain_king_full__sDR8jDw0sc0.mp4"        # same night, vertical phone video pillarboxed in 16:9 (Gruntig.net mark bottom)
+UAE = C + "uae_ambassador_citizens__rGv85t3Kc-g.mp4"   # ILTV: UAE Ambassador Yousef Al Otaiba lights, Dec 2020
+KHI = C + "ammwec_2022__KIYf76pyTWM.mp4"               # Frere Hall, Karachi, 20 Dec 2022 (AMMWEC's own video)
+BURJ = C + "burj_khalifa_2020__H_xG7XMaJQ4.mp4"        # menorah under the Burj Khalifa, Dec 2020
+KOTG = C + "cbn_gulf_delegation_kotel__ScANDVT2HiA.mp4" # Emirati + Bahraini visitors light at the Western Wall, Dec 2020 (CBN)
+JLM = C + "jlm_jewish_quarter__7aNAt2MnQPU.mp4"        # Jerusalem Old City: hanukkiot outside the doors, Dec 2020
+KOT = C + "kotel_hanukkah__hOW9Tgr6_Yk.mp4"            # Western Wall menorah, Dec 2017
+TLV = C + "telaviv_eighth__ZmZnjZj6VwA.mp4"            # Tel Aviv, 8th night 2021, close flames
+def V9(x0, w=405, h=720, y=0): return f"crop={w}:{h}:{x0}:{y}"          # 9:16 out of a 1280x720 clip
+LOOK = "deploy"
+CAPLOOK = "arno"
+GOLD = "#E0B056"
+VOICE = "JBFqnCBsd6RMkjVDRZzb"      # George
+SPEED = 1.1
+L = [("h1", "A king in Bahrain hosted it."),
+     ("h2", "An ambassador from the Emirates lit it."),
+     ("h3", "A Muslim cleric in Pakistan lit candles for it."),
+     ("h4", "So why are Muslims lighting Hanukkah candles?"),
+     ("n1", "It starts over two thousand years ago, in a very dark time."),
+     ("n2", "A Greek king, Antiochus, banned Jewish practice and defiled the Temple in Jerusalem."),
+     ("n3", "A small family of priests, the Maccabees, fought back, and won the Temple back."),
+     ("n4", "Tradition says they found one jar of pure oil, enough for one day. It burned for eight."),
+     ("n5", "That's Hanukkah. Each night, one more light, in the window, so everyone outside can see it."),
+     ("n6", "And now, people outside are lighting it too."),
+     ("n7", "In Bahrain, the King hosted Hanukkah, and Bahrainis danced with Hasidic Jews."),
+     ("n8", "In Dubai, a menorah stood under the tallest building in the world. And the Emirates' ambassador lit his own."),
+     ("n9", "In London, imams lit the candles beside rabbis."),
+     ("n10", "One of them said our job is not only to be light, but to convince the world that light is real.")]
+ON = {"ot": (UAE, [(11.1, 20.1)], (11.1, 20.1), "crop=586:440:347:20")}          # Otaiba: "This year, I'm lighting the Hanukkah candles with you at the same time the Jewish community and the UAE are lighting their Hanukkah candles. Now that is peace."
+BITELANG = {}
+CLIPS = {"dance": (BAH, 18.0, 23.6, 1.0, "crop=853:640:240:70"),               # Bahrainis in shemagh + Hasidim dancing, menorah on the table
+         "dance2": (BAH, 24.0, 29.8, 1.0, "crop=853:640:280:70"),   # the same night, more of the circle dance
+         "karachi": (KHI, 60.5, 64.6, 1.0, "crop=560:420:70:30"),   # Frere Hall steps, everyone holding candles, the cleric in the middle
+         "kotg": (KOTG, 0.3, 6.0, 1.0, V9(600)),                     # Gulf visitors and rabbis, torch lit at the Western Wall
+         "burj": (BURJ, 0.2, 5.0, 1.0, "crop=270:480:300:0"),         # menorah at the foot of the Burj Khalifa, tilt up
+         "burj2": (BURJ, 16.0, 20.0, 1.0, "crop=640:480:107:0"),     # kippah and ghutra at one dinner table
+         "alley": (JLM, 2.0, 9.0, 1.0, V9(440)),                     # hanukkiot in glass boxes outside the front doors, Old City
+         "alley2": (JLM, 36.0, 42.0, 1.0, V9(440)),
+         "kotel": (KOT, 2.0, 8.0, 1.0, "crop=270:480:185:0"),        # the big menorah at the Western Wall
+         "flames": (TLV, 266.0, 271.0, 1.0, V9(440)),                # close menorah flames, 8th night
+         "otb": (UAE, 11.1, 20.1, 1.0, "crop=586:440:347:20")}       # Otaiba, the second half of his line in sync
+SEQ = [("h1", .05), ("h2", .05), ("h3", .10), ("h4", .25), ("n1", .15), ("n2", .15), ("n3", .15), ("n4", .20), ("n5", .25),
+       ("n6", .15), ("n7", .15), ("n8", .20), ("ot", .30), ("n9", .15), ("n10", .30)]
+WHO = {"ot": "YOUSEF AL OTAIBA &middot; UAE AMBASSADOR TO THE US, 2020"}
+TEXT = {
+    "h1": "A king in *Bahrain | hosted it.",
+    "h2": "An ambassador | from *the Emirates | lit it.",
+    "h3": "A Muslim cleric | in *Pakistan | lit candles for it.",
+    "h4": "So why are Muslims | lighting *Hanukkah candles?",
+    "n1": "It starts | over *2,000 years ago, | in a very | dark time.",
+    "n2": "A Greek king, | Antiochus, | banned | Jewish practice | and defiled | the *Temple | in Jerusalem.",
+    "n3": "A small family | of priests, | the *Maccabees, | fought back, | and won | the Temple back.",
+    "n4": "Tradition says | they found | one jar | of pure oil, | enough | for *one day. | It burned | for eight.",
+    "n5": "That's Hanukkah. | Each night, | one more *light, | in the window, | so everyone outside | can see it.",
+    "n6": "And now, | people outside | are *lighting it too.",
+    "n7": "In *Bahrain, | the King | hosted Hanukkah, | and Bahrainis | danced | with Hasidic Jews.",
+    "n8": "In *Dubai, | a menorah stood | under the tallest | building | in the world. | And the Emirates&rsquo; | ambassador | lit his own.",
+    "ot": "This year, | I&rsquo;m lighting | the Hanukkah candles | with you | at the same time | the Jewish community | and the UAE | are lighting | their Hanukkah candles. | Now that is *peace.",
+    "n9": "In *London, | imams | lit the candles | beside rabbis.",
+    "n10": "One of them said | our job is | not only | to be light, | but to convince | the world | that light | is *real.",
+}
+ILTV = "ILTV &middot; DEC 2020"
+CREDIT = {"X": "", "V": ""}
+BITECREDIT = {"ot": ILTV}
+PC = {"paper.jpg": "", "01b_antiochus4_tetradrachm_munich.jpg": "COIN OF ANTIOCHUS IV &middot; ARCHAIOPTIX, CC BY-SA 4.0",
+      "02b_jerusalem_taken_by_antiochus_engraving.jpg": "ENGRAVING, 1690 &middot; RIJKSMUSEUM", "03c_dore_mattathias_appeals_to_refugees.jpg": "GUSTAVE DOR&Eacute;, 1866",
+      "04c_dore_judas_pursues_timotheus.jpg": "GUSTAVE DOR&Eacute;, 1866", "07a_oil_lamps_hellenistic_herodian.jpg": "OIL LAMPS OF THE ERA &middot; GARY TODD, CC0",
+      "05c_lilien_chanuka_candles_1903.jpg": "E. M. LILIEN, 1903"}
+for c_, cr_ in [("dance", "BAHRAIN, 2016"), ("dance2", "BAHRAIN, 2016"), ("karachi", "KARACHI, 2022 &middot; AMMWEC"),
+                ("kotg", "WESTERN WALL, 2020 &middot; CBN NEWS"), ("burj", "DUBAI, 2020 &middot; LRYTAS.TV"), ("burj2", "DUBAI, 2020 &middot; LRYTAS.TV"),
+                ("alley", "JERUSALEM OLD CITY"), ("alley2", "JERUSALEM OLD CITY"), ("kotel", "WESTERN WALL NEWS"),
+                ("flames", "TEL AVIV, 2021"), ("otb", ILTV)]:
+    PC[f"{c_}.mp4@0"] = cr_
+# The history chapter uses public-domain art (A:/CLAUDE WORK/hanukkah/art/, ART.md) - filled in below once chosen.
+ART = {}
+PLAN = [
+    ("h1", [(1, "V", "dance.mp4@0", "band", "cuts:cut_bh")]),
+    ("h2", [(1, "V", "b_ot_0.mp4@0", "band", "cuts:cut_ae")]),
+    ("h3", [(1, "V", "karachi.mp4@0", "band", "cuts:cut_pk")]),
+    ("h4", [(.5, "V", "flames.mp4@0", 50, ""), (.5, "V", "kotel.mp4@0", 50, "")]),
+    ("n1", [(1, "P", "paper.jpg", 50, "geo:JERUSALEM")]),
+    ("n2", [(.4, "P", "01b_antiochus4_tetradrachm_munich.jpg", 50, ""), (.6, "P", "02b_jerusalem_taken_by_antiochus_engraving.jpg", "band", "")]),
+    ("n3", [(.5, "P", "03c_dore_mattathias_appeals_to_refugees.jpg", 50, ""), (.5, "P", "04c_dore_judas_pursues_timotheus.jpg", 50, "")]),
+    ("n4", [(.55, "P", "07a_oil_lamps_hellenistic_herodian.jpg", 50, ""), (.45, "P", "05c_lilien_chanuka_candles_1903.jpg", "band", "")]),
+    ("n5", [(.5, "V", "alley.mp4@0", 50, ""), (.5, "V", "alley2.mp4@0", 50, "")]),
+    ("n6", [(1, "V", "kotg.mp4@0", 50, "")]),
+    ("n7", [(.55, "V", "dance2.mp4@0", "band", ""), (.45, "V", "dance.mp4@2.5", "band", "cuts:cut_bh")]),
+    ("n8", [(.55, "V", "burj.mp4@0", 50, "cuts:cut_ae"), (.45, "V", "burj2.mp4@0", "band", "")]),
+    ("ot", [(1, "V", "b_ot_0.mp4@0", "band", "")]),
+    ("n9", [(1, "P", "paper.jpg", 50, "geo:LONDON cuts:cut_gb")]),
+    ("n10", [(.5, "V", "karachi.mp4@1", "band", ""), (.5, "V", "flames.mp4@1", 50, "")]),
+    ("end", [(1, "V", "kotel.mp4@1", 50, "z1.5")]),
+]
+GEO = {"JERUSALEM": {"box": (25, 50, 22, 42), "view0": (38, 32, 22), "view1": (35.2, 31.8, 5.0), "lines": [],
+                     "hl": [], "labels": [("JERUSALEM", 35.23, 31.78, 66)]},
+       "LONDON": {"box": (-14, 12, 44, 62), "view0": (-2, 53, 26), "view1": (-0.6, 51.6, 9.0), "lines": [],
+                  "hl": [("countries.geojson", "NAME", "United Kingdom")], "labels": [("LONDON", -0.12, 51.5, 66), ("UNITED KINGDOM", -2.5, 54.6, 52)]}}

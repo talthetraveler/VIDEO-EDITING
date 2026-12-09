@@ -1,0 +1,120 @@
+{
+  "built": "2026-11-23T16:44:28.286Z",
+  "total_s": 64.19,
+  "out": "SERIES_INTRO_V1_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "5d7ca023-9393-4da3-a2d2-7d9f1842842a",
+      1.66,
+      8.59,
+      0.5,
+      "HOOK: When people hear the word Israel they only think about war. That's all you see on social media.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "764ed7b5-cad8-46ab-b9f7-5d75f05ff1d8",
+      0.78,
+      13.56,
+      0.5,
+      "After hitchhiking through Pakistan, Jordan, Egypt, ~50 countries with no money... stopped hiding I was Jewish, moved to Israel",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "d0fef070-d114-4c56-a056-8888388a8260",
+      3.96,
+      13.18,
+      0.5,
+      "For the past year, videos that reached nearly a billion views. Not about politics, about people's stories.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "14730a67-a75f-4b02-984a-231408e4c7ff",
+      7.45,
+      10.4,
+      0.5,
+      "He jumps into frame: Most people do not know.",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "3fb72076-a51a-4520-b542-ca35b3ff1e8b",
+      2.84,
+      5.9,
+      0.5,
+      "The first cell phone was created by a Jewish person, and",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "3fb72076-a51a-4520-b542-ca35b3ff1e8b",
+      5.9,
+      7.26,
+      0.5,
+      "...Google. (punch-in, his note)",
+      null,
+      {
+        "nocap": true,
+        "keep": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "manual": true,
+        "y": 0.4
+      }
+    ],
+    [
+      "e00b458b-ea7e-4c7d-8dce-fc3f8fde0d0d",
+      45.82,
+      51.18,
+      0.5,
+      "And even the polio vaccine was created by the Jewish people.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "e00b458b-ea7e-4c7d-8dce-fc3f8fde0d0d",
+      61.95,
+      70.25,
+      0.5,
+      "Today Israel has just 10 million people and more than 2,000 AI startups building technology that saves lives",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "add0986d-0dd3-427a-9d47-c6176ddc219e",
+      5.62,
+      19.85,
+      0.5,
+      "But no one sees this on social media. New series: the stories behind the startup founders, the volunteers, the people making this country better",
+      null,
+      {
+        "nocap": true
+      }
+    ]
+  ],
+  "sig": "[\"dn-2\",null,null,\"vertical\",false,false,null,null,\"karaoke\",0.67,null,10,false,null,null,null,null,null,74,{},null]",
+  "captions": []
+}

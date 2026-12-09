@@ -1,0 +1,12 @@
+{
+ "duration": 4.9,
+ "points": [
+  {"label": "ULAANBAATAR", "lon": 106.92, "lat": 47.92},
+  {"label": "ÖLGII", "lon": 89.97, "lat": 48.97}
+ ],
+ "icon": "none",
+ "title": "MONGOLIA",
+ "pad": 0.45,
+ "curve": 0.18,
+ "seed": 5
+}

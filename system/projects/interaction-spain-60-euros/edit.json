@@ -1,0 +1,35 @@
+{
+ "name": "interaction-spain-60-euros",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal alone on camera, moved to tears: he made a restaurant a video in exchange for free food, and the owner tipped him 60 euros. One take, cash in his hand at 0:10. The unclear 'settled my confirm' line is cut.",
+ "title": "I made a free video for a restaurant in Spain and the owner tipped me 60 euros",
+ "title_lines": [
+  "I made a free video for a restaurant in",
+  "Spain and the owner tipped me 60 euros"
+ ],
+ "title_options": [
+  "pov: you offer a restaurant in Spain a free video and they tip you",
+  "He tipped me 60 euros for a free video"
+ ],
+ "post_caption": "Put yourself out there. You never know what's going to happen.",
+ "flag": "spain",
+ "src": {
+  "2457": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2457.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2457", "in": 0.48, "out": 27.95,
+   "why": "the ask, the yes, the 60 euros, 'I'm about to cry', put yourself out there",
+   "say": ["I arrived to a restaurant.", "I told him I'll make them a video", "in exchange for free food", "and they said yes.", "I showed him the video", "and he loved it so much.", "He just paid me", "60 euros right now.", "I'm about to cry.", "That's never happened to me.", "He just gave me a tip", "of 60 euros", "because he loved the video so much", "and he loved what I was doing.", "So I'm making this video right now.", "So if you're watching this,", "it's your time", "to put yourself out there.", "I'm not trying to be motivational,", "but I'm just trying to be honest.", "Put yourself out there.", "Go to new experiences.", "You never know", "what's going to happen."]
+  },
+  {
+   "clip": "2457", "in": 32.95, "out": 35.7,
+   "why": "ends on 'the first time it's happened to me'",
+   "say": ["This is insane.", "This is the first time", "it's happened to me."]
+  }
+ ]
+}

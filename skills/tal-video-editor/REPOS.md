@@ -26,11 +26,16 @@ turn, with a verified status, or it has not been dealt with.**
 | `daymade/claude-code-skills` -> `youtube-downloader` | **in the toolbox, `--info` verified 2026-10-08** (`skills/toolbox/youtube-downloader/`). A wrapper round yt-dlp, which was already here (`system/bin/yt-dlp.exe` 2026.08.19) and pulled every interview for the story reels. |
 | `Alisa0808/vox-director` | **registered 2026-10-08, NOTHING RUN: needs a paid Atlas Cloud key that is not here.** Only the ffmpeg/Pillow stages are local. See below | `toolbox/vox-director/` (not loadable, on purpose) |
 | `nateherkai/herk-edit-kit` | **installed 2026-10-21, cut stage and cards WORK with no key** - 406 motion cards, all landscape 1920x1080 (none vertical); its only transcriber uploads to ElevenLabs and was not run. See below | `skills/toolbox/herk-edit-kit/` (not loadable, on purpose; own `node_modules`) |
-| `nextwork-projects/ai-video-editor-cooked` | **cloned 2026-10-21, measure + cut stages verified with ZERO keys; posting path (Zernio) present and never run; renderer not installed.** Median shot length matches ours to +-0.02 s; raw cut count 20-25% high on flash/whip transitions. Its retake finder assumes ONE speaker. See below | `skills/toolbox/ai-video-editor-cooked/` (not loadable), run with `AI_EDITOR_HOME=<clone>/.home` |
+| `nextwork-projects/ai-video-editor-cooked` | **updated 2026-11-15 to `6dd1e1a` (Nov 14) and FULLY installed: venv, faster-whisper small, Remotion renderer, motion tools (hyperframes 0.8.155, gsap 3.14.2), cutout model; `setup.py doctor` all ok, warm-up rendered a test frame.** Kept NOT loadable (no `/plugin install`, no launcher on PATH): its trigger "edit my video" collides with tal-video-editor. Posting path (Zernio) never run. Median shot length matches ours to +-0.02 s; raw cut count 20-25% high on flash/whip transitions. Its retake finder assumes ONE speaker. See below | `skills/toolbox/ai-video-editor-cooked/` (not loadable), run with `AI_EDITOR_HOME=<clone>/.home` |
 | `tenfoldmarc/video-edit-skill` | **installed 2026-10-21, runs end to end with zero keys; its signature move (words behind the head) silently FAILS on iPhone HDR/HLG sources unless the A-roll is retagged/tone-mapped to BT.709 first.** Works on SDR. See below | `skills/toolbox/video-edit-skill/` (clone `3f01f2e`, own `.venv`, not loadable) |
 | `hypit-ai/hypit` | **installed 2026-10-21, local path WORKS with no key**: own clip + WhisperX words + word-anchored captions, rendered locally (~6 min for 13.8 s). Its headline "clone a viral video" job generates people/voices/B-roll through PAID services; none run or connected. See below | `skills/toolbox/hypit/` (not loadable), `node skills/toolbox/hypit/bin/hypit.mjs` |
 | `remotion-dev/remotion`, `heygen-com/hyperframes` | **already installed** (Remotion 4.0.520 in `system/`, HyperFrames CLI 0.8.181). The PDF's three Effect-of-the-Day prompts now run on the Remotion one: `system/scripts/effect.mjs` | `system/src/effects/` |
 | `talthetraveler/VIDEO-EDITING` | **this repo** | - |
+| `mutonby/openshorts` (MIT) | **installed 2026-11-26, moment picker WORKS through Groq with no Gemini key; its clip times are unreliable (8 of 15 hooks fell outside their own clip)**. Ranks for outrage, so on a heated podcast its top picks are exactly what Tal must never post. Full render path not run (Linux/Docker-built). See "Podcast moment pickers" at the end | `system/vendor/mutonby-openshorts` (own `.venv`), driver `_tal/openshorts_pick.py` |
+| `mohitagw15856/pm-claude-skills` -> `clip-factory` | **vetted, prompt-only, the best METHOD of the four** (arc-first ranking + honesty gate). Nothing to install. See end | `system/vendor/mohitagw15856-pm-claude-skills/skills/clip-factory/SKILL.md` |
+| `social-media-skills/skills` -> `captions-and-clipping` | **vetted, prompt-only, reference**: tool landscape (Opus Clip, Submagic, CapCut) and "virality score is a hint" | `system/vendor/social-media-skills-skills/skills/captions-and-clipping/` |
+| `lemomo-ai/lemo-opuscar` v2.0.0 (`8ca0dd8`) | **installed 2026-12-05 as a LOADABLE skill, every tier, works with no key.** Draws films entirely in code (100 styles). Cannot touch footage; image-generation styles need Codex CLI (not here). Security read clean. See "Lemo-Opuscar as a skill" at the end | `/lemo-opuscar` (`skills/lemo-opuscar/`, our wrapper), library `A:/CLAUDE WORK/repos/lemo-opuscar` |
+| `danvega/skills` | **vetted, NOT runnable**: every video skill calls Dan Vega's private `vedit` tool (`/Users/vega/...`), not in the repo. Two rules worth keeping | `system/vendor/danvega-skills/` |
 
 **Handed to his Tab, Oct 2026: installed and tested 2026-10-30.** Every repo, its verdict and its number are in "The Tab handoff repos" at the end of this file. Winners: `claude-youtube-editor` (word-synced SFX), `lemo-opuscar` (code-drawn inserts), `p5.brush` (hand-drawn marks), `beat-synced-edit` with our patch (cut to the beat). **`obi19999/smart-video-reframe` is a malware lure: never download it.**
 Tal, 2026-10-30, on outside reel-cloning services (n8n + Apify, Media.io, HookClone): not needed, Hypit covers it.
@@ -815,6 +820,15 @@ gold key word. On a two-person street clip its retake finder flagged the STRANGE
 pause trim clipped "doing?". **Reach for it to measure a new reference (a second instrument). Never to cut his
 conversations. Never `post`.**
 
+**2026-11-15, Tal: "GOOD TO INSTALL".** Pulled from `ce6ab73` to `6dd1e1a`: the upstream now has a CapCut-style browser
+editor (timeline, Properties panel, text looks, volume lines) driven by Claude Code. Installed everything with
+`AI_EDITOR_HOME=<clone>/.home PYTHONUTF8=1 python plugins/ai-editor/skills/setup/scripts/setup.py install-all`, then
+`setup.py motion` and `setup.py doctor` (all ok, 39 GB free on C: after). The whole clone is gitignored (`.gitignore:83`).
+Left off on purpose: the `nextwork-editor` launcher and `/plugin install ai-editor@nextwork` (both make "edit my video"
+route to it instead of his editor), Gemini/ElevenLabs keys in its `.home/.env` (optional; his ElevenLabs credits are for
+VO), CrisperWhisper (non-commercial licence), Modal / Lambda / GitHub-Actions cloud renders. The browser editor itself
+has not been opened here yet.
+
 ## hypit-ai/hypit — installed 2026-10-21, LOCAL PATH WORKS (no key); generation needs paid services
 
 | | |
@@ -1137,3 +1151,295 @@ All in `A:\CLAUDE WORK\repos\`, Python venvs in `venvs\`, 3.7 GB, cloned with ho
 | `lcy362/agnes-video-generator` (MIT) | text to generated multi-scene video, for shots he doesn't have | `AGNES_API_KEY`, and prompts go to Agnes's servers. Tal has said AI shots must not look like AI, and never a real person's face |
 
 Tal adds keys himself. The interaction reels, his proven format, need none of these.
+
+## Match-cut repos (Tal, 2026-11-09: "if any of these help you can use them")
+
+All four cloned (no hooks run) to `system/tools/vendor/<repo>/src/` and READ before anything ran. No malware signs in any: no obfuscation, no install-time downloads, no credential reads. Nothing installed system-wide.
+
+| repo | verdict | notes |
+|---|---|---|
+| `Netflix/matchcut` | **vetted safe; the repo itself is NOT runnable here, its idea is implemented in our wrapper `system/tools/matchcut-rank.py`, installed and validated** | The repo is research evaluation code only (xgboost / sklearn / metric-learning over a 3 GB pre-computed embedding tarball on Google Drive, conda env pinned to Python 3.7 / torch 1.10). It has no shot segmentation, no video reading, no embedding extraction. What it taught us: CLIP was the best frame encoder, motion needs its own signal. The wrapper uses that |
+| `TextMatchCut/TextMatchCut` | **vetted safe, not installed** | Go/Wails desktop app (Windows `.exe` on its Releases page) plus a browser version at textmatchcut.github.io. Makes text-lock videos from typed text; calls ffmpeg from PATH; optional Gemini/OpenAI key for text only. Code only shells out to ffmpeg and explorer. Not for match-cutting footage. No Go toolchain built. If wanted, use the web version, or the Release exe after Tal agrees to a download |
+| `lrdcxdes/text-match-cut` | **vetted safe, not installed** | Local Flask app (127.0.0.1:5000) + `text_effect.py`: Pillow + moviepy make a text match cut. Mistral API optional, random text if no key. Would need `pip install Flask Pillow moviepy numpy matplotlib` in its own venv. Same text-only job as above |
+| `PardoAlejo/MatchDiffusion` | **vetted safe, CANNOT run here** | Generates match-cut videos from two text prompts with CogVideoX / Stable Diffusion. Code hard-codes `.to("cuda")` and needs a large NVIDIA GPU and a Hugging Face login. Generative, not for his footage |
+
+### `system/tools/matchcut-rank.py` (works, CPU)
+
+```
+python -I system/tools/matchcut-rank.py A.mp4 "B.mp4@2.0-6.5" C.mp4@-4 --top 10 [--edge 0.5] [--weights 0.6,0.25,0.15] [--json]
+```
+Clip spec is `PATH` or `PATH@IN-OUT` seconds. It looks at A's last 0.5 s against B's first 0.5 s, for every ordered pair, and prints the best. Score = CLIP ViT-B/32 image similarity (0.6) + 24x24 luma layout correlation (0.25) + optical-flow direction/speed agreement (0.15). Frame sampling and flow run in system python (numpy, cv2); CLIP runs in `system/tools/sd-venv` via `matchcut-embed.py` (torch CPU; weights `openai/clip-vit-base-patch32` from the HF cache, loaded with `use_safetensors=True` because that torch is 2.5 and refuses `.bin`). Cost: about 1m50s for 9 clips (long or 4K sources are slow to seek; the first run with 4K C0507 was far slower), so rank a shortlist, not 300 clips.
+
+**Validation (LESSONS 53):** `IMG_0187.MP4@10-14` then `@14-18` (same clip, the second picks up exactly where the first stops) among 8 decoys including three more spans of the same room. The true continuation ranked #1 of 72 ordered pairs, with the highest CLIP cosine (0.946) and layout (0.98). Margin over the best decoy is thin (0.819 vs 0.806), because decoys from the same room look alike, so it separates different scenes well and same-room spans only narrowly. The motion term misled the first run (true pair got 0 for "static vs moving" and fell to #4); fixed by making static-vs-moving 0.25 and cutting motion weight. That tuned on this same test, so treat the weights as a reasonable default, not proof. It is a candidate finder: look at the top few yourself.
+
+
+## ai-virality-predictor (123angmish) - INSTALLED 2026-11-12, VERDICT: DO NOT USE TO RANK REELS
+
+- **What it claims:** ML virality score for short video (FastAPI + OpenCV + librosa + HistGradientBoosting). **What it is:** a `LinearRegression` pickled on 10,000 SYNTHETIC rows whose target is a hand-written weighted sum of the same features (`backend/dataset_loader.py`). No real engagement data. librosa and HistGradientBoosting are not used at runtime.
+- **Install path:** `.tools/ai-virality-predictor` (venv `.venv`, backend deps installed, frontend `npm install` done; the frontend points at the author's hosted Render API, so never use it). Backend answers `/docs` and `/api/v1/model-status` locally (tested on port 8765, stopped).
+- **Run (local, no upload):** `.tools/ai-virality-predictor/.venv/Scripts/python .tools/ai-virality-predictor/score_local.py <file.mp4> [...]` (`score_local.py` is ours; calls the extractor and model directly).
+- **Safety:** read all of `backend/`, `deploy.sh`, both Dockerfiles, requirements. No obfuscation, telemetry, keys, or curl/wget (only apt-get in Dockerfile). Only network code is optional `yt_dlp` metadata for a URL, never hit by the file path. `pickle.load` of the shipped model: opcodes inspected, only sklearn LinearRegression and numpy globals. Frontend defaults to the author's hosted API, which would upload videos. Harmless oddity: an `ai-webguard-challenge` token file in the frontend.
+- **Validation (20 s static gray silent control, 1080x1920):** liked: china-one-dollar-meal 44.1, mongolia-yak-breakfast 42.5, pak-hotel-deal 45.2, vo-china-v5 58.7. Weak: dakhla-engine-room 40.7, kidnapped-mauritania 43.3, west-africa 43.9. Control 34.1. Liked mean 47.6 vs weak 42.6 is within noise; three of the four liked reels score at or below west-africa. Only the control is lower, because it has no motion.
+- **Why it cannot discriminate:** only motion (first 300 frames), cut rate, aspect, duration and brightness are measured. `audio_rms_energy`, `transcript_wpm`, `text_overlay_ratio`, `color_vibrancy` are hardcoded constants for every file; the video summary and scene text are canned. It rewards frame-difference motion, which punishes calm face-led conversation, our best material.
+
+## Lightricks/LTX-2 (and the "free-video-generator" topic list), 2026-11-15: NOT installed, measured why
+Tal pasted the GitHub topic list "free-video-generator" ("choose one that's best, to download that's free"), then named Morphic, Wan, LTX Video, HunyuanVideo and https://github.com/Lightricks/LTX-2.
+- **Best of them: LTX-2** (Lightricks, Apache-2.0, ~10k stars, pushed 2026-11-12). Wan 2.2 (Apache-2.0, ~18.7k stars) is the other serious one.
+- **This laptop cannot run either.** GPU = RTX 3050 Ti Laptop, **4 GB VRAM**; RAM 17 GB; C: 38 GB free. The smallest LTX-2.5 transformer is 17.4 GB (nvfp4), the usual one 39.1 GB. Wan 2.2 TI2V-5B is listed for 24 GB+ cards; even Wan 2.1 1.3B wants 8.19 GB VRAM.
+- The only thing that might fit is the old LTX-Video 2B distilled (0.9.8) with CPU offload: slow, low-res, untested here.
+- Skip the rest of that list: the NSFW / "uncensored" ones, "Clip-Studio-Paint" (a download-bait repo), the YouTube account managers / auto-uploaders, the Agnes wrappers (need an Agnes API account) and copies of each other (samdev5338 is a copy of lcy362).
+
+## Agnes AI video for B-roll shots (`system/scripts/ai-shot.py`), 2026-11-15: built, NOT yet producing
+Tal: "for the shots ... where I'm scrolling through a computer ... you can just find B-rolls, or you can just generate with AI."
+`python system/scripts/ai-shot.py "<shot>" <out.mp4> [--seconds 4-12] [--wide] [--image <first-frame URL>]` uses his free
+`AGNES_API_KEY`, runs on Agnes's servers (the laptop's 4 GB GPU doesn't matter), and asks for 9:16 720P.
+- `agnes-video-v2.0` is gone ("temporarily unavailable"). The free model is now `agnes-video-2.5-flash` with a NEW request
+  shape: `mode` ("text" / "keyframe" with `first_frame`), `seconds` as a string "4"-"12", `size` "720P", `aspect_ratio` "9:16";
+  width/height are forbidden. Poll `GET /v1/videos/{id}`. Read from lcy362/agnes-video-generator (`core/api/agnes_video.py`).
+- **Every submit for a full hour (13:33-14:33 UTC) came back `503 video_queue_full`.** No clip has been made yet, so the
+  output (and the 9:16 sideways defect that repo warns about) is unverified. `agnes-video-2.5` (non-flash) was not tried:
+  it may not be free.
+- Until a clip comes back and has been looked at, missing shots use real B-roll or the HyperFrames graphic kit
+  (memory missing-shots-graphics).
+
+## deepbeepmeep/WanGP (Wan2GP), 2026-11-23: NOT installed, measured why
+Tal pasted https://github.com/deepbeepmeep/WanGP and two copies of it (`opendreamnet/Wan2GP`, `Decentralised-AI/Wan2GP`) and asked whether they generate video for free without a strong GPU.
+- **Free: yes.** It's open source, and the models it runs (Wan 2.1/2.2, Hunyuan, LTX) are free to download. Nothing is paid per clip.
+- **"Low VRAM" means about 6 GB at the floor, and only for some models** (its own README: "as low as 6 GB of VRAM is sufficient for certain models"). This laptop has **4 GB** (RTX 3050 Ti) and 15.8 GB RAM, so it's below the stated minimum. Even the smallest Wan 1.3B wants about 8 GB (see the LTX-2 entry above). It would most likely fail or crawl.
+- **Install only the original deepbeepmeep repo if it's ever used.** The other two are third-party copies, and a repo copy here has been malware before (smart-video-reframe, 2026-10-30).
+- Where it does help: on a machine or cloud GPU with 8-24 GB. Free AI pictures here today come from the Agnes image API (`ai-story-kit/gen.py`, worked 2026-11-23).
+
+## Video-prompting skills (4 repos), 2026-11-24: INSTALLED to `skills/toolbox/`, prompt-writing only
+Tal pasted four repos: "this should just improve my video prompting." Each file was read before copying; no hidden instructions,
+no commands run at install. All MIT/Apache. They sit in `toolbox/` (NOT loadable): their triggers ("generate a video", "video
+prompt") would collide with editing requests.
+- `toolbox/video-prompting/` (Square-Zero-Labs, Apache-2.0, 2026-11-11): per-model guides (Seedance 2.0/2.5, Veo 3, LTX-2.x,
+  MiniMax H3, Wan 2.2, Ovi) + **character sheets for a consistent face across shots** (`references/workflows/character-sheets.md`).
+  The best of the four for us. Rule it adds: never put model name, duration or aspect ratio inside the prompt text.
+- `toolbox/seedance2-prompting/` (dexhunter, MIT, 2026-09-19): Seedance 2.0 `@` reference syntax, camera vocabulary, time-segmented
+  prompts for 10 s+, templates (drama, product, montage).
+- `toolbox/ai-ad-prompt-guide/` (Creatify-AI, MIT, 2026-03-03): SLCT (Subject, Lighting, Camera, Technical), hallucination
+  prevention, camera-move list, the pass-cubed check. **Its Part 3 is Creatify's paid API: never used.**
+- `toolbox/deerflow-video-generation/` (bytedance/deer-flow, MIT, only this skill folder taken, not the framework): structured
+  JSON prompt + `scripts/generate.py` for Veo/MiniMax via `GEMINI_API_KEY`. **Not run**: paid per clip; OpenArt is the generator.
+How to use: write each AI shot with `video-prompting` (model guide + character sheet) and check it against
+`assets/references/openart-prompts-2026-11-24/PROMPT-ANATOMY.md`; generate through OpenArt with Gemini Flash (LESSONS 255).
+
+## Podcast moment pickers (Tal, 2026-11-26: "it should help you choose best moments")
+Four repos for picking the best moments of a long podcast. All cloned `--depth 1` with hooks off to
+`system/vendor/<owner>-<repo>/` and READ before anything ran. Smoke test on a real long source:
+Mosab Hassan Yousef on *Being Jewish* with Jonah Platt (YouTube `qGjfN5iXPNw`, 50:07, audio only, in
+`system/vendor/_smoke/`), transcribed once with Groq `whisper-large-v3` (6,041 words with timings, 5
+calls of 10 min) by `system/vendor/mutonby-openshorts/_tal/groq_transcribe.py`. The same transcript fed every tool.
+
+**Security, all four: no malware signs.** No obfuscation, no long encoded blobs, no `eval`/`exec`, no
+`shell=True`, no browser-cookie, wallet or credential reads. The only `curl | sh` lines are in Dockerfiles
+and Linux box scripts never run here. Notes per repo below.
+
+### `mutonby/openshorts` (MIT, `be28b3b`, 2026-11-26): installed, picker works, timings and taste don't
+- An open OpusClip clone: yt-dlp -> transcription -> LLM picks 15-60 s moments -> reframe -> captions ->
+  hook -> optional posting. Real, large and active (app.py alone is 537 KB).
+- **Safety read:** `requirements.txt` is ordinary PyPI packages; npm `scripts` have no install hooks;
+  `bin/ffmpeg` is a thread-cap shell wrapper. Outside hosts are its own cloud (`api.openshorts.app`,
+  billing, OpenPanel analytics, Telegram alerts, all under `cloud/` and off unless configured),
+  Upload-Post (posting, needs an account), ElevenLabs and fal.ai (optional). **Never use its
+  `skills/openshorts` skill or CLI: they default to the hosted API and would upload the footage.**
+  Importing `main.py` downloads `yolov8n.pt` (6.2 MB) from Ultralytics' own GitHub release to the current folder.
+- **Install:** `.venv` inside the clone, CPU torch 2.11 from the PyTorch index, then `requirements.txt`.
+  `pip check` clean. 1.9 GB venv, 2.1 GB clone (two big demo GIFs).
+- **Windows:** `yt_account.py` imports `fcntl` (Linux only). The driver stubs it; the picker never takes those locks.
+- **No Gemini key needed for picking:** `llm_backend.py` sends both passes to any OpenAI-compatible
+  server. Pointed at Groq. **`openai/gpt-oss-120b` refused** ("I'm sorry, but I can't help with that",
+  `json_validate_failed`) on this podcast, once in the detail pass and once in scoring.
+  **`qwen/qwen3.8-27b` ran clean:** 44 windows scored, 17 shortlisted, 17 clips, 17 calls, $0.
+  The vision path (silent footage) and layout picker still need Gemini: not run.
+- **Run (picks only, no cut, no render):**
+  ```bash
+  cd <scratch folder>   # yolov8n.pt lands here
+  PYTHONUTF8=1 "system/vendor/mutonby-openshorts/.venv/Scripts/python.exe" \
+    system/vendor/mutonby-openshorts/_tal/openshorts_pick.py system/vendor/mutonby-openshorts \
+    <transcript.json> <duration_s> picks.json system/.env qwen/qwen3.8-27b
+  ```
+  Transcript first: `python -I system/vendor/mutonby-openshorts/_tal/groq_transcribe.py <audio.mp3> transcript.json system/.env`.
+  Output: per clip `start`, `end`, `predicted_score`, `viral_hook_text`, titles, `why`, plus every window's
+  score. Smoke result kept at `_tal/smoke-mosab-qwen3.8.json`. `system/vendor/` is gitignored: the two
+  driver scripts live only in the clone.
+- **Measured on the Mosab podcast:**
+  - **8 of 15 hook lines checked were outside their own clip**, usually 20-40 s before it. "You must kill me
+    first" was cut 45:32-46:13, and the line is at 46:43. "You cannot defeat someone who has nothing to lose"
+    was cut 9:15-9:39, and the line is at 10:16. The model only sees ~90 s windows of text and guesses the seconds.
+  - Starts and ends snap to words, not sentences: "for it. And when ..." to "... Let me be very".
+  - **It ranks for outrage** (its own prompt: "conflict, surprise, outrage"). Top pick, 95: Mosab telling
+    Muslims to get out of the US. Other top scores: the Quran and the prophet, "born warriors", "your real
+    God is money". About 3 of the 17 fit Tal's brand, 2 of them only after re-timing.
+- **Verdict:** use it as a second opinion that lists candidate windows and window scores across a long
+  source. Never cut its seconds directly: find the hook phrase in the word timings and re-anchor the clip
+  (`autotrim`). Its scores are never a gate, and its clips are never posted without our own cut.
+
+### `mohitagw15856/pm-claude-skills` -> `skills/clip-factory/` (MIT, `4351eda`): vetted, the best method here
+- One SKILL.md, no code. Rest of the repo (8,743 files, an npm CLI whose `postinstall` only prints a
+  banner) not installed. Its own CLAUDE.md is about contributing to that repo: ignore it.
+- Method: mine for ARCS (setup, turn, landing), not loud moments. Check the 30 s before a great line.
+  Hook = a question the viewer must answer, not the quote restated. In at the last second before context
+  is lost, out on the landed line. 20-45 s. Rank by arc completeness x hook strength. **Honesty gate:** would
+  the speaker say "yes, that's what I meant" seeing it cold? Sarcasm, steelmen and jokes clipped as claims get killed.
+- **Tested by applying it to the same transcript (Claude read the whole transcript, then checked every
+  time against the word timings), with Tal's brand added to the gate:**
+  1. **best bet: "Kill me first" 46:06.6-46:49.3 (43 s).** He had a life in Ramallah, protected, with status. His family
+     wanted to kill Jews. He told his father "you want to kill the Jews, then you must kill me first. But you
+     can't." Cut before "they are not a people".
+  2. "What colonizers?" 43:22.5-44:13 (50 s). How many Jews live in Arab countries, how many Arabs live in Israel
+     ("millions"), 60% of Israeli Jews were forced out of Arab countries, a woman couldn't take her bracelet onto the boat.
+  3. "Jesus was a Jew" 29:45.5-30:41 (55 s). "The God you worship was a Jew." "I did not come to cancel the law."
+     Starts after his attack on named commentators.
+  4. "How dangerous is it to sit with you?" 3:50-4:44.5 (55 s). The standing-ovation joke, "you don't want to be me", "I will
+     outlive and outlast every one of them".
+  5. "Israel is my home" 42:11.5-42:56 (45 s). Caution: the middle lumps "Palestinians" in with Hamas.
+  - Killed at the gate: Muslims "get out of the US" (34:10-35:30), Quran and prophet (32:38-33:40), "burning you
+    altogether" (19:59-20:39), "they breed children" (46:50-47:22), "your real God is money" (a trope even when
+    meant kindly, 25:08-25:41), India (38:20), "God is responsible" (49:07).
+  - Every time above is real (word timings). OpenShorts found 1 and 4 only with the wrong seconds, and none of 2, 3 or 5.
+
+### `social-media-skills/skills` -> `captions-and-clipping` (MIT, `f28cef2`): reference
+- 5 markdown files, no code (repo scripts are zip/validate shell scripts, not run). The useful part is
+  `references/clipping-tools-2026.md`: every clipper runs the same five stages (transcribe, LLM pick,
+  reframe, caption, render), so mix tools per stage. Opus Clip's virality score is unreliable (a 40 can beat an
+  85), about 70% of auto-clips need cleanup, selection is roughly 60-70% right with one speaker and about 40%
+  with several. Submagic can't take a full podcast (30 min cap).
+  OpenShorts' result above matches that. Routes publishing to WoopSocial: not ours.
+
+### `danvega/skills` (MIT, `dc3ffaf`): vetted, not runnable
+- Markdown skills plus three small Python helpers (`clip_words.py`, `soh_audio.py`: argparse, json, ffmpeg).
+  Every video skill calls `vedit` at `/Users/vega/dev/projects/video-editor/...`, his private tool, not in the
+  repo, so none can run here. Mostly X/Twitter clips, Spring Boot and blogging.
+- Two rules worth keeping, both already close to ours: the claim must land in the first 3 s, and pad a clip
+  0.15 s before the first word and 0.3 s after the last. Also: never trust an ASR boundary without
+  re-transcribing a slice around it, because ASR invents words in music and in end-of-file silence.
+
+### Clipify (`skills/toolbox/clipify/`, already installed): compared, not reinstalled
+- No ranker. Its dialogue mode is "Whisper tiny.en, then Claude scans for punchlines and reactions", tuned
+  for FUNNY moments. It is the same as clip-factory without the arc rule or the honesty gate.
+
+### Recommendation for podcast moments
+**Claude reads the whole transcript using the clip-factory method, with Tal's brand in the honesty gate, and checks every
+in/out against the word timings.** That found the five usable moments here. OpenShorts (Groq, qwen3.8-27b) is
+a cheap second opinion across a long source and shows where the heat is, but its seconds are wrong about half the time
+and it ranks for outrage. AI-Youtube-Shorts-Generator (registered above) is the same kind of tool.
+
+## jasonc00person/claude-copy-style (MIT) - INSTALLED 2026-11-28, loadable as `copy-video-style`
+Tal: *"this is the skill to copy other videos"*. Cloned to `system/vendor/claude-copy-style` (commit 82e9a04); the skill
+folder is copied to `skills/copy-video-style/` (reached through the `.claude/skills` junction, loadable).
+**What it does:** studies up to 60 s of ONE reference (link or file) as contact sheets + measured cuts + hex colours,
+writes a one-page style card, then builds ONE original example of up to 20 s in HyperFrames (`hyperframes@0.9.40`, pinned).
+`node skills/copy-video-style/kit/style.mjs check|init|reference|cuts|sheet|frames|colors|example|snap|render`.
+**Verified here:** `check` all green (Node 24, ffmpeg 9.0.1, yt-dlp, HyperFrames 0.9.40, render browser). Study phase
+run end to end on `assets/references/AfEV3OB5Jrk` (15 s: 8 cuts, a shot every 1.7 s, palette, sheets). A full render
+was not run in the test (CPU was busy with POV renders) - `check` confirms the render browser.
+**Limits (its own README):** never edits Tal's footage, one example per style, 3 renders budget (a 4th needs `--more`).
+**Routing:** a reference video Tal wants COPIED as a look/motion style -> this skill (or our own study + formats/ flow
+for footage edits). Anything about cutting his FOOTAGE stays `tal-video-editor` (CLAUDE.md 0a). Still apply the
+"references go into the skill" rule: the style card it writes gets copied into `assets/references/<name>/` + formats/.
+
+## Tal's 15-repo list, 2026-11-29 ("make sure use all these githubs, especially if they help you")
+
+From a screenshot in the coordinator chat. All clones are at `A:\tools\repos\` (C: had 4 GB free), depth 1, none
+installed as a loadable skill (CLAUDE.md 0a). Every repo was scanned for executables and for download-and-run,
+encoded-command and credential patterns: nothing found beyond a README `curl | bash` line and an SVG wallet icon.
+Notes from the two vetting passes: `side-session-notes/.../repos-batch-a.md` and `repos-batch-b.md`.
+
+| # | repo | verdict | the number that decides it | use it |
+|---|---|---|---|---|
+| 1 | `yt-dlp/yt-dlp` | **updated** 2026.08.19 -> 2026.11.23 with its own signed updater | `--version` 2026.11.23 | `system/bin/yt-dlp.exe`, reference downloads only |
+| 2 | `openai/whisper` (`8609812`, MIT) | **works**, CPU | known sentence, base model: 26 of 27 words ("iron or" for "iron ore"), 12.4 s for ~9 s of audio, word timestamps | `A:\tools\whisper-venv\Scripts\whisper.exe`; models in `A:\tools\whisper-models`. Adds nothing over faster-whisper/WhisperX already here |
+| 3 | `kajisho5/ffmpeg-skill` | **already installed** | - | `skills/toolbox/ffmpeg-skill` |
+| 4 | `ychoi-kr/claude-ffmpeg-skill` (`b88cb5c`, MIT) | works, **reference only** | 8 recipes on a 3 s test clip, all exit 0; story preset 1080x1920 30 fps | read its `SKILL.md`. Its 9:16 preset **pads** (letterbox) and sets no colour range; kajisho5's does more. `validate.py` needs `python -I -X utf8` |
+| 5 | `kurbaitaev/ghost-editor` (`a775c8a`, MIT) | **works on Windows after one patch** (`skills/toolbox/patches/ghost-editor.patch`: `finals.py` imported Unix-only `fcntl`, now `msvcrt`) | Tal's `pov-amanda` beats 01+02: transcribe 79 words in 32 s, face in 121 of 123 samples, 19 captions moved below the face, preview 720x1280 24.5 s in 253 s, yuv420p tv, 0 freezes, 0 black, -18.6 LUFS | the most relevant one: `pov-montage` recipe and "edit mine like this reel". Its `editorial` captions are small thin lower-case: set `brand`/caption style before using it for Tal. See the run notes below |
+| 6 | `AgriciDaniel/claude-shorts` (`a369fad`, MIT) | **works on Windows, run by hand** (its driver is WSL-only; installer not run) | 193 s wide clip: transcribe small/CPU 151 s, content `talking-head` 0.59, face-track crop 202x360 -> 1080x1920, 21 s short rendered in 128 s, 0 freezes. **Output is yuvj420p full range**: convert before posting | long video to scored shorts, Bold captions = white caps, yellow key word. Overlaps `01-longform-to-short`. See the run notes below |
+| 7 | `CloudAI-X/threejs-skills` (`0e18186`, MIT) | **works**, as knowledge | one 1080x1920 three.js frame (globe + outlined title), headless SwiftShader, 2.6 s | read `skills\threejs-fundamentals\SKILL.md`. The better of the two three.js packs: three r186, current API |
+| 8 | `Impertio-Studio/Three.js-Claude-Skill-Package` (`6c190f0`, MIT) | partly, reference only | three r160, still teaches RGBELoader; leans to BIM/XR | the link Tal had (`impertio-studio/threejs-claude-skill-package`) is Not Found; this is the real name |
+| 9 | `iart-ai/motion-skills` (`e8ba1f4`, MIT) | partly: an index | the 56 skills live in 19 other `iart-ai/*` repos; `kinetic-typography-skills` and `map-animation-skills` cloned, text recipes, no engine | `A:\tools\repos\map-animation-skills\skills\map-animation\SKILL.md`: d3-geo + Remotion route maps, the one new capability in this list. Its MCP needs a paid key |
+| 10 | `Barty-Bart/motion-graphics` (`3d83d98`, MIT + OFL fonts) | **works**, two patches in our copy | 4 s 1080x1920 morph title: h264 yuv420p 30 fps, 50.9 s render | `A:\tools\repos\_tests\mg_broll\engine\` (`build.py`, then `render.js`). Spring-morph UI cutaways, alpha ProRes overlays. Bundled SFX need credits |
+| 11 | `mattypark/Motion-graphics-skill` (`5db5896`, **no licence**) | works as a method, no engine | our render script per its contract: 11.3 s, but **yuvj420p** (JPEG frames: the full-range trap) | private use only; duplicates HyperFrames/Remotion; voiceover step wants ElevenLabs |
+| 12 | `LPengYang/MotionClone` (`8b3d937`, no licence) | **cannot run here** | SD 1.5 + AnimateDiff v3 + SparseCtrl, pins CUDA 11.8 torch 2.0.1 + xformers 0.0.20 (Python 3.11), ~7 GB of weights; this laptop has 4 GB VRAM and a CPU torch | code only, no weights pulled |
+| 13 | `Bujiazi/MotionClone` | same repo as 12 | GitHub redirects to repository id 805367406 = LPengYang/MotionClone | - |
+| 14 | `heygen-com/hyperframes` | skills **already installed**; CLI **installed and works** | `hyperframes@0.9.106` at `A:\tools\hyperframes-cli`: `doctor` passes (no whisper-cpp, no Docker), portrait init + title, 3 s render 1080x1920 30 fps yuv420p tv in 93 s | `A:\tools\hyperframes-cli\node_modules\.bin\hyperframes`; set `TEMP`/`TMP` to `A:\tools\hf-tmp`, or its frame cache lands on C: |
+| 15 | `zhuyansen/awesome-claude-video-skills` (`f60a4a0`, CC0 list) | reference only | 570 repos in `data/skills.json`; its "safe" grades are its own | worth vetting next: none beyond claude-shorts. Nothing in it targets POV street interviews or auto-reframing |
+
+**Run 2026-11-29 after Tal's "Yes, run them".** Everything on A:, no paid key, memory under pressure from other renders
+(1.1-2.5 GB free), so one job at a time.
+
+- **Ghost Editor** (`A:\tools\repos\ghost-editor`, test project `A:\tools\repos\_tests\ge-pov`). `doctor.sh` from
+  Git Bash: 13 ok. Fixed: the pinned HyperFrames 0.8.159 (`scripts/hf.sh --version`, after deleting a half-written
+  `npx` cache folder), music and SFX (`library_restore.py --licensed-only`: Mixkit + Microsoft Fluent emoji, ripped
+  memes skipped, 131 MB). Still missing: `GEMINI_API_KEY` (paid: its B-roll and QA vision checks fail without it),
+  tesseract (caption check skipped), the optional venvs. Environment it needs:
+  `PYTHONUTF8=1 WHISPER=A:/tools/whisper-venv/Scripts/whisper.exe XDG_CACHE_HOME=A:\tools npm_config_cache=A:/tools/npm-cache TEMP=TMP=A:\tools\hf-tmp`.
+  Chain: `transcribe.py <P>/assets/talk.mp4 --out <P>/build/words.whisper.json --model base --lang en`,
+  `face_track.py <P>/assets/talk.mp4 --out <P>/build/face.json`, `node scripts/build.mjs <P>`,
+  `finals.py preview <P> --out <P>/finals --code T1 --style editorial --title "..."`.
+- **Claude Shorts** (`A:\tools\repos\claude-shorts`, venv `A:\tools\shorts-venv`, test `A:\tools\repos\_tests\shorts`).
+  Needs `mediapipe==0.10.21` (1.2.x dropped the `solutions` API it uses; pins numpy 1.26 inside that venv only) and
+  `matplotlib`. Run its venv Python **without** `-I`, or the user-site faster-whisper is hidden. Pass Windows paths
+  (`A:/...`), not Git Bash ones. Remotion downloaded its own Chrome (107.6 MB, into `remotion/node_modules`).
+  Steps: `transcribe.py`, `detect_content.py`, Claude scores the transcript, `snap_boundaries.py`, cut `clip_NN.mp4`,
+  `compute_reframe.py --content-type talking-head`, `node remotion/render.mjs --segments --reframe --captions --clips-dir --style bold --output-dir`.
+- **Tal, 2026-12-01, on the Ghost Editor preview:** *"I like the caption but make them yellow."* The editorial caption
+  (lower-case blur-in words, a lighter previous line, placed under the face) in **his gold #FACC27**.
+  #FFD400 first: *"the colors are wrong ... the yellow captions"*. Use the gold his own captions use (render-caption.py);
+  measured on the render: #F8CC17. White was hard-coded;
+  our patch adds `brand.capColor` in `scripts/lib/motion.mjs` (`skills/toolbox/patches/ghost-editor.patch`). Set
+  `"brand": {"capColor": "#FACC27"}` in reel.json. Preview: `A:/tools/repos/_tests/ge-pov/finals/T3 - editorial (preview).mp4`.
+- **HyperFrames CLI**: see row 14.
+
+**For Tal's reels, in order:** Ghost Editor (POV montage, copy-a-reel, after its captions are set to his style),
+Claude Shorts (long interview to shorts, fix the colour range), map-animation (route maps), threejs-skills (3D title
+cards, globes). Whisper, both ffmpeg skills, mattypark and the awesome list add nothing he lacks.
+
+---
+
+## Lemo-Opuscar as a skill — 2026-12-05
+
+Tal asked to install `lemomo-ai/lemo-opuscar` as a skill. It was already here since 2026-10-30 as a hand-installed
+vendor copy (`system/vendor/tab-handoff/lemo-opuscar`, `f171360`, 66 styles, see "Code-drawn inserts" above). Now:
+fresh clone of v2.0.0 (`8ca0dd8`, 2026-11-26, 100 styles, 79 commits newer) at `A:/CLAUDE WORK/repos/lemo-opuscar`,
+loadable as `/lemo-opuscar` through **our own wrapper** `skills/lemo-opuscar/SKILL.md` (env vars, Tal's rules, then
+"follow the upstream skill"). The upstream plugin was NOT installed with `/plugin install` (it would clone to
+`~/lemo-opuscar` on full C:).
+
+**Licence (changed in 2.0.0):** code MIT; every `.md` (incl. the upstream SKILL.md) CC BY-NC 4.0 plus an extra
+permission to follow/adapt them to make your own films, commercial included; **films you make are yours, no credit
+needed.** Copyright now SecondFirst Pty Ltd (LemoLab). That is why our wrapper is our own words, not a copy of theirs:
+do not copy their docs into this public repo.
+
+**Security read, before anything ran (clean):** `setup.sh` (plugin + `tools/directory/`): clone, npm install, Playwright
+headless shell, a venv, pip from 4 requirements files, nothing outside the library except `~/.cache/lemo-opuscar/espeak-ng-data`
+(only when the path is too long; ours is not). `package-lock.json`: 2 packages (`playwright-core` 1.63.0, `three`
+0.170.0), no install scripts. `tools/fetch.sh`: downloads from this repo's own GitHub release `assets`, sha256-checked,
+tar extracted with the `data` filter. No binaries, no `.exe/.zip/.dll` in git, no eval of remote code, no access to
+`.ssh`, browser data, keys or `.env`. Local server binds 127.0.0.1 and rejects other Host headers. Hosts in code: GitHub,
+Google Fonts, jsdelivr, Hugging Face, public archives (NASA, Wikimedia, LoC, archive.org, USGS, EOX, OSM Overpass).
+Online-only pieces: `tts_zh.py` (edge-tts, Microsoft), `styles/news-package/demo/tools/tts_doubao.py` (ByteDance, key),
+`core/image/gen_image.py` (drives the Codex CLI and reads `~/.codex/sessions` to fetch its own image). Owner-only
+release tools never run: `tools/publish.sh`, `release.py`, `films_repo.sh`, `site_media.sh`, `web_cuts.sh`.
+
+**Installed (all on A:, C: had 1.4 GB free):** `setup.sh deps voice music` with `PLAYWRIGHT_BROWSERS_PATH=A:/_work/ms-playwright`,
+`PIP_CACHE_DIR`, `npm_config_cache`, `HF_HOME` under `A:/_work`: 23 min. `packages: core ✓ · voice ✓ · music ✓`.
+Kokoro model (354 MB), `fetch.sh hdri`, `fetch.sh instruments all` (5 sample libraries, ~1.4 GB). No `uv`; venv from
+Python 3.12.10. ffmpeg 9.0.1 (needs 7+). Codex CLI absent, so the ✦ image-generation styles cannot start here.
+
+**Test, 2026-12-05, on a machine at 100% CPU with 0.3 GB free RAM (other sessions rendering):**
+
+| step | result |
+|---|---|
+| `still.mjs` 1080x1920, linear 0->1000 counter at t=1.5 | reads **500** (truth 500), looked at |
+| `video.mjs` 30 fps, `--workers 3` | **failed**: `page.goto: Timeout 30000ms exceeded` (machine starved) |
+| same, `--workers 1` | 90 of 90 frames, 175 s. Raw output is `yuvj420p` |
+| `events.mjs` | 2 events at 1.0 / 2.0 s, as written |
+| `tts.py` (Kokoro, offline) | "Showing you Israel beyond the headlines." 2.121 s, 3 min |
+| `asr_check.py --lang en` (faster-whisper base.en, first run downloads ~145 MB to `HF_HOME`) | word for word, **0 mismatches** |
+| `LEMO_COLOR=bt709 mux.sh ... 30 0` | h264 `yuv420p`, `tv`, bt709 x3, 90 frames; **-13.9 LUFS**, peak -1.8 dBFS; frame at 1.5 s still reads 500 |
+
+- **On a loaded laptop use `--workers 1`.** Three workers each open a page; under load each misses the 30 s
+  `page.goto` timeout. Renders go through the coordinator's queue lanes anyway (memory: render-one-queue).
+- Test files in `A:/_work/lemo-test/` were deleted after measuring.
+- The old vendor copy (`f171360`) is left in place; the skill uses the A: clone only.

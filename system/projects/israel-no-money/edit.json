@@ -1,0 +1,93 @@
+{
+ "name": "israel-no-money",
+ "format": "no-money-interaction (formats/no-money-interaction.md) + VIRAL-PASS, ISRAEL page (Tal 2026-11-21, Risky Regg vlog). The strongest beat in the format: someone refusing his money.",
+ "why_this_one": "Amir, a man from an Arab village in Israel they met on the street, showed them his village and his family's cave, then drove them to the main road. They try to pay him and Reggie tries to give pounds to his kid as a souvenir: 'no, no, no'. Reggie ends it: 'That's proper hospitality, isn't it?'",
+ "title_lines": [
+  "He showed us his village",
+  "then wouldn't take our money"
+ ],
+ "title_options": [
+  "pov: you try to pay someone in an Arab village in Israel"
+ ],
+ "flag": "israel",
+ "title_hold": 3.5,
+ "cap_size": 56,
+ "src": {
+  "C": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901204136_0605_D.MP4",
+  "R": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901203535_0604_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C",
+   "in": 0.6,
+   "out": 7.35,
+   "x": 0.72,
+   "why": "COLD OPEN on the refusal: 'Thank you so much bro' and the money held out, Amir at the wheel: 'no, no, no, no'"
+  },
+  {
+   "clip": "R",
+   "in": 28.9,
+   "out": 39.7,
+   "x": 0.43,
+   "why": "setup, earlier in the same car: 'we met this legend Amir... he showed us around his cave... I literally met him on the street, no idea who this guy was, and he was like welcome to my village' (people in the back seat stay small, background only)"
+  },
+  {
+   "clip": "C",
+   "in": 7.35,
+   "out": 10.6,
+   "x": 0.72,
+   "why": "'What happened?' 'No, no, no.'"
+  },
+  {
+   "clip": "C",
+   "in": 19.5,
+   "out": 22.7,
+   "x": 0.72,
+   "why": "'Why? You don't want to accept this money?' 'No, no, no.'"
+  },
+  {
+   "clip": "C",
+   "in": 28.7,
+   "out": 30.98,
+   "x": 0.72,
+   "why": "Reggie: 'That's why I wanted to give him souvenirs'"
+  },
+  {
+   "clip": "C",
+   "in": 33.6,
+   "out": 44.1,
+   "x": 0.72,
+   "why": "'How much pounds you wanted to give him?' 'No problem... take away. No, no.' then the goodbye: 'Thank you, bye-bye.' 'So nice.' 'Welcome.' 'Take care for the trip.'"
+  },
+  {
+   "clip": "C",
+   "in": 63.0,
+   "out": 66.4,
+   "layout": "middle",
+   "why": "outside, Reggie: 'the kid was like... no, no, he wouldn't let me do that' (the swear line 67-69 is cut)"
+  },
+  {
+   "clip": "C",
+   "in": 70.85,
+   "out": 72.6,
+   "layout": "middle",
+   "why": "END: 'That's proper hospitality, that though, isn't it?'"
+  }
+ ],
+ "fix": {
+  "you so much": "Thank you so much",
+  "his cave It was": "his cave. It was",
+  "on the street Like": "on the street. Like",
+  "my to my village": "to my village",
+  "much pounds you wanted": "How much pounds you wanted",
+  "Take care for the": "Take care for the trip",
+  "kid was like": "The kid was like",
+  "proper hospitality": "That's proper hospitality",
+  "he wouldn't let me\ndo": "he wouldn't let me"
+ },
+ "drop": [
+  "Scary man",
+  "I'm just gonna know",
+  "Give"
+ ]
+}

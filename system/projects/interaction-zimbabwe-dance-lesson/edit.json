@@ -1,0 +1,36 @@
+{
+ "name": "interaction-zimbabwe-dance-lesson",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal asks a village yard of kids and teens to teach him to dance. They are shy, then a teenager shows him the steps and Tal asks 'I'm good dancer?'. Filmed by someone else, so Tal is on camera dancing. Toddler-name section (7227) and the kids' line-up (7241, 7291) not used. No child's name in captions.",
+ "title": "pov: you ask a village in Zimbabwe to teach you to dance and you are terrible 🇿🇼",
+ "title_lines": [
+  "pov: you ask a village in Zimbabwe",
+  "to teach you to dance and you are terrible"
+ ],
+ "title_options": [
+  "A Zimbabwe village taught me to dance 🇿🇼",
+  "pov: you ask a village in Zimbabwe to teach you to dance and you are terrible 🇿🇼",
+  "I asked them: am I a good dancer? 🇿🇼"
+ ],
+ "post_caption": "Am I a good dancer?",
+ "flag": "zimbabwe",
+ "src": {
+  "7225": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7225.MP4",
+  "7226": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7226.MP4"
+ },
+ "beats": [
+  {"clip": "7225", "in": 5.9, "out": 14.9, "x": 0.4, "why": "hook: 'I dance with you, we dance together, you teach me' to a shy yard",
+   "say": ["I dance with you", "We dance together", "You teach me", "Come on, teach me", "Don't be sad", "You are very shy"]},
+  {"clip": "7226", "in": 37.8, "out": 46.0, "why": "first lesson: 'This is African dancing? It's good or no? I'm good dancer? No?'",
+   "say": ["This is African dancing?", "It's good or no?", "I'm good dancer?", "No?", "Like this"]},
+  {"clip": "7226", "in": 52.4, "out": 55.6, "why": "the teen says yes", "say": ["It's good?", "Yes", "Yes!"]},
+  {"clip": "7226", "in": 77.0, "out": 80.2, "why": "'Wow, you're very fast, man'", "say": ["Wow,", "you're very fast, man"]},
+  {"clip": "7226", "in": 136.6, "out": 148.3, "why": "ending: 'Now you are dancing yourself. It's good? Okay, now I'm from Botswana. I'm good dancer?'",
+   "say": ["Now you are dancing yourself", "It's good?", "Okay, now", "I'm from Botswana", "I'm good dancer?"]}
+ ]
+}

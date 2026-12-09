@@ -1,0 +1,337 @@
+{
+"name": "interaction-oman-hotels",
+"format": "no-money-interaction",
+"why_this_one": "A real low point turned by one man: the night ends in a bright room behind a door that would not open, and breakfast the next morning.",
+"layout": "middle",
+"title_style": "pill",
+"title": "pov: it's past midnight in Oman and every hotel is full 🇴🇲",
+"title_lines": [
+"pov: it's past midnight in Oman",
+"and every hotel is full"
+],
+"title_options": [
+"pov: it's past midnight in Oman and every hotel is full 🇴🇲",
+"pov: a stranger in Oman finds you a bed 🇴🇲",
+"I trust this guy 🇴🇲"
+],
+"post_caption": "I trust this guy.",
+"flag": "oman",
+"title_y": 392,
+"title_hold": 0,
+"src": {
+"0476": "A:/COPY 12/oman/gopro vlog/DJI_20250816011729_0476_D.MP4",
+"0479": "A:/COPY 12/oman/gopro vlog/DJI_20250816013006_0479_D.MP4",
+"0482": "A:/COPY 12/oman/gopro vlog/DJI_20250816013700_0482_D.MP4",
+"5481": "A:/COPY 12/oman/iCloud Photos/IMG_5481.MP4"
+},
+"beats": [
+{
+"clip": "0476",
+"in": 0.16,
+"out": 8.05,
+"why": "sets the problem in his own words with the driver beside him"
+},
+{
+"clip": "0479",
+"in": 7.34,
+"out": 17.7,
+"why": "the exchange: not homeless? inshallah. No shared language, total trust"
+},
+{
+"clip": "0479",
+"in": 22.68,
+"out": 26.9,
+"why": "his live reaction, the line of the reel"
+},
+{
+"clip": "0482",
+"in": 87.4,
+"out": 100.0,
+"why": "the old door that will not open, the funny suspense before the reveal"
+},
+{
+"clip": "0482",
+"in": 122.9,
+"out": 134.0,
+"why": "dark, then the door opens on a bright room: the payoff on screen"
+},
+{
+"clip": "0482",
+"in": 145.3,
+"out": 148.4,
+"why": "the question answered: I can sleep here? No problem"
+},
+{
+"clip": "5481",
+"in": 10.5,
+"out": 14.72,
+"why": "next morning, the breakfast he brought"
+},
+{
+"clip": "5481",
+"in": 17.0,
+"out": 20.6,
+"why": "warm close on his face. 'That he works at, he took some buffet' is cut so nothing lands on the man's job"
+}
+],
+"captions": [
+{
+"clip": "0476",
+"t0": 0.28,
+"t1": 1.06,
+"text": "Got picked up"
+},
+{
+"clip": "0476",
+"t0": 1.06,
+"t1": 2.2,
+"text": "by this absolute legend"
+},
+{
+"clip": "0476",
+"t0": 2.4,
+"t1": 3.8,
+"text": "but I got nowhere\nto sleep tonight"
+},
+{
+"clip": "0476",
+"t0": 3.8,
+"t1": 4.95,
+"text": "We went up to\ndifferent hotels"
+},
+{
+"clip": "0476",
+"t0": 4.98,
+"t1": 6.3,
+"text": "Everything's fully booked"
+},
+{
+"clip": "0476",
+"t0": 6.76,
+"t1": 8.0,
+"text": "He said he may\nknow somewhere"
+},
+{
+"clip": "0479",
+"t0": 7.46,
+"t1": 8.6,
+"text": "No problem"
+},
+{
+"clip": "0479",
+"t0": 8.68,
+"t1": 9.3,
+"text": "Inshallah"
+},
+{
+"clip": "0479",
+"t0": 9.46,
+"t1": 10.12,
+"text": "Not homeless?"
+},
+{
+"clip": "0479",
+"t0": 10.14,
+"t1": 10.6,
+"text": "Inshallah"
+},
+{
+"clip": "0479",
+"t0": 10.68,
+"t1": 11.3,
+"text": "Inshallah?"
+},
+{
+"clip": "0479",
+"t0": 11.36,
+"t1": 11.84,
+"text": "Inshallah"
+},
+{
+"clip": "0479",
+"t0": 11.86,
+"t1": 12.95,
+"text": "Today, not homeless?"
+},
+{
+"clip": "0479",
+"t0": 13.0,
+"t1": 13.72,
+"text": "Inshallah"
+},
+{
+"clip": "0479",
+"t0": 13.76,
+"t1": 15.45,
+"text": "You're my brother"
+},
+{
+"clip": "0479",
+"t0": 15.5,
+"t1": 16.15,
+"text": "Inshallah"
+},
+{
+"clip": "0479",
+"t0": 16.18,
+"t1": 17.3,
+"text": "I trust you"
+},
+{
+"clip": "0479",
+"t0": 22.8,
+"t1": 24.72,
+"text": "Whoever this guy\nsays to sleep"
+},
+{
+"clip": "0479",
+"t0": 24.72,
+"t1": 25.5,
+"text": "I'm going to sleep tonight"
+},
+{
+"clip": "0479",
+"t0": 25.52,
+"t1": 26.6,
+"text": "I trust this guy"
+},
+{
+"clip": "0482",
+"t0": 87.5,
+"t1": 88.42,
+"text": "Sleeping here"
+},
+{
+"clip": "0482",
+"t0": 88.46,
+"t1": 89.2,
+"text": "Inshallah"
+},
+{
+"clip": "0482",
+"t0": 89.96,
+"t1": 90.56,
+"text": "Check"
+},
+{
+"clip": "0482",
+"t0": 90.6,
+"t1": 91.5,
+"text": "Checking, checking"
+},
+{
+"clip": "0482",
+"t0": 91.78,
+"t1": 92.6,
+"text": "Not good"
+},
+{
+"clip": "0482",
+"t0": 92.62,
+"t1": 93.6,
+"text": "Hotel"
+},
+{
+"clip": "0482",
+"t0": 93.66,
+"t1": 94.3,
+"text": "Hotel"
+},
+{
+"clip": "0482",
+"t0": 98.2,
+"t1": 99.7,
+"text": "Ah, good security"
+},
+{
+"clip": "0482",
+"t0": 128.54,
+"t1": 129.24,
+"text": "Okay"
+},
+{
+"clip": "0482",
+"t0": 129.28,
+"t1": 129.95,
+"text": "What?"
+},
+{
+"clip": "0482",
+"t0": 130.0,
+"t1": 130.56,
+"text": "Good"
+},
+{
+"clip": "0482",
+"t0": 130.6,
+"t1": 131.15,
+"text": "Not good?"
+},
+{
+"clip": "0482",
+"t0": 131.2,
+"t1": 132.3,
+"text": "Good, no problem"
+},
+{
+"clip": "0482",
+"t0": 132.8,
+"t1": 133.3,
+"text": "No problem?"
+},
+{
+"clip": "0482",
+"t0": 133.3,
+"t1": 133.95,
+"text": "No problem"
+},
+{
+"clip": "0482",
+"t0": 145.42,
+"t1": 146.6,
+"text": "I can sleep here?"
+},
+{
+"clip": "0482",
+"t0": 147.5,
+"t1": 148.3,
+"text": "No problem?"
+},
+{
+"clip": "5481",
+"t0": 10.59,
+"t1": 11.45,
+"text": "I slept here"
+},
+{
+"clip": "5481",
+"t0": 11.5,
+"t1": 12.9,
+"text": "and I'm eating\nsome breakfast"
+},
+{
+"clip": "5481",
+"t0": 12.95,
+"t1": 14.7,
+"text": "that he brought me\nfrom a five-star hotel"
+},
+{
+"clip": "5481",
+"t0": 17.08,
+"t1": 18.3,
+"text": "This guy's a legend"
+},
+{
+"clip": "5481",
+"t0": 18.36,
+"t1": 19.62,
+"text": "Oman hospitality"
+},
+{
+"clip": "5481",
+"t0": 19.68,
+"t1": 20.55,
+"text": "I love it here"
+}
+]
+}

@@ -1,0 +1,224 @@
+{
+ "name": "vo-srilanka-fishing-storm",
+ "text": "So half an hour earlier, I was standing on a beach in Sri Lanka, and I walked up to some local fishermen and asked if I could come along. They were leaving in twenty minutes, so I helped them push the boat in, and we headed out to sea. But when I looked back, There was nowhere to go, so we all squeezed under this cover on the boat, and the waves just kept coming in. And then, just like that, the storm was gone, so they threw out the nets, And I only got to see all of this, because I walked up to a stranger on a beach and asked.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "in Sri Lanka",
+   "text": "SRI LANKA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "twenty minutes",
+   "text": "20 MINUTES",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173707_0179_D.MP4",
+   "in": 0.0,
+   "dur": 3.45,
+   "post": 0.1,
+   "why": "hook: the peak first, his face in the storm",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 0.9,
+     "text": "Alright yo, we're stuck"
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.52,
+     "text": "in a storm right now"
+    },
+    {
+     "t0": 2.52,
+     "t1": 3.45,
+     "text": "Oh my God"
+    }
+   ]
+  },
+  {
+   "after": "if I could come along",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170900_0157_D.MP4",
+   "in": 4.6,
+   "dur": 2.95,
+   "why": "the ask and the yes, in the fisherman's own voice",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.16,
+     "text": "I want to go fishing"
+    },
+    {
+     "t0": 1.16,
+     "t1": 2.3,
+     "text": "Are you going fishing today?"
+    },
+    {
+     "t0": 2.3,
+     "t1": 2.95,
+     "text": "Yeah, yeah"
+    }
+   ]
+  },
+  {
+   "after": "when I looked back",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173058_0169_D.MP4",
+   "in": 9.32,
+   "dur": 3.6,
+   "why": "the turn: the storm behind them, in his words, the sky in frame",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 2.26,
+     "text": "There's a storm coming behind us"
+    },
+    {
+     "t0": 2.26,
+     "t1": 3.6,
+     "text": "Yeah, there's a huge storm"
+    }
+   ]
+  },
+  {
+   "after": "threw out the nets",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827174632_0191_D.MP4",
+   "in": 7.05,
+   "dur": 3.85,
+   "why": "the value line about the people, in his own voice, daylight after the storm",
+   "caps": [
+    {
+     "t0": 0.09,
+     "t1": 0.77,
+     "text": "This is how these people"
+    },
+    {
+     "t0": 0.77,
+     "t1": 2.0,
+     "text": "make their living"
+    },
+    {
+     "t0": 2.0,
+     "t1": 2.81,
+     "text": "This is how they provide"
+    },
+    {
+     "t0": 2.81,
+     "t1": 3.85,
+     "text": "for their families"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173707_0179_D.MP4",
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170658_0155_D.MP4",
+   "in": 11.0,
+   "at": "So half an hour earlier",
+   "why": "the beach and the boats, before"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170900_0157_D.MP4",
+   "in": 1.2,
+   "at": "and I walked up",
+   "why": "the fisherman he asked, runs into the live ask"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170900_0157_D.MP4",
+   "in": 4.6
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170900_0157_D.MP4",
+   "in": 7.6,
+   "at": "They were leaving",
+   "why": "same take, continuous: the fisherman giving the time"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827171119_0161_D.MP4",
+   "in": 6.3,
+   "at": "so I helped them push",
+   "why": "pushing the boat in"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827171516_0165_D.MP4",
+   "in": 3.8,
+   "at": "and we headed out",
+   "why": "heading out"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173058_0169_D.MP4",
+   "in": 7.9,
+   "at": "But when I looked back",
+   "why": "the sky behind, runs into the storm line"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173058_0169_D.MP4",
+   "in": 9.32
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827173855_0183_D.MP4",
+   "in": 0.2,
+   "at": "There was nowhere to go",
+   "why": "his face under the cover: the face anchor mid-reel"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827174020_0186_D.MP4",
+   "in": 4.6,
+   "at": "and the waves just",
+   "why": "the waves"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827174516_0189_D.MP4",
+   "in": 3.5,
+   "at": "And then, just like that",
+   "why": "calm water and the other boats, after the storm (no face, no lip flap)"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827174632_0191_D.MP4",
+   "in": 5.4,
+   "at": "so they threw out",
+   "why": "the nets, runs into the live line"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827174632_0191_D.MP4",
+   "in": 7.05
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170658_0155_D.MP4",
+   "in": 18.3,
+   "at": "And I only got to see",
+   "why": "the payoff picture: the fishermen on the beach, the strangers he walked up to"
+  }
+ ],
+ "pop_hide_caps": true
+}

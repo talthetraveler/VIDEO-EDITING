@@ -1,0 +1,68 @@
+{
+ "name": "interaction-wsahara-cafe",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "His negotiation reel: the pitch, the owner says yes, the food arrives. His own reaction is the proof.",
+ "title": "I offered a cafe in Western Sahara a video and they fed me for free",
+ "title_lines": [
+  "I offered a cafe in Western Sahara a video",
+  "and they fed me for free"
+ ],
+ "title_options": [
+  "pov: you pitch a cafe owner in Western Sahara a video for free food",
+  "he said yes, then the food kept coming"
+ ],
+ "post_caption": "I got all this food for free and I'm even getting paid 15 euros. Maybe, if they like the video.",
+ "flag": "none",
+ "src": {
+  "0151": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0151.MP4",
+  "0183": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0183.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0151",
+   "in": 0.1,
+   "out": 10.45,
+   "why": "the yes: 'I just spoke to the owner, he said yes'",
+   "say": [
+    "All right, so I just",
+    "spoke to the owner.",
+    "He said yes.",
+    "And also he's the owner",
+    "of all the kite schools",
+    "and all the hotels here.",
+    "So this is a good opportunity",
+    "and let's see if I can",
+    "make them a sick video.",
+    "Let's go."
+   ]
+  },
+  {
+   "clip": "0183",
+   "in": 0.18,
+   "out": 15.0,
+   "why": "the food arrives, free, plus 15 euros if they like the video. Cut at 'video' before 'stay tuned'",
+   "say": [
+    "This is crazy.",
+    "Look at all the food",
+    "they just brought out for me right now.",
+    "I'm right here,",
+    "just arrived in",
+    "with two strangers,",
+    "met another stranger.",
+    "Right now,",
+    "I got all this food for me",
+    "and this is crazy.",
+    "And I'm getting this all for free",
+    "and I'm even getting paid",
+    "15 euros.",
+    "Maybe,",
+    "if they like the video."
+   ]
+  }
+ ]
+}

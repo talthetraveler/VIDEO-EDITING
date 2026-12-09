@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/newamerica2015_b.jpg",
+   "pos": "50% 40%",
+   "kicker": "A story of transformation",
+   "head": "He recruited for jihad.\n[Then he went undercover to stop it]",
+   "body": "Born in Toronto, *Mubin Shaikh* once called himself a \"super hard-core Muslim.\" After 9/11 he turned away, and later went undercover inside the group known as the [Toronto 18].",
+   "credit": "Later photo, 2015 · New America (Flickr) / Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "photo": "photos/speckhard2015.jpg",
+   "pos": "80% 50%",
+   "kicker": "The beginning",
+   "head": "He had an identity crisis\n[at age 19]",
+   "body": "In [1995] *Mubin* travelled to India and Pakistan, where he met the Taliban in Quetta. Through his twenties he recruited others.",
+   "credit": "Later photo, with co-author Anne Speckhard, 2015 · New America (Flickr) / Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "photo": "photos/germany2015_211.jpg",
+   "pos": "67% 40%",
+   "kicker": "The first cracks",
+   "head": "9/11 turned him\n[away from extremism]",
+   "body": "*Mubin* called the attack \"egregious.\" In 2001 he moved his wife and two children to Damascus for about [two years] of studying Arabic and Islam.",
+   "credit": "Later photo, speaking in Germany, 2015 · U.S. Army / 7th Army JMTC, CC BY 2.0"
+  },
+  {
+   "photo": "photos/mubin-alnoor-steps-2008.jpg",
+   "pos": "50% 80%",
+   "kicker": "Going undercover",
+   "head": "He offered to help\n[Canada's spy agency]",
+   "body": "In 2004 *Mubin* walked into CSIS and offered to help. He went inside the Toronto 18 in 2005; police arrested [18 people] in June 2006.",
+   "credit": "Mubin Shaikh on the steps of al-Noor Masjid, Toronto, 2008 · Joshua Sherurcij / Wikimedia Commons, attribution"
+  },
+  {
+   "final": true,
+   "head": "He chose\n[the way\nback.]",
+   "size": 160,
+   "body": "He cannot erase his years on the hard line.\n\nToday he teaches at Seneca and helps families pull young people back from extremism."
+  }
+ ]
+}

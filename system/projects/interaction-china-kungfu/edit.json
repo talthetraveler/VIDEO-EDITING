@@ -1,0 +1,87 @@
+{
+ "name": "interaction-china-kungfu",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A mountain monastery in China where the master never teaches one-on-one, and today he is teaching them. The only footage of the lesson is wide and distant, so this is the weakest of the set: the picture is the setup and the practice, not a close exchange with the master.",
+ "title": "He never teaches one-on-one. Today he taught us 🇨🇳",
+ "title_lines": [
+  "He never teaches one-on-one.",
+  "Today he taught us"
+ ],
+ "title_options": [
+  "pov: a master in China never teaches one-on-one, then he teaches you 🇨🇳",
+  "I'm right now learning Tai Chi at a monastery in China 🇨🇳"
+ ],
+ "post_caption": "He never does classes one-on-one. Today he did.",
+ "flag": "china",
+ "src": {
+  "0179": "A:/COPY 12/china/gopro vlog/DJI_20250730172144_0179_D.MP4",
+  "0180": "A:/COPY 12/china/gopro vlog/DJI_20250730172702_0180_D.MP4",
+  "0184": "A:/COPY 12/china/gopro vlog/DJI_20250730175457_0184_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0179",
+   "in": 0.1,
+   "out": 11.3,
+   "why": "opens on his face and the news: Master Shifu will teach them one-on-one",
+   "say": [
+    "The master, Master Shifu",
+    "never does classes one-on-one",
+    "But he just told us",
+    "he is doing one for us right now",
+    "which is very, very rare"
+   ]
+  },
+  {
+   "clip": "0180",
+   "in": 57.7,
+   "out": 68.0,
+   "why": "the lesson begins: follow me, hands like the yin yang symbol",
+   "say": [
+    "So you can follow me",
+    "We start off in the middle",
+    "Go behind me",
+    "and then you just follow",
+    "Put your hands like this",
+    "just as a start",
+    "Cover like this",
+    "It's like the yin-yang symbol"
+   ]
+  },
+  {
+   "clip": "0184",
+   "in": 95.75,
+   "out": 105.0,
+   "why": "practice: feet, encouragement, and a go-ahead",
+   "say": [
+    "~Also",
+    "Focus on the feet more"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0184",
+   "t0": 99.4,
+   "t1": 100.25,
+   "text": "I got you"
+  },
+  {
+   "clip": "0184",
+   "t0": 100.5,
+   "t1": 101.3,
+   "text": "To your ear"
+  },
+  {
+   "clip": "0184",
+   "t0": 102.3,
+   "t1": 104.3,
+   "text": "All right, we'll go back this way"
+  }
+ ]
+}

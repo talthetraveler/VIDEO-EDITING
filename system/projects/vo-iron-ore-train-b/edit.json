@@ -1,0 +1,266 @@
+{
+ "name": "vo-iron-ore-train-b",
+ "text": "I'm nineteen, I have no money, and I'm on top of one of the longest trains in the world. Over two kilometers of iron ore, straight across the Sahara. No seats. No roof. In Atar, I had no idea how you even get on this thing. So I sold four videos to a travel agency, and talked a guide into coming with me. One in the morning. A village with no lights. Five minutes. One ladder. Go. By sunrise, there was nothing for miles. Just us, and one line through the desert. I climbed across the wagons and met guys from Sudan and Guinea. I gave them clothes and medicine. They taught me Arabic. Then the train stopped. For goats. And I'm only here because I promised a stranger I'd come see his camels.",
+ "gap_max": 0.4,
+ "gap_in": 0.22,
+ "breaths": {
+  "Five minutes": 1.2
+ },
+ "shots": [
+  {
+   "id": "69d97675",
+   "in": 3
+  },
+  {
+   "id": "9d3d6e4e",
+   "in": 1,
+   "at": "of one of the longest trains"
+  },
+  {
+   "id": "675513d5",
+   "in": 0,
+   "at": "Over two kilometers"
+  },
+  {
+   "id": "f1423a34",
+   "in": 2,
+   "at": "of iron ore"
+  },
+  {
+   "id": "aaffd390",
+   "in": 0,
+   "at": "straight across the Sahara"
+  },
+  {
+   "id": "ae1e6f17",
+   "in": 2,
+   "at": "No seats"
+  },
+  {
+   "id": "d565bcb5",
+   "in": 1,
+   "at": "In Atar"
+  },
+  {
+   "id": "a78298cd",
+   "in": 1,
+   "at": "how you even get on"
+  },
+  {
+   "id": "c890c3cc",
+   "in": 2,
+   "at": "So I sold four videos"
+  },
+  {
+   "id": "7cf74dcc",
+   "in": 1,
+   "at": "to a travel agency"
+  },
+  {
+   "id": "dc7e4389",
+   "in": 3,
+   "at": "and talked a guide"
+  },
+  {
+   "id": "c890c3cc",
+   "in": 10,
+   "at": "into coming with me"
+  },
+  {
+   "id": "740df837",
+   "in": 0.5,
+   "at": "One in the morning"
+  },
+  {
+   "id": "e16b8bd8",
+   "in": 7,
+   "at": "A village with no lights"
+  },
+  {
+   "id": "45017bb7",
+   "in": 2.5,
+   "at": "Five minutes"
+  },
+  {
+   "id": "45017bb7",
+   "in": 8,
+   "at": "One ladder"
+  },
+  {
+   "id": "36210714",
+   "in": 6,
+   "at": "By sunrise"
+  },
+  {
+   "id": "7b7073e2",
+   "in": 0.5,
+   "at": "there was nothing for miles"
+  },
+  {
+   "id": "667c34b4",
+   "in": 4,
+   "at": "Just us"
+  },
+  {
+   "id": "298f95ab",
+   "in": 6,
+   "at": "and one line through"
+  },
+  {
+   "id": "52373cbc",
+   "in": 3,
+   "at": "I climbed across"
+  },
+  {
+   "id": "52373cbc",
+   "in": 14,
+   "at": "and met guys"
+  },
+  {
+   "id": "dd51e254",
+   "in": 3,
+   "at": "I gave them clothes"
+  },
+  {
+   "id": "c146502f",
+   "in": 3,
+   "at": "and medicine"
+  },
+  {
+   "id": "bcf3f450",
+   "in": 4,
+   "at": "They taught me Arabic"
+  },
+  {
+   "id": "1b56ba25",
+   "in": 4,
+   "at": "Then the train stopped"
+  },
+  {
+   "id": "58005912",
+   "in": 0.5,
+   "at": "For goats"
+  },
+  {
+   "id": "667c34b4",
+   "in": 10,
+   "at": "And I'm only here"
+  },
+  {
+   "id": "736fe45d",
+   "in": 5,
+   "at": "because I promised a stranger"
+  },
+  {
+   "id": "1119e5c8",
+   "in": 2,
+   "at": "I'd come see his camels"
+  }
+ ],
+ "pops": [
+  {
+   "at": "I have no money",
+   "text": "NO MONEY"
+  },
+  {
+   "at": "Over two kilometers",
+   "text": "2 KILOMETERS",
+   "color": "yellow"
+  },
+  {
+   "at": "No seats",
+   "text": "NO SEATS"
+  },
+  {
+   "at": "No roof",
+   "text": "NO ROOF"
+  },
+  {
+   "at": "four videos",
+   "text": "4 VIDEOS",
+   "color": "yellow"
+  },
+  {
+   "at": "One in the morning",
+   "text": "1 AM",
+   "color": "yellow"
+  },
+  {
+   "at": "Five minutes",
+   "text": "5 MINUTES",
+   "color": "yellow"
+  },
+  {
+   "at": "One ladder",
+   "text": "ONE LADDER"
+  },
+  {
+   "at": "Sudan and Guinea",
+   "text": "SUDAN AND GUINEA"
+  },
+  {
+   "at": "clothes",
+   "text": "CLOTHES"
+  },
+  {
+   "at": "Arabic",
+   "text": "ARABIC"
+  },
+  {
+   "at": "For goats",
+   "text": "GOATS"
+  },
+  {
+   "at": "his camels",
+   "text": "HIS CAMELS",
+   "color": "yellow"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "kind": "sting",
+   "off": 0
+  },
+  {
+   "at": "Over two kilometers",
+   "kind": "whoosh",
+   "off": -0.14
+  },
+  {
+   "at": "four videos",
+   "kind": "pop",
+   "off": 0
+  },
+  {
+   "at": "One in the morning",
+   "kind": "pop",
+   "off": 0
+  },
+  {
+   "at": "Five minutes",
+   "kind": "thud",
+   "off": -0.1
+  },
+  {
+   "at": "Five minutes",
+   "kind": "pop",
+   "off": 0.05
+  },
+  {
+   "at": "I climbed across",
+   "kind": "whoosh",
+   "off": -0.14
+  },
+  {
+   "at": "Then the train stopped",
+   "kind": "thud",
+   "off": -0.1
+  },
+  {
+   "at": "I'd come see his camels",
+   "kind": "whoosh",
+   "off": -0.14
+  }
+ ]
+}

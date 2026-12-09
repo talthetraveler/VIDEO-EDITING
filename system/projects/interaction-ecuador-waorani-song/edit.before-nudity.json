@@ -1,0 +1,60 @@
+{
+ "name": "interaction-ecuador-waorani-song",
+ "format": "no-money-interaction",
+ "why_this_one": "Scan3 singing #6. A Waorani community sings a thank-you in its own language to the people who supported them. Tal's one line ('they're going to sing in their language to say thank you') is cut at 36.12 s, just before he names the donor; everything about the fundraiser (goal, amounts, boat, 'let's hit our goal', the donor, the Spanish leader's speech about conservation) is left out, as is any ritual. Song = IMG_6256 only (Whisper writes nonsense on it: Hare Krishna / Arabic hallucinations, so there are NO captions on the singing). No overlap with built Ecuador reels (blowgun/night-arrival/stuck/tarp/warning all use .MTS cameras). WARNING: the people here wear traditional dress or none; Tal's line is cropped chest-up and the singing is cropped to faces, but bare shoulders/chests show.",
+ "title": "the Waorani tribe in the Amazon sang us a thank-you in their own language",
+ "title_lines": [
+  "the Waorani tribe in the Amazon sang us",
+  "a thank-you in their own language"
+ ],
+ "title_options": [
+  "pov: an Amazon tribe sings you a thank-you",
+  "they sang this to say thank you"
+ ],
+ "post_caption": "A Waorani community in the Ecuadorian Amazon sang a thank-you in their language.",
+ "flag": "ecuador",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "src": {
+  "6266": "A:/COPY 12/Ecuador/iphone clips/IMG_6266.MP4",
+  "6256": "A:/COPY 12/Ecuador/iphone clips/IMG_6256.MP4"
+ },
+ "beats": [
+  {
+   "clip": "6266",
+   "in": 33.24,
+   "out": 36.14,
+   "zoom": 2.4,
+   "x": 0.5,
+   "y": 0.03,
+   "why": "hook: Tal sets it up in one line, cut before the donor's name",
+   "say": [
+    "So they're going to sing",
+    "a little bit in their language",
+    "to say thank you."
+   ]
+  },
+  {
+   "clip": "6256",
+   "in": 31.9,
+   "out": 39.5,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the song: the elder's face while the group sings",
+   "say": []
+  },
+  {
+   "clip": "6256",
+   "in": 47.5,
+   "out": 59.6,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "warmest: they sing arm in arm and embrace",
+   "say": []
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 4.750000128,
+ "text": " I have been flying for more than 17 years. I have been a captain for 11 years.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 2,
+   "text": " I have been flying for more than 17 years.",
+   "tokens": [
+    50365,
+    286,
+    362,
+    668,
+    7137,
+    337,
+    544,
+    813,
+    3282,
+    924,
+    13,
+    50465
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.40228236,
+   "compression_ratio": 1.1449275,
+   "no_speech_prob": 0.07171631
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.76,
+   "end": 4.7599998,
+   "text": " I have been a captain for 11 years.",
+   "tokens": [
+    50503,
+    286,
+    362,
+    668,
+    257,
+    14871,
+    337,
+    2975,
+    924,
+    13,
+    50603
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.40228236,
+   "compression_ratio": 1.1449275,
+   "no_speech_prob": 0.07171631
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxt5ne2h8sggtvrwgdqf8"
+ }
+}

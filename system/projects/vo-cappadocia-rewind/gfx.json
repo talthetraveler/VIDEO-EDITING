@@ -1,0 +1,61 @@
+[
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_7557.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_open.mp4",
+  "dur": 6.0,
+  "z0": 1.0,
+  "z1": 1.08
+ },
+ {
+  "kind": "rewind",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_rewind.mp4",
+  "speed": 3.0,
+  "segs": [
+   {
+    "src": "A:/COPY 12/Turkey/drone clipas/DJI_0210.MP4",
+    "ss": 1.0,
+    "dur": 4.5
+   },
+   {
+    "src": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_open.mp4",
+    "ss": 0.0,
+    "dur": 3.0
+   },
+   {
+    "src": "A:/COPY 12/Turkey/drone clipas/DJI_0199.MP4",
+    "ss": 2.0,
+    "dur": 3.0
+   }
+  ]
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_7563.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_tips.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ },
+ {
+  "kind": "arrow",
+  "src": "A:/COPY 12/Turkey/drone clipas/DJI_0246.MP4",
+  "ss": 3.0,
+  "dur": 5.0,
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_chimneys.mp4",
+  "arrow": {
+   "ax": 600,
+   "ay": 700,
+   "dir": "ur",
+   "t": 0.3
+  }
+ },
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_7575.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/cap_seasons.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.06
+ }
+]

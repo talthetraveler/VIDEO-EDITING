@@ -1,0 +1,104 @@
+{
+ "name": "interaction-india-atv-camel",
+ "format": "no-money-interaction",
+ "title": "I asked for a free ATV and camel ride in India. they said yes 🇮🇳",
+ "title_lines": [
+  "I asked for a free ATV",
+  "and camel ride in India"
+ ],
+ "title_options": [
+  "pov: you offer to make a video for a free ATV ride on a beach in India 🇮🇳",
+  "free ATV and camel rides in India 🇮🇳"
+ ],
+ "post_caption": "I'll make you a video. You give me a ride.",
+ "flag": "india",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "a": "A:/COPY 12/India/360 reframmed/temp_video_1701509664618.mp4",
+  "b": "A:/COPY 12/India/360 reframmed/temp_video_1701509832533.mp4",
+  "c": "A:/COPY 12/India/360 reframmed/temp_video_1701509923615.mp4",
+  "d": "A:/COPY 12/India/360 reframmed/temp_video_1701510080017.mp4",
+  "e": "A:/COPY 12/India/360 reframmed/temp_video_1701509992318.mp4",
+  "f": "A:/COPY 12/India/360 reframmed/temp_video_1701510125083.mp4"
+ },
+ "beats": [
+  {
+   "clip": "a",
+   "in": 8.68,
+   "out": 17.3,
+   "x": 0.5,
+   "why": "opens on his face and the plan: camels, an ATV, I'll make them a video",
+   "say": [
+    "There's some camels up there.",
+    "There's an ATV right here.",
+    "I'm gonna try to make them",
+    "a video.",
+    "Let's see how this goes.",
+    "They probably don't speak",
+    "much English.",
+    "Let's try."
+   ]
+  },
+  {
+   "clip": "b",
+   "in": 13.9,
+   "out": 27.4,
+   "x": 0.5,
+   "why": "the pitch to the ATV guys: promotional video, YouTuber, free ride",
+   "say": [
+    "He will do a promotional video.",
+    "YouTuber.",
+    "Drone, camera.",
+    "Bike ride, free.",
+    "Promotion video for your ride.",
+    "Free bike ride?",
+    "Promotion video."
+   ]
+  },
+  {
+   "clip": "c",
+   "in": 0.0,
+   "out": 4.0,
+   "x": 0.5,
+   "why": "the yes and the thank-you",
+   "say": [
+    "~video.",
+    "Thank you, bro.",
+    "Thank you, sir.",
+    "~Thank you."
+   ]
+  },
+  {
+   "clip": "e",
+   "in": 0.5,
+   "out": 5.5,
+   "x": 0.01,
+   "y": 0.74,
+   "zoom": 1.7,
+   "why": "the ATV ride, on camera",
+   "say": []
+  },
+  {
+   "clip": "d",
+   "in": 2.54,
+   "out": 5.3,
+   "x": 0.5,
+   "why": "next: the camel ride pitch",
+   "say": [
+    "Alright, now let's do some",
+    "promotion for the camel ride."
+   ]
+  },
+  {
+   "clip": "f",
+   "in": 0.5,
+   "out": 6.5,
+   "x": 0.62,
+   "y": 0.79,
+   "zoom": 1.7,
+   "why": "the camel ride, on camera: end",
+   "say": []
+  }
+ ]
+}

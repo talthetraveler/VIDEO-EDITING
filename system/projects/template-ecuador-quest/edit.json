@@ -1,0 +1,295 @@
+{
+"name": "template-ecuador-quest",
+"shots": [
+{
+"t": 0.0,
+"src": "Ecuador/sony videos/00032 (1).MTS",
+"in": 15.0
+},
+{
+"t": 2.22,
+"src": "Ecuador/sony videos/00032 (1).MTS",
+"in": 22.0
+},
+{
+"t": 5.47,
+"src": "Ecuador/sony videos/00126 (1).MTS",
+"in": 1.5
+},
+{
+"t": 7.72,
+"src": "Ecuador/sony videos/00032 (1).MTS",
+"in": 44.92
+},
+{
+"t": 9.42,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 1.0
+},
+{
+"t": 10.87,
+"src": "Ecuador/sony videos/00040 (1).MTS",
+"in": 14.6
+},
+{
+"t": 13.81,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 5.5
+},
+{
+"t": 15.82,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 9.0
+},
+{
+"t": 17.82,
+"src": "Ecuador/sony videos/00225.MTS",
+"in": 25.0
+},
+{
+"t": 20.56,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 15.4
+},
+{
+"t": 22.03,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 12.52
+},
+{
+"t": 24.15,
+"src": "Ecuador/sony videos/00001.MTS",
+"in": 18.6
+},
+{
+"t": 25.84,
+"src": "Ecuador/sony videos/00070.MTS",
+"in": 19.6
+},
+{
+"t": 26.71,
+"src": "Ecuador/sony videos/00070.MTS",
+"in": 4.6
+},
+{
+"t": 30.91,
+"src": "Ecuador/iphone clips/IMG_5934.MP4",
+"in": 0.3
+},
+{
+"t": 33.2,
+"src": "Ecuador/sony videos/00188.MTS",
+"in": 5.0
+},
+{
+"t": 34.59,
+"src": "Ecuador/sony videos/00188.MTS",
+"in": 19.5
+},
+{
+"t": 35.7,
+"src": "Ecuador/sony videos/00190.MTS",
+"in": 10.0
+},
+{
+"t": 37.06,
+"src": "Ecuador/sony videos/00225.MTS",
+"in": 2.0
+},
+{
+"t": 38.35,
+"src": "Ecuador/sony videos/00225.MTS",
+"in": 9.6
+},
+{
+"t": 40.99,
+"src": "Ecuador/sony videos/00022 (1).MTS",
+"in": 18.0
+},
+{
+"t": 43.42,
+"src": "Ecuador/sony videos/00225.MTS",
+"in": 20.0
+},
+{
+"t": 45.84,
+"src": "Ecuador/sony videos/00022 (1).MTS",
+"in": 32.0
+},
+{
+"t": 47.13,
+"src": "Ecuador/iphone clips/IMG_5934.MP4",
+"in": 1.6
+},
+{
+"t": 48.94,
+"src": "Ecuador/sony videos/00025.MTS",
+"in": 6.0
+},
+{
+"t": 51.11,
+"src": "Ecuador/sony videos/00029.MTS",
+"in": 2.6
+},
+{
+"t": 52.96,
+"src": "Ecuador/sony videos/00098.MTS",
+"in": 10.4
+},
+{
+"t": 54.62,
+"src": "Ecuador/iphone clips/IMG_5857.MP4",
+"in": 0.8
+},
+{
+"t": 55.57,
+"src": "Ecuador/iphone clips/IMG_5857.MP4",
+"in": 16.6
+},
+{
+"t": 56.62,
+"src": "Ecuador/sony videos/00312.MTS",
+"in": 1.0
+},
+{
+"t": 57.49,
+"src": "Ecuador/sony videos/00325.MTS",
+"in": 2.4
+},
+{
+"t": 60.78,
+"src": "Ecuador/sony videos/00016 (1).MTS",
+"in": 14.0
+},
+{
+"t": 62.18,
+"src": "Ecuador/sony videos/00317.MTS",
+"in": 8.0
+},
+{
+"t": 64.68,
+"src": "Ecuador/sony videos/00325.MTS",
+"in": 53.82
+},
+{
+"t": 68.28,
+"src": "Ecuador/sony videos/00016 (1).MTS",
+"in": 1.0
+},
+{
+"t": 69.08,
+"src": "Ecuador/sony videos/00016 (1).MTS",
+"in": 9.6
+},
+{
+"t": 69.97,
+"src": "Ecuador/sony videos/00016 (1).MTS",
+"in": 40.0
+},
+{
+"t": 72.92,
+"src": "Ecuador/iphone clips/IMG_6057.MP4",
+"in": 19.6
+},
+{
+"t": 75.28,
+"src": "Ecuador/sony videos/00022 (1).MTS",
+"in": 5.5
+},
+{
+"t": 76.55,
+"src": "Ecuador/sony videos/00030 (1).MTS",
+"in": 5.0
+},
+{
+"t": 77.78,
+"src": "Ecuador/sony videos/00032 (1).MTS",
+"in": 18.0
+},
+{
+"t": 78.8,
+"src": "Ecuador/sony videos/00030 (1).MTS",
+"in": 15.0
+},
+{
+"t": 80.17,
+"src": "Ecuador/sony videos/00033 (1).MTS",
+"in": 1.0
+},
+{
+"t": 81.38,
+"src": "Ecuador/sony videos/00033 (1).MTS",
+"in": 23.8
+},
+{
+"t": 82.76,
+"src": "Ecuador/sony videos/00033 (1).MTS",
+"in": 6.02
+},
+{
+"t": 86.24,
+"src": "Ecuador/drone/DJI_20240617063249_0126_D.MP4",
+"in": 3.0
+},
+{
+"t": 88.8,
+"src": "Ecuador/sony videos/00037 (1).MTS",
+"in": 4.84
+},
+{
+"t": 90.9,
+"src": "Ecuador/sony videos/00040 (1).MTS",
+"in": 1.0
+},
+{
+"t": 92.23,
+"src": "Ecuador/sony videos/00066 (1).MTS",
+"in": 8.0
+},
+{
+"t": 94.25,
+"src": "Ecuador/sony videos/00126 (1).MTS",
+"in": 8.0
+},
+{
+"t": 95.35,
+"src": "Ecuador/sony videos/00126 (1).MTS",
+"in": 9.86
+},
+{
+"t": 101.37,
+"src": "Ecuador/sony videos/00126 (1).MTS",
+"in": 15.9
+},
+{
+"t": 102.58,
+"src": "Ecuador/sony videos/00127 (1).MTS",
+"in": 8.3
+},
+{
+"t": 103.29,
+"src": "Ecuador/drone/DJI_20240617063249_0126_D.MP4",
+"in": 4.6
+},
+{
+"t": 104.57,
+"src": "Ecuador/sony videos/00325.MTS",
+"in": 56.0
+},
+{
+"t": 105.21,
+"src": "Ecuador/sony videos/00022 (1).MTS",
+"in": 42.0
+},
+{
+"t": 105.77,
+"src": "Ecuador/sony videos/00032 (1).MTS",
+"in": 40.0
+},
+{
+"t": 106.73,
+"src": "Ecuador/sony videos/00126 (1).MTS",
+"in": 14.3
+}
+]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "ab-china-a",
+ "text": "So the average week in China costs about seven hundred dollars, and I spent zero, because like, my camera paid for it. First night I walk into a hostel and I'm like, hey, can I make you a video? And they're like, yeah, two nights free, and they even pay me on top.",
+ "shots": [],
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.4,
+  "use_speaker_boost": true,
+  "speed": 1.0
+ }
+}

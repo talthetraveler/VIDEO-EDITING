@@ -1,0 +1,72 @@
+{
+ "name": "interaction-zim-grandpa-helicopter",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A family surprise with a visible reveal: he tells the camera his 82-year-old grandpa has no idea, the blindfold is on, and the blindfold comes off in front of the helicopter. Words in the reveal: none, the faces carry it. The flight itself is not on film with the grandpa (the cockpit clips show Tal and the pilot only).",
+ "title": "I surprised my 82-year-old grandpa with a helicopter ride over Victoria Falls 🇿🇼",
+ "title_lines": [
+  "I surprised my 82-year-old grandpa with a",
+  "helicopter ride over Victoria Falls"
+ ],
+ "title_options": [
+  "pov: you surprise your 82 year old grandpa with a helicopter over Victoria Falls 🇿🇼",
+  "he had no idea where I was taking him",
+  "Surprising my grandpa on his bucket-list day 🇿🇼"
+ ],
+ "post_caption": "He had no idea where I was taking him.",
+ "flag": "zimbabwe",
+ "src": {
+  "0193": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0193.MP4",
+  "0195": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0195.MP4",
+  "0200": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0200.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0193",
+   "in": 0.0,
+   "out": 14.0,
+   "why": "his face on frame one, first word 'Alright'; grandpa in sunglasses beside him, no idea",
+   "say": [
+    "Alright, so right now",
+    "I'm bringing my grandpa",
+    "to go on the helicopter tour.",
+    "He has no idea",
+    "he's going on the helicopter.",
+    "It's a surprise.",
+    "Are you ready, bro?",
+    "This is gonna be",
+    "the most amazing thing",
+    "I've seen.",
+    "The world's",
+    "largest waterfall."
+   ]
+  },
+  {
+   "clip": "0195",
+   "in": 0.0,
+   "out": 8.5,
+   "why": "blindfolded grandpa at the helipad, 'Put a blindfold on him'",
+   "say": [
+    "I'm surprising him",
+    "right now.",
+    "~He's been going on the",
+    "~waterfall right now to see",
+    "Victoria Falls.",
+    "Put a blindfold",
+    "on him."
+   ]
+  },
+  {
+   "clip": "0200",
+   "in": 20.6,
+   "out": 36.8,
+   "crop": [1300, 1080, 250, 0],
+   "why": "the blindfold comes off in front of the helicopter: his shout, his daughter's kiss, his smile. Ends on the warmest second",
+   "say": []
+  }
+ ]
+}

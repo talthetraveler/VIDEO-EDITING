@@ -1,0 +1,147 @@
+{
+ "name": "interaction-mauritania-night",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The stuck-at-night moment with a person in it: nowhere to sleep, one friend is scared, Tal gets him laughing in the dark. Sahara-night ends with him alone; this one stops before the friends leave.",
+ "title": "pov: you're stuck in the desert at night with nowhere to sleep 🇲🇦",
+ "title_lines": [
+  "pov: you're stuck in the desert",
+  "at night with nowhere to sleep"
+ ],
+ "title_options": [
+  "pov: you're stuck in the desert at night with nowhere to sleep 🇲🇦",
+  "he's scared. smile. 🇲🇦",
+  "we're in this together 🇲🇦"
+ ],
+ "post_caption": "We're in this together.",
+ "flag": "morocco",
+ "src": {
+  "4418": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4418.MP4",
+  "4420": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4420.MP4",
+  "4421": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4421.MP4",
+  "4424": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4424.MP4",
+  "4428": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4428.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4418",
+   "in": 0,
+   "out": 7.4,
+   "rotate": 90,
+   "why": "the situation, one breath",
+   "say": [
+    "We're stuck in the\\nmiddle of the desert",
+    "We have nowhere to sleep",
+    "Got no idea what to do",
+    "We got no money",
+    "so we'll figure this out soon"
+   ]
+  },
+  {
+   "clip": "4420",
+   "in": 0,
+   "out": 4.0,
+   "rotate": 90,
+   "why": "the time",
+   "say": [
+    "It's almost 9 PM",
+    "We don't know where\\nwe're gonna sleep",
+    "Hopefully we find something"
+   ]
+  },
+  {
+   "clip": "4421",
+   "in": 3.9,
+   "out": 12.45,
+   "rotate": 90,
+   "nocap": true,
+   "why": "he's scared, the turn"
+  },
+  {
+   "clip": "4424",
+   "in": 2.4,
+   "out": 10.8,
+   "rotate": 270,
+   "nocap": true,
+   "why": "smile, he gets him laughing"
+  },
+  {
+   "clip": "4424",
+   "in": 13.1,
+   "out": 19.0,
+   "rotate": 270,
+   "nocap": true,
+   "why": "the friend laughing in the torchlight; the blurred 2 s before this are out"
+  },
+  {
+   "clip": "4428",
+   "in": 0.5,
+   "out": 8.2,
+   "rotate": 270,
+   "why": "an hour later, still nothing",
+   "say": [
+    "We've been walking",
+    "for over an hour right now",
+    "No one's picked us up",
+    "We still don't know\\nwhere we're gonna sleep",
+    "It's 10 PM"
+   ]
+  },
+  {
+   "clip": "4428",
+   "in": 11.6,
+   "out": 15.25,
+   "rotate": 270,
+   "why": "end on his grin",
+   "say": [
+    "But we got the energy high up",
+    "Let's see where this night goes"
+   ]
+  }
+ ],
+ "fix": {
+  "Alright": "All right"
+ },
+ "extra": [
+  {
+   "clip": "4421",
+   "t0": 4.1,
+   "t1": 5.6,
+   "text": "We're in this together"
+  },
+  {
+   "clip": "4421",
+   "t0": 6.3,
+   "t1": 7.0,
+   "text": "Let's go"
+  },
+  {
+   "clip": "4421",
+   "t0": 8.3,
+   "t1": 9.2,
+   "text": "He's scared"
+  },
+  {
+   "clip": "4421",
+   "t0": 10.9,
+   "t1": 11.9,
+   "text": "He's scared"
+  },
+  {
+   "clip": "4424",
+   "t0": 3.7,
+   "t1": 4.9,
+   "text": "Smile"
+  },
+  {
+   "clip": "4424",
+   "t0": 7.5,
+   "t1": 8.6,
+   "text": "Smile"
+  }
+ ]
+}

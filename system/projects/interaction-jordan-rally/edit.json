@@ -1,0 +1,142 @@
+{
+ "name": "interaction-jordan-rally",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A hitchhike that ends at a race track at night, two minutes of asking, and Tal laughing in the passenger seat of a rally car with the driver beside him.",
+ "title": "pov: you hitchhike in Jordan and end up in a rally car 🇯🇴",
+ "title_lines": [
+  "pov: you hitchhike in Jordan",
+  "and end up in a rally car"
+ ],
+ "title_options": [
+  "pov: you hitchhike in Jordan and end up in a rally car 🇯🇴",
+  "You make my dream come true 🇯🇴",
+  "pov: you are a tourist in Jordan 🇯🇴"
+ ],
+ "post_caption": "You make my dream come true.",
+ "flag": "jordan",
+ "src": {
+  "9942": "A:/COPY 12/Jordan q/Meta ray/IMG_9942.MOV",
+  "0271": "A:/COPY 12/Jordan q/Meta ray/IMG_0271.MOV",
+  "1858": "A:/COPY 12/Jordan q/goprp VLOG/GX011858.MP4",
+  "1859": "A:/COPY 12/Jordan q/goprp VLOG/GX011859.MP4"
+ },
+ "beats": [
+  {
+   "clip": "9942",
+   "in": 17.62,
+   "out": 19.95,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.0,
+   "why": "the hook: his arm out of a truck window at a yellow rally car. Cropped high so the digits printed on the windscreen stay out",
+   "say": [
+    "Look where we arrived to\njust by hitchhiking"
+   ]
+  },
+  {
+   "clip": "9942",
+   "in": 4.8,
+   "out": 8.2,
+   "zoom": 1.45,
+   "x": 0.5,
+   "y": 0.0,
+   "why": "who brought them. This is the TRUCK driver, not the man in the rally car",
+   "say": [
+    "So basically he's a driver\nfor all the race cars"
+   ]
+  },
+  {
+   "clip": "0271",
+   "in": 1.2,
+   "out": 10.35,
+   "why": "the ask at the side of the car, and his thanks. The GoPro of this stretch is black, so the glasses stay on",
+   "say": [
+    "It's okay? Two minutes?",
+    "You can give me a ride?",
+    "Two minutes",
+    "Yalla",
+    "You are a king"
+   ]
+  },
+  {
+   "clip": "1858",
+   "in": 3.38,
+   "out": 6.1,
+   "layout": "middle",
+   "why": "same moment on the GoPro, his face leaning into the car. Dark. Stops before names",
+   "say": [
+    "I'm getting a ride\nin this race car now",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0271",
+   "in": 19.0,
+   "out": 22.62,
+   "why": "driving off. Stops before 'I'm not going to do much, I cannot, it's illegal'",
+   "say": [
+    "Okay, you are\na good driver?",
+    "I'm okay",
+    "Let's see what you got"
+   ]
+  },
+  {
+   "clip": "0271",
+   "in": 31.0,
+   "out": 36.78,
+   "why": "the thanks. It is TAL who says the dream line, by pitch, not the driver. Stops after 'May God bless you': his 'thank you' runs into 'Allah Akbar'",
+   "say": [
+    "You know, it's my dream",
+    "to be in this car\nmy whole life",
+    "Yeah?",
+    "Really, you make\nmy dream come true",
+    "May God bless you"
+   ]
+  },
+  {
+   "clip": "1859",
+   "in": 4.5,
+   "out": 12.6,
+   "layout": "middle",
+   "why": "the pull, 'yalla habibi, come to Jordan', and he swings the GoPro round laughing with the driver in shot"
+  },
+  {
+   "clip": "1859",
+   "in": 18.9,
+   "out": 21.9,
+   "layout": "middle",
+   "why": "'that's so cool'"
+  },
+  {
+   "clip": "1859",
+   "in": 24.3,
+   "out": 27.4,
+   "layout": "middle",
+   "why": "ends on the two of them, Tal laughing. The dark dashboard stretch between is out"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "1859",
+   "t0": 6.98,
+   "t1": 8.94,
+   "text": "Yalla habibi\ncome to Jordan!"
+  },
+  {
+   "clip": "1859",
+   "t0": 19.44,
+   "t1": 20.22,
+   "text": "Damn bro"
+  },
+  {
+   "clip": "1859",
+   "t0": 20.24,
+   "t1": 21.4,
+   "text": "that's so cool"
+  }
+ ]
+}

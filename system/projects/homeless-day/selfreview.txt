@@ -1,0 +1,158 @@
+
+SELF-REVIEW  HOMELESS_DAY_V3.mp4  132.3s
+
+1. CONTACT SHEET -> projects\homeless-day\_review\SHEET.jpg   (LOOK AT IT — framing, decapitation, overlapping text)
+
+2. CAPTIONS — read every line. If a line does not make sense, it is wrong.
+
+     0.0s  54396895-c505-4599-bb47-3762da4bd1a5  for a thousand shekels will you do an act of kindness with me right now i'm good bro thank you
+     4.3s  bbe13b99-ae2d-4054-a2a7-79e2d1d30664  Excuse me, excuse me. Stop what you're doing right now. I don't have time.
+     7.6s  8b2641f3-e145-4561-9ddb-e9a6a8158edb  Excuse me, excuse me. I want you to stop what you're doing. I'll give you a thousand shekels and we'll go do a good deed together. A good deed togethe  <-- CHECK
+             ! three very short tokens in a row — possible garbled run
+    15.9s  8b2641f3-e145-4561-9ddb-e9a6a8158edb  Bro, you live once. Let's go make someone happy.
+    17.5s  8b2641f3-e145-4561-9ddb-e9a6a8158edb  You're a barber? Yeah, yeah, yeah. Okay, let's go give a haircut to a homeless together. A haircut to a homeless?
+    21.7s  8b2641f3-e145-4561-9ddb-e9a6a8158edb  You know what? Leave the money away. We will buy them food and clothes and let's give them a haircut. Are you serious? Are you down? Let's do it right  <-- CHECK
+             ! three very short tokens in a row — possible garbled run
+    29.4s  5dea8371-dbce-407b-8d98-7a69436a8161  אני והחבר שלי רוצים לעשות לך תספורת בחינם. מה אתה אומר?
+    34.8s  5dea8371-dbce-407b-8d98-7a69436a8161  אתה זורן? באמת? יאללה בוא.
+    38.7s  36930fb6-a6d6-4427-9793-7338d4b56474  Come. Come. Bostichev. Okay.
+    43.1s  2f00a711-0dc9-43d4-a297-4025a8652335  איזה
+    45.6s  89bb3780-fda2-459b-8a4f-568e2fe89433  
+    48.9s  49b10771-a94d-4c0c-86a4-652392967e6d  I'm going to
+    51.8s  0dd7ab60-5d0d-45c5-a504-ee076679539b  היום שום דבר. למה? היה לך היום קשה? כל יום הוא קשה.
+    56.9s  0a09f045-c6f5-407b-8819-2624617789fa  וואי, איזה מזל.
+    58.3s  0dd7ab60-5d0d-45c5-a504-ee076679539b  בגלל השנים.
+    61.2s  3d051e5f-b179-4714-b3fe-26ac0c29f188  יש לך בכלל? אבא, אמא, אחים, אחיות כלום
+    65.6s  2c4d1a11-1eeb-4856-89d2-065a9c75a6a0  
+    67.3s  0dd7ab60-5d0d-45c5-a504-ee076679539b  להיות מתי. זה החלום שלך?
+    69.7s  c82b45b5-1bd9-4e05-ace1-7f8f42074cd5  
+    71.2s  3d051e5f-b179-4714-b3fe-26ac0c29f188  לא יגעו בשמים. שלא יגעו בכלל. אפילו לא קצת, עם חברים, שום דבר.
+    76.4s  48da2835-ea16-4aff-a5d3-fd78a5e07122  
+    78.6s  aec2e3ce-7d78-4583-a016-ce113da3e881  
+    81.6s  c36052bd-f6fe-48e5-bf7d-f3b33d9367c5  תעשה חכה רק עם המיקרופון אם נזהב
+    84.2s  0766fa0c-ed33-4104-a815-a957f2037347  אח שלי אתה הולך להיות הכי חתיך בארץ
+    87.9s  15d4e320-364e-4a9d-8369-d27c0f5febaa  מה? מי הבין אדם שאתה הכי מתגעגע לו בחיים שלך? לסבתא שלי. כמה זמן היא נפטרה? אה, מסמן. כן? למה אתה מתגעגע אליה? אתה בן אדם טוב.
+    99.7s  f496888a-4e07-4a42-a133-cd3f14a3884d  how does it make you feel when you make people happy the happiest in the world
+   102.9s  b192cf95-3a49-4b51-8194-1644dba60d1a  Yo, you look so handsome. Let's show him what he looks like now.
+   108.3s  29b6aa23-7ff6-4b87-90f4-145033f3cb79  תראי.
+   113.3s  37b9db16-35cb-4bc2-bef7-69b2d0535046  רון זה המתנה האחרונה שלי אחי
+   115.3s  37b9db16-35cb-4bc2-bef7-69b2d0535046  תראה איזה יופי, אתה יודע מה זה? זה האור של הנשמה
+   119.2s  6f23e383-e54d-4ba5-8d57-ceb7e8d6f787  איך זה נתן לך להרגיש מה שעשינו לך היום? היה כיף רק. היה כיף? נהנית? כן.
+   124.5s  3a94ceed-93c8-4fe4-ba84-34a70080a144  כן חיוך? גדול? כמו שאת הכי שמח בעולם זה הכי גדול
+
+   116 captions, 2 flagged as possible ASR errors.
+
+2b. RENDERED CAPTIONS (83) — exactly what is on screen, in order:
+
+   01   0.00-0.91   For a thousand shekels
+   01   0.91-1.75   will you do an act
+   01   1.75-3.36   of kindness with me right now
+   01   3.36-4.34   I'm good bro thank you
+   02   0.23-1.17   Excuse me excuse me
+   02   1.17-1.99   Stop what you're doing right now
+   02   1.99-3.29   I don't have time
+   03   0.00-1.03   Excuse me excuse me
+   03   1.03-1.98   I want you to stop
+   03   1.98-2.96   what you're doing / I'll give you
+   03   2.96-3.34   a thousand shekels
+   03   3.34-4.46   and we'll go do a good  <-- CHECK
+   03   4.46-5.71   deed together
+   03   6.31-6.63   Bro I'm a barber
+   03   6.63-8.10   I'm on my way to work  <-- CHECK
+   04   0.24-0.60   Bro you live once
+   04   0.60-1.65   Let's go make someone happy
+   05   0.06-1.04   You're a barber? Yeah
+   05   1.04-2.35   Okay let's go give a haircut
+   05   2.35-2.81   to a homeless together
+   05   2.81-4.19   A haircut to a homeless
+   06   0.15-2.18   You know what / Leave the money
+   06   2.18-3.28   We'll buy them food and clothes
+   06   3.28-5.33   and give them a haircut
+   06   5.33-6.75   Are you serious / Are you down
+   06   6.75-7.70   Let's do it right now  <-- CHECK
+   07   0.19-1.80   My friend and I want
+   07   1.80-2.77   to give you
+   07   2.77-4.37   a free haircut
+   07   4.37-5.40   What do you say
+   08   0.72-2.41   You're a barber
+   08   2.41-3.30   Really? Come on
+   08   3.30-3.85   let's go
+   09   0.98-3.11   Come come  <-- CHECK
+   11   0.00-1.11   How many years have you
+   11   1.11-2.56   been homeless
+   11   2.56-3.25   Three years
+   12   0.27-1.81   What makes you happy Ron
+   13   0.83-2.25   Today? / Nothing
+   13   2.25-4.13   Why? / Was today hard
+   13   4.13-5.15   Every day is hard
+   14   0.09-1.40   How did you end up like this
+   15   1.92-2.85   Because of drugs
+   16   0.00-1.27   Anyone at all
+   16   1.27-2.63   Father mother brothers
+   16   2.63-4.34   sisters? Nothing
+   17   0.30-1.65   What's your dream Ron
+   18   0.27-1.35   To be clean
+   18   1.35-2.45   That's your dream
+   19   0.09-1.45   What do you tell the young generation
+   20   0.00-1.59   Don't touch drugs
+   20   1.59-3.27   Not at all
+   20   3.27-4.27   Not even a little
+   20   4.27-5.20   with friends nothing
+   24   1.24-2.25   Brother you're going to be the
+   24   2.25-3.75   most handsome man in the country
+   25   1.27-2.12   Who's the person
+   25   2.12-4.05   you miss most in your life
+   25   4.05-5.11   My grandma
+   25   5.11-6.70   How long ago did she pass
+   25   6.70-8.42   A long time ago
+   25   8.42-10.83  Why do you miss her
+   25  10.83-11.75  She was a good person
+   26   0.00-1.29   does it make you feel when you
+   26   1.29-2.60   make people happy / The happiest
+   26   2.60-3.25   in the world
+   27   0.52-2.48   Yo you look so handsome
+   27   3.92-4.77   Let's show him what he
+   27   4.77-5.40   looks like now
+   29   0.33-1.51   Ron this is my last gift
+   29   1.51-2.00   brother
+   30   0.19-1.08   Look how beautiful
+   30   1.08-3.39   You know what this is
+   30   3.39-3.85   It's the light of the
+   31   0.17-1.49   How did what we did today
+   31   1.49-2.44   make you feel
+   31   2.44-4.00   It was just fun
+   31   4.00-5.35   You enjoyed it? Yes
+   32   0.24-1.87   A smile
+   32   1.87-3.68   A big one
+   32   3.68-4.55   Like you're the happiest man
+   32   4.55-5.40   in the world
+   32   5.40-6.78   That's the biggest
+
+   83 rendered captions, 4 flagged.
+
+3. BOUNDARY + AUDIO VERIFICATION
+  01  54396895-c505-4599-bb47-3762da4bd1a5 1.72->6.06
+  02  bbe13b99-ae2d-4054-a2a7-79e2d1d30664 1.06->4.35  clean
+  03  8b2641f3-e145-4561-9ddb-e9a6a8158edb 2.2->10.45  clean
+  04  8b2641f3-e145-4561-9ddb-e9a6a8158edb 10.6->12.25  clean
+  05  8b2641f3-e145-4561-9ddb-e9a6a8158edb 16.56->20.75  clean
+  06  8b2641f3-e145-4561-9ddb-e9a6a8158edb 24.7->32.4  clean
+  07  5dea8371-dbce-407b-8d98-7a69436a8161 4.2->9.6  clean
+  08  5dea8371-dbce-407b-8d98-7a69436a8161 9.55->13.45  clean
+  09  36930fb6-a6d6-4427-9793-7338d4b56474 0->4.4  clean
+  13  0dd7ab60-5d0d-45c5-a504-ee076679539b 13.4->18.55  clean
+  15  0dd7ab60-5d0d-45c5-a504-ee076679539b 30.3->33.15  clean
+  16  3d051e5f-b179-4714-b3fe-26ac0c29f188 7->11.45
+  18  0dd7ab60-5d0d-45c5-a504-ee076679539b 40.05->42.5
+  20  3d051e5f-b179-4714-b3fe-26ac0c29f188 57.85->63.05  clean
+  24  0766fa0c-ed33-4104-a815-a957f2037347 9.2->12.95  clean
+  25  15d4e320-364e-4a9d-8369-d27c0f5febaa 15.95->27.7
+  26  f496888a-4e07-4a42-a133-cd3f14a3884d 9.8->13.05
+  27  b192cf95-3a49-4b51-8194-1644dba60d1a 8->13.4  clean
+  29  37b9db16-35cb-4bc2-bef7-69b2d0535046 4.2->6.2
+  30  37b9db16-35cb-4bc2-bef7-69b2d0535046 14.3->18.15
+  31  6f23e383-e54d-4ba5-8d57-ceb7e8d6f787 14.65->20  clean
+  32  3a94ceed-93c8-4fe4-ba84-34a70080a144 0->7.57  clean
+7 issue(s) — FIX BEFORE SENDING.
+
+DO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.

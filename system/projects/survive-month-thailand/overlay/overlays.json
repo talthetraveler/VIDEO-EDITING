@@ -1,0 +1,62 @@
+[
+{
+"t0": 0.0,
+"t1": 0.5,
+"text": "can I",
+"style": "hook"
+},
+{
+"t0": 0.5,
+"t1": 1.1,
+"text": "can I\nsurvive",
+"style": "hook"
+},
+{
+"t0": 1.1,
+"t1": 1.65,
+"text": "a month",
+"style": "hook"
+},
+{
+"t0": 1.65,
+"t1": 2.2,
+"text": "a month\nin thailand",
+"style": "hook"
+},
+{
+"t0": 2.2,
+"t1": 2.75,
+"text": "with no",
+"style": "hook"
+},
+{
+"t0": 2.75,
+"t1": 3.4,
+"text": "with no\nmoney?",
+"style": "hook"
+},
+{
+"t0": 9.5,
+"t1": 14.233,
+"text": "koh lipe",
+"style": "counter"
+},
+{
+"t0": 14.233,
+"t1": 45.533,
+"text": "bangkok",
+"style": "counter"
+},
+{
+"t0": 45.533,
+"t1": 49.7,
+"text": "pai",
+"style": "counter"
+},
+{
+"t0": 49.7,
+"t1": 70.367,
+"text": "chiang rai",
+"style": "counter"
+}
+]

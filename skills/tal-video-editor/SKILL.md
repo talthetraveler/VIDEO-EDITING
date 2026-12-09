@@ -70,10 +70,27 @@ emphasis happens only when a caption passes `"emphasis": true` or an explicit
 `"key_index"` — a hook-line device, never automatic. Height is `CAP_Y` in
 `build-edit.mjs`, default **0.66** of frame, per-project override `capY`.
 
+> **A third look, and since 2026-11-13 the one Tal asks for on Social Accords cuts:
+> `"captionStyle": "tal"`** — small bold white SENTENCE case with punctuation, ONE PHRASE
+> per caption, the look of his own edits (Arial Bold 52px, thin dark outline, `capY` 0.68).
+> The builder's chunker cannot do phrases, so render every beat with `"nocap": true` and lay
+> the captions on afterwards: `python system/scripts/phrase-captions.py <slug> [preview]`.
+> Wording per clip: `projects/<slug>/phrases.json`, else the translate cache, else auto
+> phrases from the aligned words; `captionFix` in edit.json corrects spellings. Clips must be
+> WhisperX-aligned first (`tools/align-cache.py <ids>`). LESSONS 215.
+
+> **The snap (instant-print walk-ups):** `scripts/polaroid-fx.py <slug> <in> <out>` after phrase-captions: flash + synthesised shutter + the photo as an instant print popping up (`push.pop`), and it ducks slow-mo audio. `"exposure": "lift"` brightens only dark shots without a grade. `push.speed` on a 120 fps source uses real frames. Recipe: `formats/portraits-of-strangers.md` 4.
+
 > **A second look exists: `"captionStyle": "nas"`** — sentence case, narrow
 > sans, one named phrase in gold #FACC27 at 1.4x on the line below. Measured
 > off his own Social Accords videos. Only for NAS-style narrated cuts; the
 > street look above stays the default. Spec: `formats/nas-explainer.md`.
+
+> **And `"captionStyle": "classic"` (Tal, 2026-11-15: "look at these captions,
+> do this").** Sentence case, Segoe UI Black (the phone's system font), white,
+> no outline, a soft shadow, `capSize` 108, two balanced lines. `phrase-captions.py`
+> passes it through. It is in use on INST. Measured off his frame:
+> `assets/references/caption-classic-what-makes-you-happy/`.
 
 > **"Clear of faces, hands, and platform controls" is NOT automated.** Nothing
 > measures where the subject's face is before placing a caption. If a face sits
@@ -108,7 +125,9 @@ for that second beat; it is the ending.
   unless the edit says `"grade": "light"` or `"grade": true`. iPhone HDR is
   still converted to SDR, as neutrally as possible: that is conversion, not grade.
 - Stabilise only when shake distracts; retain handheld movement for presence.
-  (There is no stabilisation in the pipeline today — do not add a blanket one.)
+  (Updated 2026-12-05, LESSONS Romeo x Montana V2 -> V3, Tal: *"You should stabilize the footage."* Long-lens
+  handheld crops magnify shake ~2.4x, so that build runs vidstab per beat BEFORE the crop. `build-edit.mjs` still
+  has no stabilisation - do not add a blanket one; stabilise the beats that shake.)
 - Graphic effects sparingly. A brief light/flash accent can mark a major hook
   or transition; it is not the default.
 
@@ -128,12 +147,15 @@ Use `curves` (it holds the endpoints); `eq=contrast` lifts blacks.
 
 ## Audio
 
-- **Dialogue is primary, and it is RAW.** No denoise, no noise reduction, no
-  heavy EQ, on any video — only loudness levelling (one static gain per shot +
-  one loudnorm on the timeline) and music ducking. Tal approved 2026-10-21
-  (section 11). Street ambience is the proof it is real. DeepFilterNet, the
-  70 Hz highpass and the floor expander run only when an edit asks:
-  `"denoise": 10` / `"denoise": "auto"`, `"audioCleanup": true`.
+- **Dialogue is primary, and it is CLEANED by default (2026-11-23).** Tal,
+  2026-11-02: *"when I'm speaking, you should reduce the background noise so
+  there's no like wind in the background."* `build-edit.mjs` now runs DPDFNet
+  (`scripts/dpdfnet-clean.py`, its own venv) on every beat, at most 12 dB taken
+  away. Measured: background between words down ~10 dB, voice level and words
+  unchanged (LESSONS 250). `"denoise": 0` turns it off (music, singing);
+  `"denoise": 6-18` sets the limit; `push.denoise` per beat; `"denoiseEngine":
+  "deepfilter"` brings the old engine back. Never past 18. No heavy EQ. The 70
+  Hz highpass and floor expander still run only with `"audioCleanup": true`.
 - Ambient location sound low enough to keep realism without masking speech.
 - Music supports the arc, stays below dialogue, rises on movement, reactions,
   the payoff. **Tal, 2026-09-24: "you don't need to add music."** Deliver
@@ -175,8 +197,10 @@ when the job needs it, not to find out what the rules are:
 
 | file | what it adds |
 |---|---|
-| `formats/*.md` | the 16 format presets — the more specific rule wins |
-| `LESSONS.md` | 49 defects and their causes. **Read before a rebuild.** |
+| `formats/*.md` | 49 format presets — the more specific rule wins. **The five styles Tal edits in each open with a CURRENT RECIPE (2026-12-05)**: see STEP 0 |
+| `archive/SUPERSEDED-2026-12-05.md` | older rules a newer dated decision overrides, moved verbatim with what replaced them. History, not rules |
+| `formats/IMPLEMENTATION-AUDIT.md` | what the code really does vs what the format files promise (2026-12-05) |
+| `LESSONS.md` | ~290 numbered defects and their causes, plus dated notes since (newest at the bottom). **Read before a rebuild.** |
 | `LOOK-AND-SOUND.md` | the grade/caption/sound measurement working |
 | `EDITING-DOCTRINE.md` | provenance: his standard verbatim, as given |
 | `formats/two-camera-kindness.md` | the full 52-shot breakdown of his cut |
@@ -232,11 +256,15 @@ that the job actually touches. "I have a toolbox" is not the same as reading it.
 | Instagram WORDS: a post caption, a comment, a reply, a DM, a reel script, the week's plan | the `ig-*` skills (`skills/ig-caption/` etc., loadable) | they write text, they cannot cut footage. `PYTHONUTF8=1 python`. **`hookscore.py` rates 60/60 of his titles WEAK — never a gate** (`toolbox/instagram-agent/README.md`) |
 | an INDEPENDENT check on caption timing | `caption-crosscheck.mjs` (AutoSubSync/ffsubsync) | a PASS is real evidence; anything else means **not checked**. It refuses on a montage and loses lock on sparse street speech - `REPOS.md` has the measurements |
 | cutting a person out, a vanish, 3D objects, a split-screen explainer | `formats/talking-to-camera-effects.md` -> `hyperframes-*` skills, `npx hyperframes remove-background` | needs a **clean plate** (2s of the empty room) from the shoot. Not yet built on his footage |
+| writing a prompt for an AI shot (image or video), a consistent face across shots | `toolbox/video-prompting/` (model guides + character sheets), `toolbox/seedance2-prompting/`, `toolbox/ai-ad-prompt-guide/`; standard: `assets/references/openart-prompts-2026-11-24/PROMPT-ANATOMY.md` | they write prompts only. Generate through OpenArt, Gemini Flash only, nothing until Tal says go (LESSONS 255) |
 | a launch video about a PROJECT or a URL | `/brag-slim` (installed skill) | reads a codebase, **not footage**. Never point it at a shoot |
 | an Effect of the Day on a talking clip: liquid-glass graph + counter, LCD screen push word by word, over-the-shoulder zoom with two cards | `node system/scripts/effect.mjs <glass / screen / shoulder> <clip> ...` (header lists every flag; components in `system/src/effects/`, ported from his toolkit PDF) | renders its own entry point, so it does NOT bundle `public/`. Screen push times words from the real transcript (Groq) and holds each >= 3 frames. Shoulder measures the face with `face-eyes.py` and warns when the face moves; **look at the check stills before the render** |
 | text BEHIND the head on a talking-to-camera clip | `toolbox/video-edit-skill/` (assemble -> cutout -> HyperFrames template) — `REPOS.md` | **iPhone HDR silently drops every word: retag to BT.709 first** |
 | measuring a NEW reference's pace + caption geometry, as a second instrument | `toolbox/ai-video-editor-cooked/` (`AI_EDITOR_HOME=<clone>/.home`) | median shot matches ours to 0.02 s; cut count runs high. **Never its cutter on a conversation (one-speaker tool), never `post`** |
 | a word-locked chat/board composition Remotion makes awkward | `toolbox/hypit/` — local path only | ~6 min per 14 s; its generation path is PAID |
+| an explainer device as a clip: torn clipping / ledger, social-UI comment or profile card, 90s editor or browser screen, map hop with a plane | `system/projects/ai-story-kit/fx/` (`clipping.py`, `socialcard.py`, `retroscreen.py`, `maphop.py`; `fx/README.md`), 2026-12-05 | one 1080x1920 clip each, used in `CLIPS`; captions OFF over them; render to A:, never C: |
+| a music bed with a SHAPE (drop before the turn, return, sub-drop on cards, boom on a name, ding on a count) | `system/projects/ai-story-kit/musicshape.py` (`MUSIC_CUES` / `MUSIC_AUTO` in story.py), 2026-12-05 | keeps the flat bed as `music_lo_flat.wav`; `--dry` prints the times; warns when the bed is < 10 dB under the voice in the speech band |
+| a map / counter / diagram INSERT in one of 100 code-drawn styles (transit-map, satellite-briefing, caption-news ...) | `/lemo-opuscar` (loadable skill, `skills/lemo-opuscar/`) | inserts rendered as clips; try it before hand-building a diagram |
 | a motion card (406, landscape only) | `toolbox/herk-edit-kit/style-library/registry.json` — `REPOS.md` has the commands | every card is 1920x1080; for 9:16 take the motion as the design, not the file |
 
 **None of this closes the real gap.** Every failure Tal has flagged was a
@@ -291,7 +319,20 @@ chat. No trial variations unless he asks.
 
 Answer three questions first. Do not load a single specialist skill until you have.
 
-**1. Which format?** Match against `formats/`:
+**1. Which format?** First the five styles Tal edits in (ROUTING.md section 0, Tal 2026-12-05, *"We edit videos in a
+couple styles"*). Each file opens with a CURRENT RECIPE; read that first, the rest of the file is evidence:
+
+| he hands over | style | open |
+|---|---|---|
+| a SCRIPT + footage HE shot (him to camera + his B-roll) | **NAS Daily style** | `formats/nas-explainer.md` (target: his "Tal x nvidia in ISRAEL") |
+| a topic, no footage of his: AI narrator over found footage, AI shots, maps, graphics | **AI explainer** | `formats/ai-explainer.md` (+ `ai-story-reel.md` for the engine) |
+| a real kindness/hope story found online, AI narrator + the real people's voices | **AI story** | `formats/ai-story-reel.md` |
+| Meta-glasses / first-person street footage | **POV** | `formats/pov-walk-up.md` (one stranger, the default), `pov-meta-glasses.md` (many strangers), `pov-kindness.md` (helping one person) |
+| him (or someone) talking to camera, cut with a lot of B-roll | **Talking to camera + B-roll** | `formats/voiceover-broll.md` |
+
+Cross-style rules from his 2026-12-05 notes, in every recipe: the most surprising picture goes in the hook; a country
+named gets its flag on the word; never a white caption over a white card; check a bite's out-point against the next
+speaker's first word. Anything else, or a finer match, from the full table:
 
 | Signal in the footage or the ask | Format |
 |---|---|
@@ -299,12 +340,15 @@ Answer three questions first. Do not load a single specialist skill until you ha
 | Meta Ray-Ban POV, handheld, first-person | `pov-meta-glasses` |
 | Walking up to strangers, greetings, giving something | `pov-kindness` |
 | **Travel, one real moment with a local, a title on top**, "like my viral Jordan ones", glasses or GoPro interactions (2026-11-01). Check this before any template: it's his proven format | `no-money-interaction` |
-| **"POV: Meeting a ___"**: a street interview with someone who carries a surprising identity, "the Nissim one" (2026-11-01) | `pov-walk-up`: open on the walk-up, never a teaser |
+| **"POV: Meeting a ___"**: a street interview with someone who carries a surprising identity, "the Nissim one" (2026-11-01), any POV walk-up | `pov-walk-up` **section 0** (his three target reels, 2026-11-26): the walk-up, or a 3-5 s cold open of his own "Wait, so you're a ___?" line and nothing else in front |
 | **"Like Erez" / "erezv1" / "fast cuts, fast zooms"**: a staged surprise from two cameras with little dialogue, Tal in the picture as the giver | `erez-fast-cut` — read his reel at 30 fps first; wide → 4-frame zoom → tight → cut; preview before anything |
 | One person, real substance, a payoff | `human-story` |
-| Script/VO explaining something, facts, numbers | `nas-explainer` |
+| **Travel, one stranger with one surprising thing about their life, told in his cloned VO with the stranger's own line** ("like the monk one", Nas "He never eats after 12 pm", 2026-11-18) | `narrated-stranger-story`: measured SFX and grade; its tone curve overrides "no grade", nothing else does |
+| A SCRIPT + footage he shot, explaining something, facts, numbers (the NAS Daily style) | `nas-explainer` |
+| **No footage, explaining a THING** (a deal, a mechanism, a piece of history) with an AI narrator, real proof and designed graphics (2026-12-05) | `ai-explainer` |
 | **Tal's own voice over B-roll**: his life story, a mission, a cause, "here's my voice, do the B-roll" | `voiceover-broll` |
-| **No footage at all**: "a cool story", "an AI video", "like Jewish Business Report / the Waze one", a person or company to tell the story of (2026-10-05) | `ai-story-reel` — narrated true story over found photos and real articles, serif captions, built in HyperFrames |
+| **No footage at all**: "a cool story", "an AI video", "like Jewish Business Report / the Waze one", a person or company to tell the story of (2026-10-05) | `ai-story-reel` — a real story told by an AI narrator with the real people's own voices and found footage; built with `ai-story-kit` (`engine.py`), Arno title-block captions since 2026-12-05 |
+| **Someone talking to camera about a person or cause, cut out over changing backgrounds** (articles, B-roll, flags), cut-out people popping in, "like the Women Changing the World reels" (2026-11-29) | `cutout-host-story` |
 | One person to camera, no script | `talking-head` |
 | **Tal on camera asking for effects** (said on camera or typed): zooms on a word, logo in his hand, cutouts, split-screen explainer | `talking-to-camera-effects` |
 | Asking strangers a question, many answers | `street-interview` |
@@ -314,6 +358,7 @@ Answer three questions first. Do not load a single specialist skill until you ha
 | Talking-head + machine-gun cutaways + kinetic type | `social-accords` |
 | 3+ minutes, YouTube | `longform` |
 | One long source → several verticals | `longform-to-shorts` |
+| **Two people from a stream / debate / call, side by side** ("like the Talia one", Myron x the rabbi, 2026-12-04) | `split-debate`: stacked halves, hard cuts to one face full-screen with a whoosh; since Tal's V2 note (2026-12-04) NO identity emoji, NO title card over the footage, his `classic` captions on the seam |
 | A motion-graphic reference to rebuild — same timing, new look | `motion-recreation` |
 
 **State the format and keep going. Do not wait for approval.**
@@ -444,6 +489,8 @@ top-right mark is never on it. **Until the file is there, no outro is added and
 `stamp-logo.py` says so** — never stand in a made-up one. `--no-outro` for a
 collab creator's cut or the Ezel videos. It replaces the old black end card: do
 not also set `"endCard"` in a `title-captions` spec.
+**ONE SECOND.** Tal, 2026-11-26: *"the ending screens should only be one second."*
+`make-outro.mjs` cuts his file to its first second (flash + logo landing). Never longer (LESSONS 271).
 
 **But the footage wins.** If the default position would cover a face, eyes, a
 sign, or the object being talked about, **move it** — and keep it moved for that
@@ -562,7 +609,9 @@ Most approvals are the first kind. **Only the second kind defines style.**
 
 **To the FORMAT file, not the bible, unless it is genuinely universal.**
 
-- A POV correction updates `formats/pov-meta-glasses.md` or `pov-kindness.md`
+- A POV correction updates `formats/pov-walk-up.md`, `pov-meta-glasses.md` or `pov-kindness.md`
+- A correction that changes one of the five styles also updates that file's **CURRENT RECIPE** at the top; the
+  older rule it overrides moves verbatim to `archive/SUPERSEDED-<date>.md` with a one-line pointer (2026-12-05)
 - A human-story correction updates `formats/human-story.md`
 - Only a rule that holds across *every* format belongs in `TAL-EDITING-BIBLE.md`
 

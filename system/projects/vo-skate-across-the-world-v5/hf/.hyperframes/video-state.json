@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "historyId": "524f3001-469f-4cde-b44a-e5b205d7afe6",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "fonts/Poppins-Bold.ttf": {
+      "hash": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\98\\983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c"
+    },
+    "fonts/Poppins-ExtraBold.ttf": {
+      "hash": "f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\f2\\f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1"
+    },
+    "gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\c1\\c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "6b0c33140dab7f350e63fac7e6471601dc5a21decedf95060f03ea6f6f0c6b2f",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\6b\\6b0c33140dab7f350e63fac7e6471601dc5a21decedf95060f03ea6f6f0c6b2f"
+    },
+    "meta.json": {
+      "hash": "1640ca4fa35e801e91f94b1458492e5e5a736534f4bb85b8611958b8a4c6efbd",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\16\\1640ca4fa35e801e91f94b1458492e5e5a736534f4bb85b8611958b8a4c6efbd"
+    },
+    "package.json": {
+      "hash": "a10bf3b4578ea020a32c471c8f707899d61a11d01849cb2e811e9701bfb6d604",
+      "content": "C:\\Users\\taldo\\.cache\\hyperframes\\history\\524f3001-469f-4cde-b44a-e5b205d7afe6\\blobs\\a1\\a10bf3b4578ea020a32c471c8f707899d61a11d01849cb2e811e9701bfb6d604"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "80a401dd-7bfe-49f5-8b89-5b4ed33a0d07",
+      "completedAt": 1794350937170,
+      "output": "A:\\CLAUDE WORK\\reels\\shorts\\work\\vo-skate-across-the-world-v5\\gfx_overlay.mov",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,151 @@
+{
+ "name": "interaction-pak-boat-deal",
+ "format": "no-money-interaction",
+ "title": "I offered a boat owner 4 videos for a boat ride 🇵🇰",
+ "title_lines": [
+  "I offered a boat owner",
+  "4 videos for a boat ride"
+ ],
+ "title_options": [
+  "pov: you offer a boat owner in Pakistan four videos for a ride 🇵🇰",
+  "he said I'm rich in the heart 🇵🇰"
+ ],
+ "post_caption": "4 videos for a boat ride. He said yes.",
+ "flag": "pakistan",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0443": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806160044_0443_D.MP4",
+  "0446": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806160246_0446_D.MP4",
+  "0450": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806160630_0450_D.MP4",
+  "0451": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806160642_0451_D.MP4",
+  "0454": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806163642_0454_D.MP4",
+  "0455": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806164605_0455_D.MP4",
+  "0456": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806164634_0456_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0443",
+   "in": 0.32,
+   "out": 4.75,
+   "x": 0.45,
+   "why": "hook: the plan, boating in Pakistan for free by making videos",
+   "say": [
+    "~right now,",
+    "Ryan and I are going to try",
+    "to go boating in Pakistan",
+    "for free,",
+    "by making videos."
+   ]
+  },
+  {
+   "clip": "0446",
+   "in": 18.26,
+   "out": 24.45,
+   "x": 0.45,
+   "why": "his line while the owner listens, face visible: I sell it as my service",
+   "say": [
+    "I don't like to sell this",
+    "as my business,",
+    "I like to sell it",
+    "as my job, my service."
+   ]
+  },
+  {
+   "clip": "0450",
+   "in": 0.1,
+   "out": 6.95,
+   "x": 0.45,
+   "why": "the owner's number, then his answer: rich in the heart",
+   "say": [
+    "30 million?",
+    "~Yeah, that makes sense.",
+    "You're a very rich man.",
+    "Rich in the heart,",
+    "rich in the heart."
+   ]
+  },
+  {
+   "clip": "0451",
+   "in": 0.0,
+   "out": 3.5,
+   "x": 0.45,
+   "why": "the deal: four videos for your boat",
+   "say": [
+    "So what we'll do,",
+    "we'll make for you",
+    "four videos for your boat."
+   ]
+  },
+  {
+   "clip": "0451",
+   "in": 3.5,
+   "out": 14.3,
+   "x": 0.45,
+   "why": "punch-in on the yes: a boat ride for free, ten minutes, inshallah",
+   "say": [
+    "We'll go for a boat ride",
+    "for free.",
+    "How long is the boat ride?",
+    "It's a ten-minute ride.",
+    "~Ten-minute ride?",
+    "~Yeah.",
+    "~Okay.",
+    "It's a nice ride?",
+    "Yeah, yeah, it's a nice ride.",
+    "You will enjoy it.",
+    "Inshallah."
+   ],
+   "zoom": 1.25
+  },
+  {
+   "clip": "0454",
+   "in": 0.0,
+   "out": 4.4,
+   "x": 0.45,
+   "why": "payoff starts: going boat riding for free on Attabad Lake",
+   "say": [
+    "Alright, so let's go",
+    "boat riding for free",
+    "in Pakistan,",
+    "on the Attabad Lake."
+   ]
+  },
+  {
+   "clip": "0455",
+   "in": 0.0,
+   "out": 5.2,
+   "x": 0.45,
+   "why": "on the boat, Yee-hoo",
+   "say": [
+    "Alright, so we're on the boat",
+    "right now.",
+    "Here we go.",
+    "Ryan.",
+    "Yee-hoo!"
+   ]
+  },
+  {
+   "clip": "0455",
+   "in": 6.9,
+   "out": 10.2,
+   "x": 0.45,
+   "why": "crazy Pakistan",
+   "say": [
+    "Crazy Pakistan.",
+    "Bro, look at that",
+    "Pakistani guy."
+   ]
+  },
+  {
+   "clip": "0456",
+   "in": 0.0,
+   "out": 5.7,
+   "x": 0.45,
+   "why": "the lake from the boat, last second is the view",
+   "say": [
+    "Look at this place."
+   ]
+  }
+ ]
+}

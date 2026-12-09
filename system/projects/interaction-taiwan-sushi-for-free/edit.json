@@ -1,0 +1,166 @@
+{
+ "name": "interaction-taiwan-sushi-for-free",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Food scan 2026-11-10, rank 2. Tal at a famous sushi counter in Taiwan, eating course after course for a video. The chef says on camera that nobody had ever offered this before and that a course normally costs 2,500 Taiwan dollars, then the plates come one by one, each named as it is shown (shrimp, bluefin tuna, wasabi, local eel, sea urchin), and Tal closes on 'the best sushi I've ever had in my life, and I'm eating it for free'. Capture order is the IMG number (the made tags run backwards here). Two deliberate departures from capture order: (1) the hook 9107 is pulled forward from between 9094 and 9112 as a cold open (his grin plus the stake, 'eating here right now for free'); (2) 9144 (sea urchin) is played before 9141 so the reel ends on his line, not on 'Wow' (spec 11.9). Not used: 9086 (the ask; a hand covers the lens the whole take), 9084 (dark), 9127 (Groq looped 'by the server' x8, words unreliable), 9070-9078 (the 800-dollar deal at the first visit, a different negotiation). All English, so no translation. Cut points set from measured energy dips (dip.py), not word ends alone.",
+ "title": "pov: you offer a famous sushi place in Taiwan a video instead of paying 🇹🇼",
+ "title_lines": [
+  "pov: you offer a famous sushi place",
+  "in Taiwan a video instead of paying"
+ ],
+ "title_options": [
+  "pov: you offer a famous sushi place in Taiwan a video instead of paying 🇹🇼",
+  "the best sushi of my life, and I didn't pay for it 🇹🇼",
+  "nobody had ever asked this sushi chef for a free meal 🇹🇼"
+ ],
+ "post_caption": "It's the first time someone came here to eat free and make the video.",
+ "flag": "taiwan",
+ "src": {
+  "9107": "A:/COPY 12/taiwan/iphone clips/IMG_9107.MP4",
+  "9087": "A:/COPY 12/taiwan/iphone clips/IMG_9087.MP4",
+  "9090": "A:/COPY 12/taiwan/iphone clips/IMG_9090.MP4",
+  "9094": "A:/COPY 12/taiwan/iphone clips/IMG_9094.MOV",
+  "9112": "A:/COPY 12/taiwan/iphone clips/IMG_9112.MP4",
+  "9120": "A:/COPY 12/taiwan/iphone clips/IMG_9120.MP4",
+  "9139": "A:/COPY 12/taiwan/iphone clips/IMG_9139.MP4",
+  "9144": "A:/COPY 12/taiwan/iphone clips/IMG_9144.MP4",
+  "9141": "A:/COPY 12/taiwan/iphone clips/IMG_9141.MP4"
+ },
+ "beats": [
+  {
+   "clip": "9107",
+   "in": 0.12,
+   "out": 7.5,
+   "why": "HOOK: Tal grinning to camera on frame 1, 'I cannot believe I'm eating here right now for free'. Cold open pulled forward from mid-meal. In 0.12 before 'This' (0.24), out at the clip's quiet tail (dip 7.44, -32 dB) after 'Taiwan' (7.28)",
+   "say": [
+    "This is insane",
+    "I cannot believe I'm eating here",
+    "right now for free",
+    "Check this out",
+    "This is the most fresh fish",
+    "in all of Taiwan"
+   ]
+  },
+  {
+   "clip": "9087",
+   "in": 11.24,
+   "out": 18.7,
+   "why": "the chef, on camera behind the counter, confirms nobody had ever offered this: 'It's the first time, yeah'. In 0.12 before 'Well' (11.36); out in the quiet (-33 dB from 18.3) before Tal's 'Really?' starts (energy up at 18.85)",
+   "say": [
+    "Well, it's the first time",
+    "someone say I come here",
+    "and eat free",
+    "and make the video?",
+    "It's the first time, yeah"
+   ]
+  },
+  {
+   "clip": "9090",
+   "in": 4.4,
+   "out": 11.9,
+   "why": "price reveal: what a course here normally costs, said by the chef on camera ('it's about 2,500'). The chef speaks softly (about -29 dB over a -34 dB floor); his '2,500' ends near 11.6 and is followed by 3 s of dead air before Tal's echo, so the beat ends at 11.9 and the echo and the second price (3,800) are left out. Groq stretched '2,500' over 10.3-14.4; the caption is clamped to the beat",
+   "say": [
+    "And how much one customer",
+    "paid for a course?",
+    "It depends",
+    "We have two price",
+    "~and it's about 2,500"
+   ]
+  },
+  {
+   "clip": "9094",
+   "in": 0.2,
+   "out": 6.7,
+   "hdr": true,
+   "why": "first plate, shown as it is named: the shrimp, 'traditional'. iPhone HLG, tone-mapped (hdr). Out in the quiet after 'traditional' (6.32)",
+   "say": [
+    "What is this called?",
+    "Shrimp",
+    "This is the shrimp",
+    "Traditional",
+    "Yeah, traditional"
+   ]
+  },
+  {
+   "clip": "9112",
+   "in": 0.04,
+   "out": 6.0,
+   "why": "his grin, then the plate: 'the fatty tuna, bluefin tuna'. Out after 'Let's go' (5.74), dip 6.03",
+   "say": [
+    "All right, this is",
+    "the next thing I'm having",
+    "This is the fatty tuna",
+    "bluefin tuna",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "9120",
+   "in": 23.6,
+   "out": 32.1,
+   "why": "the bite, shown literally (chopsticks to mouth, frames 24-27), then the wasabi exchange and his 'It's so good'. Starts in the quiet before the bite (-36 dB), out after 'good' (31.72, quiet from 31.65). The yellowtail naming earlier in this take (3-15 s) is not used: it is before the bite and would make this beat 15 s",
+   "say": [
+    "It's wasabi",
+    "You don't like wasabi?",
+    "It's so good"
+   ]
+  },
+  {
+   "clip": "9139",
+   "in": 0.0,
+   "out": 7.7,
+   "why": "the eel plate, then the chef: 'local eel'. Tal's 'Wow, very good' closes it. Out in the -38 dB quiet after 'good' (7.24)",
+   "say": [
+    "This is the next thing",
+    "that they brought",
+    "What is this?",
+    "Eel",
+    "Yeah, local eel",
+    "Wow, very good"
+   ]
+  },
+  {
+   "clip": "9144",
+   "in": 0.26,
+   "out": 6.7,
+   "why": "the strangest plate: sea urchin, the chef serving it on camera, and Tal 'I never eat. Wow.' Played BEFORE 9141 on purpose (capture order is 9141 then 9144) so the reel ends on a line, not on 'Wow'",
+   "say": [
+    "This is the next thing",
+    "sea urchin",
+    "Sea urchin, yeah",
+    "I never eat",
+    "Wow"
+   ]
+  },
+  {
+   "clip": "9141",
+   "in": 12.95,
+   "out": 18.6,
+   "why": "CLOSE, to camera: 'the best sushi I've ever had in my life, and I'm eating it for free'. Groq stretched 'This is' over 0-13.4 s; the energy onset is 13.15, so in at 12.95 and the first caption is hand-timed in extra. Out 0.45 after 'free' (energy down by 18.2)",
+   "say": [
+    "~This is literally the best sushi",
+    "I've ever had in my life",
+    "and I'm eating it",
+    "for free"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "9141",
+   "t0": 13.12,
+   "t1": 14.96,
+   "text": "This is literally\nthe best sushi"
+  },
+  {
+   "clip": "9090",
+   "t0": 9.1,
+   "t1": 11.65,
+   "text": "and it's about 2,500"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "name": "interaction-pakistan-watermelon-bike",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "title": "pov: you hitchhike on a watermelon seller's bike in Pakistan and end up singing Adele 🇵🇰",
+ "title_lines": [
+  "pov: you hitchhike on a watermelon seller's bike",
+  "in Pakistan and end up singing Adele"
+ ],
+ "title_options": [
+  "hitchhiking in Pakistan on a watermelon bike 🇵🇰",
+  "pov: you hitchhike on a watermelon seller's bike in Pakistan and end up singing Adele 🇵🇰",
+  "He gave us a ride and we sang Adele together 🇵🇰"
+ ],
+ "post_caption": "A watermelon seller gave us a ride. We ended up singing Adele.",
+ "flag": "pakistan",
+ "src": {
+  "0535": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806224739_0535_D.MP4",
+  "0536": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806224905_0536_D.MP4",
+  "0537": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806225927_0537_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0535",
+   "in": 0.0,
+   "out": 15.2,
+   "why": "hook: laughing on the back of the bike, 'why you staring at us', then the setup, this local man who sells watermelons",
+   "say": [
+    "Hey man,",
+    "why you staring at us?",
+    "Hey, Haja",
+    "No good,",
+    "no good",
+    "We're checking right now",
+    "with this local man",
+    "who sells watermelons",
+    "in Pakistan",
+    "We got a ride,",
+    "we're here on the back"
+   ]
+  },
+  {
+   "clip": "0535",
+   "in": 19.0,
+   "out": 24.8,
+   "why": "'Pakistan is an amazing country to travel, the people are so nice everywhere we go' (replaces the near-black 0536 fifty-fifty beat, cut because lifting it turned to mud)",
+   "say": [
+    "Pakistan is an amazing country",
+    "to travel,",
+    "the people are so nice",
+    "everywhere we go"
+   ]
+  },
+  {
+   "clip": "0537",
+   "in": 32.0,
+   "out": 44.9,
+   "why": "the payoff: singing American music with this Pakistani man, then Adele, 'Hello, it's me', ends on 'Singing Adele'",
+   "say": [
+    "We're singing right now",
+    "some American music",
+    "with this Pakistani man",
+    "Now we're gonna sing Adele",
+    "Hello, it's me",
+    "I've been",
+    "Wow",
+    "Singing Adele"
+   ]
+  }
+ ],
+ "why_this_one": "A watermelon seller gives two foreigners a lift on a cargo bike at night, laughs, and they end up singing. Opens on the laughing ride, ends on the Adele line. 0536 (fifty-fifty driver) cut: too dark to grade. No brightness hacks anywhere. FLAG: the sung songs are real (Backstreet Boys, Adele)."
+}

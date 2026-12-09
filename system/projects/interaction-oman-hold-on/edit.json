@@ -1,0 +1,97 @@
+{
+ "name": "interaction-oman-hold-on",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Two rides, one image: he holds on to the side of a stranger's moving car and walks beside it, laughing. Night ride on the first, daylight on the second; the picture shows exactly how he is riding. FLAG: road danger, Tal's call.",
+ "title": "pov: hitchhiking in Oman by holding on to the back of a stranger's car 🇴🇲",
+ "title_lines": [
+  "pov: hitchhiking in Oman by holding on",
+  "to the back of a stranger's car"
+ ],
+ "title_options": [
+  "hitchhiking in Oman gone wild 🇴🇲",
+  "pov: hitchhiking in Oman by holding on to the back of a stranger's car 🇴🇲",
+  "pov: there's no space in the car so you hold on 🇴🇲",
+  "That's how I'm getting around Oman 🇴🇲"
+ ],
+ "post_caption": "That's how I'm getting around Oman.",
+ "flag": "oman",
+ "src": {
+  "0435": "A:/COPY 12/oman/gopro vlog/DJI_20250815195530_0435_D.MP4",
+  "0609": "A:/COPY 12/oman/gopro vlog/DJI_20250817183424_0609_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0435",
+   "in": 0.0,
+   "out": 16.8,
+   "why": "ride one at dusk: hand on the car door, walking along with it, his line 'that's how I'm getting around Oman'. First word on the first frame",
+   "say": [
+    "Hold on, hold on",
+    "Come on",
+    "Hold on, hold on",
+    "I'm holding on to",
+    "the back of this car",
+    "right now",
+    "Let's go",
+    "That's how I'm getting",
+    "around Oman"
+   ]
+  },
+  {
+   "clip": "0435",
+   "in": 26.1,
+   "out": 33.0,
+   "why": "the driver lets him go, and the Woo-hoo",
+   "say": [
+    "Yeah, no problem",
+    "Bye bye",
+    "Peace"
+   ]
+  },
+  {
+   "clip": "0609",
+   "in": 11.7,
+   "out": 21.4,
+   "why": "two days later, a bigger car and no space: 'But no space? Come, come, come.'",
+   "say": [
+    "Peace be upon you",
+    "You go there?",
+    "What?",
+    "Yeah, one kilometer",
+    "Okay. Yes.",
+    "But no space?"
+   ]
+  },
+  {
+   "clip": "0609",
+   "in": 27.2,
+   "out": 33.3,
+   "why": "he offers to hold on instead, they go",
+   "say": [
+    "No, maybe you go,",
+    "I hold it",
+    "Yalla, go",
+    "Okay, go.",
+    "No problem"
+   ]
+  },
+  {
+   "clip": "0609",
+   "in": 99.65,
+   "out": 102.7,
+   "rotate": 270,
+   "layout": "fill",
+   "x": 0.4,
+   "why": "riding along beside the car, the camera tilted a quarter turn, set upright; ends on his laugh and 'very fast driver'",
+   "say": [
+    "Yeah, you're a",
+    "very fast driver"
+   ]
+  }
+ ]
+}

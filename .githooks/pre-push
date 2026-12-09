@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Refuses a push that carries media, frames, transcripts, auth state or secrets.
+# Public repo: talthetraveler/VIDEO-EDITING. Bypass ONLY with Tal's say-so: git push --no-verify
+set -u
+ZERO=0000000000000000000000000000000000000000
+MEDIA='\.(mp4|mov|m4v|mkv|avi|webm|mp3|wav|flac|m4a|aac|jpg|jpeg|png|webp|gif|heic|ttf|otf|zip|pyd|dll|exe|bin|onnx|pt|safetensors)$|\.(mp4|mov|wav|mp3)\.|\.pre-glitch$'
+CONTENT='transcript[^/]*.(md|txt|json|srt|vtt|html)$|/transcripts?/|/words[^/]*\.json$|/phrases[^/]*\.json$|_readback\.txt$|\.(srt|vtt)$|/_look/|/contact/|/_review/|/snapshots/|/\.thumbnails/|(^|/)\.env($|\.)|rclone\.conf|credentials\.json|token[^/]*\.json$|\.authorize_url$|delivered\.json$|_metricool-upload/|sidequester-kit|PRIVATE-RULES|\.local\.md$'
+SECRET='sk-[A-Za-z0-9_-]{20,}|sk_[a-f0-9]{40,}|gsk_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|xox[abpors]-[A-Za-z0-9-]{10,}|BEGIN ([A-Z]+ )?PRIVATE KEY|Bearer [A-Za-z0-9._~+/-]{25,}|"(access|refresh|id)_token" *: *"[^"]{20,}"|(api_?key|client_secret|secret|password)[A-Za-z_]* *[:=] *["'"'"'][A-Za-z0-9_./+=-]{16,}|X-Amz-Signature=|Key-Pair-Id=|icloud-content\.com/[^ "]*\?|[?&]Signature=|[?&]Expires=[0-9]{9,}'
+MAXKB=2048
+fail=0
+while read -r lref lsha rref rsha; do
+  [ "$lsha" = "$ZERO" ] && continue                       # branch delete
+  if [ "$rsha" = "$ZERO" ]; then range="$lsha"; base=$(git hash-object -t tree /dev/null)
+  else range="$rsha..$lsha"; base="$rsha"; fi
+  files=$(git diff --name-only --diff-filter=ACMR "$base" "$lsha")
+  while IFS= read -r f; do
+    [ -z "$f" ] && continue
+    case "$f" in .githooks/*|system/AUDIT-2026-12-09/pipeline.md) continue;; esac   # these files hold the patterns themselves
+    if echo "$f" | grep -qiE "$MEDIA|$CONTENT"; then echo "BLOCKED (path): $f"; fail=1; continue; fi
+    kb=$(( $(git cat-file -s "$lsha:$f" 2>/dev/null || echo 0) / 1024 ))
+    [ "$kb" -gt "$MAXKB" ] && { echo "BLOCKED (size ${kb} KB): $f"; fail=1; continue; }
+    if git show "$lsha:$f" 2>/dev/null | grep -IqE -- "$SECRET"; then
+      echo "BLOCKED (secret pattern, value not shown): $f"; fail=1; fi
+  done <<< "$files"
+  n=$(git rev-list --count $range 2>/dev/null || echo "?")
+  echo "pre-push: checked $(echo "$files" | grep -c .) file(s) in $n commit(s)"
+done
+[ $fail -ne 0 ] && { echo "pre-push: REFUSED. Unstage/ignore the files above (never print or paste the secret)."; exit 1; }
+exit 0

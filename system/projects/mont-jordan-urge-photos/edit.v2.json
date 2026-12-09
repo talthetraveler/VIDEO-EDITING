@@ -1,0 +1,95 @@
+{
+ "name": "mont-jordan-urge-photos",
+ "frame_io_name": "THE URGE TO DISAPPEAR TO JORDAN.mp4",
+ "format": "formats/country-template-reels.md, recipe 2 (DYk_VCsshJA 'Elijah', measured)",
+ "references_used": [
+  "DYk_VCsshJA"
+ ],
+ "bpm": 120,
+ "look": "film",
+ "dark_floor": 40,
+ "music": {
+  "mood": "chill/wistful travel, soft beat enters when the photos start (3.8 s)",
+  "bpm": 120,
+  "beat_grid_needed": true,
+  "note": "reference photo cuts every 0.50 s (=120 BPM beat, 8 of them), then 0.57-0.63 s. Reference song not reused; mood match from reels/shorts/music (warm-hospitality or upbeat-travel-140 at 0.86x)."
+ },
+ "title_style": "pov_small",
+ "title_lines": [
+  "The urge to disappear in",
+  "Jordan and come back with",
+  "photos like these"
+ ],
+ "title_y": 440,
+ "title_in": 0.0,
+ "title_hold": 5.5,
+ "note": "Stills are 6000x4000 Sony JPGs from Jordan q/jordan pics (2018 trip; Tal in the red tee). Videos are Sony clips shot with the phone turned sideways: rot transpose=2 makes them upright. Landscape stills are bandded 3:2 on black, vertical ones fill 9:16.",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012089.MP4",
+   "in": 3.0,
+   "hb": 14,
+   "why": "OPENER: the jeep ride through Wadi Rum under the hook (the Wassaif camp sign showed readable phone numbers)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0058.MP4",
+   "in": 2.2,
+   "hb": 8,
+   "rot": "transpose=2",
+   "why": "the face beat: Tal at the Treasury (smiling, sunglasses on head), DYk has a selfie here; hook text on until 5.5 s (reference text lasts to 5.6 s, photos start 5.47 s)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02903.JPG",
+   "hb": 2,
+   "why": "Treasury, vertical, lone figure"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02945.JPG",
+   "hb": 2,
+   "why": "the Siq, light in the gap"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02950.JPG",
+   "hb": 2,
+   "why": "Wadi Rum, a figure on the rock (landscape: 3:2 band)",
+   "band": 1.5
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC03004.JPG",
+   "hb": 2,
+   "why": "Um Fruth arch, figure beneath"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02922.JPG",
+   "hb": 2,
+   "why": "the handpan player in front of the Treasury, close"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02930.JPG",
+   "hb": 2,
+   "why": "Tal on the rock, Treasury behind (red tee, same day as C0058)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02972.JPG",
+   "hb": 2,
+   "why": "smiling elder in the wadi (portrait)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC03010.JPG",
+   "hb": 2,
+   "why": "camels and the sun going down (landscape: band)",
+   "band": 1.5
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC02935.JPG",
+   "hb": 4,
+   "why": "Tal arms out, the Treasury behind: slower, the gear change before the end"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/jordan pics/DSC03009.JPG",
+   "hb": 8,
+   "why": "sunrise over the camels: the held last frame (DYk ends on the Treasury, held)",
+   "band": 1.5
+  }
+ ]
+}

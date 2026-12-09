@@ -1,0 +1,326 @@
+{
+ "name": "vo-charger-strangers",
+ "reference": "DeHDuT4M3UC",
+ "text": "I asked two strangers in Africa for a phone charger, and ten minutes later, they offered me something I still can't believe. I'd just finished a trip with my family and my grandpa, and at dinner in a really nice hotel, I saw two people at the bar, so I asked if they had a charger. They owned a tourism company, I make videos, and I had a flight to South Africa the next day. The next morning, I filmed this. So I cancelled my flight, and got on their bus. That week, I stayed in a five-star lodge, I saw the big five, and one night, the hotel was fully booked. And at the end, they flew me out on a plane they'd rented. All because I asked for a charger.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 48,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "hook": "I asked two strangers for a charger",
+ "hook_key": "CHARGER",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "tail": 0.7,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "I filmed this",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6743.MP4",
+   "in": 0.15,
+   "dur": 7.15,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.93,
+     "text": "I met two strangers"
+    },
+    {
+     "t0": 0.93,
+     "t1": 2.07,
+     "text": "at a restaurant last night,"
+    },
+    {
+     "t0": 2.07,
+     "t1": 2.83,
+     "text": "and they told me"
+    },
+    {
+     "t0": 2.83,
+     "t1": 3.43,
+     "text": "that I should join them"
+    },
+    {
+     "t0": 3.43,
+     "t1": 4.51,
+     "text": "on their trip around Africa"
+    },
+    {
+     "t0": 4.51,
+     "t1": 6.13,
+     "text": "and be a full-time filmmaker"
+    },
+    {
+     "t0": 6.13,
+     "t1": 7.1,
+     "text": "for them."
+    }
+   ]
+  },
+  {
+   "after": "fully booked",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0512.MP4",
+   "in": 2.85,
+   "dur": 4.7,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.81,
+     "text": "20 minutes ago"
+    },
+    {
+     "t0": 0.81,
+     "t1": 1.53,
+     "text": "I had no idea"
+    },
+    {
+     "t0": 1.53,
+     "t1": 2.33,
+     "text": "where I'll be sleeping,"
+    },
+    {
+     "t0": 2.33,
+     "t1": 3.19,
+     "text": "and now I'm in"
+    },
+    {
+     "t0": 3.19,
+     "t1": 4.6,
+     "text": "a presidential suite."
+    }
+   ]
+  },
+  {
+   "after": "plane they'd rented",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0325.MP4",
+   "in": 8.75,
+   "dur": 6.1,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.89,
+     "text": "Strangers that I met"
+    },
+    {
+     "t0": 0.89,
+     "t1": 1.45,
+     "text": "at a restaurant"
+    },
+    {
+     "t0": 1.45,
+     "t1": 3.07,
+     "text": "turned into doing"
+    },
+    {
+     "t0": 3.07,
+     "t1": 3.89,
+     "text": "business together."
+    },
+    {
+     "t0": 3.89,
+     "t1": 4.95,
+     "text": "And now I'm on a flight."
+    },
+    {
+     "t0": 5.4,
+     "t1": 6.05,
+     "text": "Chartered flight."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0512.MP4",
+   "in": 13.1,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal grinning in the presidential suite after he stops talking (12.96 s) - flash-forward, not mid-sentence"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0344.MP4",
+   "in": 5.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the strangers' group waving from the safari jeep (flash-forward)",
+   "at": "and ten minutes later"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0330.MP4",
+   "in": 2.5,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "flash-forward to the payoff: the rented plane's wing above the clouds",
+   "at": "something I still can't"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0200.MP4",
+   "in": 26.0,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "his grandpa at the end of the family trip (helipad, Victoria Falls)",
+   "at": "I'd just finished a trip"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0319.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the hotel lobby: 'a really nice hotel'",
+   "at": "and at dinner in"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0367.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the hotel restaurant at night",
+   "at": "I saw two people"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0365.MP4",
+   "in": 1.0,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "dinner being served (no shot of the charger exists)",
+   "at": "so I asked if"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0322.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "their tour bus",
+   "at": "They owned a tourism"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/africa drone/DJI_0022.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "his own drone shot of the savanna (what he makes)",
+   "at": "I make videos"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0324.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "airport jet bridge, people walking (v2: 1.0 was a blank white wall)",
+   "at": "and I had a flight"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0350.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "morning savanna on the job trip",
+   "at": "The next morning"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6743.MP4",
+   "in": 0.15,
+   "why": "SYNC: Tal the next day, the offer in his own words"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0328.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "on their bus with the group",
+   "at": "So I cancelled my"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0338.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the lodge: view over the pool to the savanna",
+   "at": "That week, I stayed"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0560.MP4",
+   "in": 0.5,
+   "x": 0.7,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "elephant walking at the camera",
+   "at": "I saw the big"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0499.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Chobe hotel deck at sunset (the fully booked hotel, same evening)",
+   "at": "and one night"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 2/PRIVATE/M4ROOT/CLIP/C0512.MP4",
+   "in": 2.85,
+   "why": "SYNC: 20 minutes ago no bed, now a presidential suite"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0324.MP4",
+   "in": 5.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking to the plane",
+   "at": "And at the end"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0330.MP4",
+   "in": 6.5,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the wing above the clouds",
+   "at": "on a plane they'd"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0325.MP4",
+   "in": 8.75,
+   "why": "SYNC: on the chartered flight, his own words"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 3/PRIVATE/M4ROOT/CLIP/C0330.MP4",
+   "in": 10.6,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "end: bright wing over the clouds, sharp",
+   "at": "All because I asked"
+  }
+ ],
+ "allow_short": true
+}

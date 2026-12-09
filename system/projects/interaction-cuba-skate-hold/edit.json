@@ -1,0 +1,97 @@
+{
+ "name": "interaction-cuba-skate-hold",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Cuba, Jan 2018: he hitchhikes by holding on to the back of a stranger's truck on his skateboard, then the driver calls him back and drives him to fetch donations for a farmer's family. The call-back is the payoff. Note: the C0252 'hopefully I don't die' ride is a different day and car, so it is not used. FLAG: road danger, Tal's call.",
+ "title": "I held on to a stranger's truck in Cuba, then the driver called me back 🇨🇺",
+ "title_lines": [
+  "I held on to a stranger's truck in Cuba,",
+  "then the driver called me back"
+ ],
+ "title_options": [
+  "pov: you hitchhike in Cuba like a local 🇨🇺",
+  "hitchhiking in Cuba by holding on to a truck 🇨🇺"
+ ],
+ "post_caption": "This is how you hitchhike in Cuba like a local.",
+ "flag": "cuba",
+ "src": {
+  "0308": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+  "0334": "A:/COPY 12/cuba/sony clips/C0334.MP4",
+  "0335": "A:/COPY 12/cuba/sony clips/C0335.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0308",
+   "in": 0.0,
+   "out": 5.0,
+   "why": "hook: his line while hanging on, face to camera",
+   "say": [
+    "This is how you hitchhike",
+    "right now in Cuba",
+    "like a local."
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "0308",
+   "in": 30.0,
+   "out": 33.6,
+   "why": "the ride itself: hand on the truck, laughing (cut before the shot drops to his neck)",
+   "layout": "middle"
+  },
+  {
+   "clip": "0334",
+   "in": 4.12,
+   "out": 8.0,
+   "why": "payoff setup: the guy I was holding on to",
+   "say": [
+    "The guy that I was",
+    "holding onto his car",
+    "with my skateboard?"
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "0334",
+   "in": 8.0,
+   "out": 22.9,
+   "why": "punch-in: he got his number, the driver called back and is coming to pick him up for donations (kept horizontal so his whole face stays in the centre)",
+   "say": [
+    "I got his number",
+    "and he just called me",
+    "and he said he's going",
+    "to come pick me up",
+    "because I told him",
+    "that I have donations",
+    "and stuff to give out.",
+    "So he's going to come",
+    "pick me up,",
+    "take me back to my hotel",
+    "to go grab my stuff",
+    "and I'm going to return here",
+    "to give it to this farmer",
+    "that I just met."
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "0335",
+   "in": 0.0,
+   "out": 9.9,
+   "x": 0.5,
+   "why": "the driver on the ride back: 'he's going to drive me to pick up supplies... Let's go'",
+   "say": [
+    "So right now",
+    "I'm with this guy.",
+    "He's going to drive me",
+    "to go pick up some supplies.",
+    "And then we're going to return",
+    "to give it to the farmer.",
+    "Let's go."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/portrait-1915-c.jpg",
+   "pos": "50% 0%",
+   "head": "He co-owned Macy's.\n[He spent his fortune on clean milk for babies]",
+   "body": "*Nathan Straus*, born to a Jewish family in Bavaria, paid for clean milk for New York's poor and later gave away [most of his fortune].",
+   "credit": "Nathan Straus, c.1915 · Bain News Service, Library of Congress (public domain)",
+   "kicker": "A story of giving"
+  },
+  {
+   "photo": "photos/three-brothers.jpg",
+   "fit": "group",
+   "head": "He became a partner\n[in Macy's with his brothers]",
+   "body": "Born in 1848, *Nathan* joined his brothers Isidor and Oscar at Macy's. The brothers became [co-owners in 1896].",
+   "credit": "Nathan, Oscar and Isidor Straus, no later than 1912 · public domain, Wikimedia Commons",
+   "kicker": "From Bavaria to Macy's"
+  },
+  {
+   "photo": "photos/half-length.jpg",
+   "pos": "50% 20%",
+   "head": "In the 1893 depression\n[he gave coal and food to the poor]",
+   "body": "He ran centers giving out food and coal, selling coal at [5 cents for 25 pounds] or giving it free to those who could not pay.",
+   "credit": "Nathan Straus, c.1915 — later photograph · Library of Congress (public domain)",
+   "kicker": "The hard winters"
+  },
+  {
+   "photo": "photos/milk-lab-c.jpg",
+   "fit": "group",
+   "head": "He paid for clean milk\n[for poor children]",
+   "body": "From [1893] he funded milk depots at his own expense, the first of 18. Infant deaths dropped sharply in the areas around them.",
+   "credit": "Straus pasteurised milk laboratory, Washington DC, c.1900s — not a New York depot · Bain News Service, Library of Congress (public domain)",
+   "kicker": "Pure milk"
+  },
+  {
+   "photo": "photos/jerusalem-center-c.jpg",
+   "pos": "50% 50%",
+   "head": "He built a health center\n[in Jerusalem]",
+   "body": "He funded the first Hadassah nursing missions, then the *Straus Health Center*, which opened in [1929] and was built to serve people of every faith.",
+   "credit": "Nathan Straus Health Center, Jerusalem, 1920s-30s · Matson Collection, Library of Congress (public domain)",
+   "kicker": "Care in Jerusalem"
+  },
+  {
+   "photo": "photos/with-wife.jpg",
+   "fit": "group",
+   "head": "He and his wife gave away\n[two thirds of their wealth]",
+   "body": "The Strauses gave [nearly two thirds of their wealth] to improve life for Arabs and Jews in Palestine. The city of Netanya is named after him.",
+   "credit": "Nathan Straus and his wife · Bain News Service, Library of Congress (public domain)",
+   "kicker": "Giving it all away"
+  },
+  {
+   "final": true,
+   "head": "Pure\nmilk.\n[Open\nhands.]",
+   "size": 170,
+   "body": "Nathan Straus died in 1931, aged 82.\n\nHe spent his fortune on helping other people's children live."
+  }
+ ]
+}

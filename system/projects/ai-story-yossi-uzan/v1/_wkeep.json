@@ -1,0 +1,744 @@
+[
+{
+"seg": "h1",
+"words": [
+{
+"word": "A",
+"start": 0
+},
+{
+"word": "13-year-old",
+"start": 0.16
+},
+{
+"word": "Jewish",
+"start": 0.86
+},
+{
+"word": "boy",
+"start": 1.12
+},
+{
+"word": "in",
+"start": 1.5
+},
+{
+"word": "Nigeria",
+"start": 1.68
+},
+{
+"word": "took",
+"start": 2.2
+},
+{
+"word": "his",
+"start": 2.74
+},
+{
+"word": "bar",
+"start": 3
+},
+{
+"word": "mitzvah",
+"start": 3.16
+},
+{
+"word": "money",
+"start": 3.56
+}
+]
+},
+{
+"seg": "h2",
+"words": [
+{
+"word": "and",
+"start": 0.1
+},
+{
+"word": "helped",
+"start": 0.2
+},
+{
+"word": "bring",
+"start": 0.46
+},
+{
+"word": "clean",
+"start": 0.68
+},
+{
+"word": "water",
+"start": 0.92
+},
+{
+"word": "to",
+"start": 1.32
+},
+{
+"word": "a",
+"start": 1.56
+},
+{
+"word": "Muslim",
+"start": 1.68
+},
+{
+"word": "village.",
+"start": 1.9
+},
+{
+"word": "This",
+"start": 2.58
+},
+{
+"word": "is",
+"start": 3.42
+},
+{
+"word": "his",
+"start": 3.58
+},
+{
+"word": "story.",
+"start": 3.76
+}
+]
+},
+{
+"seg": "n1",
+"words": [
+{
+"word": "Yossi",
+"start": 0.04
+},
+{
+"word": "Uzan",
+"start": 0.42
+},
+{
+"word": "grew",
+"start": 0.78
+},
+{
+"word": "up",
+"start": 1.06
+},
+{
+"word": "in",
+"start": 1.26
+},
+{
+"word": "Abuja,",
+"start": 1.42
+},
+{
+"word": "where",
+"start": 1.9
+},
+{
+"word": "his",
+"start": 2.24
+},
+{
+"word": "parents",
+"start": 2.42
+},
+{
+"word": "lead",
+"start": 2.78
+},
+{
+"word": "the",
+"start": 3.1
+},
+{
+"word": "Jewish",
+"start": 3.26
+},
+{
+"word": "community.",
+"start": 3.48
+}
+]
+},
+{
+"seg": "n2",
+"words": [
+{
+"word": "Not",
+"start": 0
+},
+{
+"word": "far",
+"start": 0.18
+},
+{
+"word": "away,",
+"start": 0.42
+},
+{
+"word": "in",
+"start": 0.92
+},
+{
+"word": "a",
+"start": 1.08
+},
+{
+"word": "Tunda",
+"start": 1.16
+},
+{
+"word": "village,",
+"start": 1.38
+},
+{
+"word": "families",
+"start": 1.6
+},
+{
+"word": "walked",
+"start": 2.46
+},
+{
+"word": "for",
+"start": 2.8
+},
+{
+"word": "miles",
+"start": 2.94
+},
+{
+"word": "to",
+"start": 3.28
+},
+{
+"word": "find",
+"start": 3.5
+},
+{
+"word": "safe",
+"start": 3.74
+},
+{
+"word": "water.",
+"start": 4.06
+}
+]
+},
+{
+"seg": "b1",
+"words": [
+{
+"word": "With",
+"start": 0.02
+},
+{
+"word": "part",
+"start": 0.24
+},
+{
+"word": "of",
+"start": 0.56
+},
+{
+"word": "the",
+"start": 0.74
+},
+{
+"word": "money",
+"start": 0.9
+},
+{
+"word": "that",
+"start": 1.1
+},
+{
+"word": "I",
+"start": 1.3
+},
+{
+"word": "got",
+"start": 1.46
+},
+{
+"word": "for",
+"start": 1.6
+},
+{
+"word": "my",
+"start": 1.8
+},
+{
+"word": "bar",
+"start": 1.96
+},
+{
+"word": "mitzvah,",
+"start": 2.16
+},
+{
+"word": "I",
+"start": 2.68
+},
+{
+"word": "decided",
+"start": 2.76
+},
+{
+"word": "to",
+"start": 3.1
+},
+{
+"word": "take",
+"start": 3.38
+},
+{
+"word": "a",
+"start": 3.54
+},
+{
+"word": "little",
+"start": 3.7
+},
+{
+"word": "part",
+"start": 3.92
+},
+{
+"word": "of",
+"start": 4.28
+},
+{
+"word": "it",
+"start": 4.48
+},
+{
+"word": "to",
+"start": 5.26
+},
+{
+"word": "do",
+"start": 5.44
+},
+{
+"word": "this",
+"start": 5.7
+},
+{
+"word": "water",
+"start": 6.44
+},
+{
+"word": "for",
+"start": 7.02
+},
+{
+"word": "these",
+"start": 7.44
+},
+{
+"word": "people",
+"start": 8.64
+},
+{
+"word": "in",
+"start": 9.08
+},
+{
+"word": "this",
+"start": 9.38
+},
+{
+"word": "Fulani",
+"start": 9.56
+},
+{
+"word": "village",
+"start": 10.34
+},
+{
+"word": "so",
+"start": 10.82
+},
+{
+"word": "that",
+"start": 13
+},
+{
+"word": "they",
+"start": 13.18
+},
+{
+"word": "will",
+"start": 13.32
+},
+{
+"word": "have",
+"start": 13.52
+},
+{
+"word": "pure",
+"start": 13.72
+},
+{
+"word": "water",
+"start": 14.38
+},
+{
+"word": "to",
+"start": 14.68
+},
+{
+"word": "drink.",
+"start": 15.58
+}
+]
+},
+{
+"seg": "b2",
+"words": [
+{
+"word": "So",
+"start": 0.02
+},
+{
+"word": "we",
+"start": 0.18
+},
+{
+"word": "come",
+"start": 0.34
+},
+{
+"word": "with",
+"start": 0.52
+},
+{
+"word": "a",
+"start": 0.7
+},
+{
+"word": "big",
+"start": 0.88
+},
+{
+"word": "truck",
+"start": 1.16
+},
+{
+"word": "and",
+"start": 2.18
+},
+{
+"word": "then",
+"start": 2.5
+},
+{
+"word": "we",
+"start": 2.74
+},
+{
+"word": "go",
+"start": 3.02
+},
+{
+"word": "to",
+"start": 3.7
+},
+{
+"word": "the",
+"start": 3.94
+},
+{
+"word": "water",
+"start": 4.14
+},
+{
+"word": "and",
+"start": 4.5
+},
+{
+"word": "we",
+"start": 5.28
+},
+{
+"word": "make",
+"start": 6.08
+},
+{
+"word": "them",
+"start": 6.34
+},
+{
+"word": "pure",
+"start": 6.56
+},
+{
+"word": "water.",
+"start": 7.22
+}
+]
+},
+{
+"seg": "n4",
+"words": [
+{
+"word": "He",
+"start": 0.02
+},
+{
+"word": "even",
+"start": 0.14
+},
+{
+"word": "helped",
+"start": 0.36
+},
+{
+"word": "build",
+"start": 0.62
+},
+{
+"word": "the",
+"start": 0.9
+},
+{
+"word": "well.",
+"start": 1.1
+},
+{
+"word": "Today",
+"start": 2.02
+},
+{
+"word": "it",
+"start": 2.24
+},
+{
+"word": "brings",
+"start": 2.5
+},
+{
+"word": "water",
+"start": 2.72
+},
+{
+"word": "near",
+"start": 3.02
+},
+{
+"word": "the",
+"start": 3.22
+},
+{
+"word": "homes",
+"start": 3.38
+},
+{
+"word": "of",
+"start": 3.64
+},
+{
+"word": "670",
+"start": 3.8
+},
+{
+"word": "adults",
+"start": 4.66
+},
+{
+"word": "and",
+"start": 5.18
+},
+{
+"word": "1,040",
+"start": 5.8
+},
+{
+"word": "children.",
+"start": 6.66
+}
+]
+},
+{
+"seg": "n5",
+"words": [
+{
+"word": "When",
+"start": 0.02
+},
+{
+"word": "the",
+"start": 0.18
+},
+{
+"word": "water",
+"start": 0.3
+},
+{
+"word": "came",
+"start": 0.56
+},
+{
+"word": "on,",
+"start": 0.8
+},
+{
+"word": "about",
+"start": 1.16
+},
+{
+"word": "2,000",
+"start": 1.44
+},
+{
+"word": "neighbors,",
+"start": 2.08
+},
+{
+"word": "most",
+"start": 2.68
+},
+{
+"word": "of",
+"start": 2.98
+},
+{
+"word": "them",
+"start": 3.16
+},
+{
+"word": "Muslim,",
+"start": 3.28
+},
+{
+"word": "came",
+"start": 3.78
+},
+{
+"word": "to",
+"start": 4.02
+},
+{
+"word": "celebrate",
+"start": 4.14
+},
+{
+"word": "with",
+"start": 4.48
+},
+{
+"word": "him.",
+"start": 4.74
+}
+]
+},
+{
+"seg": "n6",
+"words": [
+{
+"word": "His",
+"start": 0
+},
+{
+"word": "parents",
+"start": 0.16
+},
+{
+"word": "were",
+"start": 0.5
+},
+{
+"word": "sent",
+"start": 0.68
+},
+{
+"word": "to",
+"start": 0.88
+},
+{
+"word": "Nigeria",
+"start": 1.04
+},
+{
+"word": "with",
+"start": 1.44
+},
+{
+"word": "a",
+"start": 1.76
+},
+{
+"word": "mission,",
+"start": 1.86
+}
+]
+},
+{
+"seg": "b3",
+"words": [
+{
+"word": "to",
+"start": 0
+},
+{
+"word": "not",
+"start": 0.18
+},
+{
+"word": "only",
+"start": 0.72
+},
+{
+"word": "help",
+"start": 1.06
+},
+{
+"word": "the",
+"start": 1.34
+},
+{
+"word": "Jewish",
+"start": 1.54
+},
+{
+"word": "people",
+"start": 2.28
+},
+{
+"word": "here,",
+"start": 2.68
+},
+{
+"word": "but",
+"start": 3.46
+},
+{
+"word": "also",
+"start": 3.6
+},
+{
+"word": "to",
+"start": 3.96
+},
+{
+"word": "help",
+"start": 4.2
+},
+{
+"word": "the",
+"start": 4.44
+},
+{
+"word": "local",
+"start": 5
+},
+{
+"word": "people.",
+"start": 5.94
+}
+]
+}
+]

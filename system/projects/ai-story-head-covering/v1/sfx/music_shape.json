@@ -1,0 +1,45 @@
+{
+ "flat_md5": "00b8faa1d0bb5ecb9cfc1348b38d33ff",
+ "out_md5": "c8ef338d8f200e012326fca9f06c030a",
+ "cues": [
+  [
+   "boom",
+   "n1@Miriam"
+  ],
+  [
+   "level",
+   "n1",
+   -5
+  ],
+  [
+   "thin",
+   "f1",
+   "n6.end"
+  ],
+  [
+   "gap",
+   "n7",
+   0.4
+  ],
+  [
+   "return",
+   "n7",
+   0
+  ],
+  [
+   "level",
+   "n8",
+   -2
+  ],
+  [
+   "level",
+   "m2",
+   -3
+  ],
+  [
+   "cut",
+   "m2.end"
+  ]
+ ],
+ "auto": false
+}

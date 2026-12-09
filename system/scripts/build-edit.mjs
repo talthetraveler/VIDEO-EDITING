@@ -17,7 +17,7 @@
 // }
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync, statSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { locate, frameFor } from "./lib/framing.mjs";
 
 const FFDIR = "C:/Users/taldo/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.1-full_build/bin";
@@ -125,6 +125,10 @@ const GOTHIC = cfg.captionStyle === "gothic";
 // white, ONE bright-yellow word in every caption, heavy outline. Pair it with
 // "captionMaxWords": 4 - his are 1-3 words, never a two-line sentence.
 const STREET = cfg.captionStyle === "street";
+// "captionStyle": "tal" = the captions of his own Homeless Day edit (2026-11-13,
+// LESSONS 215): small bold white sentence case WITH its punctuation, thin outline,
+// always one line. Pair with "capSize": 50.
+const TAL = cfg.captionStyle === "tal";
 const CAP_Y = Math.round(1920 * (cfg.capY ?? (NAS ? 0.72 : 0.66)));
 
 // caption-only corrections; audio is never altered
@@ -582,7 +586,8 @@ function captionFilters(id, ss, to, n, opts = {}) {
         // stripped, so the beat-level holdCaptions can still break the line
         // there. [ \t] not \s: keep a line break an earlier merge put in.
         const endsS = /[.!?]["']?$/.test(P.text.trim());
-        let shownC = P.text.replace(/[,.;:!?"]+$/g, "").replace(/[ \t]+/g, " ").replace(/\.(?=\s)/g, "");
+        let shownC = TAL ? P.text.replace(/[,;:"]+$/g, "").replace(/[ \t]+/g, " ")      // his captions keep . ? !
+          : P.text.replace(/[,.;:!?"]+$/g, "").replace(/[ \t]+/g, " ").replace(/\.(?=\s)/g, "");
         // NEVER SHOW THE SAME LINE TWICE RUNNING. Groq emits overlapping
         // segments when two people talk, so the identical sentence can survive
         // de-duplication inside a segment and still land again in the next one
@@ -640,7 +645,14 @@ function captionFilters(id, ss, to, n, opts = {}) {
     const kept = [];
     for (const c of out) {
       const prev = kept[kept.length - 1];
-      if (prev && c.a - prev.a < 0.12) continue;
+      if (prev && c.a - prev.a < 0.12) {
+        // LESSONS 238: WhisperX packs fast speech tight, so "No," and "I'm a Christian" start 0.11 s apart
+        // WITHOUT overlapping. That is the next line, not a collision: join it instead of dropping it.
+        if (prev.b <= c.a + 0.02 && c.text !== prev.text) {
+          prev.text = `${prev.text} ${c.text}`; prev.b = Math.max(prev.b, c.b); prev.end = c.end;
+        }
+        continue;
+      }
       kept.push(c);
     }
     for (let i = 0; i < kept.length - 1; i++) {
@@ -650,7 +662,17 @@ function captionFilters(id, ss, to, n, opts = {}) {
     // the next person included - replaces it; readable minimum; only a real
     // pause clears the screen. lib/caption-timing.mjs holdCaptions, tested by
     // scripts/test-caption-hold.mjs.
-    const shown = holdCaptions(kept, to - ss, cfg.captionMaxWords).filter((c) => c.b - c.a >= 0.2);
+    // LESSONS 238: a line too short to read is JOINED to its neighbour, never deleted - "And I" before
+    // "wish more people", "me" before "as a Christian" vanished here when the word cap blocked the merge.
+    const held = holdCaptions(kept, to - ss, cfg.captionMaxWords);
+    for (let i = 0; i < held.length; i++) {
+      const c = held[i];
+      if (c.b - c.a >= 0.2) continue;
+      const nx = held[i + 1], pv = held[i - 1];
+      if (nx && nx.a - c.b < 0.6) { nx.text = `${c.text} ${nx.text}`; nx.a = c.a; c.b = c.a; }
+      else if (pv && c.a - pv.b < 0.6) { pv.text = `${pv.text} ${c.text}`; pv.b = c.b; c.b = c.a; }
+    }
+    const shown = held.filter((c) => c.b - c.a >= 0.2);
     for (const c of shown) CAPTIONS.push({ beat: n, at: c.a, to: c.b, text: c.text });
     return shown;
   }
@@ -760,7 +782,13 @@ function captionOverlays(caps, tmpDir, beatCapY) {
       tmpDir, String(CAP_MAXW), String(NAS ? 100 : GOTHIC ? 104 : CAP_SIZE)],
       { input: JSON.stringify(caps.map((c) => (NAS ? { text: c.text, style: "nas", key: nasKey(c.text) }
                                              : GOTHIC ? { text: c.text, style: "gothic" }
-                                             : STREET ? { text: c.text, style: "street", emphasis: true, ...streetKey(c.text), ...subLine(c.text) }
+                                             : TAL ? { text: c.text, style: "tal", keepcase: true }
+                                             // "captionCase": "sentence" keeps the words as spoken ("Are you from Israel?");
+                                             // "captionKey": false drops the yellow word. Tal 2026-11-13, homeless-day:
+                                             // "make captions like this" (his Social Accords POV clips).
+                                             : STREET ? { text: c.text, style: "street", emphasis: cfg.captionKey !== false,
+                                                 ...(cfg.captionKey === false ? {} : streetKey(c.text)),
+                                                 ...(cfg.captionCase === "sentence" ? { keepcase: true } : {}), ...subLine(c.text) }
                                                    : { text: c.text, ...streetKey(c.text), ...subLine(c.text) }))), encoding: "utf8" }).trim());
   } catch (e) {
     console.log(`  !! caption render failed: ${String(e.message).slice(0, 90)}`);
@@ -787,16 +815,26 @@ function captionOverlays(caps, tmpDir, beatCapY) {
   return { suffix: ";" + parts.join(";"), label: "[vbase]" };
 }
 
-// RAW LIVE AUDIO BY DEFAULT. Tal's master prompt, section 11 (approved
-// 2026-10-21): "Don't change his audio. No noise reduction, denoise or heavy EQ
-// on dialogue, on any video. Raw live audio; only loudness levelling and music
-// ducking." So DeepFilterNet only runs when an edit asks for it:
-//   "denoise": 10         a fixed attenuation (6-18) for every beat
-//   "denoise": "auto"     the old adaptive house behaviour described below
-//   push.denoise on a beat still sets that beat by hand.
-// DeepFilterNet -a 10. NEVER -a 25 — it gated real speech to silence.
+// CLEAN SPEECH BY DEFAULT (2026-11-23). Tal, 2026-11-02: "when I'm speaking,
+// you should reduce the background noise so there's no like wind in the
+// background" - which replaced the 2026-10-21 raw-audio rule, but this builder
+// still defaulted to raw until today. Now every beat is cleaned at 12 dB unless
+// the edit says otherwise:
+//   "denoise": 0          off (music, singing, a room he wants heard)
+//   "denoise": 10         a fixed limit (6-18) for every beat
+//   "denoise": "auto"     the adaptive house behaviour described below
+//   push.denoise on a beat still sets that beat by hand (0 = leave it raw).
+// ENGINE: DPDFNet (scripts/dpdfnet-clean.py, its own venv) - measured against
+// DeepFilterNet on a windy roadside clip: background between words -40.6 dB vs
+// -35.3 dB, words heard 170 vs 169 of 173 (LESSONS 250). "denoiseEngine":
+// "deepfilter" puts the old one back. Neither ever past 18: at 25 DeepFilterNet
+// gated real speech to silence.
 const AUTO_DN = cfg.denoise === "auto";
-const BASE_ATT = cfg.denoise == null || +cfg.denoise === 0 ? 0 : AUTO_DN ? 10 : Math.min(18, Math.max(6, +cfg.denoise));
+const BASE_ATT = cfg.denoise == null ? 12 : +cfg.denoise === 0 ? 0 : AUTO_DN ? 12 : Math.min(18, Math.max(6, +cfg.denoise));
+const DP_PY = join(ROOT, "tools/venv-dpdfnet/Scripts/python.exe");
+const DP_SCRIPT = join(ROOT, "scripts/dpdfnet-clean.py");
+const DN_ENGINE = cfg.denoiseEngine ?? (existsSync(DP_PY) ? "dpdfnet" : "deepfilter");
+if (BASE_ATT > 0) console.log(`  speech clean-up: ${DN_ENGINE}, up to ${BASE_ATT} dB${AUTO_DN ? " (adaptive)" : ""}`);
 function cleanAudio(src, ss, to, n, attOverride) {
   const raw = join(TMP, `${n}.wav`);
   execFileSync(FF, ["-v", "error", "-y", "-ss", String(ss), "-to", String(to), "-i", src,
@@ -831,7 +869,14 @@ function cleanAudio(src, ss, to, n, attOverride) {
   }
   // att 0 = LEAVE IT ALONE. DeepFilterNet is a speech enhancer: on a room of
   // people singing it treats the music as the noise (pov-church, 2026-10-04).
-  if (att > 0) { try { execFileSync(DF, ["-a", String(att), "-o", TMP, raw], { stdio: "pipe" }); } catch {} }
+  if (att > 0) {
+    let done = false;
+    if (DN_ENGINE === "dpdfnet") {
+      try { execFileSync(DP_PY, [DP_SCRIPT, raw, raw, String(att)], { stdio: "pipe" }); done = true; }
+      catch (e) { console.log(`      !! DPDFNet failed on beat ${n} - falling back to DeepFilterNet: ${String(e.stderr || e.message).slice(-200)}`); }
+    }
+    if (!done) { try { execFileSync(DF, ["-a", String(att), "-o", TMP, raw], { stdio: "pipe" }); } catch {} }
+  }
   return raw;
 }
 
@@ -1044,6 +1089,10 @@ for (let i = 1; i < cfg.beats.length; i++) {
   const prev = cfg.beats[i - 1], cur = cfg.beats[i];
   if (!prev || !cur || prev[0] === "CARD" || cur[0] === "CARD") continue;
   if (prev[0] !== cur[0]) continue;                 // different clips cannot repeat
+  // A push.audio beat shows one moment's PICTURE under another moment's SOUND, so its picture times say nothing
+  // about repeated audio. Without this, a cover shot taken from 2 s earlier in the same clip (a hat filled the lens,
+  // montana-vilma-fruit 2026-11-14) was judged "entirely inside" the beat before it and silently dropped.
+  if (prev[6]?.audio || cur[6]?.audio) continue;
   const P = SNAP.get(i - 1), C = SNAP.get(i);
   if (!P || !C) continue;
   // A JUMP BACK IN TIME IS NOT AN OVERLAP. A hook-first cut plays a line from
@@ -1188,7 +1237,7 @@ let LAST_ID = "";     // ...and the clip it came from: only the SAME clip can re
 // not changed since that build - it refuses if the recorded signature differs.
 // "raw-1": the 2026-10-21 switch to no denoise / no grade by default. The keys below did not change
 // value, only meaning, so without this a rebuild would reuse beats cut under the old defaults.
-const cfgSig = JSON.stringify(["raw-1", cfg.audioCleanup, cfg.layout, cfg.autoFrame, cfg.grade, cfg.exposure, cfg.captionWords, cfg.captionStyle,
+const cfgSig = JSON.stringify(["dn-2", cfg.luts ?? null, cfg.denoiseEngine, cfg.audioCleanup, cfg.layout, cfg.autoFrame, cfg.grade, cfg.exposure, cfg.captionWords, cfg.captionStyle,
   cfg.capY, cfg.captionFix, cfg.denoise, cfg.snap, cfg.maxZoom, cfg.tilts, cfg.faceMinY, cfg.captionKeys, cfg.silent, cfg.capSize, SUBS, cfg.captionMaxWords]);
 const REUSE = (() => {
   if (!process.argv.includes("--reuse")) return null;
@@ -1315,7 +1364,7 @@ cfg.beats.forEach(([id, ss, to, xc, why, beatRot, push], i) => {
   // street scene, and a single fixed grade cannot serve both. Measure this
   // beat's mean luma and lift only what needs lifting, so bright beats are
   // left alone and the cut does not flicker between light and dark.
-  let lift = "";
+  let lift = "", expoOnly = "";
   try {
     const st = spawnSync(FF, ["-v", "info", "-i", probePng,
       "-vf", "format=gray,signalstats,metadata=print", "-f", "null", "-"],
@@ -1327,7 +1376,9 @@ cfg.beats.forEach(([id, ss, to, xc, why, beatRot, push], i) => {
     // measures luma 151-175 because it IS white, not because it is overexposed;
     // taming it to mid 0.44 turned EDEN HER STORY V10 grey and dim (2026-10-02).
     // "The midtone level belongs to the scene" - SKILL.md, the grade.
-    if (y != null && (cfg.exposure === false || NO_GRADE)) {
+    // "exposure": "lift" (project) = brighten DARK shots only, with no grade and no colour change.
+    // Tal, 2026-11-15, the INST night shoot: "it's shot in the dark, so you can increase it."
+    if (y != null && (cfg.exposure === false || (NO_GRADE && cfg.exposure !== "lift"))) {
       console.log(`      exposure: luma ${y.toFixed(0)} left as shot (${NO_GRADE ? "no grade: section 11" : '"exposure": false'})`);
     } else if (y != null) {
       // MILKY. Gamma up to 1.70 plus +0.10 brightness is not an exposure lift,
@@ -1356,6 +1407,7 @@ cfg.beats.forEach(([id, ss, to, xc, why, beatRot, push], i) => {
         // a gentle second point keeps the upper mids from flattening out
         const inHi = Math.min(0.92, inMid + 0.30), outHi = Math.min(0.95, outMid + 0.28);
         lift = `curves=all='0/0 ${inMid.toFixed(3)}/${outMid.toFixed(3)} ${inHi.toFixed(3)}/${outHi.toFixed(3)} 1/1',`;
+        expoOnly = lift;
         console.log(`      exposure: luma ${y.toFixed(0)} -> curve mid ${inMid.toFixed(2)}->${outMid.toFixed(2)} (black point held)`);
       } else if (y > 125) {
         // TAME - the half this block was missing. Tal on ROMAN, 2026-09-28:
@@ -1416,7 +1468,7 @@ cfg.beats.forEach(([id, ss, to, xc, why, beatRot, push], i) => {
       console.log(`      colour: already warm (U${(srcU - 128).toFixed(0)} V+${(srcV - 128).toFixed(0)}) -> GRADE's warm push cancelled`);
     }
   } catch {}
-  if (NO_GRADE) lift = "";          // as shot: no exposure lift, no saturation trim
+  if (NO_GRADE) lift = cfg.exposure === "lift" ? expoOnly : "";   // as shot, or only the dark-shot lift
   const frames = Math.max(1, Math.round(outDur * 30));
   // A landscape proxy inside an otherwise-vertical shoot is portrait content
   // stored sideways. Heads point LEFT, so transpose=1 (90 clockwise) is right.
@@ -1599,6 +1651,14 @@ const rot = beatRot ?? (cfg.layout !== "square" && W > H ? 1 : 0);
     }
   }
 
+  // COLOUR MATCH (2026-11-26, Tal: "are the lights wrong?"): the iCloud POV clips were converted HDR->SDR with a
+  // tone-map that came out ~22 luma brighter and at half the saturation of Apple's own SDR copy. cfg.luts maps a
+  // clip id to a .cube fitted by scripts/match-apple-sdr.py (relative to the project); applied first, to each beat.
+  if (cfg.luts?.[id] && vf.startsWith("[0:v]fps=30,")) {
+    const cube = resolve(join(ROOT, "projects", slug), cfg.luts[id]).split("\\").join("/").replace(/^([A-Za-z]):/, "$1\\:");
+    vf = "[0:v]fps=30," + `lut3d=file='${cube}':interp=tetrahedral,` + vf.slice("[0:v]fps=30,".length);
+    console.log(`      colour: ${cfg.luts[id]}`);
+  }
   if (hdrF && vf.startsWith("[0:v]fps=30,")) {
     vf = "[0:v]fps=30," + hdrF + vf.slice("[0:v]fps=30,".length);
     console.log("      hdr: HLG source tone-mapped to SDR bt709");
@@ -1677,7 +1737,17 @@ const rot = beatRot ?? (cfg.layout !== "square" && W > H ? 1 : 0);
     // retime the picture: stretch the timestamps, then build the missing frames
     const head = "[0:v]fps=30,";
     if (vf.startsWith(head)) {
-      vf = `[0:v]fps=30,setpts=PTS/${speed},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,` + vf.slice(head.length);
+      // A 120 fps source (Insta360, INST shoot 2026-11-15) already HAS the frames: stretch the real ones
+      // instead of inventing them. Interpolation only when the source is too slow for this speed.
+      let srcFps = 30;
+      try {
+        const fr = spawnSync(FP, ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", src], { encoding: "utf8" }).stdout.trim().split("/").map(Number);
+        if (fr[0] > 0) srcFps = fr[0] / (fr[1] || 1);
+      } catch {}
+      vf = srcFps * speed >= 29
+        ? `[0:v]setpts=PTS/${speed},fps=30,` + vf.slice(head.length)
+        : `[0:v]fps=30,setpts=PTS/${speed},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,` + vf.slice(head.length);
+      if (srcFps * speed >= 29) console.log(`      slow-mo from ${srcFps.toFixed(0)} fps source: real frames, no interpolation`);
       console.log(`      slow-mo x${speed}: ${dur}s of picture over ${outDur}s, sound at normal speed`);
     } else console.log(`  !! slow-mo asked on beat ${n} but this layout's filter chain is not supported - played at normal speed`);
   }
@@ -1760,11 +1830,30 @@ if (cfg.title) {
   let titleY = cfg.titleY;
   if (cfg.titleStyle === "pill") {
     // the old white/yellow pill (make-title.py), kept for re-cuts of earlier series
-    execFileSync("python", [join(ROOT, "scripts/make-title.py"), cfg.title, png, String(cfg.titleSize ?? 52)], { stdio: "pipe" });
+    // "titleFont": "montserrat" = the face of his posted "HE IS FROM JAMAICA AND GHANA" card (2026-11-20)
+    // 2026-11-26 POV references (formats/pov-walk-up.md section 0): "titleFont": "montserrat-italic" = the boxed
+    // sentence-case card of the pastor reel; "titleMode": "plain" = NO box, white Title Case with a *gold* second
+    // line, mid-frame (the 123K Nissim reel, "titleY" ~760).
+    execFileSync("python", [join(ROOT, "scripts/make-title.py"), cfg.title, png, String(cfg.titleSize ?? 52),
+      ...(cfg.titleFont || cfg.titleMode ? [cfg.titleFont ?? "arial"] : []),
+      ...(cfg.titleMode ? [cfg.titleMode] : [])], { stdio: "pipe" });
     // `titleY` = the pill's TOP edge in px on the 1920 frame. 150 (0.078) was
     // the old guess; his posted "POV: MEETING A …" reels measure the pill at
     // y ~0.15-0.19 (pov-meta-glasses.md section 5) -> "titleY": 260.
     titleY ??= 150;
+  } else if (cfg.titleStyle === "word") {
+    // 2026-12-05 TITLE WORD (his NVIDIA opener / the Nissim hook, render-caption.py "titleword"): "title" =
+    // "What is this\nCOUNTRY?" -> a small lead-in line over a big Anton word with a hard 3-D tan extrude.
+    // "titleWord": {"size": 154, "leadSize": 90, "leadFont": "serif"|"montserrat", "shadow": "extrude"|"drop",
+    //               "align": "center"|"left", "squeeze": 1, "y": 0.44 (the big word's centre)}
+    const tw = cfg.titleWord ?? {};
+    const parts = String(cfg.title).split("\n");
+    const big = parts.pop(), lead = parts.join(" ");
+    const m = JSON.parse(execFileSync("python", [join(ROOT, "scripts/render-caption.py"), join(OUT, "_titleword"), "1000", "78"],
+      { input: JSON.stringify([{ style: "titleword", big, lead, size: tw.size ?? 154, leadSize: tw.leadSize, leadFont: tw.leadFont ?? "serif",
+        shadow: tw.shadow ?? "extrude", align: tw.align ?? "center", color: tw.color, squeeze: tw.squeeze ?? 1 }]), encoding: "utf8" }).trim())[0];
+    writeFileSync(png, readFileSync(m.file));
+    titleY ??= Math.round(1920 * (tw.y ?? 0.44) - m.cy);
   } else {
     // SECTION 11 TITLE (default since 2026-10-21): white rounded box, black Barlow Condensed Black Italic, two
     // lines, just above the speaker's head - measured on the RENDERED opening, so the crop and zoom already apply.
@@ -1877,9 +1966,142 @@ const bedMix = bedLabels.length && !hasMusic
 if (bedLabels.length && hasMusic) console.log("  !! beds and a music file together are not supported - beds skipped");
 const mixed = hasMusic || !!bedMix;
 
-execFileSync(FF, [...args, "-filter_complex", hasMusic ? `${fc};${amix}` : bedMix ? `${fc};${bedMix}` : fc,
-  "-map", "[v]", "-map", mixed ? "[a]" : "0:a",
-  ...(mixed ? [] : ["-af", `${TIMELINE_AF},loudnorm=I=-16:TP=-1.5:LRA=11`]),
+// ---------------------------------------------------------------- NAS-STYLE TRANSITIONS, SFX, MUSIC DROP-OUT
+// 2026-12-05, measured off Tal's NVIDIA cut and two Social Accords stories (formats/nas-explainer.md, "Built
+// 2026-12-05"). ALL OPT-IN: with none of these keys the stitch below runs exactly as before.
+//   per beat, in its push object (7th field), the cut INTO that beat:
+//     "trans": "glitch-flash"  Nissim: VHS tear/static 5 frames on the outgoing shot -> 3 frames white -> 1-2 frames
+//                              of a hot light-leak burn on the incoming one (~0.3 s), + a glitch noise burst
+//              "glitch"        the tear/static alone (5 frames), + glitch burst
+//              "flash"         white flash fading over 4 frames into the new shot, + whoosh
+//              "leak"          Fabian & Avi: warm light-leak burn to near-white, clearing over 6 frames (0.2 s), + whoosh
+//              "whip"          4 frames of heavy horizontal motion blur across the cut, + short whoosh
+//     "transSfx": false | "<name>"   silence or swap the transition's sound
+//     "hit": true | "<name>"         a hit ON the cut (default "impact") - for REVEALS only, never on every cut
+//   project level:
+//     "sfxVol": dB (default 0; the library is pre-levelled ~10-15 dB under a voice peak)
+//     "musicDrop": [[t, d], ...] or [{"beat": i, "at": s, "d": d}, ...]  music silent from t to t+d (film seconds,
+//                  or seconds into 0-based beat i) with "musicDropFade" (default 0.04 s) ramps - Nissim's punch lines
+// Sounds: projects/ai-story-rami-bassam/v4/sfx (the ai-story-kit library engine.py uses), then projects/_pov_assets/sfx.
+const FX_SFXLIB = [join(ROOT, "projects/ai-story-rami-bassam/v4/sfx"), join(ROOT, "projects/_pov_assets/sfx")];
+const fxSound = (n) => FX_SFXLIB.map((d) => join(d, `${n}.wav`)).find((p) => existsSync(p));
+const FX_F = 1 / 30;
+const FX_DEFAULT_SFX = { "glitch-flash": ["glitch", -6], glitch: ["glitch", -5], flash: ["whoosh", -2.4], leak: ["whoosh", -3], whip: ["whoosh-short", -1.5] };
+const fxTrans = [], fxSfx = [];
+// WHERE THE CUTS REALLY ARE: OFFS sums each beat's nominal length (1.343 s), but a beat file holds whole frames
+// (40 = 1.3333 s), so OFFS drifts ~0.01 s a beat - 1.5 frames by beat 5 in the first test. A one-frame effect must
+// land on the real cut, so the offsets are re-summed from the beat files' own frame counts (only when fx are asked).
+const fxWanted = cfg.beats.some((b) => b?.[6]?.trans || b?.[6]?.hit) || (cfg.musicDrop ?? []).length > 0;
+const REAL_OFF = new Map();
+if (fxWanted) {
+  let acc = 0;
+  for (const p of list) {
+    const k = parseInt(p.split(/[\\/]/).pop(), 10) - 1;
+    REAL_OFF.set(k, acc);
+    const fr = parseInt(execFileSync(FP, ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=nb_frames",
+      "-of", "csv=p=0", p], { encoding: "utf8" }).trim(), 10);
+    acc += (Number.isFinite(fr) && fr > 0 ? fr : Math.round((DURS.get(k) ?? 0) * 30)) / 30;
+  }
+}
+cfg.beats.forEach((b, i) => {
+  const p = b?.[6];
+  if (!p || i === 0 || !REAL_OFF.has(i)) return;
+  const T = REAL_OFF.get(i);
+  if (p.trans) {
+    if (!FX_DEFAULT_SFX[p.trans]) { console.log(`  !! beat ${i}: unknown trans "${p.trans}" - skipped`); }
+    else {
+      fxTrans.push({ kind: p.trans, T, i });
+      const [nm, fr] = FX_DEFAULT_SFX[p.trans];
+      if (p.transSfx !== false) fxSfx.push({ name: typeof p.transSfx === "string" ? p.transSfx : nm, at: T + fr * FX_F });
+    }
+  }
+  if (p.hit) fxSfx.push({ name: typeof p.hit === "string" ? p.hit : "impact", at: T, vol: -6 });   // impact.wav is a 1.2 s boom: -6 dB
+});
+const fxDrops = (cfg.musicDrop ?? []).map((x) => Array.isArray(x) ? x : (REAL_OFF.has(x.beat) ? [REAL_OFF.get(x.beat) + (x.at ?? 0), x.d] : null))
+  .filter((x) => x && x[1] > 0);
+const FX_ON = fxTrans.length > 0 || fxSfx.length > 0 || (fxDrops.length > 0 && hasMusic);
+if (fxDrops.length && !hasMusic) console.log("  !! musicDrop needs a \"music\" file - ignored");
+let fxFc = null, fxAudio = null, fxMap = null;
+if (FX_ON) {
+  // ---- picture. Windows are FRAME NUMBERS (enable on `n`), not seconds: through the concat demuxer frame 39 carries
+  // t = 1.3214, not 1.3 (the beats' own start offsets), and a seconds window put every effect one frame early in the
+  // first test. The cut frame C is exact: the beat files' frame counts summed.
+  const nwin = (a, z) => `enable='between(n,${a},${z})'`;
+  const vchain = [];
+  const pngUses = {};       // png name -> list of enable windows
+  const usePng = (n, w) => (pngUses[n] ??= []).push(w);
+  for (const { kind, T } of fxTrans) {
+    const C = Math.round(T * 30);
+    if (kind === "glitch" || kind === "glitch-flash") {
+      // tear/static over the LAST 5 frames of the outgoing shot (as counted on his): the shot is washed out and
+      // RGB-split, and a different frame of grey horizontal streaks (make-transition-fx.py glitch_0..4) lies over it.
+      // A blur of the shot itself was tried first and read as a soft focus, not a tear (compared on his sheet).
+      const g0 = kind === "glitch" ? C - 5 : C - 6;
+      const e = nwin(g0, g0 + 4);
+      vchain.push(`eq=brightness=0.06:saturation=0.5:contrast=0.9:${e}`, `rgbashift=rh=-12:bh=12:${e}`);
+      for (let j = 0; j < 5; j++) usePng(`glitch_${j}`, nwin(g0 + j, g0 + j));
+    }
+    if (kind === "glitch-flash") {
+      vchain.push(`drawbox=x=0:y=0:w=iw:h=ih:color=white@1:t=fill:${nwin(C - 1, C + 1)}`);     // 3 frames pure white
+      usePng("burn_0", nwin(C + 2, C + 2)); usePng("burn_1", nwin(C + 3, C + 3));            // then the burn blob
+    }
+    if (kind === "flash") [0.9, 0.62, 0.36, 0.14].forEach((o, j) => vchain.push(`drawbox=x=0:y=0:w=iw:h=ih:color=white@${o}:t=fill:${nwin(C + j, C + j)}`));
+    if (kind === "leak") for (let j = 0; j < 6; j++) usePng(`leak_${j}`, nwin(C + j, C + j));
+    if (kind === "whip") vchain.push(`gblur=sigma=45:sigmaV=0:${nwin(C - 2, C + 1)}`);
+  }
+  let vin = nextIn;
+  const extraIn = [];
+  let vg = vchain.length ? `[0:v]${vchain.join(",")}[fx0]` : `[0:v]null[fx0]`;
+  let cur = "[fx0]", k = 0;
+  const names = Object.keys(pngUses);
+  if (names.length) {
+    const fxDir = join(TMP, "fx");
+    execFileSync("python", [join(ROOT, "scripts/make-transition-fx.py"), fxDir], { stdio: "pipe" });
+    for (const n of names) {
+      extraIn.push("-i", join(fxDir, `${n}.png`));
+      const uses = pngUses[n];
+      const labels = uses.map((_, q) => `[p${vin}_${q}]`);
+      vg += `;[${vin}:v]format=rgba${uses.length > 1 ? `,split=${uses.length}${labels.join("")}` : labels[0]}`;
+      uses.forEach((w, q) => { vg += `;${cur}${labels[q]}overlay=0:0:eof_action=repeat:${w}[fx${++k}]`; cur = `[fx${k}]`; });
+      vin++;
+    }
+  }
+  fxFc = `${vg};${fc.replace(/^\[0:v\]/, cur)}`;
+  // ---- sound
+  const sfxLabels = [], sfxParts = [];
+  for (const s of fxSfx) {
+    const f = fxSound(s.name);
+    if (!f) { console.log(`  !! sfx "${s.name}" not found in the library - skipped`); continue; }
+    extraIn.push("-i", f);
+    sfxParts.push(`[${vin}:a]aresample=48000,aformat=channel_layouts=stereo,volume=${(cfg.sfxVol ?? 0) + (s.vol ?? 0)}dB,adelay=${Math.max(0, Math.round(s.at * 1000))}:all=1[sx${sfxLabels.length}]`);
+    sfxLabels.push(`[sx${sfxLabels.length}]`);
+    vin++;
+  }
+  const R = cfg.musicDropFade ?? 0.04;
+  const dropEnv = fxDrops.length && hasMusic
+    ? `,volume='1-min(1,${fxDrops.map(([t, d]) => `clip((t-${(t - R).toFixed(3)})/${R},0,1)*clip((${(t + d + R).toFixed(3)}-t)/${R},0,1)`).join("+")})':eval=frame`
+    : "";
+  const sx = sfxParts.length ? sfxParts.join(";") + ";" : "";
+  const n = sfxLabels.length;
+  if (hasMusic) {
+    fxAudio = amix.replace(/(afade=t=in:st=0:d=[\d.]+)\[bed\];/, `$1${dropEnv}[bed];`)
+      .replace("[spk][bed]amix=inputs=2:", `${sx}[spk][bed]${sfxLabels.join("")}amix=inputs=${2 + n}:`);
+  } else if (bedMix) {
+    fxAudio = bedMix.replace(/\[spk\]((?:\[bed\d+\])+)amix=inputs=(\d+):/, (_, l, m) => `${sx}[spk]${l}${sfxLabels.join("")}amix=inputs=${+m + n}:`);
+  } else if (n) {
+    fxAudio = `[0:a]${TIMELINE_AF}[spk];${sx}[spk]${sfxLabels.join("")}amix=inputs=${1 + n}:duration=first:dropout_transition=0:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]`;
+  }
+  args.push(...extraIn);
+  fxMap = !!fxAudio || mixed;
+  console.log(`  fx: ${fxTrans.length} transition(s) [${fxTrans.map((x) => `${x.kind}@${x.T.toFixed(2)}`).join(" ")}], ${n} sound(s)` +
+    (dropEnv ? `, music drops at ${fxDrops.map(([t, d]) => `${t.toFixed(2)}+${d}`).join(" ")}` : ""));
+}
+
+execFileSync(FF, [...args, "-filter_complex", FX_ON
+    ? `${fxFc}${fxAudio ? `;${fxAudio}` : hasMusic ? `;${amix}` : bedMix ? `;${bedMix}` : ""}`
+    : hasMusic ? `${fc};${amix}` : bedMix ? `${fc};${bedMix}` : fc,
+  "-map", "[v]", "-map", (FX_ON ? fxMap : mixed) ? "[a]" : "0:a",
+  ...((FX_ON ? fxMap : mixed) ? [] : ["-af", `${TIMELINE_AF},loudnorm=I=-16:TP=-1.5:LRA=11`]),
   "-c:v", "libx264", "-preset", "medium", "-crf", FINAL ? "19" : "23", "-pix_fmt", "yuv420p",
   "-color_range", "tv", "-colorspace", "bt709",
   "-c:a", "aac", "-b:a", "160k", "-ar", "48000", join(OUT, outName)], { stdio: "pipe" });

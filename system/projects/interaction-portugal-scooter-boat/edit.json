@@ -1,0 +1,96 @@
+{
+ "name": "interaction-portugal-scooter-boat",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Running late in Lisbon, Tal asks a stranger on a scooter for a ride and gets a yes in seconds; they bond over Africa's hospitality. The line where the rider says people in Portugal are angry, and the economic-situation lines, are cut. Ends on 'I love Africa too'.",
+ "title": "I asked a stranger on a scooter for a ride in Portugal and he said yes",
+ "title_lines": [
+  "I asked a stranger on a scooter for a",
+  "ride in Portugal and he said yes"
+ ],
+ "title_options": [
+  "pov: you're running late in Portugal and a stranger on a scooter says yes",
+  "he said yes before I finished asking, hitchhiking Lisbon on a scooter"
+ ],
+ "post_caption": "All right guys, we gotta make it. I gotta go fast.",
+ "flag": "portugal",
+ "src": {
+  "0300": "A:/COPY 12/Portugal/gopro vlog/DJI_20251011182857_0300_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0300",
+   "in": 3.3,
+   "out": 16.45,
+   "why": "hook: late, going to ask a guy on a scooter; 'you speak English?' 'just small'",
+   "say": [
+    "All right guys,",
+    "we gotta make it.",
+    "I gotta go fast.",
+    "I'm gonna try to ask a guy",
+    "on a scooter",
+    "if I can get a ride with him.",
+    "Let's see.",
+    "Brother,",
+    "you speak English?",
+    "No, I don't speak English.",
+    "Just small."
+   ]
+  },
+  {
+   "clip": "0300",
+   "in": 23.3,
+   "out": 38.85,
+   "why": "the yes: 'I can go with you', then where he is from. Cut before the Muzungo exchange",
+   "say": [
+    "It's five minutes running.",
+    "I can go with you.",
+    "I need to run.",
+    "Okay, okay.",
+    "I go in the front?",
+    "Yes. Okay.",
+    "Where are you from?",
+    "I am from Bissau, Guinea.",
+    "~Bissau, Guinea.",
+    "Africa.",
+    "I know Africa.",
+    "I live in Mauritania.",
+    "Ah, okay, okay."
+   ]
+  },
+  {
+   "clip": "0300",
+   "in": 52.7,
+   "out": 65.1,
+   "why": "his line about African people and the hospitality; stops before 'economic situation'",
+   "say": [
+    "~Yes, bro.",
+    "But African people",
+    "are very nice people.",
+    "~Very nice, bro.",
+    "You help me so much.",
+    "You know, I always say",
+    "in Africa, when I go,",
+    "the hospitality is the best.",
+    "You know, everyone is",
+    "always welcoming, you know."
+   ]
+  },
+  {
+   "clip": "0300",
+   "in": 73.75,
+   "out": 79.9,
+   "why": "ends on his reply 'I love Africa too', cut before the next line about Portugal",
+   "say": [
+    "Always open their home,",
+    "you know.",
+    "I love it.",
+    "I love Africa too."
+   ]
+  }
+ ]
+}

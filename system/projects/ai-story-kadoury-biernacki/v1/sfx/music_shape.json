@@ -1,0 +1,54 @@
+{
+ "flat_md5": "2a8b7cb11deb46f6aa4742010133e051",
+ "out_md5": "19e4b9d6035374729ab3ed6c827c848a",
+ "cues": [
+  [
+   "boom",
+   "n1@Kay"
+  ],
+  [
+   "thin",
+   "n2",
+   "n3.end"
+  ],
+  [
+   "drop",
+   "n4",
+   "n4.end"
+  ],
+  [
+   "return",
+   "n5",
+   -5
+  ],
+  [
+   "gap",
+   "n6",
+   0.3
+  ],
+  [
+   "return",
+   "n6",
+   0
+  ],
+  [
+   "boom",
+   "n6@Michael"
+  ],
+  [
+   "level",
+   "n10",
+   -3
+  ],
+  [
+   "level",
+   "n13",
+   -6
+  ],
+  [
+   "cut",
+   "n14.end"
+  ]
+ ],
+ "auto": true
+}

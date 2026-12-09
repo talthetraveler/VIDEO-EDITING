@@ -1,0 +1,1721 @@
+{
+ "language": "English",
+ "duration": 95.333310464,
+ "segments": [
+  {
+   "start": 0,
+   "end": 1.84,
+   "text": "My name is Izzal, what's your name?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 1.84,
+   "end": 2.56,
+   "text": "Alex mate.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 2.56,
+   "end": 3.2,
+   "text": "Alex yeah?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 3.2,
+   "end": 4.4,
+   "text": "Alex what can I do for you?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 4.4,
+   "end": 6.96,
+   "text": "Just a nice beard, just a nice trim on my beard.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 6.96,
+   "end": 8.56,
+   "text": "Can I do the sideburn as well?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 8.56,
+   "end": 9.44,
+   "text": "Yeah you can do the sideburn.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 9.44,
+   "end": 9.92,
+   "text": "No worries.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 10.48,
+   "end": 11.52,
+   "text": "So how old are you Alex?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 11.52,
+   "end": 12.88,
+   "text": "Me?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 12.88,
+   "end": 13.6,
+   "text": "31.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 13.6,
+   "end": 14.16,
+   "text": "31?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 14.16,
+   "end": 14.88,
+   "text": "Yeah.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 14.88,
+   "end": 16.08,
+   "text": "And how long have you been homeless for?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 17.2,
+   "end": 18.32,
+   "text": "12 years on and off.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 18.32,
+   "end": 19.04,
+   "text": "12 years?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 19.04,
+   "end": 19.76,
+   "text": "Yeah on and off.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 20.32,
+   "end": 21.6,
+   "text": "For a very long time innit?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 21.6,
+   "end": 22.1,
+   "text": "Yeah.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 22.8,
+   "end": 24.64,
+   "text": "How did you get homeless if you don't mind me asking?",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 24.64,
+   "end": 28.16,
+   "text": "Not gonna lie, I had a good upbringing but drugs and drink, I'm not gonna lie.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 28.16,
+   "end": 28.72,
+   "text": "Yeah.",
+   "avg_logprob": -0.266,
+   "no_speech_prob": 0.067
+  },
+  {
+   "start": 28.72,
+   "end": 30.72,
+   "text": "I'm not going to lie to you bro, I can't lie.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 30.72,
+   "end": 32.12,
+   "text": "But I'm going to get there.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 32.12,
+   "end": 33.12,
+   "text": "It's a journey innit?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 33.12,
+   "end": 33.84,
+   "text": "Yeah, yeah.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 33.84,
+   "end": 34.72,
+   "text": "Yeah man.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 34.72,
+   "end": 36.12,
+   "text": "Have you tried getting back on your feet?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 36.12,
+   "end": 38.88,
+   "text": "Yeah, I've done a few times.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 38.88,
+   "end": 40.92,
+   "text": "I've just ended up back here though.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 40.92,
+   "end": 43,
+   "text": "And how do you get by on a daily basis?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 43,
+   "end": 45.68,
+   "text": "I'm begging and I'm sick of it now.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 45.68,
+   "end": 47.4,
+   "text": "I need to start sorting myself out.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 47.4,
+   "end": 48.76,
+   "text": "What's your dream Alex?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 48.76,
+   "end": 49.6,
+   "text": "My dream?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 49.6,
+   "end": 50.2,
+   "text": "Yeah.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 50.2,
+   "end": 51.76,
+   "text": "To get out of this lifestyle.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 51.76,
+   "end": 52.12,
+   "text": "Yeah?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 52.12,
+   "end": 54.8,
+   "text": "To get out of this rut.",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 54.8,
+   "end": 57.84,
+   "text": "If you could say something to the people out there, what would you say?",
+   "avg_logprob": -0.24,
+   "no_speech_prob": 0.096
+  },
+  {
+   "start": 57.84,
+   "end": 63.92,
+   "text": "uh i'd say thank you yeah but i i also say we all need to pull together yeah yeah",
+   "avg_logprob": -0.215,
+   "no_speech_prob": 0.052
+  },
+  {
+   "start": 74.96,
+   "end": 78.24,
+   "text": "look that was miles better yeah yeah man what do you think",
+   "avg_logprob": -0.215,
+   "no_speech_prob": 0.052
+  },
+  {
+   "start": 78.24,
+   "end": 82.16,
+   "text": "miles better what do you want to say thank you thank you everyone and",
+   "avg_logprob": -0.215,
+   "no_speech_prob": 0.052
+  },
+  {
+   "start": 82.16,
+   "end": 86.16,
+   "text": "have a nice night people yeah yeah well bad man yeah a million dollars don't you",
+   "avg_logprob": -0.215,
+   "no_speech_prob": 0.052
+  },
+  {
+   "start": 87.84,
+   "end": 89.94,
+   "text": "That's all I'm saying.",
+   "avg_logprob": -0.793,
+   "no_speech_prob": 0.04
+  }
+ ],
+ "words": [
+  {
+   "word": "My",
+   "start": 0.04,
+   "end": 0.58
+  },
+  {
+   "word": "name",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "word": "is",
+   "start": 0.74,
+   "end": 0.92
+  },
+  {
+   "word": "Izzal,",
+   "start": 0.92,
+   "end": 1.28
+  },
+  {
+   "word": "what's",
+   "start": 1.28,
+   "end": 1.4
+  },
+  {
+   "word": "your",
+   "start": 1.4,
+   "end": 1.54
+  },
+  {
+   "word": "name?",
+   "start": 1.54,
+   "end": 1.96
+  },
+  {
+   "word": "Alex",
+   "start": 1.92,
+   "end": 2.2
+  },
+  {
+   "word": "mate.",
+   "start": 2.2,
+   "end": 2.64
+  },
+  {
+   "word": "Alex",
+   "start": 2.06,
+   "end": 2.9
+  },
+  {
+   "word": "yeah?",
+   "start": 2.9,
+   "end": 3.22
+  },
+  {
+   "word": "Alex",
+   "start": 3.22,
+   "end": 3.56
+  },
+  {
+   "word": "what",
+   "start": 3.56,
+   "end": 3.64
+  },
+  {
+   "word": "can",
+   "start": 3.64,
+   "end": 3.74
+  },
+  {
+   "word": "I",
+   "start": 3.74,
+   "end": 3.84
+  },
+  {
+   "word": "do",
+   "start": 3.84,
+   "end": 3.94
+  },
+  {
+   "word": "for",
+   "start": 3.94,
+   "end": 4.08
+  },
+  {
+   "word": "you?",
+   "start": 4.08,
+   "end": 4.34
+  },
+  {
+   "word": "Just",
+   "start": 4.7,
+   "end": 5.22
+  },
+  {
+   "word": "a",
+   "start": 5.22,
+   "end": 5.36
+  },
+  {
+   "word": "nice",
+   "start": 5.36,
+   "end": 5.58
+  },
+  {
+   "word": "beard,",
+   "start": 5.58,
+   "end": 5.8
+  },
+  {
+   "word": "just",
+   "start": 5.8,
+   "end": 5.92
+  },
+  {
+   "word": "a",
+   "start": 5.92,
+   "end": 6.06
+  },
+  {
+   "word": "nice",
+   "start": 6.06,
+   "end": 6.22
+  },
+  {
+   "word": "trim",
+   "start": 6.22,
+   "end": 6.38
+  },
+  {
+   "word": "on",
+   "start": 6.38,
+   "end": 6.5
+  },
+  {
+   "word": "my",
+   "start": 6.5,
+   "end": 6.6
+  },
+  {
+   "word": "beard.",
+   "start": 6.6,
+   "end": 6.94
+  },
+  {
+   "word": "Can",
+   "start": 6.46,
+   "end": 7.64
+  },
+  {
+   "word": "I",
+   "start": 7.64,
+   "end": 7.76
+  },
+  {
+   "word": "do",
+   "start": 7.76,
+   "end": 7.86
+  },
+  {
+   "word": "the",
+   "start": 7.86,
+   "end": 7.98
+  },
+  {
+   "word": "sideburn",
+   "start": 7.98,
+   "end": 8.26
+  },
+  {
+   "word": "as",
+   "start": 8.26,
+   "end": 8.4
+  },
+  {
+   "word": "well?",
+   "start": 8.4,
+   "end": 8.58
+  },
+  {
+   "word": "Yeah",
+   "start": 8.5,
+   "end": 8.7
+  },
+  {
+   "word": "you",
+   "start": 8.7,
+   "end": 8.76
+  },
+  {
+   "word": "can",
+   "start": 8.76,
+   "end": 8.8
+  },
+  {
+   "word": "do",
+   "start": 8.8,
+   "end": 8.96
+  },
+  {
+   "word": "the",
+   "start": 8.96,
+   "end": 9
+  },
+  {
+   "word": "sideburn.",
+   "start": 9,
+   "end": 9.4
+  },
+  {
+   "word": "No",
+   "start": 8.94,
+   "end": 9.56
+  },
+  {
+   "word": "worries.",
+   "start": 9.56,
+   "end": 10.26
+  },
+  {
+   "word": "So",
+   "start": 10.56,
+   "end": 10.76
+  },
+  {
+   "word": "how",
+   "start": 10.76,
+   "end": 10.9
+  },
+  {
+   "word": "old",
+   "start": 10.9,
+   "end": 11.04
+  },
+  {
+   "word": "are",
+   "start": 11.04,
+   "end": 11.08
+  },
+  {
+   "word": "you",
+   "start": 11.08,
+   "end": 11.46
+  },
+  {
+   "word": "Alex?",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "Me?",
+   "start": 11.38,
+   "end": 12.44
+  },
+  {
+   "word": "31.",
+   "start": 12.38,
+   "end": 13.56
+  },
+  {
+   "word": "31?",
+   "start": 13.1,
+   "end": 14.22
+  },
+  {
+   "word": "Yeah.",
+   "start": 13.66,
+   "end": 14.9
+  },
+  {
+   "word": "And",
+   "start": 14.38,
+   "end": 15.18
+  },
+  {
+   "word": "how",
+   "start": 15.18,
+   "end": 15.3
+  },
+  {
+   "word": "long",
+   "start": 15.3,
+   "end": 15.38
+  },
+  {
+   "word": "have",
+   "start": 15.38,
+   "end": 15.42
+  },
+  {
+   "word": "you",
+   "start": 15.42,
+   "end": 15.5
+  },
+  {
+   "word": "been",
+   "start": 15.5,
+   "end": 15.6
+  },
+  {
+   "word": "homeless",
+   "start": 15.6,
+   "end": 15.84
+  },
+  {
+   "word": "for?",
+   "start": 15.84,
+   "end": 16.36
+  },
+  {
+   "word": "12",
+   "start": 17.12,
+   "end": 17.5
+  },
+  {
+   "word": "years",
+   "start": 17.5,
+   "end": 17.82
+  },
+  {
+   "word": "on",
+   "start": 17.82,
+   "end": 17.94
+  },
+  {
+   "word": "and",
+   "start": 17.94,
+   "end": 18.04
+  },
+  {
+   "word": "off.",
+   "start": 18.04,
+   "end": 18.38
+  },
+  {
+   "word": "12",
+   "start": 17.82,
+   "end": 18.7
+  },
+  {
+   "word": "years?",
+   "start": 18.7,
+   "end": 19.22
+  },
+  {
+   "word": "Yeah",
+   "start": 18.54,
+   "end": 19.4
+  },
+  {
+   "word": "on",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "word": "and",
+   "start": 19.52,
+   "end": 19.66
+  },
+  {
+   "word": "off.",
+   "start": 19.66,
+   "end": 20.24
+  },
+  {
+   "word": "For",
+   "start": 20.46,
+   "end": 20.68
+  },
+  {
+   "word": "a",
+   "start": 20.68,
+   "end": 20.76
+  },
+  {
+   "word": "very",
+   "start": 20.76,
+   "end": 20.96
+  },
+  {
+   "word": "long",
+   "start": 20.96,
+   "end": 21.16
+  },
+  {
+   "word": "time",
+   "start": 21.16,
+   "end": 21.42
+  },
+  {
+   "word": "innit?",
+   "start": 21.42,
+   "end": 21.62
+  },
+  {
+   "word": "Yeah.",
+   "start": 21.4,
+   "end": 22.52
+  },
+  {
+   "word": "How",
+   "start": 22.94,
+   "end": 23.12
+  },
+  {
+   "word": "did",
+   "start": 23.12,
+   "end": 23.22
+  },
+  {
+   "word": "you",
+   "start": 23.22,
+   "end": 23.34
+  },
+  {
+   "word": "get",
+   "start": 23.34,
+   "end": 23.48
+  },
+  {
+   "word": "homeless",
+   "start": 23.48,
+   "end": 23.78
+  },
+  {
+   "word": "if",
+   "start": 23.78,
+   "end": 23.92
+  },
+  {
+   "word": "you",
+   "start": 23.92,
+   "end": 23.96
+  },
+  {
+   "word": "don't",
+   "start": 23.96,
+   "end": 24.1
+  },
+  {
+   "word": "mind",
+   "start": 24.1,
+   "end": 24.2
+  },
+  {
+   "word": "me",
+   "start": 24.2,
+   "end": 24.34
+  },
+  {
+   "word": "asking?",
+   "start": 24.34,
+   "end": 24.66
+  },
+  {
+   "word": "Not",
+   "start": 24.14,
+   "end": 24.94
+  },
+  {
+   "word": "gonna",
+   "start": 24.94,
+   "end": 25.08
+  },
+  {
+   "word": "lie,",
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "word": "I",
+   "start": 25.28,
+   "end": 25.34
+  },
+  {
+   "word": "had",
+   "start": 25.34,
+   "end": 25.42
+  },
+  {
+   "word": "a",
+   "start": 25.42,
+   "end": 25.5
+  },
+  {
+   "word": "good",
+   "start": 25.5,
+   "end": 25.62
+  },
+  {
+   "word": "upbringing",
+   "start": 25.62,
+   "end": 25.98
+  },
+  {
+   "word": "but",
+   "start": 25.98,
+   "end": 26.28
+  },
+  {
+   "word": "drugs",
+   "start": 26.28,
+   "end": 26.98
+  },
+  {
+   "word": "and",
+   "start": 26.98,
+   "end": 27.18
+  },
+  {
+   "word": "drink,",
+   "start": 27.18,
+   "end": 27.5
+  },
+  {
+   "word": "I'm",
+   "start": 27.5,
+   "end": 27.56
+  },
+  {
+   "word": "not",
+   "start": 27.56,
+   "end": 27.68
+  },
+  {
+   "word": "gonna",
+   "start": 27.68,
+   "end": 27.82
+  },
+  {
+   "word": "lie.",
+   "start": 27.82,
+   "end": 28.14
+  },
+  {
+   "word": "Yeah.",
+   "start": 27.66,
+   "end": 28.88
+  },
+  {
+   "word": "I'm",
+   "start": 28.92,
+   "end": 29.12
+  },
+  {
+   "word": "not",
+   "start": 29.12,
+   "end": 29.2
+  },
+  {
+   "word": "going",
+   "start": 29.2,
+   "end": 29.3
+  },
+  {
+   "word": "to",
+   "start": 29.3,
+   "end": 29.34
+  },
+  {
+   "word": "lie",
+   "start": 29.34,
+   "end": 29.5
+  },
+  {
+   "word": "to",
+   "start": 29.5,
+   "end": 29.6
+  },
+  {
+   "word": "you",
+   "start": 29.6,
+   "end": 29.72
+  },
+  {
+   "word": "bro,",
+   "start": 29.72,
+   "end": 29.96
+  },
+  {
+   "word": "I",
+   "start": 29.96,
+   "end": 29.98
+  },
+  {
+   "word": "can't",
+   "start": 29.98,
+   "end": 30.08
+  },
+  {
+   "word": "lie.",
+   "start": 30.08,
+   "end": 30.8
+  },
+  {
+   "word": "But",
+   "start": 30.22,
+   "end": 30.9
+  },
+  {
+   "word": "I'm",
+   "start": 30.9,
+   "end": 31.34
+  },
+  {
+   "word": "going",
+   "start": 31.34,
+   "end": 31.44
+  },
+  {
+   "word": "to",
+   "start": 31.44,
+   "end": 31.52
+  },
+  {
+   "word": "get",
+   "start": 31.52,
+   "end": 31.66
+  },
+  {
+   "word": "there.",
+   "start": 31.66,
+   "end": 32.18
+  },
+  {
+   "word": "It's",
+   "start": 31.62,
+   "end": 32.28
+  },
+  {
+   "word": "a",
+   "start": 32.28,
+   "end": 32.34
+  },
+  {
+   "word": "journey",
+   "start": 32.34,
+   "end": 32.6
+  },
+  {
+   "word": "innit?",
+   "start": 32.6,
+   "end": 32.94
+  },
+  {
+   "word": "Yeah,",
+   "start": 32.62,
+   "end": 33.54
+  },
+  {
+   "word": "yeah.",
+   "start": 33.54,
+   "end": 33.84
+  },
+  {
+   "word": "Yeah",
+   "start": 33.34,
+   "end": 34.14
+  },
+  {
+   "word": "man.",
+   "start": 34.14,
+   "end": 34.26
+  },
+  {
+   "word": "Have",
+   "start": 34.22,
+   "end": 34.92
+  },
+  {
+   "word": "you",
+   "start": 34.92,
+   "end": 35
+  },
+  {
+   "word": "tried",
+   "start": 35,
+   "end": 35.16
+  },
+  {
+   "word": "getting",
+   "start": 35.16,
+   "end": 35.32
+  },
+  {
+   "word": "back",
+   "start": 35.32,
+   "end": 35.52
+  },
+  {
+   "word": "on",
+   "start": 35.52,
+   "end": 35.64
+  },
+  {
+   "word": "your",
+   "start": 35.64,
+   "end": 35.76
+  },
+  {
+   "word": "feet?",
+   "start": 35.76,
+   "end": 36.08
+  },
+  {
+   "word": "Yeah,",
+   "start": 35.94,
+   "end": 36.9
+  },
+  {
+   "word": "I've",
+   "start": 36.9,
+   "end": 37.14
+  },
+  {
+   "word": "done",
+   "start": 37.14,
+   "end": 37.24
+  },
+  {
+   "word": "a",
+   "start": 37.24,
+   "end": 37.34
+  },
+  {
+   "word": "few",
+   "start": 37.34,
+   "end": 37.52
+  },
+  {
+   "word": "times.",
+   "start": 37.52,
+   "end": 37.98
+  },
+  {
+   "word": "I've",
+   "start": 38.9,
+   "end": 39.04
+  },
+  {
+   "word": "just",
+   "start": 39.04,
+   "end": 39.18
+  },
+  {
+   "word": "ended",
+   "start": 39.18,
+   "end": 39.36
+  },
+  {
+   "word": "up",
+   "start": 39.36,
+   "end": 39.48
+  },
+  {
+   "word": "back",
+   "start": 39.48,
+   "end": 39.68
+  },
+  {
+   "word": "here",
+   "start": 39.68,
+   "end": 39.82
+  },
+  {
+   "word": "though.",
+   "start": 39.82,
+   "end": 40.68
+  },
+  {
+   "word": "And",
+   "start": 40.46,
+   "end": 41.24
+  },
+  {
+   "word": "how",
+   "start": 41.24,
+   "end": 41.56
+  },
+  {
+   "word": "do",
+   "start": 41.56,
+   "end": 41.64
+  },
+  {
+   "word": "you",
+   "start": 41.64,
+   "end": 41.74
+  },
+  {
+   "word": "get",
+   "start": 41.74,
+   "end": 41.9
+  },
+  {
+   "word": "by",
+   "start": 41.9,
+   "end": 42.04
+  },
+  {
+   "word": "on",
+   "start": 42.04,
+   "end": 42.18
+  },
+  {
+   "word": "a",
+   "start": 42.18,
+   "end": 42.26
+  },
+  {
+   "word": "daily",
+   "start": 42.26,
+   "end": 42.44
+  },
+  {
+   "word": "basis?",
+   "start": 42.44,
+   "end": 43.06
+  },
+  {
+   "word": "I'm",
+   "start": 42.98,
+   "end": 43.7
+  },
+  {
+   "word": "begging",
+   "start": 43.7,
+   "end": 44.02
+  },
+  {
+   "word": "and",
+   "start": 44.02,
+   "end": 44.38
+  },
+  {
+   "word": "I'm",
+   "start": 44.38,
+   "end": 44.68
+  },
+  {
+   "word": "sick",
+   "start": 44.68,
+   "end": 44.7
+  },
+  {
+   "word": "of",
+   "start": 44.7,
+   "end": 44.8
+  },
+  {
+   "word": "it",
+   "start": 44.8,
+   "end": 44.92
+  },
+  {
+   "word": "now.",
+   "start": 44.92,
+   "end": 45.72
+  },
+  {
+   "word": "I",
+   "start": 45.58,
+   "end": 45.86
+  },
+  {
+   "word": "need",
+   "start": 45.86,
+   "end": 45.94
+  },
+  {
+   "word": "to",
+   "start": 45.94,
+   "end": 46.06
+  },
+  {
+   "word": "start",
+   "start": 46.06,
+   "end": 46.2
+  },
+  {
+   "word": "sorting",
+   "start": 46.2,
+   "end": 46.42
+  },
+  {
+   "word": "myself",
+   "start": 46.42,
+   "end": 46.68
+  },
+  {
+   "word": "out.",
+   "start": 46.68,
+   "end": 47.52
+  },
+  {
+   "word": "What's",
+   "start": 46.9,
+   "end": 47.9
+  },
+  {
+   "word": "your",
+   "start": 47.9,
+   "end": 48.02
+  },
+  {
+   "word": "dream",
+   "start": 48.02,
+   "end": 48.28
+  },
+  {
+   "word": "Alex?",
+   "start": 48.28,
+   "end": 48.74
+  },
+  {
+   "word": "My",
+   "start": 48.26,
+   "end": 49.22
+  },
+  {
+   "word": "dream?",
+   "start": 49.22,
+   "end": 49.6
+  },
+  {
+   "word": "Yeah.",
+   "start": 49.1,
+   "end": 50.18
+  },
+  {
+   "word": "To",
+   "start": 49.7,
+   "end": 50.72
+  },
+  {
+   "word": "get",
+   "start": 50.72,
+   "end": 50.86
+  },
+  {
+   "word": "out",
+   "start": 50.86,
+   "end": 50.94
+  },
+  {
+   "word": "of",
+   "start": 50.94,
+   "end": 51
+  },
+  {
+   "word": "this",
+   "start": 51,
+   "end": 51.14
+  },
+  {
+   "word": "lifestyle.",
+   "start": 51.14,
+   "end": 51.74
+  },
+  {
+   "word": "Yeah?",
+   "start": 51.38,
+   "end": 52.14
+  },
+  {
+   "word": "To",
+   "start": 51.62,
+   "end": 52.24
+  },
+  {
+   "word": "get",
+   "start": 52.24,
+   "end": 52.34
+  },
+  {
+   "word": "out",
+   "start": 52.34,
+   "end": 52.42
+  },
+  {
+   "word": "of",
+   "start": 52.42,
+   "end": 52.5
+  },
+  {
+   "word": "this",
+   "start": 52.5,
+   "end": 54.14
+  },
+  {
+   "word": "rut.",
+   "start": 54.14,
+   "end": 54.4
+  },
+  {
+   "word": "If",
+   "start": 54.3,
+   "end": 55
+  },
+  {
+   "word": "you",
+   "start": 55,
+   "end": 55.18
+  },
+  {
+   "word": "could",
+   "start": 55.18,
+   "end": 55.34
+  },
+  {
+   "word": "say",
+   "start": 55.34,
+   "end": 55.5
+  },
+  {
+   "word": "something",
+   "start": 55.5,
+   "end": 55.82
+  },
+  {
+   "word": "to",
+   "start": 55.82,
+   "end": 55.98
+  },
+  {
+   "word": "the",
+   "start": 55.98,
+   "end": 56.12
+  },
+  {
+   "word": "people",
+   "start": 56.12,
+   "end": 56.36
+  },
+  {
+   "word": "out",
+   "start": 56.36,
+   "end": 56.58
+  },
+  {
+   "word": "there,",
+   "start": 56.58,
+   "end": 56.74
+  },
+  {
+   "word": "what",
+   "start": 56.74,
+   "end": 56.82
+  },
+  {
+   "word": "would",
+   "start": 56.82,
+   "end": 57
+  },
+  {
+   "word": "you",
+   "start": 57,
+   "end": 57.14
+  },
+  {
+   "word": "say?",
+   "start": 57.14,
+   "end": 57.78
+  },
+  {
+   "word": "uh",
+   "start": 57.84,
+   "end": 58.44
+  },
+  {
+   "word": "i'd",
+   "start": 58.44,
+   "end": 59.2
+  },
+  {
+   "word": "say",
+   "start": 59.2,
+   "end": 59.34
+  },
+  {
+   "word": "thank",
+   "start": 59.34,
+   "end": 59.64
+  },
+  {
+   "word": "you",
+   "start": 59.64,
+   "end": 59.84
+  },
+  {
+   "word": "yeah",
+   "start": 59.84,
+   "end": 60.08
+  },
+  {
+   "word": "but",
+   "start": 60.08,
+   "end": 60.24
+  },
+  {
+   "word": "i",
+   "start": 60.24,
+   "end": 60.66
+  },
+  {
+   "word": "i",
+   "start": 60.66,
+   "end": 61.2
+  },
+  {
+   "word": "also",
+   "start": 61.2,
+   "end": 61.6
+  },
+  {
+   "word": "say",
+   "start": 61.6,
+   "end": 61.82
+  },
+  {
+   "word": "we",
+   "start": 61.82,
+   "end": 61.96
+  },
+  {
+   "word": "all",
+   "start": 61.96,
+   "end": 62.12
+  },
+  {
+   "word": "need",
+   "start": 62.12,
+   "end": 62.22
+  },
+  {
+   "word": "to",
+   "start": 62.22,
+   "end": 62.26
+  },
+  {
+   "word": "pull",
+   "start": 62.26,
+   "end": 62.4
+  },
+  {
+   "word": "together",
+   "start": 62.4,
+   "end": 62.76
+  },
+  {
+   "word": "yeah",
+   "start": 62.76,
+   "end": 63.36
+  },
+  {
+   "word": "yeah",
+   "start": 63.36,
+   "end": 63.92
+  },
+  {
+   "word": "look",
+   "start": 75.02,
+   "end": 75.36
+  },
+  {
+   "word": "that",
+   "start": 75.36,
+   "end": 75.62
+  },
+  {
+   "word": "was",
+   "start": 75.62,
+   "end": 75.76
+  },
+  {
+   "word": "miles",
+   "start": 75.76,
+   "end": 76
+  },
+  {
+   "word": "better",
+   "start": 76,
+   "end": 76.24
+  },
+  {
+   "word": "yeah",
+   "start": 76.24,
+   "end": 76.78
+  },
+  {
+   "word": "yeah",
+   "start": 76.78,
+   "end": 77.32
+  },
+  {
+   "word": "man",
+   "start": 77.32,
+   "end": 77.46
+  },
+  {
+   "word": "what",
+   "start": 77.46,
+   "end": 77.6
+  },
+  {
+   "word": "do",
+   "start": 77.6,
+   "end": 77.66
+  },
+  {
+   "word": "you",
+   "start": 77.66,
+   "end": 77.68
+  },
+  {
+   "word": "think",
+   "start": 77.68,
+   "end": 78
+  },
+  {
+   "word": "miles",
+   "start": 77.98,
+   "end": 78.62
+  },
+  {
+   "word": "better",
+   "start": 78.62,
+   "end": 78.86
+  },
+  {
+   "word": "what",
+   "start": 78.86,
+   "end": 79.12
+  },
+  {
+   "word": "do",
+   "start": 79.12,
+   "end": 79.2
+  },
+  {
+   "word": "you",
+   "start": 79.2,
+   "end": 79.28
+  },
+  {
+   "word": "want",
+   "start": 79.28,
+   "end": 79.36
+  },
+  {
+   "word": "to",
+   "start": 79.36,
+   "end": 79.4
+  },
+  {
+   "word": "say",
+   "start": 79.4,
+   "end": 79.56
+  },
+  {
+   "word": "thank",
+   "start": 79.56,
+   "end": 80.5
+  },
+  {
+   "word": "you",
+   "start": 80.5,
+   "end": 80.66
+  },
+  {
+   "word": "thank",
+   "start": 80.66,
+   "end": 81.04
+  },
+  {
+   "word": "you",
+   "start": 81.04,
+   "end": 81.2
+  },
+  {
+   "word": "everyone",
+   "start": 81.2,
+   "end": 81.52
+  },
+  {
+   "word": "and",
+   "start": 81.52,
+   "end": 82.1
+  },
+  {
+   "word": "have",
+   "start": 81.66,
+   "end": 82.44
+  },
+  {
+   "word": "a",
+   "start": 82.44,
+   "end": 82.56
+  },
+  {
+   "word": "nice",
+   "start": 82.56,
+   "end": 82.74
+  },
+  {
+   "word": "night",
+   "start": 82.74,
+   "end": 82.98
+  },
+  {
+   "word": "people",
+   "start": 82.98,
+   "end": 83.3
+  },
+  {
+   "word": "yeah",
+   "start": 83.3,
+   "end": 83.56
+  },
+  {
+   "word": "yeah",
+   "start": 83.56,
+   "end": 84.02
+  },
+  {
+   "word": "well",
+   "start": 84.02,
+   "end": 84.44
+  },
+  {
+   "word": "bad",
+   "start": 84.44,
+   "end": 84.64
+  },
+  {
+   "word": "man",
+   "start": 84.64,
+   "end": 84.9
+  },
+  {
+   "word": "yeah",
+   "start": 84.9,
+   "end": 85.26
+  },
+  {
+   "word": "a",
+   "start": 85.26,
+   "end": 85.38
+  },
+  {
+   "word": "million",
+   "start": 85.38,
+   "end": 85.6
+  },
+  {
+   "word": "dollars",
+   "start": 85.6,
+   "end": 85.96
+  },
+  {
+   "word": "don't",
+   "start": 85.96,
+   "end": 86.14
+  },
+  {
+   "word": "you",
+   "start": 86.14,
+   "end": 86.3
+  },
+  {
+   "word": "That's",
+   "start": 87.84,
+   "end": 88.2
+  },
+  {
+   "word": "all",
+   "start": 88.2,
+   "end": 88.32
+  },
+  {
+   "word": "I'm",
+   "start": 88.32,
+   "end": 88.48
+  },
+  {
+   "word": "saying.",
+   "start": 88.48,
+   "end": 89.38
+  }
+ ],
+ "provider": "groq",
+ "model": "whisper-large-v3",
+ "rate_limit": {
+  "remaining_requests": "199999",
+  "remaining_seconds": null,
+  "reset": "432ms"
+ },
+ "elapsed_s": 2.14
+}

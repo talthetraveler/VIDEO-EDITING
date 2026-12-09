@@ -1,0 +1,75 @@
+{
+ "lead_frames": 5,
+ "title_y": 0.487,
+ "band": true,
+ "title_shadow": 0.35,
+ "target_luma": 82,
+ "dark_floor": 35,
+ "name": "mont-faces-of-the-world",
+ "title_text": "Faces of the world",
+ "frame_io_name": "FACES OF THE WORLD.mp4",
+ "format": "formats/portraits-of-strangers.md recipe 3 on the life-in-taiwan letterbox shape (3:2 band on black, one face per beat, no text but the opener title)",
+ "references_used": [
+  "DdHYDeaRTLL",
+  "DdOzBfCoUN1"
+ ],
+ "bpm": 80,
+ "music": {
+  "mood": "slow cinematic piano/strings, quiet, no vocals",
+  "bpm": 80,
+  "beat_grid_needed": true,
+  "note": "hb=half beat=0.375 s; faces hold 4 hb = 1.5 s, opener 8 hb = 3 s, last 7 hb = 2.6 s. Bed gridded at 80 BPM. Reference song not reused."
+ },
+ "title": [
+  "Faces",
+  "of the",
+  "World"
+ ],
+ "strategy": "two slowed video faces (Cuba 60p at 0.5x, Indonesia 4K 25p at 0.6x) among 4 Sony portraits pre-rendered to 3:2 clips with a 5% push-in; no soft, no dark, no children",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0583.MP4",
+   "in": 1.0,
+   "hb": 8,
+   "speed": 0.5,
+   "why": "Cuba: old woman close-up, true 59.94 fps retimed to 0.5x (30 fps slow-mo); OPENER + title"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-faces-of-the-world/stills/DSC03227.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "why": "Thailand: woman in straw hat (still, 5% push-in)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-faces-of-the-world/stills/DSC08490.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "why": "Georgia: woman in headscarf, smiling"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/sony clips/C1682.MP4",
+   "in": 3.5,
+   "hb": 4,
+   "speed": 0.6,
+   "why": "Indonesia: old man smoking, 4K 25p calm close-up at 0.6x (the cigarette man Tal named)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-faces-of-the-world/stills/DSC02409.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "why": "India: bearded fruit seller"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-faces-of-the-world/stills/IMG_2320.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "why": "Mongolia: old eagle hunter with eagle"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-faces-of-the-world/stills/DSC06405.mp4",
+   "in": 0.0,
+   "hb": 7,
+   "why": "Cuba: farmer with a cigar, final hold 2.6 s (stills are 3 s long)"
+  }
+ ]
+}

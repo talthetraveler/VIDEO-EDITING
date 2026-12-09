@@ -1,0 +1,15 @@
+data/
+*.db
+*.index
+*.npz
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+__pycache__/
+.pytest_cache/
+benchmarks/results/
+benchmarks/labels.json

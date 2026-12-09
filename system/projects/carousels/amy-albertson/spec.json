@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/jds-headshot.jpg",
+   "pos": "50% 38%",
+   "kicker": "A story of belonging",
+   "head": "Her mom is Chinese and her dad is Jewish.\n[She is proudly both]",
+   "body": "Amy Albertson grew up in Sacramento with a Chinese American mother and a Jewish father. Today nearly 50,000 people follow her story online.",
+   "credit": "Photo: Jewish Diversity Stories"
+  },
+  {
+   "photo": "photos/jweekly-2.jpg",
+   "pos": "50% 22%",
+   "kicker": "The beginning",
+   "head": "Her home was secular,\n[but she was curious]",
+   "body": "Her family marked Hanukkah and Passover without a haggadah. Judaism got real in a Catholic high school that required religious studies.",
+   "credit": "Photo: Courtesy, J. Weekly"
+  },
+  {
+   "photo": "photos/z3-project.jpg",
+   "pos": "50% 30%",
+   "kicker": "Finding community",
+   "head": "Hillel gave her\n[a home]",
+   "body": "At Portland State she became Hillel's president, and Rabbi Arthur Zuckerman lent her books. Jewish life became something she chose.",
+   "credit": "Photo: Z3 Project"
+  },
+  {
+   "photo": "photos/jweekly-1.jpg",
+   "pos": "48% 25%",
+   "kicker": "Israel and today",
+   "head": "She moved to Israel\n[and began speaking up]",
+   "body": "That was in 2015. She started The Asian Israeli in 2018, and in 2024 she spoke at a San Francisco march against antisemitism.",
+   "credit": "Photo: Courtesy, J. Weekly"
+  },
+  {
+   "final": true,
+   "head": "Jewish\nlooks like\n[everyone.]",
+   "size": 170,
+   "body": "Amy shows belonging is not a look. It is a choice, made every day."
+  }
+ ]
+}

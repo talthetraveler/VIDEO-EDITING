@@ -1,0 +1,110 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/De93WpLtWzO.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "ss": 1.0,
+   "dur": 2.13,
+   "x": 0.5,
+   "why": "glass-dome window, hills (HLG, tone-mapped)",
+   "overlay": "overlay.png"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3506.MP4",
+   "ss": 1.5,
+   "dur": 0.74,
+   "x": 0.5,
+   "why": "cherry blossom viewpoint"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3484.MP4",
+   "ss": 1.5,
+   "dur": 0.6,
+   "x": 0.5,
+   "why": "mountain road near Fuji, cloud"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3483.MP4",
+   "ss": 4.0,
+   "dur": 0.66,
+   "x": 0.5,
+   "why": "roadside below the mountains"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3464.MP4",
+   "ss": 0.5,
+   "dur": 0.67,
+   "x": 0.5,
+   "why": "Shibuya crossing"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3489.MP4",
+   "ss": 3.0,
+   "dur": 0.67,
+   "x": 0.5,
+   "why": "glass-dome cabin exterior"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3476.MP4",
+   "ss": 2.5,
+   "dur": 0.63,
+   "x": 0.5,
+   "why": "dome at dusk"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3440.MP4",
+   "ss": 2.0,
+   "dur": 0.7,
+   "x": 0.5,
+   "why": "Tokyo street from a go-kart"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3446.MP4",
+   "ss": 1.0,
+   "dur": 0.67,
+   "x": 0.5,
+   "why": "karts on a Tokyo street"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3474.MOV",
+   "ss": 1.0,
+   "dur": 0.7,
+   "x": 0.5,
+   "why": "train window, lake"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3485.MP4",
+   "ss": 3.0,
+   "dur": 0.63,
+   "x": 0.5,
+   "why": "lake promenade near Fuji"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3465.MOV",
+   "ss": 2.0,
+   "dur": 0.63,
+   "x": 0.5,
+   "why": "Shibuya crossing"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3476.MP4",
+   "ss": 8.0,
+   "dur": 0.67,
+   "x": 0.5,
+   "why": "dusk hills"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3489.MP4",
+   "ss": 10.0,
+   "dur": 0.6,
+   "x": 0.5,
+   "why": "Tal smiling in the dome's egg chair"
+  }
+ ]
+}

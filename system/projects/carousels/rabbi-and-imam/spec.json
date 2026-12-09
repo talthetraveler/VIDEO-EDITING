@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/01_rabbi_imam_MEN.jpg",
+   "pos": "50% 30%",
+   "kicker": "A rabbi and an imam",
+   "head": "October 7 tested their friendship.\n[They stayed friends]",
+   "body": "Rabbi *Dovid Lewis* and Imam *Nasser Kurdy* of Manchester met [13 years ago]. Today they say Muslims and Jews are brothers.",
+   "credit": "Photo: Kenny Brown, Manchester Evening News"
+  },
+  {
+   "photo": "photos/03_kurdy_mbe.png",
+   "pos": "50% 25%",
+   "kicker": "2017",
+   "head": "He was stabbed\n[outside his mosque]",
+   "body": "In [2017] a man stabbed *Kurdy* in the neck. He later wrote a book about forgiving his attacker. *Lewis* was one of the first to reach out.",
+   "credit": "Later photograph — Windsor Castle, 2026 · PA Images"
+  },
+  {
+   "photo": "photos/04_school_visit.jpeg",
+   "pos": "50% 35%",
+   "kicker": "After October 7",
+   "head": "They began teaching\n[in schools together]",
+   "body": "After October 7 they started joint school talks and have now spoken to [thousands of pupils]. Their message: you can disagree and still listen.",
+   "credit": "Photo: Manchester Grammar School, via Jewish News"
+  },
+  {
+   "photo": "photos/05_investiture.png",
+   "pos": "75% 40%",
+   "kicker": "Recognised",
+   "head": "He received\n[an MBE]",
+   "body": "*Kurdy* was honoured for services to interfaith reconciliation. He said: [\"Muslims and Jews are brothers.\"]",
+   "credit": "Photo: PA Images, via Jewish News"
+  },
+  {
+   "final": true,
+   "head": "Dialogue\nsurvives\n[disagreement.]",
+   "size": 170,
+   "body": "\"We're here. We're here to stay.\" - Rabbi Lewis"
+  }
+ ]
+}

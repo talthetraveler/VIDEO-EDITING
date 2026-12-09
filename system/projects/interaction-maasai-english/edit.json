@@ -1,0 +1,80 @@
+{
+ "name": "interaction-maasai-english",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A trade of languages in a safari lodge: Tal and his mom teach a Maasai man to count in English while he teaches them in Maa. 'Five... eleven. No, no, do ten' is the joke.",
+ "title": "My mom and I taught a Maasai man English 🇹🇿",
+ "title_lines": [
+  "My mom and I taught",
+  "a Maasai man English"
+ ],
+ "title_options": [
+  "pov: you and your mom try to teach a Maasai man English 🇹🇿",
+  "he taught us Maa, we taught him English 🇹🇿"
+ ],
+ "post_caption": "Five... eleven. No, no, do ten.",
+ "flag": "tanzania",
+ "src": {
+  "6042": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_6042.MP4",
+  "C0503": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0503.MP4"
+ },
+ "beats": [
+  {
+   "clip": "6042",
+   "in": 5.5,
+   "out": 18.4,
+   "why": "opens on his face and the setup, then the man answers in Maa",
+   "say": [
+    "Right now I'm sitting with a local Maasai person",
+    "from a village in Africa",
+    "He's teaching me how to count in his language",
+    "and we're teaching him",
+    "how to count in English"
+   ]
+  },
+  {
+   "clip": "C0503",
+   "in": 5.85,
+   "out": 9.2,
+   "layout": "middle",
+   "why": "the lesson up close: five, six",
+   "say": [
+    "Five",
+    "Six"
+   ]
+  },
+  {
+   "clip": "C0503",
+   "in": 14.0,
+   "out": 20.6,
+   "layout": "middle",
+   "why": "nine, ten, ten, eleven, and the correction",
+   "say": [
+    "Nine",
+    "Ten",
+    "Eleven",
+    "No, no. Do ten",
+    "~Ten? Ten. Okay"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "6042",
+   "t0": 15.65,
+   "t1": 18.0,
+   "text": "Nabo, are, uni\n(one, two, three)",
+   "orig": "Maa nabo, aare, uni: my reading, UNSURE"
+  },
+  {
+   "clip": "C0503",
+   "t0": 19.9,
+   "t1": 20.55,
+   "text": "Ten? Ten. Okay"
+  }
+ ]
+}

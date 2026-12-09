@@ -1,0 +1,34 @@
+{
+ "name": "interaction-mongolia-birthday-crash",
+ "format": "no-money-interaction",
+ "why_this_one": "Scan3 entry 5: Tal's group walks up to a Kazakh yurt in Mongolia, is waved in, finds a full table and the house owner's birthday, and everyone sings to the boss. Pure hospitality, no money. GX012441 (Arabic exchange about YouTube/TikTok) cut: it only adds a second language and a dark side-chat. Kid from the other yurt (GX012446/48) and the 'Genevieve' mishear in GX012445 left out. No overlap with interaction-mongolia-first-tourist (GX012516/17/24).",
+ "title": "we walked into a stranger's house in Mongolia and it was the boss's birthday",
+ "title_lines": ["we walked into a stranger's house in", "Mongolia and it was the boss's birthday"],
+ "title_options": [
+  "pov: you walk into a yurt in Mongolia and the whole family is singing happy birthday",
+  "strangers in Mongolia waved us in for a birthday"
+ ],
+ "post_caption": "We walked up to a yurt in Mongolia. They waved us in, sat us at the table and sang happy birthday to the boss.",
+ "flag": "mongolia",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "src": {
+  "0440": "A:/COPY 12/a mongolia/gopro vlogf/GX012440.MP4",
+  "0442": "A:/COPY 12/a mongolia/gopro vlogf/GX012442.MP4",
+  "0443": "A:/COPY 12/a mongolia/gopro vlogf/GX012443.MP4",
+  "0444": "A:/COPY 12/a mongolia/gopro vlogf/GX012444.MP4",
+  "0445": "A:/COPY 12/a mongolia/gopro vlogf/GX012445.MP4",
+  "0447": "A:/COPY 12/a mongolia/gopro vlogf/GX012447.MP4"
+ },
+ "beats": [
+  {"clip": "0440", "in": 0.0, "out": 1.95, "x": 0.5, "why": "hook: Tal's face, first word 'Salam alaikum' on frame 1", "say": ["Salam alaikum!"]},
+  {"clip": "0440", "in": 9.38, "out": 18.9, "x": 0.5, "why": "the first exchange in broken English, kept word for word", "say": ["From America.", "USA.", "USA.", "America, no.", "Mongolia,", "Kazakh, good."]},
+  {"clip": "0442", "in": 40.38, "out": 46.9, "layout": "middle", "why": "into the yurt: greeting, then the table", "say": ["Salam alaikum.", "Wow, see this,", "celebrating."]},
+  {"clip": "0443", "in": 8.7, "out": 10.8, "layout": "middle", "why": "the table of food", "say": ["Look at this", "table of food.", "What?"]},
+  {"clip": "0444", "in": 3.38, "out": 12.4, "layout": "middle", "why": "the reveal: it is the owner's party", "say": ["Kazakh party.", "House owner,", "boss.", "Boss, boss.", "Happy birthday."]},
+  {"clip": "0445", "in": 0.0, "out": 5.1, "layout": "middle", "why": "everyone sings to the boss", "say": ["Happy birthday to you,", "happy birthday", "dear boss."]},
+  {"clip": "0447", "in": 9.72, "out": 14.0, "x": 0.5, "why": "warmest second: Tal's smile, 'I like the people, Kazakh best'", "say": ["Very good.", "I like the people.", "Kazakh best,", "Kazakh."]}
+ ]
+}

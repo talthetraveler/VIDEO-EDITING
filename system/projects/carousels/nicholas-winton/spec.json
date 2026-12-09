@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/winton-2007-a.jpg",
+   "pos": "50% 18%",
+   "head": "He saved 669 children from the Nazis.\n[He kept it quiet for nearly 50 years]",
+   "body": "*Nicholas Winton*, a young London stockbroker, organized trains that took [669 Czech children] out of Prague in 1939. Then he said almost nothing about it.",
+   "credit": "Sir Nicholas Winton in Prague, 2007 — later photograph · Hynek Moravec, CC BY 3.0",
+   "kicker": "The quiet hero"
+  },
+  {
+   "photo": "photos/winton-ap-1938.jpg",
+   "pos": "50% 25%",
+   "head": "He was a London stockbroker\n[born to Jewish parents]",
+   "body": "Born in 1909 to German-Jewish parents who had settled in London, he was baptised as a child. In [1938] he was 29 and planning a ski trip.",
+   "credit": "Nicholas Winton, 1938 · Associated Press (public domain per Wikimedia Commons)",
+   "kicker": "An ordinary young man"
+  },
+  {
+   "photo": "photos/prague-memorial.jpg",
+   "pos": "50% 30%",
+   "head": "A friend asked him\n[to come to Prague]",
+   "body": "In December 1938 he skipped his skiing holiday. In Prague he found [no organization] dealing with the refugee children, so he started one himself.",
+   "credit": "Memorial to Winton, Prague main station — not from 1939 · Luděk Kovář, CC BY-SA 3.0",
+   "kicker": "Prague, 1938"
+  },
+  {
+   "photo": "photos/fur-das-kind.jpg",
+   "pos": "50% 35%",
+   "head": "He found a British family\n[for every child]",
+   "body": "Britain required a [£50 deposit] and a foster home for each child. His first train left Prague on 14 March 1939. War stopped the last one in September.",
+   "credit": "Für das Kind memorial, Liverpool Street station, London · Loco Steve, CC BY-SA 2.0",
+   "kicker": "The trains"
+  },
+  {
+   "photo": "photos/winton-2007-b.jpg",
+   "pos": "50% 20%",
+   "head": "On a 1988 TV show\n[the people around him stood up]",
+   "body": "His wife found his old records. On the BBC's *That's Life!*, host Esther Rantzen asked who owed their life to him. [Many in the audience] stood up.",
+   "credit": "Winton in 2007 — not from the 1988 broadcast · Hynek Moravec, CC BY-SA 3.0",
+   "kicker": "The surprise"
+  },
+  {
+   "photo": "photos/winton-students.jpg",
+   "fit": "group",
+   "head": "He was knighted for\n[services to humanity]",
+   "body": "Knighted in [2003], he died in 2015 at 106. Of the rescue he said: “It's nice to think that it went alright.”",
+   "credit": "Winton meeting Czech students, 2007 · Hynek Moravec, CC BY 3.0",
+   "kicker": "Sir Nicholas"
+  },
+  {
+   "final": true,
+   "head": "One\nquiet\n[man.]\n[669 lives.]",
+   "size": 170,
+   "body": "Sir Nicholas Winton never asked to be thanked.\n\nHe just wanted the children safe."
+  }
+ ]
+}

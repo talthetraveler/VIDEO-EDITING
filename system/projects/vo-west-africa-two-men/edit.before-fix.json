@@ -1,0 +1,284 @@
+{
+ "name": "vo-west-africa-two-men",
+ "script": "vo-scripts-FINAL.md #20, re-told in v5 past tense. 'Western Sahara' said as 'the Sahara'; 'head south into Mauritania' and every border word removed. insv 318/320/321 need a 360 reframe (heavy, not mine to run), so the reunion uses Tal's flat selfie IMG_4360 instead of insv 321 and the phone-call beat is narrated. C0236 does not decode (corrupt), not used. 'You eat, I eat' and 'I was able to find him' dropped to keep the sync count down.",
+ "text": "I made two men a promise in sign language, and when I came back to keep it, all I had was a photo on my phone. At a pool hall in the Sahara, a man at the table wouldn't stop smiling at me. He couldn't hear or speak, and neither could his friend. In four or five days, when I came back, the three of us would go see some beautiful places, and I'd pay for all of it with videos. Then I rode the iron ore train, and when I came back, I showed his photo to everyone. And then, out of nowhere, this guy walked by. An hour later, my friend from the pool table walked up, smiling. So we went, and two travelers from South Korea squeezed all five of us into a two-seat car. Then we spotted a truck on the road, and it was the same driver, again. We didn't make it all the way. That night nobody stopped, and my friends got a ride home. I'd promised them a trip with my hands, and we got part of the way. But I came back, and I found them.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "I made two men a promise in sign language",
+ "hook_key": "PROMISE",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "in the Sahara",
+   "text": "THE SAHARA",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "iron ore train",
+   "text": "IRON ORE TRAIN",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "all five of us",
+   "text": "5 PEOPLE, 2 SEATS",
+   "color": "yellow",
+   "dur": 1.4
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "neither could his friend",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3606.MP4",
+   "in": 14.5,
+   "dur": 2.15,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.0,
+     "text": "And right now"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.6,
+     "text": "we're just laughing"
+    },
+    {
+     "t0": 1.6,
+     "t1": 2.15,
+     "text": "and we're sharing memories."
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0402.MP4",
+   "in": 2.6,
+   "dur": 3.3,
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 2.2,
+     "text": "Alright, so we just made a plan"
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.3,
+     "text": "using sign language."
+    }
+   ]
+  },
+  {
+   "after": "this guy walked by",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4360.MP4",
+   "in": 0.3,
+   "dur": 5.42,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.38,
+     "text": "Bro, the same guy"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.98,
+     "text": "that I hitchhiked with like five days ago,"
+    },
+    {
+     "t0": 2.98,
+     "t1": 4.4,
+     "text": "I just saw him walking"
+    },
+    {
+     "t0": 4.4,
+     "t1": 5.4,
+     "text": "around here randomly."
+    }
+   ]
+  },
+  {
+   "after": "into a two-seat car",
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0250.MP4",
+   "in": 15.42,
+   "dur": 3.1,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.0,
+     "text": "We're five people"
+    },
+    {
+     "t0": 1.0,
+     "t1": 3.1,
+     "text": "into this two-person car."
+    }
+   ]
+  },
+  {
+   "after": "got a ride home",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4434.MP4",
+   "in": 9.3,
+   "dur": 2.4,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.5,
+     "text": "The plan didn't work out"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.4,
+     "text": "but that's life."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0240.MP4",
+   "in": 9.0,
+   "why": "open on Tal on camera, full frame and sharp: walking with the two friends (review: no letterbox)"
+  },
+  {
+   "at": "and when I came back to keep",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2876.MP4",
+   "in": 4.0,
+   "why": "the friend's smiling face, full frame (the face in the photo he carried)",
+   "x": 0.72
+  },
+  {
+   "at": "At a pool hall",
+   "clip": "A:/COPY 12/a. Mauritania/more content/C0397.MP4",
+   "in": 16.3,
+   "why": "the pool-hall friends (quieter stretch of C0397, Tal not talking to camera)"
+  },
+  {
+   "at": "He couldn't hear",
+   "clip": "A:/COPY 12/a. Mauritania/more content/C0397.MP4",
+   "in": 20.32,
+   "why": "continuous: the two friends signing",
+   "cont": "after"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a. Mauritania/more content/C0397.MP4",
+   "in": 23.2,
+   "why": "the friends laughing and signing, continuous; sound is IMG_3606's 'sharing memories' (its own picture is a soft night selfie)",
+   "cont": "after"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0402.MP4",
+   "in": 2.6,
+   "why": "sync: the plan made in sign language - the turn"
+  },
+  {
+   "at": "In four or five days",
+   "clip": "A:/COPY 12/a. Mauritania/more content/C0397.MP4",
+   "in": 30.5,
+   "why": "Tal and his friend, quiet stretch"
+  },
+  {
+   "at": "the three of us would",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250313_185122_00_251/VID_20250313_185122_00_251.mp4",
+   "in": 19.0,
+   "why": "the two of them under the streetlight, quiet stretch"
+  },
+  {
+   "at": "and I'd pay for all",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0402.MP4",
+   "in": 33.0,
+   "why": "the two of them under the streetlight, quiet stretch"
+  },
+  {
+   "at": "Then I rode the iron",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00246.JPG",
+   "in": 0,
+   "why": "on the iron ore train (photo)"
+  },
+  {
+   "at": "and when I came back, I showed",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00316.JPG",
+   "in": 0,
+   "why": "back in town, asking around (photo; was a talking selfie)"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0232.MP4",
+   "in": 3.0,
+   "why": "the guy he'd hitchhiked with, in the cafe; sound is IMG_4360's line (its own picture is a soft face close-up)"
+  },
+  {
+   "at": "An hour later",
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0240.MP4",
+   "in": 3.5,
+   "why": "the friend walks up, the three of them together"
+  },
+  {
+   "at": "So we went",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4376.MP4",
+   "in": 6.0,
+   "why": "the car with all five of them squeezed in (review B-roll)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4376.MP4",
+   "in": 9.0,
+   "why": "continuous: still in the car; sound is C0250's 'five people into this two-person car'",
+   "cont": "after"
+  },
+  {
+   "at": "Then we spotted a truck",
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0253.MP4",
+   "in": 2.0,
+   "why": "the truck through the jeep window, his hand pointing"
+  },
+  {
+   "at": "We didn't make it",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4433.MP4",
+   "in": 1.75,
+   "why": "night, the two of them (quiet stretch), covers 'didn't make it' + 'nobody stopped' (C0255 there was blown out)"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4433.MP4",
+   "in": 5.0,
+   "rot": "transpose=1",
+   "why": "continuous night picture; sound is IMG_4434's 'plan didn't work out' (its own picture is rotated, soft, letterboxed)",
+   "cont": "after"
+  },
+  {
+   "at": "I'd promised them",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2876.MP4",
+   "in": 8.0,
+   "why": "the friend at the pool table smiling, full frame",
+   "x": 0.72
+  },
+  {
+   "at": "But I came back, and I found",
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0240.MP4",
+   "in": 6.0,
+   "why": "close: Tal walking with both friends, ends on the line"
+  }
+ ],
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>",
+ "review_fixes": "2026-11-11 coordinator review (fix-blur): open on Tal full frame (C0240), soft selfie syncs keep their sound over sharp B-roll (C0397, C0232, IMG_4376, IMG_4433), C0255 blown frame removed, no letterbox (C2876 cropped on the friend), the car with five people shown. Voice F.",
+ "pop_hide_caps": true
+}

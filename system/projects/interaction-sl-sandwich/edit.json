@@ -1,0 +1,77 @@
+{
+ "name": "interaction-sl-sandwich",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A stranger with two plastic bags shares her food with a man who has none, and he says what it feels like in his own words. Two shots, no b-roll.",
+ "title": "pov: you have no money at an airport in Sri Lanka and a stranger feeds you 🇱🇰",
+ "title_lines": [
+  "pov: you have no money at an airport",
+  "in Sri Lanka and a stranger feeds you"
+ ],
+ "title_options": [
+  "a stranger with two plastic bags shared her food with me 🇱🇰",
+  "pov: you have no money at an airport in Sri Lanka and a stranger feeds you 🇱🇰",
+  "She hooks me up with a sandwich 🇱🇰",
+  "pov: you are a tourist in Sri Lanka 🇱🇰"
+ ],
+ "post_caption": "These are the small moments in traveling that just make me love it.",
+ "flag": "srilanka",
+ "src": {
+  "0030": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250902171510_0030_D.MP4",
+  "0031": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250902172012_0031_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0030",
+   "in": 0.54,
+   "out": 36.3,
+   "why": "the hook and the whole setup in one take: Google Translate, four hours to her flight, no backpack, two plastic bags. Stops at 'couldn't find anything' per the card",
+   "say": [
+    "Alright, I just met",
+    "this Chinese girl",
+    "She's sitting right here",
+    "and we're just like talking",
+    "with Google Translate",
+    "She also has a flight",
+    "in like four hours",
+    "and she came traveling",
+    "to Sri Lanka",
+    "with no backpack",
+    "Your bag?",
+    "No. No.",
+    "No backpack.",
+    "Only this.",
+    "She came to Sri Lanka",
+    "with these two plastic bags",
+    "that's all she came with",
+    "What? How?",
+    "She told me",
+    "to come buy things here",
+    "but she couldn't find anything"
+   ]
+  },
+  {
+   "clip": "0031",
+   "in": 0.0,
+   "out": 19.3,
+   "why": "the payoff: he has not eaten, she shares her food, his line. Ends on 'love it'",
+   "say": [
+    "I haven't eaten all day",
+    "because I'm on this like",
+    "no money challenge",
+    "And she just gave me",
+    "some food",
+    "Oh good.",
+    "Thank you.",
+    "You're welcome.",
+    "These are the small moments",
+    "in traveling that just",
+    "make me love it"
+   ]
+  }
+ ]
+}

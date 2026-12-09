@@ -1,0 +1,406 @@
+{
+  "built": "2026-11-17T19:33:10.017Z",
+  "total_s": 166.26,
+  "out": "SIVAN_FLOWERS_V3_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      2.25,
+      8.788,
+      0.5,
+      "POV: HOOK on the glasses: walking in - Hi, how are you? Are you selling flowers for Shabbat? 100% donation",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 2.46
+        },
+        "keepIn": true
+      }
+    ],
+    [
+      "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+      10.46,
+      20.288,
+      0.5,
+      "phone: What is this money donated for? For my family. You set up this stand...? Can I ask what happened?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      21.06,
+      30.34,
+      0.5,
+      "POV: My family was murdered by terrorists. I lost three generations.",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 21.27
+        },
+        "z": [
+          1.2,
+          1.38
+        ],
+        "boost": [
+          [
+            20.8,
+            30.6,
+            5
+          ]
+        ],
+        "keepIn": true,
+        "x": 0.47,
+        "y": 0.4
+      }
+    ],
+    [
+      "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+      41.52,
+      48.465,
+      0.5,
+      "my husband got sick with cancer, we were forced to close our business",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            41.4,
+            48.5,
+            5
+          ]
+        ]
+      }
+    ],
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      48.255,
+      55.19,
+      0.5,
+      "POV: I'm so sorry. What's your name? Sivan. I'm Tal.",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 48.465
+        },
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.47,
+        "y": 0.4
+      }
+    ],
+    [
+      "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+      66.768,
+      68.74,
+      0.5,
+      "I want to buy five flowers",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.15,
+          1.15
+        ]
+      }
+    ],
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      93.25,
+      95.114,
+      0.5,
+      "POV: So it's 225 shekels, please",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 93.46
+        },
+        "z": [
+          1.2,
+          1.2
+        ],
+        "boost": [
+          [
+            93.1,
+            95.4,
+            8
+          ]
+        ],
+        "x": 0.47,
+        "y": 0.4
+      }
+    ],
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      101.22,
+      114.395,
+      0.5,
+      "POV: THE GIFT: I have a thousand shekels for you - a donation from me to your family - Wow",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 101.43
+        }
+      }
+    ],
+    [
+      "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+      114.81,
+      125.846,
+      0.5,
+      "phone: touched by your story; five flowers for random people in the market - Wow, thank you so much",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+      145.15,
+      147.79,
+      0.5,
+      "POV: glasses: You want to give them out to people with me? Sure.",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+          "at": 145.36
+        }
+      }
+    ],
+    [
+      "69d7ae65-4da3-4b62-8025-6a321500d925",
+      1.38,
+      5.379,
+      0.5,
+      "who are we going to give a flower to today? This lady.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "69d7ae65-4da3-4b62-8025-6a321500d925",
+      6.28,
+      12.48,
+      0.5,
+      "Hey - Shabbat shalom, it's for you - For me? - Yeah",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "69dfb6ca-2a05-432d-8dd8-38db89d7c514",
+      10.35,
+      16.5,
+      0.5,
+      "the older woman, flowers in her arms: Shabbat shalom - It's for free? - It's for you. Yeah, it's for Shabbat. - You're welcome.",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "4389e27c-b6c9-475b-aed5-76121a81f9d7",
+      5.12,
+      8.206,
+      0.5,
+      "Shabbat shalom. This is for you.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "56935483-aa51-41a7-abff-5b14e7f9e1d8",
+      19.072,
+      24.935,
+      0.5,
+      "POV: her face: How did I earn that? - Just because",
+      null,
+      {
+        "nocap": true,
+        "audio": {
+          "id": "4389e27c-b6c9-475b-aed5-76121a81f9d7",
+          "at": 10.37
+        }
+      }
+    ],
+    [
+      "4389e27c-b6c9-475b-aed5-76121a81f9d7",
+      16.233,
+      20.06,
+      0.5,
+      "Oh my God. Thank you so much.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "69d7ae65-4da3-4b62-8025-6a321500d925",
+      22.08,
+      28.92,
+      0.5,
+      "Have you ever done that before? First time. - make people happy together",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+      6.26,
+      7.909,
+      0.5,
+      "How does it feel giving out flowers to people?",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+      10.16,
+      18.297,
+      0.5,
+      "my purpose on earth is to spread love and light",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+      5.04,
+      7.219,
+      0.5,
+      "How do you keep smiling with all this?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+      12.28,
+      19.16,
+      0.5,
+      "holding on to the small moments, the light my children bring me",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+      40.125,
+      49.76,
+      0.5,
+      "a fall down is temporary, a success is also temporary",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+      57.93,
+      59.64,
+      0.5,
+      "What is your message to the world?",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+      63.94,
+      67.22,
+      0.5,
+      "Enjoy the small moments with your loved ones",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+      50.31,
+      52.664,
+      0.5,
+      "Can I hug you? Of course.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+      52.664,
+      55.88,
+      0.5,
+      "THE HUG: Wow, I'm serious. I really mean this.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "515a19e2-27c7-4d42-9f73-7308c434b50b",
+      13.18,
+      25.717,
+      0.5,
+      "THE REVEAL: I just gave you a thousand shekels... but I've been recording this whole interaction. Seriously. I have a social media page and I'm gonna post it",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "515a19e2-27c7-4d42-9f73-7308c434b50b",
+      28.66,
+      32.311,
+      0.5,
+      "I can raise you a lot of money to support your family",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "515a19e2-27c7-4d42-9f73-7308c434b50b",
+      40.923,
+      45.78,
+      0.5,
+      "END: So you don't need to be selling flowers. - Thank you so much. I truly appreciate it.",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,\"vertical\",false,false,null,null,\"classic\",0.66,null,10,false,null,null,null,null,null,108,{},null]",
+  "captions": []
+}

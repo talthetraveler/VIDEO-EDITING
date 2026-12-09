@@ -1,0 +1,152 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  },
+  {
+   "match": "being together in",
+   "exact": true,
+   "to": "being together"
+  },
+  {
+   "match": "definitely Jerusalem I",
+   "exact": true,
+   "to": "definitely Jerusalem"
+  },
+  {
+   "match": "love the diversity",
+   "exact": true,
+   "to": "I love the diversity"
+  },
+  {
+   "match": "in the same",
+   "exact": true,
+   "to": null
+  }
+ ],
+ "title": "SHE IS MUSLIM ☪️ AND HER\nBEST FRIEND IS A RELIGIOUS JEW ✡️",
+ "captionKeys": [
+  "Muslim",
+  "religious Jew",
+  "politics",
+  "human beings",
+  "Israelis",
+  "peace",
+  "together",
+  "future",
+  "Jerusalem",
+  "diversity",
+  "background",
+  "hide",
+  "Jewish",
+  "religions",
+  "shalom"
+ ],
+ "beats": [
+  [
+   "local-394b5d2b7224cdea",
+   0.0,
+   5.12,
+   0.5,
+   "So as a Muslim, my best friend is a religious Jew who is a settler.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   5.187,
+   8.925,
+   0.5,
+   "Really? Yeah. And they don't hate you because you're Muslim?",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   8.921,
+   17.025,
+   0.5,
+   "No, I mean, when you put politics on the side, I think like the only thing that can, like the common ground that we have is like we're all human beings and we're all Israelis.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   17.025,
+   20.1,
+   0.5,
+   "You know, we're all people. We all need to live in peace.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   20.021,
+   25.905,
+   0.5,
+   "And when the world tries to divide Israelis, Muslims, or Palestinians, we need to come together to build a future.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   56.01,
+   72.1,
+   0.5,
+   "what's your favorite part about living in Israel? My favorite part, I would say Jerusalem. I would say definitely Jerusalem I love the diversity that there is in the city In Jerusalem do you see Muslims Christians and Jews living together Yeah you see everyone just like every single background just being together",
+   null,
+   {
+    "keep": true
+   }
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   114.842,
+   117.655,
+   0.5,
+   "When I traveled the world for two years, I had to hide I was Jewish.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   117.655,
+   124.155,
+   0.5,
+   "Really? Wow. And it's similar to you. You felt uncomfortable to say to people you were Muslim because people judge us from our religions.",
+   null,
+   {}
+  ],
+  [
+   "local-394b5d2b7224cdea",
+   124.155,
+   130.777,
+   0.5,
+   "Exactly. But I hope for our peace. For shalom and salaam. Amen. Amen. Baruch Hashem. Bye. Masalaam.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_MUSLIM_V1.mp4"
+}

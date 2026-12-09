@@ -1,0 +1,106 @@
+{
+ "title": "New York wanted $113 for an Uber from the airport, so I got a ride with two strangers",
+ "title_lines": [
+  "New York wanted $113 for an Uber",
+  "so I got a ride with two strangers"
+ ],
+ "title_options": [
+  "pov: you land in New York with no money and Uber wants $113",
+  "landed in New York at 6 am with no plan"
+ ],
+ "post_caption": "Free ride into the city.",
+ "flag": "none",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0208": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251120113121_0208_D.MP4",
+  "0211": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251120121509_0211_D.MP4",
+  "0212": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251120121649_0212_D.MP4",
+  "0215": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251120132745_0215_D.MP4"
+ },
+ "why_this_one": "NY leg only. The departure airport scenes (0202-0205, the skate through the terminal) are Ben Gurion with Hebrew signage and Maya's taxi line names Israel, so they are out. The line about the Jews in 0208 is cut.",
+ "beats": [
+  {
+   "clip": "0208",
+   "in": 0.4,
+   "out": 11.4,
+   "x": 0.45,
+   "why": "hook: landed in New York, cold, no plan. The JFK line at 17 s is not used",
+   "say": [
+    "Alright guys, we just landed",
+    "right now in New York",
+    "It's so cold here, definitely",
+    "I've got to figure out",
+    "how I'm going to get",
+    "to the city",
+    "It's like 6 in the morning",
+    "See what happens"
+   ]
+  },
+  {
+   "clip": "0211",
+   "in": 0.0,
+   "out": 6.75,
+   "x": 0.45,
+   "why": "the $113 Uber, his refusal",
+   "say": [
+    "Alright guys",
+    "Uber X is 113",
+    "to get into the city",
+    "We are not doing that",
+    "No way"
+   ]
+  },
+  {
+   "clip": "0212",
+   "in": 0.0,
+   "out": 6.8,
+   "x": 0.4,
+   "why": "the free ride",
+   "say": [
+    "Alright guys",
+    "we had to find a way",
+    "to leave the city",
+    "Met two people",
+    "that are heading to the city",
+    "I'm going to get a ride",
+    "with them",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0215",
+   "in": 0.0,
+   "out": 6.75,
+   "x": 0.45,
+   "zoom": 1.2,
+   "why": "dropped at a red light",
+   "say": [
+    "Alright guys, so we got",
+    "a taxi ride with them",
+    "to the city",
+    "I jumped off",
+    "at this red light",
+    "I'm gonna go figure out",
+    "what to do with my life"
+   ]
+  },
+  {
+   "clip": "0215",
+   "in": 11.4,
+   "out": 18.0,
+   "x": 0.45,
+   "why": "ends on see what happens",
+   "say": [
+    "Got my skateboard",
+    "go walk around New York City",
+    "meet some people",
+    "meet some strangers",
+    "make new friends",
+    "See what happens"
+   ]
+  }
+ ],
+ "name": "interaction-jamaica-airport-skate",
+ "format": "no-money-interaction"
+}

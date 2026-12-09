@@ -1,0 +1,61 @@
+{
+ "name": "interaction-egypt-free-night",
+ "format": "no-money-interaction",
+ "why_this_one": "The negotiation reel: he walks into a hotel, offers one video for one free night, gets the deal, and shows the room he got for free.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: you offer a hotel one video for one free night in Egypt 🇪🇬",
+ "title_lines": [
+  "pov: you offer a hotel one video",
+  "for one free night in Egypt"
+ ],
+ "title_options": [
+  "pov: you offer a hotel one video for one free night in Egypt 🇪🇬",
+  "we got this room all for free by shooting content 🇪🇬",
+  "how to get a free hotel room with a camera 🇪🇬"
+ ],
+ "post_caption": "This is the room we got all for free by shooting content.",
+ "flag": "egypt",
+ "title_y": 360,
+ "title_hold": 0,
+ "src": {
+  "C1556": "A:/COPY 12/Egypt/sony vidoes vlog/C1556.MP4",
+  "C1558": "A:/COPY 12/Egypt/sony vidoes vlog/C1558.MP4",
+  "C1560": "A:/COPY 12/Egypt/sony vidoes vlog/C1560.MP4",
+  "C0387": "A:/COPY 12/Egypt/sony vidoes vlog/C0387.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C1556",
+   "in": 0.0,
+   "out": 5.3,
+   "why": "opens on his first words: we just arrived at a hotel and we're going to offer videos in exchange for a free place to stay"
+  },
+  {
+   "clip": "C1558",
+   "in": 29.9,
+   "out": 34.8,
+   "why": "the pitch through the translator: one video, not three. The $20 talk in C1556 left out"
+  },
+  {
+   "clip": "C1558",
+   "in": 38.3,
+   "out": 40.0,
+   "why": "in exchange for a free night"
+  },
+  {
+   "clip": "C1560",
+   "in": 0.0,
+   "out": 8.95,
+   "why": "one night for one video, 30 seconds to a minute. Yes. Deal"
+  },
+  {
+   "clip": "C0387",
+   "in": 5.98,
+   "out": 15.15,
+   "why": "payoff: the room we got all for free by shooting content, you can do it anywhere"
+  }
+ ],
+ "fix": {},
+ "drop": []
+}

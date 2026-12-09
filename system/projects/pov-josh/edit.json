@@ -1,0 +1,143 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  },
+  {
+   "match": "your favorite",
+   "exact": true,
+   "to": "What's your favorite"
+  },
+  {
+   "match": "People",
+   "exact": true,
+   "to": null
+  }
+ ],
+ "title": "HE LEFT GERMANY 🇩🇪 TO\nCOME BACK TO ISRAEL 🇮🇱",
+ "captionKeys": [
+  "Israel",
+  "born",
+  "Christian",
+  "cross",
+  "fun",
+  "cultures",
+  "nice",
+  "freely",
+  "safer",
+  "Germany",
+  "Europe",
+  "people",
+  "friendly",
+  "discriminated",
+  "Never",
+  "Josh"
+ ],
+ "beats": [
+  [
+   "local-8d5908abc581c686",
+   3.407,
+   14.115,
+   0.5,
+   "Hey, excuse me. Sorry. Where are you from? I'm from Israel. You're from Israel? Yeah. You were born in Israel. Nice to meet you. Nice to meet you too. I saw your cross and I was wondering, so you're a Christian that lives in Israel? Yeah, I do.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   14.381,
+   24.889,
+   0.5,
+   "And I was wondering, what is that like? Honestly, it's fun. It's an experience. A lot of different cultures around here. People love it. People are really nice.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   24.82,
+   29.02,
+   0.5,
+   "Because a lot of people on social media, they say that Christians cannot live in Israel freely.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   31.62,
+   35.9,
+   0.5,
+   "Look at me. What do you mean? I'm living right here, right? Nobody's against me.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   36.665,
+   45.584,
+   0.5,
+   "You feel safe in Israel? I feel safer in Israel. I left Germany to come back to Israel. You feel safer in Israel than you feel in Europe? I do. Even though you're Christian? Even though I'm Christian.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   46.76,
+   51.65,
+   0.5,
+   "What's your favorite part about Israel? Honestly, the people. The people are the best.",
+   null,
+   {
+    "keep": true
+   }
+  ],
+  [
+   "local-8d5908abc581c686",
+   75.771,
+   80.195,
+   0.5,
+   "Me as a Christian, I can go with my cross or go talk to someone and I'll never get discriminated.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   80.195,
+   82.05,
+   0.5,
+   "You never felt any discrimination? Never.",
+   null,
+   {}
+  ],
+  [
+   "local-8d5908abc581c686",
+   134.473,
+   138.735,
+   0.5,
+   "So nice to meet you. What's your name? My name is Josh. My name is Tal. Yo, nice to meet you, my brother.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_JOSH_V1.mp4"
+}

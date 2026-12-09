@@ -1,0 +1,34 @@
+{
+ "name": "interaction-oman-local-vlogs",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Role reversal on the ferry to Masirah: a young Omani man takes Tal's camera and vlogs himself, then they chant 'Yalla habibi, come to Oman' together. Opens on Tal's setup line. The young man looks like a teenager, no name given.",
+ "title": "pov: a local in Oman grabs your camera to vlog and tells everyone 'come to Oman' 🇴🇲",
+ "title_lines": [
+  "pov: a local in Oman grabs your camera to vlog",
+  "and tells everyone 'come to Oman'"
+ ],
+ "title_options": [
+  "He took my camera and vlogged Oman 🇴🇲",
+  "pov: a local in Oman grabs your camera to vlog and tells everyone 'come to Oman' 🇴🇲",
+  "Yalla habibi, come to Oman 🇴🇲"
+ ],
+ "post_caption": "Yalla habibi, come to Oman.",
+ "flag": "oman",
+ "src": {
+  "0525": "A:/COPY 12/oman/gopro vlog/DJI_20250816160031_0525_D.MP4",
+  "0526": "A:/COPY 12/oman/gopro vlog/DJI_20250816160128_0526_D.MP4"
+ },
+ "beats": [
+  {"clip": "0525", "in": 7.6, "out": 19.8, "why": "hook: 'This Oman man just wants to take my camera and do some vlogging', 'You want to do vlogging? YouTuber'",
+   "say": ["This Oman man just wants", "to take my camera right now", "and do some vlogging", "Vlogging?", "Yeah", "You want to do vlogging?", "YouTuber", "YouTube"]},
+  {"clip": "0525", "in": 29.6, "out": 44.6, "why": "he vlogs: 'Speak! Peace be upon you, how are you? I am now in the Red Sea'",
+   "say": ["Speak!", "What?", "Peace be upon you", "Peace be upon you,", "how are you?", "Good?", "How are you?", "I am now in the Red Sea"]},
+  {"clip": "0526", "in": 0.0, "out": 16.1, "why": "the chant: 'Yalla habibi, come to Oman', one two three, ends on the last shout",
+   "say": ["Habibi, come to Oman", "Yalla habibi", "What?", "Yalla habibi, come to Oman", "Yalla habibi, come to Oman", "One, two, three", "Yalla habibi, come to Oman"]}
+ ]
+}

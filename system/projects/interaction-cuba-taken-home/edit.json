@@ -1,0 +1,93 @@
+{
+ "name": "interaction-cuba-taken-home",
+ "format": "no-money-interaction",
+ "why_this_one": "A stranger loads their bags on his motorbike and takes them to his farm: tour, raw country cheese, a ride on, and the Cuban mommy line.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: you are a tourist in Cuba and a stranger takes you home 🇨🇺",
+ "title_lines": [
+  "pov: you are a tourist in Cuba",
+  "and a stranger takes you home"
+ ],
+ "title_options": [
+  "pov: you are a tourist in Cuba and a stranger takes you home 🇨🇺",
+  "he's gonna give us a ride to his house 🇨🇺",
+  "pov: you are a tourist in Cuba 🇨🇺"
+ ],
+ "post_caption": "He's gonna give us a ride to his house.",
+ "flag": "cuba",
+ "title_y": 498,
+ "title_hold": 0,
+ "src": {
+  "C0519": "A:/COPY 12/cuba/sony clips/C0519.MP4",
+  "C0520": "A:/COPY 12/cuba/sony clips/C0520.MP4",
+  "C0521": "A:/COPY 12/cuba/sony clips/C0521.MP4",
+  "C0522": "A:/COPY 12/cuba/sony clips/C0522.MP4",
+  "C0526": "A:/COPY 12/cuba/sony clips/C0526.MP4",
+  "C0527": "A:/COPY 12/cuba/sony clips/C0527.MP4",
+  "C0528": "A:/COPY 12/cuba/sony clips/C0528.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0519",
+   "in": 0.0,
+   "out": 6.7,
+   "why": "opens on the offer: bags on his motorcycle, a ride to his house"
+  },
+  {
+   "clip": "C0520",
+   "in": 8.3,
+   "out": 12.3,
+   "why": "heading to his house, him on the motorbike, Tal on the skateboard. Name call at 6 s left out; ends before \"I'm out here\" so nobody is cut mid-line"
+  },
+  {
+   "clip": "C0521",
+   "in": 0.0,
+   "out": 1.9,
+   "why": "he has a pig in his house"
+  },
+  {
+   "clip": "C0522",
+   "in": 0.0,
+   "out": 2.9,
+   "why": "private tour of the farm"
+  },
+  {
+   "clip": "C0522",
+   "in": 4.7,
+   "out": 10.8,
+   "why": "avocado, mango, banana"
+  },
+  {
+   "clip": "C0526",
+   "in": 0.45,
+   "out": 6.5,
+   "why": "raw country cheese, let's try it"
+  },
+  {
+   "clip": "C0526",
+   "in": 7.9,
+   "out": 13.8,
+   "why": "it's delicious, no no you eat it"
+  },
+  {
+   "clip": "C0527",
+   "in": 0.0,
+   "out": 6.8,
+   "why": "his friend comes to pick them up"
+  },
+  {
+   "clip": "C0528",
+   "in": 0.0,
+   "out": 3.7,
+   "why": "next day, in the jeep with the local. Name at 4.7 s left out"
+  }
+ ],
+ "fix": {},
+ "drop": [
+  "Get out"
+ ],
+ "extra": [],
+ "ending_note": "Last beat (woman in the jeep, \"Here's my Cuban mommy\") dropped 2026-11-08: frames show only the back of the jeep, the woman is not readable. Ends on \"a ride with the local\".",
+ "cheese_note": "Cheese exchange (src C0526 9-13 s) left uncaptioned: four transcription passes disagree (Is it good? / Very good / It's huge, put it down / you try it), so no wording could be verified."
+}

@@ -1,0 +1,94 @@
+{
+ "name": "interaction-mongolia-first-tourist",
+ "format": "no-money-interaction",
+ "why_this_one": "The Kazakh eagle-hunter family in Mongolia (Jul 12-13 2025, coordinator's scan C1): Tal's line about living with the eagle hunters, then through a translator 'this is the first time ever in his life that a tourist is sitting here in his house', then thank-yous around the table. Ends on the warmth; the later paid-deal clips are not used. No religion stated.",
+ "title": "I'm the first tourist this family in Mongolia has ever hosted 🇲🇳",
+ "title_lines": [
+  "I'm the first tourist this family",
+  "in Mongolia has ever hosted"
+ ],
+ "title_options": [
+  "pov: you are the first tourist this family has ever hosted 🇲🇳",
+  "the first time ever in his life 🇲🇳"
+ ],
+ "post_caption": "This is the first time ever in his life that a tourist is coming and sitting here in his house.",
+ "flag": "mongolia",
+ "title_style": "pill",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0524": "A:/COPY 12/a mongolia/gopro vlogf/GX012524.MP4",
+  "0516": "A:/COPY 12/a mongolia/gopro vlogf/GX012516.MP4",
+  "0517": "A:/COPY 12/a mongolia/gopro vlogf/GX012517.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0524",
+   "in": 3.95,
+   "out": 11.3,
+   "x": 0.5,
+   "why": "hook: living with the eagle hunters for two nights, three days",
+   "say": [
+    "Living with the eagle hunters",
+    "for two nights, three days,",
+    "is something that I recommend",
+    "to all travelers."
+   ]
+  },
+  {
+   "clip": "0516",
+   "in": 0.0,
+   "out": 12.2,
+   "rotate": 90,
+   "x": 0.5,
+   "why": "in the yurt: 'is this the first time ever in the life for him that a tourist is sitting in his house?' Through a translator: 'This is the first time.'",
+   "say": [
+    "It's a nice life.",
+    "Is this the first time ever",
+    "in his life that a tourist",
+    "is coming and sitting",
+    "here in his house?",
+    "Yeah.",
+    "Ask him."
+   ]
+  },
+  {
+   "clip": "0516",
+   "in": 15.62,
+   "out": 18.62,
+   "rotate": 90,
+   "x": 0.3,
+   "zoom": 1.25,
+   "why": "punch-in on the payoff: it's the first time of all time",
+   "say": [
+    "It's the first time",
+    "of all time."
+   ]
+  },
+  {
+   "clip": "0517",
+   "in": 0.0,
+   "out": 9.0,
+   "layout": "middle",
+   "why": "around the table: 'this time is something I will never forget. Thank you so much for showing me your culture'",
+   "say": [
+    "This time is something",
+    "I will never forget.",
+    "Thank you so much",
+    "for showing me your culture."
+   ]
+  },
+  {
+   "clip": "0517",
+   "in": 20.2,
+   "out": 24.9,
+   "layout": "middle",
+   "why": "warmest second: 'English good. Thank you. Number one English'",
+   "say": [
+    "Thank you.",
+    "Number one English.",
+    "Good English."
+   ]
+  }
+ ]
+}

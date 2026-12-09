@@ -1,0 +1,59 @@
+{
+ "name": "interaction-pak-father",
+ "format": "no-money-interaction",
+ "why_this_one": "A hitchhike driver, broken English, 'America good?', and he decides he is their Pakistan father. The 'Pakistan zindabad' exchange at 5.7-11.6 s is cut. Ends on 'Pakistan, mashallah, very beautiful' and the driver's laugh.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "hitchhiking in Pakistan and the driver says: I'm your Pakistan father 🇵🇰",
+ "title_lines": [
+  "hitchhiking in Pakistan and the driver",
+  "says: I'm your Pakistan father"
+ ],
+ "title_options": [
+  "pov: you hitchhike in Pakistan and the driver becomes your Pakistan father 🇵🇰",
+  "Pakistan father 🇵🇰"
+ ],
+ "post_caption": "Pakistan, mashallah, very beautiful.",
+ "flag": "pakistan",
+ "title_y": 380,
+ "title_hold": 0,
+ "src": {
+  "0475": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0475",
+   "in": 1.0,
+   "out": 5.7,
+   "crop": [3000, 2880, 0, 0],
+   "why": "opens on his first words: hitchhiking with this nice man, 'America good?'. Cut before 'Pakistan zindabad'",
+   "say": [
+    "All right, we're hitchhiking",
+    "right now with this nice man.",
+    "America good?"
+   ]
+  },
+  {
+   "clip": "0475",
+   "in": 11.62,
+   "out": 35.5,
+   "crop": [3000, 2880, 0, 0],
+   "why": "ages, 'You Pakistan papa?' 'Me. Pakistan father.' then mashallah, very beautiful",
+   "say": [
+    "We are 20 years old.",
+    "Okay. 20. You?",
+    "You age?",
+    "I'm age 40.",
+    "45.",
+    "You Pakistan papa?",
+    "Me. Pakistan father.",
+    "Yeah, you my Pakistan father?",
+    "~Yeah.",
+    "Acha, acha.",
+    "~Okay.",
+    "Pakistan, mashallah,",
+    "very beautiful."
+   ]
+  }
+ ]
+}

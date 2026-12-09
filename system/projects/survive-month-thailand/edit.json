@@ -1,0 +1,642 @@
+{
+ "name": "survive-month-thailand",
+ "format": "survive-a-day grammar (ig-refs-2026-11-17 section L)",
+ "reference": [
+  "DccHBfIKiUv",
+  "Dc15VVpKVNy"
+ ],
+ "title": "Can I survive a month in Thailand with no money?",
+ "title_lines": [
+  " "
+ ],
+ "flag": "none",
+ "title_hold": 0.001,
+ "cap_size": 46,
+ "cap_y": 1180,
+ "why_this_one": "Tal's series plan (ig-refs L+): 'can I survive a month in Thailand with no money'. His own month challenge (no paid accommodation, in his words), place by place: the Koh Lipe hostel video, the Khao San ask with Toy's yes and the food, the lost camera in Pai, then Chiang Rai with two days left, every hostel saying no, and the hotel that says yes.",
+ "src": {
+  "5235": "A:/COPY 12/Thailamd/iphone clips/IMG_5235.MP4",
+  "5233": "A:/COPY 12/Thailamd/iphone clips/IMG_5233.MP4",
+  "5239": "A:/COPY 12/Thailamd/iphone clips/IMG_5239.MP4",
+  "5240": "A:/COPY 12/Thailamd/iphone clips/IMG_5240.MP4",
+  "5137": "A:/COPY 12/Thailamd/iphone clips/IMG_5137.MP4",
+  "3013": "A:/COPY 12/Thailamd/iphone clips/IMG_3013.MP4",
+  "4540": "A:/COPY 12/Thailamd/iphone clips/IMG_4540.MP4",
+  "4541": "A:/COPY 12/Thailamd/iphone clips/IMG_4541.MP4",
+  "4544": "A:/COPY 12/Thailamd/iphone clips/IMG_4544.MP4",
+  "4561": "A:/COPY 12/Thailamd/iphone clips/IMG_4561.MP4",
+  "4566": "A:/COPY 12/Thailamd/iphone clips/IMG_4566.MOV",
+  "4569": "A:/COPY 12/Thailamd/iphone clips/IMG_4569.MP4",
+  "0640": "A:/COPY 12/Thailamd/drone videos/DJI_0640.MP4"
+ },
+ "beats": [
+  {
+   "clip": "5235",
+   "in": 0.0,
+   "out": 1.1,
+   "why": "HOOK shot 1 (him): Chiang Rai at night, to camera (still at 1.0 s: face in frame). His challenge line from its first word: 'I did a challenge to travel around Thailand for one month without paying for accommodation'"
+  },
+  {
+   "clip": "5235",
+   "in": 1.1,
+   "out": 2.2,
+   "picture": {
+    "clip": "0640",
+    "in": 1.0
+   },
+   "why": "HOOK shot 2 (the place): Koh Lipe from the drone, white beach and turquoise water (still at 1.5 s). His line runs on underneath, face off screen"
+  },
+  {
+   "clip": "5235",
+   "in": 2.2,
+   "out": 3.4,
+   "picture": {
+    "clip": "4561",
+    "in": 0.3,
+    "x": 0.33
+   },
+   "why": "HOOK shot 3 (the food): the Khao San plate on the table (still at 1.0 s), cropped onto the plate"
+  },
+  {
+   "clip": "5235",
+   "in": 3.4,
+   "out": 4.3,
+   "why": "his face again for 'for accommodation' (out in the dip after it, 'It's currently' starts ~4.4 s)"
+  },
+  {
+   "clip": "5235",
+   "in": 10.35,
+   "out": 15.55,
+   "why": "SETUP, the rule, to camera: 'Basically what I do is I travel around, I offer hostels to make them videos to stay for free.' In at the energy onset 10.40; out before 'Right now' (onset 15.6)"
+  },
+  {
+   "clip": "3013",
+   "in": 2.58,
+   "out": 7.3,
+   "why": "KOH LIPE: the payment itself, the video he films for the bed: 'Welcome to the Seahorse Hostel. If you're coming to Koh Lipe, this is the spot to stay at.' Big grin outside the hostel (stills 3 s, 7 s sharp). Dec 15 (creation time). Out in the quiet after 'at' (7.0 s, -36 dB) before 'because'"
+  },
+  {
+   "clip": "4540",
+   "in": 6.14,
+   "out": 10.85,
+   "layout": "middle",
+   "why": "BANGKOK, Khao San, the plan at the table: 'So what I'm gonna do is I'm gonna offer to make a video to help promote the place.' Landscape, so the full frame sits in the middle"
+  },
+  {
+   "clip": "4541",
+   "in": 37.3,
+   "out": 46.62,
+   "layout": "middle",
+   "why": "THE ASK, kept whole (ref: the ask runs long): 'I don't charge money, I'm free, but in exchange you give me the food to film and I make the video.' Tal and the man in the cap (his cameraman for the night) at the counter. In at the dip 37.35; out before 'This is the deal we do'"
+  },
+  {
+   "clip": "4544",
+   "in": 9.62,
+   "out": 15.22,
+   "layout": "middle",
+   "why": "THE YES on Toy's face (owner): 'Many people have done this before or no? First time. ... you're the first person.' Both faces sharp (stills 8, 10, 14, 16 s). Stops before 'Why did you decide to work with me?' because Toy's answer is heard two ways ('I'm gonna trust you' in the long-form edit, 'I'm not trusting you' by Groq)"
+  },
+  {
+   "clip": "4561",
+   "in": 7.35,
+   "out": 11.0,
+   "layout": "middle",
+   "why": "THE FOOD: 'and then check this out what they're bringing out for us' as the next plates arrive"
+  },
+  {
+   "clip": "4566",
+   "in": 0.0,
+   "out": 2.95,
+   "layout": "middle",
+   "hdr": true,
+   "why": "his reaction at the full table, grinning (still 1 s and 2.5 s sharp): 'Let's go! That's how you do it.' iPhone HLG, tone-mapped. Out before 'Who would have thought'"
+  },
+  {
+   "clip": "4569",
+   "in": 3.42,
+   "out": 8.5,
+   "layout": "middle",
+   "why": "the verdict with Toy, group selfie, three sharp smiles (stills 2 s, 6 s): 'If you're coming to Thailand, if you're coming to Khao San, this is the place to eat.' (ref: 'if you live in Fort Worth, I highly recommend'). Out before 'Thank you very much'"
+  },
+  {
+   "clip": "5137",
+   "in": 4.6,
+   "out": 8.75,
+   "why": "PAI, the setback (ref: NYC adds a setback), New Year's morning: 'I lost my camera. At least the sunrise is very beautiful.' Face sharp at 6.0 and 8.0 s; the first ~0.4 s is a swing. 'Fuck' before it is cut"
+  },
+  {
+   "clip": "5233",
+   "in": 5.85,
+   "out": 10.5,
+   "why": "CHIANG RAI, the stakes: 'It's currently 8 p.m., 28 days in Thailand, two days left.' (still 6.5 s and 8 s: him smiling at night). In at the onset 5.95; out in the dip after 'left' (10.2)"
+  },
+  {
+   "clip": "5235",
+   "in": 15.55,
+   "out": 19.27,
+   "why": "'Right now every hostel has said no and it's getting late.' Out in the dip after 'late' (19.2) before 'Let's see what I can do'"
+  },
+  {
+   "clip": "5239",
+   "in": 0.42,
+   "out": 3.55,
+   "why": "THE YES at the hotel desk, both women in frame (still 2 s): 'that I don't pay, correct? Yes. Okay. Perfect.' Out before 'I can take it'"
+  },
+  {
+   "clip": "5240",
+   "in": 0.15,
+   "out": 9.27,
+   "why": "PAYOFF + END: in the room, the bed behind him: 'I'm staying in this hotel for free. Let's go. That's how you do it. Didn't know where I was gonna sleep. Got a free place to stay for two nights. Let's go.' Whole clip; a 1.3 s pan of the room (2.0-3.3 s) is soft; last frames are his grin with a peace sign (still 8.5 s)"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "5235",
+   "t0": 3.4,
+   "t1": 4.3,
+   "text": "for accommodation."
+  },
+  {
+   "clip": "5235",
+   "t0": 10.4,
+   "t1": 11.36,
+   "text": "basically what I do"
+  },
+  {
+   "clip": "5235",
+   "t0": 11.36,
+   "t1": 12.18,
+   "text": "is I travel around,"
+  },
+  {
+   "clip": "5235",
+   "t0": 12.18,
+   "t1": 13.0,
+   "text": "I offer hostels"
+  },
+  {
+   "clip": "5235",
+   "t0": 13.0,
+   "t1": 13.88,
+   "text": "to make them videos"
+  },
+  {
+   "clip": "5235",
+   "t0": 13.88,
+   "t1": 15.5,
+   "text": "to stay for free."
+  },
+  {
+   "clip": "3013",
+   "t0": 2.7,
+   "t1": 3.06,
+   "text": "welcome to"
+  },
+  {
+   "clip": "3013",
+   "t0": 3.06,
+   "t1": 4.14,
+   "text": "the seahorse hostel."
+  },
+  {
+   "clip": "3013",
+   "t0": 4.14,
+   "t1": 4.68,
+   "text": "if you're coming"
+  },
+  {
+   "clip": "3013",
+   "t0": 4.68,
+   "t1": 5.4,
+   "text": "to koh lipe,"
+  },
+  {
+   "clip": "3013",
+   "t0": 5.4,
+   "t1": 6.26,
+   "text": "this is the spot"
+  },
+  {
+   "clip": "3013",
+   "t0": 6.26,
+   "t1": 7.1,
+   "text": "to stay at."
+  },
+  {
+   "clip": "4540",
+   "t0": 6.26,
+   "t1": 7.12,
+   "text": "so what I'm"
+  },
+  {
+   "clip": "4540",
+   "t0": 7.12,
+   "t1": 7.48,
+   "text": "gonna do is"
+  },
+  {
+   "clip": "4540",
+   "t0": 7.48,
+   "t1": 7.94,
+   "text": "I'm gonna offer"
+  },
+  {
+   "clip": "4540",
+   "t0": 7.94,
+   "t1": 8.82,
+   "text": "to make a video"
+  },
+  {
+   "clip": "4540",
+   "t0": 8.86,
+   "t1": 9.7,
+   "text": "to help promote"
+  },
+  {
+   "clip": "4540",
+   "t0": 9.7,
+   "t1": 10.8,
+   "text": "the place."
+  },
+  {
+   "clip": "4541",
+   "t0": 37.34,
+   "t1": 38.26,
+   "text": "I don't charge money,"
+  },
+  {
+   "clip": "4541",
+   "t0": 38.26,
+   "t1": 39.38,
+   "text": "I'm free,"
+  },
+  {
+   "clip": "4541",
+   "t0": 39.38,
+   "t1": 42.1,
+   "text": "but in exchange"
+  },
+  {
+   "clip": "4541",
+   "t0": 42.1,
+   "t1": 43.34,
+   "text": "you give me"
+  },
+  {
+   "clip": "4541",
+   "t0": 43.34,
+   "t1": 44.3,
+   "text": "the food to film"
+  },
+  {
+   "clip": "4541",
+   "t0": 44.3,
+   "t1": 45.72,
+   "text": "and I make"
+  },
+  {
+   "clip": "4541",
+   "t0": 45.72,
+   "t1": 46.6,
+   "text": "the video."
+  },
+  {
+   "clip": "4544",
+   "t0": 9.74,
+   "t1": 10.2,
+   "text": "many people"
+  },
+  {
+   "clip": "4544",
+   "t0": 10.2,
+   "t1": 10.96,
+   "text": "have done this before"
+  },
+  {
+   "clip": "4544",
+   "t0": 10.96,
+   "t1": 11.24,
+   "text": "or no?"
+  },
+  {
+   "clip": "4544",
+   "t0": 11.24,
+   "t1": 11.92,
+   "text": "first time."
+  },
+  {
+   "clip": "4544",
+   "t0": 11.94,
+   "t1": 13.72,
+   "text": "first time, first time,"
+  },
+  {
+   "clip": "4544",
+   "t0": 13.72,
+   "t1": 14.6,
+   "text": "you're the first person."
+  },
+  {
+   "clip": "4544",
+   "t0": 14.6,
+   "t1": 15.2,
+   "text": "first person."
+  },
+  {
+   "clip": "4561",
+   "t0": 7.44,
+   "t1": 8.22,
+   "text": "and then"
+  },
+  {
+   "clip": "4561",
+   "t0": 8.22,
+   "t1": 8.8,
+   "text": "check this out"
+  },
+  {
+   "clip": "4561",
+   "t0": 8.8,
+   "t1": 9.2,
+   "text": "what they're bringing"
+  },
+  {
+   "clip": "4561",
+   "t0": 9.2,
+   "t1": 10.9,
+   "text": "out for us."
+  },
+  {
+   "clip": "4566",
+   "t0": 0.02,
+   "t1": 1.64,
+   "text": "let's go!"
+  },
+  {
+   "clip": "4566",
+   "t0": 1.64,
+   "t1": 2.92,
+   "text": "that's how you do it."
+  },
+  {
+   "clip": "4569",
+   "t0": 3.48,
+   "t1": 4.52,
+   "text": "if you're coming"
+  },
+  {
+   "clip": "4569",
+   "t0": 4.52,
+   "t1": 5.56,
+   "text": "to thailand,"
+  },
+  {
+   "clip": "4569",
+   "t0": 5.56,
+   "t1": 5.94,
+   "text": "if you're coming"
+  },
+  {
+   "clip": "4569",
+   "t0": 5.94,
+   "t1": 6.62,
+   "text": "to khao san,"
+  },
+  {
+   "clip": "4569",
+   "t0": 6.62,
+   "t1": 7.78,
+   "text": "this is the place"
+  },
+  {
+   "clip": "4569",
+   "t0": 7.78,
+   "t1": 8.48,
+   "text": "to eat."
+  },
+  {
+   "clip": "5137",
+   "t0": 4.75,
+   "t1": 6.1,
+   "text": "I lost my camera."
+  },
+  {
+   "clip": "5137",
+   "t0": 6.6,
+   "t1": 7.34,
+   "text": "at least the sunrise"
+  },
+  {
+   "clip": "5137",
+   "t0": 7.34,
+   "t1": 8.6,
+   "text": "is very beautiful."
+  },
+  {
+   "clip": "5233",
+   "t0": 5.94,
+   "t1": 7.14,
+   "text": "it's currently 8 p.m.,"
+  },
+  {
+   "clip": "5233",
+   "t0": 7.14,
+   "t1": 9.56,
+   "text": "28 days in thailand,"
+  },
+  {
+   "clip": "5233",
+   "t0": 9.56,
+   "t1": 10.45,
+   "text": "two days left."
+  },
+  {
+   "clip": "5235",
+   "t0": 15.6,
+   "t1": 16.12,
+   "text": "right now"
+  },
+  {
+   "clip": "5235",
+   "t0": 16.12,
+   "t1": 16.7,
+   "text": "every hostel"
+  },
+  {
+   "clip": "5235",
+   "t0": 16.7,
+   "t1": 17.4,
+   "text": "has said no"
+  },
+  {
+   "clip": "5235",
+   "t0": 17.4,
+   "t1": 19.25,
+   "text": "and it's getting late."
+  },
+  {
+   "clip": "5239",
+   "t0": 0.42,
+   "t1": 1.32,
+   "text": "that I don't pay,"
+  },
+  {
+   "clip": "5239",
+   "t0": 1.32,
+   "t1": 2.02,
+   "text": "correct?"
+  },
+  {
+   "clip": "5239",
+   "t0": 2.02,
+   "t1": 2.38,
+   "text": "yes."
+  },
+  {
+   "clip": "5239",
+   "t0": 2.38,
+   "t1": 2.7,
+   "text": "okay."
+  },
+  {
+   "clip": "5239",
+   "t0": 2.7,
+   "t1": 3.5,
+   "text": "perfect."
+  },
+  {
+   "clip": "5240",
+   "t0": 0.25,
+   "t1": 0.6,
+   "text": "I'm staying"
+  },
+  {
+   "clip": "5240",
+   "t0": 0.6,
+   "t1": 1.1,
+   "text": "in this hotel"
+  },
+  {
+   "clip": "5240",
+   "t0": 1.1,
+   "t1": 1.75,
+   "text": "for free."
+  },
+  {
+   "clip": "5240",
+   "t0": 2.35,
+   "t1": 2.8,
+   "text": "let's go."
+  },
+  {
+   "clip": "5240",
+   "t0": 2.85,
+   "t1": 3.65,
+   "text": "that's how you do it."
+  },
+  {
+   "clip": "5240",
+   "t0": 3.75,
+   "t1": 4.5,
+   "text": "didn't know"
+  },
+  {
+   "clip": "5240",
+   "t0": 4.5,
+   "t1": 5.0,
+   "text": "where I was"
+  },
+  {
+   "clip": "5240",
+   "t0": 5.0,
+   "t1": 5.8,
+   "text": "gonna sleep."
+  },
+  {
+   "clip": "5240",
+   "t0": 6.3,
+   "t1": 6.95,
+   "text": "got a free place"
+  },
+  {
+   "clip": "5240",
+   "t0": 6.95,
+   "t1": 7.25,
+   "text": "to stay"
+  },
+  {
+   "clip": "5240",
+   "t0": 7.25,
+   "t1": 8.1,
+   "text": "for two nights."
+  },
+  {
+   "clip": "5240",
+   "t0": 8.45,
+   "t1": 9.2,
+   "text": "let's go."
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "text": "can I",
+   "style": "hook"
+  },
+  {
+   "t0": 0.5,
+   "t1": 1.1,
+   "text": "can I\nsurvive",
+   "style": "hook"
+  },
+  {
+   "t0": 1.1,
+   "t1": 1.65,
+   "text": "a month",
+   "style": "hook"
+  },
+  {
+   "t0": 1.65,
+   "t1": 2.2,
+   "text": "a month\nin thailand",
+   "style": "hook"
+  },
+  {
+   "t0": 2.2,
+   "t1": 2.75,
+   "text": "with no",
+   "style": "hook"
+  },
+  {
+   "t0": 2.75,
+   "t1": 3.4,
+   "text": "with no\nmoney?",
+   "style": "hook"
+  },
+  {
+   "t0": 9.5,
+   "t1": 14.233,
+   "text": "koh lipe",
+   "style": "counter"
+  },
+  {
+   "t0": 14.233,
+   "t1": 45.533,
+   "text": "bangkok",
+   "style": "counter"
+  },
+  {
+   "t0": 45.533,
+   "t1": 49.7,
+   "text": "pai",
+   "style": "counter"
+  },
+  {
+   "t0": 49.7,
+   "t1": 70.367,
+   "text": "chiang rai",
+   "style": "counter"
+  }
+ ]
+}

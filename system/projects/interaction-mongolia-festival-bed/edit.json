@@ -1,0 +1,138 @@
+{
+ "name": "interaction-mongolia-festival-bed",
+ "format": "no-money-interaction",
+ "title": "every hotel was full. a video got us a bed 🇲🇳",
+ "title_lines": [
+  "every hotel was full.",
+  "a video got us a bed"
+ ],
+ "title_options": [
+  "pov: it's a national festival, every hotel in Mongolia is booked 🇲🇳",
+  "pov: you offer a Mongolian hotel a video for a bed 🇲🇳"
+ ],
+ "post_caption": "Fully booked. Then we asked one more.",
+ "flag": "mongolia",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0355": "A:/COPY 12/a mongolia/gopro vlogf/GX012355.MP4",
+  "0359": "A:/COPY 12/a mongolia/gopro vlogf/GX012359.MP4",
+  "0360": "A:/COPY 12/a mongolia/gopro vlogf/GX012360.MP4",
+  "0363": "A:/COPY 12/a mongolia/gopro vlogf/GX012363.MP4",
+  "0365": "A:/COPY 12/a mongolia/gopro vlogf/GX012365.MP4",
+  "0366": "A:/COPY 12/a mongolia/gopro vlogf/GX012366.MP4",
+  "0367": "A:/COPY 12/a mongolia/gopro vlogf/GX012367.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0355",
+   "in": 4.48,
+   "out": 10.75,
+   "x": 0.5,
+   "why": "opens on the problem: it's a national festival, everywhere is booked",
+   "say": [
+    "We got to try to find a hotel,",
+    "but I think everywhere",
+    "is fully booked",
+    "because today's a",
+    "national festival."
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 11.85,
+   "out": 20.6,
+   "x": 0.5,
+   "why": "walks into a fancy hotel and hopes",
+   "say": [
+    "What do you think, bro?",
+    "I hope so, man.",
+    "Because this hotel",
+    "is super expensive.",
+    "Super fancy,",
+    "and they could use",
+    "a video."
+   ]
+  },
+  {
+   "clip": "0360",
+   "in": 0.64,
+   "out": 4.3,
+   "x": 0.5,
+   "why": "the no, tight",
+   "say": [
+    "Alright, they said no,",
+    "so now we gotta go",
+    "to the next place."
+   ]
+  },
+  {
+   "clip": "0363",
+   "in": 34.5,
+   "out": 45.55,
+   "x": 0.5,
+   "why": "the offer at the next hotel: price includes the night, free if they don't like it",
+   "say": [
+    "~and we",
+    "charge only 50,000",
+    "because this price",
+    "includes the night stay.",
+    "And if you don't like",
+    "the video, or want to change",
+    "something about it,",
+    "I give you the video",
+    "for free."
+   ]
+  },
+  {
+   "clip": "0365",
+   "in": 0.52,
+   "out": 5.7,
+   "x": 0.5,
+   "why": "the owners are on the way, the wait",
+   "say": [
+    "They actually said",
+    "they're on the way right now.",
+    "So the owners are on the way,",
+    "and let's see what happens."
+   ]
+  },
+  {
+   "clip": "0366",
+   "in": 0.0,
+   "out": 5.9,
+   "x": 0.5,
+   "why": "the answer: okay, we'll make the video in the morning",
+   "say": [
+    "~Okay,",
+    "So don't worry.",
+    "We'll make the video",
+    "in the morning, probably."
+   ],
+   "rotate": 270
+  },
+  {
+   "clip": "0367",
+   "in": 11.3,
+   "out": 13.7,
+   "x": 0.5,
+   "why": "the lights come on: very big",
+   "say": [
+    "Wait, very big, what?"
+   ]
+  },
+  {
+   "clip": "0367",
+   "in": 13.7,
+   "out": 19.0,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in on his shock; ends on the warmest second",
+   "say": [
+    "It's like a two room.",
+    "What?",
+    "This hotel room?"
+   ]
+  }
+ ]
+}

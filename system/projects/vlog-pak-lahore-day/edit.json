@@ -1,0 +1,149 @@
+{
+ "name": "vlog-pak-lahore-day",
+ "format": "no-money short vlog, T101 day with strangers (ref DY1gmQMs95b)",
+ "why_this_one": "A day that turns errands into a story: barber, modeling, arcade, friends he made by making content.",
+ "title_lines": [
+  "a day as a local",
+  "in Lahore"
+ ],
+ "flag": "pakistan",
+ "title_hold": 3.0,
+ "cap_size": 56,
+ "src": {
+  "0107": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813012249_0107_D.MP4",
+  "0115": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813144350_0115_D.MP4",
+  "0116": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813145018_0116_D.MP4",
+  "0120": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813150020_0120_D.MP4",
+  "0124": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813151559_0124_D.MP4",
+  "0126": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813152254_0126_D.MP4",
+  "0127": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813165300_0127_D.MP4",
+  "0131": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813174815_0131_D.MP4",
+  "0134": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813175110_0134_D.MP4",
+  "0137": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813181811_0137_D.MP4",
+  "0139": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813182049_0139_D.MP4",
+  "0142": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813182210_0142_D.MP4",
+  "0156": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813222114_0156_D.MP4",
+  "0158": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250813223816_0158_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0115",
+   "in": 0.2,
+   "out": 9.7,
+   "x": 0.45,
+   "why": "HOOK: feeling like a local, friends made by making content, on the back of Ali's motorbike"
+  },
+  {
+   "clip": "0107",
+   "in": 0.6,
+   "out": 9.8,
+   "x": 0.5,
+   "why": "the frame: he never stays long, but 4-5 days in Lahore and he likes it"
+  },
+  {
+   "clip": "0116",
+   "in": 0.0,
+   "out": 3.5,
+   "x": 0.6,
+   "why": "mission: a local hairdresser"
+  },
+  {
+   "clip": "0116",
+   "in": 4.8,
+   "out": 6.8,
+   "x": 0.6,
+   "why": "full shave and styling"
+  },
+  {
+   "clip": "0120",
+   "in": 13.0,
+   "out": 16.5,
+   "x": 0.6,
+   "why": "first time cutting a foreigner?"
+  },
+  {
+   "clip": "0124",
+   "in": 0.0,
+   "out": 5.0,
+   "x": 0.6,
+   "why": "the result: very good"
+  },
+  {
+   "clip": "0126",
+   "in": 0.0,
+   "out": 7.9,
+   "x": 0.5,
+   "why": "the twist: he's modeling for the apartment's booking photos"
+  },
+  {
+   "clip": "0126",
+   "in": 10.8,
+   "out": 16.4,
+   "x": 0.5,
+   "why": "a taxi and new clothes for the shoot"
+  },
+  {
+   "clip": "0127",
+   "in": 0.5,
+   "out": 5.6,
+   "x": 0.5,
+   "why": "styled up: photo shoot"
+  },
+  {
+   "clip": "0131",
+   "in": 1.8,
+   "out": 12.4,
+   "x": 0.5,
+   "why": "arcade through Ali's connections"
+  },
+  {
+   "clip": "0134",
+   "in": 0.8,
+   "out": 3.0,
+   "x": 0.5,
+   "why": "it's been a while since such games"
+  },
+  {
+   "clip": "0137",
+   "in": 0.1,
+   "out": 6.9,
+   "x": 0.5,
+   "why": "go-karts, the whole squad of Pakistani friends"
+  },
+  {
+   "clip": "0139",
+   "in": 1.2,
+   "out": 6.4,
+   "x": 0.5,
+   "why": "life is good, look where I am"
+  },
+  {
+   "clip": "0142",
+   "in": 16.0,
+   "out": 23.8,
+   "x": 0.5,
+   "why": "driving go-karts with friends he made"
+  },
+  {
+   "clip": "0156",
+   "in": 0.0,
+   "out": 3.9,
+   "x": 0.5,
+   "why": "PAYOFF: leftovers for people in need"
+  },
+  {
+   "clip": "0158",
+   "in": 0.6,
+   "out": 8.5,
+   "x": 0.5,
+   "why": "dessert, local ice cream in Lahore"
+  },
+  {
+   "clip": "0107",
+   "in": 10.8,
+   "out": 17.1,
+   "x": 0.5,
+   "why": "END: the locals know me"
+  }
+ ]
+}

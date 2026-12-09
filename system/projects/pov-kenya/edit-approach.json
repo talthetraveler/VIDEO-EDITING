@@ -1,0 +1,181 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "kenya": "Kenya",
+  "naomi": "Naomi",
+  "hebrew": "Hebrew"
+ },
+ "title": "POV: MEETING A CHRISTIAN\nFROM KENYA IN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_KENYA_RAW.mp4",
+ "beats": [
+  [
+   "local-b2371bbad9f3013c",
+   3.749,
+   11.516,
+   0.5,
+   "Hi, excuse me. Sorry. Are you from Israel? No. Where are you from? I'm from Kenya. From Kenya. Nice to meet you. Nice to meet you. What are you doing in Israel? I study here.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b2371bbad9f3013c",
+   11.516,
+   21.465,
+   0.5,
+   "You came to Israel to study? Can I walk with you and ask you a few questions about your life? Sure. Okay. What's your name? I'm Naomi. Naomi. Are you Jewish? No, I'm Christian.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b2371bbad9f3013c",
+   22.58,
+   34.723,
+   0.5,
+   "So, what is your favorite part about living in Israel? I think people are very nice and they're way friendlier and they are willing to help you even though the language is a problem i don't know any hebrew",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.233,
+    "y": 0.498
+   }
+  ],
+  [
+   "local-b2371bbad9f3013c",
+   37.755,
+   52.048,
+   0.5,
+   "and what surprised you the most when you came here for the first time uh when i came i thought like people would be like racist not friendly i had negative things about israel but once i was here the story is different",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.447,
+    "y": 0.534
+   }
+  ],
+  [
+   "local-479b2b5e5b06af7a",
+   0.0,
+   13.559,
+   0.5,
+   "Wait, you expected to feel racism here? I'm black. So? I thought white people, they'll be racist to me. That's what I thought because it's a new country. I know nobody. And yeah, but I didn't feel that.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.289,
+    "y": 0.558
+   }
+  ],
+  [
+   "local-b2371bbad9f3013c",
+   82.771,
+   92.347,
+   0.5,
+   "i've traveled a little and uh in israel people are more nice they are way warmer and they are more welcoming even if they don't know you they are willing to help you",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.296,
+    "y": 0.533
+   }
+  ],
+  [
+   "local-479b2b5e5b06af7a",
+   14.321,
+   29.42,
+   0.5,
+   "And what is your message to the world? Just being kind and being nice to anyone. Like showing kindness. People are going through a lot in the world. And showing that kindness can change somebody's life in a way that we didn't expect.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.531,
+    "y": 0.493
+   }
+  ],
+  [
+   "local-479b2b5e5b06af7a",
+   29.463,
+   39.468,
+   0.5,
+   "When's the last time you've done an act of kindness for a stranger? I think today in the bus with an older woman. She was not able to come inside the bus. I helped.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.436,
+    "y": 0.538
+   }
+  ],
+  [
+   "local-479b2b5e5b06af7a",
+   54.02,
+   58.976,
+   0.5,
+   "If kindness was viral, the world would be better. I think so. Nice to meet you. Thank you.",
+   null,
+   {
+    "nocap": true
+   }
+  ]
+ ]
+}

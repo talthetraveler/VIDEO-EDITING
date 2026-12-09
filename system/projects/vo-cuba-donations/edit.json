@@ -1,0 +1,184 @@
+{
+ "name": "vo-cuba-donations",
+ "text": "This is what a bag of donations does in Cuba. Here, the power gets turned off randomly, day and night, and a lot of people can't get basic medicine. So I brought a bag full of donations from the US. First, a woman who's type one diabetic, with nothing to take for the pain. I gave her sixty tablets, and batteries for her glucose meter. Then I went up into the mountains, to a farm family I'd visited earlier, with batteries, shirts, and a backpack for when they're at the hospital. And at ten at night, with no power anywhere, I went door to door, handing out lights. Next time you travel, bring something with you. It goes further than you think.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "hook": "MEDICINE THEY CAN'T GET",
+ "hook_key": "",
+ "hook_color": "white",
+ "hook_y": 330,
+ "cap_y": 1440,
+ "cap_size": 42,
+ "cap_stroke": 0,
+ "cap_words": 4,
+ "tail": 0.8,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "her glucose meter",
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": 31.6,
+   "dur": 3.45,
+   "why": "SYNC: she looks at the box, 'We don't have this here.' (Spanish: 'Eso no lo hay aqui.')",
+   "orig": "Eso no lo hay aqui.",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 3.4,
+     "text": "We don't have this here."
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/cuba/sony clips/C0338.MP4",
+   "in": 11.3,
+   "dur": 2.6,
+   "why": "SYNC: 'Of course I'm happy. I have my medicine.' (Claro que estoy feliz. Estoy con medicamentos.)",
+   "orig": "Claro que estoy feliz. Estoy con medicamentos.",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.16,
+     "text": "Of course I'm happy."
+    },
+    {
+     "t0": 1.18,
+     "t1": 2.55,
+     "text": "I have my medicine."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": 26.3,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "opener under the title: the medicine handed to her"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0063.MP4",
+   "in": 8.5,
+   "x": 0.28,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "blackout at night: a man holding up a light on a dark street",
+   "at": "Here, the power gets turned off"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": 18.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the woman holding up the medicine box (picture only)",
+   "at": "and a lot of people"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 9.3,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in the field: 'now we got a bag full of donations' (his own words, picture only)",
+   "at": "So I brought a bag"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0338.MP4",
+   "in": 5.6,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "she tells him she's type one diabetic",
+   "at": "First, a woman"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": "RUNIN:0",
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "his hand passing her the tablets: one continuous take that runs straight into her live line",
+   "at": "I gave her sixty tablets"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": 31.6,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "live: 'We don't have this here.'"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/cuba/sony clips/C0338.MP4",
+   "in": 11.3,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "live: 'Of course I'm happy. I have my medicine.'"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 33.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking up to the farmhouse under the mountain",
+   "at": "Then I went up into the mountains"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 52.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the batteries and shirts coming out of the bag (one take)",
+   "at": "with batteries"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0065.MP4",
+   "in": 5.5,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a flashlight in a dark home during the blackout",
+   "at": "And at ten at night"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_8431.MP4",
+   "in": 13.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "giving Javi a solar light in his doorway, lit by a phone",
+   "at": "I went door to door"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 104.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the grandmother with the shirts and the backpack, to her smile ('how beautiful'): the warmest second, held to the end",
+   "at": "Next time you travel"
+  }
+ ],
+ "allow_short": true
+}

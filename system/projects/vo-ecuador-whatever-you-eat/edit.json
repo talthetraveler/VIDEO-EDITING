@@ -1,0 +1,82 @@
+{
+ "name": "vo-ecuador-whatever-you-eat",
+ "text": "Whatever you eat, I eat. That was the deal, in the middle of the Amazon. Ten hours on a boat to get there. No map. Barely any food. Barely a flashlight. Dinner was whatever we could catch. Two hours. Nothing. So dinner was yuca. Just yuca. Then cassava bread, avocado, spicy marmalade. Then they handed me monkey. And honestly? It was so good. Back in the city, guinea pig. In Quito, a hostel covered my food because I made them a video. And in the Amazon, nobody asked me for a single dollar. They asked me to stay two weeks.",
+ "shots": [
+  {
+   "id": "655af1f3",
+   "in": 0,
+   "deint": true
+  },
+  {
+   "at": "That was the deal",
+   "id": "f1911896",
+   "in": 2
+  },
+  {
+   "at": "Ten hours on a boat",
+   "id": "6210ffa2",
+   "in": 1
+  },
+  {
+   "at": "No map",
+   "id": "fab61621",
+   "in": 2,
+   "deint": true
+  },
+  {
+   "at": "Dinner was whatever",
+   "id": "c8276964",
+   "in": 0,
+   "deint": true
+  },
+  {
+   "at": "Two hours",
+   "id": "d8345b7e",
+   "in": 1,
+   "deint": true
+  },
+  {
+   "at": "So dinner was yuca",
+   "id": "d8345b7e",
+   "in": 25,
+   "deint": true
+  },
+  {
+   "at": "Then cassava bread",
+   "id": "076c41aa",
+   "in": 2
+  },
+  {
+   "at": "Then they handed me monkey",
+   "id": "bd1841f1",
+   "in": 3
+  },
+  {
+   "at": "And honestly",
+   "id": "bd1841f1",
+   "in": 9
+  },
+  {
+   "at": "Back in the city",
+   "id": "d9fa4f74",
+   "in": 2,
+   "deint": true
+  },
+  {
+   "at": "In Quito",
+   "id": "8c1fa90c",
+   "in": 8,
+   "deint": true
+  },
+  {
+   "at": "And in the Amazon",
+   "id": "64abcda6",
+   "in": 1
+  },
+  {
+   "at": "They asked me to stay",
+   "id": "14c2ac44",
+   "in": 12
+  }
+ ]
+}

@@ -1,0 +1,972 @@
+{
+"T": {
+"b0": [
+0.0,
+8.28,
+8.53
+],
+"n1": [
+8.53,
+14.753,
+14.953
+],
+"n2": [
+14.953,
+22.43,
+22.68
+],
+"b1": [
+22.68,
+32.17,
+32.42
+],
+"b2": [
+32.42,
+39.92,
+40.17
+],
+"b3": [
+40.17,
+46.27,
+46.52
+],
+"n3": [
+46.52,
+51.303,
+51.503
+],
+"b4a": [
+51.503,
+53.653,
+53.703
+],
+"n4": [
+53.703,
+56.629,
+56.929
+],
+"b5": [
+56.929,
+64.929,
+65.279
+],
+"n5": [
+65.279,
+71.595,
+71.995
+],
+"end": [
+71.994626,
+75.19,
+75.19
+]
+},
+"shots": [
+[
+0.0,
+2.3,
+"V",
+"b_b0_0.mp4@0",
+"tall50",
+"",
+"b0"
+],
+[
+2.3,
+4.3,
+"V",
+"b_b0_0.mp4@2.3",
+"tall50",
+"z1.15",
+"b0"
+],
+[
+4.3,
+6.4,
+"P",
+"g_flag.jpg",
+50,
+"whip",
+"b0"
+],
+[
+6.4,
+8.53,
+"V",
+"b_b0_0.mp4@6.4",
+"tall50",
+"z1.24",
+"b0"
+],
+[
+8.53,
+10.84,
+"P",
+"bg_capitol.jpg",
+50,
+"whip title:this_is|BRIGITTE|GABRIEL",
+"n1"
+],
+[
+10.84,
+12.9,
+"P",
+"beirut_82.jpg",
+50,
+"whip tag:1975",
+"n1"
+],
+[
+12.9,
+14.95,
+"P",
+"beirut_82.jpg",
+40,
+"z1.25",
+"n1"
+],
+[
+14.95,
+17.12,
+"P",
+"marj_house.jpg",
+50,
+"whip",
+"n2"
+],
+[
+17.12,
+18.82,
+"P",
+"marj_house.jpg",
+45,
+"z1.25",
+"n2"
+],
+[
+18.82,
+20.75,
+"P",
+"g_shelter.jpg",
+50,
+"whip",
+"n2"
+],
+[
+20.75,
+22.68,
+"P",
+"g_shelter.jpg",
+50,
+"z1.2 title:seven_years|UNDER|GROUND",
+"n2"
+],
+[
+22.68,
+24.28,
+"P",
+"g_family.jpg",
+50,
+"whip",
+"b1"
+],
+[
+24.28,
+25.76,
+"P",
+"g_family.jpg",
+50,
+"z1.2",
+"b1"
+],
+[
+25.76,
+27.48,
+"P",
+"tv_legs.jpg",
+35,
+"whip",
+"b1"
+],
+[
+27.48,
+30.17,
+"P",
+"g_tvbattery.jpg",
+50,
+"whip",
+"b1"
+],
+[
+30.17,
+32.42,
+"V",
+"b_b1_0.mp4@0",
+"tall50",
+"whip",
+"b1"
+],
+[
+32.42,
+34.72,
+"V",
+"b_b2_0.mp4@0",
+"tall50",
+"whip",
+"b2"
+],
+[
+34.72,
+36.72,
+"P",
+"tv_1980.jpg",
+50,
+"whip",
+"b2"
+],
+[
+36.72,
+38.82,
+"V",
+"b_b2_0.mp4@4.3",
+"tall50",
+"z1.15",
+"b2"
+],
+[
+38.82,
+40.17,
+"P",
+"liberty_ny.jpg",
+50,
+"whip",
+"b2"
+],
+[
+40.17,
+42.33,
+"P",
+"g_family.jpg",
+50,
+"whip z1.25",
+"b3"
+],
+[
+42.33,
+44.42,
+"P",
+"marj_house.jpg",
+55,
+"whip",
+"b3"
+],
+[
+44.42,
+46.52,
+"P",
+"beirut_green.jpg",
+60,
+"whip",
+"b3"
+],
+[
+46.52,
+49.01,
+"P",
+"fence_1977.jpg",
+50,
+"whip",
+"n3"
+],
+[
+49.01,
+51.5,
+"P",
+"fence_1977.jpg",
+50,
+"z1.25",
+"n3"
+],
+[
+51.5,
+53.0,
+"V",
+"b_b4a_0.mp4@0",
+"tall50",
+"whip",
+"b4a"
+],
+[
+53.0,
+53.7,
+"P",
+"fence_1977.jpg",
+30,
+"",
+"b4a"
+],
+[
+53.7,
+55.32,
+"P",
+"g_flag.jpg",
+50,
+"whip",
+"n4"
+],
+[
+55.32,
+56.93,
+"P",
+"g_flag.jpg",
+50,
+"z1.25",
+"n4"
+],
+[
+56.93,
+58.93,
+"P",
+"liberty.jpg",
+50,
+"whip",
+"b5"
+],
+[
+58.93,
+60.63,
+"V",
+"hall.mp4@0",
+"tall50",
+"whip",
+"b5"
+],
+[
+60.63,
+62.83,
+"P",
+"g_plane.jpg",
+50,
+"whip",
+"b5"
+],
+[
+62.83,
+65.28,
+"P",
+"g_stairs.jpg",
+50,
+"whip shim",
+"b5"
+],
+[
+65.28,
+67.97,
+"P",
+"bg_capitol.jpg",
+50,
+"whip tag:1989",
+"n5"
+],
+[
+67.97,
+69.98,
+"P",
+"g_tvbattery.jpg",
+50,
+"whip",
+"n5"
+],
+[
+69.98,
+72.0,
+"P",
+"bg_capitol.jpg",
+50,
+"z1.2",
+"n5"
+],
+[
+71.99,
+75.19,
+"P",
+"liberty.jpg",
+50,
+"",
+"end"
+]
+],
+"caps": [
+[
+0.0,
+"I remember",
+"b0",
+null
+],
+[
+0.4,
+"they brought me",
+"b0",
+null
+],
+[
+1.14,
+"a little",
+"b0",
+null
+],
+[
+1.4899999999999998,
+"<span class=\"k\">American flag</span>",
+"b0",
+1.4
+],
+[
+1.86,
+"that I took",
+"b0",
+null
+],
+[
+2.8,
+"with me,",
+"b0",
+null
+],
+[
+3.15,
+"and I put",
+"b0",
+null
+],
+[
+3.66,
+"under my <span class=\"k\">pillow</span>",
+"b0",
+4.36
+],
+[
+5.34,
+"in my",
+"b0",
+null
+],
+[
+5.82,
+"<span class=\"k\">bomb shelter,</span>",
+"b0",
+5.82
+],
+[
+6.5,
+"that I would",
+"b0",
+null
+],
+[
+7.12,
+"sleep on",
+"b0",
+null
+],
+[
+7.6,
+"every night.",
+"b0",
+null
+],
+[
+11.67,
+"<span class=\"k\">civil war</span>",
+"n1",
+11.67
+],
+[
+12.09,
+"tore Lebanon",
+"n1",
+null
+],
+[
+12.59,
+"apart,",
+"n1",
+null
+],
+[
+12.969999999999999,
+"for <span class=\"k\">fifteen years.</span>",
+"n1",
+13.37
+],
+[
+14.972999999999999,
+"When she was <span class=\"k\">ten,</span>",
+"n2",
+15.453
+],
+[
+15.773,
+"an attack",
+"n2",
+null
+],
+[
+16.192999999999998,
+"destroyed",
+"n2",
+null
+],
+[
+16.633,
+"her family&rsquo;s <span class=\"k\">home.</span>",
+"n2",
+17.233
+],
+[
+17.573,
+"For the next",
+"n2",
+null
+],
+[
+18.512999999999998,
+"<span class=\"k\">seven years,</span>",
+"n2",
+18.512999999999998
+],
+[
+18.863,
+"they lived",
+"n2",
+null
+],
+[
+19.613,
+"in a <span class=\"k\">bomb shelter,</span>",
+"n2",
+19.853
+],
+[
+20.593,
+"eight feet",
+"n2",
+null
+],
+[
+22.7,
+"I remember",
+"b1",
+null
+],
+[
+23.36,
+"as a",
+"b1",
+null
+],
+[
+23.86,
+"<span class=\"k\">little girl,</span>",
+"b1",
+23.86
+],
+[
+24.36,
+"sitting in",
+"b1",
+null
+],
+[
+24.96,
+"a <span class=\"k\">bomb shelter,</span>",
+"b1",
+25.08
+],
+[
+25.310000000000002,
+"watching",
+"b1",
+null
+],
+[
+26.2,
+"<span class=\"k\">American television.</span>",
+"b1",
+26.2
+],
+[
+26.9,
+"My father",
+"b1",
+null
+],
+[
+28.02,
+"learned",
+"b1",
+null
+],
+[
+28.37,
+"that we can",
+"b1",
+null
+],
+[
+28.759999999999998,
+"operate a TV",
+"b1",
+null
+],
+[
+29.46,
+"on a <span class=\"k\">car battery,</span>",
+"b1",
+29.82
+],
+[
+30.259999999999998,
+"because we",
+"b1",
+null
+],
+[
+30.82,
+"didn&rsquo;t have",
+"b1",
+null
+],
+[
+31.18,
+"<span class=\"k\">electricity.</span>",
+"b1",
+31.18
+],
+[
+32.42,
+"And then",
+"b2",
+null
+],
+[
+32.78,
+"I would watch",
+"b2",
+null
+],
+[
+33.4,
+"on Wednesday night,",
+"b2",
+null
+],
+[
+34.22,
+"<span class=\"k\">Dallas,</span>",
+"b2",
+34.22
+],
+[
+35.38,
+"and on",
+"b2",
+null
+],
+[
+35.730000000000004,
+"Friday night,",
+"b2",
+null
+],
+[
+36.480000000000004,
+"<span class=\"k\">The Love Boat.</span>",
+"b2",
+36.480000000000004
+],
+[
+37.44,
+"And that was",
+"b2",
+null
+],
+[
+38.480000000000004,
+"my <span class=\"k\">window</span>",
+"b2",
+38.74
+],
+[
+39.2,
+"to America.",
+"b2",
+null
+],
+[
+40.17,
+"And I see",
+"b3",
+null
+],
+[
+41.39,
+"how people",
+"b3",
+null
+],
+[
+41.79,
+"lived,",
+"b3",
+null
+],
+[
+42.25,
+"and I thought,",
+"b3",
+null
+],
+[
+42.6,
+"why can&rsquo;t we",
+"b3",
+null
+],
+[
+43.59,
+"live like this?",
+"b3",
+null
+],
+[
+43.940000000000005,
+"Why don&rsquo;t we",
+"b3",
+null
+],
+[
+44.97,
+"have the",
+"b3",
+null
+],
+[
+45.33,
+"<span class=\"k\">freedom</span>",
+"b3",
+45.33
+],
+[
+45.68,
+"like this?",
+"b3",
+null
+],
+[
+46.540000000000006,
+"Then her <span class=\"k\">mother</span>",
+"n3",
+46.84
+],
+[
+47.02,
+"was badly",
+"n3",
+null
+],
+[
+47.480000000000004,
+"wounded,",
+"n3",
+null
+],
+[
+47.830000000000005,
+"and was taken",
+"n3",
+null
+],
+[
+48.620000000000005,
+"across the <span class=\"k\">border,</span>",
+"n3",
+49.1
+],
+[
+49.34,
+"to a hospital",
+"n3",
+null
+],
+[
+49.980000000000004,
+"in <span class=\"k\">Israel.</span>",
+"n3",
+50.24
+],
+[
+51.503,
+"I remember",
+"b4a",
+null
+],
+[
+52.003,
+"my first visit",
+"b4a",
+null
+],
+[
+52.883,
+"to <span class=\"k\">Israel.</span>",
+"b4a",
+53.043
+],
+[
+53.703,
+"It was there",
+"n4",
+null
+],
+[
+54.203,
+"that she was given",
+"n4",
+null
+],
+[
+54.843,
+"that little <span class=\"k\">flag.</span>",
+"n4",
+55.283
+],
+[
+57.169000000000004,
+"Even if",
+"b5",
+null
+],
+[
+57.549,
+"it&rsquo;s gonna be",
+"b5",
+null
+],
+[
+58.029,
+"my <span class=\"k\">last breath,</span>",
+"b5",
+58.229
+],
+[
+59.269000000000005,
+"I&rsquo;m gonna",
+"b5",
+null
+],
+[
+59.61900000000001,
+"make it",
+"b5",
+null
+],
+[
+59.96900000000001,
+"to <span class=\"k\">America.</span>",
+"b5",
+59.929
+],
+[
+60.429,
+"I wanna",
+"b5",
+null
+],
+[
+61.089,
+"experience",
+"b5",
+null
+],
+[
+61.439,
+"what it&rsquo;s like",
+"b5",
+null
+],
+[
+62.589,
+"to <span class=\"k\">matter</span>",
+"b5",
+62.809000000000005
+],
+[
+63.549,
+"as a",
+"b5",
+null
+],
+[
+63.989000000000004,
+"<span class=\"k\">human being.</span>",
+"b5",
+63.989000000000004
+],
+[
+65.29899999999999,
+"In <span class=\"k\">1989,</span>",
+"n5",
+65.459
+],
+[
+66.419,
+"she <span class=\"k\">made it.</span>",
+"n5",
+66.539
+],
+[
+67.439,
+"The girl",
+"n5",
+null
+],
+[
+67.78899999999999,
+"from the",
+"n5",
+null
+],
+[
+68.13899999999998,
+"bomb shelter",
+"n5",
+null
+],
+[
+68.499,
+"now lives",
+"n5",
+null
+],
+[
+69.09899999999999,
+"in the country",
+"n5",
+null
+],
+[
+69.639,
+"she used to watch",
+"n5",
+null
+],
+[
+70.359,
+"on a <span class=\"k\">car battery.</span>",
+"n5",
+70.65899999999999
+]
+],
+"DUR": 75.19
+}

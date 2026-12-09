@@ -1,0 +1,84 @@
+
+SELF-REVIEW  POV_HAIFA_V1.mp4  47.6s
+
+1. CONTACT SHEET -> projects\pov-haifa\_review\SHEET.jpg   (LOOK AT IT — framing, decapitation, overlapping text)
+
+2. CAPTIONS — read every line. If a line does not make sense, it is wrong.
+
+     0.0s  local-be9ee337887fb068  What message do you want to send to anyone that spreads hate? Love. Love for all. That's what our founder said. Love for all, hatred for none.
+     9.6s  local-be9ee337887fb068  And as a Muslim, do you hate other religions? I don hate anybody I said love for all I love everybody
+    16.0s  local-be9ee337887fb068  Because a lot of people seriously they think of Muslims they only think about the extremists what they see on the media And when they think of Jews th
+    27.7s  local-be9ee337887fb068  How do you see the future of the Middle East? I think the future depends on how we see each other and how we respect each other.
+    36.6s  local-be9ee337887fb068  And we can create peace among every people in this nation.
+    40.1s  local-be9ee337887fb068  I think as soon as we get together and get to know each other, I think we realize that we have something a lot in common.
+
+   53 captions, 0 flagged as possible ASR errors.
+
+2b. RENDERED CAPTIONS (52) — exactly what is on screen, in order:
+
+   01   0.12-1.04   What message
+   01   1.04-1.39   do you
+   01   1.39-2.03   want to send
+   01   2.03-2.45   to anyone
+   01   2.45-3.72   that spreads hate
+   01   4.81-6.71   Love / for all
+   01   6.71-7.11   That's what
+   01   7.11-8.09   our founder said
+   01   8.09-8.81   Love for all
+   01   8.81-9.63   hatred for none
+   02   0.12-1.07   And as a Muslim
+   02   1.07-1.47   do you
+   02   1.47-2.82   hate other religions
+   02   2.82-3.16   I DON'T HATE
+   02   3.16-4.08   anybody I said
+   02   4.08-4.70   love for all
+   02   4.70-6.36   I love everybody
+   03   0.12-1.08   Because a lot
+   03   1.08-2.26   of people
+   03   2.26-3.46   seriously they
+   03   3.46-4.30   think of Muslims
+   03   4.30-4.80   they only think
+   03   4.80-5.62   about the extremists
+   03   5.62-6.06   what they see
+   03   6.06-7.08   on the media
+   03   7.08-7.46   And when they
+   03   7.46-8.09   think of Jews
+   03   8.09-9.01   they think only
+   03   9.01-10.15  what they see
+   03  10.15-10.45  on the media
+   03  10.45-11.15  We are more alike
+   03  11.15-11.68  than different
+   04   0.12-0.51   How do you
+   04   0.51-1.05   see the future
+   04   1.05-1.92   of the Middle East
+   04   2.74-3.22   I think
+   04   3.22-5.57   the future depends
+   04   5.57-6.39   on how we
+   04   6.39-7.21   see each other
+   04   7.21-7.98   and how we
+   04   7.98-8.92   respect each other
+   05   0.12-1.45   And we can create peace
+   05   1.45-2.60   among every people
+   05   2.60-3.46   in this nation
+   06   0.12-0.82   I think as soon
+   06   0.82-1.97   as we get
+   06   1.97-2.89   together and get
+   06   2.89-4.15   to know each other
+   06   4.15-4.43   I think
+   06   4.43-5.32   we realize that
+   06   5.32-6.04   we have something
+   06   6.04-7.46   a lot in common
+
+   52 rendered captions, 0 flagged.
+
+3. BOUNDARY + AUDIO VERIFICATION
+  01  local-be9ee337887fb068 44.183->53.81  clean
+  02  local-be9ee337887fb068 88.362->94.742  clean
+  03  local-be9ee337887fb068 95.183->106.858
+        ends mid-thought on "different" — next spoken word is "because" at 106.88 (0.02s later)
+  04  local-be9ee337887fb068 25.121->34.06  clean
+  05  local-be9ee337887fb068 40.62->44.1  clean
+  06  local-be9ee337887fb068 1.004->8.48  clean
+1 issue(s) — FIX BEFORE SENDING.
+
+DO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.

@@ -1,0 +1,570 @@
+{
+  "built": "2026-11-21T13:52:53.244Z",
+  "total_s": 66.24,
+  "out": "POV_NIGERIA_V1.mp4",
+  "layout": "vertical",
+  "title": "HE IS FROM NIGERIA 🇳🇬\nAND LIVES IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-ec0eb48f2d6e1895",
+      0.242,
+      6.479,
+      0.5,
+      "Hey, excuse me. Sorry, brother. Are you from Israel? No, actually I'm Nigerian.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      6.442,
+      10.332,
+      0.5,
+      "Oh, nice to meet you. Nice to meet you. How long have you been in Israel for? Since 2010.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      10.641,
+      12.96,
+      0.5,
+      "Wow, and are you Jewish? No, I'm a Christian.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      12.881,
+      16.609,
+      0.5,
+      "And even though you're a Christian, what is it like being in Israel? It is amazing.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      16.54,
+      19.339,
+      0.5,
+      "You feel safe as a Christian in Israel? Very, very safe.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      19.46,
+      29.5,
+      0.5,
+      "A lot of people don't know that in Israel you can be Christian and it's safe. Well, that's their problem because as a Christian, I feel very safe. And I believe that a lot of my Christian brothers here share the same sentiment.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      52.66,
+      62.165,
+      0.5,
+      "And today, were you surprised to see this gay pride festival? I wasn surprised because I know Israel is a place where you free There is democracy here freedom to do anything",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      71.17,
+      84.63,
+      0.5,
+      "what's their favorite part about Israel? My favorite part, first of all, is the security. Israel doesn't care if you're black, if you're white. It doesn't matter who you are. You're secure, first of all. And also the love and the acceptance from every person.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      84.591,
+      88.772,
+      0.5,
+      "everybody you meet in the street ask for directions with a smile really they help you",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      110.473,
+      112.77,
+      0.5,
+      "You don't feel any racism in Israel as a Christian?",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      112.692,
+      118.58,
+      0.5,
+      "As a Christian, no. Really? If I feel racism, it's an individual thing. Not because I'm a Christian.",
+      null,
+      {}
+    ],
+    [
+      "local-ec0eb48f2d6e1895",
+      119.371,
+      121.567,
+      0.5,
+      "Amazing, bro. Nice to meet you. Thank you very much.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"}],10,false,null,null,null,[\"Nigerian\",\"2010\",\"Christian\",\"amazing\",\"safe\",\"problem\",\"free\",\"democracy\",\"security\",\"white\",\"love\",\"smile\",\"racism\",\"meet you\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.69,
+      "text": "Hey"
+    },
+    {
+      "beat": "01",
+      "at": 1.69,
+      "to": 2.63,
+      "text": "excuse me\nSorry"
+    },
+    {
+      "beat": "01",
+      "at": 2.63,
+      "to": 3.52,
+      "text": "brother"
+    },
+    {
+      "beat": "01",
+      "at": 3.52,
+      "to": 4.58,
+      "text": "Are you from Israel"
+    },
+    {
+      "beat": "01",
+      "at": 4.58,
+      "to": 6.237,
+      "text": "No actually I'm Nigerian"
+    },
+    {
+      "beat": "02",
+      "at": 0.08,
+      "to": 1.36,
+      "text": "Oh nice to meet you"
+    },
+    {
+      "beat": "02",
+      "at": 1.36,
+      "to": 1.83,
+      "text": "How long have you"
+    },
+    {
+      "beat": "02",
+      "at": 1.83,
+      "to": 2.82,
+      "text": "been in Israel for"
+    },
+    {
+      "beat": "02",
+      "at": 2.82,
+      "to": 3.83,
+      "text": "Since 2010"
+    },
+    {
+      "beat": "03",
+      "at": 0.12,
+      "to": 0.45,
+      "text": "Wow"
+    },
+    {
+      "beat": "03",
+      "at": 0.45,
+      "to": 1.42,
+      "text": "and are you Jewish"
+    },
+    {
+      "beat": "03",
+      "at": 1.42,
+      "to": 2.319,
+      "text": "No I'm a Christian"
+    },
+    {
+      "beat": "04",
+      "at": 0.04,
+      "to": 0.56,
+      "text": "And even though"
+    },
+    {
+      "beat": "04",
+      "at": 0.56,
+      "to": 1.23,
+      "text": "you're a Christian"
+    },
+    {
+      "beat": "04",
+      "at": 1.23,
+      "to": 1.55,
+      "text": "what is it"
+    },
+    {
+      "beat": "04",
+      "at": 1.55,
+      "to": 2.78,
+      "text": "like being in Israel"
+    },
+    {
+      "beat": "04",
+      "at": 2.78,
+      "to": 3.649,
+      "text": "It is amazing"
+    },
+    {
+      "beat": "05",
+      "at": 0.05,
+      "to": 0.72,
+      "text": "You feel safe"
+    },
+    {
+      "beat": "05",
+      "at": 0.72,
+      "to": 1.25,
+      "text": "as a Christian"
+    },
+    {
+      "beat": "05",
+      "at": 1.25,
+      "to": 2.12,
+      "text": "in Israel\nVery"
+    },
+    {
+      "beat": "05",
+      "at": 2.12,
+      "to": 2.73,
+      "text": "very safe"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.64,
+      "text": "A lot of people"
+    },
+    {
+      "beat": "06",
+      "at": 0.64,
+      "to": 0.93,
+      "text": "don't know"
+    },
+    {
+      "beat": "06",
+      "at": 0.93,
+      "to": 1.49,
+      "text": "that in Israel"
+    },
+    {
+      "beat": "06",
+      "at": 1.49,
+      "to": 2.46,
+      "text": "you can be Christian"
+    },
+    {
+      "beat": "06",
+      "at": 2.46,
+      "to": 3.32,
+      "text": "and it's safe"
+    },
+    {
+      "beat": "06",
+      "at": 3.32,
+      "to": 4.33,
+      "text": "Well that's their problem"
+    },
+    {
+      "beat": "06",
+      "at": 4.33,
+      "to": 5.32,
+      "text": "because as a Christian"
+    },
+    {
+      "beat": "06",
+      "at": 5.32,
+      "to": 6.1,
+      "text": "I feel very safe"
+    },
+    {
+      "beat": "06",
+      "at": 6.1,
+      "to": 6.58,
+      "text": "And I believe"
+    },
+    {
+      "beat": "06",
+      "at": 6.58,
+      "to": 7.03,
+      "text": "that a lot"
+    },
+    {
+      "beat": "06",
+      "at": 7.03,
+      "to": 7.77,
+      "text": "of my Christian"
+    },
+    {
+      "beat": "06",
+      "at": 7.77,
+      "to": 8.98,
+      "text": "brothers here share"
+    },
+    {
+      "beat": "06",
+      "at": 8.98,
+      "to": 10.02,
+      "text": "the same sentiment"
+    },
+    {
+      "beat": "07",
+      "at": 0.08,
+      "to": 0.83,
+      "text": "And today were you"
+    },
+    {
+      "beat": "07",
+      "at": 0.83,
+      "to": 1.51,
+      "text": "surprised to see"
+    },
+    {
+      "beat": "07",
+      "at": 1.51,
+      "to": 2.8,
+      "text": "this gay pride festival"
+    },
+    {
+      "beat": "07",
+      "at": 3.56,
+      "to": 4.88,
+      "text": "I wasn surprised because"
+    },
+    {
+      "beat": "07",
+      "at": 4.88,
+      "to": 5.54,
+      "text": "I know Israel"
+    },
+    {
+      "beat": "07",
+      "at": 5.54,
+      "to": 6.08,
+      "text": "is a place"
+    },
+    {
+      "beat": "07",
+      "at": 6.08,
+      "to": 7.24,
+      "text": "where you free"
+    },
+    {
+      "beat": "07",
+      "at": 7.24,
+      "to": 8.12,
+      "text": "There is democracy"
+    },
+    {
+      "beat": "07",
+      "at": 8.12,
+      "to": 8.59,
+      "text": "here freedom"
+    },
+    {
+      "beat": "07",
+      "at": 8.59,
+      "to": 9.505,
+      "text": "to do anything"
+    },
+    {
+      "beat": "08",
+      "at": 0.12,
+      "to": 0.81,
+      "text": "what's their favorite"
+    },
+    {
+      "beat": "08",
+      "at": 0.81,
+      "to": 2.08,
+      "text": "part about Israel"
+    },
+    {
+      "beat": "08",
+      "at": 2.08,
+      "to": 2.97,
+      "text": "My favorite part"
+    },
+    {
+      "beat": "08",
+      "at": 2.97,
+      "to": 3.55,
+      "text": "first of all"
+    },
+    {
+      "beat": "08",
+      "at": 3.55,
+      "to": 4.98,
+      "text": "is the security"
+    },
+    {
+      "beat": "08",
+      "at": 4.98,
+      "to": 5.97,
+      "text": "Israel doesn't care"
+    },
+    {
+      "beat": "08",
+      "at": 5.97,
+      "to": 6.7,
+      "text": "if you're black"
+    },
+    {
+      "beat": "08",
+      "at": 6.7,
+      "to": 7.76,
+      "text": "if you're white"
+    },
+    {
+      "beat": "08",
+      "at": 7.76,
+      "to": 8.29,
+      "text": "It doesn't matter"
+    },
+    {
+      "beat": "08",
+      "at": 8.29,
+      "to": 9.08,
+      "text": "who you are"
+    },
+    {
+      "beat": "08",
+      "at": 9.08,
+      "to": 9.71,
+      "text": "You're secure"
+    },
+    {
+      "beat": "08",
+      "at": 9.71,
+      "to": 10.32,
+      "text": "first of all"
+    },
+    {
+      "beat": "08",
+      "at": 10.32,
+      "to": 11.31,
+      "text": "And also the love"
+    },
+    {
+      "beat": "08",
+      "at": 11.31,
+      "to": 12.09,
+      "text": "and the acceptance"
+    },
+    {
+      "beat": "08",
+      "at": 12.09,
+      "to": 13.46,
+      "text": "from every person"
+    },
+    {
+      "beat": "09",
+      "at": 0.08,
+      "to": 0.72,
+      "text": "everybody you meet"
+    },
+    {
+      "beat": "09",
+      "at": 0.72,
+      "to": 1.21,
+      "text": "in the street"
+    },
+    {
+      "beat": "09",
+      "at": 1.21,
+      "to": 2.35,
+      "text": "ask for directions"
+    },
+    {
+      "beat": "09",
+      "at": 2.35,
+      "to": 3.29,
+      "text": "with a smile"
+    },
+    {
+      "beat": "09",
+      "at": 3.29,
+      "to": 4.142,
+      "text": "really they help you"
+    },
+    {
+      "beat": "10",
+      "at": 0.22,
+      "to": 0.75,
+      "text": "don't feel any"
+    },
+    {
+      "beat": "10",
+      "at": 0.75,
+      "to": 1.55,
+      "text": "racism in Israel"
+    },
+    {
+      "beat": "10",
+      "at": 1.55,
+      "to": 2.297,
+      "text": "as a Christian"
+    },
+    {
+      "beat": "11",
+      "at": 0.68,
+      "to": 1.56,
+      "text": "no\nReally"
+    },
+    {
+      "beat": "11",
+      "at": 1.56,
+      "to": 2.73,
+      "text": "If I feel racism"
+    },
+    {
+      "beat": "11",
+      "at": 2.73,
+      "to": 4.28,
+      "text": "it's an individual thing"
+    },
+    {
+      "beat": "11",
+      "at": 4.28,
+      "to": 4.87,
+      "text": "Not because"
+    },
+    {
+      "beat": "11",
+      "at": 4.87,
+      "to": 5.81,
+      "text": "I'm a Christian"
+    },
+    {
+      "beat": "12",
+      "at": 0.12,
+      "to": 0.94,
+      "text": "Amazing bro"
+    },
+    {
+      "beat": "12",
+      "at": 0.94,
+      "to": 1.58,
+      "text": "Nice to meet you"
+    },
+    {
+      "beat": "12",
+      "at": 1.58,
+      "to": 2.196,
+      "text": "Thank you very much"
+    }
+  ]
+}

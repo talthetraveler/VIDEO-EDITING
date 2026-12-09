@@ -1,0 +1,72 @@
+{
+ "name": "interaction-egypt-borat-welcome",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A Borat-style welcome at a Bedouin home in Egypt: 'Hello, my name is Borat. This is my home. Enter, please', a walk in through the wall, then the goat house tour ('this is the home for the goat. Enter. Very nice.'). Stops before the money talk. UNSURE: from the picture and the audio alone it is not certain which of the men delivers the Borat line (the card said the Bedouin; the man in the blue shirt performs for the camera), so the title does not say who.",
+ "title": "Hello, my name is Borat. This is my home. Enter, please. 🇪🇬",
+ "title_lines": [
+  "\"Hello, my name is Borat. This is my",
+  "home. Enter, please.\""
+ ],
+ "title_options": [
+  "pov: a Bedouin in Egypt welcomes you into his home 🇪🇬",
+  "the most Borat welcome I've ever had 🇪🇬",
+  "He showed me his two houses. One was for the goat 🇪🇬"
+ ],
+ "post_caption": "This is the home for the goat. Enter. Very nice.",
+ "flag": "egypt",
+ "src": {
+  "0492": "A:/COPY 12/Egypt/iCloud Photos/IMG_0492.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0492",
+   "in": 3.1,
+   "out": 11.6,
+   "why": "hook: the Borat welcome, host with a baby grinning beside him; first word on frame one",
+   "say": [
+    "Ready?",
+    "~Yeah.",
+    "Hello,",
+    "my name is Borat.",
+    "This is my home.",
+    "Enter, please.",
+    "Welcome, welcome.",
+    "That's my home."
+   ]
+  },
+  {
+   "clip": "0492",
+   "in": 11.6,
+   "out": 14.0,
+   "why": "he walks in through the hole in the wall. Silent beat; the rest of the dead stretch is cut",
+   "say": []
+  },
+  {
+   "clip": "0492",
+   "in": 17.5,
+   "out": 32.35,
+   "why": "the goat-house tour in broken English, kept word for word; ends on 'Very nice.' before the money talk",
+   "say": [
+    "This is for God.",
+    "This for the goat.",
+    "The goat make the poop.",
+    "Yes.",
+    "Oh, here",
+    "and another home.",
+    "Another home here.",
+    "You have the two homes?",
+    "Yes. This one,",
+    "only goat. Only goat.",
+    "This is the home",
+    "for the goat.",
+    "Entry.",
+    "Very nice."
+   ]
+  }
+ ]
+}

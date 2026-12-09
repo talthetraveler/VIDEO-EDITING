@@ -37,7 +37,7 @@ if (has("--resolve")) {
   console.log(`  folder_id : ${d.folderId}`);
   console.log(`  account_id: ${d.accountId}`);
   console.log(`  contains  : ${existing.length} file(s)`);
-  for (const f of existing.slice(0, 20)) console.log(`      - ${f.name}`);
+  for (const f of (process.env.FRAMEIO_LIST_ALL ? existing : existing.slice(0, 20))) console.log(`      - ${f.name}`);
   process.exit(0);
 }
 

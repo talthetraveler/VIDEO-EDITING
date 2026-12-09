@@ -1,0 +1,7 @@
+Two levelled flat beds from Tal's Drive library, joined at 55.3 s (the A: drive is offline 2026-12-07, so both are copies of beds already levelled for other stories):
+ 0-55.6 s  Jordy/Theme (From _Eternal Sunshine of the Spotless Mind__Score) 4.mp3 - copied from ai-story-damascus-torah/v1/sfx/music_lo_flat.wav.
+           Why: a soft, hopeful piano theme under the childhood in Swat, the BBC diary and the ban; no drums to fight the voice.
+ 55.3 s-   Inspiring/THANK YOU - INSTRUMENTAL - Tyler, The Creator.mp3 (Demucs no_vocals stem) - copied from ai-story-hatzalah-medic/v1/sfx/music_lo_flat.wav.
+           Why: a warm, rising beat for the turn ("she decided to fight even harder") through the UN, the Fund, the Nobel and the close.
+ The switch sits inside the near-silence MUSIC_CUES drop (n7-n10, the shooting), so no one hears a song change; music_lo.wav is the
+ joined bed (89.5 s bed + 55.3 s = 144.8 s, longer than the film); musicshape.py keeps it as music_lo_flat.wav on its first run.

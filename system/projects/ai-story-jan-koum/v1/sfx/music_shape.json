@@ -1,0 +1,34 @@
+{
+ "flat_md5": "982f053357554bdaf2dca87739481200",
+ "out_md5": "8bc13cd61fdd54f0bee50d7234f144dd",
+ "cues": [
+  [
+   "boom",
+   "h2@Jan"
+  ],
+  [
+   "thin",
+   "n1",
+   "n5.end"
+  ],
+  [
+   "drop",
+   "n6@lost",
+   "n7.end"
+  ],
+  [
+   "return",
+   "n8",
+   0
+  ],
+  [
+   "boom",
+   "n10@door"
+  ],
+  [
+   "cut",
+   "n13.end"
+  ]
+ ],
+ "auto": true
+}

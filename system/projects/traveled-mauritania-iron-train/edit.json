@@ -1,0 +1,138 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/De93WpLtWzO.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "ss": 1.0,
+   "dur": 2.13,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "HOOK, moving: drone over the iron ore train in the Sahara",
+   "overlay": "overlay.png"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104603_0564_D.mp4",
+   "ss": 2.7,
+   "dur": 0.74,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "Tal smiling on the ore pile"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0170.MP4",
+   "ss": 1.7,
+   "dur": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "rider in blue scarf and goggles"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0179.MP4",
+   "ss": 1.2,
+   "dur": 0.66,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the train curving away"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102849_0542_D.MP4",
+   "ss": 2.7,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.3,
+   "y": 0.5,
+   "why": "man on the wagon"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103551_0555_D.mp4",
+   "ss": 2.7,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "men on the wagon ahead"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103811_0557_D.MP4",
+   "ss": 2.7,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "wagon with riders"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316110021_0569_D.mp4",
+   "ss": 5.7,
+   "dur": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "a single wagon in the desert"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103254_0551_D.mp4",
+   "ss": 3.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "Tal crouching with a rider on the ore"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103240_0550_D.mp4",
+   "ss": 2.7,
+   "dur": 0.7,
+   "zoom": 1,
+   "x": 0.45,
+   "y": 0.5,
+   "why": "Tal smiling on the wagon"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0185.MP4",
+   "ss": 1.7,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "goggles and hood"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103027_0548_D.mp4",
+   "ss": 2.7,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.45,
+   "y": 0.5,
+   "why": "the train stretching ahead"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102605_0538_D.MP4",
+   "ss": 4.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the group on the wagon"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102518_0537_D.MP4",
+   "ss": 14.7,
+   "dur": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "men sitting on the wagon"
+  }
+ ]
+}

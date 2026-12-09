@@ -1,0 +1,114 @@
+{
+ "name": "interaction-indonesia-eid-family",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "flag": "indonesia",
+ "why_this_one": "A family home on Eid: the door greeting, 'Alhamdulillah, how are you', the relatives wondering how far America is, the old man's 'America! Wow!', and 'I'm so happy to meet your family'.",
+ "title": "a stranger family in Indonesia pulled me into their home on Eid",
+ "title_lines": [
+  "a stranger family in Indonesia",
+  "pulled me into their home on Eid"
+ ],
+ "title_options": [
+  "pov: a family you have never met invites you in for Eid in Indonesia 🇮🇩",
+  "he heard I was from America: 'Wow!'"
+ ],
+ "post_caption": "Eid at a stranger's house in Indonesia.",
+ "src": {
+  "5434": "A:/COPY 12/indonesia/phone clips/IMG_5434.MP4",
+  "5446": "A:/COPY 12/indonesia/phone clips/IMG_5446.MP4",
+  "1713": "A:/COPY 12/indonesia/sony clips/C1713.MP4",
+  "1682": "A:/COPY 12/indonesia/sony clips/C1682.MP4",
+  "1635": "A:/COPY 12/indonesia/sony clips/C1635.MP4"
+ },
+ "beats": [
+  {
+   "clip": "5434",
+   "in": 0.0,
+   "out": 6.25,
+   "why": "hook: the woman at the door, 'Hello! ... Oh, hello bro!'",
+   "say": [
+    "Hello!",
+    "Hello!",
+    "Your family...",
+    "Oh, hello bro!"
+   ]
+  },
+  {
+   "clip": "5446",
+   "in": 0.0,
+   "out": 3.95,
+   "why": "Tal on the floor with a plate: 'Alhamdulillah. How are you?'",
+   "say": [
+    "Alhamdulillah.",
+    "How are you? Okay?"
+   ]
+  },
+  {
+   "clip": "5446",
+   "in": 10.9,
+   "out": 14.5,
+   "why": "'Baik, baik. Come.' (good, good, come)",
+   "say": [
+    "Baik, baik. Baik.",
+    "Come."
+   ]
+  },
+  {
+   "clip": "1713",
+   "in": 0.0,
+   "out": 9.3,
+   "why": "the relatives work out where he is from: 'Very far. America. No, USA. Indonesia.' (04-11, another room)",
+   "say": [
+    "Very far.",
+    "He in America. USA.",
+    "No, USA. Indonesia."
+   ]
+  },
+  {
+   "clip": "1682",
+   "in": 0.0,
+   "out": 3.6,
+   "why": "the old man: 'America! Wow!' (04-11 shop scene, same trip)",
+   "say": [
+    "America!"
+   ]
+  },
+  {
+   "clip": "1682",
+   "in": 8.3,
+   "out": 12.85,
+   "why": "'Wow, good, good, thank you'",
+   "say": [
+    "Wow, good, good,",
+    "thank you."
+   ]
+  },
+  {
+   "clip": "1635",
+   "in": 36.85,
+   "out": 41.65,
+   "why": "the farewell: 'I am so happy to meet your family. Thank you so much.' Cut before the 'Mary' line",
+   "say": [
+    "I am so happy",
+    "to meet your family.",
+    "Thank you so much.",
+    "It's okay?"
+   ]
+  },
+  {
+   "clip": "1635",
+   "in": 68.78,
+   "out": 72.95,
+   "why": "end on the warmest second: 'I'm very happy now. So happy.' Cut before the bye-bye tail",
+   "say": [
+    "I'm very happy now.",
+    "So happy.",
+    "Thank you so much."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "name": "interaction-indonesia-kids-promise",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "flag": "indonesia",
+ "why_this_one": "Three kids at Bromo made him promise to visit; the same boys at a Jakarta dinner, in a car, saying I love you. Raw clips only, no voiceover.",
+ "title": "three kids in Indonesia made me promise to visit them, so I did",
+ "title_lines": [
+  "three kids in Indonesia made me",
+  "promise to visit them, so I did"
+ ],
+ "title_options": [
+  "pov: three kids in Indonesia make you promise to visit them 🇮🇩",
+  "the kids who made me promise to come back"
+ ],
+ "post_caption": "They made me promise to come back. I did.",
+ "src": {
+  "4563": "A:/COPY 12/indonesia/sony clips/IMG_4563.MP4",
+  "5853": "A:/COPY 12/indonesia/phone clips/IMG_5853.MP4",
+  "5830": "A:/COPY 12/indonesia/phone clips/IMG_5830.MP4",
+  "5872": "A:/COPY 12/indonesia/phone clips/IMG_5872.MP4",
+  "5855": "A:/COPY 12/indonesia/phone clips/IMG_5855.MP4",
+  "5793": "A:/COPY 12/indonesia/phone clips/IMG_5793.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4563",
+   "in": 0.0,
+   "out": 6.0,
+   "why": "hook: a boy in a red jeep window, 'See you in Jakarta!' on the first frame",
+   "say": [
+    "See you in Jakarta!",
+    "See you in Jakarta!",
+    "Bye bye!",
+    "See you in Jakarta!"
+   ]
+  },
+  {
+   "clip": "4563",
+   "in": 20.98,
+   "out": 27.15,
+   "why": "the promise: 'I promise you have to meet me... I promise!' (speaker not certain, UNSURE). Runs to the end of the clip",
+   "say": [
+    "See you in Jakarta!",
+    "I promise you",
+    "have to meet me!",
+    "I promise you!",
+    "Don't worry!",
+    "I promise!",
+    "I'm so happy to message you!"
+   ]
+  },
+  {
+   "clip": "5853",
+   "in": 0.0,
+   "out": 3.8,
+   "why": "Jakarta: the boy is back beside him, peace sign, then the family table"
+  },
+  {
+   "clip": "5830",
+   "in": 5.35,
+   "out": 8.7,
+   "why": "the boy eats noodles, 'come on, you got it'",
+   "say": [
+    "Come on,",
+    "you got it."
+   ]
+  },
+  {
+   "clip": "5872",
+   "in": 4.6,
+   "out": 8.3,
+   "why": "cheek to cheek in the car, 'I love you too'",
+   "say": [
+    "I love you too."
+   ]
+  },
+  {
+   "clip": "5855",
+   "in": 1.7,
+   "out": 4.2,
+   "why": "the boy, hand at his mouth: 'I love you!'",
+   "say": [
+    "I love you!",
+    "I love you!"
+   ]
+  },
+  {
+   "clip": "5793",
+   "in": 0.0,
+   "out": 3.0,
+   "why": "closer: both grinning at the camera"
+  }
+ ]
+}

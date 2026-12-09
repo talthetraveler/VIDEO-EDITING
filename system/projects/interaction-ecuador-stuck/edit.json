@@ -1,0 +1,106 @@
+{
+ "name": "interaction-ecuador-stuck",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The bad news, said live, then the driver in the river and the boat free again.",
+ "deint": true,
+ "title": "pov: your boat gets stuck in the middle of the Amazon 🇪🇨",
+ "title_lines": [
+  "pov: your boat gets stuck",
+  "in the middle of the Amazon"
+ ],
+ "title_options": [
+  "pov: your boat gets stuck in the middle of the Amazon 🇪🇨",
+  "I got some bad news 🇪🇨",
+  "stuck on a branch in the Amazon 🇪🇨"
+ ],
+ "post_caption": "I got some bad news.",
+ "flag": "ecuador",
+ "src": {
+  "00016": "A:/COPY 12/Ecuador/sony videos/00016 (1).MTS",
+  "00017": "A:/COPY 12/Ecuador/sony videos/00017 (1).MTS",
+  "00018": "A:/COPY 12/Ecuador/sony videos/00018 (1).MTS"
+ },
+ "beats": [
+  {
+   "clip": "00016",
+   "in": 0.0,
+   "out": 17.72,
+   "why": "the bad news and the branch, stops at 'this could be bad'; everything about the tribe after it is out",
+   "say": [
+    "I got some bad news",
+    "We just got stuck right now",
+    "I mean, we're in the middle\\nof the Amazon jungle",
+    "and we're stuck on this branch",
+    "right here in the water",
+    "So I guess we're gonna\\nhave to push the boat down",
+    "We put the motor up",
+    "but I mean, wow",
+    "~this is",
+    "this could be bad"
+   ]
+  },
+  {
+   "clip": "00016",
+   "in": 45.13,
+   "out": 49.35,
+   "nocap": true,
+   "why": "his own Spanish, he goes to help",
+   "highpass": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "00017",
+   "in": 14.5,
+   "out": 23.0,
+   "nocap": true,
+   "why": "the driver in the water pushing"
+  },
+  {
+   "clip": "00018",
+   "in": 16.3,
+   "out": 26.5,
+   "why": "free",
+   "say": [
+    "All right, let's go",
+    "We got through that part",
+    "and we got another\\n8-hour journey",
+    "to our destination",
+    "Woo! Let's go"
+   ]
+  }
+ ],
+ "fix": {
+  "Alright": "All right"
+ },
+ "extra": [
+  {
+   "clip": "00016",
+   "t0": 45.35,
+   "t1": 46.1,
+   "text": "Okay, let's go"
+  },
+  {
+   "clip": "00016",
+   "t0": 46.15,
+   "t1": 47.5,
+   "text": "Do you need help?"
+  },
+  {
+   "clip": "00016",
+   "t0": 47.55,
+   "t1": 48.1,
+   "text": "Yes?"
+  },
+  {
+   "clip": "00016",
+   "t0": 48.15,
+   "t1": 49.2,
+   "text": "Let's go, I'm going"
+  }
+ ]
+}

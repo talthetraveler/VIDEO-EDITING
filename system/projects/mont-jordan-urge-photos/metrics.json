@@ -1,0 +1,32 @@
+{
+ "total": 11.73,
+ "cuts": [
+  0.0,
+  2.73,
+  4.73,
+  5.23,
+  5.73,
+  6.23,
+  6.73,
+  7.23,
+  7.73,
+  8.23,
+  8.73,
+  9.73,
+  11.73
+ ],
+ "beats": [
+  " 0 KEEP C0010.MP4@0.1 2.73s luma 128 lap 58 SOFT hdr False | OPENER: sun setting over the Petra mountains (Tal: people or crazy nature, not a jeep or a sign)",
+  " 1 KEEP C0058.MP4@2.2 2.00s luma 142 lap 305 hdr False | the face beat: Tal at the Treasury (smiling, sunglasses on head), DYk has a selfie here; hook text on until 5.5 s (reference text lasts to 5.6 s, photos start 5.47 s)",
+  " 2 KEEP DSC02903.JPG@0 0.50s luma 113 lap 836 hdr False | Treasury, vertical, lone figure",
+  " 3 KEEP DSC02945.JPG@0 0.50s luma 107 lap 560 hdr False | the Siq, light in the gap",
+  " 4 KEEP DSC02950.JPG@0 0.50s luma 116 lap 490 hdr False | Wadi Rum, a figure on the rock (landscape: 3:2 band)",
+  " 5 KEEP DSC03004.JPG@0 0.50s luma 91 lap 541 hdr False | Um Fruth arch, figure beneath",
+  " 6 KEEP DSC02922.JPG@0 0.50s luma 104 lap 622 hdr False | the handpan player in front of the Treasury, close",
+  " 7 KEEP DSC02930.JPG@0 0.50s luma 116 lap 695 hdr False | Tal on the rock, Treasury behind (red tee, same day as C0058)",
+  " 8 KEEP DSC02972.JPG@0 0.50s luma 129 lap 371 hdr False | smiling elder in the wadi (portrait)",
+  " 9 KEEP DSC03010.JPG@0 0.50s luma 133 lap 169 hdr False | camels and the sun going down (landscape: band)",
+  "10 KEEP DSC02935.JPG@0 1.00s luma 117 lap 567 hdr False | Tal arms out, the Treasury behind: slower, the gear change before the end",
+  "11 KEEP DSC03009.JPG@0 2.00s luma 117 lap 169 hdr False | sunrise over the camels: the held last frame (DYk ends on the Treasury, held)"
+ ]
+}

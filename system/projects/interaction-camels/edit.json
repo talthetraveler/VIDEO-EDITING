@@ -1,0 +1,160 @@
+{
+ "name": "interaction-camels",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: you sell your glasses for 2 camels in Jordan 🇯🇴",
+ "title_lines": [
+  "pov: you sell your glasses",
+  "for 2 camels in Jordan"
+ ],
+ "title_options": [
+  "pov: you sell your glasses for 2 camels in Jordan 🇯🇴",
+  "how much are your glasses? 🇯🇴",
+  "pov: you are a tourist in Petra, Jordan 🇯🇴"
+ ],
+ "post_caption": "Two camels. Final price.",
+ "title_y": 262,
+ "title_hold": 0,
+ "beats": [
+  {
+   "clip": "0264",
+   "in": 1.88,
+   "out": 5.4,
+   "x": 0.5,
+   "why": "opens on the question itself, his finger at his glasses and the boy already smiling. The whip before it (0-1.8 s) is dropped"
+  },
+  {
+   "clip": "0264",
+   "in": 6.55,
+   "out": 9.0,
+   "x": 0.5,
+   "why": "the boy answers with his fingers and Tal holds up two: reaction, not talk"
+  },
+  {
+   "clip": "0264",
+   "in": 18.15,
+   "out": 25.3,
+   "x": 0.5,
+   "why": "the real exchange: how much cost you this, two camels"
+  },
+  {
+   "clip": "0264",
+   "in": 30.33,
+   "out": 32.0,
+   "x": 0.5,
+   "why": "he repeats the price to the woman, setting up her laugh"
+  },
+  {
+   "clip": "0264",
+   "in": 33.6,
+   "out": 38.4,
+   "x": 0.5,
+   "why": "her face and the boy looking up laughing: the half second after the line"
+  },
+  {
+   "clip": "0264",
+   "in": 40.35,
+   "out": 48.65,
+   "x": 0.5,
+   "why": "laugh carries into the haggle-down joke, one leg of the camel, milk; they walk off, a real ending but the picture is the weakest part"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "0264",
+   "t0": 2.0,
+   "t1": 3.25,
+   "text": "You want my glasses?"
+  },
+  {
+   "clip": "0264",
+   "t0": 3.5,
+   "t1": 4.2,
+   "text": "I give you"
+  },
+  {
+   "clip": "0264",
+   "t0": 4.25,
+   "t1": 5.25,
+   "text": "two camel"
+  },
+  {
+   "clip": "0264",
+   "t0": 7.72,
+   "t1": 8.4,
+   "text": "Two camel"
+  },
+  {
+   "clip": "0264",
+   "t0": 18.25,
+   "t1": 19.2,
+   "text": "I don't understand"
+  },
+  {
+   "clip": "0264",
+   "t0": 19.5,
+   "t1": 20.8,
+   "text": "How much cost you this?"
+  },
+  {
+   "clip": "0264",
+   "t0": 21.0,
+   "t1": 21.65,
+   "text": "This?"
+  },
+  {
+   "clip": "0264",
+   "t0": 23.0,
+   "t1": 23.7,
+   "text": "Two camels"
+  },
+  {
+   "clip": "0264",
+   "t0": 24.2,
+   "t1": 24.85,
+   "text": "Two camels"
+  },
+  {
+   "clip": "0264",
+   "t0": 30.45,
+   "t1": 31.15,
+   "text": "Two camels"
+  },
+  {
+   "clip": "0264",
+   "t0": 31.2,
+   "t1": 31.95,
+   "text": "I give him"
+  },
+  {
+   "clip": "0264",
+   "t0": 37.3,
+   "t1": 38.2,
+   "text": "Two camels"
+  },
+  {
+   "clip": "0264",
+   "t0": 44.42,
+   "t1": 45.2,
+   "text": "Even one leg"
+  },
+  {
+   "clip": "0264",
+   "t0": 45.22,
+   "t1": 46.1,
+   "text": "of the camel?"
+  },
+  {
+   "clip": "0264",
+   "t0": 46.47,
+   "t1": 48.2,
+   "text": "I like the milk"
+  }
+ ],
+ "limit": 0.72,
+ "src": {
+  "0264": "A:/COPY 12/Jordan q/Meta ray/IMG_0264.MOV"
+ },
+ "built_with_before": "A:/CLAUDE WORK/reels/jordan-interaction/build.py (moved to shorts/tools/build.py 2026-11-02 for clean speech; src added)"
+}

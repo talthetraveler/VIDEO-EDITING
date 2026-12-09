@@ -1,0 +1,72 @@
+{
+ "name": "interaction-pak-stranger-home",
+ "format": "no-money-interaction",
+ "why_this_one": "A stranger from the car feeds him and won't let him pay, a stomach emergency ends in a chai table, a night in a stranger's home, and a mother's meal made for them.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: you have a stomach emergency in Pakistan and wake up in a stranger's home 🇵🇰",
+ "title_lines": [
+  "pov: you have a stomach emergency in",
+  "Pakistan and wake up in a stranger's home"
+ ],
+ "title_options": [
+  "pov: you have a stomach emergency in Pakistan and wake up in a stranger's home 🇵🇰",
+  "he won't even let me pay for it 🇵🇰",
+  "real Pakistani hospitality 🇵🇰"
+ ],
+ "post_caption": "He won't even let me pay for it.",
+ "flag": "pakistan",
+ "title_y": 420,
+ "title_hold": 0,
+ "src": {
+  "0130": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005719_0130_D.MP4",
+  "0150": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+  "0152": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803174158_0152_D.MP4",
+  "0153": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803184055_0153_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0130",
+   "in": 0.0,
+   "out": 9.35,
+   "why": "opens on his first words: real Pakistani hospitality, he won't even let me pay"
+  },
+  {
+   "clip": "0152",
+   "in": 5.0,
+   "out": 20.9,
+   "why": "the stomach emergency, the bathroom, the chai. Name and nickname at 24-26 s left out"
+  },
+  {
+   "clip": "0152",
+   "in": 29.0,
+   "out": 44.6,
+   "why": "invited to the table, chai until 2 am, back to his home"
+  },
+  {
+   "clip": "0150",
+   "in": 0.0,
+   "out": 6.25,
+   "why": "morning in the stranger's home: a full meal"
+  },
+  {
+   "clip": "0150",
+   "in": 13.3,
+   "out": 21.5,
+   "why": "payoff: I asked my mother to make it for you. Name bits at 6-12 s and 22 s left out"
+  },
+  {
+   "clip": "0153",
+   "in": 3.4,
+   "out": 10.1,
+   "why": "the goodbye: I'm never gonna forget Pakistan because of you"
+  }
+ ],
+ "fix": {
+  "palau": "pulao",
+  "bro pulao": "bro, pulao"
+ },
+ "drop": [
+  "Even"
+ ]
+}

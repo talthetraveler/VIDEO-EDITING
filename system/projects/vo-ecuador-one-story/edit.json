@@ -1,0 +1,150 @@
+{
+ "name": "vo-ecuador-one-story",
+ "text": "This is what one Instagram story can do. I was living with the Waorani, one of the last hunter-gatherer tribes on earth, and I dented one of their cooking pots. So I promised her a new one, and posted one story about it. In twenty-four hours, the people who follow me raised nearly ten thousand dollars. So we went to the store. School supplies, whiteboards, markers, games, and a lot of rice, and a boat took it all up the river to Bameno. And in the village, they sang us a thank-you, in their own language.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "hook": "ONE STORY, NEARLY $10,000",
+ "hook_key": "",
+ "hook_color": "white",
+ "hook_y": 330,
+ "cap_y": 1440,
+ "cap_size": 42,
+ "cap_stroke": 0,
+ "cap_words": 4,
+ "tail": 6.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "in their own language",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6256.MP4",
+   "in": 47.5,
+   "dur": 6.0,
+   "pre": 0.25,
+   "post": 0.0,
+   "why": "LIVE: the Waorani sing their thank-you, arm in arm (no captions: no reliable transcript of the song). Crop zoom 1.8 / y 0.3 as approved in interaction-ecuador-waorani-song (keeps the frame chest-up)",
+   "caps": []
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "opener under the title: Tal beaming next to a Waorani elder in the village"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240617063249_0126_D.MP4",
+   "in": 0.5,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the village huts in the jungle from above (people small, far away), held through 'one of the last hunter-gatherer tribes on earth'",
+   "at": "I was living with the Waorani"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 33.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a village wide in Bameno (huts, same 2024-06-21 take as the opener): no pot footage found; runs straight on into the next shot",
+   "at": "and I dented one"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 35.633,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the village, same take continued (no face talking under the VO)",
+   "at": "So I promised her"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6283.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "at": "In twenty-four hours",
+   "why": "Tal with a Waorani man the day after the story went up (in this clip he says the total is already near six thousand; picture only)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6389.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "at": "raised nearly ten thousand",
+   "why": "what the money bought: a man carrying a water barrel to the truck (2024-06-24)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6396.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "inside the store, shelves of supplies",
+   "at": "So we went to the store"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6343.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "picking out school supplies (2024-06-22)",
+   "at": "whiteboards"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6395.MP4",
+   "in": 3.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "buying the rice",
+   "at": "and a lot of rice"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6434.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the full canoe with the Waorani men, about to sail twelve hours to Bameno",
+   "at": "and a boat took it all"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6256.MP4",
+   "in": 31.9,
+   "x": 0.5,
+   "y": 0.15,
+   "zoom": 1.8,
+   "why": "the elder's face as the group starts to sing (zoom 1.8 / y 0.15 crop, as approved)",
+   "at": "And in the village"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6256.MP4",
+   "in": 47.5,
+   "x": 0.5,
+   "y": 0.3,
+   "zoom": 1.8,
+   "why": "live song: arm in arm, the warmest second"
+  }
+ ],
+ "allow_short": true
+}

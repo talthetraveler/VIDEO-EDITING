@@ -1,0 +1,167 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  }
+ ],
+ "title": "HE IS FROM JAMAICA 🇯🇲 AND GHANA 🇬🇭\nAND LIVES IN ISRAEL 🇮🇱",
+ "captionKeys": [
+  "Israel",
+  "Ghana",
+  "Jamaica",
+  "Christian",
+  "safe",
+  "experience",
+  "born",
+  "good",
+  "peace",
+  "hate",
+  "Muslim",
+  "Jewish",
+  "everything",
+  "model",
+  "dance",
+  "part two"
+ ],
+ "beats": [
+  [
+   "local-b6e4bcb7c5479f47",
+   0.807,
+   5.44,
+   0.5,
+   "Hey, excuse me, sorry. Are you from Israel? My mother is from Ghana and my father is from Jamaica.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   5.381,
+   9.08,
+   0.5,
+   "And you were born in Israel? Yeah, I was born in Israel. And are you Jewish? No, I'm a Christian.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   9.08,
+   14.044,
+   0.5,
+   "Wow, you're a Christian. Nice to meet you, man. And in Israel, as a Christian, do you feel safe? Yeah, I feel very safe here.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   13.981,
+   17.085,
+   0.5,
+   "Because a lot of the media says that in Israel, Christians can't feel safe.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   17.085,
+   19.76,
+   0.5,
+   "Yeah, I know, but you got to be here to experience that, you know.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   19.741,
+   22.259,
+   0.5,
+   "I was born here, raised here, so I feel very safe in Israel.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   38.081,
+   42.829,
+   0.5,
+   "And a lot of people think that in Israel, everyone wants war. Do you want war?",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   42.829,
+   44.425,
+   0.5,
+   "Nah, we don't want war. Israel wants peace, you know.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   47.289,
+   55.3,
+   0.5,
+   "And do you hate Muslim people? I don't hate nobody. Wow, man. And do you have friends that are Muslim? I have Muslim friends. I have Christian friends. I have Jewish friends. I have everything.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   131.23,
+   137.3,
+   0.5,
+   "What do you like to do? Tell me something interesting about yourself. I'm a model. I like to dance. I do sports. I do calisthenics. I'm a security guard.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   137.426,
+   142.08,
+   0.5,
+   "You do everything? Yeah, I do everything. You like to dance? All right, let me hit a quick dance move.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   143.301,
+   146.365,
+   0.5,
+   "I can't dance right now. Not right now. On part two of the video. Yeah, part two.",
+   null,
+   {}
+  ],
+  [
+   "local-b6e4bcb7c5479f47",
+   148.421,
+   151.67,
+   0.5,
+   "Yala, brother. Nice to meet you. Jamaican brother.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_GHANA_V1.mp4"
+}

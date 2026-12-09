@@ -112,3 +112,30 @@ Route here from SKILL.md STEP 0 when Tal is on camera **and** asks for
 effects (said or typed). If it is to camera with no effects, it is
 `talking-head`. If it is fast cutaways with kinetic type, it is
 `social-accords`.
+
+---
+
+## Measured: the stacked kinetic intro (Juliet Simone, DffAyPyBO4r) - 2026-11-13
+
+Tal gave this reel for his to-camera "Today is World Kindness Day..." clip in the Homeless Day film: *"it's gonna be with these types of captions and sound effects, something similar"*. Files: `assets/references/DffAyPyBO4r/` (480p copy, `shots.md`, 4 sheets, `open.jpg` = the first 4.4 s at 4 fps, demucs stems of the first 30 s). Technique only; none of its assets are reused.
+
+**The opening shot (0-4.4 s, one selfie/walking take to camera)** carries all of it:
+- **Words appear one at a time, on the word, and STACK.** They don't replace each other. "Today I'm" → "searching for" → "LA's most" → "eligible" → "bachelors" build into one block, hold about 0.4 s after the sentence ends, then fade together (0.25 s). The next sentence starts a new block ("Wish me" → "luck" → "everyone").
+- **Two sizes in every block.** Connecting words are small (about 3% of frame height). The words that carry the idea are big, about 2.5-3x ("LA's most", "bachelors", "luck"). Small and big alternate line by line: small line, big line, small line, big line.
+- **The block sits around the speaker.** The first line is above the head and the big line overlaps the top of the head, drawn **behind** her (the head covers part of "LA's most"). The later lines are on the chest. So the text frames the face and never covers it.
+- **Bold white sans, sentence case, soft dark shadow, no box, no colour word.**
+- **One sticker pops in** on the noun it illustrates (a red map pin plus a green map tile on "searching for LA's"), beside the head. It wobbles slightly and leaves with the block.
+- The picture pushes in slowly through the whole line.
+
+**After the intro (the interviews):** small white sentence-case captions of 1-3 words at dead centre of frame (about 0.55 of height), replaced word group by word group. The rejections are a rapid run, *"Are you single?" "No."*, three times in 6 s, and each approach has a fast punch-in (the detector fires every 0.17 s through it).
+
+**Numbers:** 94.1 s, 214 wpm. 96 detector hits, inflated by the punch-ins, so about 60 real shots.
+
+**Sound effects: located, not heard.** I can't listen. An onset detector on the music-and-effects stem of the first 30 s (voices removed with demucs) finds 29 short bursts above the music bed. They cluster on the fast section (8.0-13.6 s, one every 0.3-0.5 s, bright, centroid 3-6 kHz), which fits a whoosh or click on each cut and punch-in. The loudest is at 13.64 s, on the first "Yes". The detector finds nothing during the stacked intro except one burst at 3.96 s, where the block clears and the cut to the first approach lands. Whether the intro words have soft pops under the music is **not established**.
+
+**Recipe for his clip:**
+1. Word-time the clip (WhisperX), split it into sentences, and mark the 1-2 idea words per sentence as big.
+2. Build each sentence as a stack: the first line above his head, the big line overlapping the top of his head and drawn behind him (person matte: `npx hyperframes remove-background`, or `toolbox/video-edit-skill`), the later lines on his chest. Never put text on his face.
+3. Each word pops in on its own onset (scale 0.8 to 1 over 3-4 frames). The whole block fades 0.4 s after the last word.
+4. One sticker on the key noun, beside his head.
+5. Sound: a whoosh on the cut into and out of the clip, and a soft pop on each big word, all under the music. Make the effects ourselves or take them from a library he has cleared. The licence of the Drive SFX library is not established.

@@ -1,0 +1,10 @@
+# Kids picks: Africa, Americas, Middle East (agent report 2026-11-21, frames checked)
+Top 8: 1 Mauritania C0545 4-11 (A:\COPY 12\a. Mauritania\sahara. mauritnia. vids 1\M4ROOT\CLIP\C0545.MP4, 4K, purple cast)
+2 Jordan GX011943 4-12 (A:\COPY 12\Jordan q\goprp VLOG\, hand game with Zakary)
+3 Mongolia GX012438 0-9 (A:\COPY 12\a mongolia\gopro vlogf\, 3840x3360, swinging toddler)
+4 Jamaica DJI_20251124185503_0298_D 8.5-11.5 (high-five)
+5 Ecuador IMG_6221 3-9 (A:\COPY 12\Ecuador\iphone clips\, -90 rot, kid on shoulders, night)
+6 Mauritania IMG_3263 2-9 (iCloud Photos, sideways: transpose=1, street football)
+7 Ethiopia C0053 1-9 (Africa Tour...\sd card 1\SD CARD 1\CLIP\Mp4 vids\, child on shoulders, no face)
+8 Egypt C1568 3-9 (A:\COPY 12\Egypt\sony vidoes vlog\, toddler hand game)
+Next: Jordan Meta IMG_0269 14-21 (CLOSE from 18), Tanzania C0694 0-3.5 (school wave), Mongolia GX012436 5-9.

@@ -1,0 +1,44 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/marietta.jpg",
+   "pos": "50% 30%",
+   "kicker": "The Interfaith Amigos",
+   "head": "A rabbi, a pastor and an imam\n[became best friends]",
+   "body": "In Seattle, Rabbi *Ted Falcon*, Imam *Jamal Rahman* and Pastor *Don Mackenzie* became the [Interfaith Amigos]: three friends who have toured the world together.",
+   "credit": "Photo provided · The News and Sentinel (Marietta, Ohio), 2017",
+   "fit": "group"
+  },
+  {
+   "photo": "photos/regis.jpg",
+   "pos": "30% 35%",
+   "kicker": "The beginning",
+   "head": "The rabbi invited\n[an imam to Shabbat]",
+   "body": "After 9/11, *Ted Falcon* asked Jamal Rahman to join his Friday service. He wanted people to see [\"a different face of Islam.\"] The two became friends.",
+   "credit": "The three at a 2018 talk at Regis University · Photo: Karissa Feese / The Highlander"
+  },
+  {
+   "photo": "photos/chq_02.jpg",
+   "pos": "50% 25%",
+   "kicker": "The third friend",
+   "head": "Then a pastor\n[joined the friendship]",
+   "body": "Rahman says they felt like cousins, and [\"our third cousin was missing.\"] About six months after 9/11, Pastor *Don Mackenzie* joined them.",
+   "credit": "Chautauqua Institution, 2019 · Photo: Alexander Wadley / The Chautauquan Daily"
+  },
+  {
+   "photo": "photos/pdn_amigos.jpg",
+   "pos": "35% 25%",
+   "kicker": "Still going",
+   "head": "They wrote three books\n[about one friendship]",
+   "body": "They have traveled to Israel, Palestine and Japan and written [three books]. By 2017, Pastor Dave Brown was standing in for Mackenzie, who had moved away.",
+   "credit": "Rahman, Falcon and Pastor Dave Brown (right), Port Angeles, 2017 · Keith Thorpe / Peninsula Daily News"
+  },
+  {
+   "final": true,
+   "head": "Human connection\n[comes first.]",
+   "size": 150,
+   "body": "\"You have to have human connection to avoid polarization.\"\n\nImam Jamal Rahman"
+  }
+ ]
+}

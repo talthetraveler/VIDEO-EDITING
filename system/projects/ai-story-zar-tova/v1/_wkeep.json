@@ -1,0 +1,827 @@
+[
+{
+"seg": "b0",
+"words": [
+{
+"word": "I'm",
+"start": 0.04
+},
+{
+"word": "a",
+"start": 0.24
+},
+{
+"word": "Muslim.",
+"start": 0.32
+},
+{
+"word": "I'm",
+"start": 0.8
+},
+{
+"word": "a",
+"start": 1.06
+},
+{
+"word": "Jew.",
+"start": 1.2
+},
+{
+"word": "We",
+"start": 1.66
+},
+{
+"word": "make",
+"start": 1.86
+},
+{
+"word": "content",
+"start": 2.04
+},
+{
+"word": "together.",
+"start": 2.4
+}
+]
+},
+{
+"seg": "n1",
+"words": [
+{
+"word": "That's",
+"start": 0
+},
+{
+"word": "Zar",
+"start": 0.34
+},
+{
+"word": "the",
+"start": 0.58
+},
+{
+"word": "Star",
+"start": 0.78
+},
+{
+"word": "and",
+"start": 1.04
+},
+{
+"word": "Chef",
+"start": 1.3
+},
+{
+"word": "Tova,",
+"start": 1.56
+},
+{
+"word": "comedians",
+"start": 2.24
+},
+{
+"word": "in",
+"start": 2.76
+},
+{
+"word": "New",
+"start": 2.96
+},
+{
+"word": "York.",
+"start": 3.1
+},
+{
+"word": "Together,",
+"start": 4.08
+},
+{
+"word": "they're",
+"start": 4.62
+},
+{
+"word": "helping",
+"start": 4.72
+},
+{
+"word": "girls",
+"start": 5.02
+},
+{
+"word": "in",
+"start": 5.34
+},
+{
+"word": "Afghanistan",
+"start": 5.52
+},
+{
+"word": "get",
+"start": 6
+},
+{
+"word": "an",
+"start": 6.44
+},
+{
+"word": "education.",
+"start": 6.56
+}
+]
+},
+{
+"seg": "n2",
+"words": [
+{
+"word": "Zar",
+"start": 0
+},
+{
+"word": "was",
+"start": 0.2
+},
+{
+"word": "born",
+"start": 0.42
+},
+{
+"word": "in",
+"start": 0.66
+},
+{
+"word": "Tajikistan",
+"start": 0.84
+},
+{
+"word": "to",
+"start": 1.42
+},
+{
+"word": "an",
+"start": 1.8
+},
+{
+"word": "Afghan",
+"start": 1.9
+},
+{
+"word": "father.",
+"start": 2.12
+}
+]
+},
+{
+"seg": "b1",
+"words": [
+{
+"word": "Afghanistan",
+"start": 0.02
+},
+{
+"word": "is",
+"start": 0.42
+},
+{
+"word": "the",
+"start": 0.7
+},
+{
+"word": "only",
+"start": 0.8
+},
+{
+"word": "country",
+"start": 1.06
+},
+{
+"word": "in",
+"start": 1.6
+},
+{
+"word": "the",
+"start": 1.88
+},
+{
+"word": "world",
+"start": 1.98
+},
+{
+"word": "where",
+"start": 2.24
+},
+{
+"word": "women",
+"start": 2.5
+},
+{
+"word": "can't",
+"start": 2.86
+},
+{
+"word": "get",
+"start": 3.48
+},
+{
+"word": "an",
+"start": 3.58
+},
+{
+"word": "education.",
+"start": 3.74
+}
+]
+},
+{
+"seg": "n3",
+"words": [
+{
+"word": "Since",
+"start": 0.02
+},
+{
+"word": "2021,",
+"start": 0.24
+},
+{
+"word": "girls",
+"start": 1.14
+},
+{
+"word": "in",
+"start": 1.52
+},
+{
+"word": "Afghanistan",
+"start": 1.68
+},
+{
+"word": "have",
+"start": 2.08
+},
+{
+"word": "been",
+"start": 2.44
+},
+{
+"word": "banned",
+"start": 2.56
+},
+{
+"word": "from",
+"start": 2.86
+},
+{
+"word": "secondary",
+"start": 3.08
+},
+{
+"word": "school.",
+"start": 3.48
+},
+{
+"word": "UNESCO",
+"start": 4.2
+},
+{
+"word": "counts",
+"start": 4.52
+},
+{
+"word": "2.4",
+"start": 4.94
+},
+{
+"word": "million",
+"start": 5.72
+},
+{
+"word": "shut",
+"start": 5.98
+},
+{
+"word": "out.",
+"start": 6.3
+}
+]
+},
+{
+"seg": "b2",
+"words": [
+{
+"word": "I",
+"start": 0.22
+},
+{
+"word": "could",
+"start": 0.32
+},
+{
+"word": "never",
+"start": 0.44
+},
+{
+"word": "really",
+"start": 0.6
+},
+{
+"word": "do",
+"start": 0.8
+},
+{
+"word": "anything",
+"start": 1.04
+},
+{
+"word": "because",
+"start": 1.14
+},
+{
+"word": "I",
+"start": 1.42
+},
+{
+"word": "didn't",
+"start": 1.52
+},
+{
+"word": "have",
+"start": 1.7
+},
+{
+"word": "a",
+"start": 1.82
+},
+{
+"word": "platform.",
+"start": 1.92
+},
+{
+"word": "I'm",
+"start": 2.2
+},
+{
+"word": "like,",
+"start": 2.56
+},
+{
+"word": "you",
+"start": 2.72
+},
+{
+"word": "know",
+"start": 2.76
+},
+{
+"word": "what,",
+"start": 2.84
+},
+{
+"word": "I",
+"start": 3.06
+},
+{
+"word": "can",
+"start": 3.12
+},
+{
+"word": "do",
+"start": 3.4
+},
+{
+"word": "something.",
+"start": 3.68
+}
+]
+},
+{
+"seg": "n4",
+"words": [
+{
+"word": "So",
+"start": 0
+},
+{
+"word": "in",
+"start": 0.16
+},
+{
+"word": "February",
+"start": 0.28
+},
+{
+"word": "2026,",
+"start": 0.52
+},
+{
+"word": "she",
+"start": 1.56
+},
+{
+"word": "started",
+"start": 1.92
+},
+{
+"word": "raising",
+"start": 2.28
+},
+{
+"word": "money",
+"start": 2.54
+},
+{
+"word": "for",
+"start": 2.84
+},
+{
+"word": "the",
+"start": 3.02
+},
+{
+"word": "girls.",
+"start": 3.12
+},
+{
+"word": "Then",
+"start": 3.22
+},
+{
+"word": "she",
+"start": 3.96
+},
+{
+"word": "co-founded",
+"start": 4.16
+},
+{
+"word": "the",
+"start": 4.58
+},
+{
+"word": "HAC",
+"start": 4.82
+},
+{
+"word": "Foundation.",
+"start": 4.96
+},
+{
+"word": "HAC",
+"start": 5.38
+},
+{
+"word": "means",
+"start": 6.1
+},
+{
+"word": "a",
+"start": 6.42
+},
+{
+"word": "right.",
+"start": 6.58
+}
+]
+},
+{
+"seg": "n5",
+"words": [
+{
+"word": "Chef",
+"start": 0
+},
+{
+"word": "Tova",
+"start": 0.22
+},
+{
+"word": "became",
+"start": 0.5
+},
+{
+"word": "its",
+"start": 0.84
+},
+{
+"word": "spokesperson.",
+"start": 1.02
+},
+{
+"word": "She",
+"start": 1.72
+},
+{
+"word": "met",
+"start": 2.38
+},
+{
+"word": "the",
+"start": 2.56
+},
+{
+"word": "girls",
+"start": 2.7
+},
+{
+"word": "and",
+"start": 2.96
+},
+{
+"word": "made",
+"start": 3.14
+},
+{
+"word": "videos",
+"start": 3.34
+},
+{
+"word": "with",
+"start": 3.68
+},
+{
+"word": "them.",
+"start": 3.9
+}
+]
+},
+{
+"seg": "n6",
+"words": [
+{
+"word": "Zar",
+"start": 0.02
+},
+{
+"word": "asked",
+"start": 0.2
+},
+{
+"word": "one",
+"start": 0.54
+},
+{
+"word": "of",
+"start": 0.7
+},
+{
+"word": "the",
+"start": 0.78
+},
+{
+"word": "girls",
+"start": 0.9
+},
+{
+"word": "about",
+"start": 1.12
+},
+{
+"word": "her",
+"start": 1.36
+},
+{
+"word": "dream",
+"start": 1.56
+},
+{
+"word": "day.",
+"start": 1.78
+}
+]
+},
+{
+"seg": "b3",
+"words": [
+{
+"word": "I",
+"start": 0
+},
+{
+"word": "just",
+"start": 0.1
+},
+{
+"word": "want",
+"start": 0.24
+},
+{
+"word": "to",
+"start": 0.46
+},
+{
+"word": "feel",
+"start": 0.6
+},
+{
+"word": "the",
+"start": 0.88
+},
+{
+"word": "breeze",
+"start": 1.1
+},
+{
+"word": "while",
+"start": 1.48
+},
+{
+"word": "riding",
+"start": 1.82
+},
+{
+"word": "my",
+"start": 2.24
+},
+{
+"word": "bicycle",
+"start": 2.48
+},
+{
+"word": "early",
+"start": 2.88
+},
+{
+"word": "in",
+"start": 3.36
+},
+{
+"word": "the",
+"start": 3.52
+},
+{
+"word": "morning",
+"start": 3.64
+},
+{
+"word": "and",
+"start": 3.96
+},
+{
+"word": "go",
+"start": 4.48
+},
+{
+"word": "to",
+"start": 4.88
+},
+{
+"word": "college",
+"start": 5.02
+},
+{
+"word": "and",
+"start": 5.48
+},
+{
+"word": "study.",
+"start": 6.06
+}
+]
+},
+{
+"seg": "n7",
+"words": [
+{
+"word": "This",
+"start": 0.02
+},
+{
+"word": "year,",
+"start": 0.22
+},
+{
+"word": "ten",
+"start": 0.64
+},
+{
+"word": "girls",
+"start": 0.78
+},
+{
+"word": "were",
+"start": 1.12
+},
+{
+"word": "accepted",
+"start": 1.34
+},
+{
+"word": "to",
+"start": 1.66
+},
+{
+"word": "schools",
+"start": 1.9
+},
+{
+"word": "abroad,",
+"start": 2.18
+},
+{
+"word": "five",
+"start": 2.84
+},
+{
+"word": "of",
+"start": 3.12
+},
+{
+"word": "them",
+"start": 3.32
+},
+{
+"word": "at",
+"start": 3.46
+},
+{
+"word": "a",
+"start": 3.78
+},
+{
+"word": "university",
+"start": 3.86
+},
+{
+"word": "in",
+"start": 4.32
+},
+{
+"word": "Hungary.",
+"start": 4.56
+}
+]
+},
+{
+"seg": "b4",
+"words": [
+{
+"word": "We've",
+"start": 0.22
+},
+{
+"word": "got",
+"start": 0.58
+},
+{
+"word": "this,",
+"start": 0.68
+},
+{
+"word": "girls!",
+"start": 1.04
+}
+]
+},
+{
+"seg": "n8",
+"words": [
+{
+"word": "a",
+"start": 0
+},
+{
+"word": "Muslim,",
+"start": 0.14
+},
+{
+"word": "a",
+"start": 0.66
+},
+{
+"word": "Jew,",
+"start": 0.78
+},
+{
+"word": "and",
+"start": 1.44
+},
+{
+"word": "ten",
+"start": 1.56
+},
+{
+"word": "girls",
+"start": 1.74
+},
+{
+"word": "on",
+"start": 2.06
+},
+{
+"word": "their",
+"start": 2.24
+},
+{
+"word": "way",
+"start": 2.38
+},
+{
+"word": "to",
+"start": 2.52
+},
+{
+"word": "school.",
+"start": 2.66
+}
+]
+}
+]

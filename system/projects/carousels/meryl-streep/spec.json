@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/commons-streep-2026-seoul.jpg",
+   "pos": "50% 20%",
+   "kicker": "A story of remembrance",
+   "head": "Her first Emmy came\n[from a Holocaust drama]",
+   "body": "*Meryl Streep* is not Jewish. But from 1978 to 2024 she kept returning to Holocaust memory, from a TV miniseries to a gala for survivors.",
+   "credit": "Later photograph, Seoul 2026 · Ministry of Culture, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/commons-streep-1978-pbs.jpg",
+   "pos": "50% 8%",
+   "kicker": "1978",
+   "head": "Her mini-series\n[stopped a nation]",
+   "body": "She played Inga, a Christian woman who follows her Jewish husband to Theresienstadt. An estimated [120 million] Americans watched; West Germany's 1979 broadcast reached about 20 million.",
+   "credit": "1978 press photo, a different project · PBS, public domain"
+  },
+  {
+   "photo": "photos/commons-streep-2018.jpg",
+   "pos": "50% 15%",
+   "kicker": "2003",
+   "head": "She played four roles,\n[including a rabbi]",
+   "body": "In HBO's \"Angels in America\" she played four parts, including Ethel Rosenberg and Rabbi Isidor Chemelwitz, winning an Emmy and a Golden Globe.",
+   "credit": "Later photograph, 2018 · Montclair Film, CC BY 2.0"
+  },
+  {
+   "photo": "photos/commons-streep-cannes-2024.jpg",
+   "pos": "50% 5%",
+   "kicker": "October 2024",
+   "head": "She honored those\n[who keep the memory]",
+   "body": "At the USC Shoah Foundation gala she said survivors' words are \"more crucially important than ever\" to show \"what hate can do and where it can lead us.\"",
+   "credit": "Cannes 2024, not the gala · Kevin Payravi, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "Remember.\nThen\n[act.]",
+   "size": 170,
+   "body": "Courage, she told the room of survivors, is \"something we're all going to need in the very near future.\""
+  }
+ ]
+}

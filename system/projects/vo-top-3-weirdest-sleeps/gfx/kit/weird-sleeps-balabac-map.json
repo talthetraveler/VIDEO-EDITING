@@ -1,0 +1,12 @@
+{
+ "duration": 4.0,
+ "points": [
+  {"label": "PUERTO PRINCESA", "lon": 118.74, "lat": 9.74},
+  {"label": "BALABAC", "lon": 117.06, "lat": 7.99}
+ ],
+ "icon": "none",
+ "title": "10 HOURS OF HITCHHIKING",
+ "pad": 0.55,
+ "curve": 0.22,
+ "seed": 3
+}

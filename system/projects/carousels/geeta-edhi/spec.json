@@ -1,0 +1,60 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/President-Mukherjee-Edhi-officials-2.jpg",
+   "pos": "12% 25%",
+   "kicker": "A girl far from home",
+   "head": "A deaf Indian girl was lost in Pakistan.\n[Strangers raised her]",
+   "body": "At about 11, *Geeta* was found alone near the border. A Pakistani charity cared for her for roughly [12 years], then flew with her to India.",
+   "credit": "Geeta (left) with Edhi Foundation members and India's president, Oct. 2015 · President's Secretariat, GODL-India"
+  },
+  {
+   "photo": "photos/edhi-bilquis-afp-2004.jpg",
+   "pos": "50% 30%",
+   "kicker": "The beginning",
+   "head": "Pakistani border troops found a lost girl.\n[They took her to the Edhis]",
+   "body": "She was deaf and mute and could not say where she came from. The *Edhi Foundation* in Karachi, a charity that ran [homes for orphans], took her in and named her Geeta.",
+   "credit": "Edhi Foundation founders Abdul Sattar and Bilquis Edhi, 2004 (not a photo of Geeta) · Aamir Qureshi / AFP via NPR"
+  },
+  {
+   "photo": "photos/edhi-with-girls-ap.jpg",
+   "pos": "25% 30%",
+   "kicker": "Growing up",
+   "head": "She grew up inside the Edhi family's care.\n[For about 12 years]",
+   "body": "Foundation staff say she lived with them until she was 23. Accounts give [12 or 13 years]. Edhi shelters feed and house children who have no family.",
+   "credit": "Abdul Sattar Edhi with girls at a shelter, undated (not Geeta) · Shakil Adil / AP via NPR"
+  },
+  {
+   "photo": "photos/express-tribune-packing.jpg",
+   "pos": "50% 30%",
+   "kicker": "Going home",
+   "head": "Before she left, she packed gifts for her family.\n[The Edhis gave her gold and silver]",
+   "body": "A 2015 film with a similar story pushed both countries to search for her relatives. *Bilquis Edhi* gave her [gold jewellery]; Faisal Edhi gave silver on Raksha Bandhan.",
+   "credit": "Geeta packing in Karachi, Oct. 2015 · The Express Tribune"
+  },
+  {
+   "photo": "photos/reuters-arrival-delhi.jpg",
+   "pos": "50% 15%",
+   "kicker": "The welcome",
+   "head": "On 26 October 2015, crowds welcomed her in New Delhi.\n[Bilquis Edhi flew with her]",
+   "body": "*Geeta*, then 23, arrived to flowers and cheers. Faisal Edhi said the foundation would stay in touch: [\"She is not really separating from us.\"]",
+   "credit": "Geeta arriving in New Delhi, 26 Oct. 2015 · Reuters via CBS News"
+  },
+  {
+   "photo": "photos/PM-Modi-Geeta-2.jpg",
+   "fit": "group",
+   "top": "10%",
+   "kicker": "A thank-you",
+   "head": "India thanked the family who raised her.\n[They politely declined the money]",
+   "body": "Prime Minister Modi announced [Rs 1 crore] for the Edhi Foundation. The foundation thanked him but declined, saying it does not take donations from heads of state.",
+   "credit": "Geeta meeting Prime Minister Narendra Modi, 26 Oct. 2015 · Prime Minister's Office, GODL-India"
+  },
+  {
+   "final": true,
+   "head": "Strangers\nraised her.\n[Then they\nsent her home.]",
+   "size": 150,
+   "body": "Her search for her birth family took years. A 2021 report said an NGO may have found her mother in Maharashtra, but no DNA test has confirmed it."
+  }
+ ]
+}

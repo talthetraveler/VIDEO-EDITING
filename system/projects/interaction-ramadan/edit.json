@@ -1,0 +1,126 @@
+{
+ "name": "interaction-ramadan",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 54,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The best refusal line in the Sahara, and the reaction after it: Tal hides his face and tears up. He had eaten nothing all day and these men fed him.",
+ "title": "I give you Ramadan 🇲🇷",
+ "title_lines": [
+  "I give you Ramadan"
+ ],
+ "title_options": [
+  "I give you Ramadan 🇲🇷",
+  "I give you money. No, I give you Ramadan. 🇲🇷",
+  "This is what life's about 🇲🇷"
+ ],
+ "post_caption": "No, I give you Ramadan.",
+ "flag": "mauritania",
+ "src": {
+  "0513": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0513.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0513",
+   "in": 0.0,
+   "out": 8.3,
+   "why": "the refusal, at the back of a truck at dusk"
+  },
+  {
+   "clip": "0513",
+   "in": 17.75,
+   "out": 19.85,
+   "why": "the man laughing, no words",
+   "denoise": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "0513",
+   "in": 25.95,
+   "out": 27.9,
+   "why": "the two of them, close. Arabic left uncaptioned, the passes disagree"
+  },
+  {
+   "clip": "0513",
+   "in": 28.78,
+   "out": 39.95,
+   "why": "Tal cracks: the face is the point. One take, including the silence at 35.5 to 37.6. Stops before 'I've gotta find a place to sleep'"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0513",
+   "t0": 0.34,
+   "t1": 2.0,
+   "text": "No"
+  },
+  {
+   "clip": "0513",
+   "t0": 2.0,
+   "t1": 2.88,
+   "text": "I give you money"
+  },
+  {
+   "clip": "0513",
+   "t0": 2.92,
+   "t1": 5.0,
+   "text": "No, I give you Ramadan"
+  },
+  {
+   "clip": "0513",
+   "t0": 5.9,
+   "t1": 7.4,
+   "text": "I want to give you money\nfor the food"
+  },
+  {
+   "clip": "0513",
+   "t0": 7.45,
+   "t1": 8.2,
+   "text": "No, no, no"
+  },
+  {
+   "clip": "0513",
+   "t0": 18.5,
+   "t1": 19.75,
+   "text": "Thank you"
+  },
+  {
+   "clip": "0513",
+   "t0": 28.95,
+   "t1": 29.85,
+   "text": "I'm gonna cry"
+  },
+  {
+   "clip": "0513",
+   "t0": 29.9,
+   "t1": 32.5,
+   "text": "This guy is so nice"
+  },
+  {
+   "clip": "0513",
+   "t0": 33.0,
+   "t1": 34.0,
+   "text": "He has no interest"
+  },
+  {
+   "clip": "0513",
+   "t0": 34.1,
+   "t1": 35.4,
+   "text": "He just wants to help me"
+  },
+  {
+   "clip": "0513",
+   "t0": 37.7,
+   "t1": 38.6,
+   "text": "This is what life's about"
+  },
+  {
+   "clip": "0513",
+   "t0": 38.65,
+   "t1": 39.5,
+   "text": "moments like this"
+  }
+ ]
+}

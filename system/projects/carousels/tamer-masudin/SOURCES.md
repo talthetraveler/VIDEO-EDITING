@@ -1,0 +1,3 @@
+# Tamer Masudin - NOT BUILT (no usable photos)
+Facts found: Fulbright Israel alumnus 2024 (MBA Brandeis), B.A. Reichman, content analyst at CyberWell -> https://www.fulbright.org.il/node/891 ; "Arab Muslim Israeli", family roots Hamama/Ramla, 66K followers, quotes from Jan 2024 X posts -> https://www.jfeed.com/latest-news/update-29068 (Gila Isaacson, 7 Jul 2025); Spotify "Here I Am" episode describes him as Muslim Bedouin (not confirmed elsewhere).
+Photos: only a 320x480 background-removed PNG (Fulbright Israel) and video-still crops (jfeed 1200x675 extreme close-up, WIN 600x315) in photos/. None meet the >=700px / distinct-photo rules; no Commons images exist. photos/ files are rejects; delete them.

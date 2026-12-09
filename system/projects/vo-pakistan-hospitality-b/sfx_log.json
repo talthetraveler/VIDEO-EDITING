@@ -1,0 +1,50 @@
+[
+ {
+  "t": 0.0,
+  "kind": "sting",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 3.2,
+  "kind": "thud",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 10.35,
+  "kind": "whoosh",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 16.54,
+  "kind": "pop",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 18.64,
+  "kind": "pop",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 20.35,
+  "kind": "whoosh",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 22.97,
+  "kind": "pop",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 25.14,
+  "kind": "thud",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ }
+]

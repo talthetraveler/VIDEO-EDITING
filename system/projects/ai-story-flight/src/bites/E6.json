@@ -1,0 +1,199 @@
+{
+ "task": "transcribe",
+ "language": "English",
+ "duration": 6.900000256,
+ "text": " And that's when I pushed against everything I gave, everything that I had, and just went for the door and opened the door",
+ "words": [
+  {
+   "word": "And",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "that's",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "word": "when",
+   "start": 0.5,
+   "end": 0.64
+  },
+  {
+   "word": "I",
+   "start": 0.64,
+   "end": 0.82
+  },
+  {
+   "word": "pushed",
+   "start": 0.82,
+   "end": 1.28
+  },
+  {
+   "word": "against",
+   "start": 1.28,
+   "end": 1.8
+  },
+  {
+   "word": "everything",
+   "start": 1.8,
+   "end": 2.32
+  },
+  {
+   "word": "I",
+   "start": 2.32,
+   "end": 2.54
+  },
+  {
+   "word": "gave,",
+   "start": 2.54,
+   "end": 3.08
+  },
+  {
+   "word": "everything",
+   "start": 2.64,
+   "end": 3.42
+  },
+  {
+   "word": "that",
+   "start": 3.42,
+   "end": 3.66
+  },
+  {
+   "word": "I",
+   "start": 3.66,
+   "end": 3.82
+  },
+  {
+   "word": "had,",
+   "start": 3.82,
+   "end": 4.88
+  },
+  {
+   "word": "and",
+   "start": 4.38,
+   "end": 5.02
+  },
+  {
+   "word": "just",
+   "start": 5.02,
+   "end": 5.22
+  },
+  {
+   "word": "went",
+   "start": 5.22,
+   "end": 5.48
+  },
+  {
+   "word": "for",
+   "start": 5.48,
+   "end": 5.64
+  },
+  {
+   "word": "the",
+   "start": 5.64,
+   "end": 5.9
+  },
+  {
+   "word": "door",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "word": "and",
+   "start": 6.04,
+   "end": 6.18
+  },
+  {
+   "word": "opened",
+   "start": 6.18,
+   "end": 6.44
+  },
+  {
+   "word": "the",
+   "start": 6.44,
+   "end": 6.64
+  },
+  {
+   "word": "door",
+   "start": 6.64,
+   "end": 6.84
+  }
+ ],
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 3.1399999,
+   "text": " And that's when I pushed against everything I gave,",
+   "tokens": [
+    50365,
+    400,
+    300,
+    311,
+    562,
+    286,
+    9152,
+    1970,
+    1203,
+    286,
+    2729,
+    11,
+    50522
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.1401093,
+   "compression_ratio": 1.3118279,
+   "no_speech_prob": 0.002401352
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.1399999,
+   "end": 4.88,
+   "text": " everything that I had,",
+   "tokens": [
+    50522,
+    1203,
+    300,
+    286,
+    632,
+    11,
+    50609
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.1401093,
+   "compression_ratio": 1.3118279,
+   "no_speech_prob": 0.002401352
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 4.88,
+   "end": 6.8999996,
+   "text": " and just went for the door and opened the door",
+   "tokens": [
+    50609,
+    293,
+    445,
+    1437,
+    337,
+    264,
+    2853,
+    293,
+    5625,
+    264,
+    2853,
+    50710
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.1401093,
+   "compression_ratio": 1.3118279,
+   "no_speech_prob": 0.002401352
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxj31ed4v32fg9cht7q3c"
+ }
+}

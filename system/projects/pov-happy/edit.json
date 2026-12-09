@@ -1,0 +1,145 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "this video": "this view",
+  "tel aviv": "Tel Aviv"
+ },
+ "title": "ASKING STRANGERS IN TEL AVIV\nWHAT MAKES YOU HAPPY? 😊",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_HAPPY_RAW.mp4",
+ "beats": [
+  [
+   "local-307dd5284206162a",
+   0.627,
+   5.989,
+   0.5,
+   "Excuse me, sorry. What makes you happy? Money. What makes you happy? Money as well.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b0395a0fb3858022",
+   0.648,
+   4.669,
+   0.5,
+   "Sorry, what makes you happy? I don't tell you. I don't know.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-e94aed74330e7745",
+   8.623,
+   10.47,
+   0.5,
+   "And what makes you happy? To gym,",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-e94aed74330e7745",
+   11.363,
+   14.064,
+   0.5,
+   "What makes you happy? To basketball.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-744f4bd782692641",
+   4.325,
+   8.745,
+   0.5,
+   "What makes you happy? Talking. To look at this video.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-744f4bd782692641",
+   8.745,
+   12.3,
+   0.5,
+   "And what makes you happy? It makes me happy. Freedom.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-2c3740598bc96fdb",
+   6.975,
+   10.244,
+   0.5,
+   "What makes you happy? Being thankful",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-2c3740598bc96fdb",
+   12.205,
+   14.833,
+   0.5,
+   "and living life and be under the sun.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-54e4f79834f383e1",
+   4.4,
+   6.523,
+   0.5,
+   "What makes you happy? Everything.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.377,
+    "y": 0.478
+   }
+  ]
+ ]
+}

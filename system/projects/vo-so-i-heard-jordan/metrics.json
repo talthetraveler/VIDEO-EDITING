@@ -1,0 +1,14 @@
+{
+ "wps": 4.06,
+ "shots": 43,
+ "cuts_per_min": 21.8,
+ "median_shot": 2.74,
+ "longest": 4.76,
+ "first_cut": 3.65,
+ "total": 118.1,
+ "grade": [],
+ "dark": [
+  "shot 12 DARK 36 DROPPED IMG_9900.MOV@2.5",
+  "shot 16 DARK 39 DROPPED IMG_9888.MOV@2.5"
+ ]
+}

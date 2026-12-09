@@ -1,0 +1,334 @@
+{
+ "name": "vo-ban-gioc-swim-to-china",
+ "version": "v2 (2026-11-17): cold open on his live 'that's China' + 'check this out' reveal, then take-E VO 'Welcome to Ban Gioc... let me explain how I got here', the free-motorbike recap, back to the falls, cliffhanger CTA. V1 spec kept as edit.v1.json.",
+ "reference": "DcO47ZOu8uN (V1 map hook, dropped in v2 per LESSONS 234) + C-wtC14P9_0 (caps, coloured key words)",
+ "text": "Welcome to Ban Gioc. I arrived here riding a motorbike across Vietnam, but wait, let me explain how I got here. Hi, my name is Tal, and I'm on a challenge to travel the world with no money. A few days ago, I did the Ha Giang Loop on a tour, for free, by making videos for the company. But I wanted to go off on my own, so I walked into a motorbike shop, and offered them all my drone videos. And just like that, I had a free motorbike for seven days. Every night, I found a place to sleep for free, and someone to eat dinner with. And one day, I stopped at a village funeral, and they still invited me in to eat. And now, I've got nowhere to sleep. So follow, to see how I end up sleeping in a hotel for free, and exploring a hidden cave in the most beautiful place in Vietnam.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 52,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "cap_upper": true,
+ "cap_keys": [
+  "china",
+  "flag",
+  "swimming",
+  "ban",
+  "gioc",
+  "tal",
+  "money",
+  "free",
+  "motorbike",
+  "seven",
+  "funeral",
+  "nowhere",
+  "hotel",
+  "cave",
+  "vietnam"
+ ],
+ "cap_key_color": [
+  235,
+  50,
+  45
+ ],
+ "breaths": {},
+ "tail": 0.5,
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8500.MP4",
+   "in": 3.82,
+   "dur": 5.13,
+   "caps": [
+    {
+     "t0": 0.18,
+     "t1": 1.3,
+     "text": "Right there, that's China"
+    },
+    {
+     "t0": 1.64,
+     "t1": 2.6,
+     "text": "You can see the flag"
+    },
+    {
+     "t0": 3.54,
+     "t1": 5.05,
+     "text": "It is like swimming distance"
+    }
+   ],
+   "why": "COLD OPEN (Tal's v2 note, LESSONS 234): his own live words on the riverbank, China and its flag across the water, no VO, no map"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 16.3,
+   "dur": 2.4,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.9,
+     "text": "And now check this out"
+    },
+    {
+     "t0": 0.92,
+     "t1": 2.3,
+     "text": "The moment you've been waiting for"
+    }
+   ],
+   "why": "the turn into the reveal, his words; the camera swings to put the falls behind him at ~18.6"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8502.MOV",
+   "in": 2.0,
+   "dur": 3.6,
+   "caps": [],
+   "why": "the reveal: the whole falls, vertical, locked, its own water sound"
+  },
+  {
+   "after": "all my drone videos",
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 35.8,
+   "dur": 2.9,
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.0,
+     "text": "And then in exchange"
+    },
+    {
+     "t0": 1.0,
+     "t1": 1.96,
+     "text": "you'll give me the motorbike"
+    },
+    {
+     "t0": 1.96,
+     "t1": 2.8,
+     "text": "for seven days"
+    }
+   ],
+   "why": "SYNC: the deal at Style Motorbikes, Ha Giang, his ask (Groq 36.06-38.40; silence 38.70-39.00)"
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 38.7,
+   "dur": 2.14,
+   "caps": [
+    {
+     "t0": 0.3,
+     "t1": 1.05,
+     "text": "Yeah, I can give it"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.1,
+     "text": "for that"
+    }
+   ],
+   "why": "SYNC: the owner says yes (speech 39.05-40.85, Tal's 'So' starts 40.90, cut 40.84). Wording after 'give it' unverified: three transcripts disagree"
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8500.MP4",
+   "in": 3.82,
+   "x": 0.45,
+   "why": "COLD OPEN"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8497.MP4",
+   "in": 16.3,
+   "x": 0.55,
+   "why": "check this out"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8502.MOV",
+   "in": 2.0,
+   "why": "REVEAL: the full falls"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8506.MOV",
+   "in": 6.0,
+   "at": "Welcome to Ban",
+   "x": 0.6,
+   "why": "pan across the rocks onto the falls"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0985 (2).MP4",
+   "in": 1.0,
+   "at": "I arrived here riding",
+   "x": 0.5,
+   "why": "drone: him on the loaded motorbike crossing a meadow in Cao Bang"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 50.0,
+   "at": "but wait let me",
+   "x": 0.5,
+   "why": "his finger on the wall map at the shop, Ha Giang down to 'Ban Gioc Waterfall' (~52 s): the route, real, in his own footage"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0987 (2).MP4",
+   "in": 1.0,
+   "at": "Hi my name is",
+   "x": 0.6,
+   "why": "face 1 of 2 under VO: him waving at the drone from the motorbike (not speaking)"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8115.MP4",
+   "in": 4.0,
+   "at": "and I'm on a challenge",
+   "x": 0.5,
+   "why": "face 2 of 2: arms out on the cloud-covered cliff on the loop (not speaking)"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0068 (2).MP4",
+   "in": 0.3,
+   "at": "A few days ago",
+   "x": 0.5,
+   "why": "the tour convoy's motorbikes with the flag"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0062 (2).MP4",
+   "in": 2.0,
+   "at": "on a tour for free",
+   "x": 0.5,
+   "why": "the tour's motorbikes lined along the cliff road"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0983 (2).MP4",
+   "in": 1.0,
+   "at": "But I wanted to",
+   "x": 0.5,
+   "why": "one motorbike alone in a huge field"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 23.5,
+   "at": "so I walked into",
+   "x": 0.55,
+   "why": "the shop front, STYLE MOTORBIKES, no one talking on camera"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0979 (2).MP4",
+   "in": 1.0,
+   "at": "and offered them all",
+   "x": 0.5,
+   "why": "what his drone videos look like: the mountain with the hole"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 35.8,
+   "x": 0.0,
+   "why": "SYNC: his ask (he is at the left of the 16:9 frame)"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 38.7,
+   "x": 0.85,
+   "why": "SYNC: the owner's yes (right of the frame)"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 66.0,
+   "at": "And just like that",
+   "x": 0.45,
+   "why": "the motorbikes outside the shop ('this is the motorbike that I'll be taking')"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0985 (2).MP4",
+   "in": 8.0,
+   "at": "for seven days",
+   "x": 0.5,
+   "why": "riding off with the red bag"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 86.0,
+   "at": "Every night I found",
+   "x": 0.5,
+   "why": "the homestay in the local village"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/ha giang solo part2.MP4",
+   "in": 116.0,
+   "at": "and someone to eat",
+   "x": 0.5,
+   "why": "dinner on the floor with the family"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8301.MOV",
+   "in": 0.5,
+   "at": "And one day I",
+   "x": 0.5,
+   "why": "the village funeral, WIDE only, no close-up of a mourner"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8279.MOV",
+   "in": 12.3,
+   "at": "and they still invited",
+   "x": 0.75,
+   "why": "the woman at the back where they were cooking, smiling and waving"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8501.MOV",
+   "in": 2.0,
+   "at": "And now I've got",
+   "x": 0.5,
+   "why": "back at the falls, static wide"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0983 (2).MP4",
+   "in": 11.0,
+   "at": "So follow to see",
+   "x": 0.5,
+   "why": "him small on the motorbike in a huge empty valley: where does he sleep tonight"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8517.JPEG",
+   "in": 0.0,
+   "at": "sleeping in a hotel",
+   "zoom": 1.04,
+   "why": "the room he got that night (IMG_8517, between 8514 'no idea where I'm gonna sleep' and 8518 'he gave me his room'): two beds, wood walls"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8362.MOV",
+   "in": 1.5,
+   "at": "and exploring a hidden",
+   "x": 0.5,
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8404.MOV",
+     "in": 7.0
+    }
+   ],
+   "why": "inside the hidden cave in Cao Bang"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8412.MP4",
+   "in": 0.3,
+   "at": "in the most beautiful",
+   "x": 0.6,
+   "why": "LAST: the green valley under the karst peaks he called 'the most beautiful place in Vietnam' (IMG_8409/8416), sharp, still"
+  }
+ ]
+}

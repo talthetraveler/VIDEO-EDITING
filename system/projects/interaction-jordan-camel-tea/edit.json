@@ -1,0 +1,101 @@
+{
+ "name": "interaction-jordan-camel-tea",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "flag": "jordan",
+ "why_this_one": "Built 2026-11-10 (it was never built: prep only). Meta glasses, Petra area, 2025-05-30. A Bedouin kid walks Tal across the desert to his family's tent for tea; the father welcomes him in and food is brought out. LEFT OUT on purpose: IMG_0269 8-21 s and IMG_0261 32 s on (Tal gives the name 'Talal' and says he is a Muslim from Indonesia: the hidden-identity story stays out of the public series), IMG_0260 (the kid asks Tal to give his mom something 'from your heart' and Tal says he only came to say hello: transactional, reads negative), the kid's name and age, and IMG_0266 (phone prices). The title does not claim it was free: whether anything was paid is not on camera.",
+ "title": "pov: you ask a Bedouin kid in Jordan if you can come for tea 🇯🇴",
+ "title_lines": [
+  "pov: you ask a Bedouin kid in Jordan",
+  "if you can come for tea"
+ ],
+ "title_options": [
+  "A Bedouin kid walked me across the desert to his family's tent 🇯🇴",
+  "I asked a kid in Jordan if I could come for tea. His dad brought out food 🇯🇴"
+ ],
+ "post_caption": "I asked if I could come for tea. His family brought out food.",
+ "src": {
+  "0269": "A:/COPY 12/Jordan q/Meta ray/IMG_0269.MOV",
+  "0261": "A:/COPY 12/Jordan q/Meta ray/IMG_0261.MOV",
+  "0257": "A:/COPY 12/Jordan q/Meta ray/IMG_0257.MOV"
+ },
+ "beats": [
+  {
+   "clip": "0269",
+   "in": 1.45,
+   "out": 6.0,
+   "x": 0.5,
+   "why": "hook: frame 1 is the kid walking ahead in the desert, Tal's ask on the first word: 'I can go in your home? To drink tea?' Ends before 'What's your name' (the Talal/Indonesia exchange)",
+   "say": [
+    "I can go in your home?",
+    "Yes.",
+    "To drink tea?",
+    "Yeah, this is my mom",
+    "and my brother."
+   ]
+  },
+  {
+   "clip": "0269",
+   "in": 75.98,
+   "out": 79.72,
+   "x": 0.5,
+   "why": "still walking: 'Your English is so good. Thank you for inviting us to your home.' Starts after the age line",
+   "say": [
+    "Your English is so good.",
+    "Thank you for inviting us",
+    "to your home."
+   ]
+  },
+  {
+   "clip": "0261",
+   "in": 10.5,
+   "out": 15.8,
+   "x": 0.5,
+   "why": "arrival at the tent: the father steps out, 'Marhaba bikum' (welcome). Arabic, translation unverified",
+   "say": [
+    "Welcome!"
+   ],
+   "orig": "مرحبا بكم"
+  },
+  {
+   "clip": "0261",
+   "in": 15.8,
+   "out": 18.2,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in on the father's face: 'Kif halak? Alhamdulillah.' (how are you / thank God). Translation unverified",
+   "say": [
+    "How are you?",
+    "Alhamdulillah."
+   ],
+   "orig": "كيف حالك؟ الحمد لله"
+  },
+  {
+   "clip": "0257",
+   "in": 6.8,
+   "out": 9.35,
+   "x": 0.5,
+   "why": "the payoff: 'Wow, they just brought us out some food, bro. This is crazy.' The plate and the father on screen",
+   "say": [
+    "Wow, they just brought us",
+    "out some food, bro.",
+    "This is crazy."
+   ]
+  },
+  {
+   "clip": "0257",
+   "in": 14.9,
+   "out": 22.45,
+   "x": 0.5,
+   "why": "warmest second: the father eating with them, 'Delicious. Bedouin food? Yes.' Ends on his yes, before 'What you looking?'",
+   "say": [
+    "Delicious.",
+    "Bedouin food?",
+    "Yes."
+   ]
+  }
+ ]
+}

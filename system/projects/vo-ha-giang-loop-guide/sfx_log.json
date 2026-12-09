@@ -1,0 +1,26 @@
+[
+ {
+  "t": 5.75,
+  "kind": "file",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 9.17,
+  "kind": "file",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 45.77,
+  "kind": "file",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ },
+ {
+  "t": 51.12,
+  "kind": "file",
+  "on_cut": false,
+  "source": "synthesized in code (numpy/scipy), no external audio"
+ }
+]

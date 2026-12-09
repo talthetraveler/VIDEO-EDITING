@@ -1,0 +1,823 @@
+{
+  "built": "2026-10-14T14:09:17.449Z",
+  "total_s": 122.03,
+  "out": "ST_UGANDA_H1.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "local-3b0b7fa81fabadc7",
+      71.33,
+      76,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      1.72,
+      3.3,
+      0.5,
+      ""
+    ],
+    [
+      "local-9a2267308e037d97",
+      13.54,
+      15.6,
+      0.5,
+      ""
+    ],
+    [
+      "local-9a2267308e037d97",
+      18.44,
+      21.9,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      24.58,
+      25.9,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      41,
+      46.15,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      60.2,
+      68.25,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      71.33,
+      76,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      83.27,
+      95.35,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      95.36,
+      98.45,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      99.9,
+      105.98,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      138.82,
+      143.65,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      168.77,
+      171.3,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      174.28,
+      183.25,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      199.64,
+      208.45,
+      0.5,
+      ""
+    ],
+    [
+      "local-9a2267308e037d97",
+      32.17,
+      41.45,
+      0.5,
+      ""
+    ],
+    [
+      "local-c11a7f7e68b16b1d",
+      0.26,
+      4.8,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      229.63,
+      233.05,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      233.54,
+      252.5,
+      0.5,
+      ""
+    ],
+    [
+      "local-3b0b7fa81fabadc7",
+      274.12,
+      282.6,
+      0.5,
+      ""
+    ]
+  ],
+  "sig": "[null,false,\"light\",null,null,\"street\",0.69,[{\"match\":\"Rezibian\",\"to\":\"lesbian\"},{\"match\":\"But he could enough,\",\"to\":\"But good enough,\"},{\"match\":\"he could enough\",\"to\":\"good enough\"},{\"match\":\"And so you Muslim?\",\"to\":\"And so you're Muslim?\"},{\"match\":\"So you Christian, you Muslim,\",\"to\":\"So you're Christian, you're Muslim,\"},{\"match\":\"Yoganda\",\"to\":\"Uganda\"},{\"match\":\"yoganda\",\"to\":\"Uganda\"},{\"match\":\"community i had to find\",\"to\":\"community. I had to find\"},{\"match\":\"one local,\",\"to\":\"one locale,\"}],15,false,null,null,null,[\"from Uganda\",\"a couple\",\"in Israel\",\"fell in love\",\"kill us\",\"my family\",\"hated me\",\"Exactly\",\"their truth\",\"so much hate\",\"there is peace\",\"safe in Israel\",\"Muslim\",\"Christian\",\"is love\",\"live in peace\",\"deserves freedom\",\"shalom and salam\"],null,74,{\"HI SALAMU ALAIKUM\":\"مرحبًا · السلام عليكم\",\"WA ALAIKUM SALAM\":\"وعليكم السلام\",\"HOW ARE YOU\":\"كيف حالكم؟\",\"ALHAMDULILLAH\":\"الحمد لله\",\"WE ARE FINE\":\"نحن بخير\",\"NICE TO MEET YOU\":\"تشرفت بلقائكم\",\"I HAVE A QUESTION\":\"عندي سؤال\",\"WHERE ARE YOU GUYS FROM? UGANDA\":\"من أين أنتم؟ · من أوغندا\",\"SO YOU\":\"إذن\",\"GUYS ARE BOTH\":\"أنتما الاثنتان\",\"FROM UGANDA\":\"من أوغندا؟\",\"YES\":\"نعم\",\"I SAW\":\"رأيت\",\"YOUR GAY PRIDE FLAG\":\"علم الفخر معكما\",\"ARE YOU\":\"هل\",\"GUYS A COUPLE\":\"أنتما ثنائي؟\",\"AND SO YOU\":\"إذن أنتِ\",\"ARE MUSLIM\":\"مسلمة\",\"AND ARE YOU\":\"وهل أنتِ\",\"MUSLIM ALSO\":\"مسلمة أيضًا؟\",\"YOU'RE A CHRISTIAN WOW\":\"أنتِ مسيحية · واو\",\"AND YOU GUYS\":\"وأنتما\",\"ARE PARTNERS TOGETHER\":\"شريكتان معًا\",\"THAT'S SO BEAUTIFUL\":\"هذا جميل جدًا\",\"MOVED TO ISRAEL\":\"انتقلتما إلى إسرائيل؟\",\"WHY\":\"لماذا؟\",\"IN UGANDA\":\"في أوغندا\",\"WE ARE NOT ALLOWED\":\"غير مسموح لنا\",\"TO BE GAY\":\"أن نكون مثليات\",\"THEY WANTED TO KILL\":\"أرادوا قتلي\",\"ME BECAUSE\":\"لأنني\",\"I'M A LESBIAN\":\"مثلية\",\"WHO WANTED\":\"من الذي أراد\",\"TO KILL YOU\":\"أن يقتلك؟\",\"PEOPLE\":\"الناس\",\"IN THE COMMUNITY\":\"في المجتمع\",\"WHERE I LIVE\":\"الذي أعيش فيه\",\"EVEN MY FAMILY\":\"حتى عائلتي\",\"WHEN THEY\":\"عندما\",\"DISCOVERED THAT I'M\":\"اكتشفوا أنني\",\"A LESBIAN\":\"مثلية\",\"THEY TURNED AGAINST ME\":\"انقلبوا ضدي\",\"THEY HATED ME\":\"كرهوني\",\"SO YOU RAN\":\"فهربتِ\",\"YOU CAME TO ISRAEL\":\"جئتِ إلى إسرائيل\",\"TO ESCAPE BECAUSE\":\"لتنجي، لأنهم\",\"YOU WERE BEING\":\"كانوا\",\"HUNTED FOR BEING\":\"يلاحقونك لأنك\",\"GAY IN UGANDA\":\"مثلية في أوغندا؟\",\"EXACTLY\":\"بالضبط\",\"AND WHAT'S YOUR DREAM\":\"وما هو حلمك؟\",\"MY DREAM\":\"حلمي؟\",\"TO HAVE FREEDOM FOREVER\":\"أن أكون حرة إلى الأبد\",\"AND IF YOU\":\"ولو\",\"COULD SEND A MESSAGE\":\"استطعتِ إرسال رسالة\",\"TO THE WORLD\":\"إلى العالم\",\"WHAT WOULD YOU\":\"ماذا\",\"TELL THE WORLD\":\"تقولين للعالم؟\",\"EVERYONE SHOULD\":\"كل إنسان يجب\",\"BE LEFT\":\"أن يُترك\",\"TO LIVE\":\"ليعيش\",\"THEIR TRUTH\":\"حقيقته\",\"TO LIVE THEIR LIFE\":\"ليعيش حياته\",\"TO HAVE FREEDOM\":\"وينال حريته\",\"I FEEL\":\"أشعر\",\"LIKE THE WORLD\":\"أن العالم\",\"HAS SO MUCH\":\"فيه الكثير\",\"HATE NOWADAYS\":\"من الكراهية اليوم\",\"PEOPLE HATE AGAINST GAYS\":\"كراهية ضد المثليين\",\"AGAINST JEWS\":\"ضد اليهود\",\"AGAINST MUSLIMS\":\"ضد المسلمين\",\"AGAINST CHRISTIANS\":\"ضد المسيحيين\",\"LIKE\":\"يعني\",\"WHY HATE PEOPLE JUST\":\"لماذا نكره الناس\",\"BECAUSE OF WHO\":\"فقط بسبب\",\"THEY ARE\":\"من هم؟\",\"GOOD ENOUGH\":\"لكن الحمد لله\",\"HERE IN ISRAEL\":\"هنا في إسرائيل\",\"THERE IS PEACE\":\"يوجد سلام\",\"EVERYONE IS HAVING\":\"كل واحد عنده\",\"HIS OR HER FREEDOM\":\"حريته\",\"YOU FEEL\":\"تشعرين\",\"SAFE IN ISRAEL\":\"بالأمان في إسرائيل؟\",\"WHAT MATTERS IS LOVE\":\"المهم هو الحب\",\"AND LOVE YOUR FRIEND\":\"أن تحب صديقك\",\"OR YOUR NEIGHBOR\":\"أو جارك\",\"NO NEED\":\"لا داعي\",\"JUST LOVE ONE ANOTHER\":\"فقط أحبوا بعضكم\",\"LIVE IN PEACE\":\"عيشوا بسلام\",\"HAVE FREEDOM\":\"كونوا أحرارًا\",\"AND ENJOY LIFE\":\"واستمتعوا بالحياة\",\"EVERYONE DESERVES FREEDOM\":\"كل إنسان يستحق الحرية\",\"WOW\":\"واو\",\"INSHALLAH\":\"إن شاء الله\",\"WE CAN\":\"يكون عندنا\",\"HAVE MORE SHALOM\":\"مزيد من الشالوم\",\"AND SALAM\":\"والسلام\",\"YES I SAW\":\"نعم · رأيت\",\"PEOPLE IN THE COMMUNITY\":\"الناس · في المجتمع\",\"AGAINST CHRISTIANS LIKE\":\"ضد المسيحيين · يعني\",\"WOW INSHALLAH\":\"واو · إن شاء الله\",\"AND SALAM INSHALLAH\":\"والسلام · إن شاء الله\",\"WHERE ARE YOU FROM\":\"من أين أنتما؟\",\"I SAW YOUR GAY\":\"رأيت علم\",\"PRIDE FLAG ARE YOU\":\"الفخر معكما · هل\",\"PRIDE FLAG\":\"الفخر معكما\",\"WAIT SO YOU\":\"لحظة، إذن\",\"ARE A GAY\":\"أنتما ثنائي\",\"COUPLE THAT LIVES\":\"مثلي يعيش\",\"IN ISRAEL\":\"في إسرائيل؟\",\"GUYS BOTH\":\"أنتما الاثنتان\",\"CAME TO ISRAEL\":\"جئتما إلى إسرائيل\",\"YOU GUYS\":\"وأنتما\",\"FELL IN LOVE\":\"وقعتما في الحب؟\",\"BUT WE MET HERE\":\"لكننا التقينا هنا\",\"AND YOU\":\"وأنتما\",\"MET IN ISRAEL? YES\":\"التقيتما في إسرائيل؟ · نعم\",\"AND WHY DID YOU\":\"ولماذا\",\"MOVE TO ISRAEL\":\"انتقلتما إلى إسرائيل؟\",\"BACK HOME THEY\":\"في بلدنا\",\"WERE HUNTING US\":\"كانوا يلاحقوننا\",\"THEY WANTED\":\"أرادوا\",\"TO KILL US\":\"أن يقتلونا\",\"BUT GOOD ENOUGH\":\"لكن الحمد لله\",\"AND SO YOU MUSLIM\":\"إذن أنتِ مسلمة؟\",\"AND SO YOU'RE MUSLIM\":\"إذن أنتِ مسلمة؟\",\"AND ARE YOU MUSLIM\":\"وهل أنتِ مسلمة؟\",\"SO YOU CHRISTIAN\":\"إذن أنتِ مسيحية\",\"SO YOU'RE CHRISTIAN\":\"إذن أنتِ مسيحية\",\"YOU MUSLIM YOU GUYS\":\"وأنتِ مسلمة · وأنتما\",\"YOU'RE MUSLIM YOU GUYS\":\"وأنتِ مسلمة · وأنتما\",\"ARE A COUPLE\":\"ثنائي\",\"TOGETHER LIVING IN ISRAEL\":\"تعيشان معًا في إسرائيل\",\"GUYS ARE GAY\":\"وأنتما مثليتان\",\"AND YOU GUYS ARE GAY\":\"وأنتما مثليتان\",\"TELL ME\":\"احكيا لي\",\"TELL ME YOUR STORY\":\"احكيا لي قصتكما\",\"WE CAME FROM UGANDA\":\"جئنا من أوغندا\",\"BUT WE CAME DIFFERENT\":\"لكن كلٌّ بطريقها\",\"I CAME ALONE\":\"أنا جئت وحدي\",\"SHE CAME ALONE\":\"وهي جاءت وحدها\",\"I TRIED TO EXPLAIN\":\"حاولت أن أشرح\",\"TO THEM BUT THEY\":\"لهم لكنهم\",\"NEVER UNDERSTOOD IT\":\"لم يفهموا أبدًا\",\"I WAS CHASED\":\"طُردت\",\"OUT OF THE\":\"من\",\"COMMUNITY I\":\"المجتمع\",\"OUT OF THE COMMUNITY\":\"من المجتمع\",\"CHASED OUT OF THE\":\"طُردت من\",\"COMMUNITY\":\"المجتمع\",\"I WAS CHASED OUT\":\"طُردت\",\"OF THE COMMUNITY\":\"من المجتمع\",\"HAD TO FIND\":\"كان عليّ أن أجد\",\"I HAD TO FIND\":\"كان عليّ أن أجد\",\"I HAD TO FIND A\":\"كان عليّ أن أجد\",\"A WAY OF GETTING\":\"طريقة للخروج\",\"WAY OF GETTING OUT\":\"طريقة للخروج\",\"OUT OF THERE\":\"من هناك\",\"OF THERE BECAUSE THEY\":\"من هناك لأنهم\",\"BECAUSE THEY WANTED\":\"لأنهم أرادوا\",\"WANTED TO KILL ME\":\"أرادوا قتلي\",\"TO KILL ME\":\"قتلي\",\"MANY PEOPLE ARE JUST\":\"كثير من الناس\",\"MANY PEOPLE\":\"كثير من الناس\",\"ARE JUST AGAINST YOU\":\"ضدكما فقط\",\"AGAINST YOU BECAUSE\":\"ضدكما لأنكما\",\"YOU'RE GAY\":\"مثليتان؟\",\"BECAUSE YOU'RE GAY\":\"لأنكما مثليتان؟\",\"YES EVEN THE RELIGION\":\"نعم · حتى الدين\",\"EVEN THE RELIGION\":\"حتى الدين\",\"BECAUSE WHEN YOU\":\"لأنك عندما\",\"BECAUSE WHEN YOU GO\":\"لأنك عندما تذهب\",\"GO TO JERUSALEM\":\"تذهب إلى القدس\",\"TO JERUSALEM\":\"إلى القدس\",\"YOU'LL FIND THERE IS\":\"تجد\",\"YOU'LL FIND\":\"تجد\",\"THERE IS A MOSQUE\":\"مسجدًا\",\"A MOSQUE\":\"مسجدًا\",\"THERE IS A CHURCH\":\"وكنيسة\",\"IS ANOTHER CHURCH\":\"وكنيسة أخرى\",\"ANOTHER CHURCH\":\"وكنيسة أخرى\",\"EVERYTHING IN ONE LOCAL\":\"كل شيء في مكان واحد\",\"EVERYTHING IN ONE\":\"كل شيء في مكان\",\"LOCAL\":\"واحد\",\"WHICH MEANS WHY DO\":\"فلماذا\",\"WHICH MEANS\":\"فلماذا\",\"WHY DO PEOPLE FIGHT\":\"يتقاتل الناس\",\"PEOPLE FIGHT BECAUSE OF\":\"يتقاتل الناس بسبب\",\"BECAUSE OF RELIGION\":\"بسبب الدين؟\",\"RELIGION\":\"الدين؟\",\"AGAINST YOU\":\"ضدكما\",\"YOU'LL FIND THERE\":\"تجد هناك\",\"IS A MOSQUE\":\"مسجدًا\",\"WHICH MEANS WHY\":\"فلماذا\",\"DO PEOPLE FIGHT\":\"يتقاتل الناس\",\"EVERYTHING IN ONE LOCALE\":\"كل شيء في مكان واحد\"},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.04,
+      "to": 2.34,
+      "text": "Back home they"
+    },
+    {
+      "beat": "01",
+      "at": 2.34,
+      "to": 3.21,
+      "text": "were hunting us"
+    },
+    {
+      "beat": "01",
+      "at": 3.21,
+      "to": 3.63,
+      "text": "They wanted"
+    },
+    {
+      "beat": "01",
+      "at": 3.63,
+      "to": 4.67,
+      "text": "to kill us"
+    },
+    {
+      "beat": "02",
+      "at": 0.14,
+      "to": 1.58,
+      "text": "Hi salamu alaikum"
+    },
+    {
+      "beat": "03",
+      "at": 0,
+      "to": 1.73,
+      "text": "Where are you guys from? Uganda"
+    },
+    {
+      "beat": "04",
+      "at": 0.12,
+      "to": 1.03,
+      "text": "I saw your gay"
+    },
+    {
+      "beat": "04",
+      "at": 1.03,
+      "to": 1.73,
+      "text": "pride flag\nAre you"
+    },
+    {
+      "beat": "04",
+      "at": 1.73,
+      "to": 2.92,
+      "text": "guys a couple"
+    },
+    {
+      "beat": "04",
+      "at": 2.92,
+      "to": 3.46,
+      "text": "Yes"
+    },
+    {
+      "beat": "05",
+      "at": 0.11,
+      "to": 0.51,
+      "text": "tell me"
+    },
+    {
+      "beat": "05",
+      "at": 0.51,
+      "to": 1.32,
+      "text": "tell me your story"
+    },
+    {
+      "beat": "06",
+      "at": 0.06,
+      "to": 1.8,
+      "text": "we came from Uganda"
+    },
+    {
+      "beat": "06",
+      "at": 1.8,
+      "to": 3.44,
+      "text": "but we came different"
+    },
+    {
+      "beat": "06",
+      "at": 3.44,
+      "to": 4.32,
+      "text": "I came alone"
+    },
+    {
+      "beat": "06",
+      "at": 4.32,
+      "to": 5.15,
+      "text": "she came alone"
+    },
+    {
+      "beat": "07",
+      "at": 0.12,
+      "to": 0.8,
+      "text": "And so you"
+    },
+    {
+      "beat": "07",
+      "at": 0.8,
+      "to": 1.22,
+      "text": "guys both"
+    },
+    {
+      "beat": "07",
+      "at": 1.22,
+      "to": 1.86,
+      "text": "came to Israel"
+    },
+    {
+      "beat": "07",
+      "at": 1.86,
+      "to": 2.32,
+      "text": "you guys"
+    },
+    {
+      "beat": "07",
+      "at": 2.32,
+      "to": 3.54,
+      "text": "fell in love"
+    },
+    {
+      "beat": "07",
+      "at": 3.54,
+      "to": 4.08,
+      "text": "Yes"
+    },
+    {
+      "beat": "07",
+      "at": 4.08,
+      "to": 5.04,
+      "text": "but we met here"
+    },
+    {
+      "beat": "07",
+      "at": 5.04,
+      "to": 5.26,
+      "text": "And you"
+    },
+    {
+      "beat": "07",
+      "at": 5.26,
+      "to": 6.45,
+      "text": "met in Israel? Yes"
+    },
+    {
+      "beat": "07",
+      "at": 6.45,
+      "to": 7.27,
+      "text": "And why did you"
+    },
+    {
+      "beat": "07",
+      "at": 7.27,
+      "to": 8.05,
+      "text": "move to Israel"
+    },
+    {
+      "beat": "08",
+      "at": 0.04,
+      "to": 2.34,
+      "text": "Back home they"
+    },
+    {
+      "beat": "08",
+      "at": 2.34,
+      "to": 3.21,
+      "text": "were hunting us"
+    },
+    {
+      "beat": "08",
+      "at": 3.21,
+      "to": 3.63,
+      "text": "They wanted"
+    },
+    {
+      "beat": "08",
+      "at": 3.63,
+      "to": 4.67,
+      "text": "to kill us"
+    },
+    {
+      "beat": "09",
+      "at": 0.14,
+      "to": 0.58,
+      "text": "Who wanted"
+    },
+    {
+      "beat": "09",
+      "at": 0.58,
+      "to": 1.38,
+      "text": "to kill you"
+    },
+    {
+      "beat": "09",
+      "at": 2.06,
+      "to": 3.17,
+      "text": "People\nin the community"
+    },
+    {
+      "beat": "09",
+      "at": 3.17,
+      "to": 4.59,
+      "text": "where I live"
+    },
+    {
+      "beat": "09",
+      "at": 4.59,
+      "to": 5.91,
+      "text": "Even my family"
+    },
+    {
+      "beat": "09",
+      "at": 5.91,
+      "to": 6.23,
+      "text": "When they"
+    },
+    {
+      "beat": "09",
+      "at": 6.23,
+      "to": 7,
+      "text": "discovered that I'm"
+    },
+    {
+      "beat": "09",
+      "at": 7,
+      "to": 7.99,
+      "text": "a lesbian"
+    },
+    {
+      "beat": "09",
+      "at": 8.81,
+      "to": 10.4,
+      "text": "they turned against me"
+    },
+    {
+      "beat": "09",
+      "at": 11.25,
+      "to": 12.08,
+      "text": "They hated me"
+    },
+    {
+      "beat": "10",
+      "at": 0.14,
+      "to": 1.16,
+      "text": "i tried to explain"
+    },
+    {
+      "beat": "10",
+      "at": 1.16,
+      "to": 1.87,
+      "text": "to them but they"
+    },
+    {
+      "beat": "10",
+      "at": 1.87,
+      "to": 3.09,
+      "text": "never understood it"
+    },
+    {
+      "beat": "11",
+      "at": 0.1,
+      "to": 0.86,
+      "text": "i was chased"
+    },
+    {
+      "beat": "11",
+      "at": 0.86,
+      "to": 2.22,
+      "text": "out of the community"
+    },
+    {
+      "beat": "11",
+      "at": 2.22,
+      "to": 3.39,
+      "text": "I had to find"
+    },
+    {
+      "beat": "11",
+      "at": 3.39,
+      "to": 4.17,
+      "text": "a way of getting"
+    },
+    {
+      "beat": "11",
+      "at": 4.17,
+      "to": 4.79,
+      "text": "out of there"
+    },
+    {
+      "beat": "11",
+      "at": 4.79,
+      "to": 5.36,
+      "text": "because they wanted"
+    },
+    {
+      "beat": "11",
+      "at": 5.36,
+      "to": 6.08,
+      "text": "to kill me"
+    },
+    {
+      "beat": "12",
+      "at": 0.02,
+      "to": 0.78,
+      "text": "you came to Israel"
+    },
+    {
+      "beat": "12",
+      "at": 0.78,
+      "to": 1.69,
+      "text": "to escape because"
+    },
+    {
+      "beat": "12",
+      "at": 1.69,
+      "to": 2.11,
+      "text": "you were being"
+    },
+    {
+      "beat": "12",
+      "at": 2.11,
+      "to": 2.81,
+      "text": "hunted for being"
+    },
+    {
+      "beat": "12",
+      "at": 2.81,
+      "to": 3.79,
+      "text": "gay in Uganda"
+    },
+    {
+      "beat": "12",
+      "at": 3.79,
+      "to": 4.6,
+      "text": "Exactly"
+    },
+    {
+      "beat": "13",
+      "at": 0.12,
+      "to": 0.44,
+      "text": "And if you"
+    },
+    {
+      "beat": "13",
+      "at": 0.44,
+      "to": 1.08,
+      "text": "could send a message"
+    },
+    {
+      "beat": "13",
+      "at": 1.08,
+      "to": 1.49,
+      "text": "to the world"
+    },
+    {
+      "beat": "13",
+      "at": 1.49,
+      "to": 1.83,
+      "text": "what would you"
+    },
+    {
+      "beat": "13",
+      "at": 1.83,
+      "to": 2.53,
+      "text": "tell the world"
+    },
+    {
+      "beat": "14",
+      "at": 0.14,
+      "to": 2.13,
+      "text": "Everyone should"
+    },
+    {
+      "beat": "14",
+      "at": 2.13,
+      "to": 3.45,
+      "text": "be left"
+    },
+    {
+      "beat": "14",
+      "at": 3.45,
+      "to": 4.54,
+      "text": "to live"
+    },
+    {
+      "beat": "14",
+      "at": 4.54,
+      "to": 6.26,
+      "text": "their truth"
+    },
+    {
+      "beat": "14",
+      "at": 6.96,
+      "to": 7.97,
+      "text": "To live their life"
+    },
+    {
+      "beat": "14",
+      "at": 7.97,
+      "to": 8.97,
+      "text": "to have freedom"
+    },
+    {
+      "beat": "15",
+      "at": 0.57,
+      "to": 1.25,
+      "text": "But good enough"
+    },
+    {
+      "beat": "15",
+      "at": 1.25,
+      "to": 2.4,
+      "text": "here in Israel"
+    },
+    {
+      "beat": "15",
+      "at": 2.4,
+      "to": 3.24,
+      "text": "there is peace"
+    },
+    {
+      "beat": "15",
+      "at": 3.24,
+      "to": 5,
+      "text": "Everyone is having"
+    },
+    {
+      "beat": "15",
+      "at": 5,
+      "to": 6.32,
+      "text": "his or her freedom"
+    },
+    {
+      "beat": "15",
+      "at": 6.32,
+      "to": 6.79,
+      "text": "You feel"
+    },
+    {
+      "beat": "15",
+      "at": 6.79,
+      "to": 7.77,
+      "text": "safe in Israel"
+    },
+    {
+      "beat": "15",
+      "at": 7.77,
+      "to": 8.57,
+      "text": "Exactly"
+    },
+    {
+      "beat": "16",
+      "at": 0.12,
+      "to": 1.32,
+      "text": "And so you"
+    },
+    {
+      "beat": "16",
+      "at": 1.32,
+      "to": 2.89,
+      "text": "are Muslim"
+    },
+    {
+      "beat": "16",
+      "at": 2.89,
+      "to": 3.77,
+      "text": "and are you"
+    },
+    {
+      "beat": "16",
+      "at": 3.77,
+      "to": 4.57,
+      "text": "Muslim also"
+    },
+    {
+      "beat": "16",
+      "at": 5.7,
+      "to": 6.78,
+      "text": "You're a Christian Wow"
+    },
+    {
+      "beat": "16",
+      "at": 6.78,
+      "to": 7.2,
+      "text": "And you guys"
+    },
+    {
+      "beat": "16",
+      "at": 7.2,
+      "to": 8.23,
+      "text": "are partners together"
+    },
+    {
+      "beat": "16",
+      "at": 8.23,
+      "to": 9.28,
+      "text": "That's so beautiful"
+    },
+    {
+      "beat": "17",
+      "at": 0.12,
+      "to": 1.05,
+      "text": "Many people are just"
+    },
+    {
+      "beat": "17",
+      "at": 1.05,
+      "to": 1.55,
+      "text": "against you"
+    },
+    {
+      "beat": "17",
+      "at": 1.55,
+      "to": 2.7,
+      "text": "because you're gay"
+    },
+    {
+      "beat": "17",
+      "at": 2.7,
+      "to": 4.54,
+      "text": "Yes even the religion"
+    },
+    {
+      "beat": "18",
+      "at": 0.12,
+      "to": 1.24,
+      "text": "What matters is love"
+    },
+    {
+      "beat": "18",
+      "at": 1.24,
+      "to": 2.41,
+      "text": "and love your friend"
+    },
+    {
+      "beat": "18",
+      "at": 2.41,
+      "to": 3.42,
+      "text": "or your neighbor"
+    },
+    {
+      "beat": "19",
+      "at": 0.12,
+      "to": 0.58,
+      "text": "Because when you"
+    },
+    {
+      "beat": "19",
+      "at": 0.58,
+      "to": 1.46,
+      "text": "go to Jerusalem"
+    },
+    {
+      "beat": "19",
+      "at": 1.46,
+      "to": 2.12,
+      "text": "you'll find there"
+    },
+    {
+      "beat": "19",
+      "at": 2.12,
+      "to": 3.45,
+      "text": "is a mosque"
+    },
+    {
+      "beat": "19",
+      "at": 3.45,
+      "to": 5.13,
+      "text": "there is a church"
+    },
+    {
+      "beat": "19",
+      "at": 5.13,
+      "to": 6.82,
+      "text": "Is another church"
+    },
+    {
+      "beat": "19",
+      "at": 6.82,
+      "to": 8.46,
+      "text": "everything in one locale"
+    },
+    {
+      "beat": "19",
+      "at": 8.46,
+      "to": 9.31,
+      "text": "which means why"
+    },
+    {
+      "beat": "19",
+      "at": 9.31,
+      "to": 10.05,
+      "text": "do people fight"
+    },
+    {
+      "beat": "19",
+      "at": 10.05,
+      "to": 11.31,
+      "text": "because of religion"
+    },
+    {
+      "beat": "19",
+      "at": 12.36,
+      "to": 13.16,
+      "text": "No need"
+    },
+    {
+      "beat": "19",
+      "at": 14,
+      "to": 15.44,
+      "text": "Just love one another"
+    },
+    {
+      "beat": "19",
+      "at": 15.44,
+      "to": 16.53,
+      "text": "live in peace"
+    },
+    {
+      "beat": "19",
+      "at": 16.53,
+      "to": 17.89,
+      "text": "have freedom"
+    },
+    {
+      "beat": "19",
+      "at": 17.89,
+      "to": 18.96,
+      "text": "and enjoy life"
+    },
+    {
+      "beat": "20",
+      "at": 0.14,
+      "to": 1.84,
+      "text": "Everyone deserves freedom"
+    },
+    {
+      "beat": "20",
+      "at": 1.84,
+      "to": 3.09,
+      "text": "Wow"
+    },
+    {
+      "beat": "20",
+      "at": 4.45,
+      "to": 5.53,
+      "text": "Inshallah"
+    },
+    {
+      "beat": "20",
+      "at": 5.53,
+      "to": 5.82,
+      "text": "we can"
+    },
+    {
+      "beat": "20",
+      "at": 5.82,
+      "to": 6.82,
+      "text": "have more shalom"
+    },
+    {
+      "beat": "20",
+      "at": 6.82,
+      "to": 8.48,
+      "text": "and salam\nInshallah"
+    }
+  ]
+}

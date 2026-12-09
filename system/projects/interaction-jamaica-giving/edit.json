@@ -1,0 +1,123 @@
+{
+ "name": "interaction-jamaica-giving",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Hurricane Melissa took Damien's home; on his birthday he tells it himself with dignity, says what a bicycle would mean, and rides off on one. FIX 2026-11-10 (failed: his face was out of frame): the car beats were cropped at x 0.12, which showed only his yellow shoulder; measured on gridded 4K frames his face sits at 0.45-0.5 of the width, so the car crops are now x 0.43-0.45 and the face is centred. 0323 was cropped at x 0.35 and cut his face off the right edge; now 0.55 (face at 0.6). 0314 (Tal's promise, the bicycle ask) and 0317 ('It's a blessing') are DROPPED: the camera was on his chest and his face is not in the frame at any crop. They are replaced by face-visible car lines from 0319 (why a bicycle: 'we'd have reached already, the traffic is very stiff') and 0320 ('this is the happiest time for me ... you bring a full enjoyment to my life'). Tal's promise to help build the home is also out because it is not paid off on screen.",
+ "title": "The hurricane took his home. For his birthday we got him a bicycle 🇯🇲",
+ "title_lines": [
+  "The hurricane took his home.",
+  "For his birthday we got him a bicycle"
+ ],
+ "title_options": [
+  "pov: you meet a man in Jamaica who lost everything in the hurricane 🇯🇲",
+  "I bought a man in Jamaica a bicycle for his birthday 🇯🇲"
+ ],
+ "post_caption": "It took him three years to build. The hurricane took a day. He still smiled.",
+ "flag": "jamaica",
+ "src": {
+  "0319": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124225710_0319_D.MP4",
+  "0323": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124231911_0323_D.MP4",
+  "0326": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124232446_0326_D.MP4",
+  "0320": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124230135_0320_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0319",
+   "in": 12.95,
+   "out": 29.7,
+   "x": 0.44,
+   "why": "hook: his story in his own words, face centred in the car: the hurricane destroyed his home, three years to build",
+   "say": [
+    "My story is,",
+    "to be honest,",
+    "the hurricane,",
+    "it gave me a major",
+    "step back in life.",
+    "So it destroyed my home.",
+    "And it took me",
+    "three years",
+    "to build my house."
+   ]
+  },
+  {
+   "clip": "0319",
+   "in": 30.64,
+   "out": 35.65,
+   "x": 0.447,
+   "y": 0.3,
+   "zoom": 1.25,
+   "why": "punch-in on the key line, face centred: gone in a day",
+   "say": [
+    "And in,",
+    "I would say like",
+    "a day or a minute,",
+    "it's all gone."
+   ]
+  },
+  {
+   "clip": "0319",
+   "in": 162.4,
+   "out": 173.45,
+   "x": 0.44,
+   "why": "why a bicycle, in his words and with a laugh: 'if we were riding bicycle we'd have reached already, the traffic is very stiff'. Replaces the faceless 0314 ask",
+   "say": [
+    "The bicycle is a good help.",
+    "To be honest, right now,",
+    "if we were riding bicycle",
+    "to go into the town,",
+    "probably we'd have reached already.",
+    "The traffic is very stiff,",
+    "you know?",
+    "Traffic is very stiff."
+   ]
+  },
+  {
+   "clip": "0320",
+   "in": 1.72,
+   "out": 16.6,
+   "x": 0.43,
+   "why": "the warm turn, face centred: 'this is the happiest time for me ... not really the bicycle, you bring a full enjoyment to my life'. Replaces the faceless 0317 'blessing'",
+   "say": [
+    "This is the happiest time,",
+    "happiest time for me.",
+    "Right now?",
+    "For me.",
+    "What, because you're getting a bicycle?",
+    "Not really getting a bicycle,",
+    "you guys,",
+    "you bring like a full enjoyment,",
+    "you know, to my life right now.",
+    "Yeah, mon."
+   ]
+  },
+  {
+   "clip": "0323",
+   "in": 14.6,
+   "out": 21.5,
+   "x": 0.55,
+   "why": "at the bike shop, his message to the world, now with his face in frame",
+   "say": [
+    "Just continue.",
+    "Do good.",
+    "Leave negative thoughts.",
+    "Let's be good in life, man."
+   ]
+  },
+  {
+   "clip": "0326",
+   "in": 0.55,
+   "out": 7.3,
+   "x": 0.5,
+   "why": "the ride. Ends on the warmest second",
+   "say": [
+    "What do you think?",
+    "We just bought him",
+    "this bicycle right now",
+    "and he's whipping."
+   ]
+  }
+ ]
+}

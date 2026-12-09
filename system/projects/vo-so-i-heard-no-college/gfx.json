@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "kb",
+  "src": "A:/COPY 12/Turkey/iphone clips/IMG_6910.JPEG",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/nocollege_open.mp4",
+  "dur": 4.0,
+  "z0": 1.0,
+  "z1": 1.07,
+  "x": 0.5,
+  "y": 0.5
+ },
+ {
+  "kind": "colleges",
+  "out": "A:/CLAUDE WORK/reels/shorts/work/V4gfx/out/nocollege_colleges.mp4",
+  "dur": 4.0,
+  "fly_at": 0.85,
+  "names": [
+   "STATE UNIVERSITY",
+   "CITY COLLEGE",
+   "INSTITUTE OF TECH",
+   "COLLEGE OF ARTS",
+   "SCHOOL OF BUSINESS",
+   "COMMUNITY COLLEGE"
+  ]
+ }
+]

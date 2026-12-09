@@ -1,0 +1,126 @@
+{
+ "duration": 38.733333333333334,
+ "shots": [
+  {
+   "id": "before",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9893.MOV",
+   "in": 0.25,
+   "out": 3.45,
+   "hdr": true,
+   "mute": true,
+   "t0": 0.0,
+   "t1": 3.2,
+   "frames": 96
+  },
+  {
+   "id": "cut1",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9903.MOV",
+   "in": 0.2,
+   "out": 2.4,
+   "hdr": true,
+   "speed": 0.8,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 3.2,
+   "t1": 5.9333,
+   "frames": 82
+  },
+  {
+   "id": "cut2",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9904.MOV",
+   "in": 1.0,
+   "out": 3.2,
+   "hdr": true,
+   "speed": 0.8,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "t0": 5.9333,
+   "t1": 8.6667,
+   "frames": 82
+  },
+  {
+   "id": "cut3",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9905.MOV",
+   "in": 1.0,
+   "out": 3.2,
+   "hdr": true,
+   "speed": 0.8,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 8.6667,
+   "t1": 11.4,
+   "frames": 82
+  },
+  {
+   "id": "react",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_0206.MOV",
+   "in": 0.85,
+   "out": 23.4,
+   "hdr": true,
+   "fadeIn": 0.15,
+   "asrc": "C:/Users/taldo/Downloads/videos to edit/system/projects/ezel-v2/bench/dfn/out/react.wav",
+   "ain": 0.03,
+   "_lufs": -25.3,
+   "_gainDb": 8.3,
+   "t0": 11.4,
+   "t1": 33.9333,
+   "frames": 676
+  },
+  {
+   "id": "b4",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9893.MOV",
+   "in": 4.4,
+   "out": 5.85,
+   "hdr": true,
+   "mute": true,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "t0": 33.9333,
+   "t1": 35.3667,
+   "frames": 43
+  },
+  {
+   "id": "after",
+   "src": "C:/Users/taldo/Downloads/EZEL/EZEL/IMG_9905.MOV",
+   "in": 4.4,
+   "out": 7.1,
+   "hdr": true,
+   "speed": 0.8,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 35.3667,
+   "t1": 38.7333,
+   "frames": 101
+  }
+ ]
+}

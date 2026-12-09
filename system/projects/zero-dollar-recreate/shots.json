@@ -1,0 +1,173 @@
+[
+ {
+  "n": "A",
+  "t0": 0.0,
+  "t1": 2.6,
+  "line": "This is Tal. He started this page from scratch.",
+  "src": "a. Mauritania/iCloud Photos/IMG_3540.MP4",
+  "at": 54.3,
+  "why": "her: standing in the middle of her street. him: walking up the empty desert road where he hitchhiked, stops facing the lens"
+ },
+ {
+  "n": "B",
+  "t0": 2.6,
+  "t1": 4.4667,
+  "line": "Having heard somewhere you need a lot of money and",
+  "src": "Ecuador/sony videos/00209 (1).MTS",
+  "at": 5.0,
+  "why": "her: TV switching on, 'aesthetic life'. him: TV switching on to hands counting a stack of dollar bills: 'you need a lot of money'"
+ },
+ {
+  "n": "C",
+  "t0": 4.4667,
+  "t1": 5.9,
+  "line": "a perfect plan to make it,",
+  "src": "Greece/IPHONE CLIPS/IMG_4918.MOV",
+  "at": 0.5,
+  "why": "her: goofy selfie, 'clever hooks'. him: his finger on a paper map, 'a perfect plan'"
+ },
+ {
+  "n": "D",
+  "t0": 5.9,
+  "t1": 6.8333,
+  "line": "whatever that means,",
+  "src": "a. Mauritania/iCloud Photos/IMG_3794.MOV",
+  "at": 0.0,
+  "why": "her: hands on a bookshelf. him: his own deadpan pulled face in the Mauritania desert, 'whatever that means'"
+ },
+ {
+  "n": "E",
+  "t0": 6.8333,
+  "t1": 8.1,
+  "line": "he has none of that.",
+  "src": "oman/gopro vlog/DJI_20250816142611_0509_D.MP4",
+  "at": 6.0,
+  "why": "her: a lonely dog on a beach in a rounded card. him: one tiny figure on an empty Oman desert road"
+ },
+ {
+  "n": "F",
+  "t0": 8.1,
+  "t1": 9.5,
+  "line": "Just zero followers and",
+  "src": "a mongolia/gopro vlogf/GX012148.MP4",
+  "at": 3.4,
+  "why": "her: lying on the grass on her phone, profile card. him: lying in bed holding his phone up"
+ },
+ {
+  "n": "G",
+  "t0": 9.5,
+  "t1": 12.5,
+  "line": "an internet full of people who've apparently already done it.",
+  "src": "Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_7336.MP4",
+  "at": 0.0,
+  "why": "her: throwing herself on a bed. him: a crowd of tourists lined up at Victoria Falls, the people who've already done it"
+ },
+ {
+  "n": "H",
+  "t0": 12.5,
+  "t1": 13.8333,
+  "line": "What he does have is a dream",
+  "src": "Turkey/iphone clips/IMG_7556.MOV",
+  "at": 0.3,
+  "why": "her: black-and-white hands over the water, colour on 'a dream'. him: Tal on a Cappadocia cliff looking up at the balloons, colour on 'a dream'"
+ },
+ {
+  "n": "I",
+  "t0": 13.8333,
+  "t1": 15.0333,
+  "line": "to travel the whole world",
+  "src": "a pakistan/gopro 1 vlog/DJI_20250806190005_0488_D.MP4",
+  "at": 10.6,
+  "why": "her: two stacked letterbox panels (picnic, train). him: a ride hanging out of a van, then skating under the Passu Cones in Pakistan"
+ },
+ {
+  "n": "J",
+  "t0": 15.0333,
+  "t1": 17.4333,
+  "line": "with nothing but a camera and a backpack.",
+  "src": "china/iphone clips/IMG_4101.MP4",
+  "at": 4.0,
+  "why": "her: a folder icon on white. him: on white, a card of him hiking a mountain in China with his backpack, filming"
+ },
+ {
+  "n": "K",
+  "t0": 17.4333,
+  "t1": 19.3,
+  "line": "Trading his videos for food and beds,",
+  "src": "a pakistan/gopro 1 vlog/DJI_20250807125519_0573_D.MP4",
+  "at": 2.9,
+  "why": "her: letterbox of her with a shopping bag, '146K followers' bubble. him: the Pakistan restaurant where he traded a video for a steak dinner"
+ },
+ {
+  "n": "L",
+  "t0": 19.3,
+  "t1": 19.9667,
+  "line": "and one day",
+  "src": "a pakistan/gopro 1 vlog/DJI_20250801213527_0002_D.MP4",
+  "at": 18.6,
+  "why": "her: feet and a suitcase in a letterbox. him: walking an airport with his backpack and skateboard"
+ },
+ {
+  "n": "M",
+  "t0": 19.9667,
+  "t1": 21.3333,
+  "line": "making it all the way around",
+  "src": "a. Mauritania/iCloud Photos/IMG_3212.MP4",
+  "at": 1.0,
+  "why": "her: the oval plane window, words stacked. him: his plane window over the Mauritanian coast"
+ },
+ {
+  "n": "N",
+  "t0": 21.3333,
+  "t1": 22.1,
+  "line": "the world.",
+  "src": "Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+  "at": 10.6,
+  "why": "her: 'London' in serif over Big Ben, sparkles. him: 'the world' over him on the edge of Victoria Falls"
+ },
+ {
+  "n": "O",
+  "t0": 22.1,
+  "t1": 22.9333,
+  "line": "And he's got a plan:",
+  "src": "Turkey/iphone clips/IMG_7508.MOV",
+  "at": 0.0,
+  "why": "her: a dog at a piano in a rounded card. him: his grin and a peace sign at the Duden waterfall in Turkey"
+ },
+ {
+  "n": "P",
+  "t0": 22.9333,
+  "t1": 25.3,
+  "line": "say yes to strangers, posting the whole thing here,",
+  "src": "a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+  "at": 7.4,
+  "why": "her: sitting under a tree while the months flip. him: with the two strangers in Pakistan who took him home, while the countries flip"
+ },
+ {
+  "n": "Q",
+  "t0": 25.3,
+  "t1": 26.5333,
+  "line": "and see where it takes him.",
+  "src": "a. Mauritania/iCloud Photos/IMG_3445.MP4",
+  "at": 0.4,
+  "why": "her: POV feet walking on stone. him: bare feet walking into the Sahara, with the real sand under them"
+ },
+ {
+  "n": "R",
+  "t0": 26.5333,
+  "t1": 27.4333,
+  "line": "No idea how this ends,",
+  "src": "a. Mauritania/Sd iron ore/C0171.MP4",
+  "at": 16.0,
+  "why": "her: her face in the wind, letterboxed. him: wrapped in a scarf in the desert wind on the train"
+ },
+ {
+  "n": "S",
+  "t0": 27.4333,
+  "t1": 29.4333,
+  "line": "but he's going to try anyway.",
+  "src": "a. Mauritania/iCloud Photos/IMG_3540.MP4",
+  "at": 5.2,
+  "why": "her: walking away across a field under her profile card, Follow -> Following. him: walking back out to the same desert road, thumb out"
+ }
+]

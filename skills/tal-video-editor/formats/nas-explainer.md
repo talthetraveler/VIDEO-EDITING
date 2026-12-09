@@ -1,29 +1,227 @@
 # FORMAT — Nas-style Story / Explainer
 
-> **For a Social Accords video, skip to the section at the bottom** —
-> measured 2026-09-27 from two of his own. It overturns this table on the
-> things that matter most: **1–2 caption words, not 4–6; ~180 wpm, not 132;
-> 29–39 cuts/min, not 22.** The table below is NAS Daily's own channel.
+## CURRENT RECIPE (2026-12-05) — NAS Daily style. Read this first; the evidence is below it.
+
+**Input:** a SCRIPT + footage HE shot (him to camera + his own B-roll) (ROUTING.md section 0). **Target:** his own
+"Tal x nvidia in ISRAEL" (65 s); for a host who is not Tal, the SA "Birhan - All Jews Are White" (94 s). Older
+measurements below lose wherever they disagree with the two 2026-12-05 boxes.
+
+1. **Hook in <= 6 s, in HIS shot**: the surprise with a number ("I have just arrived in a country where NVIDIA is putting
+   200,000 AI chips"). The question and the reveal are **his face saying it**, never a title over B-roll (his notes at
+   14.8 s / 32.3 s). **The most surprising picture of the story goes in the hook**, and the body stops repeating it
+   (LESSONS 2026-12-05, Hanukkah: "that part is the most interesting, so that should be in the intro").
+2. **Shape:** hook -> open question -> backstory -> turn -> proof (the authority's own 10 s bite + a source block) ->
+   value -> CTA to camera. Guest story (Birhan): the stereotype in the host's mouth -> evidence -> "see for yourself"
+   -> proof on the street -> history as VO over archive/AI -> today -> widen (one shot + gold name per country, 0.5-0.9 s)
+   -> the thesis on literal pictures -> CTA. Cut redundant Q&A ("where are you from") down to the line that matters.
+3. **Every noun gets its picture ON the word** (cuts land ~2 frames before the word onset), every number a big title.
+   Never a still of the speaker while he talks.
+4. **A country named = its flag on the word; a key name or term = a big gold title word** ("BETA ISRAEL"). Tal asked
+   for flags twice (Birhan 24.4 s, 70.5 s) and in NVIDIA and Flight 1073. No Palestinian flag graphic (LESSONS 290).
+5. **Pace:** 19-34 cuts/min (median shot 1.7-2.1 s), 150-165 wpm, A-roll 36-45 %, every pause and breath cut.
+6. **Captions:** `"captionStyle": "nvidia"` (Arial, white, faint shadow, sentence case, 2-4 words, y 0.633; Birhan =
+   `"capSize": 50`). `"nissim"` (Montserrat Bold + a yellow Arabic line) for an SA guest story with a translation;
+   `"fabian"` (serif + gold Anton key word) for a two-person love story. Captions hide while a title word is up.
+   Never a white caption over a white card (LESSONS 2026-12-05) - give that beat `nocap`. Not `"nas"` (moved, see below).
+7. **Title words:** Anton big word + a small serif lead-in (`titleword` pops): white with a tan 3-D extrude (NVIDIA), or
+   gold #D2A038 with a white keyline (Birhan; keyline look not built yet).
+8. **Transitions:** hard cuts on the word; a light-leak only at chapter changes; whip/zoom blur on punch-ins and fast
+   moves; `glitch-flash` only for a Nissim-style SA guest story (`"trans"` per beat).
+9. **Sound:** a music bed under every second, ~15-20 dB under the voice; drop it out for a punch line (`"musicDrop"`);
+   an SFX hit on REVEALS only (`"hit"`), never on plain A-roll cuts. Master -14 LUFS, -1 dBTP (do not copy Birhan's
+   -11 LUFS / +0.9 dBTP). DPDFNet cleanup as in THE STANDARD.
+10. **End:** CTA to camera ("Stop watching hateful content ... come to Israel"), then the gold SA outro, **1 s**
+    (`make-outro.mjs`; the references hold it 2.8-5 s, the house rule wins).
+
+**Build:** `build-edit.mjs` + `phrase-captions.py` with the opt-in keys in the "Built 2026-12-05" box below. **Not built
+yet** (box lists, and `IMPLEMENTATION-AUDIT.md` for what is really in the code): flag pop under a title word (use `pops`
+`"icon"` meanwhile), the gold keyline title, 3-D object rain, the one-lit-person spotlight, a source block, the archive
+look, text behind the subject. Gates: selfreview, caption-sync, min-shot, then look at the frames.
+
+---
+
+> ## 2026-12-05 (later) — 4th reference: Birhan "All Jews Are White" (SA, Tal: *"cool nas daily video"*) — MEASURED
+>
+> Tal's own Frame.io, `SOCIAL ACCORDS / SHOT IN ISRAEL / FINAL VIDEOS / TO REVIEW`. Host is NOT Tal: Birhan, an
+> Ethiopian-Israeli woman, selfie to camera + two street guests + VO over archive/AI. Full numbers, all 54 shots with
+> words, and Tal's 5 notes: `assets/references/sa-birhan-all-jews-white-2026-12-05/` (NOTES.md, shots.txt). Measured off
+> frames (1 fps sheet, 10/5 fps strips, full-res crops), Groq words, spectra — no playback.
+>
+> **Tal's notes on it (the brief):** 14.6 s *"dont need to say where r u from"* → keep only "Are you Jewish? / Yes, of
+> course", drop redundant Q&A · 24.4 s *"add ehtopia flag???"* · 27.5 s *"BETA ISRAEL IN BIG?"* → the key term as a big
+> gold title word · 47.7 s he will re-record the Sigd line ("…gather every year…") · 70.5 s *"put flags of the
+> country??"* → **a flag with every country name. Flags asked twice — build the flag pop.**
+>
+> | | Birhan (this) | vs NVIDIA / Nissim / Fabian (box below) |
+> |---|---|---|
+> | length · pace | 94.3 s + 2.8 s gold SA outro · **54 shots = 34/min, median 1.67 s** | NVIDIA 19/min, Fabian 33/min |
+> | wpm | **150** (VO 143, CTA 155) | NVIDIA 164, SA guest stories 192–200 |
+> | split | host/street A-roll 36 %, B-roll 61 %, collage 3 % | NVIDIA ≈45 % A-roll |
+> | B-roll on the word | **cuts median 0.06 s (2 f) before the word onset** (36 cuts) | same rule |
+> | captions | Helvetica/Arial-class **medium**, white #FEFBF6, sentence case + punctuation, 2–5 words, ≈50 px (0.046 W), **centre y 0.636**, faint shadow, whole phrase hard on; hidden while a title word is up | = `"nvidia"` at `"capSize": 50` |
+> | title words | serif lead (Baskerville-class bold, white, soft shadow) + **Anton gold #D2A038 with a thin white keyline offset ~6 px up-left** (+ dark brown drop shadow ~8 px down-right on the country names); hook word 0.82 W, cap 0.11 H, y ≈0.30; country names cap 0.10 H, y ≈0.69; **fade + rise ~25 px over 6 frames** | NVIDIA: white Anton + tan 3-D extrude |
+> | text behind subject | **her hair passes in front of "ARE WHITE"** (person matte) | new |
+> | transitions | **light-leak burn ×7 at chapter changes only** (8–10 f, 2–3 f near-white); **whip/zoom blur ×5** (1–2 f) on street punch-ins and into the country run; one double exposure; rest hard cuts on the word | Nissim glitch-flash, Fabian leak |
+> | B-roll classes | archive (sepia/B&W, Ken Burns, **stepped ~6 fps motion**), **AI video** (elder + animated flare; one per country), Sigd news footage (broadcaster bug **blurred**), engraving map, stock aerial, painting; **scanlines + dust on B-roll**, A-roll clean | NVIDIA AI stills |
+> | music | hot bed (gaps −15…−29 dB vs voice −15): **beat with HF ticks under to-camera parts, soft bed under the history VO (25–83 s), beat returns on the 82.8 s leak into the CTA**; no drop-out stingers; tempo/track unknown | Nissim drops out on punch lines |
+> | SFX | whoosh/riser on leaks (82.8: side HF +33 dB; 1.7 sweep), whips +15 dB; cuts overall +13.4 vs +9.1 dB random — fewer hits than NVIDIA | NVIDIA hits on reveals |
+> | loudness | **−11.0 LUFS, +0.9 dBTP** (hot master, over full scale) | NVIDIA −15.6 |
+> | end | CTA to camera in a new outfit/place → gold flash → SA outro **2.8 s** (house rule = 1 s) | NVIDIA hard end |
+>
+> **Structure to copy:** (1) **hook = the stereotype in the host's own mouth** + title (0–1.7 s) → (2) the evidence wall
+> (collage of hateful posts, 3 s, muffled) → (3) the turn "…I want you to see for yourself" → (4) **proof on the street**
+> (strangers, two-shot ↔ punch-in on each answer) → (5) self-reveal → (6) history as VO over archive/AI with **every noun
+> on its word**, chapter = leak → (7) today (news footage of the event) → (8) **widen: one AI shot + gold name per
+> country word, 0.5–0.9 s each** (with flags, per Tal) → (9) the thesis on literal pictures ("different skin colours" =
+> hands of many tones at candles) → (10) CTA to camera, music beat back in → outro.
+>
+> **New for the pipeline (build list, most-asked first):** flag pop beside a word/title (Tal ×2); gold-Anton
+> **keyline** title look (gold fill, offset white outline, dark drop shadow; fade+rise 6 f) as a `titleword` option;
+> per-word country run preset (beats cut on word onsets, gold name, caption suppressed); text-behind-subject (needs a
+> person matte); hate-content collage wall; archive look (sepia/B&W + scanlines + dust + stepped 6 fps); double-exposure
+> dissolve; blur a broadcaster bug; music section switch (beat ↔ soft bed) at chapter leaks. Already there: `"nvidia"`
+> captions, `"leak"`/`"whip"` transitions with sounds, `titleword` (white/tan look only).
+
+> ## 2026-12-05 — THE TARGET NOW: Tal's own NVIDIA cut + two Social Accords stories (MEASURED)
+>
+> Tal: *"exactly like this, to this level. Every sound effect, every detail, everything."* In this format **Tal gives a
+> SCRIPT plus footage HE shot** (him to camera + his own B-roll) and we cut it NAS-style. Three references, each
+> measured from its frames (every shot on a contact sheet), Groq word timings and the audio. **Where these disagree
+> with anything below in this file, these win** — they are his newest work. Files and full numbers:
+> `assets/references/tal-nvidia-israel-2026-12-05/`, `sa-nissim-ig-DfXceQEiWTw-2026-12-05/`,
+> `sa-fabian-avi-ig-DeDBrNIosDd-2026-12-05/` (each has NOTES.md).
+>
+> **Honest status of the first one:** "Tal x nvidia in ISRAEL.mp4" is a public Frame.io share made by the editor
+> account "Dudepix Buddy", status *Needs Review*, NOT in Tal's own Frame.io account. It carries two notes from Tal —
+> they are part of the target:
+> - **14.8 s** (editor used B-roll + a "What is this COUNTRY?" title): *"Nooo here- I have a shot of me saying, What is
+>   this country???"* → **the hook question is HIS face saying it, not a title over B-roll.**
+> - **32.3 s** ("in Israel" over the NVIDIA-building-with-flags shot): *"Right here in ISRAEL!!?!!"* → the reveal must
+>   hit harder — his line / his face / a bigger beat, not a quiet label.
+>
+> | | **Tal x NVIDIA** (the target) | Nissim (SA, 5 Nov) | Fabian & Avi (SA, 3 Oct) |
+> |---|---|---|---|
+> | type | Tal to camera, ONE script, news explainer | host + guest life story | host + couple love story |
+> | length | **65 s**, no outro card | 145 s + 5 s gold SA outro | 106 s + 5 s gold SA outro |
+> | cuts/min · median shot | **~19 · 2.1 s** (22 shots; CEO bite 10.3 s) | ~27 · 1.9 s | ~33 · 1.3 s |
+> | wpm | **164** | 200 | 192 |
+> | captions | small white sans (Arial/Helvetica-like regular), **sentence case, ~0.042 W (≈45 px @1080), centre y 0.633**, 2–4 words, no box, faint shadow | **Montserrat Bold** (matched), sentence case + punctuation, white #FEFDFC, ~0.06 W (≈64 px), **centre y 0.634**, 1–3 words, soft shadow | bold old-style **serif** (closest installed: Georgia Bold — not exact), white, **thin dark outline + shadow**, 2–5 words, can wrap to 2 lines, centre y 0.65 |
+> | translation line | none | **Arabic, yellow #EDE251, ~0.045 W, centre y 0.683**, under every caption | Arabic, gold #C3A960, under every caption |
+> | title words | **Anton**, white #FBFBFB with hard 3-D extrude/offset shadow; a small **serif caps lead-in** above ("I HAVE JUST ARRIVED" / "What is this" → "IN A COUNTRY" / "COUNTRY?"); flag icons under "NOT AMERICA"/"NOT CHINA"; numbers big ("200,000", "10,000 workers", "10 MILLION PEOPLE") | hook only (0–5 s): **Montserrat ExtraBold small lead + huge Anton word** ("AS A / MUSLIM", "HE BECAME A / CHRISTIAN", "GANG", "THIS MAN", "WAS RAISED"), MUSLIM = 0.63 W wide, cap height 0.12 H, upper third; "ISRAEL" reveal at 110 s; place label "NISSIM GREW UP" small caps over the aerial | white serif line + **gold Anton key word below it** ("He is from / LEBANON", "ISRAEL", "12 YEARS", "AVI", "9 YEARS MARRIED") |
+> | logo | none | THE SOCIAL ACCORDS wordmark top-right all through (white + gold #C6A043 "ACCORDS") | none |
+> | end | CTA to camera over a **green-screen collage of hateful news thumbnails**, Jensen picture-in-picture card pops in, "AND COME TO ISRAEL" title, hard end | value line → his own music video → gold SA outro (5 s) | "This is another story from Israel that the headlines do not show you" → outro |
+> | loudness | −15.6 LUFS, −1.3 dBTP (master, not an IG download) | −14.1 (IG-normalised) | −14.1 (IG-normalised) |
+>
+> **THE RECIPE (do this, in this order):**
+> 1. **Hook in 6 s, in his own shot.** Open on Tal moving to camera (low-angle wide, walking in, crouching) and say the
+>    surprise with the number: *"I have just arrived in a country where NVIDIA is putting 200,000 AI chips."* The words
+>    are built ON the shot (title words appear with the line, a 3-D object layer — falling chips — over him). Then the
+>    "Not X, not Y" contrast on his punch-in with a flag icon per country. Then the scale fact ("10 MILLION PEOPLE")
+>    over an aerial. **The question ("What is this country?") and the reveal ("…in Israel") are HIS FACE** (his notes).
+> 2. **Every noun gets its picture on the word**: NVIDIA → logo, chips → chip render on black, "AI factories" → aerial
+>    of the campus, "10,000 workers" → the building + counter title, "1 in 8 workers" → a crowd with ONE person lit and
+>    the rest dimmed, "the CEO" → the CEO's own bite. B-roll classes used: his own A-roll (≈45 %), AI-generated stills/
+>    moves where no footage exists (NVIDIA building in Israel, rooftop people, aerials, the crowd), press/stock product
+>    renders, a news clip with its Hebrew ticker left on, a screen UI. **Never a still of the speaker while he talks.**
+> 3. **Let the authority speak**: one 10 s bite of the CEO, captioned, with a small **source block** (outlet + date) on
+>    the frame. A second short bite later as the callback ("…and called it a second home").
+> 4. **Turn → value → CTA** to camera, fast, no outro card: *"Stop watching hateful content … come to Israel."*
+> 5. Stories with a guest (SA reels): hook stacked in kinetic Anton words over archive/AI childhood images → "Here's my
+>    story" from the guest → host narration over AI/archive period images (raid, studio, wedding) and the guest's
+>    interview → the turn → the guest in his world today → the value line → outro.
+>
+> **Motion and transitions (counted on frames, 25/30 fps):**
+> - **VHS-glitch + white flash** (Nissim, 18 times, one per story beat): 4–6 frames of horizontal tear/static over the
+>   outgoing shot → **2–3 frames pure white** (the logo's gold "ACCORDS" stays visible) → a 1–2 frame burnt light-leak
+>   wipe into the next shot. ≈0.4 s total. Sheet: `sa-nissim…/transition-glitch-flash.jpg`.
+> - **Zoom/whip blur** in and out of aerials and on the host's fast moves (2–4 frames of heavy motion blur).
+> - **Light-leak flash** (Fabian & Avi, 5 times): orange/red burn to near-white, ~0.2 s, at each chapter.
+> - **Archive look** on old photos/AI period images: RGB split (chromatic aberration), vignette, warm/sepia or B&W, film
+>   texture. Present footage stays clean and natural.
+> - Tracked **glow on a held sign** (the guests' flags get an outer glow and stay pinned to the card).
+> - NVIDIA: **raining 3-D chips** around Tal, flag icon pops, picture-in-picture card of the CEO with logo, green-screen
+>   collage background, one-lit-person-in-a-crowd.
+>
+> **Sound (measured; I cannot listen — these are spectra and level tests, not ear calls):**
+> - **Music bed under every second** (stereo side channel constant, ~15–20 dB under the voice). NVIDIA: it carries a
+>   3.4 s no-voice reveal (10.2–13.6 s) alone. Tempo read ~103–117 BPM (beat tracker, low confidence); not identified.
+> - **SFX on the reveals, not on every cut.** NVIDIA: stereo broadband transients +12–15 dB at 3.5 (NVIDIA→200,000),
+>   10.2 (building reveal), 16.1 (chip on black: also a low-end hit), 32.1 ("IN ISRAEL": low hit +18 dB), 33.0 and
+>   38.2 (CEO); plain A-roll cuts (5.9, 7.9, 12.1, 18.4, 58.2) carry ~0. Cuts overall +12.4 dB vs +7.7 dB at random
+>   moments — whoosh/hit class, exact samples unknown.
+> - **Nissim: music DROPS OUT for the punch lines** (6.8–7.5 s before "a country you will never guess"; 120.3–121.1
+>   "but it does not"; 125–127 "I just changed what I rap about") then **the guest's own song** plays clean for the
+>   montage (127.5–132.5). Glitch transitions carry a noise burst on about half (side-HF +21–46 dB at 8.8, 20.4, 57.9,
+>   82.6, 91.6, 123.7).
+> - Fabian & Avi: music swells at the chapter flashes (6–8 s, 32–35 s) and a low hit on 18.5/100.3.
+>
+> **What our pipeline does NOT do yet** (build-edit.mjs / phrase-captions.py / `captionStyle: "nas"`): glitch+white-flash
+> and light-leak and zoom-blur transitions with their sounds (ai-story-kit/engine.py has whip/flash/leak + whoosh — port
+> them); a hard-cut music-dropout stinger; Anton title words with a small lead-in line and 3-D extrude shadow in the
+> footage pipeline; a Montserrat-Bold small sentence-case caption at y 0.634 ("nas" is Bahnschrift with a gold word at
+> 0.72 — wrong for all three); a serif + outline caption style with a gold Anton key word under it; a second-language
+> line in yellow under every caption at 0.68 (subLine exists — check colour/size); flag/icon pops under a title word;
+> 3-D object rain; tracked glow on a held object; one-lit-person spotlight; source-citation block on an interview bite;
+> green-screen collage behind the host; archive-photo look (RGB split + vignette + texture).
+
+> ## Built 2026-12-05 — the missing pieces, all OPT-IN (defaults unchanged, byte-checked)
+>
+> Measured off frames of the three references above (720x1280, scaled x1.5), rendered, and compared side by side with
+> crops of his frames; sizes and positions land within a few px (side-by-side sheets were checked by eye, stills only —
+> no playback). Scripts: `render-caption.py` (looks), `phrase-captions.py` (captions + pops), `build-edit.mjs`
+> (title, transitions, sounds, music drop), `make-transition-fx.py` (leak / burn / tear layers).
+>
+> **1. Caption looks** — `edit.json "captionStyle"`, used by `phrase-captions.py` (beats built with `"nocap": true`):
+> | style | look | default size · y | words/caption |
+> |---|---|---|---|
+> | `"nissim"` | Montserrat Bold, sentence case + punctuation, white #FEFDFC, soft shadow | 64 · 0.634 | 3 |
+> | `"fabian"` | Source Serif 4 Black (tracked −0.03 em; closest installed face), white, thin black outline + shadow, wraps to 2 lines | 93 · 0.65 | 5 |
+> | `"nvidia"` | Arial Regular, white, faint shadow | 48 · 0.633 | 4 |
+>
+> Override with `"capSize"`, `"capY"`, `"capWords"`. The FIRST line is pinned at capY; extras hang below it.
+> - Translation line: a phrase in `phrases.json` with `"sub": "…"` → nissim draws it yellow #EDE251 (centre ≈0.683),
+>   fabian gold #C3A960; `"subLine": false` turns it off.
+> - Fabian key word: mark it — `{"start": 11.3, "end": 12.6, "text": "He is from *Lebanon*", "sub": "هذا من لبنان"}` →
+>   "He is from" in serif, **LEBANON** in gold #FACC27 Anton under it (1.5x the serif size). A marked word mid-line stays
+>   in the serif line and is repeated below.
+>
+> **2. Title word** (Anton big word, small lead-in, hard 3-D tan extrude #8E7F58) — two ways:
+> - held opener: `"title": "What is this
+COUNTRY?", "titleStyle": "word", "titleHold": 2.0,
+>   "titleWord": {"size": 154, "leadSize": 90, "leadFont": "serif", "y": 0.44}` (last line = big word; `y` = its centre).
+> - timed on a word (many per video, pops in with the usual 0.22 s scale): in `"pops"`:
+>   `{"beat": 1, "word": "country", "titleword": true, "lead": "What is this", "big": "COUNTRY?", "size": 154, "y": 0.44, "hold": 1.5}`.
+>   Nissim hook: `"leadFont": "montserrat", "shadow": "drop", "align": "left", "squeeze": 0.82, "size": 271, "x": 175`.
+>   Measured: COUNTRY? = Anton 154, ISRAEL = 221 (`"leadSize": 82`), MUSLIM = 271 squeezed 0.82. No sound unless `"sfx": "whoosh"`.
+>
+> **3. Transitions** — per beat, in its push object (7th field); the cut INTO that beat. Frame-exact (counted on `n`):
+> | `"trans"` | picture | sound (default) |
+> |---|---|---|
+> | `"glitch-flash"` | Nissim: 5 frames VHS tear over the outgoing shot → 3 frames white → 2 frames light-leak blob | `glitch` 6 frames before |
+> | `"glitch"` | the 5-frame tear alone | `glitch` |
+> | `"leak"` | Fabian: warm burn to near-white, clears over 6 frames | `whoosh` |
+> | `"flash"` | white 0.9 → 0.14 over 4 frames | `whoosh` |
+> | `"whip"` | 4 frames of horizontal motion blur | `whoosh-short` |
+>
+> `"transSfx": false` or a name swaps it; `"hit": true` (impact, −6 dB) or `"hit": "boomshort"` puts a hit ON the cut —
+> **reveals only** (NVIDIA: 3.5, 10.2, 16.1, 32.1 s; plain A-roll cuts get nothing). `"sfxVol"` (dB) shifts all.
+> Sounds come from `projects/ai-story-rami-bassam/v4/sfx` (the ai-story-kit library), then `_pov_assets/sfx`.
+> Example beat: `["<id>", 12.0, 14.5, 0.5, "the reveal", null, {"nocap": true, "trans": "glitch-flash", "hit": true}]`
+>
+> **4. Music drop-out on a punch line** (needs `"music"`): `"musicDrop": [[6.84, 0.64], {"beat": 12, "at": 0.3, "d": 0.8}]`
+> — film seconds, or seconds into a 0-based beat; ramps `"musicDropFade"` (0.04 s). Checked on a sine: full level to
+> t, silent t..t+d, back by t+d+0.04.
+>
+> **Not built yet:** row-displacement tears inside the glitch (ours: streak overlay + RGB split), flag/icon pops under a
+> title word (use `pops` `"icon"`), 3-D object rain, tracked glow on a held sign, one-lit-person spotlight, source
+> citation block, green-screen collage, archive look. The fabian serif is the closest installed face, not his exact one.
+
+> *(A 2026-09-27 pointer box ("1-2 caption words, ~180 wpm, 29-39 cuts/min") moved to `../archive/SUPERSEDED-2026-12-05.md` #N1. The CURRENT RECIPE and the 2026-12-05 boxes at the top win.)*
 
 Script or VO drives the picture. Faster visual progression than a street
 conversation. Information delivered warmly. **[S]**
 
-All numbers below are **measured** from 10 top-performing NAS Daily verticals
-(477K–6.8M views), not from blog posts. **[M]**
-
-| | |
-|---|---|
-| **Title card** | Optional. If used, a centre reveal card rather than the top pill |
-| **Captions** | **Bottom third y ≈ 0.76**, SENTENCE case, white bold, **NO stroke** (soft shadow only), **4–6 words visible**, ONE span lit `#FFE21F` |
-| **Caption emphasis** | **Static semantic emphasis, NOT karaoke.** ~half the cards have no lit word at all — this is the key difference from the street format |
-| **Hook** | Strong first line of the script. State the surprise immediately |
-| **Pacing** | **22 cuts/min** (range 16–27). Median shot **2.4s**. 15% of shots under 1s |
-| **Speech rate** | **132 wpm** — slower than conversational. Derived rule: **one cut every ~6 spoken words** |
-| **B-roll** | Heavy. The picture illustrates the narration continuously |
-| **Graphics** | Yes — numbers get their own full-screen animated beat |
-| **Music** | Continuous bed under the VO |
-| **Runtime** | **64–178s, median 157s** |
-| **Natural audio** | Under the VO, present but secondary |
+*(The 2026-09 NAS Daily channel table (22 cuts/min, 132 wpm, captions y 0.76, 4-6 words, median 157 s) moved to `../archive/SUPERSEDED-2026-12-05.md` #N2. Replaced by the CURRENT RECIPE at the top and by "NAS DAILY AS OF 2026-09" at the bottom, which already called this table out of date.)*
 
 ## The retired myth
 
@@ -120,10 +318,7 @@ after the history and before the values.
 
 ## Captions
 
-- **1–2 words at a time**, sentence case, white, **no heavy stroke**, soft shadow.
-- **One key word lifted in yellow/gold**: *story*, *paycheck*, *Coffee shop*,
-  *the Holocaust*, *Margaret Feder*, *per year*, *America*, *In need*.
-- Lower-middle of frame.
+- *(The 2026-09-27 caption spec (1-2 words, an inline yellow/gold key word, lower-middle) moved to `../archive/SUPERSEDED-2026-12-05.md` #N3. Current captions: the CURRENT RECIPE at the top (`"nvidia"` / `"nissim"` / `"fabian"`).)*
 - **Burned captions were hand-corrected where speech recognition fails.**
   Matthew's own lines transcribe as nonsense ("I work at a scoop of food");
   the video shows "I SERVE / I'M PUSHING / I CLEAN TABLES". With a speaker
@@ -172,48 +367,9 @@ after the history and before the values.
   transcribe reliably.
 
 
-## USING IT — `"captionStyle": "nas"` (built 2026-09-27)
+## `"captionStyle": "nas"` (built 2026-09-27): spec moved
 
-```json
-{
-  "captionStyle": "nas",
-  "captionKeys": ["paycheck", "Coffee shop", "the Holocaust", "per year"]
-}
-```
-
-- **`captionStyle: "nas"`** switches `build-edit.mjs` to this look. Leave it
-  out and every project renders the street style exactly as before — the
-  change is 4 guarded lines in the builder and a purely additive block in
-  `render-caption.py` (verified by diff: 0 lines of the street path removed).
-- **`captionKeys`** names the gold phrases. **Gold is never automatic** —
-  about half their captions have none. A caption containing a key gets it
-  lifted; the longest match wins; everything else stays white.
-- Height defaults to block-centre **y 0.72** (white line ~0.70, gold ~0.77).
-  `capY` still overrides.
-
-**How it was matched, not guessed:**
-
-| | theirs (measured) | ours |
-|---|---|---|
-| gold | #F7CB30 – #FACC27 | `#FACC27` |
-| font | narrow humanist sans | Bahnschrift **SemiCondensed** — width **94.5–96%** of theirs at matched height |
-| gold word | 1.4× white, line below | 1.4×, line below |
-| gold size at 1080 wide | ~142px | 140px |
-| case | sentence case | preserved end to end, including hand corrections |
-| edge | soft shadow, no outline | soft wide shadow + a tight one, no outline |
-| numbers | big bold white, words beneath | Bold SemiCondensed 1.6×, words beneath |
-
-**Two deliberate differences:**
-- **A second, tighter shadow.** Theirs alone failed on a bright busy
-  background — white words over a white blanket went grey-on-white in the
-  first real render. Still no stroke.
-- **Always centred.** They sometimes stagger the white line left of the gold
-  one; that reads as a per-shot hand choice, so centre is the default.
-
-**Not identical:** the typeface family. Theirs is rounder and softer;
-Bahnschrift is more squared-off. Proportions match, personality does not
-quite. If Tal supplies their actual font file, swap `NAS_FONT` in
-`render-caption.py` and nothing else changes.
+The usage spec (Bahnschrift SemiCondensed, a gold key phrase 1.4x on the line below, block centre y 0.72, `captionKeys`) is in `../archive/SUPERSEDED-2026-12-05.md` #N4. The 2026-12-05 measurement found it wrong for all three of his newest NAS-style references; use `"nvidia"` / `"nissim"` / `"fabian"` (the "Built 2026-12-05" box at the top). The option still exists in the code and `voiceover-broll.md` section 5 still points at it for his own VO films.
 
 ---
 

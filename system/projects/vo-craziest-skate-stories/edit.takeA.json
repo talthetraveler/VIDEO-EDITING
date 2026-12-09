@@ -1,0 +1,374 @@
+{
+ "name": "vo-craziest-skate-stories",
+ "brief": "Coordinator 2026-11-10, from Tal: 'a reel that's voiceover like craziest stories from traveling the world with no money using my skateboarding'. 3 numbered chapters (VO-STYLE-SPEC 11.3/11.4, BRIEF-vo5 'make them powerful').",
+ "script": "Hook over his face, then #1 China (held on to a stranger's scooter, she invited him to eat, he paid her back with free burgers: IMG_3656/3666/3778), #2 Mongolia (asked a motorbike rider to hold on, 'Good, Ferrari': IMG_3558), #3 Cuba (held on to a stranger's truck, the driver called back and drove him for donations for a farmer: C0308/C0334/C0335). Every fact is from those clips' own words. No fare dodging or sneaking. Road danger: Tal's call (flagged in the interaction specs). gfx-kit did not exist when built, so the graphics are the house chapter cards + pops; whoosh.mp3 was generated once (ElevenLabs SFX, section 11.8 prompt) and saved to the shared sfx folder.",
+ "text": "Everyone always asks me what the craziest thing was about skateboarding across nearly fifty countries with zero dollars, so here are three. Number one, China, where I held on to the back of a stranger's scooter the day I landed. So the next day, I paid her back with burgers I got for free by making a video. Number two, Mongolia, where I asked a guy on a motorbike if I could hold on. He went full power, and then he gave it a name. Number three, Cuba, where hitchhiking looks like this. I was holding on to the back of a stranger's truck, and that afternoon, I met a farmer and wanted to bring him some donations. So the stranger whose truck I'd held on to ended up helping me help someone else. That's what a skateboard gets you. I'm still skating, so follow along.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "nearly fifty countries",
+   "text": "NEARLY 50 COUNTRIES",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "zero dollars",
+   "text": "$0",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "sfx": [
+  {
+   "at": "Number one",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -1.05,
+   "db": 0
+  },
+  {
+   "at": "Number one",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/boom.mp3",
+   "off": -0.03,
+   "db": -8
+  },
+  {
+   "at": "Number two",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -1.05,
+   "db": 0
+  },
+  {
+   "at": "Number two",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/boom.mp3",
+   "off": -0.03,
+   "db": -8
+  },
+  {
+   "at": "Number three",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -1.05,
+   "db": 0
+  },
+  {
+   "at": "Number three",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/boom.mp3",
+   "off": -0.03,
+   "db": -8
+  },
+  {
+   "at": "zero dollars",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "inserts": [
+  {
+   "after": "the day I landed",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3666.MP4",
+   "in": 0.5,
+   "dur": 5.95,
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.3,
+     "text": "Friends are just strangers"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.4,
+     "text": "you haven't met before,"
+    },
+    {
+     "t0": 3.38,
+     "t1": 4.52,
+     "text": "and this stranger"
+    },
+    {
+     "t0": 4.52,
+     "t1": 5.95,
+     "text": "just invited me to eat with her right now."
+    }
+   ]
+  },
+  {
+   "after": "by making a video",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3778.MP4",
+   "in": 18.8,
+   "dur": 3.3,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 0.94,
+     "text": "It's free?"
+    },
+    {
+     "t0": 0.94,
+     "t1": 1.84,
+     "text": "No!"
+    },
+    {
+     "t0": 1.84,
+     "t1": 2.2,
+     "text": "It's free?"
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.3,
+     "text": "Yeah, yeah, yeah, it's free!"
+    }
+   ]
+  },
+  {
+   "after": "if I could hold on",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 5.28,
+   "dur": 2.75,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.96,
+     "text": "Can I hold on to you?"
+    },
+    {
+     "t0": 2.2,
+     "t1": 2.75,
+     "text": "Go, go, go, go."
+    }
+   ]
+  },
+  {
+   "after": "gave it a name",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 19.45,
+   "dur": 2.0,
+   "caps": [
+    {
+     "t0": 0.03,
+     "t1": 0.6,
+     "text": "Good."
+    },
+    {
+     "t0": 0.6,
+     "t1": 2.0,
+     "text": "Ferrari."
+    }
+   ]
+  },
+  {
+   "after": "hitchhiking looks like this",
+   "clip": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+   "in": 0.9,
+   "dur": 3.85,
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 2.48,
+     "text": "This is how you hitchhike"
+    },
+    {
+     "t0": 2.48,
+     "t1": 3.85,
+     "text": "right now in Cuba like a local."
+    }
+   ]
+  },
+  {
+   "after": "bring him some donations",
+   "clip": "A:/COPY 12/cuba/sony clips/C0334.MP4",
+   "in": 8.08,
+   "dur": 3.2,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 0.9,
+     "text": "I got his number"
+    },
+    {
+     "t0": 0.9,
+     "t1": 1.68,
+     "text": "and he just called me"
+    },
+    {
+     "t0": 1.68,
+     "t1": 3.2,
+     "text": "and he said he's going to come pick me up"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/cuba/sony clips/C0335.MP4",
+   "in": 0.0,
+   "dur": 5.7,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.36,
+     "text": "So right now I'm with this guy."
+    },
+    {
+     "t0": 2.36,
+     "t1": 3.32,
+     "text": "He's going to drive me"
+    },
+    {
+     "t0": 3.32,
+     "t1": 5.7,
+     "text": "to go pick up some supplies."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802191346_0076_D.MP4",
+   "in": 1.0,
+   "why": "hook: Tal skating, his face, credential + number + stakes"
+  },
+  {
+   "at": "with zero dollars",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 20.0,
+   "why": "flash-forward: holding on in Mongolia"
+  },
+  {
+   "at": "so here are three",
+   "clip": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+   "in": 31.0,
+   "why": "flash-forward: hand on the truck in Cuba"
+  },
+  {
+   "at": "Number one",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-craziest-skate-stories/gfx/card1.png",
+   "in": 0,
+   "why": "chapter card #1 with whoosh + low hit"
+  },
+  {
+   "at": "the back of a stranger's",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3656.MP4",
+   "in": 1.0,
+   "why": "holding on to her scooter, Beijing"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3666.MP4",
+   "in": 0.5,
+   "why": "sync at the turn: she invited him to eat"
+  },
+  {
+   "at": "So the next day",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3778.MP4",
+   "in": 14.52,
+   "why": "the burger table, continuous into her 'It's free?' (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3778.MP4",
+   "in": 18.8,
+   "why": "resolution: her disbelief that it's free"
+  },
+  {
+   "at": "Number two",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-craziest-skate-stories/gfx/card2.png",
+   "in": 0,
+   "why": "chapter card #2"
+  },
+  {
+   "at": "a guy on a motorbike",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 3.55,
+   "why": "the rider, continuous into the ask (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 5.28,
+   "why": "sync at the turn: can I hold on, go go go"
+  },
+  {
+   "at": "He went full power",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 8.14,
+   "why": "the ride itself, one continuous take (in from dry run)",
+   "cont": "after"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3558.MP4",
+   "in": 10.56,
+   "why": "resolution: 'Good, Ferrari' (sound from 19.45 over the continuing ride; in from dry run)",
+   "cont": "after"
+  },
+  {
+   "at": "Number three",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-craziest-skate-stories/gfx/card3.png",
+   "in": 0,
+   "why": "chapter card #3"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+   "in": 0.9,
+   "why": "sync: how you hitchhike in Cuba, his face, hanging on"
+  },
+  {
+   "at": "I was holding on",
+   "clip": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+   "in": 5.2,
+   "why": "continuous: still on the truck (in from dry run) - starts 0.08 s later than continuous because frame 5.42 is a one-frame black blip the dark pass would drop",
+   "cont": "after",
+   "cont_off": 0.08
+  },
+  {
+   "at": "and that afternoon",
+   "clip": "A:/COPY 12/cuba/sony clips/C0373.MP4",
+   "in": 2.0,
+   "why": "the farmer's house (was his talking selfie)"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/cuba/sony clips/C0334.MP4",
+   "in": 8.08,
+   "why": "sync at the turn: the stranger called back - face anchor"
+  },
+  {
+   "insert": 6,
+   "clip": "A:/COPY 12/cuba/sony clips/C0335.MP4",
+   "in": 0.0,
+   "why": "resolution: riding with the same guy to get supplies"
+  },
+  {
+   "at": "So the stranger whose",
+   "clip": "A:/COPY 12/cuba/sony clips/C0308.MP4",
+   "in": 31.0,
+   "why": "his hand on the truck that started it"
+  },
+  {
+   "at": "That's what a skateboard",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802191346_0076_D.MP4",
+   "in": 6.0,
+   "why": "close on his face skating, ends on the line"
+  }
+ ],
+ "gfx_plan": "After the re-voice: shot 'with zero dollars' (IMG_3558 flash) -> gfx-kit zero-dollars-card (kicker 'WITH', big '$0', enter swish, hit_at on 'zero'); drop the '$0' pop and the ding sfx then (the card has its own stem). Optional countries-pop on 'nearly fifty countries' (headline ['NEARLY','FIFTY']).",
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>"
+}

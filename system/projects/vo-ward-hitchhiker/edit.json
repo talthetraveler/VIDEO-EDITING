@@ -1,0 +1,237 @@
+{
+ "name": "vo-ward-hitchhiker",
+ "text": "I met him on a street in Mongolia, so I asked how he gets by. Then I asked what he'd tell anyone who's scared to travel with no money.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 3,
+ "cap_size": 52,
+ "cap_y": 1190,
+ "cap_stroke": 0,
+ "hook": "HITCHHIKING TO AUSTRALIA",
+ "hook_key": "AUSTRALIA",
+ "hook_color": "yellow",
+ "hook_dur": 1.3,
+ "tail": 11.85,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 0.45,
+   "dur": 5.55,
+   "post": 0.1,
+   "why": "hook in his own words (Rule 0): 'My name is Ward. I'm a Belgian guy hitchhiking all the way to Australia with never paying for transport' (Groq 0.48-5.96)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.3,
+     "text": "My name is Ward"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.1,
+     "text": "I'm a Belgian guy"
+    },
+    {
+     "t0": 2.1,
+     "t1": 3.6,
+     "text": "hitchhiking all the way to Australia"
+    },
+    {
+     "t0": 3.6,
+     "t1": 5.55,
+     "text": "with never paying for transport"
+    }
+   ]
+  },
+  {
+   "after": "how he gets by.",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 7.0,
+   "dur": 1.4,
+   "pre": 0.12,
+   "post": 0.0,
+   "why": "'Most of the nights I sleep in a tent' (Groq 7.00-8.36)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.75,
+     "text": "Most of the nights"
+    },
+    {
+     "t0": 0.75,
+     "t1": 1.4,
+     "text": "I sleep in a tent"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 8.4,
+   "dur": 3.45,
+   "post": 0.15,
+   "why": "'I juggle at stoplights to get some money to go to the supermarket and buy food' (Groq 8.36-11.78), heard over the juggling footage IMG_3319 (sound over his own act; no lips)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.3,
+     "text": "I juggle at stoplights"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.0,
+     "text": "to get some money"
+    },
+    {
+     "t0": 2.0,
+     "t1": 2.8,
+     "text": "to go to the supermarket"
+    },
+    {
+     "t0": 2.8,
+     "t1": 3.45,
+     "text": "and buy food"
+    }
+   ]
+  },
+  {
+   "after": "with no money.",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 25.95,
+   "dur": 6.0,
+   "pre": 0.12,
+   "post": 0.0,
+   "why": "'Just try. I mean, just take the first step, go out there, and you will experience a lot of kindness from people' (Groq 26.00-31.90)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.3,
+     "text": "Just try"
+    },
+    {
+     "t0": 1.3,
+     "t1": 3.05,
+     "text": "just take the first step"
+    },
+    {
+     "t0": 3.05,
+     "t1": 3.9,
+     "text": "go out there"
+    },
+    {
+     "t0": 3.9,
+     "t1": 5.1,
+     "text": "and you will experience"
+    },
+    {
+     "t0": 5.1,
+     "t1": 6.0,
+     "text": "a lot of kindness from people"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 37.05,
+   "dur": 5.3,
+   "post": 0.2,
+   "why": "the ending, his line: 'You can just look at me, I have nothing literally, and I'm traveling for years now' (Groq 37.08-42.30; one word unclear, heard as 'traveling back in')",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.25,
+     "text": "You can just look at me"
+    },
+    {
+     "t0": 1.25,
+     "t1": 2.3,
+     "text": "I have nothing, literally"
+    },
+    {
+     "t0": 2.3,
+     "t1": 5.3,
+     "text": "and I'm traveling for years now"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 0.45,
+   "why": "Ward to camera (Tal filming, not in frame)"
+  },
+  {
+   "at": "I met him",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3321.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Ulaanbaatar street"
+  },
+  {
+   "at": "so I asked",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3316.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Ward juggling, looking up"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 7.0
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3319.MP4",
+   "in": 1.0,
+   "why": "picture: Ward juggling at the stoplight"
+  },
+  {
+   "at": "Then I asked",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3320.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Ward walking off the crossing past the cars"
+  },
+  {
+   "at": "who's scared to",
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3318.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "juggling at the crossing"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 25.95
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV",
+   "in": 37.05
+  }
+ ],
+ "allow_short": true
+}

@@ -1,0 +1,81 @@
+{
+ "name": "israel-be-human",
+ "format": "no-money-interaction (skills/tal-video-editor/formats/no-money-interaction.md) + VIRAL-PASS, ISRAEL page (Tal 2026-11-21: 'from the videos in Israel, hitchhiking with Risky Regg, viral clips for vertical content like I did with my travel content, go')",
+ "why_this_one": "One real exchange, one line: a Bedouin truck driver who picked them up says his message to the world is 'be human... Muslim, Jew, Christian, it doesn't matter', and it ends on 'I love you / I love you too'. Personal, warm, nothing political.",
+ "title_lines": [
+  "I asked a Bedouin truck driver",
+  "his message to the world"
+ ],
+ "title_options": [
+  "pov: you hitchhike with a Bedouin in Israel"
+ ],
+ "flag": "israel",
+ "title_hold": 3.5,
+ "cap_size": 56,
+ "src": {
+  "T": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901191011_0573_D.MP4",
+  "S": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901191526_0574_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "T",
+   "in": 2.45,
+   "out": 4.98,
+   "x": 0.5,
+   "why": "hook: the truck has stopped for them, 'this truck just stopped for us... let's go'"
+  },
+  {
+   "clip": "T",
+   "in": 10.6,
+   "out": 12.2,
+   "x": 0.5,
+   "why": "climbing in: 'Salam alaikum'"
+  },
+  {
+   "clip": "S",
+   "in": 4.6,
+   "out": 9.55,
+   "layout": "middle",
+   "why": "two-shot in the cab: 'this is my friend. He's a Bedouin. What's your name? My name is Salah. Salah? Yes.'"
+  },
+  {
+   "clip": "S",
+   "in": 9.55,
+   "out": 11.3,
+   "layout": "middle",
+   "why": "the question: 'Salah, what is your message to the world?'"
+  },
+  {
+   "clip": "S",
+   "in": 13.25,
+   "out": 16.25,
+   "x": 0.35,
+   "why": "'What do you want to say to the world in English?' (his first try 'Every...' is cut)"
+  },
+  {
+   "clip": "S",
+   "in": 16.25,
+   "out": 19.2,
+   "x": 0.42,
+   "zoom": 1.18,
+   "why": "PUNCH-IN on the payoff: 'Be human.' x2"
+  },
+  {
+   "clip": "S",
+   "in": 19.85,
+   "out": 25.85,
+   "x": 0.43,
+   "why": "Tal turns to him: 'Wow. That's your message to the world? Be human?' 'Be human, yes. We are all humans. Muslim, Jew, Christian, it doesn't matter.'"
+  },
+  {
+   "clip": "S",
+   "in": 26.1,
+   "out": 34.0,
+   "x": 0.35,
+   "why": "END on the warmest seconds: 'Everyone' and 'I love you / I love you too / I love you too' (Groq times here are 2 s blocks: check the out-point by ear on the preview)"
+  }
+ ],
+ "fix": {
+  "Let's go,\nlet's": "Let's go"
+ }
+}

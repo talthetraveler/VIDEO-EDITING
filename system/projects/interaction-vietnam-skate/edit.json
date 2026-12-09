@@ -1,0 +1,70 @@
+{
+ "name": "interaction-vietnam-skate",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Ha Giang area, Feb 2024: his line 'this is how I'm getting around Vietnam, holding onto locals', a rider smiling back at him, then in daylight he rolls behind a motorbike with a kid on his shoulders and the kid waves. No sit-down moment; the hold-on and the kid are the picture. Payoff searched: none beyond the kid waving. FLAG: road danger, Tal's call. The IMG_7814 shot tilts sideways after 5.5 s, so only its first 5.4 s is used.",
+ "title": "I skate across Vietnam holding on to strangers' motorbikes 🇻🇳",
+ "title_lines": [
+  "I skate across Vietnam holding on",
+  "to strangers' motorbikes"
+ ],
+ "title_options": [
+  "pov: you get around Vietnam by holding on to locals 🇻🇳",
+  "holding on to a motorbike with a kid on my shoulders 🇻🇳"
+ ],
+ "post_caption": "Vietnam number one.",
+ "flag": "vietnam",
+ "src": {
+  "7841": "A:/COPY 12/Vietnam/iphone clips/IMG_7841.MP4",
+  "7814": "A:/COPY 12/Vietnam/iphone clips/IMG_7814.MP4",
+  "7815": "A:/COPY 12/Vietnam/iphone clips/IMG_7815.MP4"
+ },
+ "beats": [
+  {
+   "clip": "7841",
+   "in": 0.0,
+   "out": 11.8,
+   "x": 0.5,
+   "why": "hook: his line, the rider smiling back, the thank-you",
+   "say": [
+    "This is how I'm getting around",
+    "Vietnam, holding onto locals.",
+    "Vietnam number one!",
+    "Let's go!",
+    "Woo!",
+    "Come on!",
+    "Bye bye!",
+    "Thank you!"
+   ]
+  },
+  {
+   "clip": "7814",
+   "in": 1.2,
+   "out": 5.4,
+   "x": 0.5,
+   "why": "daylight, a kid on his shoulders, laughing, holding on to the back of a delivery bike. Cut before the shot tilts sideways",
+   "say": [
+    "Woohoo!",
+    "Holding on to the back",
+    "with this baby,",
+    "let's go!"
+   ]
+  },
+  {
+   "clip": "7815",
+   "in": 2.0,
+   "out": 8.3,
+   "x": 0.5,
+   "y": 0.35,
+   "zoom": 1.15,
+   "orig": "Xin chào",
+   "why": "the kid on his shoulders waves and says hello, 'Xin chào'. Ends on the warmest second",
+   "say": [
+    "Hello!"
+   ]
+  }
+ ]
+}

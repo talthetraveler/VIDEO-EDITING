@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tal Studio</title>
+<style>
+:root{--bg:#0e0f12;--panel:#16181d;--panel2:#1d2027;--line:#2a2e37;--text:#e9eaee;--dim:#9096a3;--gold:#e2c044;--yellow:#fcfe00;--ok:#46c37b;--bad:#ef5b5b;--blue:#5aa2ff}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer}
+button:hover{border-color:#4a5060}button.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+button.ghost{background:none}button:disabled{opacity:.45;cursor:default}
+input,select,textarea{background:#0f1115;border:1px solid var(--line);border-radius:7px;padding:6px 8px;width:100%}
+textarea{resize:vertical}label{display:block;color:var(--dim);font-size:12px;margin:8px 0 3px}
+header{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:16px;letter-spacing:.14em;margin:0}header h1 b{color:var(--gold)}
+.pill{padding:3px 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);color:var(--dim);font-size:12px;white-space:nowrap}
+.pill.live{color:#111;background:var(--yellow);border-color:var(--yellow)}.pill.req{color:#111;background:var(--blue);border-color:var(--blue)}
+.grow{flex:1}
+main{display:grid;grid-template-columns:290px 1fr 390px;height:calc(100% - 53px)}
+aside,section{overflow:auto}aside.left{border-right:1px solid var(--line);padding:12px}aside.right{border-left:1px solid var(--line);padding:0 14px 30px}
+.drop{border:2px dashed #3a3f4b;border-radius:12px;padding:14px;text-align:center;color:var(--dim);transition:.15s}
+.drop.over{border-color:var(--gold);color:var(--gold);background:#1c1a10}
+.lib h3,aside h3{font-size:11px;letter-spacing:.12em;color:var(--dim);margin:16px 0 8px;text-transform:uppercase}
+.card{display:flex;gap:10px;padding:7px;border-radius:9px;cursor:pointer;border:1px solid transparent}
+.card:hover{background:var(--panel2)}.card.sel{background:var(--panel2);border-color:var(--gold)}
+.card img{width:46px;height:82px;object-fit:cover;border-radius:5px;background:#222;flex:none}
+.card .t{font-weight:600;font-size:13px}.card .s{color:var(--dim);font-size:11.5px;margin-top:3px}
+.badge{display:inline-block;font-size:10.5px;padding:1px 6px;border-radius:5px;background:#262a33;color:var(--dim);margin:2px 3px 0 0}
+.badge.ok{background:#173326;color:var(--ok)}.badge.new{background:#14243d;color:var(--blue)}
+section.center{display:flex;flex-direction:column;align-items:center;padding:14px;gap:10px}
+.tabs{display:flex;gap:6px}.tabs button.on{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+video{height:min(66vh,760px);aspect-ratio:9/16;background:#000;border-radius:12px}
+.empty{color:var(--dim);margin-top:30vh;text-align:center}
+.lines{width:min(640px,100%);border-top:1px solid var(--line);padding-top:8px}
+.line{display:flex;gap:10px;padding:3px 6px;border-radius:6px;cursor:pointer;font-size:13px}
+.line:hover{background:var(--panel2)}.line .tm{color:var(--dim);width:42px;flex:none;font-variant-numeric:tabular-nums}
+.line .fx{margin-left:auto;opacity:0;font-size:11px;color:var(--gold)}.line:hover .fx{opacity:1}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600;letter-spacing:.04em}
+.row{display:flex;gap:8px}.row>*{flex:1}.chk{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;margin-top:8px}.chk input{width:auto}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.look{width:100%;border-radius:10px;margin-top:10px;display:none}
+.fixrow{display:flex;gap:6px;margin-top:5px}.fixrow input{flex:1}.fixrow button{padding:4px 9px}
+.job{padding:8px;border-radius:8px;background:var(--panel2);margin-bottom:7px;font-size:12.5px}
+.job .h{display:flex;gap:8px;align-items:center}.job pre{white-space:pre-wrap;max-height:160px;overflow:auto;font-size:11px;color:var(--dim);margin:6px 0 0}
+.st{font-size:11px;padding:1px 7px;border-radius:5px}.st.running{background:var(--yellow);color:#111}.st.done{background:#173326;color:var(--ok)}
+.st.failed{background:#3a1717;color:var(--bad)}.st.waiting,.st.cancelled{background:#262a33;color:var(--dim)}
+.note{color:var(--dim);font-size:12px;margin-top:6px}a{color:var(--blue)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#22262f;border:1px solid var(--line);padding:9px 16px;border-radius:10px;display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>TAL <b>STUDIO</b></h1>
+  <span class="pill" id="disk">…</span>
+  <span class="pill" id="live">idle</span>
+  <span class="pill" id="reqs" title="Requests waiting for Claude">0 for Claude</span>
+  <span class="grow"></span>
+  <label class="chk" style="margin:0"><input type="checkbox" id="showAll"> all projects</label>
+</header>
+<main>
+  <aside class="left">
+    <div class="drop" id="drop">
+      <div style="font-weight:600;color:var(--text)">Drop footage here</div>
+      <div style="font-size:12px;margin:4px 0 8px">Claude converts it, transcribes it and cuts a hook + an approach version</div>
+      <input id="newName" placeholder="Project name, e.g. pov-yemenite-woman">
+      <textarea id="newNote" rows="2" placeholder="What should it be? (optional)" style="margin-top:6px"></textarea>
+      <div id="dropProg" class="note"></div>
+    </div>
+    <div class="lib"><h3>Videos</h3><div id="lib"></div></div>
+  </aside>
+
+  <section class="center" id="center"><div class="empty">Pick a video on the left, or drop new footage.</div></section>
+
+  <aside class="right" id="right">
+    <details open><summary>Activity</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for Claude</h3><div id="queue"></div></details>
+  </aside>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const api = async (p, b) => { const r = await fetch(p, b ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) } : {}); return r.json(); };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const ago = (t) => { const s = (Date.now() - t) / 1000; return s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " d ago"; };
+const toast = (m) => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => (t.style.display = "none"), 3500); };
+let P = null, V = null, lastJobs = "";
+
+const FONTS_T = [["arial", "Arial Bold"], ["montserrat", "Montserrat"], ["montserrat-italic", "Montserrat italic"]];
+const FONTS_C = [["montserrat", "Montserrat"], ["arial", "Arial Bold"], ["arial-black", "Arial Black"], ["segoe", "Segoe UI Black"], ["gothic", "Century Gothic"], ["impact", "Impact"], ["anton", "Anton"], ["archivo", "Archivo Black"]];
+const STYLES = [["karaoke", "Karaoke (word lights up)"], ["tal", "Phrase (white, sentence case)"], ["classic", "Classic (big, no outline)"], ["povsub", "Small subtitle + gold word"]];
+
+async function loadLib() {
+  const list = await api("/api/projects" + ($("#showAll").checked ? "?all=1" : ""));
+  $("#lib").innerHTML = list.map((p) => {
+    const vs = p.versions.filter((v) => v.review || v.final);
+    const onF = p.versions.some((v) => v.state.frameio);
+    return `<div class="card ${P && P.slug === p.slug ? "sel" : ""}" data-s="${esc(p.slug)}">
+      <img src="/thumb/${encodeURIComponent(p.slug)}" onerror="this.style.visibility='hidden'">
+      <div><div class="t">${esc(p.title.replace(/^POV:\s*/i, ""))}</div>
+      <div class="s">${esc(p.slug)} · ${ago(p.mtime)}</div>
+      <div>${p.isNew ? '<span class="badge new">new footage</span>' : ""}${vs.map((v) => `<span class="badge">${esc(v.label)}</span>`).join("")}${onF ? '<span class="badge ok">on Frame.io</span>' : ""}</div></div></div>`;
+  }).join("") || '<div class="note">Nothing yet.</div>';
+  for (const c of document.querySelectorAll(".card")) c.onclick = () => openProject(c.dataset.s);
+}
+
+async function openProject(slug, keepV) {
+  P = await api("/api/project/" + encodeURIComponent(slug));
+  if (!keepV || !P.versions.find((v) => v.v === V)) V = (P.versions.find((v) => v.v === "hook" && (v.review || v.final)) || P.versions.find((v) => v.review || v.final) || P.versions[0] || {}).v;
+  document.querySelectorAll(".card").forEach((c) => c.classList.toggle("sel", c.dataset.s === slug));
+  drawCenter(); drawRight();
+}
+
+function drawCenter() {
+  const ver = P.versions.find((v) => v.v === V);
+  if (!ver) { $("#center").innerHTML = `<div class="empty">New footage: <b>${esc(P.slug)}</b><br>Claude has been asked to cut it. It shows up here when it is ready.</div>`; return; }
+  const file = ver.review?.file || ver.final?.file;
+  const cues = P.cues[V] || { lines: [] };
+  $("#center").innerHTML = `
+    <div class="tabs">${P.versions.map((v) => `<button data-v="${esc(v.v)}" class="${v.v === V ? "on" : ""}">${esc(v.label)}</button>`).join("")}</div>
+    ${file ? `<video id="vid" src="/media/${encodeURIComponent(P.slug)}/${encodeURIComponent(file)}?t=${(ver.review || ver.final).mtime}" controls playsinline></video>
+      <div class="note">${esc(file)} · ${(ver.review || ver.final).mb} MB · rendered ${ago((ver.review || ver.final).mtime)}${ver.state.frameio ? ` · <a href="${esc(ver.state.frameio.url)}" target="_blank">on Frame.io</a>` : ""}</div>`
+      : `<div class="empty">Not rendered yet - press Render on the right.</div>`}
+    <div class="lines"><h3 style="font-size:11px;letter-spacing:.12em;color:var(--dim);margin:6px 0">CAPTIONS ${cues.from ? `<span style="text-transform:none;letter-spacing:0">(${esc(cues.from)})</span>` : ""} - click a line to jump, "fix" to correct it</h3>
+      ${cues.lines.map((l, i) => `<div class="line" data-i="${i}"><span class="tm">${l.at.toFixed(1)}s</span><span>${esc(l.text)}</span><span class="fx" data-fix="${i}">fix</span></div>`).join("") || '<div class="note">No caption list yet.</div>'}</div>`;
+  for (const b of document.querySelectorAll(".tabs button")) b.onclick = () => { V = b.dataset.v; drawCenter(); drawRight(); };
+  for (const l of document.querySelectorAll(".line")) l.onclick = (e) => {
+    const c = cues.lines[+l.dataset.i];
+    if (e.target.dataset.fix !== undefined) { addFix(c.text, c.text); $("#capBox").open = true; $("#fixes").lastElementChild.querySelector(".to").focus(); return; }
+    const v = $("#vid"); if (v) { v.currentTime = c.at; v.play(); }
+  };
+}
+
+function opt(list, val) { return list.map(([k, n]) => `<option value="${k}" ${k === val ? "selected" : ""}>${esc(n)}</option>`).join(""); }
+function drawRight() {
+  const ver = P.versions.find((v) => v.v === V);
+  const act = `<details open><summary>Activity</summary><div id="jobs" style="margin-top:8px"></div><h3>Waiting for Claude</h3><div id="queue"></div></details>`;
+  if (!ver) { $("#right").innerHTML = act; lastJobs = ""; pollJobs(); return; }
+  const s = P.specs[V] || {};
+  const hex = (c) => Array.isArray(c) ? "#" + c.map((x) => x.toString(16).padStart(2, "0")).join("") : "#fcfe00";
+  const multi = P.versions.length > 1;
+  $("#right").innerHTML = `
+  <details open id="titleBox"><summary>Title card</summary>
+    <label>Text (new line = Enter)</label><textarea id="t_title" rows="2">${esc(s.title)}</textarea>
+    <div class="row"><div><label>Font</label><select id="t_font">${opt(FONTS_T, s.titleFont || "arial")}</select></div>
+      <div><label>Look</label><select id="t_mode"><option value="">White box</option><option value="plain" ${s.titleMode === "plain" ? "selected" : ""}>No box (plain)</option></select></div></div>
+    <div class="row"><div><label>Size</label><input id="t_size" type="number" value="${s.titleSize ?? 52}"></div>
+      <div><label>Height (px from top)</label><input id="t_y" type="number" value="${s.titleY ?? 150}"></div>
+      <div><label>On screen (s)</label><input id="t_hold" type="number" step="0.5" value="${s.titleHold ?? 4.5}"></div></div>
+  </details>
+  <details open id="capBox"><summary>Captions</summary>
+    <label>Style</label><select id="c_style">${opt(STYLES, s.captionStyle || "tal")}</select>
+    <div class="row"><div><label>Font (karaoke)</label><select id="c_font">${opt(FONTS_C, s.capFont || "montserrat")}</select></div>
+      <div><label>Highlight colour</label><input id="c_color" type="color" value="${hex(s.capColor)}" style="height:34px;padding:2px"></div></div>
+    <div class="row"><div><label>Size</label><input id="c_size" type="number" value="${s.capSize ?? 74}"></div>
+      <div><label>Height (0 top - 1 bottom)</label><input id="c_y" type="number" step="0.01" value="${s.capY ?? 0.66}"></div>
+      <div><label>Words a line</label><input id="c_words" type="number" min="1" max="6" value="${s.karaokeWords ?? 3}"></div></div>
+    <div class="row"><div><label>Case</label><select id="c_case"><option value="spoken">as spoken</option><option value="upper" ${s.karaokeCase === "upper" ? "selected" : ""}>ALL CAPS</option></select></div></div>
+    <label class="chk"><input type="checkbox" id="c_italic" ${s.karaokeItalic ? "checked" : ""}> italic</label>
+    <label class="chk"><input type="checkbox" id="c_outline" ${s.karaokeOutline ? "checked" : ""}> black outline</label>
+    <label>Word fixes (wrong → right), used on every caption</label><div id="fixes"></div>
+    <button class="ghost" id="addFix" style="margin-top:6px">+ add a fix</button>
+  </details>
+  <div style="padding:12px 0;border-bottom:1px solid var(--line)">
+    ${multi ? `<label class="chk" style="margin-top:0"><input type="checkbox" id="allV" checked> apply to every version (${P.versions.map((v) => esc(v.label)).join(" + ")})</label>` : ""}
+    <div class="btns"><button id="bLook">Preview look</button><button id="bSave">Save</button><button class="primary" id="bRender">Save + render</button></div>
+    <img class="look" id="look"><div class="note">Preview look = an instant still with your title + caption settings. Render = the real video (a caption-only change takes a minute or two).</div>
+  </div>
+  <details open><summary>Publish</summary>
+    <label>Frame.io folder</label><select id="f_folder">${P.folders.map((f) => `<option>${esc(f)}</option>`).join("")}</select>
+    <label>File name on Frame.io</label><input id="f_name" value="${esc((s.title || P.slug).replace(/\n/g, " ").replace(/[^\w\s'&-]/g, "").trim() + " - " + ver.label.toUpperCase())}">
+    <div class="btns"><button class="primary" id="bFrame">Full quality → Frame.io</button></div>
+    ${ver.state.frameio ? `<div class="note">✓ On Frame.io (${esc(ver.state.frameio.folder.split("/").pop())}) ${ago(ver.state.frameio.at)} - <a target="_blank" href="${esc(ver.state.frameio.url)}">open</a></div>` : ""}
+    <label style="margin-top:14px">Trial reels (Claude books these in Metricool: max 2 a day, 08:00 + 20:30)</label>
+    <div class="btns"><button id="bTrialSA">Trial on Social Accords</button><button id="bTrialTal">Trial on @talthetraveler</button></div>
+    <label style="margin-top:14px">Correction for Claude (what to change in the cut)</label>
+    <textarea id="corr" rows="3" placeholder="e.g. cut the part where he says ..., start on the hug, make it shorter"></textarea>
+    <div class="btns"><button id="bCorr">Send to Claude</button></div>
+  </details>
+  ${act}`;
+  for (const [a, b] of Object.entries(s.captionFix || {})) addFix(a, b);
+  $("#addFix").onclick = () => addFix("", "");
+  $("#bLook").onclick = async () => { const im = $("#look"); toast("Drawing the look…"); const r = await api(`/api/project/${P.slug}/look`, { v: V, patch: collect(), sample: (P.cues[V]?.lines[3]?.text) || undefined }); if (r.ok) { im.src = r.url; im.style.display = "block"; } else toast("Could not draw the look"); };
+  $("#bSave").onclick = async () => { await save(); toast("Saved"); };
+  $("#bRender").onclick = async () => { await save(); for (const v of ($("#allV")?.checked ? P.versions : [ver])) await api(`/api/project/${P.slug}/render`, { v: v.v }); toast("Rendering - see Activity"); pollJobs(); };
+  $("#bFrame").onclick = async () => { await api(`/api/project/${P.slug}/frameio`, { v: V, folder: $("#f_folder").value, name: $("#f_name").value }); toast("Full-quality render + upload queued"); pollJobs(); };
+  $("#bTrialSA").onclick = () => request("trial-socialaccords", "Book as a trial reel on The Social Accords");
+  $("#bTrialTal").onclick = () => request("trial-talthetraveler", "Book as a trial reel on @talthetraveler (+ Facebook reel)");
+  $("#bCorr").onclick = () => { const t = $("#corr").value.trim(); if (!t) return; request("correction", t); $("#corr").value = ""; };
+  lastJobs = ""; pollJobs();
+}
+function addFix(a, b) {
+  const d = document.createElement("div"); d.className = "fixrow";
+  d.innerHTML = `<input class="from" placeholder="wrong" value="${esc(a)}"><input class="to" placeholder="right" value="${esc(b)}"><button title="remove">×</button>`;
+  d.querySelector("button").onclick = () => d.remove(); $("#fixes").appendChild(d);
+}
+function collect() {
+  const fix = {}; for (const r of document.querySelectorAll(".fixrow")) { const a = r.querySelector(".from").value.trim(); if (a) fix[a] = r.querySelector(".to").value; }
+  const c = $("#c_color").value; const rgb = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  return { title: $("#t_title").value, titleFont: $("#t_font").value, titleMode: $("#t_mode").value || null,
+    titleSize: +$("#t_size").value, titleY: +$("#t_y").value, titleHold: +$("#t_hold").value,
+    captionStyle: $("#c_style").value, capFont: $("#c_font").value, capColor: rgb, capSize: +$("#c_size").value, capY: +$("#c_y").value,
+    karaokeWords: +$("#c_words").value, karaokeCase: $("#c_case").value, karaokeItalic: $("#c_italic").checked, karaokeOutline: $("#c_outline").checked,
+    captionFix: fix };
+}
+async function save() { await api(`/api/project/${P.slug}/settings`, { v: V, all: !!$("#allV")?.checked, patch: collect() }); P = await api("/api/project/" + encodeURIComponent(P.slug)); }
+async function request(kind, note) {
+  const extra = kind.startsWith("trial") ? ($("#corr").value.trim() || "") : "";
+  await api(`/api/project/${P.slug}/request`, { v: V, kind, note: extra ? note + " - " + extra : note });
+  toast("Sent to Claude - it is in 'Waiting for Claude'"); pollJobs(true);
+}
+
+async function pollJobs(force) {
+  const [jobs, q] = await Promise.all([api("/api/jobs"), api("/api/queue")]);
+  const key = JSON.stringify(jobs.map((j) => [j.id, j.status, j.step, j.log.length])) + q.length + q.filter((x) => x.status !== "waiting").length;
+  if (key === lastJobs && !force) return;
+  const finished = lastJobs && jobs.some((j) => j.status === "done" && P && j.slug === P.slug && !lastJobs.includes(`"${j.id}","done"`));
+  lastJobs = key;
+  const J = $("#jobs"); if (J) J.innerHTML = jobs.slice(0, 12).map((j) => `<div class="job"><div class="h"><span class="st ${j.status}">${j.status}</span><b>${esc(j.kind)}</b><span>${esc(j.slug)} ${esc(j.v)}</span>
+    ${j.status === "waiting" ? `<button class="ghost" style="margin-left:auto;padding:1px 7px" onclick="api('/api/jobs/${j.id}/cancel',{}).then(()=>pollJobs(true))">cancel</button>` : ""}</div>
+    ${j.step && j.status === "running" ? `<div class="note">${esc(j.step)}</div>` : ""}${j.result ? `<div class="note">${/^https?:/.test(j.result) ? `<a target="_blank" href="${esc(j.result)}">${esc(j.result)}</a>` : esc(j.result)}</div>` : ""}
+    ${j.status === "running" || j.status === "failed" ? `<pre>${esc(j.log.slice(-12).join("\n"))}</pre>` : ""}</div>`).join("") || '<div class="note">Nothing rendering.</div>';
+  const Q = $("#queue"); if (Q) Q.innerHTML = q.slice(0, 15).map((r) => `<div class="job"><div class="h"><span class="st ${r.status === "waiting" ? "running" : "done"}">${esc(r.status)}</span><b>${esc(r.kind)}</b><span>${esc(r.slug)} ${esc(r.v || "")}</span></div><div class="note">${esc(r.note)}</div>${r.answer ? `<div class="note" style="color:var(--text)">Claude: ${esc(r.answer)}</div>` : ""}</div>`).join("") || '<div class="note">Nothing waiting.</div>';
+  if (finished) { await openProject(P.slug, true); loadLib(); }
+}
+async function pollStatus() {
+  try {
+    const s = await api("/api/status");
+    $("#disk").textContent = s.freeGB + " GB free"; $("#disk").style.color = s.freeGB < 15 ? "var(--bad)" : "";
+    const l = $("#live"); l.className = "pill" + (s.running ? " live" : "");
+    l.textContent = s.running ? `rendering ${s.running.slug} ${s.running.v}${s.running.step ? " - " + s.running.step : ""}${s.waiting ? ` (+${s.waiting})` : ""}` : "idle";
+    const r = $("#reqs"); r.textContent = s.requests + " for Claude"; r.className = "pill" + (s.requests ? " req" : "");
+    if (s.running || s.waiting) pollJobs();
+  } catch {}
+}
+
+// drop footage
+const drop = $("#drop");
+["dragenter", "dragover"].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((e) => drop.addEventListener(e, (ev) => { ev.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", async (ev) => {
+  const files = [...ev.dataTransfer.files].filter((f) => /\.(mov|mp4|m4v|mkv|avi)$/i.test(f.name));
+  const slug = $("#newName").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-");
+  if (!slug) { toast("Give the project a name first"); $("#newName").focus(); return; }
+  if (!files.length) { toast("Only video files"); return; }
+  for (const [i, f] of files.entries()) {
+    await new Promise((res) => {
+      const x = new XMLHttpRequest();
+      x.open("POST", `/api/drop?slug=${encodeURIComponent(slug)}&name=${encodeURIComponent(f.name)}&note=${encodeURIComponent($("#newNote").value)}`);
+      x.upload.onprogress = (e) => ($("#dropProg").textContent = `Copying ${i + 1}/${files.length}: ${f.name} ${Math.round((e.loaded / e.total) * 100)}%`);
+      x.onload = res; x.onerror = res; x.send(f);
+    });
+  }
+  $("#dropProg").textContent = `${files.length} file(s) in. Converting + transcribing…`;
+  await api(`/api/prepare/${encodeURIComponent(slug)}`, {});
+  $("#newName").value = ""; $("#newNote").value = ""; loadLib(); pollJobs(true);
+});
+$("#showAll").onchange = loadLib;
+loadLib(); pollStatus(); pollJobs(true);
+setInterval(pollStatus, 2500); setInterval(() => pollJobs(), 4000);
+</script>
+</body>
+</html>

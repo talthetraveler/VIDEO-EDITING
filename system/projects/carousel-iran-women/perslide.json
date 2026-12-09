@@ -1,0 +1,528 @@
+{
+ "slides": [
+  {
+   "top": {
+    "img": "tal/20_mt_hair.png",
+    "text": "ugh, my hair looks so bad today",
+    "fy": 0.3,
+    "fit": true
+   },
+   "bottom": {
+    "img": "tal/15_mahsa_clean.jpg",
+    "name": "Mahsa (Jina) Amini, 22",
+    "text": "Arrested by the morality police over her hijab. Three days later, she was dead.",
+    "fy": 0.6,
+    "fx": 0.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p18.jpg",
+    "text": "ugh, my hair looks so bad today",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "tal/15_mahsa_clean.jpg",
+    "name": "Mahsa (Jina) Amini, 22",
+    "text": "Arrested by the morality police over her hijab. Three days later, she was dead.",
+    "fy": 0.6,
+    "fx": 0.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p21.jpg",
+    "text": "I can't decide how to do my hair",
+    "fy": 0.3,
+    "fit": true
+   },
+   "bottom": {
+    "img": "tal/15_mahsa_clean.jpg",
+    "name": "Mahsa (Jina) Amini, 22",
+    "text": "Arrested by the morality police over her hijab. Three days later, she was dead.",
+    "fy": 0.6,
+    "fx": 0.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p01.jpg",
+    "text": "I don't feel like performing tonight",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "name": "Parastoo Ahmadi, singer",
+    "text": "She sang without a hijab to an empty room. She was given 74 lashes.",
+    "fy": 0.3,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "text": "I don't feel like singing today",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "name": "Parastoo Ahmadi, singer",
+    "text": "She sang without a hijab to an empty room. She was given 74 lashes.",
+    "fy": 0.3,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "tal/22_mt_coachella_clean.jpg",
+    "text": "I have nothing to wear",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "name": "Rubina Aminian, 23",
+    "text": "A fashion student. Shot in the back of the head at a protest in January.",
+    "fy": 0.35,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p05.jpg",
+    "text": "ugh, I have nothing to wear",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "name": "Rubina Aminian, 23",
+    "text": "A fashion student. Shot in the back of the head at a protest in January.",
+    "fy": 0.35,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p06.jpg",
+    "text": "I have nothing to wear tonight",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "name": "Rubina Aminian, 23",
+    "text": "A fashion student. Shot in the back of the head at a protest in January.",
+    "fy": 0.35,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p06.jpg",
+    "text": "my sister keeps stealing my clothes",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+    "name": "Taraneh & Romina Rahimi, 21",
+    "text": "Twin sisters who protested in January. One was sentenced to death, the other to 25 years.",
+    "fy": 0.35,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p20.jpg",
+    "text": "my sister keeps stealing my clothes",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+    "name": "Taraneh & Romina Rahimi, 21",
+    "text": "Twin sisters who protested in January. One was sentenced to death, the other to 25 years.",
+    "fy": 0.35,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p13.jpeg",
+    "text": "I don't feel like working out today",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”",
+    "fy": 0.45,
+    "fx": 0.45
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p11.jpg",
+    "text": "I don't feel like going to practice",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”",
+    "fy": 0.45,
+    "fx": 0.45
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p14.jpeg",
+    "text": "I'm skipping the gym today",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”",
+    "fy": 0.45,
+    "fx": 0.45
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p08.jpg",
+    "text": "my boyfriend forgot our anniversary",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/03_marzieh_nayeri_IHR.jpg",
+    "name": "Marzieh Nayeri",
+    "text": "Forced to marry at 17. Hanged in August. She said she was defending herself from sexual assault.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p22.webp",
+    "text": "my boyfriend forgot our anniversary",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/03_marzieh_nayeri_IHR.jpg",
+    "name": "Marzieh Nayeri",
+    "text": "Forced to marry at 17. Hanged in August. She said she was defending herself from sexual assault.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p11.jpg",
+    "text": "my mom won't stop texting me",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/09_zahra_clean.jpg",
+    "name": "Zahra Shahbaz Tabari, 67",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p08.jpg",
+    "text": "my mom won't stop texting me",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/09_zahra_clean.jpg",
+    "name": "Zahra Shahbaz Tabari, 67",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "text": "my mom won't stop texting me",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/09_zahra_clean.jpg",
+    "name": "Zahra Shahbaz Tabari, 67",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "text": "I didn't get the promotion",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/07_narges_mohammadi_VOA_PD.jpg",
+    "name": "Narges Mohammadi",
+    "text": "Won the Nobel Peace Prize. This year, Iran gave her 7.5 more years in prison.",
+    "fy": 0.4,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "text": "I didn't get the promotion",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/07_narges_mohammadi_VOA_PD.jpg",
+    "name": "Narges Mohammadi",
+    "text": "Won the Nobel Peace Prize. This year, Iran gave her 7.5 more years in prison.",
+    "fy": 0.4,
+    "fx": 0.5
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p13.jpeg",
+    "text": "my dad is so overprotective",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/F1_hana_face.jpg",
+    "name": "Hana Rakan, 16",
+    "text": "Shot in the head by her own father while she slept.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p14.jpeg",
+    "text": "my dad is so overprotective",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/F1_hana_face.jpg",
+    "name": "Hana Rakan, 16",
+    "text": "Shot in the head by her own father while she slept.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "text": "I can't wait to see my mom this weekend",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/F2_aylar_face.jpg",
+    "name": "Aylar Zaherpour, 12",
+    "text": "Shot by her father with a hunting rifle for contacting her mother.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p22.webp",
+    "text": "I can't wait to see my mom this weekend",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/F2_aylar_face.jpg",
+    "name": "Aylar Zaherpour, 12",
+    "text": "Shot by her father with a hunting rifle for contacting her mother.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "tal/20_mt_hair.png",
+    "text": "I need to get my nails done",
+    "fy": 0.3,
+    "fit": true
+   },
+   "bottom": {
+    "img": "iran/F3_fatemeh_face.jpg",
+    "name": "Fatemeh Soltani, 18",
+    "text": "Stabbed by her father at the nail salon where she worked.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p21.jpg",
+    "text": "I need to get my nails done",
+    "fy": 0.3,
+    "fit": true
+   },
+   "bottom": {
+    "img": "iran/F3_fatemeh_face.jpg",
+    "name": "Fatemeh Soltani, 18",
+    "text": "Stabbed by her father at the nail salon where she worked.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 1.6
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p18.jpg",
+    "text": "my mom keeps calling to check where I am",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+    "name": "Nika Shakarami, 16",
+    "text": "She went to a protest and never came home. Her family learned she was dead ten days later.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p20.jpg",
+    "text": "my mom keeps calling to check where I am",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+    "name": "Nika Shakarami, 16",
+    "text": "She went to a protest and never came home. Her family learned she was dead ten days later.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "text": "I don't feel like going to rehearsal",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/K2_sarina_esmailzadeh_16_FAIRUSE.jpg",
+    "name": "Sarina Esmailzadeh, 16",
+    "text": "Died from baton blows by security forces at a protest.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p01.jpg",
+    "text": "I don't feel like going to rehearsal",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/K2_sarina_esmailzadeh_16_FAIRUSE.jpg",
+    "name": "Sarina Esmailzadeh, 16",
+    "text": "Died from baton blows by security forces at a protest.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p05.jpg",
+    "text": "I don't feel like going out tonight",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/K3_hadis_najafi_FAIRUSE.png",
+    "name": "Hadis Najafi",
+    "text": "She went out to protest. She was shot with birdshot in Karaj.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "tal/22_mt_coachella_clean.jpg",
+    "text": "I don't feel like going out tonight",
+    "fy": 0.3
+   },
+   "bottom": {
+    "img": "iran/K3_hadis_najafi_FAIRUSE.png",
+    "name": "Hadis Najafi",
+    "text": "She went out to protest. She was shot with birdshot in Karaj.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "text": "I'll call my mom back later",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/K4_minoo_majidi_62_FAIRUSE.jpg",
+    "name": "Minoo Majidi, 62",
+    "text": "Killed at a protest in Kermanshah.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p20.jpg",
+    "text": "I'll call my mom back later",
+    "fy": 0.3,
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/K4_minoo_majidi_62_FAIRUSE.jpg",
+    "name": "Minoo Majidi, 62",
+    "text": "Killed at a protest in Kermanshah.",
+    "fy": 0.35,
+    "fx": 0.5,
+    "fit": true,
+    "maxs": 2.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "name": "mont-jordan-petra-no-tourists",
+ "frame_io_name": "POV THE WONDER OF THE WORLD WITH NO TOURISTS.mp4",
+ "title_lines": [
+  "POV: you visit one of the 7 wonders",
+  "of the world with no tourists"
+ ],
+ "title_y": 380,
+ "beats": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012041.MP4",
+   "in": 0.2,
+   "hb": 6,
+   "why": "HOOK: Tal (red shirt, confirmed) selfie at the Treasury, empty plaza"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0063.MP4",
+   "in": 6,
+   "hb": 3,
+   "why": "Sony: Treasury columns, close, no people",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0066.MP4",
+   "in": 30,
+   "hb": 3,
+   "why": "Sony: Treasury wide, near empty",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0078.MP4",
+   "in": 4,
+   "hb": 2,
+   "why": "Sony: the Siq, empty",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0064.MP4",
+   "in": 15,
+   "hb": 3,
+   "why": "Sony: Tal at the Treasury, nearly empty plaza",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012018.MP4",
+   "in": 18,
+   "hb": 3,
+   "why": "Siq, Tal small between the walls"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0067.MP4",
+   "in": 38,
+   "hb": 3,
+   "why": "Sony: Tal waving the Jordan flag at the Treasury",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012029.MP4",
+   "in": 8,
+   "hb": 3,
+   "why": "Tal walks up to the Treasury"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0079.MP4",
+   "in": 3,
+   "hb": 2,
+   "why": "Sony: Siq tunnel looking up (dark, dry-run luma decides)",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012022.MP4",
+   "in": 20,
+   "hb": 3,
+   "why": "Siq rim, Tal small on the rocks"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012037.MP4",
+   "in": 40,
+   "hb": 2,
+   "why": "empty valley, Tal tiny"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/sony clips/C0066.MP4",
+   "in": 80,
+   "hb": 3,
+   "why": "Sony: Treasury wide again, other part of the take",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012031.MP4",
+   "in": 22,
+   "hb": 5,
+   "why": "END: Tal at the Treasury columns"
+  }
+ ],
+ "bpm": 100,
+ "song_ref": "C-0yIm-ykQo",
+ "song_start": 0.26,
+ "song_file": "assets/references/C-0yIm-ykQo/song-from-0.26.m4a",
+ "music": {
+  "mood": "C-0y own song, already cut at its 0.26 s grid offset",
+  "bpm": 100,
+  "note": "half-beat 0.30 s = 9 frames; lay from t=0 with refsong.sh (the file is pre-trimmed)"
+ },
+ "references_used": [
+  "C-0yIm-ykQo",
+  "DCJ9miNxCxz",
+  "DH579seyGPO"
+ ],
+ "format": "formats/aesthetic-beat-montage.md",
+ "title_hold": 3.6,
+ "flag": "none",
+ "look": "A",
+ "superseded": "replaces mont-jordan-aesthetic (split by Tal 2026-11-12)"
+}

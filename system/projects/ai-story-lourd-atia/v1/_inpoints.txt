@@ -1,0 +1,6 @@
+ 13.09 src/c_rail.mp4         in 0.300 out 1.280 file 3.93s  hard changes at file t [0.267, 0.867, 0.9, 0.933, 1.233, 1.267]
+ 30.74 src/m_amb.mp4          in 0.200 out 0.960 file 1.33s  hard changes at file t [0.833, 0.867]
+ 31.50 src/m_vest.mp4         in 0.300 out 0.960 file 1.67s  hard changes at file t [0.267, 0.367, 0.4]
+ 50.78 src/h_teach.mp4        in 0.100 out 2.120 file 2.33s  hard changes at file t [1.733]
+ 59.42 src/c_ldn.mp4          in 1.600 out 2.520 file 4.03s  hard changes at file t [1.567, 1.6, 1.633, 1.667, 1.7, 1.733, 1.8]
+checked; flagged 5

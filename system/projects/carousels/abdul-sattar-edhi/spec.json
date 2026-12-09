@@ -1,0 +1,52 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/edhi-portrait-hussain.jpg",
+   "pos": "50% 30%",
+   "kicker": "A humble man's story",
+   "head": "He bought one ambulance in 1957.\n[It became a fleet of 1,500]",
+   "body": "*Abdul Sattar Edhi* founded Pakistan's biggest charity. He wore plain black clothes, and when he died in 2016 the country gave him a [state funeral].",
+   "credit": "Undated portrait · Hussain, CC BY-SA 3.0"
+  },
+  {
+   "photo": "photos/edhi-ambulance-asif-hassan-2016.jpg",
+   "pos": "40% 55%",
+   "kicker": "The beginning",
+   "head": "He moved to Karachi in 1947.\n[In 1951 he opened a free clinic]",
+   "body": "Born in Gujarat, *Edhi* moved to Pakistan in 1947. He opened a free dispensary in [1951] and bought his first ambulance in 1957. Today over 1,500 serve.",
+   "credit": "An Edhi ambulance, Karachi, Feb. 2016 (Edhi is aboard, per the caption) · Asif Hassan, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/edhi-bilquis-afp-2004.jpg",
+   "pos": "35% 30%",
+   "kicker": "A partner",
+   "head": "A nurse joined his mission and became his wife.\n[Her name was Bilquis]",
+   "body": "*Bilquis* worked at his dispensary and they married in the mid-1960s. She later ran the maternity home and arranged [adoptions] for the babies.",
+   "credit": "Edhi and Bilquis in a 2004 interview · Aamir Qureshi / AFP via NPR"
+  },
+  {
+   "photo": "photos/edhi-with-girls-ap.jpg",
+   "pos": "25% 30%",
+   "kicker": "The children",
+   "head": "He put cradles outside his centres for abandoned babies.\n[Over 20,000 were rescued]",
+   "body": "The foundation says it has rescued [more than 20,000] abandoned infants, and many were placed with new families. Edhi often shared meals with children in his shelters.",
+   "credit": "Edhi (left) with children at a shelter, undated · Shakil Adil / AP via NPR"
+  },
+  {
+   "photo": "photos/geeta-edhi-officials-pib-2015.jpg",
+   "fit": "group",
+   "top": "10%",
+   "kicker": "A girl far from home",
+   "head": "A deaf Indian girl found a home with his family.\n[Then they helped her go home]",
+   "body": "Found alone near the border at about 11, she was raised by the Edhi Foundation, which named her *Geeta*. She flew home to India in [October 2015].",
+   "credit": "Geeta (left) with Edhi Foundation members and India's president, Oct. 2015 · President's Secretariat, GODL-India"
+  },
+  {
+   "final": true,
+   "head": "He lived\nfor strangers.\n[They mourned him.]",
+   "size": 150,
+   "body": "Abdul Sattar Edhi died on 8 July 2016, aged 88. Pakistan gave him a state funeral with a 19-gun salute."
+  }
+ ]
+}

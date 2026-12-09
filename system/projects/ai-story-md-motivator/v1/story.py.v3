@@ -1,0 +1,114 @@
+# MD Motivator (Zachery Dereniowski) - AI creator explainer, V1, 2026-12-05. Tal: "a high quality AI explainer video ... about MD
+# Motivator ... similar to ... all the AI explainer videos that you've studied" (look E, @theobsession person-explainer: his own
+# clips + literal B-roll + proof screens + his real voice on the turns). Research + sources: A:/CLAUDE WORK/mdmotivator/RESEARCH.md,
+# clips.md; fact ledger: script.md. Avoided (RESEARCH.md): the Tory Lanez call, the 2021 vaccination hug videos, his darkest Divot
+# passage, the conflicting $5M/$10M money claims. Look: Tal's Arno captions (middle of frame), blurred strips over his own burned captions.
+M = "A:/CLAUDE WORK/mdmotivator/"
+CL, BI, LG = M + "clips/", M + "bites/", M + "long/"
+MAURY_LO = LG + "1HTp8woprck.mp4"           # On Par with Maury Povich, 2025-08-25 (480p full)
+_BLN = [0]
+def BL(y0, h, extra=""):          # blur his own burned-in caption strip (y0, h as fractions of height) so only our caption reads
+    _BLN[0] += 1; n = _BLN[0]          # unique pad labels, so two strips can chain in one filter
+    s = f"split[a{n}][b{n}];[b{n}]crop=iw:ih*{h}:0:ih*{y0},gblur=sigma=22:steps=2[c{n}];[a{n}][c{n}]overlay=0:main_h*{y0}"
+    return (extra + "," + s) if extra else s
+MAURY_HI = "crop=608:1080:796:0"           # 1080p Maury sections: his face at ~57% of width
+MAURY_BAND = "crop=640:480:167:0"          # 480p full episode, 4:3 around him (band mode)
+LOOK = "deploy"
+# V3 (Tal 2026-12-05: "start with the 30 seconds where he's speaking about that ... then that's MD Motivator ... then explain how
+# he got millions of views ... like the other AI videos you've seen, especially Deploy"). Full recipe from formats/ai-explainer.md:
+# cold open on his own voice, music silent until the name reveal (boom + drop-in), word-on-the-word captions with blur-in, red
+# word cards on the turns, counters in the caption slot over the famous clips with a sub-drop each, a music cut before the ending.
+NO_GLOW = True
+CAPLOOK = "obsession"
+CAPBLUR = True
+VOICE = "JBFqnCBsd6RMkjVDRZzb"      # George
+SPEED = 1.1
+L = [("n1", "That's Zach. Today, ten million people follow him as MD Motivator."),
+     ("n2", "So how did a med student, crying in the rain, get here?"),
+     ("n3", "That night, he went home and posted a TikTok, hoping to find one friend."),
+     ("n4", "A year later, he quit medical school, moved into his parents' basement, and stood outside a mall, blindfolded, with a sign: hug me."),
+     ("n5", "Then a viewer handed him a hundred dollars, and said: give it to someone."),
+     ("n6", "That became the formula. He plays the one in need. Whoever helps him, he pays back many times over."),
+     ("n7", "A kid's chocolate box."),
+     ("n8", "A thousand-dollar pizza."),
+     ("n9", "A homeless man's bike."),
+     ("n10", "But he never found the two women from that night."),
+     ("n11", "They have no idea what they started.")]
+MH = BI + "maury_140-210.mp4"
+ON = {"c1": (MH, [(18.46, 21.05)], (18.46, 21.05), MAURY_HI),          # "So I went for a walk down by the Sydney Opera House."
+      "c2": (MH, [(26.50, 37.05)], (26.50, 37.05), MAURY_HI),          # "But it was the middle of the night. It was raining one night. I just sat down and just released and let myself feel and these two women walked by and they saw me sitting there in the wet cement crying"
+      "c3": (MH, [(48.10, 50.40)], (48.10, 50.40), MAURY_HI),          # "and then what they did in that moment changed my life forever"
+      "c4": (MH, [(52.65, 62.50)], (52.65, 62.50), MAURY_HI),          # "they gave me a big hug and they sat on the wet cement and listened to a stranger for 30 minutes and I never forgot how good it felt to feel seen and to feel heard."
+      "b1": (MAURY_LO, [(413.46, 417.05)], (413.46, 417.05), MAURY_BAND),          # the 1080p section file has only 6.4 s of picture - full 480p episode, band mode   # "I had 20 million views the first video overnight, but it wasn't about the views."
+      "m4": (CL + "STBoQf5kBEQ.mp4", [(19.68, 23.77)], (19.68, 23.77), BL(0.63, 0.10)),     # "So I took his hundred bucks and then I gave it away."
+      "m5": (MAURY_LO, [(272.26, 277.85)], (272.26, 277.85), MAURY_BAND)}  # "I've never reconnected with those two women that night. They had no idea what they were doing."
+BITELANG = {}
+CLIPS = {"aiden": (CL + "tB5oys5uHBA.mp4", 18.6, 23.4, 1.0, BL(0.50, 0.16)),          # 171.3M views: Aiden and the chocolate box
+         "candle": (CL + "Phhr9k84ics.mp4", 0.4, 5.4, 1.0, BL(0.17, 0.10)),           # 2021, the early him, to camera
+         "hugme": (CL + "lyykM2U7kP0.mp4", 0.0, 1.95, 1.0),                         # blindfolded, the HUG ME sign
+         "rainsign": (CL + "Pflqj88BrzI.mp4", 0.5, 6.5, 1.0, BL(0.17, 0.13)),         # the origin format: night, rain, cardboard sign
+         "pizza": (CL + "LFm6_cQ4j1E.mp4", 0.0, 3.4, 1.0, BL(0.58, 0.12)),            # 140.1M
+         "bike": (CL + "IsfcSvnjekc.mp4", 44.9, 48.4, 1.0, BL(0.58, 0.11)),           # 76.7M
+         "michael": (CL + "CcyT0e_lYrb.mp4", 38.2, 43.4, 1.0, BL(0.61, 0.12)),        # Michael, Harlem
+         "stage": (CL + "STBoQf5kBEQ.mp4", 0.2, 4.6, 1.0, BL(0.63, 0.10, BL(0.52, 0.11, BL(0.0, 0.14)))),
+         "dollar": (CL + "dk_2oZwEiSM.mp4", 2.0, 8.0, 1.0, BL(0.60, 0.13)),           # 25.4M: "Looks like you dropped $20"
+         "taco": (CL + "6EFPKUENRMs.mp4", 30.0, 36.0, 1.0, BL(0.52, 0.12)),           # 95.9M: the taco-stand family
+         "brienna": (CL + "DOkA3FmgMQH.mp4", 96.0, 102.0, 1.0, BL(0.56, 0.10)),       # Brienna gives him her blanket (8.5M likes)
+         "kygo": (CL + "DdbdeE_KjQ2.mp4", 96.0, 101.0, 1.0, BL(0.53, 0.10)),          # Roberto + Kygo birthday cake (44.6M views)
+         "profile": ("md_profile.mp4", 0, 3.2, 1.0)}
+SEQ = [("c1", .05), ("c2", .05), ("c3", .05), ("c4", .35), ("n1", .15), ("n2", .25), ("n3", .15), ("n4", .15), ("b1", .25),
+       ("n5", .15), ("m4", .25), ("n6", .15), ("n7", .05), ("n8", .05), ("n9", .30), ("n10", .15), ("m5", .25), ("n11", .30)]
+WHO = {"c1": "ZACH DERENIOWSKI &middot; MD MOTIVATOR", "m4": "1 BILLION FOLLOWERS SUMMIT"}
+TEXT = {
+    "c1": "So I went for a walk | down by the *Sydney Opera House.",
+    "c2": "But it was | the middle of the night. | It was *raining. | I just sat down | and just released | and let myself feel, | and these *two women | walked by | and they saw me | sitting there | in the wet cement | *crying.",
+    "c3": "And then what they did | in that moment | changed my life *forever.",
+    "c4": "They gave me | a big *hug, | and they sat | on the wet cement | and listened to a stranger | for *30 minutes. | And I never forgot | how good it felt | to feel seen | and to feel *heard.",
+    "n1": "That&rsquo;s Zach. | Today, | ten million people | follow him | as *MD Motivator.",
+    "n2": "So how did | a med student, | crying in the rain, | get *here?",
+    "n3": "That night, | he went home | and posted a TikTok, | hoping to find | *one friend.",
+    "n4": "A year later, | he quit | *medical school, | moved into | his parents&rsquo; basement, | and stood outside a mall, | blindfolded, | with a sign: | *hug me.",
+    "b1": "I had *20 million views | the first video | overnight, | but it wasn&rsquo;t | about the views.",
+    "n5": "Then a viewer | handed him | a *hundred dollars, | and said: | give it to someone.",
+    "m4": "So I took | his hundred bucks | and then I *gave it away.",
+    "n6": "That became | the *formula. | He plays | the one in need. | Whoever helps him, | he pays back | many times *over.",
+    "n7": "A kid&rsquo;s | chocolate box.",
+    "n8": "A thousand-dollar | pizza.",
+    "n9": "A homeless man&rsquo;s | bike.",
+    "n10": "But he never found | the *two women | from that night.",
+    "m5": "I&rsquo;ve never reconnected | with those two women | that night. | They had no idea | what they were *doing.",
+    "n11": "They have | no idea | what they *started.",
+}
+CREDIT = {"X": "", "V": ""}
+MP = "ON PAR WITH MAURY POVICH"
+BITECREDIT = {"c1": MP, "c2": MP, "c3": MP, "c4": MP, "b1": MP, "m4": "1 BILLION FOLLOWERS SUMMIT", "m5": MP}
+MD = "@MDMOTIVATOR"
+PC = {"paper.jpg": "", "g_online.jpg": "AI IMAGE", "g_knee.jpg": "AI IMAGE", "g_rain.jpg": "AI IMAGE", "g_cement.jpg": "AI IMAGE"}
+for c_, cr_ in [("aiden", MD + " &middot; 171M VIEWS"), ("candle", MD + ", 2021"), ("hugme", MD), ("rainsign", MD + ", 2021"), ("pizza", MD + " &middot; 140M VIEWS"),
+                ("bike", MD + " &middot; 76M VIEWS"), ("michael", MD + " &middot; HARLEM, 2022"), ("stage", "1 BILLION FOLLOWERS SUMMIT"),
+                ("dollar", MD + ", 2021"), ("taco", MD + " &middot; 96M VIEWS"), ("brienna", MD + ", 2025"), ("kygo", MD + ", 2026"), ("profile", "")]:
+    PC[f"{c_}.mp4@0"] = cr_
+PLAN = [
+    ("c1", [(1, "V", "b_c1_0.mp4@0", 50, "")]),
+    ("c2", [(-2.6, "V", "b_c2_0.mp4@0", 50, ""), (-2.4, "P", "g_rain.jpg", 50, ""), (-2.8, "V", "b_c2_0.mp4@5.0", 50, ""), (1, "P", "g_cement.jpg", 50, "")]),
+    ("c3", [(1, "V", "b_c3_0.mp4@0", 50, "")]),
+    ("c4", [(-3.2, "V", "b_c4_0.mp4@0", 50, ""), (-2.6, "P", "g_rain.jpg", 50, "z1.5"), (1, "V", "b_c4_0.mp4@5.8", 50, "")]),
+    ("n1", [(.35, "V", "b_c4_0.mp4@9.2", 50, ""), (.65, "V", "profile.mp4@0", 50, "nocap")]),
+    ("n2", [(.5, "P", "g_rain.jpg", 50, ""), (.5, "V", "aiden.mp4@0", 50, "")]),
+    ("n3", [(-0.9, "P", "paper.jpg", 50, "wcard:red:That_night"), (.5, "V", "candle.mp4@0", 50, ""), (.5, "V", "candle.mp4@2.6", 50, "")]),
+    ("n4", [(-0.9, "P", "paper.jpg", 50, "wcard:red:A_year_later"), (.34, "P", "g_online.jpg", 50, ""), (.33, "V", "rainsign.mp4@3.0", 50, ""), (.33, "V", "hugme.mp4@0", 50, "")]),
+    ("b1", [(1, "V", "b_b1_0.mp4@0", "band", "")]),
+    ("n5", [(.5, "V", "stage.mp4@0", 50, ""), (.5, "V", "dollar.mp4@3.0", 50, "")]),
+    ("m4", [(1, "V", "b_m4_0.mp4@0", 50, "")]),
+    ("n6", [(.25, "V", "rainsign.mp4@0", 50, ""), (.25, "V", "dollar.mp4@0", 50, ""), (.25, "V", "brienna.mp4@0", 50, ""), (.25, "V", "taco.mp4@0", 50, "")]),
+    ("n7", [(1, "V", "aiden.mp4@1.0", 50, "count:cap||0..171,000,000|_views")]),
+    ("n8", [(1, "V", "pizza.mp4@0", 50, "count:cap||0..140,000,000|_views")]),
+    ("n9", [(.5, "V", "bike.mp4@0", 50, "count:cap||0..76,000,000|_views"), (.5, "V", "kygo.mp4@0", 50, "")]),
+    ("n10", [(.5, "P", "g_rain.jpg", 50, ""), (.5, "P", "g_cement.jpg", 50, "")]),
+    ("m5", [(1, "V", "b_m5_0.mp4@0", "band", "")]),
+    ("n11", [(.5, "V", "michael.mp4@1.5", 50, ""), (.5, "V", "aiden.mp4@2.4", 50, "")]),
+    ("end", [(1, "V", "aiden.mp4@3.0", 50, "")]),
+]
+MUSIC_CUES = [("cut", 0.0), ("return", "n1", 0), ("boom", "n1"), ("level", "n6", -3), ("level", "n7", 0), ("gap", "n10", 0.4), ("cut", "m5"), ("return", "n11", 0)]
+MUSIC_AUTO = True
+GEO = {}

@@ -1,0 +1,184 @@
+{
+ "name": "interaction-he-stopped",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Walking the Sahara with his thumb out, a military car goes by, then a truck stops far up the road and he runs for it. The driver says yalla.",
+ "title": "Hitchhiking in the Sahara Desert gone wrong 🇲🇷",
+ "title_lines": [
+  "Hitchhiking in the Sahara",
+  "Desert gone wrong"
+ ],
+ "title_options": [
+  "pov: you hitchhike across the Sahara on foot 🇲🇷",
+  "Guys, I think he stopped for me 🇲🇷",
+  "whoever picks me up will pick me up 🇲🇷"
+ ],
+ "post_caption": "Whoever picks me up will pick me up.",
+ "flag": "mauritania",
+ "src": {
+  "219": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_115226_00_219/VID_20250312_115226_00_219.mp4",
+  "227": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_124250_00_227/VID_20250312_124250_00_227.mp4",
+  "230": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_125100_00_230/VID_20250312_125100_00_230.mp4",
+  "231": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_125126_00_231/VID_20250312_125126_00_231.mp4",
+  "232": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_125200_00_232/VID_20250312_125200_00_232.mp4",
+  "234": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_125516_00_234/VID_20250312_125516_00_234.mp4",
+  "237": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_141020_00_237/VID_20250312_141020_00_237.mp4"
+ },
+ "beats": [
+  {
+   "clip": "219",
+   "in": 0.92,
+   "out": 11.6,
+   "why": "the idea, walking, thumb out",
+   "say": [
+    "I love the fact that I can say",
+    "I'm just like walking through\nthe Sahara Desert right now",
+    "with no plan and just\nputting my finger out",
+    "and whoever picks me up\nwill pick me up",
+    "and I'll go with them\nwherever they go"
+   ]
+  },
+  {
+   "clip": "227",
+   "in": 0.45,
+   "out": 2.7,
+   "why": "a car coming",
+   "say": [
+    "All right, let's hope\nthis car stops"
+   ]
+  },
+  {
+   "clip": "227",
+   "in": 8.85,
+   "out": 12.6,
+   "why": "it does not",
+   "say": [
+    "Oh, nope",
+    "Military car",
+    "That cannot pick me up"
+   ]
+  },
+  {
+   "clip": "227",
+   "in": 17.3,
+   "out": 21.0,
+   "why": "waiting",
+   "say": [
+    "This is crazy",
+    "Okay, we got another\ncar coming soon"
+   ]
+  },
+  {
+   "clip": "230",
+   "in": 10.55,
+   "out": 16.2,
+   "why": "the turn, the run. Stops before the swear",
+   "say": [
+    "Guys, I think he stopped for me",
+    "No way",
+    "He's all the way up there",
+    "He stopped",
+    "I'm running up there now",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "231",
+   "in": 0.3,
+   "out": 4.0,
+   "why": "running, breath",
+   "say": [
+    "Let's go",
+    "Gonna make it to him"
+   ]
+  },
+  {
+   "clip": "232",
+   "in": 1.2,
+   "out": 3.95,
+   "why": "reaches the truck",
+   "say": [
+    "Let's see if this guy is going\nto where I need to go"
+   ]
+  },
+  {
+   "clip": "232",
+   "in": 14.2,
+   "out": 24.9,
+   "nocap": true,
+   "why": "the ask, looking up at the cab, and the yes"
+  },
+  {
+   "clip": "234",
+   "in": 1.7,
+   "out": 4.1,
+   "why": "both men in the cab",
+   "say": [
+    "All right, we're in the car right now",
+    "We're heading down there"
+   ]
+  },
+  {
+   "clip": "237",
+   "in": 0.0,
+   "out": 8.9,
+   "why": "his arm out of the white cab in the Sahara, end",
+   "say": [
+    "I'm hitchhiking right now in\nthe middle of the Sahara Desert",
+    "with a local truck driver",
+    "~and where I am",
+    "Let's go",
+    "~and take this place out"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "232",
+   "t0": 14.3,
+   "t1": 15.9,
+   "text": "Salam alaikum"
+  },
+  {
+   "clip": "232",
+   "t0": 15.9,
+   "t1": 16.7,
+   "text": "How are you?"
+  },
+  {
+   "clip": "232",
+   "t0": 17.4,
+   "t1": 18.3,
+   "text": "Nouakchott?"
+  },
+  {
+   "clip": "232",
+   "t0": 18.3,
+   "t1": 19.2,
+   "text": "Yes"
+  },
+  {
+   "clip": "232",
+   "t0": 19.3,
+   "t1": 20.2,
+   "text": "Nouakchott?"
+  },
+  {
+   "clip": "232",
+   "t0": 20.3,
+   "t1": 21.2,
+   "text": "Yes"
+  },
+  {
+   "clip": "232",
+   "t0": 23.8,
+   "t1": 24.7,
+   "text": "Yalla"
+  }
+ ],
+ "title_old": "pov: you hitchhike across the Sahara on foot 🇲🇷"
+}

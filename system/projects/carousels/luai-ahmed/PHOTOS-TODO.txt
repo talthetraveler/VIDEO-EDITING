@@ -1,0 +1,5 @@
+Wikimedia returned HTTP 429 for every attempt (IP rate limit, other agents running). Fetch later, one at a time, with the honest UA:
+ curl -A "SocialAccordsCarousel/1.0 (research)" -o photos/luai-commons-bulletin-2022.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Luai_Ahmed.jpg/960px-Luai_Ahmed.jpg
+ (wait 10+ s)
+ curl -A "SocialAccordsCarousel/1.0 (research)" -o photos/luai-commons-augustsson.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Luai_Ahmed2.jpg/960px-Luai_Ahmed2.jpg
+Then run `file` and look at both: if they are near-identical to each other or to luai-jpost-wikimedia-577891.jpg, drop one slide (spec slides 2/3).

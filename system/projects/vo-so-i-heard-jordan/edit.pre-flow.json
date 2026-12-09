@@ -1,0 +1,563 @@
+{
+ "name": "vo-so-i-heard-jordan",
+ "reference": "DfLPPSOAlUv (Alex Page, Timor-Leste, 166.9 s) - skills/tal-video-editor/formats/ig-refs-2026-11-17.md section Q",
+ "text": "So I heard that apparently, if you try to skate across Jordan with zero dollars, and a friend you've met three or four times, you'll message a hundred hotels, and exactly one says yes. It's a hundred and twenty miles away. So you stick out your thumb. A semi truck takes you ten kilometers, then the police pick you up. By sunset, nobody is stopping, and the free hotel is still very far away. Then a family squeezes you into their van, skateboards on your laps, their friends drive you on, and buy you shawarma, drinks and candy. It's now nine at night. So you flag down a truck to the Dead Sea, and the driver turns out to move race cars. So instead of the beach, you end up where the Middle East championship keeps its rally cars. You ask for a ride in one, and somehow, you get it. A driver called Mohammed goes full speed, brakes, then full speed again, just to show you what it can do. This seems like a great night, until you remember you still have nowhere to sleep. A stranger drives you down to the beach, pulls into a hotel, and you think this is it, until he decides you're smoking hookah with his friends instead. So Google Translate does the talking. You ask one of them to host you for the night. He can't. So at eleven at night, you climb down a dark hill toward the sea, and find your bed. In the middle of the night, you wake up freezing, and a man who checks the beach for people in trouble helps you start a fire. Unfortunately, a group nearby keeps shouting, so you barely sleep. In the morning, you make an important discovery. The beach is basically a hill, and you slept way up on it. But you're at the lowest point on earth, so you float in the Dead Sea anyway, and come out covered in mud. Two days in, you finally admit the skateboards have mostly been luggage. So you throw them in the back of a pickup, heading for Petra, and the driver pops his head out the window. Just like that, you have a new side quest. And somewhere on that road, you realise the best thing in Jordan was never Petra. Jordan, where if you act human, everybody's family.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 3,
+ "cap_size": 46,
+ "cap_y": 1250,
+ "cap_stroke": 2,
+ "breaths": {},
+ "tail": 0.9,
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "the police pick you up.",
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4156.mov",
+   "in": 1.8,
+   "dur": 3.15,
+   "why": "LIVE 1: Dale in the police car (Groq 1.84-4.94): 'We got picked up by a police, but it's a good police.' Cut before 'so it's going'",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 2.46,
+     "text": "We got picked up by a police,"
+    },
+    {
+     "t0": 2.46,
+     "t1": 3.12,
+     "text": "but it's a good police."
+    }
+   ]
+  },
+  {
+   "after": "drinks and candy.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011846.MP4",
+   "in": 19.84,
+   "dur": 3.2,
+   "why": "LIVE 2: Tal at the night roadside after the drop-off (Groq re-run 19.90-22.98). Starts after Dale's 'listen, listen' (ends 19.84)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.26,
+     "text": "I got 0% battery,"
+    },
+    {
+     "t0": 1.26,
+     "t1": 2.18,
+     "text": "but we're down to sleep anywhere."
+    },
+    {
+     "t0": 2.18,
+     "t1": 3.16,
+     "text": "At least we have food."
+    }
+   ]
+  },
+  {
+   "after": "keeps its rally cars.",
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9886.MOV",
+   "in": 0.0,
+   "dur": 1.6,
+   "why": "LIVE 3a: Tal off camera, POV at the lit rally tents (Groq 0.00-1.54)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.58,
+     "text": "I don't even know how I arrived here."
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9886.MOV",
+   "in": 3.34,
+   "dur": 1.1,
+   "post": 0.15,
+   "why": "LIVE 3b: same clip, 'Crazy side quest.' (Groq 3.40-4.94; the 1.9 s of silence between is skipped)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.08,
+     "text": "Crazy side quest."
+    }
+   ]
+  },
+  {
+   "after": "what it can do.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011862.MP4",
+   "in": 11.32,
+   "dur": 2.92,
+   "why": "LIVE 4: Tal right after the rally-car ride (Groq 11.38-14.20); the earlier 'insane' lines swear",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 0.76,
+     "text": "Shout out Jordan,"
+    },
+    {
+     "t0": 0.76,
+     "t1": 1.92,
+     "text": "crazy adventures always lead"
+    },
+    {
+     "t0": 1.92,
+     "t1": 2.9,
+     "text": "to the craziest things."
+    }
+   ]
+  },
+  {
+   "after": "his friends instead.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011871.MP4",
+   "in": 8.36,
+   "dur": 3.66,
+   "why": "LIVE 5 (sound only): Tal at the Dead Sea hookah (Groq 8.40-11.98). Picture = the host (IMG_4190): GX011871 measures luma 13-17. The clip's line at 57 s names a border: not used",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 2.14,
+     "text": "We don't speak Arabic."
+    },
+    {
+     "t0": 2.14,
+     "t1": 3.62,
+     "text": "They don't speak English."
+    }
+   ]
+  },
+  {
+   "after": "find your bed.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011881.MP4",
+   "in": 16.1,
+   "dur": 1.9,
+   "why": "LIVE 6 (sound only): Tal on the beach slope at 23:08 (Groq 16.12-17.94). Picture = the pillow on the dirt (IMG_9902); GX011881 measures luma 1-9",
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.07,
+     "text": "It ain't much, okay,"
+    },
+    {
+     "t0": 1.07,
+     "t1": 1.88,
+     "text": "but it's honest work."
+    }
+   ]
+  },
+  {
+   "after": "out the window.",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011899.MP4",
+   "in": 6.66,
+   "dur": 2.26,
+   "why": "LIVE 7: Tal in the truck bed (Groq 6.60-8.86)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 0.42,
+     "text": "and he's like,"
+    },
+    {
+     "t0": 0.42,
+     "t1": 2.22,
+     "text": "\"Come to my family's house.\""
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011905.MP4",
+   "in": 27.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "HOOK: Tal walking down the desert road toward camera, skateboard in hand (luma 113, small in frame, no readable lips)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011905.MP4",
+   "in": 22.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale skating away down the same road (luma 115)",
+   "at": "and a friend you've"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011828.MP4",
+   "in": 19.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the phone with the hotel messages, roadside (luma 110)",
+   "at": "you'll message a hundred"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9925.MOV",
+   "in": 11.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal from behind, thumb out, a long empty road (luma 167)",
+   "at": "It's a hundred and"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9871.MOV",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "trucks passing, their long shadows on the road (luma 124)",
+   "at": "So you stick out"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011829.MP4",
+   "in": 38.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the road from the truck cab (luma 98)",
+   "at": "A semi truck takes"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4156.mov",
+   "in": 1.8,
+   "why": "LIVE 1 sync, Dale on camera (luma 116-134)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9871.MOV",
+   "in": 13.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "sunset roadside, a truck going past, nobody stops (luma 98)",
+   "at": "By sunset"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9872.MOV",
+   "in": 21.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale squeezed into the van, skateboard on his lap, then the door closing (luma 96-149; checked 21.0-24.3: no child; the driver's child is at 25 s, never reached)",
+   "at": "Then a family squeezes"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0473.MOV",
+   "in": 29.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "night street, the friend walks them to the food place (luma 107)",
+   "at": "their friends drive you"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9954.MOV",
+   "in": 19.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the shawarma shop and the man serving (luma 106)",
+   "at": "and buy you shawarma"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011846.MP4",
+   "in": 19.84,
+   "why": "LIVE 2 sync, Tal on camera (luma 53-57)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9900.MOV",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale walking under the night lights (luma 49)",
+   "at": "It's now nine at"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9948.MOV",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a truck pulling up at night, headlights (luma 97)",
+   "at": "So you flag down"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4166.MOV",
+   "in": 4.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "lights streaking past from inside the truck that carries a race car (luma 163)",
+   "at": "and the driver turns"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9948.MOV",
+   "in": 24.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "rally cars on trailers in the lot (luma 60)",
+   "at": "So instead of the"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9888.MOV",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a rally car in its tent, sponsor livery (luma 53)",
+   "at": "where the Middle East"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9886.MOV",
+   "in": 0.0,
+   "why": "LIVE 3a, POV of the lit red rally tents (luma 105), Tal off camera"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9886.MOV",
+   "in": 3.3,
+   "why": "LIVE 3b, same POV"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9957.MOV",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale walking through the rally paddock at night (luma 65)",
+   "at": "You ask for a"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9888.MOV",
+   "in": 9.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the rally car close (luma 86)",
+   "at": "A driver called Mohammed"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011860.MP4",
+   "in": 119.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale yelling in the rally car's passenger seat beside the driver, roll cage overhead: the actual ride (luma 20-24, kept with the gfx flag so the dark pass doesn't drop it; FLAG for the look)",
+   "at": "goes full speed",
+   "gfx": true
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011862.MP4",
+   "in": 11.32,
+   "why": "LIVE 4 sync, Tal grinning (luma 57)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_9957.MOV",
+   "in": 24.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the paddock tents at night (luma 50)",
+   "at": "This seems like a"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9890.MOV",
+   "in": 4.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a driver's hands on the wheel, night road (luma 69)",
+   "at": "A stranger drives you"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4190.MOV",
+   "in": 11.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the host laughing by his gear at the beach wall (luma 56)",
+   "at": "until he decides"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4190.MOV",
+   "in": 23.0,
+   "why": "LIVE 5 sound over the host holding the hookah, JORDAN shirt (luma 61)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4190.MOV",
+   "in": 17.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "one of the hookah group, smiling in the back seat (luma 76; not speaking)",
+   "at": "So Google Translate does"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011872.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the man Tal asked to host them, smiling under a street light (luma 27, kept with the gfx flag; FLAG)",
+   "at": "You ask one of",
+   "gfx": true
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_4198.MOV",
+   "in": 59.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the dark slope lit by the phone (luma 52)",
+   "at": "So at eleven at"
+  },
+  {
+   "insert": 6,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9902.MOV",
+   "in": 13.6,
+   "why": "LIVE 6 sound over the pillow on the dirt (luma 96)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011888.MP4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale at first light, cold (luma 52)",
+   "at": "In the middle of"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011888.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale at first light, hand on his head (luma 53); the fire itself measures luma 4-7 and is not shown",
+   "at": "and a man who"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011886.MP4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal lying on the slope looking up, awake (luma 58)",
+   "at": "Unfortunately, a group nearby"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011890.MP4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "sunrise over the slope, a figure on the ridge (luma 105)",
+   "at": "In the morning"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011895.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "fisheye wide: the Dead Sea far below the slope (luma 125)",
+   "at": "The beach is basically"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9907.MOV",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Dead Sea shore, a camel walking past (luma 174)",
+   "at": "But you're at the"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011891.MP4",
+   "in": 118.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale floating in the Dead Sea at sunrise (luma 102)",
+   "at": "so you float in"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011895.MP4",
+   "in": 24.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "muddy feet and socks climbing (luma 106)",
+   "at": "and come out covered"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011898.MP4",
+   "in": 4.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the truck bed over the Dead Sea, their shadow (luma 137)",
+   "at": "Two days in"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011898.MP4",
+   "in": 74.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the pickup, a friend climbing in the back (luma 105)",
+   "at": "So you throw them"
+  },
+  {
+   "insert": 7,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011899.MP4",
+   "in": 6.66,
+   "why": "LIVE 7 sync, Tal in the truck bed (luma 113-116)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011899.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale grinning in the truck bed, Dead Sea behind (luma 129; face, not speaking)",
+   "at": "Just like that"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011905.MP4",
+   "in": 24.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Dale skating down the desert road toward Petra (luma 114)",
+   "at": "And somewhere on that"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9906.MOV",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "END: Dale with his arms out on the Dead Sea shore, wide, sharp, bright (luma 164)",
+   "at": "Jordan, where if"
+  }
+ ]
+}

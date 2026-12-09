@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/maryam-israelstory-banner.jpg",
+   "pos": "50% 25%",
+   "kicker": "Five years old",
+   "head": "She was five when her family fled Lebanon.\n[She thought it was for two weeks]",
+   "body": "*Maryam Younnes* was born in 1995 in Debel, a Christian village in southern Lebanon. Twenty-six years later, she still hopes to go back.",
+   "credit": "Later photograph, courtesy of Maryam Younnes · Israel Story"
+  },
+  {
+   "photo": "photos/maryam-childhood-dibil.jpg",
+   "pos": "50% 20%",
+   "kicker": "Debel",
+   "head": "She was born in a small Maronite village.\n[Her father led a South Lebanon Army unit]",
+   "body": "Her father, [Elias Younnes], was an SLA commander. She remembers studying in French in Debel, and the grandmother she left behind.",
+   "credit": "Childhood photo in Debel · courtesy of Maryam Younnes via Jerusalem Post"
+  },
+  {
+   "photo": "photos/maryam-jpost-with-father-elias.jpg",
+   "pos": "50% 30%",
+   "kicker": "May 2000",
+   "head": "Hezbollah called her father a traitor.\n[So the family left in May 2000]",
+   "body": "They stayed in a Tiberias hotel, then a hostel for [eight months]. Her grandmother and cousins stayed behind, and she could not legally speak to them again.",
+   "credit": "With her father Elias · courtesy of Maryam Younnes via Jerusalem Post"
+  },
+  {
+   "photo": "photos/maryam-jpost-today.jpg",
+   "pos": "50% 30%",
+   "kicker": "A new home",
+   "head": "She was the only Lebanese child in her school.\n[Teachers stepped in when she was bullied]",
+   "body": "In Ma'alot, classmates later asked her to bring Lebanese food. She says [\"I speak Hebrew better than Arabic.\"] She now studies at Bar-Ilan University.",
+   "credit": "Recent portrait, courtesy of Maryam Younnes via Jerusalem Post"
+  },
+  {
+   "final": true,
+   "head": "Home can\nbe two\n[places.]",
+   "size": 170,
+   "body": "Maryam Younnes calls herself Lebanese and Israeli. She hopes to someday split her time between both homes.\n\nShe has not yet been able to visit her father's grave."
+  }
+ ]
+}

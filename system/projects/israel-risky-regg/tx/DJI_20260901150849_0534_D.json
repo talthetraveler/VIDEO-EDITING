@@ -1,0 +1,1 @@
+{"task":"transcribe","language":"English","duration":7.125312512,"text":" Hmm.","words":[{"word":"Hmm.","start":0,"end":1.52}],"segments":[{"id":0,"seek":0,"start":0,"end":1.5,"text":" Hmm.","tokens":[50365,8239,13,50440],"temperature":0,"avg_logprob":-1.1546488,"compression_ratio":0.3846154,"no_speech_prob":0.42236328}],"x_groq":{"id":"req_01m8011650e6ksgrrbvv9pk7wc"}}

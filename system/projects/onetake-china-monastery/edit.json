@@ -1,0 +1,28 @@
+{
+ "name": "onetake-china-monastery",
+ "format": "no-money-interaction",
+ "reference": "DcWEs4Vu6TS",
+ "title": "I'm staying in a monastery on top of a mountain in China",
+ "title_lines": [
+  "I'm staying in a monastery on top",
+  "of a mountain in China"
+ ],
+ "title_style": "pill",
+ "title_y": 1380,
+ "title_hold": 0,
+ "flag": "china",
+ "post_caption": "Learning kung fu on top of a mountain in China.",
+ "src": {
+  "4116": "A:/COPY 12/china/iphone clips/IMG_4116.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4116",
+   "in": 0.0,
+   "out": 27.2,
+   "why": "ONE take, uncut: selfie at the temple door (thesis line), turns to the view, then pans off himself onto the river bends at sunset (payoff in frame). Ends 26.5-27.2 on the sharpest river frame, before the pan swings back to the roof and a stranger at 28.4.",
+   "say": ["I'm right now in a monastery on the top of a mountain in China learning kung fu with a sensei. Look at where I'm staying. Look at this view. This is one of the most beautiful places I've ever been to in my life. I mean, check out this view right in front of me."]
+  }
+ ],
+ "captions": []
+}

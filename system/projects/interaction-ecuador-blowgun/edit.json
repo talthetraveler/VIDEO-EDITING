@@ -1,0 +1,188 @@
+{
+ "name": "interaction-ecuador-blowgun",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "No shared language, one man laughing at another, and the payoff: Tal hits the fruit on his first try after the expert missed.",
+ "deint": true,
+ "title": "pov: a tribe leader teaches you the blowgun 🇪🇨",
+ "title_lines": [
+  "pov: a tribe leader teaches",
+  "you the blowgun"
+ ],
+ "title_options": [
+  "pov: a tribe leader teaches you the blowgun 🇪🇨",
+  "we don't speak the same language 🇪🇨",
+  "I hit it on my first try 🇪🇨"
+ ],
+ "post_caption": "We don't speak the same language.",
+ "flag": "ecuador",
+ "src": {
+  "00090": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+  "00091": "A:/COPY 12/Ecuador/sony videos/00091 (1).MTS",
+  "00097": "A:/COPY 12/Ecuador/sony videos/00097 (1).MTS",
+  "00098": "A:/COPY 12/Ecuador/sony videos/00098 (1).MTS",
+  "00099": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS"
+ },
+ "beats": [
+  {
+   "clip": "00090",
+   "in": 0.0,
+   "out": 19.7,
+   "why": "the two of them, sounds, his name, the laugh",
+   "say": [
+    "So right now I'm here",
+    "with one of the tribe leaders",
+    "We're just communicating",
+    "through, you know,\\nsome sounds and stuff",
+    "We don't speak the same language",
+    "He speaks the native language",
+    "~That's his name Minigwa"
+   ]
+  },
+  {
+   "clip": "00090",
+   "in": 20.5,
+   "out": 27.75,
+   "why": "what he is going to show me",
+   "say": [
+    "~And",
+    "Right now he's gonna show me",
+    "how he goes hunting for monkeys",
+    "He uses this thing",
+    "This right here is a stick",
+    "It's like a blowgun"
+   ]
+  },
+  {
+   "clip": "00091",
+   "in": 0.0,
+   "out": 7.6,
+   "why": "the darts, chest up",
+   "say": [
+    "So right now he's preparing",
+    "these darts that he makes",
+    "Everything he makes is natural",
+    "I mean, nothing from the city"
+   ]
+  },
+  {
+   "clip": "00091",
+   "in": 30.4,
+   "out": 38.3,
+   "why": "he shoots and misses, from behind, shoulders up",
+   "say": [
+    "Check it out",
+    "He's gonna hit the fruit",
+    "Oh, he missed",
+    "He missed"
+   ]
+  },
+  {
+   "clip": "00098",
+   "in": 0.0,
+   "out": 3.0,
+   "crop": [
+    1280,
+    720,
+    416,
+    0
+   ],
+   "why": "the grin, cropped above the waist",
+   "say": [
+    "Good, he hit it"
+   ]
+  },
+  {
+   "clip": "00098",
+   "in": 3.0,
+   "out": 12.2,
+   "why": "the dart in the fruit",
+   "say": [
+    "Wow, that's amazing",
+    "Look, goes right through that thing",
+    "So powerful",
+    "~just",
+    "just with a blow"
+   ]
+  },
+  {
+   "clip": "00097",
+   "in": 0.1,
+   "out": 3.95,
+   "crop": [
+    960,
+    440,
+    900,
+    0
+   ],
+   "why": "I'm gonna try it. Cropped hard: the raw frame is the elder from the waist down, and a young person enters left at 3 s",
+   "say": [
+    "I mean, this is the gun",
+    "they used to go hunting with",
+    "I'm gonna try it now"
+   ]
+  },
+  {
+   "clip": "00099",
+   "in": 47.0,
+   "out": 59.0,
+   "crop": [
+    960,
+    440,
+    100,
+    0
+   ],
+   "nocap": true,
+   "why": "the shot. Cropped above the waist, the raw frame shows him bare from behind",
+   "highpass": 0,
+   "denoise_note": "lighter after the word check: a line the final pass heard before was missed after the clean speech (2026-11-02)"
+  },
+  {
+   "clip": "00099",
+   "in": 59.0,
+   "out": 61.15,
+   "nocap": true,
+   "why": "first try, selfie"
+  }
+ ],
+ "fix": {
+  "That's his name, Minigwa": "That's his name",
+  "Alright": "All right"
+ },
+ "extra": [
+  {
+   "clip": "00090",
+   "t0": 17.65,
+   "t1": 19.3,
+   "text": "That's his name"
+  },
+  {
+   "clip": "00099",
+   "t0": 54.9,
+   "t1": 56.3,
+   "text": "No way"
+  },
+  {
+   "clip": "00099",
+   "t0": 57.65,
+   "t1": 59.35,
+   "text": "I hit it on my first try"
+  },
+  {
+   "clip": "00099",
+   "t0": 59.4,
+   "t1": 60.15,
+   "text": "No way"
+  },
+  {
+   "clip": "00099",
+   "t0": 60.2,
+   "t1": 60.9,
+   "text": "Oh my god"
+  }
+ ]
+}

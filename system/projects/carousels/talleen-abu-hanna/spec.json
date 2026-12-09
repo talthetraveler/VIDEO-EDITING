@@ -1,0 +1,68 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/crowning-hug.jpg",
+   "pos": "65% 35%",
+   "kicker": "A story of pride",
+   "head": "She grew up Christian Arab in Nazareth.\n[She became Miss Trans Israel]",
+   "body": "*Talleen Abu Hanna* won Israel's first Miss Trans pageant in 2016, at 21. Her story reaches from Nazareth to the streets of Tel Aviv Pride.",
+   "credit": "Photo: Reuters via CBS News, the night she won"
+  },
+  {
+   "photo": "photos/nazareth-basilica.jpg",
+   "pos": "50% 50%",
+   "kicker": "The beginning",
+   "head": "She was born in Nazareth\n[to a Catholic Arab family]",
+   "body": "*Talleen* was born in 1994, with two sisters. As a child she studied dance and theater.",
+   "credit": "Place photo, not of her · Basilica of the Annunciation, Nazareth · Miłośnik Podróży, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/nyfw-2016.jpg",
+   "pos": "45% 20%",
+   "kicker": "Finding herself",
+   "head": "At 14 she came out as a woman\n[and moved to Tel Aviv]",
+   "body": "Her father reacted angrily, and she has spoken of losing her family's acceptance. In Tel Aviv she found a community that supported her.",
+   "credit": "Later photograph, New York Fashion Week, Sept. 2016 · Jason Kempin/Getty Images via JTA"
+  },
+  {
+   "photo": "photos/crowning-wave.jpg",
+   "pos": "47% 0%",
+   "kicker": "The crown",
+   "head": "In 2016 she won\n[Miss Trans Israel]",
+   "body": "At Tel Aviv's Habima Theater she beat 11 other finalists in Israel's first transgender pageant, then flew to Barcelona to represent Israel.",
+   "credit": "Photo: AP via TIME, the night she won"
+  },
+  {
+   "photo": "photos/pageant-mic.jpg",
+   "pos": "50% 30%",
+   "kicker": "Her message",
+   "head": "She says she found peace\n[between her body and soul]",
+   "body": "Runner-up at Miss Trans Star International, she hoped her win would bring \"more openness towards trans people\" in Israel and beyond.",
+   "credit": "Photo from pageant night · Breaking News via JTA"
+  },
+  {
+   "photo": "photos/pride-2018.jpg",
+   "pos": "50% 55%",
+   "kicker": "Tel Aviv Pride",
+   "head": "Tel Aviv's Pride Parade\n[draws about 250,000 people]",
+   "body": "Tel Aviv, where she found acceptance, held its 20th Pride Parade in June 2018, up about 50,000 on the year before.",
+   "credit": "Tel Aviv Pride, June 8, 2018 · ZF.EMERALD, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/pride-2015.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "A city that welcomes",
+   "head": "Tel Aviv was once voted\n[the world's best gay city]",
+   "body": "In 2012 GayCities and American Airlines readers chose it, a title Israel's foreign ministry still cites. Families join the parade too.",
+   "credit": "Tel Aviv Pride, 2015 · GeorgeDement, CC BY-SA 2.0"
+  },
+  {
+   "final": true,
+   "head": "Home is\nwhere you\n[are free.]",
+   "size": 170,
+   "body": "From Nazareth to the Pride stage, Talleen found a place where she could be herself.\n\nShe hopes her story opens hearts everywhere."
+  }
+ ]
+}

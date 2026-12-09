@@ -1,0 +1,5 @@
+# DdzMIW5BTLq - T29 "I think meeting strangers is my life purpose" (preview)
+Reference: 13.53 s, 13 shots (cuts 1.6 2.4 2.97 3.63 4.33 4.97 5.8 6.7 7.93 9.0 9.6 10.77), small white two-line text held at ~30% (reference's own line was "don't ruin your beautiful soul to fit in an ugly society."; the queue words are used). Text: "I think meeting strangers / is my life purpose", bold 34 px, ~12-18% height.
+Song: not identified; reference audio baked in, full length, -14.1 LUFS, TP -4.4, 13.53 s.
+Shots (Tal with locals, 9 countries' worth): Vietnam lunch (hands/Tal partly in frame), Ecuador man selfie, Indonesia helmet selfie with a woman, Indonesia local man in hat, Cuba woman singing, Indonesia scooter, Laos boat, Cuba cocktail, Taiwan group at table, Philippines Tal smiling at the end (2.8 s).
+Flags: "I think meeting strangers is my life purpose" is a claim for Tal to approve. Shots 2 (0.57 s) and 9 sources are very short; one Taiwan shot (IMG_0173) was swapped in because the first pick was rotated sideways. Faces visible and no text on faces except where Tal is at the top of frame. No kids close. A TikTok-watermarked clip was rejected.

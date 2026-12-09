@@ -1,0 +1,54 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/stamp.jpg",
+   "pos": "50% 62%",
+   "kicker": "A story of persistence",
+   "head": "He lost his wife to a mountain.\n[So he cut a road through it]",
+   "body": "*Dashrath Manjhi* of Gehlaur, Bihar carved a path through a rocky ridge with a hammer and chisel, working for [22 years].",
+   "credit": "India Post commemorative stamp, 2016 · Government of India (GODL-India)"
+  },
+  {
+   "photo": "photos/gate.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "His village",
+   "head": "His village sat behind a hard ridge.\n[The nearest doctor was far away]",
+   "body": "Gehlaur in Bihar lay beyond a wall of rock. The town with a hospital was about [70 km] away by road.",
+   "credit": "Gate at Gehlaur, 2019 — a later photo · Sumita Roy Dutta, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/hills.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The loss",
+   "head": "His wife was badly hurt in 1959.\n[The nearest doctor was too far]",
+   "body": "Accounts differ on how *Falguni Devi* was injured. In 1960 he began chipping at the ridge so nobody else would face that journey.",
+   "credit": "The Gehlaur hills, a later photo · Neilsatyam, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/road.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The road",
+   "head": "He kept working until 1982.\n[Neighbours first called him a lunatic]",
+   "body": "The cut is about [110 m] long and 7.7 m deep. It shortened the trip between two blocks from [55 km to 15 km].",
+   "credit": "The road through the ridge, 2019 · Sumita Roy Dutta, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/statue.jpg",
+   "pos": "50% 22%",
+   "kicker": "Remembered",
+   "head": "He received a state funeral in 2007.\n[India later put him on a stamp]",
+   "body": "He died of cancer in New Delhi on [17 August 2007]. A memorial and statue now stand at Gehlaur, and a 2015 film told his story.",
+   "credit": "His statue at the Gehlaur memorial · Salil Kumar Mukherjee, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "One man\nwith one hammer\n[made a road.]",
+   "size": 150,
+   "body": "Grief turned into something others could walk on.\n\nHe never waited for permission to help."
+  }
+ ]
+}

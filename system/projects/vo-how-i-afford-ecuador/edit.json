@@ -1,0 +1,367 @@
+{
+ "name": "vo-how-i-afford-ecuador",
+ "reference": "Dfn3K0zgRcW (Torey JG, 'How do you afford to travel so much?'): G2 honest-answer story, the question on screen over the first shot, calm VO, encouraging close",
+ "text": "People always ask me how I afford to travel. Honestly? I trade videos. Here's one trip. That was Quito. Two weeks later, near a volcano, I had no bed, so I knocked on a hotel's door with an offer. Then every laundry place was closed, so I knocked on a stranger's door. In Baños, a company paid me for five minutes of drone footage. And on the coast, in Montañita, So no, I'm not rich. Some videos pay in cash, and some pay in pizza.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 46,
+ "cap_stroke": 3,
+ "cap_words": 4,
+ "hook": "How do you afford to travel?",
+ "hook_key": "AFFORD",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "breaths": {},
+ "tail": 7.75,
+ "pops": [],
+ "sfx": [],
+ "allow_short": true,
+ "inserts": [
+  {
+   "after": "Here's one trip",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5488.MP4",
+   "in": 0.15,
+   "dur": 8.5,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.7,
+     "text": "All right, so I just got into Ecuador"
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.6,
+     "text": "I literally booked the flight today in the morning"
+    },
+    {
+     "t0": 3.6,
+     "t1": 4.85,
+     "text": "I had zero plan"
+    },
+    {
+     "t0": 4.85,
+     "t1": 6.8,
+     "text": "I ended up speaking to a hostel"
+    },
+    {
+     "t0": 6.9,
+     "t1": 8.45,
+     "text": "They hooked me up with a room"
+    }
+   ],
+   "why": "LIVE 1: just landed in Ecuador, 2024-06-09 (Groq 0.20-8.60)"
+  },
+  {
+   "after": "a hotel's door with an offer",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6540.MP4",
+   "in": 0.0,
+   "dur": 5.6,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.4,
+     "text": "Got my place to stay tonight"
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.3,
+     "text": "I'm sleeping here"
+    },
+    {
+     "t0": 2.82,
+     "t1": 4.3,
+     "text": "And I'm getting paid $70"
+    },
+    {
+     "t0": 4.32,
+     "t1": 5.24,
+     "text": "That's how you do it"
+    },
+    {
+     "t0": 5.2,
+     "t1": 5.55,
+     "text": "Let's go"
+    }
+   ],
+   "why": "LIVE 2: the yes, the room, the pay, near Cotopaxi 2024-06-24 (Groq 0.00-5.54; cut before 'Follow to learn more')"
+  },
+  {
+   "after": "on a stranger's door",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6544.MP4",
+   "in": 0.0,
+   "dur": 14.5,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.34,
+     "text": "Can I wash my clothes here?"
+    },
+    {
+     "t0": 2.36,
+     "t1": 4.94,
+     "text": "No, I'll do it. Come back later"
+    },
+    {
+     "t0": 4.94,
+     "t1": 6.24,
+     "text": "But I'll do it"
+    },
+    {
+     "t0": 6.24,
+     "t1": 6.96,
+     "text": "No, it's no problem"
+    },
+    {
+     "t0": 6.96,
+     "t1": 9.0,
+     "text": "No, I don't want you to do it"
+    },
+    {
+     "t0": 9.52,
+     "t1": 13.14,
+     "text": "It's not right that a gringo comes here and you do it"
+    },
+    {
+     "t0": 13.14,
+     "t1": 14.45,
+     "text": "No, I'll help you"
+    }
+   ],
+   "why": "LIVE 3: a woman at her gate insists on washing his clothes herself (Spanish, Groq 0.00-14.48; English captions are my translation, unverified)"
+  },
+  {
+   "after": "minutes of drone footage",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00418.MTS",
+   "in": 0.0,
+   "dur": 10.5,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.2,
+     "text": "Can't believe that"
+    },
+    {
+     "t0": 1.2,
+     "t1": 3.74,
+     "text": "I had five minutes of me flying my drone"
+    },
+    {
+     "t0": 3.74,
+     "t1": 4.9,
+     "text": "$60"
+    },
+    {
+     "t0": 4.9,
+     "t1": 9.3,
+     "text": "I just got paid $60 for five minutes"
+    },
+    {
+     "t0": 9.3,
+     "t1": 10.45,
+     "text": "This is insane"
+    }
+   ],
+   "why": "LIVE 3: laughing with the cash in his hand, Banos (Groq 0.00-10.50)"
+  },
+  {
+   "after": "the coast, in Montañita",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7349.MP4",
+   "in": 0.0,
+   "dur": 8.3,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.42,
+     "text": "So I walked up to this restaurant"
+    },
+    {
+     "t0": 1.42,
+     "t1": 2.7,
+     "text": "I told them I'll film them a video"
+    },
+    {
+     "t0": 2.7,
+     "t1": 4.4,
+     "text": "in exchange for some free pizza"
+    },
+    {
+     "t0": 4.4,
+     "t1": 6.5,
+     "text": "Now I'm in the back of the cafe"
+    },
+    {
+     "t0": 6.5,
+     "t1": 8.25,
+     "text": "filming them some videos"
+    }
+   ],
+   "why": "LIVE 4: in the cafe's kitchen, Montanita 2024-07-02 (Groq 0.00-9.28; cut at 8.3 before 'Right here')"
+  },
+  {
+   "after": "some pay in pizza",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00537.MTS",
+   "in": 50.6,
+   "dur": 7.35,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.82,
+     "text": "My goal is not to flex"
+    },
+    {
+     "t0": 1.82,
+     "t1": 3.06,
+     "text": "but just to tell you that it can be done"
+    },
+    {
+     "t0": 3.06,
+     "t1": 3.92,
+     "text": "if you wanna do it"
+    },
+    {
+     "t0": 3.92,
+     "t1": 5.4,
+     "text": "You don't need money to go travel"
+    },
+    {
+     "t0": 5.4,
+     "t1": 7.3,
+     "text": "You can find ways"
+    }
+   ],
+   "why": "LIVE 5 / END: his own close, the thesis in his words (Groq 50.64-57.94). The earlier part of this take (age, college, a country count 'this year') is never used"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240702123657_0388_D.MP4",
+   "in": 0.3,
+   "nosplit": true,
+   "why": "HOOK under the question: cliffs and turquoise water on the coast (the trip's last stop)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240609083754_0003_D.MP4",
+   "in": 3.0,
+   "at": "Here's one trip",
+   "why": "Quito, the basilica towers, day one"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5488.MP4",
+   "in": 0.15,
+   "why": "LIVE 1"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240609083831_0004_D.MP4",
+   "in": 1.0,
+   "at": "That was Quito",
+   "why": "Quito's spires with the mountains behind"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_3371.MP4",
+   "in": 0.3,
+   "at": "Two weeks later",
+   "why": "Cotopaxi volcano over the grassland"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240624160005_0203_D.MP4",
+   "in": 4.0,
+   "at": "I had no bed",
+   "why": "village houses and farmland near Cotopaxi, that day"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240624160809_0218_D.MP4",
+   "in": 8.0,
+   "at": "so I knocked on",
+   "why": "the hills and the hostel buildings he flew over that day"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6540.MP4",
+   "in": 0.0,
+   "why": "LIVE 2"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6552.MP4",
+   "in": 2.0,
+   "at": "Then every laundry place",
+   "why": "clothes in an outdoor wash basin, that day"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6544.MP4",
+   "in": 18.5,
+   "at": "so I knocked on a stranger's",
+   "why": "the gate and the street where she answered"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6544.MP4",
+   "in": 0.0,
+   "why": "LIVE 3 (the laundry woman)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240628092250_0318_D.MP4",
+   "in": 2.0,
+   "at": "In Baños",
+   "why": "the double waterfall near Banos, that morning"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240628092857_0326_D.MP4",
+   "in": 5.0,
+   "at": "a company paid me",
+   "why": "his drone over the canyoning group on the waterfall: the footage he was paid for"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00418.MTS",
+   "in": 0.0,
+   "why": "LIVE 3"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240702123907_0393_D.MP4",
+   "in": 1.0,
+   "at": "And on the coast",
+   "why": "Montanita's curving beach and houses"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7349.MP4",
+   "in": 0.0,
+   "why": "LIVE 4"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240702123538_0387_D.MP4",
+   "in": 2.0,
+   "at": "So no, I'm not rich",
+   "why": "the coastal village from above"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00416.MTS",
+   "in": 19.0,
+   "at": "Some videos pay in cash",
+   "why": "his laptop on the desk: the editing that gets paid"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7350.MP4",
+   "in": 0.8,
+   "at": "and some pay in pizza",
+   "why": "pizza dough thrown in the cafe kitchen he filmed"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00537.MTS",
+   "in": 50.6,
+   "why": "LIVE 5 / END"
+  }
+ ]
+}

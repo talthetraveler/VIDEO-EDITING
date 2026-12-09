@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/stanton-portrait-2025.jpg",
+   "pos": "50% 22%",
+   "kicker": "A story of connection",
+   "head": "He lost his trading job.\n[Now 30 million people follow him]",
+   "body": "In 2010 *Brandon Stanton* lost his bond-trading job and set out to photograph [10,000 New Yorkers]. He asked strangers about their lives, and Humans of New York was born.",
+   "credit": "Recent portrait, New York, 2025 · Philip Romano / CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/oval-office-obama-vidal-stanton.jpg",
+   "pos": "50% 35%",
+   "kicker": "An unexpected connection",
+   "head": "A 13-year-old\n[named his hero]",
+   "body": "In January 2015, *Vidal Chastanet*, 13, named his principal, Nadia Lopez, as the most influential person in his life. Strangers gave over [$1 million] to his Brooklyn school.",
+   "credit": "Oval Office, February 5, 2015 · Official White House Photo (public domain)"
+  },
+  {
+   "photo": "photos/obama-signs-poster-vidal.jpg",
+   "pos": "100% 50%",
+   "kicker": "The Oval Office",
+   "head": "Then the President\n[invited them in]",
+   "body": "On [February 5, 2015], *Vidal* and his principal met President Obama in the Oval Office, with Brandon taking pictures. Kindness from strangers had opened the door.",
+   "credit": "Oval Office, 2015 · Pete Souza / The White House (public domain)"
+  },
+  {
+   "photo": "photos/dear-new-york-2025.jpg",
+   "pos": "50% 40%",
+   "kicker": "Still listening",
+   "head": "His stories raised\n[millions]",
+   "body": "*Brandon*'s stories have raised [$2.3 million] against bonded labor in Pakistan and over $3.8 million for pediatric cancer research. In 2025 he filled Grand Central with portraits.",
+   "credit": "Dear New York at Grand Central, October 2025 · Mbar97 / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "Every\nstranger\nhas a\n[story.]",
+   "size": 160,
+   "body": "Ask a stranger a question, then really listen.\n\nYou might change a life."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "name": "interaction-california-life-lesson",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A stranger's ride across LA, his answer, and the thank-you at Venice Beach. Four cuts from one 3-minute drive plus the goodbye.",
+ "title": "I asked the stranger who gave me a ride for one life lesson 🇺🇸",
+ "title_lines": [
+  "I asked the stranger who gave me a ride",
+  "for one life lesson"
+ ],
+ "title_options": [
+  "pov: a stranger gives you a ride in California and a life lesson 🇺🇸",
+  "the best advice I got from a stranger in California 🇺🇸"
+ ],
+ "post_caption": "I asked the man who gave me a ride what he'd want me to keep.",
+ "flag": "usa",
+ "src": {
+  "C0070": "A:/COPY 12/california/sony videos/C0070.MP4",
+  "C0073": "A:/COPY 12/california/sony videos/C0073.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0070",
+   "in": 31.9,
+   "out": 39.05,
+   "x": 0.5,
+   "why": "hook: he asks the stranger who gave him a ride for one life lesson to keep",
+   "say": [
+    "What's like one",
+    "important lesson",
+    "you've learned in your life",
+    "that you would want",
+    "to share for me to keep?"
+   ]
+  },
+  {
+   "clip": "C0070",
+   "in": 42.3,
+   "out": 48.68,
+   "x": 0.9,
+   "why": "the third lesson, in the driver's words",
+   "say": [
+    "And the third is,",
+    "honestly,",
+    "don't give a sh*t",
+    "about what other people",
+    "think or do"
+   ]
+  },
+  {
+   "clip": "C0070",
+   "in": 67.5,
+   "out": 69.7,
+   "x": 1.0,
+   "why": "'you will never satisfy everybody'",
+   "say": [
+    "You will never",
+    "satisfy everybody."
+   ]
+  },
+  {
+   "clip": "C0070",
+   "in": 70.2,
+   "out": 76.95,
+   "x": 1.0,
+   "why": "the turn: 'you don't need to satisfy everybody... as long as you're happy'. Ends before the mumbled last line, which two transcripts heard differently",
+   "say": [
+    "You don't need to",
+    "satisfy everybody,",
+    "anybody, actually.",
+    "Yeah.",
+    "As long as",
+    "you're happy."
+   ]
+  },
+  {
+   "clip": "C0073",
+   "in": 10.72,
+   "out": 19.4,
+   "x": 0.45,
+   "why": "Venice Beach goodbye: thank you for the ride, 'very lucky that I met you'. Ends on the warm exchange",
+   "say": [
+    "Thank you very much",
+    "for giving me a ride.",
+    "It was very lucky",
+    "that I met you.",
+    "Thank you so much.",
+    "Cool, cool.",
+    "Thank you.",
+    "I wish you, bro,",
+    "a great day, man.",
+    "Yeah, same for you.",
+    "Thank you, bro."
+   ]
+  }
+ ]
+}

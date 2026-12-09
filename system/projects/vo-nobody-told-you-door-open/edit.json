@@ -1,0 +1,207 @@
+{
+ "name": "vo-nobody-told-you-door-open",
+ "text": "The reason you've never traveled the world isn't that it's expensive, or dangerous. It's that nobody told you the rules changed. Every hotel, restaurant and tour company out there needs videos, and most of them don't have good ones. So I left Miami at seventeen with a backpack, a skateboard and a camera, and I started trading. A video for a bed. A video for dinner. A video for a boat ride to Laos. Nearly fifty countries later, I still almost never pay for anything. It was never closed to you. You just never knew the door was open.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1250,
+ "cap_size": 46,
+ "cap_stroke": 0,
+ "cap_words": 3,
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "in": 2.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal on the iron ore train in goggles, Sahara behind (no talking face)"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the glass-dome room in Japan he stayed in for a video (vo-japan-mom)",
+   "at": "isn't that it's expensive"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0110.MP4",
+   "in": 6.0,
+   "x": 0.85,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "wrapped against the wind on the Sahara train",
+   "at": "or dangerous"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 289.0,
+   "x": 0.28,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the slow boat's side on the Mekong",
+   "at": "It's that nobody told you"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 143.2,
+   "x": 0.53,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "grinning at the Thai exit booth (burned caption cropped)",
+   "at": "the rules changed"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0366.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a hotel: villas and pool, Indonesia",
+   "at": "Every hotel"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 104.2,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the tour agency in Thailand that traded him the boat ticket",
+   "at": "and tour company"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727152259_0016_D.MP4",
+   "in": 9.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "making a video of a restaurant's dishes on his phone, China",
+   "at": "needs videos"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5497.MOV",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a guesthouse restaurant's menu board in Laos (v1 had a selfie of Tal talking here)",
+   "at": "and most of them"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0192.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Miami from the air at sunset",
+   "at": "So I left Miami"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815172236_0421_D.MP4",
+   "in": 18.5,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "backpack and skateboard on his back, Oman",
+   "at": "with a backpack"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_7373.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "skating a mountain road, Vietnam",
+   "at": "a skateboard"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the yes at a hostel desk in China: two nights for a video",
+   "at": "and I started trading"
+  },
+  {
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0137.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the treehouse with the bed inside, Turkey (vo-traveled-the-world-no-money)",
+   "at": "A video for a bed"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 254.4,
+   "x": 0.63,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the free dinner in the Laos village (burned caption cropped)",
+   "at": "A video for dinner"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 177.0,
+   "x": 0.57,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal leaning out of the slow boat's window to Laos",
+   "at": "A video for a boat ride"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the iron ore train across the Sahara",
+   "at": "Nearly fifty countries later"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250810135638_0022_D.MP4",
+   "in": 14.0,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Lahore: the driver refusing his money",
+   "at": "I still almost never pay"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0037.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "skating an open road under the Passu Cones, Pakistan",
+   "at": "It was never closed"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 8.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "close: his grin at Victoria Falls (vo-skate-across-the-world-v6 ending)",
+   "at": "You just never knew"
+  }
+ ],
+ "allow_short": true
+}

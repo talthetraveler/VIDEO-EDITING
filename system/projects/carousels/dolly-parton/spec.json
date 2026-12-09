@@ -1,0 +1,60 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/dolly-loc-100millionth-2018.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "A story of kindness",
+   "head": "Her father never learned to read.\n[So she mailed 200 million books]",
+   "body": "In [1995] *Dolly Parton* began sending free books to children in her Tennessee home county. By June 2023 the gift had passed [200 million] books.",
+   "credit": "With Librarian of Congress Carla Hayden, 27 February 2018 · Shawn Miller, Library of Congress (public domain)"
+  },
+  {
+   "photo": "photos/dolly-young-1977.jpg",
+   "pos": "50% 22%",
+   "kicker": "The beginning",
+   "head": "She was born in a one-room cabin.\n[She was the fourth of twelve children]",
+   "body": "*Dolly* was born in [1946] in Pittman Center, Tennessee. Her father, Robert Lee Parton, could not read or write.",
+   "credit": "Publicity photo, 1977 — not from her childhood · David Gahr (public domain)"
+  },
+  {
+   "photo": "photos/dolly-porter-wagoner-1969.jpg",
+   "pos": "50% 25%",
+   "kicker": "The rise",
+   "head": "She became a country star.\n[She never forgot where she came from]",
+   "body": "In [1988] she founded the Dollywood Foundation to help children in her home county stay in school, one program reportedly cut dropouts from 35% to 6%.",
+   "credit": "With Porter Wagoner, 1969 · Moeller Talent, Inc. (public domain)"
+  },
+  {
+   "photo": "photos/dolly-knoxville-2014.jpg",
+   "pos": "50% 22%",
+   "kicker": "The promise",
+   "head": "She promised a free book every month.\n[From birth until age five]",
+   "body": "The Imagination Library began in [1995] as a tribute to her father. Local partners pay for the books, so families pay nothing.",
+   "credit": "Later photograph, Knoxville, 28 May 2014 · Kristopher Harris (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/dolly-liseberg-2010.jpg",
+   "pos": "50% 18%",
+   "kicker": "The reach",
+   "head": "Her books crossed oceans.\n[Five countries now send them]",
+   "body": "The program reached the US, Canada, the UK, Ireland and Australia. It marked its [100 millionth] book in 2018 and its 200 millionth in 2023.",
+   "credit": "Later photograph, 2010 · Curtis Hilbun (CC BY 3.0)"
+  },
+  {
+   "photo": "photos/dolly-honolulu-alanlight.jpg",
+   "pos": "50% 20%",
+   "kicker": "More giving",
+   "head": "She also helped fund a COVID vaccine.\n[She gave a million dollars]",
+   "body": "In [April 2020] she gave $1 million to Vanderbilt University Medical Center for coronavirus research. She called her part \"small.\"",
+   "credit": "Later photograph, Honolulu, undated · Alan Light (CC BY 2.0)"
+  },
+  {
+   "final": true,
+   "head": "She gave\nchildren\n[a book.]",
+   "size": 150,
+   "body": "*Dolly Parton* died on August 25, 2026, aged 80.\n\nHer Imagination Library has mailed more than 200 million books to children."
+  }
+ ]
+}

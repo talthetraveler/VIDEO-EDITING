@@ -1,0 +1,114 @@
+{
+ "name": "mont-jordan-aesthetic",
+ "frame_io_name": "POV YOU SKATEBOARD ACROSS JORDAN WITH NO PLAN.mp4",
+ "format": "formats/aesthetic-beat-montage.md (C-0yIm-ykQo shape, DCJ9miNxCxz text, DH579seyGPO/DUJUIrwkpvX look)",
+ "references_used": [
+  "C-0yIm-ykQo",
+  "DCJ9miNxCxz",
+  "DH579seyGPO",
+  "DUJUIrwkpvX"
+ ],
+ "bpm": 100,
+ "song_ref": "C-0yIm-ykQo",
+ "song_start": 0.26,
+ "music": {
+  "mood": "C-0y own song, Tal: use this little music",
+  "bpm": 100,
+  "grid_offset_s": 0.26,
+  "note": "cut grid = half beat 0.30 s = 9 frames; the song grid starts 0.26 s in, so trim the song with atrim=start=0.26 before laying it from t=0 (refsong.sh lays it unshifted)"
+ },
+ "title_lines": [
+  "POV: you skateboard across",
+  "Jordan with no plan"
+ ],
+ "title_hold": 3.6,
+ "flag": "none",
+ "title_y": 420,
+ "look": "A",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012027.MP4",
+   "in": 0.2,
+   "hb": 6,
+   "why": "HOOK: Tal selfie in front of the Treasury, face up (C-0y opener = two guys looking up at Petra); POV text on"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012028.MP4",
+   "in": 3.0,
+   "hb": 3,
+   "why": "Treasury, two people small in frame"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012029.MP4",
+   "in": 10,
+   "hb": 2,
+   "why": "Treasury wide, static"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012018.MP4",
+   "in": 12,
+   "hb": 2,
+   "why": "inside the Siq, walker small between canyon walls"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011990.MP4",
+   "in": 0.9,
+   "hb": 2,
+   "why": "TURN: his hand fills the lens (fully covered ~0.75-1.75 s of this clip); cut on the covered frame, next shot is the reveal"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011979.MP4",
+   "in": 15,
+   "hb": 3,
+   "why": "REVEAL: desert road, skater far down it"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011982.MP4",
+   "in": 8,
+   "hb": 3,
+   "why": "skateboard on the road"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011982.MP4",
+   "in": 22,
+   "hb": 2,
+   "why": "skate"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011938.MP4",
+   "in": 12,
+   "hb": 3,
+   "why": "Tal selfie in the desert"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011955.MP4",
+   "in": 20,
+   "hb": 2,
+   "why": "desert walker"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011958.MP4",
+   "in": 15,
+   "hb": 2,
+   "why": "Wadi Rum camp"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011985.MP4",
+   "in": 5,
+   "hb": 2,
+   "why": "Tal in the cap on the road"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011958.MP4",
+   "in": 30,
+   "hb": 3,
+   "why": "Wadi Rum camp selfie"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012034.MP4",
+   "in": 30,
+   "hb": 5,
+   "why": "END: Siq, figure walking away through the canyon (C-0y ends on a silhouette)"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "name": "life-in-taiwan",
+ "title_text": "Life in Taiwan",
+ "format": "short cinematic music montage (DdHYDeaRTLL 'Life in Java' shape and film look, night-light extension)",
+ "references_used": [
+  "DdHYDeaRTLL"
+ ],
+ "strategy": "open on the neon night market crowd moving through (the reference opens on people in motion in a huge place) with the 3-part title; Tal laughing; market neon and cooks; Jiufen rain and red lanterns; Tal in a poncho; the dragon lantern hold; a rush insert; Tal hitchhiking at night; the lantern festival; end on the sky of lanterns",
+ "bpm": 93,
+ "lead_frames": 5,
+ "title": [
+  "Life",
+  "in",
+  "Taiwan"
+ ],
+ "title_y": 0.487,
+ "band": true,
+ "title_shadow": 0.35,
+ "target_luma": 82,
+ "dark_floor": 35,
+ "beats": [
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8673.MOV",
+   "in": 1.0,
+   "hb": 10,
+   "why": "OPENER + title: Kaohsiung night market, the crowd moving through neon (reference opens on people in motion in a huge place)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8674.MOV",
+   "in": 2.2,
+   "hb": 3,
+   "x": 0.6,
+   "why": "Tal laughing into the lens, neon behind: the first face"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8676.MP4",
+   "in": 0.5,
+   "hb": 2,
+   "why": "neon stall signs overhead"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8675.MP4",
+   "in": 0.4,
+   "hb": 2,
+   "why": "a grandmother cooking at her stall (person after wide)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8674.MOV",
+   "in": 9.0,
+   "hb": 2,
+   "why": "the market lane, lit signs, people walking (wide after person)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9514.MP4",
+   "in": 0.5,
+   "hb": 2,
+   "why": "Jiufen: red lanterns down the alley, ponchos in the rain"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9511.MP4",
+   "in": 2.5,
+   "hb": 2,
+   "why": "umbrellas under the lanterns"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9506.MP4",
+   "in": 6.8,
+   "hb": 3,
+   "x": 0.55,
+   "why": "Tal grinning in his poncho, wet and happy"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_0169.MP4",
+   "in": 1.5,
+   "hb": 4,
+   "why": "Taipei: the dragon lantern, the biggest light in the film (held, like the reference sunrise hold)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9504.MP4",
+   "in": 7.0,
+   "hb": 1,
+   "why": "rush insert: umbrellas and backs of heads streaking past in the Jiufen rain (the reference 0.32 s motion insert; no faces)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_0160.MP4",
+   "in": 0.7,
+   "hb": 3,
+   "x": 0.2,
+   "why": "Tal laughing at a night roadside, street lights behind him (hitchhiking into Taipei)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/drone/DJI_20240217191335_0175_D.MP4",
+   "in": 95.0,
+   "hb": 4,
+   "neon_ok": true,
+   "target": 60,
+   "why": "Pingxi from the drone: a square of red lanterns about to rise"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9763.MP4",
+   "in": 4.5,
+   "hb": 2,
+   "x": 0.4,
+   "why": "Tal shouting with joy in the festival lights"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/drone/DJI_20240217191335_0175_D.MP4",
+   "in": 108.0,
+   "hb": 5,
+   "neon_ok": true,
+   "target": 60,
+   "why": "END hold: the sky full of lanterns over the crowd"
+  }
+ ]
+}

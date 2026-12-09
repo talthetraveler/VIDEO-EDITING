@@ -1,0 +1,12 @@
+{ "frames": 95, "fps": 30,
+  "_note": "IMG_1674 trimmed 1.80-4.967. Word times = Groq - 1.80 (WhisperX alignment hung and was stopped). Face (face-eyes.py): top 0.334, chin 0.651, cx 0.59.",
+  "blocks": [
+    { "out": 1.22, "fade": 0.2, "lines": [
+      { "y": 175, "size": 66,  "words": [ {"t": "It", "at": 0.12}, {"t": "is", "at": 0.22} ] },
+      { "y": 268, "size": 104, "words": [ {"t": "World", "at": 0.36}, {"t": "Kindness", "at": 0.54} ] },
+      { "y": 378, "size": 104, "words": [ {"t": "Day", "at": 0.88}, {"t": "today", "at": 0.98, "size": 66} ] } ] },
+    { "lines": [
+      { "y": 1352, "size": 66,  "words": [ {"t": "I", "at": 1.20}, {"t": "hope", "at": 1.50}, {"t": "I", "at": 1.66}, {"t": "can", "at": 1.78}, {"t": "find", "at": 1.86} ] },
+      { "y": 1458, "size": 128, "words": [ {"t": "someone", "at": 2.06} ] },
+      { "y": 1566, "size": 66,  "words": [ {"t": "to", "at": 2.22}, {"t": "go", "at": 2.36}, {"t": "with", "at": 2.48}, {"t": "me", "at": 2.62} ] } ] } ],
+  "stickers": [ { "emoji": "🌍", "x": 955, "y": 640, "size": 150, "at": 0.36, "out": 1.22 } ] }

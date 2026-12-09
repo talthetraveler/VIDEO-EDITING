@@ -1,0 +1,30 @@
+{
+ "name": "talk-iron-ore-train",
+ "format": "no-money-interaction",
+ "reference": "Dce4_5pvqIe (G4 selfie talk + cutaways)",
+ "title": "riding the iron ore train across the Sahara with no plan",
+ "title_lines": ["riding the iron ore train", "across the Sahara with no plan"],
+ "title_style": "pill",
+ "title_y": 288,
+ "title_hold": 6.0,
+ "flag": "none",
+ "post_caption": "On the iron ore train in Mauritania.",
+ "src": {
+  "m540": "A:/COPY 12/a. Mauritania/iCloud Photos/DJI_20250316102731_0540_D.MOV",
+  "m509": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+  "m542": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102849_0542_D.MP4",
+  "d510": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072921_0510_D.MP4",
+  "w535": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+  "p549": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103049_0549_D.mp4"
+ },
+ "fix": {"Martania": "Mauritania", "Mauritania.": "Mauritania."},
+ "beats": [
+  {"clip": "m540", "in": 0.58, "out": 8.5, "why": "HOOK: his own words, selfie stick on the ore"},
+  {"clip": "m540", "in": 8.5, "out": 10.0, "picture": {"clip": "p549", "in": 6.4}, "why": "cutaway: 'a bunch of locals' behind him"},
+  {"clip": "m509", "in": 10.48, "out": 13.6, "picture": {"clip": "d510", "in": 0.5}, "why": "most beautiful place, drone of him on the wagon"},
+  {"clip": "m509", "in": 14.23, "out": 17.0, "picture": {"clip": "w535", "in": 2.0}, "why": "nothing around you for miles: the train in the empty desert"},
+  {"clip": "m509", "in": 17.0, "out": 20.0, "picture": {"clip": "d510", "in": 5.5}, "why": "all you see is desert"},
+  {"clip": "m542", "in": 5.93, "out": 9.0, "why": "no plan. It's beautiful (face)"},
+  {"clip": "m540", "in": 13.33, "out": 14.7, "why": "closer: This is insane, arms out, sharp and smiling"}
+ ]
+}

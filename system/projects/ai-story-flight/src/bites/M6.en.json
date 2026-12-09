@@ -1,0 +1,71 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 6.649999872,
+ "text": " I only say Hanuman Chalisa when I get a new thing. I only say Hanuman Chalisa when I get a new strike.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 2.5,
+   "text": " I only say Hanuman Chalisa when I get a new thing.",
+   "tokens": [
+    50365,
+    286,
+    787,
+    584,
+    7820,
+    6829,
+    761,
+    304,
+    3837,
+    562,
+    286,
+    483,
+    257,
+    777,
+    551,
+    13,
+    50490
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.7767477,
+   "compression_ratio": 1.4927536,
+   "no_speech_prob": 0.027557373
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.5,
+   "end": 6.66,
+   "text": " I only say Hanuman Chalisa when I get a new strike.",
+   "tokens": [
+    50490,
+    286,
+    787,
+    584,
+    7820,
+    6829,
+    761,
+    304,
+    3837,
+    562,
+    286,
+    483,
+    257,
+    777,
+    9302,
+    13,
+    50698
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.7767477,
+   "compression_ratio": 1.4927536,
+   "no_speech_prob": 0.027557373
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyy0sze849jmwr4nj8ad0x"
+ }
+}

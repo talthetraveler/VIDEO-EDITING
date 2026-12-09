@@ -1,0 +1,263 @@
+{
+ "name": "vo-india-recap",
+ "text": "I was eighteen, I'd just landed in Kochi, and I was trying not to pay for a single bed. So a few days later, I was living on a houseboat, which was parked on land. So then I found a real one in Alleppey, twenty thousand rupees a night, and I stayed on it for free, while the crew tried to guess how old I was. I was eighteen. So then I took a seven hour train, where I kept asking for not spicy. In Ooty, a phone number turned into a man named Uttam, who sent his driver for me and gave me my own chef, eight thousand feet up. But not every night was a mansion. In a town called Nanjangud, I paid seven hundred rupees for a room, and I was grateful for it. And when a cyclone cancelled my flight, with one day left on my trip, I skated through the airport to Malaysia, with no plan, again.",
+ "look": "B-green",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "tail": 8.05,
+ "pops": [
+  {
+   "at": "Kochi",
+   "text": "KOCHI",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "twenty thousand rupees",
+   "text": "₹20,000 A NIGHT",
+   "color": "yellow",
+   "dur": 1.3
+  },
+  {
+   "at": "I was eighteen. So then",
+   "text": "18",
+   "color": "yellow",
+   "dur": 0.9
+  },
+  {
+   "at": "Ooty",
+   "text": "OOTY",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "seven hundred rupees",
+   "text": "₹700",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "at": "twenty thousand rupees",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/India/phone clips/IMG_0103.MP4",
+   "in": 5.6,
+   "dur": 3.75,
+   "post": 0.15,
+   "why": "SYNC cold open on his face the day he landed: no plan, nowhere to stay",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.5,
+     "text": "I have no plan"
+    },
+    {
+     "t0": 1.8,
+     "t1": 3.75,
+     "text": "I don't know where I'm even staying"
+    }
+   ]
+  },
+  {
+   "after": "guess how old I was",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/india youtube video 1 yacht.MP4",
+   "in": 1104.4,
+   "dur": 4.2,
+   "why": "SYNC the crew's guesses, the gag the next line pays off",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.0,
+     "text": "59?"
+    },
+    {
+     "t0": 1.0,
+     "t1": 3.0,
+     "text": "Come on, 59"
+    },
+    {
+     "t0": 3.6,
+     "t1": 4.2,
+     "text": "38"
+    }
+   ]
+  },
+  {
+   "after": "with no plan, again",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 82.66,
+   "dur": 7.5,
+   "why": "SYNC Tal's own closing line (kept by Tal): what he thought of India before, and what he found",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.85,
+     "text": "I thought India was dirty"
+    },
+    {
+     "t0": 1.45,
+     "t1": 2.45,
+     "text": "I thought India was dangerous"
+    },
+    {
+     "t0": 2.9,
+     "t1": 4.4,
+     "text": "but it's so beautiful"
+    },
+    {
+     "t0": 4.4,
+     "t1": 6.6,
+     "text": "and I didn't know how beautiful it was"
+    },
+    {
+     "t0": 6.6,
+     "t1": 7.5,
+     "text": "I had no idea"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/India/phone clips/IMG_0103.MP4",
+   "in": 5.6
+  },
+  {
+   "at": "I was eighteen, I'd just",
+   "clip": "A:/COPY 12/India/sony clips/C0231.MP4",
+   "in": 0.5,
+   "why": "the Kerala backwaters around Kochi (the airport take is soft here)"
+  },
+  {
+   "at": "and I was trying not to pay",
+   "clip": "A:/COPY 12/India/sony clips/C0272.mp4",
+   "in": 0.2,
+   "why": "Kochi in the rain, a canoe past the houseboats: no bed yet"
+  },
+  {
+   "at": "So a few days later",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0302.MP4",
+   "in": 1.0,
+   "why": "the houseboat parked on the grass"
+  },
+  {
+   "at": "So then I found a real one",
+   "clip": "A:/COPY 12/India/sony clips/C0233.MP4",
+   "in": 1.0,
+   "why": "a houseboat out on the backwater"
+  },
+  {
+   "at": "and I stayed on it for free",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/india youtube video 1 yacht.MP4",
+   "in": 1098.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "aboard with the crew (burned captions cropped off)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/india youtube video 1 yacht.MP4",
+   "in": 1104.4,
+   "zoom": 1.3,
+   "y": 0.0
+  },
+  {
+   "at": "I was eighteen. So then",
+   "clip": "A:/COPY 12/India/phone clips/IMG_0808.MP4",
+   "in": 1.0,
+   "why": "Tal at the train, the seven-hour ride"
+  },
+  {
+   "at": "where I kept asking for not spicy",
+   "clip": "A:/COPY 12/India/phone clips/IMG_0809.MP4",
+   "in": 1.0,
+   "why": "the food on the train"
+  },
+  {
+   "at": "In Ooty, a phone number",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 1.5,
+   "zoom": 1.3,
+   "y": 0.0,
+   "x": 0.42,
+   "why": "Tal holding up the number's owner on his phone"
+  },
+  {
+   "at": "who sent his driver",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 213.0,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "Vishal at the wheel, Tal in the passenger seat (burned caption cropped off)"
+  },
+  {
+   "at": "and gave me my own chef",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0529.MP4",
+   "in": 0.3,
+   "why": "Uttam's estate on the hilltop"
+  },
+  {
+   "at": "But not every night",
+   "clip": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0947.MP4",
+   "in": 9.0,
+   "why": "Tal in a plain room that night, a long way from the mansion (DJI_0940 was soft)"
+  },
+  {
+   "at": "In a town called Nanjangud",
+   "clip": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0941.MP4",
+   "in": 19.0,
+   "why": "asking locals for a room in Nanjangud"
+  },
+  {
+   "at": "and I was grateful for it",
+   "clip": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0971.MP4",
+   "in": 3.0,
+   "why": "face anchor ~60%: Tal in the plain room he paid for"
+  },
+  {
+   "at": "And when a cyclone",
+   "clip": "A:/COPY 12/India/360 reframmed/temp_video_1701692381092.mp4",
+   "in": 0.5,
+   "why": "the flooded street from the cyclone"
+  },
+  {
+   "at": "I skated through the airport",
+   "clip": "A:/COPY 12/India/phone clips/IMG_2753.MP4",
+   "in": 2.0,
+   "why": "Tal skating through the airport to Malaysia"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 82.66,
+   "zoom": 1.3,
+   "y": 0.0
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "cold open on his own 'I have no plan' at the airport, then one chronological chain (Kochi, Alleppey, train, Ooty, Nanjangud, cyclone, airport) with place and number pops instead of chapter cards, ending on his own kept closing line to camera",
+ "notes": "Dropped for length: the resort lunch/dinner, the parents and the spice-estate waterfall (no clean clip found). The yacht and Uttam long forms have burned captions at 0.78-0.9 H; every shot from them uses zoom 1.3, y=0 to crop them off. The closing sync is 7.5 s, longer than the 3-6 s target, because it is Tal's kept line in full.",
+ "pop_hide_caps": true
+}

@@ -1,0 +1,218 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "malawi": "Malawi",
+  "amir": "Amir",
+  "allah": "Allah",
+  "a sham": "Hashem",
+  "salaamu alaikum": "Salaamu alaikum",
+  "jenislam": "Jerusalem",
+  "golgotha": "Golgotha"
+ },
+ "title": "POV: MEETING A MUSLIM\nFROM MALAWI IN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_MALAWI_HOOK_RAW.mp4",
+ "beats": [
+  [
+   "local-b0511dc9b1418362",
+   26.889,
+   33.488,
+   0.5,
+   "you're muslim yes i'm jewish oh mashallah we're brothers you were brothers we're cousins",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.406,
+    "y": 0.449
+   }
+  ],
+  [
+   "local-8751382fc3702a87",
+   0.87,
+   11.935,
+   0.5,
+   "Hi, Salaamu Alaikum. Wa Alaikum Salaamu, how are you brother? Alhamdulillah, nice to meet you brother. My name is Amir. Where are you from? I'm from Malawi. You're from Malawi? Where are you from? I'm from America. America. Nice to meet you my brother.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b0511dc9b1418362",
+   8.053,
+   9.18,
+   0.5,
+   "what are you doing in israel",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b0511dc9b1418362",
+   12.835,
+   22.483,
+   0.5,
+   "I came here to see what is happening in Israel. i know how people live how the religions interact each other and it's your first time this is my first",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.369,
+    "y": 0.396
+   }
+  ],
+  [
+   "local-b0511dc9b1418362",
+   22.483,
+   24.328,
+   0.5,
+   "welcome my brother this is your home",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-b0511dc9b1418362",
+   26.889,
+   36.875,
+   0.5,
+   "you're muslim yes i'm jewish oh mashallah we're brothers you were brothers we're cousins you know the the world tries to divide us but at the end we are all the same",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.369,
+    "y": 0.45
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   4.22,
+   8.031,
+   0.5,
+   "so it's your first time in israel what surprised you the most",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   24.538,
+   29.22,
+   0.5,
+   "you see people are living peacefully you you see muslims jews and Christians living together.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.487,
+    "y": 0.473
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   53.99,
+   55.27,
+   0.5,
+   "What is your message to the world, man?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   55.554,
+   67.475,
+   0.5,
+   "my message to the world that we are all human beings we are created by one creator almighty God some call it God they call it Allah they call it Hashem all those names",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.388,
+    "y": 0.486
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   82.236,
+   90.367,
+   0.5,
+   "muslims and jews are more similar than different and we need to to embrace each other and use this social media to preach peace",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.487,
+    "y": 0.567
+   }
+  ],
+  [
+   "local-3dd51a071d7f5abf",
+   136.49,
+   147.189,
+   0.5,
+   "welcome home bro welcome thank you very much welcome to malawi you need to come you're the best the best fish in malawi in the world",
+   null,
+   {
+    "nocap": true
+   }
+  ]
+ ]
+}

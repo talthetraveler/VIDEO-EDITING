@@ -1,0 +1,134 @@
+{
+ "name": "viral-template-ok-mom",
+ "out": "A:/CLAUDE WORK/reels/shorts/work/final/viral-template-ok-mom/raw.mp4",
+ "w": 1080,
+ "h": 1920,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DfpIBwNyDFk.mp4",
+  "ss": 0.0,
+  "dur": 14.88
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012051.MP4",
+   "ss": 0.5,
+   "dur": 1.9,
+   "zoom": 1.0,
+   "x": 0.6,
+   "y": 0.5,
+   "overlay": "overlay_a1080.png",
+   "why": "OPENER: his face at golden hour on the Jordan roadside, minutes after his friend left (the face before the shoulder swing at ~3.5 s)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012052.MP4",
+   "ss": 5.8,
+   "dur": 2.43,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay_b1080.png",
+   "why": "OPENER cont.: the empty road at dusk he is about to hitchhike, as his reply lands"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0809.MP4",
+   "ss": 12.5,
+   "dur": 0.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Egypt: Bedouin hosts by the fire (interaction-egypt-bedouin)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0283.MOV",
+   "ss": 27.4,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.3,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Jordan: the watermelon seller who refused his money (his 239K reel)"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8700.MP4",
+   "ss": 1.4,
+   "dur": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Taiwan: the English teacher who took him in at 11pm, 7-Eleven snacks"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012510.MP4",
+   "ss": 24.3,
+   "dur": 1.37,
+   "zoom": 1.0,
+   "x": 0.62,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Mongolia: horse milk in a family yurt (interaction-mongolia-airag)"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0499.MP4",
+   "ss": 3.6,
+   "dur": 0.93,
+   "zoom": 1.0,
+   "x": 0.4,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Mauritania: the truck driver who tried to give HIM money"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+   "ss": 2.4,
+   "dur": 1.1,
+   "zoom": 1.0,
+   "x": 0.78,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Egypt: Sharif, who invited them to dinner"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012059.MP4",
+   "ss": 3.0,
+   "dur": 1.14,
+   "zoom": 1.0,
+   "x": 0.3,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Jordan: the Bedouin who invited him to sleep in his tent (viral-clip-wadi-rum)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804011543_0227_D.MP4",
+   "ss": 12.75,
+   "dur": 1.1,
+   "zoom": 1.0,
+   "x": 0.6,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Pakistan: the lodge owner who refused his video (viral-vo-chatgpt-hotel)"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816013006_0479_D.MP4",
+   "ss": 11.4,
+   "dur": 1.03,
+   "zoom": 1.0,
+   "x": 0.82,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Oman: the driver who found him a bed at 1am (interaction-oman-hotels)"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012180.MP4",
+   "ss": 35.2,
+   "dur": 1.28,
+   "zoom": 1.0,
+   "x": 0.35,
+   "y": 0.5,
+   "overlay": null,
+   "why": "Mongolia: strangers who turned their car around; ends on his biggest laugh"
+  }
+ ],
+ "stills_out": "stills.jpg"
+}

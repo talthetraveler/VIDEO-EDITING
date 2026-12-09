@@ -1,0 +1,121 @@
+{
+ "name": "interaction-rhodes-airport-hitch",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A deadline story with a real turn: flight at 1pm, two hours of road, 20 minutes with no car, cars refusing, police waving him off, then a truck driver takes him all the way to the Rhodes airport. His face is in every shot and his reactions carry it.",
+ "title": "I had 2 hours to hitchhike to my flight in Greece 🇬🇷",
+ "title_lines": [
+  "I had 2 hours to hitchhike",
+  "to my flight in Greece"
+ ],
+ "title_options": [
+  "pov: you have to hitchhike to the airport or miss your flight 🇬🇷",
+  "no one would pick me up until the last minute 🇬🇷",
+  "the right ride always comes 🇬🇷"
+ ],
+ "post_caption": "The right ride always comes.",
+ "flag": "greece",
+ "src": {
+  "a": "A:/COPY 12/albania/gopro vlog/DJI_20250925121244_0062_D.MP4",
+  "b": "A:/COPY 12/albania/gopro vlog/DJI_20250925123714_0066_D.MP4",
+  "c": "A:/COPY 12/albania/gopro vlog/DJI_20250925123752_0067_D.MP4",
+  "d": "A:/COPY 12/albania/gopro vlog/DJI_20250925125359_0072_D.MP4",
+  "e": "A:/COPY 12/albania/gopro vlog/DJI_20250925142526_0075_D.MP4",
+  "f": "A:/COPY 12/albania/gopro vlog/DJI_20250925143246_0076_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "a",
+   "in": 2.5,
+   "out": 16.35,
+   "why": "the stakes: the impossible hitch to the airport",
+   "say": [
+    "Now it's time to do the impossible.",
+    "Hitchhike to the airport",
+    "in under two hours,",
+    "even though it takes",
+    "an hour and a half",
+    "with driving.",
+    "Let's see what happens."
+   ]
+  },
+  {
+   "clip": "b",
+   "in": 3.3,
+   "out": 10.1,
+   "why": "begging, thumb out, nobody stops",
+   "say": [
+    "Please, please, take me.",
+    "Please.",
+    "I know, I know,",
+    "just small.",
+    "I just need to go small."
+   ]
+  },
+  {
+   "clip": "b",
+   "in": 13.4,
+   "out": 16.83,
+   "why": "the low point",
+   "say": [
+    "Guys, this is not looking good.",
+    "No one's taking me."
+   ]
+  },
+  {
+   "clip": "c",
+   "in": 12.0,
+   "out": 16.2,
+   "why": "a police car goes past: the joke",
+   "say": [
+    "Ah, police.",
+    "Police is not going to take me.",
+    "Never mind."
+   ]
+  },
+  {
+   "clip": "d",
+   "in": 0.0,
+   "out": 12.0,
+   "why": "the turn: a truck driver stops, takes him all the way",
+   "say": [
+    "Guys, I got picked up",
+    "from a truck driver right now.",
+    "No way.",
+    "Let's go.",
+    "I'm so happy.",
+    "I literally was begging for it.",
+    "And he told me to take it",
+    "all the way to the airport.",
+    "What?",
+    "There's no way."
+   ]
+  },
+  {
+   "clip": "e",
+   "in": 0.8,
+   "out": 6.1,
+   "why": "thank you to the driver at the airport",
+   "say": [
+    "Efharisto!",
+    "Ciao!",
+    "Yassou!",
+    "Thank you!"
+   ]
+  },
+  {
+   "clip": "f",
+   "in": 8.8,
+   "out": 14.4,
+   "why": "ends on 'pull it up in style, let's go'",
+   "say": [
+    "Pull it up in style.",
+    "Let's go."
+   ]
+  }
+ ]
+}

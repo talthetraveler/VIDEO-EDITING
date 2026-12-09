@@ -1,0 +1,339 @@
+{
+ "name": "vo-skate-across-the-world-v5",
+ "text": "Hi, my name's Tal, and I'm skateboarding across the world with no money, no plan, using my camera. I left Miami at seventeen with a backpack, a skateboard and a camera, and nearly fifty countries later, I almost never pay for a bed, a meal or a ride, because every hotel and restaurant out there needs videos, and I make videos. In China, one video got me two nights in a hostel, and another got me two burgers. To get around, I held onto the back of whatever was moving, or stuck my thumb out. In Pakistan, a guy I'd met twenty minutes before took me home, three of us on one motorbike. In Mongolia, I asked every car company for a Porsche, and one said yes. In the Amazon, a family took me in, and an elder handed me his blowgun. And at Victoria Falls, I ended up sitting right on the edge. None of it was luck. I just asked, and I had something to give. And I'm not done skating yet, so follow along.",
+ "inserts": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802191346_0076_D.MP4",
+   "dur": 2.3,
+   "open": true,
+   "post": 0.03,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.72,
+     "text": "I'm right now"
+    },
+    {
+     "t0": 0.72,
+     "t1": 2.28,
+     "text": "skateboarding through Pakistan"
+    }
+   ],
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9484.MP4",
+   "dur": 1.9,
+   "chain": true,
+   "post": 0.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.8,
+     "text": "skateboarding through"
+    },
+    {
+     "t0": 0.8,
+     "t1": 1.88,
+     "text": "the highway of Taiwan"
+    }
+   ],
+   "in": 1.06
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729085600_0127_D.MP4",
+   "dur": 1.44,
+   "chain": true,
+   "post": 0.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.42,
+     "text": "skateboarding throughout China"
+    }
+   ],
+   "in": 2.96
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815195010_0432_D.MP4",
+   "dur": 1.38,
+   "chain": true,
+   "post": 0.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.36,
+     "text": "skateboarding through Oman"
+    }
+   ],
+   "in": 1.36
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9926.MOV",
+   "dur": 2.58,
+   "chain": true,
+   "post": 0.0,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.1,
+     "text": "skating throughout Jordan"
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.56,
+     "text": "with no plan."
+    }
+   ],
+   "in": 1.62
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/311E0152-4C8E-4A6F-B9A1-69D5F7651055.mov",
+   "dur": 1.66,
+   "chain": true,
+   "post": 0.42,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.72,
+     "text": "So wait,"
+    },
+    {
+     "t0": 0.74,
+     "t1": 1.64,
+     "text": "let me explain."
+    }
+   ],
+   "in": 5.72
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "dur": 3.75,
+   "after": "handed me his blowgun",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.05,
+     "text": "I hit it on my first try."
+    },
+    {
+     "t0": 2.05,
+     "t1": 3.7,
+     "text": "No way! Oh my god!"
+    }
+   ],
+   "in": 57.5
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802191346_0076_D.MP4",
+   "why": "cold open 1: his own words on his face while he skates in Skardu; sets the line",
+   "in": 0.0
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9484.MP4",
+   "why": "cold open 2: same line, new country (Taiwan highway), face to lens",
+   "in": 1.06
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729085600_0127_D.MP4",
+   "why": "cold open 3: China mountain road selfie; GoPro held sideways, rotated upright",
+   "rot": "transpose=1",
+   "in": 2.96
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815195010_0432_D.MP4",
+   "why": "cold open 4: Oman selfie skating; sideways, rotated upright",
+   "rot": "transpose=1",
+   "in": 1.36
+  },
+  {
+   "insert": 4,
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_9926.MOV",
+   "why": "cold open 5: Jordan flag in hand; the button 'with no plan'",
+   "in": 1.62
+  },
+  {
+   "insert": 5,
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-skate-across-the-world-v5/gfx/freeze_jordan.png",
+   "zoom": 1.06,
+   "in": 0,
+   "why": "freeze on his Jordan grin while his REAL voice says 'So wait, let me explain' (his own reel 311E0152, clean VO, no music)"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2772.MP4",
+   "why": "his face turning to the lens (vo-this-is-tal row 1); title TAL lands here",
+   "nosplit": true,
+   "in": 4.4,
+   "at": "Hi, my name's Tal"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816132557_0497_D.MP4",
+   "why": "alone with his thumb out on an empty road (vo-this-is-tal row 8); NO MONEY and NO PLAN cards land on it (a separate no-plan shot would be under 0.6 s)",
+   "in": 13.5,
+   "at": "with no money"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0192.MP4",
+   "why": "Miami from the air, named as it's said; map pin MIAMI + AGE 17",
+   "in": 0.5,
+   "at": "I left Miami"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_7373.MP4",
+   "why": "v5: skating a mountain road with his backpack (seen @3.5); MAH00125 is only 1.5 s, too short for the merged line",
+   "in": 3.0,
+   "at": "with a backpack"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "why": "world burst under the route map (EP01 burst)",
+   "in": 2.0,
+   "at": "and nearly fifty countries"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "why": "the glass-dome bed with Fuji (vo-japan-mom); runs through 'a meal' too, since a meal shot alone measured 0.43 s on the real take",
+   "in": 0.5,
+   "at": "I almost never"
+  },
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925152419_0083_D.MP4",
+   "why": "pitching a hotel (approved #4 row 4)",
+   "in": 1.0,
+   "at": "because every hotel"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3704.MP4",
+   "why": "walks into the hostel and asks (vo-china)",
+   "in": 0.5,
+   "at": "In China, one video"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3712.MP4",
+   "why": "the yes, two nights free (vo-china)",
+   "in": 0.5,
+   "at": "two nights"
+  },
+  {
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "why": "two burgers for one video (vo-china)",
+   "in": 0.5,
+   "at": "and another got me"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "why": "the skate tow on the way to the Amazon (approved #12)",
+   "in": 0.5,
+   "at": "To get around"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0145.MP4",
+   "why": "thumb out on the road (seen @8.0)",
+   "in": 8.0,
+   "at": "or stuck my thumb out"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "why": "the stranger with his arm round him, mountains behind (seen @0.5)",
+   "in": 0.5,
+   "at": "In Pakistan, a guy"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "why": "v5: same take, contiguous with the shot before (no jump cut); three on one motorbike (seen @3.2-6.5)",
+   "in": 3.81,
+   "at": "three of us on one motorbike"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/sony clips/C0064.MP4",
+   "why": "him on the airport bench (EP36; seen @8.0)",
+   "in": 7.0,
+   "at": "In Mongolia"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240403232021_0087_D.MP4",
+   "why": "the white car alone on the plain (seen @8.0)",
+   "in": 7.0,
+   "at": "and one said yes"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "why": "v5: Tal in the Waorani village in daylight (seen @1.0); 00034@30 is a night shot under the luma-40 floor and shows kids",
+   "in": 1.0,
+   "at": "In the Amazon"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "why": "the elder with the blowgun (approved build framing)",
+   "zoom": 1.5,
+   "x": 0.6,
+   "y": 0.05,
+   "in": 10.0,
+   "at": "and an elder handed me"
+  },
+  {
+   "insert": 6,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "why": "his real reaction on his first blowgun shot: the live payoff",
+   "zoom": 1.5,
+   "x": 0.5,
+   "y": 0.1,
+   "in": 57.5
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "why": "Victoria Falls, the edge (approved #5)",
+   "in": 10.5,
+   "at": "And at Victoria Falls"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728132121_0083_D.MP4",
+   "why": "him asking, face to face (approved #4 row 10)",
+   "in": 6.0,
+   "at": "None of it was luck"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3637.MP4",
+   "why": "shows the owner his phone (vo-japan-mom)",
+   "in": 0.5,
+   "at": "and I had something to give"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/insv-models/x3_vn954/VID_20240203_132053_00_954_9x16_960.mp4",
+   "why": "still skating, Ha Giang; the skateboard icon rolls across under it",
+   "in": 3.0,
+   "at": "And I'm not done skating"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "why": "grin straight into the lens at the falls (seen on a sheet by vo-this-is-tal); end on his face",
+   "nosplit": true,
+   "in": 8.6,
+   "at": "so follow along"
+  }
+ ],
+ "look": "C",
+ "tail": 0.6,
+ "allow_short": true,
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ }
+}

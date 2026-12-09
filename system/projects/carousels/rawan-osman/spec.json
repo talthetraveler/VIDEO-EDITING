@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/israelhayom_portrait.jpg",
+   "pos": "50% 12%",
+   "kicker": "A story of transformation",
+   "head": "She was raised a Hezbollah fan.\n[Now she is becoming Jewish]",
+   "body": "*Rawan Osman* grew up in Lebanon, where \"Jew\" meant enemy. Today she is preparing to convert to Judaism and has visited Israel about [20 times].",
+   "credit": "Recent portrait · Israel Hayom"
+  },
+  {
+   "photo": "photos/ynet_stage_interview.jpg",
+   "pos": "50% 20%",
+   "kicker": "The beginning",
+   "head": "She was born in Syria\n[and raised in Lebanon]",
+   "body": "Her father was a Sunni from Damascus, her mother a Shia from the Bekaa. *Rawan* spent about [18 years] in Lebanon, raised on an anti-Israel narrative.",
+   "credit": "Recent photo · Courtesy, via Ynet"
+  },
+  {
+   "photo": "photos/ynet_2026_courtesy.jpg",
+   "pos": "50% 25%",
+   "kicker": "The first cracks",
+   "head": "The sound of Hebrew\n[made her panic]",
+   "body": "In [2011] *Rawan* moved to France and lived in Strasbourg's Jewish Quarter. Hearing Hebrew in a grocery made her panic. The shopkeeper's kindness slowly changed that.",
+   "credit": "Recent photo · Courtesy, via Ynet"
+  },
+  {
+   "photo": "photos/jns_un_panel.jpg",
+   "pos": "27% 50%",
+   "kicker": "An unexpected discovery",
+   "head": "She read her way\n[out of hatred]",
+   "body": "It was no overnight change. *Rawan* spent years reading Jewish history, studied Judaism at a German university, and in [2024] spoke in Israel's Knesset.",
+   "credit": "Speaking at the Knesset, May 2024 · Yonatan Sindel / Flash90"
+  },
+  {
+   "photo": "photos/ynet_with_president_herzog.jpg",
+   "pos": "50% 25%",
+   "kicker": "Where she is now",
+   "head": "Relatives cut her off.\n[She kept going]",
+   "body": "She has not been back to Syria since 2012 and now lives in Germany. *Rawan* calls meeting people the [best cure for hate].",
+   "credit": "With President Isaac Herzog · Courtesy, via Ynet"
+  },
+  {
+   "final": true,
+   "head": "Meet\none\n[person.]",
+   "size": 170,
+   "body": "A shopkeeper's kindness started it.\n\nHate rarely survives a real conversation."
+  }
+ ]
+}

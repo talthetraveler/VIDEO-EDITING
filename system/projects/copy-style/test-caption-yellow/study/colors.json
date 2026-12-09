@@ -1,0 +1,64 @@
+{
+  "note": "share = % of all pixels sampled; footage colours (skin, a room) count too, so read them against the sheets",
+  "from": 0,
+  "to": 60,
+  "main": [
+    {
+      "hex": "#A1876F",
+      "share": 31.3,
+      "saturated": false
+    },
+    {
+      "hex": "#241F1F",
+      "share": 22.2,
+      "saturated": false
+    },
+    {
+      "hex": "#786151",
+      "share": 14.6,
+      "saturated": false
+    },
+    {
+      "hex": "#4F4131",
+      "share": 10.5,
+      "saturated": false
+    },
+    {
+      "hex": "#B8A694",
+      "share": 9,
+      "saturated": false
+    },
+    {
+      "hex": "#060307",
+      "share": 2.9,
+      "saturated": false
+    },
+    {
+      "hex": "#D1CAC3",
+      "share": 2.6,
+      "saturated": false
+    },
+    {
+      "hex": "#443B08",
+      "share": 2.1,
+      "saturated": false
+    }
+  ],
+  "accents": [
+    {
+      "hex": "#C8A167",
+      "share": 0.5,
+      "saturated": true
+    },
+    {
+      "hex": "#715F14",
+      "share": 0.4,
+      "saturated": true
+    },
+    {
+      "hex": "#9E7C44",
+      "share": 0.4,
+      "saturated": true
+    }
+  ]
+}

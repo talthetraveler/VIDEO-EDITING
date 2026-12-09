@@ -1,0 +1,22 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DBoEAFJKcwt.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/DJI_20250316102731_0540_D.MOV",
+   "ss": 8.5,
+   "dur": 5.3,
+   "x": 0.5,
+   "y": 0.5,
+   "overlay": "overlay.png",
+   "zoom": 1.0
+  }
+ ],
+ "stills": false,
+ "stills_out": "v2_check.jpg"
+}

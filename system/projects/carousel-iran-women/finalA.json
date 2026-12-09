@@ -1,0 +1,279 @@
+{
+ "slides": [
+  {
+   "words": {
+    "img": "iran/P2_tehran_keshavarz_blvd_2022_CCBYSA.jpg",
+    "fy": 0.5,
+    "dark": 0.7,
+    "size": 74,
+    "lines": [
+     [
+      "Under the shadow of the Islamic regime,",
+      250
+     ],
+     [
+      "Iranian women",
+      640
+     ],
+     [
+      "are not just fighting for their rights.",
+      1040
+     ]
+    ]
+   }
+  },
+  {
+   "top": {
+    "img": "tal/20_mt_hair.png",
+    "fit": true,
+    "fy": 0.4,
+    "text": "ugh, my hair looks so bad today"
+   },
+   "bottom": {
+    "img": "tal/15_mahsa_clean.jpg",
+    "fx": 0.6,
+    "fy": 0.6,
+    "name": "Mahsa (Jina) Amini, 22",
+    "text": "Arrested by the morality police over her hijab. Three days later, she was dead."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p01.jpg",
+    "fx": 0.55,
+    "fy": 0.35,
+    "text": "I don't feel like performing tonight"
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Parastoo Ahmadi, singer",
+    "text": "She sang without a hijab to an empty room. She was given 74 lashes."
+   }
+  },
+  {
+   "top": {
+    "img": "tal/22_mt_coachella_clean.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "I have nothing to wear"
+   },
+   "bottom": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "name": "Rubina Aminian, 23",
+    "text": "A fashion student. Shot in the back of the head at a protest in January."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p06.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "my sister keeps stealing my clothes"
+   },
+   "bottom": {
+    "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+    "fx": 0.5,
+    "fy": 0.35,
+    "name": "Taraneh & Romina Rahimi, 21",
+    "text": "Twin sisters who protested in January. One was sentenced to death, the other to 25 years."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p13.jpeg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "I don't feel like working out today"
+   },
+   "bottom": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "fx": 0.45,
+    "fy": 0.45,
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”"
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p08.jpg",
+    "fx": 0.45,
+    "fy": 0.4,
+    "text": "my boyfriend forgot our anniversary"
+   },
+   "bottom": {
+    "img": "iran/03_marzieh_nayeri_IHR.jpg",
+    "fit": true,
+    "fy": 0.4,
+    "name": "Marzieh Nayeri",
+    "text": "Forced to marry at 17. Hanged in August. She said she was defending herself from sexual assault."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p11.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "my mom won't stop texting me"
+   },
+   "bottom": {
+    "img": "iran/09_zahra_clean.jpg",
+    "fit": true,
+    "fy": 0.4,
+    "name": "Zahra Shahbaz Tabari, 67",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”"
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "fx": 0.5,
+    "fy": 0.25,
+    "text": "I didn't get the promotion"
+   },
+   "bottom": {
+    "img": "iran/07_narges_mohammadi_VOA_PD.jpg",
+    "fx": 0.5,
+    "fy": 0.4,
+    "name": "Narges Mohammadi",
+    "text": "Won the Nobel Peace Prize. This year, Iran gave her 7.5 more years in prison."
+   }
+  },
+  {
+   "grid": {
+    "title": "Remember their names.",
+    "tiles": [
+     {
+      "img": "tal/15_mahsa_clean.jpg",
+      "name": "Mahsa Amini, 22",
+      "fate": "Died in custody",
+      "fx": 0.55,
+      "fy": 0.5
+     },
+     {
+      "img": "iran/02_parastoo_ahmadi_portrait_CC0.jpg",
+      "name": "Parastoo Ahmadi",
+      "fate": "74 lashes",
+      "fy": 0.3
+     },
+     {
+      "img": "iran/04_rubina_aminian_IHR.jpeg",
+      "name": "Rubina Aminian, 23",
+      "fate": "Shot dead",
+      "fy": 0.25
+     },
+     {
+      "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+      "name": "The Rahimi twins",
+      "fate": "Death / 25 years",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/03_marzieh_nayeri_IHR.jpg",
+      "name": "Marzieh Nayeri",
+      "fate": "Hanged",
+      "fy": 0.4
+     },
+     {
+      "img": "iran/09_zahra_clean.jpg",
+      "name": "Zahra S. Tabari, 67",
+      "fate": "Sentenced to death",
+      "fy": 0.2
+     },
+     {
+      "img": "iran/07_narges_mohammadi_cropped_VOA_PD.jpg",
+      "name": "Narges Mohammadi",
+      "fate": "7.5 more years",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+      "name": "Nika Shakarami, 16",
+      "fate": "Killed, 2022",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K2_sarina_esmailzadeh_16_FAIRUSE.jpg",
+      "name": "Sarina Esmailzadeh, 16",
+      "fate": "Killed, 2022",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K3_hadis_najafi_FAIRUSE.png",
+      "name": "Hadis Najafi",
+      "fate": "Shot dead, 2022",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K4_minoo_majidi_62_FAIRUSE.jpg",
+      "name": "Minoo Majidi, 62",
+      "fate": "Killed, 2022",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/10_iran_women_football_0002_CC.jpg",
+      "name": "Football team",
+      "fate": "Called “traitors”",
+      "fx": 0.5,
+      "fy": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "card": {
+    "img": "iran/P3_ottawa_woman_life_freedom_2022_CCBY2.jpg",
+    "title": "In Iran,",
+    "box": "women are not allowed to:",
+    "items": [
+     "Show their hair in public",
+     "Sing solo in public",
+     "Travel abroad without their husband's permission",
+     "Marry without their father's permission",
+     "Divorce at will",
+     "Keep custody of their children past age 7",
+     "Inherit equally with men"
+    ],
+    "close": "This year, Iran executed at least 25 women. More than any country on earth.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo.png"
+   }
+  },
+  {
+   "message": {
+    "img": "tal/19_group_black.webp",
+    "fx": 0.5,
+    "fy": 0.35,
+    "lines": [
+     "To the women of Iran:",
+     "I see you. I haven’t forgotten you.",
+     "I won’t stop using my voice for you.",
+     "You are not alone."
+    ],
+    "call": "Let’s fight all forms of hatred together, and use social media to spread good.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo.png"
+   }
+  },
+  {
+   "words": {
+    "img": "iran/01_mahsa_amini_grave_saqqez_CCBYSA.jpg",
+    "fy": 0.5,
+    "dark": 0.45,
+    "size": 70,
+    "lines": [
+     [
+      "They are fighting for their lives.",
+      110
+     ]
+    ],
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+    "logow": 620,
+    "logoy": 330,
+    "call": "Let’s start using social media for good.",
+    "cally": 1180
+   }
+  }
+ ]
+}

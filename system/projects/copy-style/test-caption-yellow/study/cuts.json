@@ -1,0 +1,18 @@
+{
+  "note": "times are seconds into reference/study.mp4; a \"change\" is a hard cut, a flash, or a graphic popping on full screen",
+  "threshold": 0.3,
+  "changes": [
+    1.93,
+    4.6
+  ],
+  "count": 2,
+  "per_minute": 2,
+  "average_shot": 20,
+  "shortest": 1.93,
+  "longest": 55.4,
+  "shots": [
+    1.93,
+    2.67,
+    55.4
+  ]
+}

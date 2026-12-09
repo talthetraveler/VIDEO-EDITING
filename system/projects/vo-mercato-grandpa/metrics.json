@@ -1,0 +1,13 @@
+{
+ "wps": 3.7,
+ "shots": 20,
+ "cuts_per_min": 21.2,
+ "median_shot": 2.34,
+ "longest": 6.46,
+ "first_cut": 5.09,
+ "total": 56.73,
+ "grade": [],
+ "dark": [
+  "shot 15 DARK 37 DROPPED C0054.MP4@2.0"
+ ]
+}

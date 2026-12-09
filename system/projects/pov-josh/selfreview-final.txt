@@ -1,0 +1,104 @@
+
+SELF-REVIEW  POV_JOSH_V1.mp4  54.1s
+
+1. CONTACT SHEET -> projects\pov-josh\_review\SHEET.jpg   (LOOK AT IT — framing, decapitation, overlapping text)
+
+2. CAPTIONS — read every line. If a line does not make sense, it is wrong.
+
+     0.0s  local-8d5908abc581c686  Hey, excuse me. Sorry. Where are you from? I'm from Israel. You're from Israel? Yeah. You were born in Israel. Nice to meet you. Nice to meet you too.
+    10.7s  local-8d5908abc581c686  And I was wondering, what is that like? Honestly, it's fun. It's an experience. A lot of different cultures around here. People love it. People are re
+    21.2s  local-8d5908abc581c686  Because a lot of people on social media, they say that Christians cannot live in Israel freely.
+    25.4s  local-8d5908abc581c686  Look at me. What do you mean? I'm living right here, right? Nobody's against me.
+    29.7s  local-8d5908abc581c686  You feel safe in Israel? I feel safer in Israel. I left Germany to come back to Israel. You feel safer in Israel than you feel in Europe? I do. Even t
+    38.6s  local-8d5908abc581c686  What's your favorite part about Israel? Honestly, the people. The people are the best. People
+    43.5s  local-8d5908abc581c686  Me as a Christian, I can go with my cross or go talk to someone and I'll never get discriminated.  <-- CHECK
+             ! three very short tokens in a row — possible garbled run
+    47.9s  local-8d5908abc581c686  You never felt any discrimination? Never.
+    49.8s  local-8d5908abc581c686  So nice to meet you. What's your name? My name is Josh. My name is Tal. Yo, nice to meet you, my brother.
+
+   72 captions, 1 flagged as possible ASR errors.
+
+2b. RENDERED CAPTIONS (65) — exactly what is on screen, in order:
+
+   01   0.12-1.48   Hey excuse me / Sorry
+   01   1.48-2.80   Where are you from
+   01   2.80-3.55   I'm from Israel
+   01   3.55-4.49   You're from Israel? Yeah
+   01   4.49-4.87   You were born
+   01   4.87-5.28   in Israel
+   01   5.28-6.81   Nice to meet you too
+   01   6.81-7.70   I saw your cross
+   01   7.70-8.40   and I was wondering
+   01   8.40-9.17   so you're a Christian
+   01   9.17-9.97   that lives in Israel
+   01   9.97-10.71  Yeah I do
+   02   0.12-0.79   And I was wondering
+   02   0.79-2.26   what is that like
+   02   2.26-3.80   Honestly it's fun
+   02   3.80-5.36   It's an experience
+   02   5.36-6.53   A lot of different
+   02   6.53-7.60   cultures around here
+   02   7.60-8.50   People love it
+   02   8.50-10.51  People are really nice
+   03   0.05-0.80   Because a lot
+   03   0.80-1.14   of people
+   03   1.14-1.74   on social media
+   03   1.74-2.60   they say that Christians
+   03   2.60-3.07   cannot live
+   03   3.07-4.11   in Israel freely
+   04   0.12-0.90   Look at me
+   04   0.90-1.52   What do you mean
+   04   1.52-2.32   I'm living right here
+   04   2.32-4.26   right / Nobody's against me
+   05   0.12-0.49   You feel
+   05   0.49-1.36   safe in Israel
+   05   1.36-1.95   I feel
+   05   1.95-2.67   safer in Israel
+   05   2.67-3.04   I left
+   05   3.04-3.75   Germany to come
+   05   3.75-4.43   back to Israel
+   05   4.43-4.80   You feel
+   05   4.80-5.51   safer in Israel
+   05   5.51-5.73   than you
+   05   5.73-6.62   feel in Europe
+   05   6.62-7.16   I do
+   05   7.16-8.14   Even though you're Christian
+   05   8.14-8.92   Even though I'm Christian
+   06   0.06-0.49   WHAT'S YOUR FAVORITE
+   06   0.49-1.56   part about Israel
+   06   1.56-2.70   Honestly the people
+   06   3.74-4.89   are the best
+   07   0.12-0.94   Me as a Christian  <-- CHECK
+   07   0.94-1.30   I can go
+   07   1.30-1.97   with my cross
+   07   1.97-2.57   or go
+   07   2.57-3.15   talk to someone
+   07   3.15-3.62   and I'll
+   07   3.62-4.42   never get discriminated
+   08   0.16-0.52   You never
+   08   0.52-1.64   felt any discrimination
+   08   1.64-1.85   Never
+   09   0.12-0.38   So nice
+   09   0.38-0.69   to meet you
+   09   0.69-1.26   What's your name
+   09   1.26-1.96   My name is Josh
+   09   1.96-3.10   My name is Tal
+   09   3.10-3.85   Yo nice to meet you
+   09   3.85-4.26   my brother
+
+   65 rendered captions, 1 flagged.
+
+3. BOUNDARY + AUDIO VERIFICATION
+  01  local-8d5908abc581c686 3.407->14.115  clean
+  02  local-8d5908abc581c686 14.381->24.889  clean
+  03  local-8d5908abc581c686 24.82->29.02  clean
+  04  local-8d5908abc581c686 31.62->35.9  clean
+  05  local-8d5908abc581c686 36.665->45.584  clean
+  06  local-8d5908abc581c686 46.76->51.65
+        ends mid-thought on "People" — next spoken word is "here" at 51.73 (0.08s later)
+  07  local-8d5908abc581c686 75.771->80.195  clean
+  08  local-8d5908abc581c686 80.195->82.05  clean
+  09  local-8d5908abc581c686 134.473->138.735  clean
+1 issue(s) — FIX BEFORE SENDING.
+
+DO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.

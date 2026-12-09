@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/ap_portrait_israelhayom.jpg",
+   "pos": "50% 20%",
+   "kicker": "A shepherd's son",
+   "head": "He lived in a tent until he was eight.\n[He became an ambassador]",
+   "body": "*Ishmael Khaldi* herded sheep in a Bedouin village in the Galilee. He became [Israel's first Bedouin diplomat].",
+   "credit": "Photo: AP, via Israel Hayom"
+  },
+  {
+   "photo": "photos/forward_interview.jpg",
+   "pos": "50% 30%",
+   "kicker": "The beginning",
+   "head": "He grew up among Jewish neighbours.\n[They made him feel equal]",
+   "body": "The third of [11 children], he walked miles to school. His father worked at Kibbutz Kfar Hamaccabi. [\"They never made me feel different,\"] he says.",
+   "credit": "Later photo · The Forward"
+  },
+  {
+   "photo": "photos/commons-rutgers-2010.png",
+   "pos": "45% 25%",
+   "kicker": "Building bridges",
+   "head": "He invited Jews to his village.\n[Thousands came]",
+   "body": "In [1993] he began bringing Jewish visitors to Khawalid to hike and learn about Bedouin life. In 2010 he told his story in \"A Shepherd's Journey.\"",
+   "credit": "Speaking at Rutgers University, Oct 2010 · Metallurgist, Wikimedia Commons, public domain"
+  },
+  {
+   "photo": "photos/turkmenistan-mfa-2023.jpg",
+   "pos": "65% 40%",
+   "kicker": "Today",
+   "head": "He failed the diplomat exam twice.\n[He never gave up]",
+   "body": "He joined the Foreign Ministry in [2004] and served in San Francisco and London. In March [2023] he presented his credentials as Israel's ambassador to Turkmenistan.",
+   "credit": "Presenting copies of his credentials, Ashgabat, March 22, 2023 · Ministry of Foreign Affairs of Turkmenistan"
+  },
+  {
+   "final": true,
+   "head": "Be a\ngood\n[neighbour.]",
+   "size": 170,
+   "body": "A Bedouin boy grew up among Jewish neighbours who made him feel equal.\n\nHe spent his life [building bridges]."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "name": "interaction-jordan-broken-arm",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A real low point turned into the warmest surprise: the friend shows the broken arm, Tal at the hospital ('the trip maybe has ended'), then the stranger he hitchhiked with paid the bill because they had no local cash, then 'now we meet another angel, Muhammad'. GoPro only: the iPhone angle (IMG_0045/0046/4321/4328/4332/4334/4342, folder 'iCloud missing originals') is NOT on A: and could not be cut in. Who is who, from the audio and picture: the friend with the broken arm is the one who shows it and later speaks in the car; Tal (red shirt) is the one who hitchhiked to the hospital with the man. The friend's own iPhone story (he hitchhiked to a police station, ambulance) is not in this cut, so nothing here says he hitchhiked.",
+ "title": "my friend broke his arm in Jordan and a stranger paid for the hospital 🇯🇴",
+ "title_lines": [
+  "my friend broke his arm in Jordan and",
+  "a stranger paid for the hospital"
+ ],
+ "title_options": [
+  "pov: your friend breaks his arm in Jordan 🇯🇴",
+  "even in the hospital, Jordan was kind 🇯🇴",
+  "we had no cash and a stranger paid the hospital bill 🇯🇴"
+ ],
+ "post_caption": "Everyone's very kind here. Even in the hospital.",
+ "flag": "jordan",
+ "src": {
+  "1988": "A:/COPY 12/Jordan q/goprp VLOG/GX011988.MP4",
+  "1993": "A:/COPY 12/Jordan q/goprp VLOG/GX011993.MP4",
+  "1997": "A:/COPY 12/Jordan q/goprp VLOG/GX011997.MP4",
+  "1998": "A:/COPY 12/Jordan q/goprp VLOG/GX011998.MP4"
+ },
+ "beats": [
+  {
+   "clip": "1988",
+   "in": 160.36,
+   "out": 170.35,
+   "why": "hook: the friend crouched in the desert showing his arm: 'I broke my arm'",
+   "say": [
+    "You see?",
+    "I broke my arm.",
+    "I can't f***ing move it.",
+    "Look at that."
+   ]
+  },
+  {
+   "clip": "1993",
+   "in": 0.76,
+   "out": 11.35,
+   "why": "Tal at the hospital: the trip maybe has ended",
+   "say": [
+    "Unfortunately, this trip",
+    "is very different",
+    "than we expected,",
+    "because now the trip",
+    "maybe has ended,",
+    "because we're at the hospital",
+    "right now,",
+    "and we're getting treated."
+   ]
+  },
+  {
+   "clip": "1997",
+   "in": 0.0,
+   "out": 22.95,
+   "why": "the turn: the man he hitchhiked with paid, 'Everyone's very kind here. Even in the hospital.' Ends on 'we're casted up'",
+   "say": [
+    "So to get to the hospital,",
+    "I hitchhiked with this man,",
+    "and now he's so nice.",
+    "He hosted us.",
+    "We didn't have cash on us.",
+    "He paid for us.",
+    "We're gonna pay him back,",
+    "obviously,",
+    "but we didn't have",
+    "local currency.",
+    "And this is Jordan, honestly.",
+    "It's one way to see Jordan, no?",
+    "See the hospital.",
+    "Everyone's very kind here.",
+    "Even in the hospital.",
+    "~There's one way to",
+    "Update.",
+    "We're all good.",
+    "We're casted up."
+   ]
+  },
+  {
+   "clip": "1998",
+   "in": 30.9,
+   "out": 44.1,
+   "why": "the friend, in the car: people stopped, gave us food, water, a place to stay, 'now we meet another angel, Muhammad'. Ends on 'you are welcome, sir'",
+   "say": [
+    "People have been so kind.",
+    "They've stopped in the middle of the road,",
+    "give us food, give us drink,",
+    "give us water,",
+    "give us a place to stay.",
+    "And now we meet another angel right here,",
+    "Muhammad.",
+    "So really,",
+    "we really appreciate this.",
+    "You are welcome, sir."
+   ]
+  }
+ ]
+}

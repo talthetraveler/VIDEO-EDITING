@@ -1,0 +1,311 @@
+{
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "pop_y": 330,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "name": "vo-day-one-skate-jordan",
+ "text": "This is day one of skateboarding across Jordan with no money. We had no ride, no bed, and no plan, so we just started rolling down the road, and I told the camera exactly what we were doing. So then a truck driver stopped, a proper semi truck, and he drove us down the road toward Amman. By sunset we still had no bed, but a family squeezed us into their van, and the whole ride, they treated us like family. Then the driver's friend came to pick us up, and I told the camera where we hoped to end up. We told them this trip wasn't about Wadi Rum or Petra, it was about the people, and they drove us way past where they were going, and bought us shawarma, drinks and candy, and then they dropped us off, and I said this. So by nine at night, we had full stomachs, but still no place to sleep. Then we flagged down a truck, asked if he was going to the Dead Sea, and he said yes. That was day one, and follow for more.",
+ "hook": "Day one in Jordan",
+ "hook_key": "ONE",
+ "inserts": [
+  {
+   "after": "exactly what we were doing",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011822.MP4",
+   "in": 3.25,
+   "dur": 5.95,
+   "caps": [
+    {
+     "t0": 0.09,
+     "t1": 1.41,
+     "text": "There's one way to enter Jordan,"
+    },
+    {
+     "t0": 1.41,
+     "t1": 2.31,
+     "text": "on a skateboard."
+    },
+    {
+     "t0": 2.77,
+     "t1": 4.23,
+     "text": "He's trying to sell us on taxis."
+    },
+    {
+     "t0": 4.29,
+     "t1": 5.59,
+     "text": "We're not getting sold on that."
+    }
+   ],
+   "why": "SYNC 1: Tal on his board, selfie: the only way into Jordan, taxis refused (Groq 3.34-8.84; in 0.09 before 'There's', out 0.36 after 'that')"
+  },
+  {
+   "after": "hoped to end up",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011838.MP4",
+   "in": 8.25,
+   "dur": 3.65,
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 1.19,
+     "text": "Hopefully going to the"
+    },
+    {
+     "t0": 1.19,
+     "t1": 1.85,
+     "text": "Dead Sea or somewhere"
+    },
+    {
+     "t0": 1.85,
+     "t1": 2.65,
+     "text": "to sleep there."
+    },
+    {
+     "t0": 2.65,
+     "t1": 3.33,
+     "text": "We'll figure it out."
+    }
+   ],
+   "why": "SYNC 2: Tal in the car after the van family, heading for the Dead Sea (Groq 8.32-11.58; starts after 'down the border' so the word never shows)"
+  },
+  {
+   "after": "and I said this",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011845.MP4",
+   "in": 0.85,
+   "dur": 4.97,
+   "caps": [
+    {
+     "t0": 0.11,
+     "t1": 0.89,
+     "text": "From this point,"
+    },
+    {
+     "t0": 0.89,
+     "t1": 1.61,
+     "text": "we'll figure it out,"
+    },
+    {
+     "t0": 1.67,
+     "t1": 2.83,
+     "text": "but we just got dropped off."
+    },
+    {
+     "t0": 2.91,
+     "t1": 4.67,
+     "text": "They gave us some food."
+    }
+   ],
+   "why": "SYNC 3: Tal at night just after the family dropped them off (Groq 0.96-5.52)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011822.MP4",
+   "in": 0.3,
+   "why": "HOOK + face anchor: Tal skating, selfie, in Jordan"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011819.MP4",
+   "in": 0.5,
+   "at": "We had no ride",
+   "why": "Tal skating the empty road: no ride, rolling"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011820.MP4",
+   "in": 1.0,
+   "at": "so we just started rolling",
+   "why": "the Jordanian flag and the road ahead"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011822.MP4",
+   "in": 3.25,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011830.MP4",
+   "in": 1.0,
+   "at": "So then a truck driver",
+   "why": "the view from the semi-truck cab"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011829.MP4",
+   "in": 22.0,
+   "at": "a proper semi truck",
+   "why": "inside the cab with the driver"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011829.MP4",
+   "in": 42.0,
+   "at": "and he drove us",
+   "why": "the road from the cab"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011834.MP4",
+   "in": 19.0,
+   "at": "By sunset",
+   "why": "golden light, roadside, the Amman sign: still no bed"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011835.MP4",
+   "in": 20.0,
+   "at": "but a family squeezed",
+   "why": "his board on a lap in the van (stickers)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011835.MP4",
+   "in": 80.0,
+   "at": "and the whole ride",
+   "why": "his friend riding in the van"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011838.MP4",
+   "in": 2.0,
+   "at": "Then the driver's friend",
+   "why": "Tal in the next car, runs into SYNC 2 (same take)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011838.MP4",
+   "in": 8.25,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011836.MP4",
+   "in": 38.0,
+   "at": "We told them",
+   "why": "in the van at sunset",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011835.MP4",
+     "in": 80.0
+    }
+   ]
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011844.MP4",
+   "in": 20.0,
+   "at": "and they drove us way",
+   "why": "the market lights where they stopped to eat"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011846.MP4",
+   "in": 8.0,
+   "at": "and bought us shawarma",
+   "why": "him with the shawarma bag",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011846.MP4",
+     "in": 17.0
+    }
+   ]
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011845.MP4",
+   "in": 0.85,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011846.MP4",
+   "in": 17.0,
+   "at": "So by nine at night",
+   "why": "Tal excited on the dark roadside, bag in hand"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011851.MP4",
+   "in": 38.0,
+   "at": "Then we flagged down",
+   "why": "a truck passing on the night road",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011855.MP4",
+     "in": 5.0
+    }
+   ]
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011851.MP4",
+   "in": 10.0,
+   "at": "and he said yes",
+   "why": "his friend at the roadside",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011855.MP4",
+     "in": 10.0
+    }
+   ]
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011845.MP4",
+   "in": 2.0,
+   "at": "That was day one",
+   "why": "close: Tal on camera",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX011822.MP4",
+     "in": 0.3
+    }
+   ]
+  }
+ ],
+ "pops": [
+  {
+   "at": "and no plan",
+   "text": "NO PLAN",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "about the people",
+   "text": "THE PEOPLE",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 330
+  },
+  {
+   "at": "the Dead Sea",
+   "text": "DEAD SEA",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "at": "and no plan",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "about the people",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "the Dead Sea",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  }
+ ],
+ "allow_short": true
+}

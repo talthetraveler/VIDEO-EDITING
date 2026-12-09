@@ -1,0 +1,36 @@
+{
+ "total": 12.0,
+ "cuts": [
+  0.0,
+  1.8,
+  2.7,
+  3.3,
+  3.9,
+  4.5,
+  5.4,
+  6.3,
+  6.9,
+  7.8,
+  8.4,
+  9.0,
+  9.6,
+  10.5,
+  12.0
+ ],
+ "beats": [
+  " 0 KEEP GX012027.MP4@0.2 1.80s luma 104 clip 4.4s hdr False | HOOK: Tal selfie in front of the Treasury, face up (C-0y opener = two guys looking up at Petra); POV text on",
+  " 1 KEEP GX012028.MP4@3.0 0.90s luma 90 clip 14.3s hdr False | Treasury, two people small in frame",
+  " 2 KEEP GX012029.MP4@10 0.60s luma 107 clip 35.3s hdr False | Treasury wide, static",
+  " 3 KEEP GX012018.MP4@12 0.60s luma 101 clip 39.6s hdr False | inside the Siq, walker small between canyon walls",
+  " 4 KEEP GX011990.MP4@0.9 0.60s luma 102 clip 3.7s hdr False | TURN: his hand fills the lens (fully covered ~0.75-1.75 s of this clip); cut on the covered frame, next shot is the reveal",
+  " 5 KEEP GX011979.MP4@15 0.90s luma 134 clip 86.3s hdr False | REVEAL: desert road, skater far down it",
+  " 6 KEEP GX011982.MP4@8 0.90s luma 142 clip 31.1s hdr False | skateboard on the road",
+  " 7 KEEP GX011982.MP4@22 0.60s luma 138 clip 31.1s hdr False | skate",
+  " 8 KEEP GX011938.MP4@12 0.90s luma 127 clip 38.8s hdr False | Tal selfie in the desert",
+  " 9 KEEP GX011955.MP4@20 0.60s luma 129 clip 55.0s hdr False | desert walker",
+  "10 KEEP GX011958.MP4@15 0.60s luma 120 clip 44.7s hdr False | Wadi Rum camp",
+  "11 KEEP GX011985.MP4@5 0.60s luma 132 clip 18.6s hdr False | Tal in the cap on the road",
+  "12 KEEP GX011958.MP4@30 0.90s luma 143 clip 44.7s hdr False | Wadi Rum camp selfie",
+  "13 KEEP GX012034.MP4@30 1.50s luma 113 clip 93.0s hdr False | END: Siq, figure walking away through the canyon (C-0y ends on a silhouette)"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "name": "mont-people-of-the-world",
+ "frame_io_name": "PEOPLE OF THE WORLD.mp4",
+ "format": "formats/country-template-reels.md, recipe 1 (DRw49dUDE2N, Danyel and Joia 'The people of Morocco', measured)",
+ "references_used": [
+  "DRw49dUDE2N"
+ ],
+ "bpm": 144,
+ "look": "none",
+ "dark_floor": 40,
+ "music": {
+  "mood": "cinematic upbeat-emotional, drums enter after the 1.6 s flash, ~144 BPM (reference 143.6 BPM)",
+  "bpm": 144,
+  "beat_grid_needed": true,
+  "note": "half beat = 6.25 fr; flash shots 4 fr (0.13 s); portraits hb 7 = 1.46 s (reference 1.24-1.56 s); last hb 10. Reference song not reused (rights): a mood match from reels/shorts/music (faces-cinematic-80 is too slow; use upbeat-travel-140)."
+ },
+ "title_style": "pov_small",
+ "title_lines": [
+  "the people",
+  "of the world"
+ ],
+ "title_y": 1040,
+ "title_in": 1.6,
+ "title_hold": 3.1,
+ "cap_y": 1360,
+ "note_captions": "Per-shot captions are OUR descriptions of what is visible (reference captions each shot with an action: 'saying hi to the camera', 'playing football on the ground'). Wording unverified by Tal: check each against the photo. No child appears in any shot.",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06897.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Cuba woman",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC02465.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): India, saffron man",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03227.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Thailand, straw hat",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06236.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Ecuador seamstress",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03883.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Vietnam, boots",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC02409.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): India fruit stand",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06906.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Cuba man reading",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03689.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Indonesia crater lake",
+   "fr": 4,
+   "band": 1.5
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC00898.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Thailand food stall",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC08490.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Georgia headscarf",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC04714.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Indonesia shop",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06405.JPG",
+   "why": "FLASH (DRw49 0.12-0.16 s shots): Cuba hat",
+   "fr": 4
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03689.JPG",
+   "why": "Indonesia: smiling, eyes to lens (landscape, 3:2 band) (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "greeting me at the crater lake",
+   "band": 1.5
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03227.JPG",
+   "why": "Thailand (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "selling fresh greens at the market"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06906.JPG",
+   "why": "Cuba (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "reading the paper in the shade"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC02409.JPG",
+   "why": "India (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "relaxing at his fruit stand"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03883.JPG",
+   "why": "Vietnam (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "taking a break on the mountain path"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06897.JPG",
+   "why": "Cuba (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "looking out into the light"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC02465.JPG",
+   "why": "India (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "taking a call at the market"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06236.JPG",
+   "why": "Ecuador (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "sewing at her market stall"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC04714.JPG",
+   "why": "Indonesia (one portrait per beat group, never two similar in a row, countries alternate)",
+   "hb": 7,
+   "cap": "behind the counter of his little shop"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06405.JPG",
+   "why": "Cuba: hat, cigar, valley behind; the held last frame (reference ends on a 1.1 s hold then 'Let's go.')",
+   "hb": 10,
+   "cap": "enjoying a cigar in the valley"
+  }
+ ]
+}

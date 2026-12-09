@@ -1,0 +1,99 @@
+# DY6x8Cvjrjr
+
+QUEUE: T96 / explainer / Oman
+make: 'Can a guy with $0 catch his own dinner?' spearfishing VO
+his note: Voiceover
+status: todo
+
+MASTER:
+| 408 | DY6x8Cvjrjr | T96 | VO: “Bajau divers make goggles from wood and broken glass, but do they leak?” (Tal: “Voiceover”) (new, Oct 26 batch B) | 85.4 s · 47 cuts, avg 1.8 s | warm natural doc, 3:4 · VO + sync bites · no commercial track | Oman: “These Omani fishermen hunt lobster with nothing but a spear… can a guy with $0 catch his own dinner?” Timed script in files/tal_refs_batchB_oct26.md |
+
+TEMPLATE:
+| T96 | "Does it actually work?" local-craft VO (weird local method → steps → I test it) | 1 | `DY6x8Cvjrjr` |
+
+LIBRARY ENTRY:
+DY6x8Cvjrjr � Andrew Fraser (@frasera) � Tal:
+"Voiceover" (PRIORITY)
+https://www.instagram.com/reel/DY6x8Cvjrjr/
+ � Type: VOICEOVER: craft process + 'does it work?' test
+ � Length: 85.4 s � 47 cuts
+ � Hook (first 2 s): "Bajau divers make goggles from wood and
+    broken glass, but do they leak?" (0�5.6 s) over a close-up of the
+    goggles, then him in the water. The question is the hook: a weird
+    object plus a doubt you want answered.
+ � Structure: Verbatim VO (transcript; "Bad Jowd" = Bajau): [0.0]
+    "Bajau divers make goggles from wood and broken glass, but do
+    they leak?" [5.6] "Let's try and give it a go." [7.6] "They carve each
+    pair completely by hand. No factories, no machines, just scraps of
+    wood and a machete and a broken pane of window glass." [16.9]
+    "First, they carve the wooden frame until each eyepiece hits tight
+    against the diver's face." [22.2] (sync, him) "It is pretty remarkable
+    how quickly he's been able to knock these things out with basically
+    just different knives and whittling away." [29.8] "Then comes the
+    part that feels completely wrong." [32.6] "They break the glass
+    apart and shape each lens by hand using a machete." [39.8] (sync)
+    "As the glass attaches, I can see the holes... It's going to be pretty
+    interesting to see how you manage to make this watertight." [46.5]
+    "But one tiny gap means seawater floods straight into your
+    eyes." [50.7] "So they pack the gaps with paper and seal every
+    opening by hand until the goggles are watertight." [57.2] "Finally,
+    the two eyepieces are tied together with fishing line and wire, and
+    the rubber strap holds everything in place." [64.1] "They look pretty
+    janky, so I tried them." [70.7] (sync, in the water) "Somehow these
+    wooden goggles actually seal pretty well. The vision on this is
+    ridiculously good... it is incredible how well these things work." Beat
+    by beat: 1) question hook with doubt, 2) "let's try" promise, 3) the
+    constraint ("no factories, no machines, just..."), 4) process steps
+  signposted First  Then comes the part that feels completely wrong
+   But one tiny gap  So  Finally, 5) his own on-camera reactions
+  spliced between narrated steps, 6) the test, 7) a verdict that
+  answers the hook.
+� Cut rhythm: ~1.8 s average. Macro hand shots change on every
+  clause, and the line lands on the cut. The narrator is calm and
+  documentary, in present tense; his sync bites are casual and
+  amazed.
+� Text style: Small white italic serif captions, one key phrase at a
+  time, lower-middle. The final verdict word gets a bigger, coloured
+  italic.
+� Grade: Warm natural documentary, golden skin, deep blue sea; 3:4
+  frame.
+� Song: No commercial track identified (soft ambient bed under the
+  VO).
+� What makes it work: An open question (do they leak?) that only
+  the last 15 s answer, so people stay. Every step adds a new threat
+  (holes, gaps, seawater), and the signpost words make 85 s feel like
+  5 chapters. The respectful outsider voice tries the thing himself
+  instead of just watching.
+� Template: NEW T96 "Does it actually work?" local-craft VO (added
+  to the master)
+� Tal's version: OMAN, spearfishing with locals for a $0 dinner.
+  Full timed script: [0�5] VO: "These Omani fishermen hunt lobster
+  with nothing but a spear and bare feet. But can a guy with zero
+  dollars catch his own dinner?"  d33656db (Tal with the Omani men
+  and the spear in turquoise shallows, vertical) [5�7] VO: "Let's find
+  out."  e7d55b1d (walking shirtless with the spear beside the local
+  man) [7�15] VO: "First, I needed a boat. I had no money, so I offered
+  the only thing I have: a free video."  SYNC ba335655: "I make free
+  advertisement, you take me boat free." / "Okay, no problem." [15�
+  21] VO: "No shops. No restaurants. Just reef, turquoise water, and
+  whatever you can catch."  8cd91842 (boat to the island) +
+  b1072fe6 / 52d6caf8 (drone, boat on turquoise shallows) [21�28]
+  VO: "The locals walk the shallows barefoot, spear raised, reading the
+  water for movement."  635dbe12 (spearfishing together, 0:00�
+  0:07) [28�31] VO: "Then comes the part that feels completely
+  wrong." [31�37] SYNC e7d55b1d: "I feel like I'm in a tribe in Papua
+  New Guinea right now... ready to hunt some lobster." [37�43] VO:
+  "But one slow move and it's gone under the rock."  635dbe12 (the
+  shouting, a miss) [43�50] VO: "So we kept going. Again. And again."
+   635dbe12 (laughing, "yalla habibi") [50�57] VO: "Finally..." 
+  SYNC 8d0ea6aa: "Yeah, we got one lobster. Hunter-gatherer life in
+  this island." [57�66] VO: "Zero dollars. One boat ride paid with a
+  video. One lobster. Somehow... it actually works."  drone
+  b1072fe6, end on Tal's grin from 8d0ea6aa. Caption (big italic): "it
+    actually works." UNCHECKED (ask Tal): that the spear was the locals'
+    own or homemade, the island's name, whether they cooked and ate
+    the lobster, and whether it was one lobster or more. "Bare feet"
+    comes from the clip descriptions only; check it on the footage.
+ � First VO lines: "These Omani fishermen hunt lobster with nothing
+    but a spear and bare feet." / "But can a guy with zero dollars catch
+    his own dinner?"

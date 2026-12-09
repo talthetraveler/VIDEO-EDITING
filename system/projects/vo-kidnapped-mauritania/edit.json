@@ -1,0 +1,196 @@
+{
+  "name": "vo-kidnapped-mauritania",
+  "text": "I got kidnapped in Mauritania by a random man with a truck. Well, not really. So back in Spain, I saw a guy wearing these clothes, asked if I could take his picture, and he ended up telling his friend in Mauritania to take care of me. So when I got there, his friend picked me up and took me straight to his home. So within a few hours, he'd dressed me like a local, taken me to his family's house for dinner, and driven his truck straight onto the beach at night. No joke. But then he let me drive his car. So the next day, I asked him why he'd do all this for a stranger.",
+  "look": "B",
+  "voice_settings": {
+    "stability": 0.22,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.12
+  },
+  "gap_max": 9.0,
+  "gap_in": 9.0,
+  "split_vid": 999,
+  "split_over": 999,
+  "cap_y": 1344,
+  "cap_size": 54,
+  "cap_stroke": 4,
+  "breaths": {},
+  "pop_y": 330,
+  "pops": [
+    {
+      "at": "Mauritania by a",
+      "text": "MAURITANIA",
+      "color": "yellow",
+      "dur": 1.0
+    }
+  ],
+  "inserts": [
+    {
+      "after": "straight to his home",
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0531.MP4",
+      "in": 6.62,
+      "dur": 5.4,
+      "why": "Tal on camera the hour it happened: a local he doesn't know invited him home",
+      "caps": [
+        {
+          "t0": 0.04,
+          "t1": 0.85,
+          "text": "Already first experience"
+        },
+        {
+          "t0": 0.85,
+          "t1": 1.6,
+          "text": "right now"
+        },
+        {
+          "t0": 1.6,
+          "t1": 2.85,
+          "text": "a local invited me to his home"
+        },
+        {
+          "t0": 3.8,
+          "t1": 4.6,
+          "text": "Don't even know him"
+        },
+        {
+          "t0": 4.6,
+          "t1": 5.4,
+          "text": "but he's just opening"
+        }
+      ]
+    },
+    {
+      "after": "drive his car",
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0580.MP4",
+      "in": 8.3,
+      "dur": 1.92,
+      "why": "his live reaction behind the wheel of Mario's car",
+      "caps": [
+        {
+          "t0": 0.3,
+          "t1": 1.05,
+          "text": "This guy's the best guy"
+        },
+        {
+          "t0": 1.05,
+          "t1": 1.9,
+          "text": "I've met in my life"
+        }
+      ],
+      "post": 0.05,
+      "pre": 0.05
+    },
+    {
+      "after": "all this for a stranger",
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0787.MP4",
+      "in": 14.42,
+      "dur": 5.06,
+      "why": "the payoff from Mario himself: you're not a stranger (Rule 0)",
+      "caps": [
+        {
+          "t0": 0.08,
+          "t1": 0.7,
+          "text": "Why me?"
+        },
+        {
+          "t0": 1.43,
+          "t1": 2.0,
+          "text": "That's like..."
+        },
+        {
+          "t0": 3.73,
+          "t1": 5.0,
+          "text": "You're not a stranger"
+        }
+      ],
+      "post": 0.0
+    }
+  ],
+  "shots": [
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0533.MP4",
+      "in": 10.5,
+      "x": 0.5,
+      "why": "hook: Tal on camera in the local robe, laughing (open on Tal). Known: he says 'looking like a local' at 1.7-3.3 s under the VO (the sharpest Tal shot of that evening; the later laugh at 3.3+ is soft, blurdetect 18) (fix: sharper/brighter stretch)"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0524.MP4",
+      "in": 1.8,
+      "x": 0.4,
+      "at": "Well, not really",
+      "why": "the turn over Mario at his truck, in the clothes Tal had photographed in Spain"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0526.MP4",
+      "in": 23.0,
+      "x": 0.5,
+      "at": "asked if I could",
+      "why": "the friend: Mario driving (covers the Spain photo line; no shot of the photo exists)"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0565.MP4",
+      "in": 17.0,
+      "x": 0.5,
+      "at": "So when I got there",
+      "why": "POV from Mario's car: 'no idea what the plan is, just driving in this car' (replaces a Tal-talking shot: lip flap) (fix: sharper/brighter stretch)"
+    },
+    {
+      "insert": 0,
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0531.MP4",
+      "in": 6.62,
+      "x": 0.6
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0532.MP4",
+      "in": 39.0,
+      "x": 0.4,
+      "at": "So within a few hours",
+      "why": "the robe going on"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0536.MP4",
+      "in": 4.0,
+      "x": 0.5,
+      "at": "taken me to his",
+      "why": "walking to his family's house"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0561.MP4",
+      "in": 6.5,
+      "x": 0.5,
+      "at": "and driven his truck",
+      "why": "headlights onto the sand (fix: sharper/brighter stretch)"
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0580.MP4",
+      "in": 6.81,
+      "x": 0.6,
+      "at": "But then he let",
+      "why": "the car, plays straight into his line"
+    },
+    {
+      "insert": 1,
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0580.MP4",
+      "in": 8.3,
+      "x": 0.6
+    },
+    {
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0787.MP4",
+      "in": 11.21,
+      "x": 0.45,
+      "at": "So the next day",
+      "why": "Mario driving the next day, plays straight into the answer"
+    },
+    {
+      "insert": 2,
+      "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0787.MP4",
+      "in": 14.42,
+      "x": 0.45
+    }
+  ],
+  "tail": 5.51,
+  "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+  "pop_hide_caps": true
+}

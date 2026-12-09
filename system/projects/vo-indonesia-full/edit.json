@@ -1,0 +1,290 @@
+{
+ "name": "vo-indonesia-full",
+ "text": "I landed in Bali in the middle of Ramadan with no money for food, and one of my first nights there, a group of men sitting on the ground handed me a plate. I asked why, and one of them typed it into his phone. To break the fast. So then on Nusa Penida, a bungee owner let me jump off a cliff over the sea for a promo video. So I looked at the horizon, and jumped. Then my friend Carmen and I hitchhiked across Lombok in the back of pickups, next to watermelons and cabbages, all the way to Rinjani, where our guide, Wadi, had been leading people up this volcano for five years. We slept on the crater rim, above the clouds, and then I hitchhiked down alone, with strangers handing me tea by the road. So then at Bromo, I ended up carrying a family's kids up the crater stairs, and as our jeep pulled away, they were yelling. On Eid, another family pulled us into their living room and just kept feeding us. And when I finally got to Jakarta, I called the family from Bromo. And then I told my mom to come meet me in Japan. That's the next video.",
+ "look": "B-green",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "allow_short": true,
+ "pops": [
+  {
+   "at": "Ramadan",
+   "text": "RAMADAN",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "To break the fast",
+   "text": "TO BREAK THE FAST",
+   "color": "yellow",
+   "dur": 1.3
+  },
+  {
+   "at": "Nusa Penida",
+   "text": "NUSA PENIDA",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "Rinjani",
+   "text": "RINJANI",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "Bromo, I ended",
+   "text": "BROMO",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "Eid",
+   "text": "EID",
+   "color": "yellow",
+   "dur": 0.9
+  }
+ ],
+ "sfx": [],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "after": "for a promo video",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2751.MP4",
+   "in": 26.3,
+   "dur": 5.15,
+   "why": "SYNC the fear and the owner's one instruction, on the cliff edge",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.6,
+     "text": "I'm scared"
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.0,
+     "text": "Of course, it's okay"
+    },
+    {
+     "t0": 3.2,
+     "t1": 5.15,
+     "text": "Do not look down"
+    }
+   ]
+  },
+  {
+   "after": "and jumped",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2752.MP4",
+   "in": 23.45,
+   "dur": 4.05,
+   "why": "SYNC the jump itself: countdown and off the cliff",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 2.6,
+     "text": "Ready, set, go!"
+    }
+   ]
+  },
+  {
+   "after": "for five years",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2988.MP4",
+   "in": 11.1,
+   "dur": 6.5,
+   "why": "SYNC Wadi says his own fact (Rule 0): this mountain is his house",
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 1.9,
+     "text": "And then I doing this mountain"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.6,
+     "text": "all the time"
+    },
+    {
+     "t0": 4.4,
+     "t1": 5.8,
+     "text": "Like, this is my house,"
+    },
+    {
+     "t0": 5.8,
+     "t1": 6.5,
+     "text": "guys"
+    }
+   ]
+  },
+  {
+   "after": "they were yelling",
+   "clip": "A:/COPY 12/indonesia/sony clips/IMG_4563.MP4",
+   "in": 0.0,
+   "dur": 2.86,
+   "why": "SYNC the promise the ending pays off: 'see you in Jakarta' (audio of the family; picture is the Bromo stairs from above, so no child's face is shown)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.4,
+     "text": "See you in Jakarta!"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.86,
+     "text": "See you in Jakarta!"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+   "in": 0.3,
+   "why": "hook face (flash-forward): Tal grinning on the back of a pickup in Lombok"
+  },
+  {
+   "at": "and one of my first nights there",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2559.MP4",
+   "in": 0.5,
+   "why": "Bali street on the way in"
+  },
+  {
+   "at": "a group of men sitting",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2572.JPEG",
+   "in": 0.0,
+   "zoom": 1.05,
+   "why": "the men on the mat that night in Bali"
+  },
+  {
+   "at": "I asked why",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2573.JPEG",
+   "in": 0.0,
+   "zoom": 1.1,
+   "why": "the man who answered on his phone"
+  },
+  {
+   "at": "So then on Nusa Penida",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2751.MP4",
+   "in": 20.0,
+   "why": "Tal in the harness on the cliff over the sea"
+  },
+  {
+   "at": "off a cliff over the sea",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2752.MP4",
+   "in": 8.0,
+   "why": "on the platform over the sea, waiting for the go"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2751.MP4",
+   "in": 26.3
+  },
+  {
+   "at": "So I looked at the horizon",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2751.MP4",
+   "in": 56.0,
+   "why": "told to look to the horizon, at the edge"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2752.MP4",
+   "in": 23.45
+  },
+  {
+   "at": "Then my friend Carmen",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2886.MP4",
+   "in": 0.3,
+   "why": "Tal and Carmen on a pickup in Lombok, cabbages behind"
+  },
+  {
+   "at": "next to watermelons",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2827.MP4",
+   "in": 3.25,
+   "why": "Carmen next to the watermelons"
+  },
+  {
+   "at": "all the way to Rinjani",
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0467.MP4",
+   "in": 1.0,
+   "why": "Rinjani crater from the drone"
+  },
+  {
+   "at": "where our guide, Wadi",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2988.MP4",
+   "in": 7.2,
+   "why": "Wadi on the rim; same take runs straight into his own line (in-point set so it meets the sync)"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_2988.MP4",
+   "in": 11.1
+  },
+  {
+   "at": "We slept on the crater rim",
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0475.MP4",
+   "in": 4.0,
+   "why": "on the rim above the clouds, held through the hitchhike down"
+  },
+  {
+   "at": "with strangers handing me tea",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_3093.MP4",
+   "in": 1.6,
+   "why": "a stranger by the road handing Tal a tea (the sharp stretch, before the take blurs at 4.5 s)"
+  },
+  {
+   "at": "So then at Bromo",
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0697.MP4",
+   "in": 1.0,
+   "why": "the Bromo crater stairs from above"
+  },
+  {
+   "at": "and as our jeep pulled away",
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0697-1.MP4",
+   "in": 2.0,
+   "why": "the crater ridge and the crowd leaving, no faces"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/indonesia/drone/DJI_0697.MP4",
+   "in": 12.0
+  },
+  {
+   "at": "On Eid, another family",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1713.MP4",
+   "in": 2.0,
+   "why": "on the floor with the family on Eid"
+  },
+  {
+   "at": "and just kept feeding us",
+   "clip": "A:/COPY 12/indonesia/sony clips/C1635.MP4",
+   "in": 19.0,
+   "why": "the host bringing more food"
+  },
+  {
+   "at": "And when I finally got to Jakarta",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_5737.MP4",
+   "in": 0.3,
+   "why": "the table in Jakarta"
+  },
+  {
+   "at": "And then I told my mom",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_5434.MP4",
+   "in": 0.3,
+   "why": "close: Tal and the Eid family waving"
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "one chronological journey (Bali -> Nusa Penida -> Lombok/Rinjani -> Bromo -> Eid -> Jakarta), place-name pops instead of chapter cards; syncs at the cliff (fear + jump), Wadi's own line, and the 'see you in Jakarta' promise that the Jakarta line pays off",
+ "notes": "IMG_4563 shows the kids' faces close, so only its audio is used, over the Bromo drone. IMG_2572/2573 are photos (stills). allow_short is on because the photos and short phone clips are padded by the builder. Ijen and 'Java with Carmen again' dropped for length. No Tal face exists for the close; it ends on the Eid family waving.",
+ "pop_hide_caps": true
+}

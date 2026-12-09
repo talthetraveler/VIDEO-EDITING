@@ -1,0 +1,128 @@
+{
+ "raw/talmud_0.jpg": {
+  "title": "Talmud set",
+  "author": "Reuvenk",
+  "licence": "CC BY 3.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=3559428",
+  "provider": "wikimedia",
+  "px": "2239x1568",
+  "query": "Talmud"
+ },
+ "raw/talmud_1.jpg": {
+  "title": "Várdomb utcai zsinagóga és a Talmud Tora imaház",
+  "author": "Bessenyei Gedő István",
+  "licence": "CC BY-SA 3.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=15027357",
+  "provider": "wikimedia",
+  "px": "3648x2736",
+  "query": "Talmud"
+ },
+ "raw/talmud_2.jpg": {
+  "title": "Congregation Talmud Torah (Breed Street Shul), Boyle Heights, Los Angeles",
+  "author": "Los Angeles",
+  "licence": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=3946884",
+  "provider": "wikimedia",
+  "px": "2820x2172",
+  "query": "Talmud"
+ },
+ "raw/babylonian_talmud_0.jpg": {
+  "title": "Babylonian Talmud Lwow 1864",
+  "author": "Library of Jewish Community in Bielsko-Biala, Poland",
+  "licence": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=63564649",
+  "provider": "wikimedia",
+  "px": "2436x3563",
+  "query": "Babylonian Talmud"
+ },
+ "raw/babylonian_talmud_1.jpg": {
+  "title": "Pages of the Babylonian Talmud (PicJew)",
+  "author": "Baruch-picjew",
+  "licence": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203721253",
+  "provider": "wikimedia",
+  "px": "3888x2592",
+  "query": "Babylonian Talmud"
+ },
+ "raw/babylonian_talmud_2.jpg": {
+  "title": "Talmud set",
+  "author": "Reuvenk",
+  "licence": "CC BY 3.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=3559428",
+  "provider": "wikimedia",
+  "px": "2239x1568",
+  "query": "Babylonian Talmud"
+ },
+ "raw/koran_0.jpg": {
+  "title": "Illuminated Manuscript Koran, Walters Art Museum Ms. W.853.I, fol. 462a",
+  "author": "Walters Art Museum Illuminated Manuscripts",
+  "licence": "CC CC0 1.0",
+  "source_url": "https://www.flickr.com/photos/39699193@N03/3856049814",
+  "provider": "flickr",
+  "px": "1024x1018",
+  "query": "Koran"
+ },
+ "raw/chuppah_0.jpg": {
+  "title": "Jamie's Chuppah",
+  "author": "deb roby",
+  "licence": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/45802332@N00/1130475513",
+  "provider": "flickr",
+  "px": "1017x1024",
+  "query": "chuppah"
+ },
+ "raw/jewish_wedding_0.jpg": {
+  "title": "Jewish wedding Vienna Jan 2007 005",
+  "author": "Gryffindor",
+  "licence": "CC BY 2.5",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=1603886",
+  "provider": "wikimedia",
+  "px": "1600x1200",
+  "query": "Jewish wedding"
+ },
+ "raw/headscarf_0.jpg": {
+  "title": "Headscarf",
+  "author": "Street matt",
+  "licence": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/119760624@N05/15123238053",
+  "provider": "flickr",
+  "px": "1024x1024",
+  "query": "headscarf"
+ },
+ "raw/headscarf_1.jpg": {
+  "title": "Mina de la Cruz - Lady With Headscarf [2010]",
+  "author": "Gandalf's Gallery",
+  "licence": "CC BY-NC-SA 2.0",
+  "source_url": "https://www.flickr.com/photos/45482849@N03/5875979855",
+  "provider": "flickr",
+  "px": "1017x1024",
+  "query": "headscarf"
+ },
+ "raw/wig_mannequin_0.jpg": {
+  "title": "wig mannequins",
+  "author": "Leo Reynolds",
+  "licence": "CC BY-NC-SA 2.0",
+  "source_url": "https://www.flickr.com/photos/49968232@N00/8543606249",
+  "provider": "flickr",
+  "px": "1024x1024",
+  "query": "wig mannequin"
+ },
+ "raw/wedding_rings_0.jpg": {
+  "title": "Wedding Ring Heart",
+  "author": "Troy B Thompson",
+  "licence": "CC BY-NC-ND 2.0",
+  "source_url": "https://www.flickr.com/photos/67324926@N00/434922876",
+  "provider": "flickr",
+  "px": "1024x1024",
+  "query": "wedding rings"
+ },
+ "raw/mishnah_manuscript_0.jpg": {
+  "title": "Maimonides Commentary on the Mishnah (1)",
+  "author": "JHistory",
+  "licence": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=36793243",
+  "provider": "wikimedia",
+  "px": "5312x2988",
+  "query": "Mishnah manuscript"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/etv-ayesha-selfie.jpg",
+   "pos": "50% 20%",
+   "kicker": "Across the border",
+   "head": "An Indian doctor saved a Pakistani girl's life.\n[Her family had no money]",
+   "body": "*Ayesha Rashan*, 19, of Karachi, got a new heart in Chennai from Dr. [K.R. Balakrishnan]'s team. The hospital and a trust covered the bill.",
+   "credit": "Ayesha Rashan, undated portrait · ETV Bharat",
+   "fit": "group",
+   "top": "12%"
+  },
+  {
+   "photo": "photos/jang-ayesha-chennai.jpg",
+   "fit": "group",
+   "top": "10%",
+   "kicker": "The beginning",
+   "head": "At 14, she arrived in India with heart failure.\n[Her mother was a single parent]",
+   "body": "In [2019], *Ayesha* came to Dr. Balakrishnan in Chennai. He said her family had no money: [\"We had to do something to help.\"]",
+   "credit": "Ayesha Rashan (right), April 2024 · Jang"
+  },
+  {
+   "photo": "photos/dtnext-ani-interview.jpg",
+   "pos": "50% 20%",
+   "kicker": "The transplant",
+   "head": "On 31 January 2024, a heart flew in from Delhi.\n[It saved her life]",
+   "body": "A 69-year-old brain-dead man from Delhi was the donor. The surgery at *MGM Healthcare* cost over [Rs 35 lakh], covered by the hospital, Aishwaryam Trust and other patients.",
+   "credit": "Ayesha Rashan speaking to ANI, April 2024 · ANI via DT Next"
+  },
+  {
+   "final": true,
+   "head": "A patient\nis a patient,\n[anywhere.]",
+   "size": 150,
+   "body": "Dr. Suresh Rao, co-director of the heart institute, said: \"We don't look at their religion or their place of birth.\""
+  }
+ ]
+}

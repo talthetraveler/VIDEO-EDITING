@@ -43,7 +43,7 @@ console.log(`\nSELF-REVIEW  ${basename(mp4)}  ${dur.toFixed(1)}s\n`);
 let acc = 0;
 const stamps = [];
 for (const b of edit.beats) {
-  const len = b[2] - b[1];
+  const len = (b[2] - b[1]) / ((b[6] && b[6].speed) || 1);   // slow-mo plays longer on screen
   stamps.push(acc + len * 0.35, acc + len * 0.75);   // two looks per beat
   acc += len;
 }
@@ -103,7 +103,7 @@ for (const b of edit.beats) {
   const mark = hits.length ? "  <-- CHECK" : "";
   console.log(`   ${(acc).toFixed(1).padStart(5)}s  ${tag}  ${line.slice(0, 150)}${mark}`);
   for (const [, why] of hits) { console.log(`             ! ${why}`); flagged++; }
-  acc += (to - ss);
+  acc += (to - ss) / ((b[6] && b[6].speed) || 1);
 }
 console.log(`\n   ${capCount} captions, ${flagged} flagged as possible ASR errors.`);
 
@@ -132,10 +132,12 @@ let vrc = 0;
 try {
   const v = execFileSync("node", [join(ROOT, "scripts/verify-cut.mjs"), editPath, "--render", mp4],
     { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
-  console.log(String(v).split("\n").filter((l) => /CUT |cut\(s\)|issue|clean|Safe|FIX/.test(l)).join("\n"));
+  // ^ {6,}\S keeps the indented REASON line under a flagged beat - without it the gate printed
+  // "7 issues" with no way to tell which were real (2026-11-14, sivan-flowers).
+  console.log(String(v).split("\n").filter((l) => /CUT |cut\(s\)|issue|clean|Safe|FIX|^ {6,}\S/.test(l)).join("\n"));
 } catch (e) {
   vrc = 1;
-  console.log(String(e.stdout ?? "").split("\n").filter((l) => /CUT |cut\(s\)|issue|FIX|->/.test(l)).join("\n"));
+  console.log(String(e.stdout ?? "").split("\n").filter((l) => /CUT |cut\(s\)|issue|FIX|->|^ {6,}\S/.test(l)).join("\n"));
 }
 
 console.log(`\nDO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.`);

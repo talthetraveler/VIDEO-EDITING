@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/wasns_recycling-two.jpg",
+   "pos": "50% 45%",
+   "kicker": "Oasis of Peace",
+   "head": "Jews and Arabs built a village together.\n[Their kids grow up side by side]",
+   "body": "In the hills between Tel Aviv and Jerusalem, about [fifty families], Jewish and Palestinian, share one village: *Neve Shalom / Wahat al-Salam*, \"Oasis of Peace\".",
+   "credit": "Pupils of the village school on a class trip, 2025 · Photo: Neve Shalom/Wahat al-Salam (wasns.org)"
+  },
+  {
+   "photo": "photos/neve-shalom-2013.jpg",
+   "pos": "50% 50%",
+   "kicker": "1970",
+   "head": "A priest leased an empty hilltop.\n[He wanted a home for both peoples]",
+   "body": "Father *Bruno Hussar*, a Jewish-born Dominican priest, leased the land in 1970. The first families moved in a few years later.",
+   "credit": "The village in 2013 · MathKnight / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "photo": "photos/wasns_cropped2.jpg",
+   "pos": "50% 30%",
+   "kicker": "The school",
+   "head": "In 1984 they opened a school.\n[Pupils learn in Hebrew and Arabic]",
+   "body": "It was the country's first [bilingual, binational school], with Jewish and Arab children in the same classrooms.",
+   "credit": "Pupils at the village school, back-to-school photo · Photo: Neve Shalom/Wahat al-Salam (wasns.org)"
+  },
+  {
+   "photo": "photos/wasns_ps_walking.jpg",
+   "pos": "50% 35%",
+   "kicker": "Growing up there",
+   "head": "One Arab and one Jew lead the pupils.\n[A new pair leads every year]",
+   "body": "Each year, an Arab and a Jewish sixth-grader lead the student council. Resident *Nava Zonenshein* raised three children here: [\"They don't see the other as an enemy.\"]",
+   "credit": "School walking day, Nov 2025 · Photo: Neve Shalom/Wahat al-Salam (wasns.org)"
+  },
+  {
+   "final": true,
+   "head": "Make the\nimpossible\n[possible.]",
+   "size": 150,
+   "body": "\"We need to learn how to make the impossible possible.\"\n\nAbdessalam Najjar, one of the first residents"
+  }
+ ]
+}

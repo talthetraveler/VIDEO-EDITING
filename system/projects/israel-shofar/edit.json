@@ -1,0 +1,101 @@
+{
+ "name": "israel-shofar",
+ "format": "no-money-interaction (formats/no-money-interaction.md) + VIRAL-PASS, ISRAEL page (Tal 2026-11-21, Risky Regg vlog)",
+ "why_this_one": "Their first hitchhike of the day: Isaac picks them up, gives Reggie (not Jewish, first time in Israel) a kippah, drives them to the Dead Sea and blows the shofar for them before Rosh Hashanah. A stranger sharing his tradition, nothing political. His 'Am Yisrael Chai' after the blast is cut (reads as a slogan now).",
+ "title_lines": [
+  "A stranger picked us up in Israel",
+  "and took us somewhere special"
+ ],
+ "title_options": [
+  "pov: your ride blows a shofar for you before Rosh Hashanah"
+ ],
+ "flag": "israel",
+ "title_hold": 3.5,
+ "cap_size": 56,
+ "src": {
+  "A": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901141634_0504_D.MP4",
+  "B": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901141908_0506_D.MP4",
+  "C": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901142010_0507_D.MP4",
+  "D": "A:/COPY 12/israel/VLOG OF HITHCIKING WITH RISKY REGG/DJI_20260901142531_0508_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "A",
+   "in": 0.1,
+   "out": 2.5,
+   "layout": "middle",
+   "why": "hook: 'we got a hitchhike with this guy. What's your name?' (two-shot in the car)"
+  },
+  {
+   "clip": "A",
+   "in": 2.55,
+   "out": 3.75,
+   "layout": "middle",
+   "why": "'Isaac, Itzhak.'"
+  },
+  {
+   "clip": "A",
+   "in": 7.48,
+   "out": 10.5,
+   "layout": "middle",
+   "why": "'Isaac's the legend. He said he wants to take us somewhere special. I don't know where he's taking us.'"
+  },
+  {
+   "clip": "A",
+   "in": 12.45,
+   "out": 17.4,
+   "layout": "middle",
+   "why": "'Isaac, you have a nice kippah. You can give my friend one?'"
+  },
+  {
+   "clip": "A",
+   "in": 18.45,
+   "out": 21.2,
+   "layout": "middle",
+   "why": "'Why don't you give me a kippah?' 'Yes, of course. Why not?'"
+  },
+  {
+   "clip": "B",
+   "in": 14.65,
+   "out": 18.65,
+   "x": 0.5,
+   "why": "on the beach: 'So now it's a holiday coming up in Israel called Rosh Hashanah.'"
+  },
+  {
+   "clip": "B",
+   "in": 18.35,
+   "out": 20.6,
+   "x": 0.5,
+   "why": "'So he has this instrument called...' (cut on the beat into the blast)"
+  },
+  {
+   "clip": "C",
+   "in": 0.0,
+   "out": 7.0,
+   "x": 0.2,
+   "nocap": true,
+   "why": "PAYOFF: Isaac blows the shofar on the Dead Sea shore, Reggie beside him. Natural sound only."
+  },
+  {
+   "clip": "C",
+   "in": 12.55,
+   "out": 15.1,
+   "why": "'Wow. That was cool.'",
+   "layout": "middle"
+  },
+  {
+   "clip": "D",
+   "in": 0.0,
+   "out": 5.5,
+   "layout": "middle",
+   "why": "END back in the car: 'Thank you so much. You are the best.' 'Todah. Thank you so much.'"
+  }
+ ],
+ "fix": {
+  "Todah": "Todah (thank you)",
+  "so we got a": "So we got a"
+ },
+ "drop": [
+  "And I tell him in"
+ ]
+}

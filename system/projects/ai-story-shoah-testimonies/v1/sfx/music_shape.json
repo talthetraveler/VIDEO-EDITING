@@ -1,0 +1,55 @@
+{
+ "flat_md5": "f266bb8299153977c5eaf8471faa880a",
+ "out_md5": "2e548be62aa366f9abebc2efbb3cb3ef",
+ "cues": [
+  [
+   "boom",
+   "h3@Spielberg"
+  ],
+  [
+   "thin",
+   "n1",
+   "n2.end"
+  ],
+  [
+   "level",
+   "sp",
+   -6
+  ],
+  [
+   "gap",
+   "n4",
+   0.4
+  ],
+  [
+   "drop",
+   "n4",
+   "n5"
+  ],
+  [
+   "return",
+   "n5",
+   -3
+  ],
+  [
+   "level",
+   "q1",
+   -6
+  ],
+  [
+   "level",
+   "n7",
+   -3
+  ],
+  [
+   "level",
+   "n9",
+   -8
+  ],
+  [
+   "cut",
+   "n9.end"
+  ]
+ ],
+ "auto": true
+}

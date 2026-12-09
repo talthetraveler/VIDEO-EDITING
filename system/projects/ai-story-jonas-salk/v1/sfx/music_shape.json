@@ -1,0 +1,49 @@
+{
+ "flat_md5": "5da8dc63a600bf271ff173fdba2f0361",
+ "out_md5": "577f95d40cf2f640ac09e938425ee64a",
+ "cues": [
+  [
+   "thin",
+   "n1",
+   "n3.end"
+  ],
+  [
+   "boom",
+   "n4@Jonas"
+  ],
+  [
+   "level",
+   "n4",
+   -4
+  ],
+  [
+   "level",
+   "n7",
+   -2
+  ],
+  [
+   "riser",
+   "n8@safe",
+   1.2
+  ],
+  [
+   "return",
+   "n8@safe",
+   2
+  ],
+  [
+   "cut",
+   "n9.end"
+  ],
+  [
+   "return",
+   "n10",
+   -1
+  ],
+  [
+   "cut",
+   "n12.end"
+  ]
+ ],
+ "auto": true
+}

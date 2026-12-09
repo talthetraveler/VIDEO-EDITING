@@ -1,0 +1,75 @@
+{
+ "out": "A:/CLAUDE WORK/reels/shorts/work/final/pov-sidequested-amazon-tribe/clean.mp4",
+ "w": 1080,
+ "h": 1920,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DIZgr0oq2-s.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00091 (1).MTS",
+   "ss": 0.3,
+   "dur": 2.6,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.05,
+   "why": "Minigua preparing a dart, chest up (2.6 s hook shot, text on)",
+   "overlay": "overlay1080.png"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00098 (1).MTS",
+   "ss": 0.2,
+   "dur": 1.37,
+   "zoom": 1.4,
+   "x": 0.47,
+   "y": 0.05,
+   "why": "Minigua grinning with the blowgun, chest up"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00091 (1).MTS",
+   "ss": 31.5,
+   "dur": 1.57,
+   "zoom": 1.4,
+   "x": 0.38,
+   "y": 0.0,
+   "why": "aiming the blowgun, from behind, shoulders up"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00098 (1).MTS",
+   "ss": 4.8,
+   "dur": 1.4,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the dart in the fruit (target)"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "ss": 13.6,
+   "dur": 1.4,
+   "zoom": 1.0,
+   "x": 0.22,
+   "y": 0.3,
+   "why": "Tal looking at Minigua, the lesson"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00091 (1).MTS",
+   "ss": 3.5,
+   "dur": 1.43,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.05,
+   "why": "Minigua with darts and blowgun, chest up"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "ss": 4.3,
+   "dur": 2.13,
+   "zoom": 1.0,
+   "x": 0.28,
+   "y": 0.3,
+   "why": "Tal laughing, selfie"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "name": "interaction-india-jeep-deal",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Raw X3 360 clip (18 s). Face in, hand out: a tight 54-degree view aimed between Tal and the Jeep driver. No payoff ride exists in the neighbouring clips (next clip the same day is Hindi talk 18:01, nothing on 27-28 Oct shows a Jeep ride), so it ends on the handshake.",
+ "title": "I offered to film a Jeep company in India for a free ride. They said deal 🇮🇳",
+ "title_lines": [
+  "I offered to film a Jeep company",
+  "in India for a free ride. They said deal"
+ ],
+ "title_options": [
+  "pov: you walk up to Jeep drivers in India and offer a video for a free ride 🇮🇳",
+  "\"I make you video for Jeep, you give me for free. Deal?\" 🇮🇳"
+ ],
+ "post_caption": "I make you video for Jeep, and you give me for free. This is deal? Deal.",
+ "flag": "india",
+ "src": {
+  "jeep": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20231027_171629_00_533/aim7.mp4"
+ },
+ "beats": [
+  {
+   "clip": "jeep",
+   "in": 3.05,
+   "out": 13.9,
+   "x": 0.5,
+   "why": "opens on 'Excuse me, bro' (the walking-in 'walk, walk' is cut): the pitch",
+   "say": [
+    "Excuse me, bro.",
+    "How are you?",
+    "I am a photographer.",
+    "This is a camera.",
+    "I am a photographer",
+    "making videos",
+    "for Jeeps.",
+    "I make you video for Jeep,",
+    "and you give me for free?"
+   ]
+  },
+  {
+   "clip": "jeep",
+   "in": 13.9,
+   "out": 17.8,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in on the payoff: 'This is deal? Deal.' and the handshake",
+   "say": [
+    "This is deal?",
+    "Deal.",
+    "Let's do it, bro."
+   ]
+  }
+ ]
+}

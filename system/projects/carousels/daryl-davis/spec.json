@@ -1,0 +1,71 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/daryl-portrait-jerusalem-2017.jpg",
+   "pos": "50% 22%",
+   "kicker": "A story of connection",
+   "head": "He asked Klansmen one question.\n[Many gave him their robes]",
+   "body": "*Daryl Davis*, a Black blues pianist, says [200] Klan members have given up their robes after talking with him. He began with a simple question.",
+   "credit": "Later photograph, Jerusalem, November 2017 · U.S. Embassy Jerusalem (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/daryl-davis-silverspring.jpg",
+   "pos": "50% 18%",
+   "kicker": "The beginning",
+   "head": "He was ten when strangers threw bottles at him.\n[He wanted to know why]",
+   "body": "Born in Chicago in [1958] to a US diplomat, *Daryl* grew up partly abroad. A Cub Scout parade in Massachusetts left him asking why people hate.",
+   "credit": "Later photograph, Silver Spring · John Mathew Smith, celebrity-photos.com (CC BY-SA 4.0)"
+  },
+  {
+   "photo": "photos/daryl-piano-jerusalem-2017.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The turn",
+   "head": "A stranger at a piano bar changed his life.\n[The man was in the Klan]",
+   "body": "A white man praised his piano playing, then admitted he had never shared a drink with a Black man. He showed Davis his Klan card.",
+   "credit": "Later photograph, Jerusalem, November 2017 · U.S. Embassy Jerusalem (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/daryl-stage-jerusalem-2017.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The question",
+   "head": "He kept asking one question.\n[How can you hate me without knowing me?]",
+   "body": "In [1983] he began meeting Klan members, including Imperial Wizard Roger Kelly. Kelly later left the Klan and gave Davis his robe.",
+   "credit": "Later photograph, Jerusalem, November 2017 · U.S. Embassy Jerusalem (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/daryl-robes-jerusalem-2017.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The proof",
+   "head": "He keeps the robes at home as a reminder.\n[Hate can be unlearned]",
+   "body": "Davis wrote *Klan-destine Relationships* in [1998]. These are his own estimates: he says [40 to 60] people left directly, and over 200 more indirectly.",
+   "credit": "Photograph from a Jerusalem event, November 2017 — the robes shown are not confirmed · U.S. Embassy Jerusalem (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/daryl-itay-pearl-beersheva-2017.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "Israel",
+   "head": "He took the same message to Israel.\n[Jewish and Arab students listened]",
+   "body": "In [2017] the US Embassy brought him to Jerusalem, Taibeh and Beersheva, where he played with Israeli musicians such as Itay Pearl.",
+   "credit": "With Itay Pearl, Be'er Sheva, 7 November 2017 · U.S. Embassy Jerusalem (CC BY 2.0)"
+  },
+  {
+   "photo": "photos/daryl-2017-tribeca.png",
+   "pos": "50% 20%",
+   "kicker": "Today",
+   "head": "He now trains others to talk across hate.\n[He co-launched a program in 2019]",
+   "body": "He co-launched the Deradicalization Initiative in [2019], hosts the *Changing Minds* podcast, and is the subject of the 2016 film *Accidental Courtesy*.",
+   "credit": "Daryl Davis, 2017 · Tribeca Disruptive Innovation (CC BY-SA 3.0)"
+  },
+  {
+   "final": true,
+   "head": "Keep the\nconversation\n[going.]",
+   "size": 150,
+   "body": "\"When two enemies are talking, they are not fighting.\" — Daryl Davis, to students in Israel.\n\nHe has spent more than thirty years proving it."
+  }
+ ]
+}

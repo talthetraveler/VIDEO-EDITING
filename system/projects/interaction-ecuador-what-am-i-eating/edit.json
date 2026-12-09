@@ -1,0 +1,36 @@
+{
+ "name": "interaction-ecuador-what-am-i-eating",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal 2026-11-09: 'I don't know what I'm eating, anything there'. Ecuador, 2018-style Sony footage and 2024 phone: in the dark at a Waorani host's fire he eats jungle food and says 'I literally have no idea what I'm eating but it's pretty good'; a local shows the fried tree insects they eat; a guide hands out lemon ants off a tree. Three different days, told as one idea. His bottom line is the payoff.",
+ "title": "I have no idea what I'm eating in the Amazon \ud83c\uddea\ud83c\udde8",
+ "title_lines": ["I have no idea what", "I'm eating in the Amazon"],
+ "title_options": [
+  "pov: you're handed jungle food and nobody tells you what it is \ud83c\uddea\ud83c\udde8",
+  "eating whatever the Amazon gives you \ud83c\uddea\ud83c\udde8"
+ ],
+ "post_caption": "I literally have no idea what I'm eating but it's pretty good. Cheers to that.",
+ "flag": "ecuador",
+ "src": {
+  "376": "A:/COPY 12/Ecuador/sony videos/00376.MTS",
+  "343": "A:/COPY 12/Ecuador/sony videos/00343.MTS",
+  "5857": "A:/COPY 12/Ecuador/iphone clips/IMG_5857.MP4"
+ },
+ "beats": [
+  {"clip": "376", "in": 17.75, "out": 32.6, "x": 0.5, "why": "hook: his face in the dark at the host's fire, 'I have no idea what this is'",
+   "say": ["I have no idea what this is.", "This is some food from the jungle.", "I couldn't tell you what this is.", "Maybe some potato or some yucca,", "I don't know.", "I hope it's edible."]},
+  {"clip": "343", "in": 0.0, "out": 12.7, "x": 0.5, "why": "a local shows what they eat: insects straight from the tree, fried now, alive in the jungle",
+   "say": ["Now he's showing me this food", "that this is what they eat in the jungle.", "This right here is their insect", "that they get straight from the tree.", "These right now are fried", "but we're going to be eating them", "alive in the jungle.", "Let's go."]},
+  {"clip": "5857", "in": 0.0, "out": 15.55, "x": 0.5, "why": "the guide: lemon ants off the tree, 'how do they taste? very delicious'",
+   "say": ["Wait, what is this?", "The lemon ants.", "These are lemon ants?", "Yeah.", "And you can eat them?", "Yeah.", "Can I see?", "Can you go for a lick?", "Mmm.", "How do they taste?", "Very delicious."]},
+  {"clip": "376", "in": 35.25, "out": 37.85, "x": 0.5, "why": "back at the fire: the meat, first half of the sentence (silence cut)",
+   "say": ["This right here,", "apparently some"]},
+  {"clip": "376", "in": 41.15, "out": 50.65, "x": 0.5, "zoom": 1.25, "y": 0.3, "why": "payoff: 'I literally have no idea what I'm eating but it's pretty good'",
+   "say": ["meat of some animal", "in the jungle.", "I literally have no idea", "what I'm eating,", "but it's pretty good."]},
+  {"clip": "376", "in": 56.25, "out": 57.95, "x": 0.5, "why": "cheers, warm end",
+   "say": ["Cheers to that."]}
+ ]
+}

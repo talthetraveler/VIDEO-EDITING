@@ -1,0 +1,42 @@
+{
+ "name": "interaction-jamaica-giving",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Hurricane Melissa took Damien's home on his birthday week; he tells it himself with dignity, asks for a bicycle to get to work, and rides off on it. Ends on the ride.",
+ "title": "The hurricane took his home. For his birthday he asked for one thing 🇯🇲",
+ "title_lines": ["The hurricane took his home.", "For his birthday he asked for one thing"],
+ "title_options": [
+  "pov: you meet a man in Jamaica who lost everything in the hurricane 🇯🇲",
+  "I bought a man in Jamaica a bicycle for his birthday 🇯🇲"
+ ],
+ "post_caption": "It took him three years to build. The hurricane took a day. He still smiled.",
+ "flag": "jamaica",
+ "src": {
+  "0319": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124225710_0319_D.MP4",
+  "0314": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124223616_0314_D.MP4",
+  "0317": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124224638_0317_D.MP4",
+  "0323": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124231911_0323_D.MP4",
+  "0326": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124232446_0326_D.MP4"
+ },
+ "beats": [
+  {"clip": "0319", "in": 12.95, "out": 29.7, "x": 0.12, "why": "hook: his story in his own words, the hurricane destroyed his home, three years to build",
+   "say": ["My story is,", "to be honest,", "the hurricane,", "it gave me a major", "step back in life.", "So it destroyed my home.", "And it took me", "three years", "to build my house."]},
+  {"clip": "0319", "in": 30.64, "out": 35.65, "x": 0.12, "zoom": 1.25, "why": "punch-in on the key line: gone in a day",
+   "say": ["And in,", "I would say like", "a day or a minute,", "it's all gone."]},
+  {"clip": "0314", "in": 24.4, "out": 27.7, "x": 0.12, "why": "Tal's promise to help him build his home. Cut before his Israel line",
+   "say": ["I'm going to make a promise", "to you that I will", "help you build your home."]},
+  {"clip": "0314", "in": 36.7, "out": 48.95, "x": 0.12, "why": "what he wants for his birthday: a bicycle to get to work",
+   "say": ["And to be honest,", "most times when I come from work,", "I have to be", "walking to the supermarket.", "~Okay.", "If I could get a bicycle.", "A bicycle?", "Yeah, man.", "Okay, let's make that", "happen."]},
+  {"clip": "0317", "in": 4.4, "out": 7.6, "x": 0.5, "why": "did you ever think this would happen on your birthday",
+   "say": ["You ever think this", "would happen on your birthday?", "No, man."]},
+  {"clip": "0317", "in": 10.9, "out": 13.9, "x": 0.5, "why": "'It's a blessing'",
+   "say": ["It's a blessing, man.", "It's a blessing."]},
+  {"clip": "0323", "in": 14.6, "out": 21.5, "x": 0.35, "why": "at the bike shop, his message to the world",
+   "say": ["Just continue.", "Do good.", "Leave negative thoughts.", "Let's be good in life, man."]},
+  {"clip": "0326", "in": 0.55, "out": 7.3, "x": 0.5, "why": "the ride. Ends on the warmest second",
+   "say": ["What do you think?", "We just bought him", "this bicycle right now", "and he's whipping."]}
+ ]
+}

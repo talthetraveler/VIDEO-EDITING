@@ -28,6 +28,7 @@ copy its contents into anything that gets pushed.
 | `formats/no-money-grades.md` | every color grade as an ffmpeg filter, letterbox sizes, text styles |
 | `formats/no-money-episodes.md` | Ep1 lessons, Ep2, the India brief, what comes after, Tab's unfinished list |
 | `formats/no-money-craft.md` | which rule wins when sources disagree, clip rules per format, recipes the menu only names, storyline patterns, cut and sound methods, YouTube graphics, what he said per reel, the "every country" series, bad data in Tab's files. **Read for every build** |
+| `formats/ig-refs-2026-11-17.md` | the 45 reels Tal pasted 2026-11-17: narrator place pitch, "most influencers" VO, days/km diary, two-warnings story, text lists, POV text box, edge reveal, "dangerously ___", "traveled N km", charity VO, plus 8 groups (G1-G8) with recipes |
 | `assets/references/sidequester-kit/` | local only: his full doc, the master playbook (466 reels, country plans, scripts), transcripts by country, the footage index, the recreate notes, his voice notes on travel, `findings/` (684 KB of reading notes on all of it, including each country's story) |
 | `system/tools/sidequester/` | `footage_search.py`, `grade_match.py`, working here |
 

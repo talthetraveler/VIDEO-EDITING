@@ -1,0 +1,222 @@
+{
+ "name": "vo-pakistan-hospitality-b",
+ "text": "What if the best thing in Pakistan costs nothing? It's the people. No reservation. No waiting list. You don't even need to know anybody. A stranger in a car brought me food, and wouldn't let me pay. A driver turned down my money. He said, you're our brother. We drank chai on the side of the road. A guy I met twenty minutes earlier took me home. Three of us, one motorbike. In one restaurant I made them a video, and they treated me like a king. That's Pakistani hospitality, bro. And tomorrow, another stranger does it all over again.",
+ "gap_max": 0.4,
+ "gap_in": 0.22,
+ "breaths": {
+  "It's the people": 1.3
+ },
+ "shots": [
+  {
+   "id": "6ecaf492",
+   "in": 0.5
+  },
+  {
+   "id": "d1bc9db3",
+   "in": 8,
+   "at": "costs nothing"
+  },
+  {
+   "id": "ef3c5043",
+   "in": 3,
+   "at": "It's the people",
+   "zoom": 1.25
+  },
+  {
+   "id": "ec99552a",
+   "in": 0,
+   "at": "No reservation"
+  },
+  {
+   "id": "43f75ce6",
+   "in": 2,
+   "at": "No waiting list"
+  },
+  {
+   "id": "78a3f1e1",
+   "in": 2,
+   "at": "You don't even need"
+  },
+  {
+   "id": "fade5a90",
+   "in": 3,
+   "at": "A stranger in a car"
+  },
+  {
+   "id": "fade5a90",
+   "in": 6,
+   "at": "brought me food"
+  },
+  {
+   "id": "fade5a90",
+   "in": 9,
+   "at": "and wouldn't let me pay",
+   "zoom": 1.25
+  },
+  {
+   "id": "d1bc9db3",
+   "in": 6,
+   "at": "A driver turned down"
+  },
+  {
+   "id": "d1bc9db3",
+   "in": 22,
+   "at": "He said, you're our brother",
+   "zoom": 1.25
+  },
+  {
+   "id": "48774219",
+   "in": 2,
+   "at": "We drank chai"
+  },
+  {
+   "id": "b1442a63",
+   "in": 4,
+   "at": "on the side of the road"
+  },
+  {
+   "id": "3e1c798f",
+   "in": 0,
+   "at": "A guy I met"
+  },
+  {
+   "id": "3e1c798f",
+   "in": 4,
+   "at": "twenty minutes earlier"
+  },
+  {
+   "id": "0e8de8b9",
+   "in": 1,
+   "at": "took me home"
+  },
+  {
+   "id": "3e1c798f",
+   "in": 8,
+   "at": "Three of us"
+  },
+  {
+   "id": "9e31ffe8",
+   "in": 3,
+   "at": "one motorbike"
+  },
+  {
+   "id": "34199ea3",
+   "in": 4,
+   "at": "In one restaurant"
+  },
+  {
+   "id": "d7255a1c",
+   "in": 30,
+   "at": "I made them a video"
+  },
+  {
+   "id": "56685c18",
+   "in": 6,
+   "at": "like a king",
+   "zoom": 1.25
+  },
+  {
+   "id": "fade5a90",
+   "in": 12,
+   "at": "That's Pakistani hospitality"
+  },
+  {
+   "id": "6ecaf492",
+   "in": 3,
+   "at": "And tomorrow"
+  },
+  {
+   "id": "6ecaf492",
+   "in": 0.5,
+   "at": "does it all over again"
+  }
+ ],
+ "pops": [
+  {
+   "at": "costs nothing",
+   "text": "NOTHING",
+   "color": "yellow"
+  },
+  {
+   "at": "the people",
+   "text": "THE PEOPLE"
+  },
+  {
+   "at": "No reservation",
+   "text": "NO RESERVATION"
+  },
+  {
+   "at": "No waiting list",
+   "text": "NO WAITING LIST"
+  },
+  {
+   "at": "turned down",
+   "text": "TURNED DOWN"
+  },
+  {
+   "at": "our brother",
+   "text": "OUR BROTHER"
+  },
+  {
+   "at": "twenty minutes",
+   "text": "20 MINUTES",
+   "color": "yellow"
+  },
+  {
+   "at": "Three of us",
+   "text": "3 OF US",
+   "color": "yellow"
+  },
+  {
+   "at": "like a king",
+   "text": "LIKE A KING",
+   "color": "yellow"
+  },
+  {
+   "at": "Pakistani hospitality",
+   "text": "HOSPITALITY"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "kind": "sting",
+   "off": 0
+  },
+  {
+   "at": "It's the people",
+   "kind": "thud",
+   "off": -0.1
+  },
+  {
+   "at": "A driver turned down",
+   "kind": "whoosh",
+   "off": -0.14
+  },
+  {
+   "at": "twenty minutes",
+   "kind": "pop",
+   "off": 0
+  },
+  {
+   "at": "Three of us",
+   "kind": "pop",
+   "off": 0
+  },
+  {
+   "at": "In one restaurant",
+   "kind": "whoosh",
+   "off": -0.14
+  },
+  {
+   "at": "like a king",
+   "kind": "pop",
+   "off": 0
+  },
+  {
+   "at": "And tomorrow",
+   "kind": "thud",
+   "off": -0.1
+  }
+ ]
+}

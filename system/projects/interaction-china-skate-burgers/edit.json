@@ -1,0 +1,94 @@
+{
+ "name": "interaction-china-skate-burgers",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Day one in Beijing: he holds onto the back of a stranger's scooter on his skateboard, she invites him to eat, and he pays it back with free burgers from a video deal. Her disbelief that it's free is the payoff. FLAG: road danger, Tal's call.",
+ "title": "I held on to a stranger's scooter in Beijing, then got her free burgers 🇨🇳",
+ "title_lines": [
+  "I held on to a stranger's scooter in Beijing,",
+  "then got her free burgers"
+ ],
+ "title_options": [
+  "pov: you hold on to a stranger's scooter in Beijing and it ends with dinner 🇨🇳",
+  "day one in China with zero dollars 🇨🇳"
+ ],
+ "post_caption": "Day one in China, zero dollars.",
+ "flag": "china",
+ "src": {
+  "3656": "A:/COPY 12/china/iphone clips/IMG_3656.MP4",
+  "3666": "A:/COPY 12/china/iphone clips/IMG_3666.MP4",
+  "3778": "A:/COPY 12/china/iphone clips/IMG_3778.MP4"
+ },
+ "beats": [
+  {
+   "clip": "3656",
+   "in": 0.9,
+   "out": 13.0,
+   "x": 0.5,
+   "why": "hook: on the skateboard holding the back of her scooter, his line 'the best way to explore China'",
+   "say": [
+    "This is the best way",
+    "to explore China,",
+    "just holding on",
+    "to the back of strangers",
+    "with my skateboard.",
+    "It's such",
+    "a beautiful view."
+   ]
+  },
+  {
+   "clip": "3666",
+   "in": 0.4,
+   "out": 7.1,
+   "x": 0.5,
+   "why": "his line: strangers are friends you haven't met, and she invited him to eat",
+   "say": [
+    "Friends are just strangers",
+    "you haven't met before,",
+    "and this stranger",
+    "just invited me",
+    "to eat with her",
+    "right now."
+   ]
+  },
+  {
+   "clip": "3778",
+   "in": 6.7,
+   "out": 11.75,
+   "x": 0.5,
+   "why": "payback: he invited her for hamburgers, free for a video",
+   "say": [
+    "And now I invited her",
+    "to have some hamburgers.",
+    "I got them for free",
+    "by making videos,"
+   ]
+  },
+  {
+   "clip": "3778",
+   "in": 18.4,
+   "out": 30.2,
+   "x": 0.5,
+   "y": 0.3,
+   "zoom": 1.2,
+   "why": "punch-in on the payoff: her disbelief that it is free. Gal intro cut",
+   "say": [
+    "It's free?",
+    "No!",
+    "It's free?",
+    "Yeah, yeah, yeah, it's free!",
+    "This one is free,",
+    "but I bought another one.",
+    "~I bought another one.",
+    "You're surprised it's free?",
+    "You've never seen this before?",
+    "It's crazy.",
+    "It's crazy.",
+    "Crazy."
+   ]
+  }
+ ]
+}

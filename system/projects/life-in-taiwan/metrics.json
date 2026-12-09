@@ -1,0 +1,43 @@
+{
+ "total": 14.67,
+ "bpm": 93,
+ "beat1": 0.167,
+ "cuts": [
+  0.0,
+  3.4,
+  4.367,
+  5.0,
+  5.667,
+  6.3,
+  6.933,
+  7.6,
+  8.567,
+  9.833,
+  10.167,
+  11.133,
+  12.433,
+  13.067,
+  14.667
+ ],
+ "title_pops": [
+  0.167,
+  0.812,
+  1.78
+ ],
+ "beats": [
+  " 0 KEEP IMG_8673.MOV@1.0 3.39s luma 96 hdr True | OPENER + title: Kaohsiung night market, the crowd moving through neon (reference opens on people in motion in a huge place) | gain 0.86",
+  " 1 KEEP IMG_8674.MOV@2.2 0.97s luma 126 hdr True | Tal laughing into the lens, neon behind: the first face | gain 0.80",
+  " 2 KEEP IMG_8676.MP4@0.5 0.65s luma 93 hdr False | neon stall signs overhead | gain 0.88",
+  " 3 KEEP IMG_8675.MP4@0.4 0.65s luma 96 hdr False | a grandmother cooking at her stall (person after wide) | gain 0.86",
+  " 4 KEEP IMG_8674.MOV@9.0 0.65s luma 121 hdr True | the market lane, lit signs, people walking (wide after person) | gain 0.80",
+  " 5 KEEP IMG_9514.MP4@0.5 0.65s luma 92 hdr False | Jiufen: red lanterns down the alley, ponchos in the rain | gain 0.89",
+  " 6 KEEP IMG_9511.MP4@2.5 0.65s luma 94 hdr False | umbrellas under the lanterns | gain 0.87",
+  " 7 KEEP IMG_9506.MP4@6.8 0.97s luma 108 hdr False | Tal grinning in his poncho, wet and happy | gain 0.80",
+  " 8 KEEP IMG_0169.MP4@1.5 1.29s luma 84 hdr False | Taipei: the dragon lantern, the biggest light in the film (held, like the reference sunrise hold) | gain 0.97",
+  " 9 KEEP IMG_9504.MP4@7.0 0.32s luma 98 hdr False | rush insert: umbrellas and backs of heads streaking past in the Jiufen rain (the reference 0.32 s motion insert; no faces) | gain 0.84",
+  "10 KEEP IMG_0160.MP4@0.7 0.97s luma 46 hdr False | Tal laughing at a night roadside, street lights behind him (hitchhiking into Taipei) | gain 1.30",
+  "11 KEEP DJI_20240217191335_0175_D.MP4@95.0 1.29s luma 18 hdr False | Pingxi from the drone: a square of red lanterns about to rise | gain 1.30",
+  "12 KEEP IMG_9763.MP4@4.5 0.65s luma 70 hdr False | Tal shouting with joy in the festival lights | gain 1.16",
+  "13 KEEP DJI_20240217191335_0175_D.MP4@108.0 1.61s luma 24 hdr False | END hold: the sky full of lanterns over the crowd | gain 1.30"
+ ]
+}

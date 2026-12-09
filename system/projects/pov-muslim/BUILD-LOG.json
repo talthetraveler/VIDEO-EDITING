@@ -1,0 +1,503 @@
+{
+  "built": "2026-11-21T14:48:24.785Z",
+  "total_s": 57.87,
+  "out": "POV_MUSLIM_V1.mp4",
+  "layout": "vertical",
+  "title": "SHE IS MUSLIM ☪️ AND HER\nBEST FRIEND IS A RELIGIOUS JEW ✡️",
+  "beats": [
+    [
+      "local-394b5d2b7224cdea",
+      0,
+      5.12,
+      0.5,
+      "So as a Muslim, my best friend is a religious Jew who is a settler.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      5.187,
+      8.925,
+      0.5,
+      "Really? Yeah. And they don't hate you because you're Muslim?",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      8.921,
+      17.025,
+      0.5,
+      "No, I mean, when you put politics on the side, I think like the only thing that can, like the common ground that we have is like we're all human beings and we're all Israelis.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      17.025,
+      20.1,
+      0.5,
+      "You know, we're all people. We all need to live in peace.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      20.021,
+      25.905,
+      0.5,
+      "And when the world tries to divide Israelis, Muslims, or Palestinians, we need to come together to build a future.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      56.01,
+      72.1,
+      0.5,
+      "what's your favorite part about living in Israel? My favorite part, I would say Jerusalem. I would say definitely Jerusalem I love the diversity that there is in the city In Jerusalem do you see Muslims Christians and Jews living together Yeah you see everyone just like every single background just being together",
+      null,
+      {
+        "keep": true
+      }
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      114.842,
+      117.655,
+      0.5,
+      "When I traveled the world for two years, I had to hide I was Jewish.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      117.655,
+      124.155,
+      0.5,
+      "Really? Wow. And it's similar to you. You felt uncomfortable to say to people you were Muslim because people judge us from our religions.",
+      null,
+      {}
+    ],
+    [
+      "local-394b5d2b7224cdea",
+      124.155,
+      130.777,
+      0.5,
+      "Exactly. But I hope for our peace. For shalom and salaam. Amen. Amen. Baruch Hashem. Bye. Masalaam.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"},{\"match\":\"being together in\",\"exact\":true,\"to\":\"being together\"},{\"match\":\"definitely Jerusalem I\",\"exact\":true,\"to\":\"definitely Jerusalem\"},{\"match\":\"love the diversity\",\"exact\":true,\"to\":\"I love the diversity\"},{\"match\":\"in the same\",\"exact\":true,\"to\":null}],10,false,null,null,null,[\"Muslim\",\"religious Jew\",\"politics\",\"human beings\",\"Israelis\",\"peace\",\"together\",\"future\",\"Jerusalem\",\"diversity\",\"background\",\"hide\",\"Jewish\",\"religions\",\"shalom\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.04,
+      "to": 1.65,
+      "text": "So as a Muslim"
+    },
+    {
+      "beat": "01",
+      "at": 1.65,
+      "to": 2.81,
+      "text": "my best friend"
+    },
+    {
+      "beat": "01",
+      "at": 2.81,
+      "to": 3.48,
+      "text": "is a religious"
+    },
+    {
+      "beat": "01",
+      "at": 3.48,
+      "to": 4.2,
+      "text": "Jew who"
+    },
+    {
+      "beat": "01",
+      "at": 4.2,
+      "to": 5.1,
+      "text": "is a settler"
+    },
+    {
+      "beat": "02",
+      "at": 0.12,
+      "to": 1.29,
+      "text": "Really? Yeah"
+    },
+    {
+      "beat": "02",
+      "at": 2.12,
+      "to": 2.38,
+      "text": "And they"
+    },
+    {
+      "beat": "02",
+      "at": 2.38,
+      "to": 2.85,
+      "text": "don't hate you"
+    },
+    {
+      "beat": "02",
+      "at": 2.85,
+      "to": 3.738,
+      "text": "because you're Muslim"
+    },
+    {
+      "beat": "03",
+      "at": 0.12,
+      "to": 0.8,
+      "text": "No I mean"
+    },
+    {
+      "beat": "03",
+      "at": 0.8,
+      "to": 1.87,
+      "text": "when you put politics"
+    },
+    {
+      "beat": "03",
+      "at": 1.87,
+      "to": 2.47,
+      "text": "on the side"
+    },
+    {
+      "beat": "03",
+      "at": 2.47,
+      "to": 2.79,
+      "text": "I think"
+    },
+    {
+      "beat": "03",
+      "at": 2.79,
+      "to": 3.46,
+      "text": "like the only"
+    },
+    {
+      "beat": "03",
+      "at": 3.46,
+      "to": 4.6,
+      "text": "thing that can like"
+    },
+    {
+      "beat": "03",
+      "at": 4.6,
+      "to": 5.3,
+      "text": "the common"
+    },
+    {
+      "beat": "03",
+      "at": 5.3,
+      "to": 5.87,
+      "text": "ground that we"
+    },
+    {
+      "beat": "03",
+      "at": 5.87,
+      "to": 6.47,
+      "text": "have is like"
+    },
+    {
+      "beat": "03",
+      "at": 6.47,
+      "to": 7.11,
+      "text": "we're all human"
+    },
+    {
+      "beat": "03",
+      "at": 7.11,
+      "to": 7.5,
+      "text": "beings and we're"
+    },
+    {
+      "beat": "03",
+      "at": 7.5,
+      "to": 8.104,
+      "text": "all Israelis"
+    },
+    {
+      "beat": "04",
+      "at": 0.1,
+      "to": 0.68,
+      "text": "You know"
+    },
+    {
+      "beat": "04",
+      "at": 0.68,
+      "to": 1.74,
+      "text": "we're all people"
+    },
+    {
+      "beat": "04",
+      "at": 1.74,
+      "to": 1.98,
+      "text": "We all"
+    },
+    {
+      "beat": "04",
+      "at": 1.98,
+      "to": 2.37,
+      "text": "need to live"
+    },
+    {
+      "beat": "04",
+      "at": 2.37,
+      "to": 3.075,
+      "text": "in peace"
+    },
+    {
+      "beat": "05",
+      "at": 0.04,
+      "to": 0.26,
+      "text": "And when"
+    },
+    {
+      "beat": "05",
+      "at": 0.26,
+      "to": 0.76,
+      "text": "the world tries"
+    },
+    {
+      "beat": "05",
+      "at": 0.76,
+      "to": 2.21,
+      "text": "to divide Israelis"
+    },
+    {
+      "beat": "05",
+      "at": 2.21,
+      "to": 3.11,
+      "text": "Muslims"
+    },
+    {
+      "beat": "05",
+      "at": 3.11,
+      "to": 4.06,
+      "text": "or Palestinians"
+    },
+    {
+      "beat": "05",
+      "at": 4.06,
+      "to": 4.6,
+      "text": "we need to come"
+    },
+    {
+      "beat": "05",
+      "at": 4.6,
+      "to": 5.29,
+      "text": "together to build"
+    },
+    {
+      "beat": "05",
+      "at": 5.29,
+      "to": 5.805,
+      "text": "a future"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.7,
+      "text": "what's your favorite"
+    },
+    {
+      "beat": "06",
+      "at": 0.7,
+      "to": 1.02,
+      "text": "part about"
+    },
+    {
+      "beat": "06",
+      "at": 1.02,
+      "to": 2.11,
+      "text": "living in Israel"
+    },
+    {
+      "beat": "06",
+      "at": 2.11,
+      "to": 3.02,
+      "text": "My favorite part"
+    },
+    {
+      "beat": "06",
+      "at": 3.02,
+      "to": 4.79,
+      "text": "I would say Jerusalem"
+    },
+    {
+      "beat": "06",
+      "at": 4.79,
+      "to": 5.17,
+      "text": "I would say"
+    },
+    {
+      "beat": "06",
+      "at": 5.17,
+      "to": 6.09,
+      "text": "DEFINITELY JERUSALEM"
+    },
+    {
+      "beat": "06",
+      "at": 6.09,
+      "to": 8.29,
+      "text": "I LOVE THE DIVERSITY"
+    },
+    {
+      "beat": "06",
+      "at": 8.29,
+      "to": 8.88,
+      "text": "that there"
+    },
+    {
+      "beat": "06",
+      "at": 8.88,
+      "to": 10.08,
+      "text": "is in the city"
+    },
+    {
+      "beat": "06",
+      "at": 10.08,
+      "to": 10.72,
+      "text": "In Jerusalem do you"
+    },
+    {
+      "beat": "06",
+      "at": 10.72,
+      "to": 11.38,
+      "text": "see Muslims"
+    },
+    {
+      "beat": "06",
+      "at": 11.38,
+      "to": 12.06,
+      "text": "Christians and Jews"
+    },
+    {
+      "beat": "06",
+      "at": 12.06,
+      "to": 12.82,
+      "text": "living together Yeah"
+    },
+    {
+      "beat": "06",
+      "at": 12.82,
+      "to": 13.68,
+      "text": "you see everyone"
+    },
+    {
+      "beat": "06",
+      "at": 13.68,
+      "to": 14.5,
+      "text": "just like every"
+    },
+    {
+      "beat": "06",
+      "at": 14.5,
+      "to": 15.45,
+      "text": "single background just"
+    },
+    {
+      "beat": "06",
+      "at": 15.45,
+      "to": 16.09,
+      "text": "BEING TOGETHER"
+    },
+    {
+      "beat": "07",
+      "at": 0.12,
+      "to": 0.4,
+      "text": "When I"
+    },
+    {
+      "beat": "07",
+      "at": 0.4,
+      "to": 1.07,
+      "text": "traveled the world"
+    },
+    {
+      "beat": "07",
+      "at": 1.07,
+      "to": 1.63,
+      "text": "for two years"
+    },
+    {
+      "beat": "07",
+      "at": 1.63,
+      "to": 2.27,
+      "text": "I had to hide"
+    },
+    {
+      "beat": "07",
+      "at": 2.27,
+      "to": 2.813,
+      "text": "I was Jewish"
+    },
+    {
+      "beat": "08",
+      "at": 0.07,
+      "to": 0.99,
+      "text": "Really? Wow"
+    },
+    {
+      "beat": "08",
+      "at": 0.99,
+      "to": 1.29,
+      "text": "And it's"
+    },
+    {
+      "beat": "08",
+      "at": 1.29,
+      "to": 2.14,
+      "text": "similar to you"
+    },
+    {
+      "beat": "08",
+      "at": 2.14,
+      "to": 3.12,
+      "text": "felt uncomfortable to say"
+    },
+    {
+      "beat": "08",
+      "at": 3.12,
+      "to": 5.02,
+      "text": "to people you were Muslim because"
+    },
+    {
+      "beat": "08",
+      "at": 5.02,
+      "to": 6.5,
+      "text": "people judge us from our religions"
+    },
+    {
+      "beat": "09",
+      "at": 0.07,
+      "to": 1.18,
+      "text": "Exactly\nBut I hope"
+    },
+    {
+      "beat": "09",
+      "at": 1.18,
+      "to": 2.21,
+      "text": "for our peace"
+    },
+    {
+      "beat": "09",
+      "at": 2.21,
+      "to": 4.36,
+      "text": "For shalom and salaam Amen"
+    },
+    {
+      "beat": "09",
+      "at": 4.36,
+      "to": 5.75,
+      "text": "Baruch Hashem\nBye"
+    },
+    {
+      "beat": "09",
+      "at": 5.75,
+      "to": 6.622,
+      "text": "Ma'a salama"
+    }
+  ]
+}

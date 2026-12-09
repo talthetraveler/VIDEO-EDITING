@@ -1,0 +1,99 @@
+{
+ "name": "mont-jordan-camp-aesthetic",
+ "frame_io_name": "WADI RUM DOME CAMP AESTHETIC.mp4",
+ "format": "formats/aesthetic-beat-montage.md (DUJUIrwkpvX shape: label hook, calm held shots, no hard beat lock)",
+ "references_used": [
+  "DUJUIrwkpvX",
+  "DH579seyGPO"
+ ],
+ "bpm": 92.3,
+ "song_ref": "DUJUIrwkpvX",
+ "song_start": 0.0,
+ "music": {
+  "mood": "DUJUIrwkpvX own song (plays 0-14 s then ambient only); tracker 92 BPM, its cuts are NOT beat-locked (4/11 = chance), so this grid is nominal",
+  "bpm": 92.3
+ },
+ "title_lines": [
+  "POV: you wake up in a",
+  "dome tent in Wadi Rum"
+ ],
+ "title_hold": 3.4,
+ "flag": "none",
+ "title_y": 300,
+ "look": "A",
+ "source_note": "single 22.6 s 720x1280 source (already an edit); no raw camp footage looked for beyond it; 720p upscaled to 1080 will be soft. Source shot boundaries from PySceneDetect: ~1.1 s shots, every beat kept inside one shot (<=0.98 s).",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 18.0,
+   "hb": 5,
+   "why": "HOOK: Tal walks toward camera across the desert, dome behind (shot 17.83-20.0 s of the source)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 2.25,
+   "hb": 3,
+   "why": "dome with stairs (shot 2.2-3.27)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 3.32,
+   "hb": 3,
+   "why": "wide camp, domes (3.27-4.37)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 7.85,
+   "hb": 3,
+   "why": "Tal opens the curtains, back to camera (7.8-8.9)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 5.58,
+   "hb": 3,
+   "why": "interior bed, gold ceiling (5.53-6.63)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 16.75,
+   "hb": 3,
+   "why": "domes against the rocks (16.7-17.83)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 10.02,
+   "hb": 3,
+   "why": "glass dome view out (9.97-11.1)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 21.25,
+   "hb": 3,
+   "why": "glass dome close (21.2-22.57)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 0.1,
+   "hb": 3,
+   "why": "Tal walks into the dome (0-1.2)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 12.28,
+   "hb": 3,
+   "why": "bed, pillows (12.23-13.37)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 14.48,
+   "hb": 3,
+   "why": "(14.43-15.57) unverified content, swap if weak"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4",
+   "in": 20.05,
+   "hb": 3,
+   "why": "END: dome by the hedge, calm (20.0-21.2)"
+  }
+ ]
+}

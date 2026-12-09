@@ -1,0 +1,53 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/portrait-1942.jpg",
+   "pos": "50% 25%",
+   "kicker": "A story of courage",
+   "head": "She smuggled Jewish children\n[out of the Warsaw Ghetto]",
+   "body": "*Irena Sendler* helped hide children with Polish families and convents in occupied Poland. Estimates range from several hundred to [about 2,500].",
+   "credit": "Portrait, 1942 · Public domain (Wikimedia Commons)"
+  },
+  {
+   "photo": "photos/portrait-1944.jpg",
+   "pos": "50% 25%",
+   "kicker": "Where she came from",
+   "head": "Her father was a doctor for the poor.\n[He treated Jews for free]",
+   "body": "Born in Warsaw in 1910, she lost her father to [typhus] in 1917. He caught it from the patients he treated.",
+   "credit": "Photograph, December 1944 · Unknown photographer, Public domain"
+  },
+  {
+   "photo": "photos/2005-home.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The names",
+   "head": "She kept the children's real names in jars.\n[So families could find them]",
+   "body": "Working for the resistance council [Żegota], she gave the children new identities and recorded their true names to return them after the war.",
+   "credit": "Sendler at home, 2005 — a later photo · Mariusz Kubik, CC BY 3.0"
+  },
+  {
+   "photo": "photos/2005-ceremony.jpg",
+   "fit": "group",
+   "top": "6%",
+   "kicker": "The price",
+   "head": "The Gestapo arrested her in 1943.\n[Bribes got her released]",
+   "body": "She was beaten and sentenced to death, but [Żegota] funded bribes that freed her on the way to execution.",
+   "credit": "Sendler with visitors, February 2005 — later photo · Mariusz Kubik, CC BY 3.0"
+  },
+  {
+   "photo": "photos/yad-vashem-tree.jpg",
+   "pos": "50% 50%",
+   "kicker": "Remembered",
+   "head": "Yad Vashem honoured her in 1965.\n[A Kansas class then told her story]",
+   "body": "Students in Uniontown, Kansas staged *Life in a Jar* in [1999]. Poland gave her the Order of the White Eagle in 2003. She died in 2008, aged 98.",
+   "credit": "A tree for her at Yad Vashem, Jerusalem · Fallaner, CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "She saved children,\n[not her own glory.]",
+   "size": 150,
+   "body": "“Every child saved with my help is the justification of my existence on this Earth, and not a title to glory.”"
+  }
+ ]
+}

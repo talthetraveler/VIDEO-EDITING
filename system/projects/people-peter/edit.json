@@ -1,0 +1,161 @@
+{
+ "name": "people-peter",
+ "format": "no-money-interaction, interesting-person (Kieran Brown DMGKZAytDYU shape)",
+ "why_this_one": "A 64-year-old cycling around the world: his wife called it a midlife crisis, he reached France in a year, left the bicycle there to care for her, came back for it five years later and finished. Opens on the claim in his own words, ends on his favourite country and his best line.",
+ "cap_style": "kieran",
+ "title_lines": [],
+ "title_hold": 0.1,
+ "post_caption": "I may have the cheapest breakfast in the world, but I have a million dollar view.",
+ "flag": "china",
+ "src": {
+  "3727": "A:/COPY 12/china/iphone clips/IMG_3727.MP4",
+  "3734": "A:/COPY 12/china/iphone clips/IMG_3734.MP4",
+  "3733": "A:/COPY 12/china/iphone clips/IMG_3733.MP4"
+ },
+ "beats": [
+  {
+   "clip": "3727",
+   "in": 143.58,
+   "out": 146.75,
+   "why": "the claim first, like the reference: after five years he flew back to where he left his bicycle. Stops before 'with a warm shower'",
+   "say": [
+    "after {five years|y}",
+    "i flew back to where\ni left my {bicycle|r}"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 5.97,
+   "out": 9.96,
+   "why": "who he is. After Tal's 'what do you do'",
+   "say": [
+    "i'm {peter|b}",
+    "i'm {64|y} years old now"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 36.22,
+   "out": 46.95,
+   "why": "the plan and the joke: 'your dad is having a midlife crisis'. Starts after his 'okay', which a short pass hears alone at 35.3-36.9",
+   "say": [
+    "then i told my wife",
+    "when i retire",
+    "i want to see the world\non the {bicycle|r}",
+    "i was so excited",
+    "my wife called the kids",
+    "come",
+    "your dad is having\na {midlife crisis|y}"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 77.5,
+   "out": 80.8,
+   "why": "'it will never happen'",
+   "say": [
+    "then my wife told the kids",
+    "don't worry",
+    "it will {never|r} happen"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 87.0,
+   "out": 87.97,
+   "why": "the payoff of the joke. He runs straight on into 'I went all the way', so the tail is about 0.05 s",
+   "say": [
+    "~but",
+    "i {never came back|b}"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 103.53,
+   "out": 109.48,
+   "why": "how far: Malaysia to France in a year. Tal asks 'from where'",
+   "say": [
+    "so in {2017|y} i cycle",
+    "right?",
+    "i reach {france|b}\nafter {one year|r}",
+    "from where?",
+    "from {malaysia|y}"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 127.08,
+   "out": 140.1,
+   "why": "the turn: his wife was sick, he left the bicycle in France, she passed away, then the pandemic. Music would be out here, as EP38 says",
+   "say": [
+    "when i reached france",
+    "what happened was",
+    "my wife was sick",
+    "so i left the bicycle\nin france",
+    "and flew back to malaysia",
+    "to take care of her",
+    "for {three years|y}",
+    "she passed away",
+    "then the pandemic",
+    "i couldn't cycle"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 153.08,
+   "out": 156.62,
+   "why": "pays off the opening claim",
+   "say": [
+    "so my bicycle was kept there",
+    "for {five years|r}"
+   ]
+  },
+  {
+   "clip": "3727",
+   "in": 189.15,
+   "out": 198.4,
+   "why": "the finish: stage four, Tokyo back to Malaysia, done around the world",
+   "say": [
+    "then only this year",
+    "i do my final stage",
+    "stage {four|b}",
+    "fly to {tokyo|y}",
+    "cycle all the way\nback to malaysia",
+    "then i'm done",
+    "{around the world|r}"
+   ]
+  },
+  {
+   "clip": "3734",
+   "in": 0.78,
+   "out": 17.28,
+   "why": "Tal's question, the Pakistan answer, and 'every country for me is fantastic'. Starts after the stray first word, stops before Myanmar (EP38: stop before it)",
+   "say": [
+    "so your favorite country is?",
+    "sorry?",
+    "~that country is in",
+    "{pakistan|g}",
+    "your favorite country\nis pakistan?",
+    "yes",
+    "and your least favorite country?",
+    "none",
+    "none",
+    "none",
+    "every country",
+    "they are good and bad",
+    "but every country for me\nis {fantastic|y}"
+   ]
+  },
+  {
+   "clip": "3733",
+   "in": 45.2,
+   "out": 50.5,
+   "why": "his best line to end on. Stops before Tal's swear",
+   "say": [
+    "i may have the\n{cheapest breakfast|r}",
+    "in the world",
+    "but i have a\n{million dollar view|y}"
+   ]
+  }
+ ]
+}

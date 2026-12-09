@@ -1,0 +1,52 @@
+{
+ "name": "int-photo-canary",
+ "format": "no-money-interaction + formats/portraits-of-strangers.md recipe 2 (C8Ijt77Mliq shape: the ask, then the real photo)",
+ "frame_io_name": "CANARY ISLANDS ASK A STRANGER FOR A PORTRAIT.mp4",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0,
+ "flag": "spain",
+ "title": "pov: you ask a stranger on a beach in the Canary Islands for a portrait",
+ "title_lines": [
+  "pov: you ask a stranger on a beach",
+  "in the Canary Islands for a portrait"
+ ],
+ "post_caption": "Always ask.",
+ "why_this_one": "Tal asks a man on Las Palmas beach (iPhone IMG_2960, 2025-03-07 10:20 UTC, 11.1 s) 'I'm a photographer and I want to make a picture of you', he says yes, then the Sony photos from the same minute. MATCH: iPhone creation_time 10:20 vs Sony EXIF 2018:08:24 07:09-07:59 cluster = camera clock about 3 h behind and on a wrong date (the 2018 date run continues across Canary 08-18..08-25 and Mauritania 08-25..09-05, matching the 2025-02-28..03-19 trip). Same man confirmed by eye on a contact sheet: grey hoodie, dreads, same beach. DSC09348 (front, smiling) and DSC09351 (looking up) used. Rejected: IMG_3134 (bikini), IMG_3136 (no matching photo found), IMG_2958 (same man 1 min earlier, rug vendor, overlapping words).",
+ "src": {
+  "2960": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_2960.MP4",
+  "p1": "A:/CLAUDE WORK/reels/shorts/work/int-photo-canary/stills/DSC09348.mp4",
+  "p2": "A:/CLAUDE WORK/reels/shorts/work/int-photo-canary/stills/DSC09351.mp4"
+ },
+ "beats": [
+  {
+   "clip": "2960",
+   "in": 1.0,
+   "out": 10.99,
+   "why": "the whole ask in one unit, never cut inside it: greeting 1.12, 'Excuse me, I'm a photographer and I want to make a picture of you' to 6.36, second ask to 7.32, his yes 7.36-9.50, 'Okay, thank you' to 10.54. IN 1.00 = 0.12 s before 'Assalamu' (1.12); OUT 10.99 = 0.45 s after 'you' (10.54). Word times from out/Spain._Canary_islands/..IMG_2960.MP4.json (note Whisper overlaps 'Wa alaikum salam' 2.38-3.20 with 'Excuse' 2.50: boundaries not inside either).",
+   "say": [
+    "Assalamu alaikum",
+    "Wa alaikum salam",
+    "Excuse me, I'm a photographer and I want to make a picture of you",
+    "Can I make a picture of you?",
+    "Yes, it's okay?",
+    "Yes, okay",
+    "Okay, thank you"
+   ]
+  },
+  {
+   "clip": "p1",
+   "in": 0.0,
+   "out": 2.2,
+   "why": "PAYOFF: the actual photo (DSC09348), held 2.2 s with a 5% push-in. Silent."
+  },
+  {
+   "clip": "p2",
+   "in": 0.0,
+   "out": 2.2,
+   "why": "second photo (DSC09351), 2.2 s, push-in. Silent."
+  }
+ ],
+ "extra": []
+}

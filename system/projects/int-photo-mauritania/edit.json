@@ -1,0 +1,56 @@
+{
+ "name": "int-photo-mauritania",
+ "format": "no-money-interaction + formats/portraits-of-strangers.md recipe 2 (same shape as int-photo-canary)",
+ "frame_io_name": "MAURITANIA ASK A STRANGER FOR A PORTRAIT.mp4",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0,
+ "flag": "mauritania",
+ "title": "pov: you ask a stranger in the Mauritanian desert for a portrait",
+ "title_lines": [
+  "pov: you ask a stranger in the",
+  "Mauritanian desert for a portrait"
+ ],
+ "post_caption": "Always ask.",
+ "why_this_one": "IMG_3440 (a. Mauritania/iCloud Photos): 'Assalamu alaikum. Can I make a picture of you? Sure. I'm a photographer.' Words from Groq large-v3 via tools/words.mjs (work/int-photo-mauritania/3440.json). MATCH, not by clothing alone: (1) the iPhone creation_time of IMG_3436-3443 is 2025-03-23 (an export date), but by FILE NUMBER they sit between photo IMG_3435 (2025-03-10 16:32:21) and IMG_3444 (18:28), so the real capture is 03-10 about 16:35-18:25; (2) the Sony run 2018:08:28 07:12-07:32 (DSC09677-9686) is the same desert dune/blue-sky place as iPhone IMG_3429/3430/3434/3435 at 16:31 (sand, dunes, small figures); anchoring DSC09677/78 (07:12) to 16:31 gives a camera offset of +9 h 19 m, and DSC09679-09686 (07:30-07:32) then predict iPhone 16:49-16:51, inside the 3435-3444 gap; (3) the man is the same: white turban + black veil, same sun and sky as IMG_3440's frames. Caveat: this camera offset (+9h19m) differs from the Canary one (+2h45m), so the clock was reset between islands and the Mauritania offset rests on one anchor; the face is veiled, so the by-eye match is clothing + place + light + sequence. Rejected: DSC09679/80 (curly hair, black veil, no turban: probably a different man), the 03-10 beach asks IMG_3221-3239 (file numbers earlier than the photos, no Sony match found), IMG_3463 (no one on camera).",
+ "src": {
+  "3440": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3440.MP4",
+  "p1": "A:/CLAUDE WORK/reels/shorts/work/int-photo-mauritania/stills/DSC09682.mp4",
+  "p2": "A:/CLAUDE WORK/reels/shorts/work/int-photo-mauritania/stills/DSC09683.mp4",
+  "p3": "A:/CLAUDE WORK/reels/shorts/work/int-photo-mauritania/stills/DSC09685.mp4"
+ },
+ "beats": [
+  {
+   "clip": "3440",
+   "in": 0.4,
+   "out": 5.85,
+   "why": "the whole ask as one unit: greeting 0.52-1.62, 'Can I make a picture of you?' to 3.82, his 'Sure.' 3.82-4.26, 'I'm a photographer' 4.26-~5.4. IN 0.40 = 0.12 s before 'Asalaamu' (0.52). OUT 5.85 = 0.45 s after the real end of 'photographer': Groq stretches that word to 7.40, so the end (~5.40) was taken from the RMS dip (-27 dB at 5.45, -33 dB at 5.80) not the word timing.",
+   "say": [
+    "Asalaamu alaikum",
+    "Can I make a picture of you?",
+    "Sure",
+    "I'm a photographer"
+   ]
+  },
+  {
+   "clip": "p1",
+   "in": 0.0,
+   "out": 2.2,
+   "why": "PAYOFF: the real photo DSC09682 held 2.2 s, 5% push-in, silent"
+  },
+  {
+   "clip": "p2",
+   "in": 0.0,
+   "out": 2.2,
+   "why": "DSC09683, 2.2 s"
+  },
+  {
+   "clip": "p3",
+   "in": 0.0,
+   "out": 2.2,
+   "why": "DSC09685, 2.2 s"
+  }
+ ],
+ "extra": []
+}

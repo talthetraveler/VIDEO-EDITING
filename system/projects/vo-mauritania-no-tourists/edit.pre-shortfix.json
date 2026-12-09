@@ -1,0 +1,299 @@
+{
+ "name": "vo-mauritania-no-tourists",
+ "text": "Why are there almost no tourists in Mauritania? At the camel market, I'd never seen so many camels in my life, and I was the only foreigner there. At the fish market, same thing. Part of the answer is that a lot of people have never even heard of it. Honestly, neither had I, until I photographed a man in Spain, and he told me where he was from. So I went with no plan, hitchhiked with truck drivers, and slept in the middle of the desert. And the biggest surprise was that nobody treated me like a tourist. In a village no tourists ever visit, they sat me down for fresh camel milk. My host's family had me break the fast with them. And the man who'd shown me around for two days gave me a gift before he left. So the question isn't why nobody goes. It's whether you would.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 3,
+ "cap_upper": true,
+ "cap_size": 46,
+ "cap_y": 1000,
+ "cap_stroke": 0,
+ "hook": "WHY NO TOURISTS IN MAURITANIA?",
+ "hook_key": "MAURITANIA",
+ "hook_color": "yellow",
+ "tail": 0.6,
+ "breaths": {},
+ "sfx": [],
+ "inserts": [],
+ "pops": [
+  {
+   "at": "only foreigner",
+   "text": "ONLY FOREIGNER",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 560
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0757.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: the camel market herd at golden hour"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0752.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "camels crowded at the market",
+   "at": "At the camel market"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0756.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a camel close",
+   "at": "I'd never seen so"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0751.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "herd moving past a man in a blue robe",
+   "at": "camels in my life"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0758.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a trader in yellow among the camels",
+   "at": "and I was the only"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0754.MP4",
+   "in": 1.0,
+   "x": 0.35,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE 1: Tal grinning at the market, camels behind (check lips)",
+   "at": "foreigner there"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0615.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "fish-market beach crowd",
+   "at": "At the fish market"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0618.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "traders on the sand",
+   "at": "same thing"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0660.MP4",
+   "in": 5.0,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "painted boats on the beach",
+   "at": "Part of the answer"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0650.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a pirogue riding the waves",
+   "at": "a lot of people"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0645.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a boat with the national flag",
+   "at": "heard of it"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0612.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "boats out at sea",
+   "at": "Honestly, neither had I"
+  },
+  {
+   "clip": "A:/COPY 12/Spain. Canary islands/CLIP/C0007.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Las Palmas boardwalk, the day he met the man (as vo-west-africa hook)",
+   "at": "until I photographed"
+  },
+  {
+   "clip": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_3139.MP4",
+   "in": 3.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the man in the clothes Tal photographed",
+   "at": "and he told me"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0896.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "POV from a car through a desert town",
+   "at": "So I went"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0260.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a driver at the wheel of his truck cab",
+   "at": "hitchhiked with truck drivers"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd  atar/C0061.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a pickup alone on the desert track",
+   "at": "and slept in the"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0825.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "lying on the mats in a tent with locals",
+   "at": "middle of the desert"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd  atar/C0013.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "people walking a sandy village lane",
+   "at": "And the biggest surprise"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd  atar/C0012.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "locals in a desert town street",
+   "at": "nobody treated me"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3826.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the camel-milk bowl on the mat",
+   "at": "In a village no"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3825.MP4",
+   "in": 30.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal drinking camel milk from the bowl (face hidden by bowl)",
+   "at": "fresh camel milk"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0779.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the food spread on the floor for breaking the fast",
+   "at": "My host's family"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0780.MP4",
+   "in": 30.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the table, men eating together",
+   "at": "break the fast"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd  atar/C0021.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "old stone walls of the desert town",
+   "at": "And the man who'd"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0892.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "men in robes in the village square",
+   "at": "for two days"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0533.MP4",
+   "in": 10.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in the local robe (as vo-kidnapped hook)",
+   "at": "gave me a gift"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0673.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "two men leading camels along the beach",
+   "at": "So the question"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0751.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "END: the herd at golden hour",
+   "at": "It's whether you would"
+  }
+ ],
+ "allow_short": true
+}

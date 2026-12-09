@@ -1,0 +1,399 @@
+{
+ "language": "English",
+ "duration": 38.733312,
+ "segments": [
+  {
+   "start": 0,
+   "end": 19,
+   "text": "You look well better, honestly. Thank you so much. Do you feel yourself? I feel so much better bro. Are you excited to see yourself? I am actually, yeah.",
+   "avg_logprob": -0.39,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 19,
+   "end": 23.56,
+   "text": "If you don't like it let me know yeah?",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 23.56,
+   "end": 24.56,
+   "text": "I will.",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 24.56,
+   "end": 27.24,
+   "text": "Yeah man, banging that bro.",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 27.24,
+   "end": 28.24,
+   "text": "Yeah?",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 28.24,
+   "end": 29.24,
+   "text": "Yeah, sound bro.",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 29.24,
+   "end": 30.24,
+   "text": "You feel better?",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 30.24,
+   "end": 32,
+   "text": "I feel a lot better man, appreciate it, thank you.",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 32,
+   "end": 33,
+   "text": "No problem.",
+   "avg_logprob": -0.527,
+   "no_speech_prob": 0
+  }
+ ],
+ "words": [
+  {
+   "word": "You",
+   "start": 11.76,
+   "end": 11.78
+  },
+  {
+   "word": "look",
+   "start": 11.78,
+   "end": 11.92
+  },
+  {
+   "word": "well",
+   "start": 11.92,
+   "end": 12.14
+  },
+  {
+   "word": "better,",
+   "start": 12.14,
+   "end": 12.8
+  },
+  {
+   "word": "honestly.",
+   "start": 12.8,
+   "end": 12.84
+  },
+  {
+   "word": "Thank",
+   "start": 12.84,
+   "end": 13.26
+  },
+  {
+   "word": "you",
+   "start": 13.26,
+   "end": 13.28
+  },
+  {
+   "word": "so",
+   "start": 13.28,
+   "end": 13.34
+  },
+  {
+   "word": "much.",
+   "start": 13.34,
+   "end": 13.58
+  },
+  {
+   "word": "Do",
+   "start": 13.58,
+   "end": 14.02
+  },
+  {
+   "word": "you",
+   "start": 14.02,
+   "end": 14.06
+  },
+  {
+   "word": "feel",
+   "start": 14.06,
+   "end": 14.2
+  },
+  {
+   "word": "yourself?",
+   "start": 14.2,
+   "end": 14.7
+  },
+  {
+   "word": "I",
+   "start": 14.7,
+   "end": 15.04
+  },
+  {
+   "word": "feel",
+   "start": 15.04,
+   "end": 15.22
+  },
+  {
+   "word": "so",
+   "start": 15.22,
+   "end": 15.52
+  },
+  {
+   "word": "much",
+   "start": 15.52,
+   "end": 15.72
+  },
+  {
+   "word": "better",
+   "start": 15.72,
+   "end": 16.02
+  },
+  {
+   "word": "bro.",
+   "start": 16.02,
+   "end": 16.32
+  },
+  {
+   "word": "Are",
+   "start": 16.32,
+   "end": 16.58
+  },
+  {
+   "word": "you",
+   "start": 16.58,
+   "end": 16.6
+  },
+  {
+   "word": "excited",
+   "start": 16.6,
+   "end": 16.82
+  },
+  {
+   "word": "to",
+   "start": 16.82,
+   "end": 17.02
+  },
+  {
+   "word": "see",
+   "start": 17.02,
+   "end": 17.16
+  },
+  {
+   "word": "yourself?",
+   "start": 17.16,
+   "end": 17.58
+  },
+  {
+   "word": "I",
+   "start": 17.58,
+   "end": 17.64
+  },
+  {
+   "word": "am",
+   "start": 17.64,
+   "end": 17.86
+  },
+  {
+   "word": "actually,",
+   "start": 17.86,
+   "end": 18.42
+  },
+  {
+   "word": "yeah.",
+   "start": 18.42,
+   "end": 19.46
+  },
+  {
+   "word": "If",
+   "start": 22.26,
+   "end": 22.34
+  },
+  {
+   "word": "you",
+   "start": 22.34,
+   "end": 22.48
+  },
+  {
+   "word": "don't",
+   "start": 22.48,
+   "end": 22.56
+  },
+  {
+   "word": "like",
+   "start": 22.56,
+   "end": 22.8
+  },
+  {
+   "word": "it",
+   "start": 22.8,
+   "end": 22.92
+  },
+  {
+   "word": "let",
+   "start": 22.92,
+   "end": 23.04
+  },
+  {
+   "word": "me",
+   "start": 23.04,
+   "end": 23.16
+  },
+  {
+   "word": "know",
+   "start": 23.16,
+   "end": 23.3
+  },
+  {
+   "word": "yeah?",
+   "start": 23.3,
+   "end": 23.56
+  },
+  {
+   "word": "I",
+   "start": 23.54,
+   "end": 23.7
+  },
+  {
+   "word": "will.",
+   "start": 23.7,
+   "end": 24.06
+  },
+  {
+   "word": "Yeah",
+   "start": 25.3,
+   "end": 25.54
+  },
+  {
+   "word": "man,",
+   "start": 25.54,
+   "end": 26.28
+  },
+  {
+   "word": "banging",
+   "start": 26.28,
+   "end": 26.7
+  },
+  {
+   "word": "that",
+   "start": 26.7,
+   "end": 26.94
+  },
+  {
+   "word": "bro.",
+   "start": 26.94,
+   "end": 27.26
+  },
+  {
+   "word": "Yeah?",
+   "start": 27.14,
+   "end": 28.72
+  },
+  {
+   "word": "Yeah,",
+   "start": 27.74,
+   "end": 28.44
+  },
+  {
+   "word": "sound",
+   "start": 28.44,
+   "end": 28.7
+  },
+  {
+   "word": "bro.",
+   "start": 28.7,
+   "end": 29
+  },
+  {
+   "word": "You",
+   "start": 28.74,
+   "end": 29.08
+  },
+  {
+   "word": "feel",
+   "start": 29.08,
+   "end": 29.22
+  },
+  {
+   "word": "better?",
+   "start": 29.22,
+   "end": 29.6
+  },
+  {
+   "word": "I",
+   "start": 29.74,
+   "end": 29.76
+  },
+  {
+   "word": "feel",
+   "start": 29.76,
+   "end": 29.96
+  },
+  {
+   "word": "a",
+   "start": 29.96,
+   "end": 30.26
+  },
+  {
+   "word": "lot",
+   "start": 30.26,
+   "end": 30.32
+  },
+  {
+   "word": "better",
+   "start": 30.32,
+   "end": 30.68
+  },
+  {
+   "word": "man,",
+   "start": 30.68,
+   "end": 30.98
+  },
+  {
+   "word": "appreciate",
+   "start": 30.98,
+   "end": 31.24
+  },
+  {
+   "word": "it,",
+   "start": 31.24,
+   "end": 31.52
+  },
+  {
+   "word": "thank",
+   "start": 31.52,
+   "end": 31.68
+  },
+  {
+   "word": "you.",
+   "start": 31.68,
+   "end": 31.92
+  },
+  {
+   "word": "No",
+   "start": 31.5,
+   "end": 32.08
+  },
+  {
+   "word": "problem.",
+   "start": 32.08,
+   "end": 32.7
+  }
+ ],
+ "provider": "groq",
+ "model": "whisper-large-v3-turbo",
+ "rate_limit": {
+  "remaining_requests": "199999",
+  "remaining_seconds": null,
+  "reset": "432ms"
+ },
+ "elapsed_s": 1.29
+}

@@ -1,0 +1,218 @@
+{
+ "name": "vo-turkey-recap",
+ "script": "vo-scripts-FINAL.md #14, rebuilt as a 3-chapter reel with numbered cards (coordinator: Turkey recap gets chapter cards). Rejections shown with no reason; no Talal story. The ferry bet and the Greek blue cave are cut (a ferry to Greece is a border crossing, and the coordinator said keep borders out). Also cut for the 3-chapter shape: the ferry girls, the lost-on-the-mountain / kind-eyes beach, the tour agency. IMG_7292's 'they're gonna be paying me' never plays (muted). Sony C0126 balloons is shot sideways, not used. Cards are static PNGs, no riser/whoosh.",
+ "text": "Can a video pay for a whole country? I landed in Istanbul with a drone and no plan, and skated across the city with every bag I owned, and here's how it went. Number one, one night in the mountains, twenty hotels said no. Close to midnight, one said yes, and in the morning I found out I'd slept in a treehouse. Number two, a cave in Cappadocia. It was a five-star hotel, and then the owner threw in quads, and then horses. And one morning before sunrise, the whole sky filled up with balloons. Number three, Pamukkale, where a guy on the bus I could only talk to through Google Translate spent the whole day with me, and wouldn't let me pay him back. So, can a video pay for a whole country? Mostly. But the thing I'll actually remember is the guy on the bus.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "Can a video pay for a whole country?",
+ "hook_key": "VIDEO",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "in Istanbul",
+   "text": "ISTANBUL",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "five-star hotel",
+   "text": "5-STAR",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "twenty hotels said no",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.1,
+   "dur": 3.85,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.4,
+     "text": "So far, every single one"
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.85,
+     "text": "has said no."
+    }
+   ]
+  },
+  {
+   "after": "a cave in Cappadocia",
+   "clip": "A:/COPY 12/Turkey/iphone clips/b096630e4ae04e7394b2de381fc55e4c.mov",
+   "in": 0.0,
+   "dur": 5.64,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.66,
+     "text": "So I just got this room"
+    },
+    {
+     "t0": 1.66,
+     "t1": 3.72,
+     "text": "in a cave for free"
+    },
+    {
+     "t0": 3.72,
+     "t1": 5.64,
+     "text": "for making a video for my Instagram."
+    }
+   ]
+  },
+  {
+   "after": "and then horses",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7685.MP4",
+   "in": 0.0,
+   "dur": 1.78,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.76,
+     "text": "You like me?"
+    },
+    {
+     "t0": 0.76,
+     "t1": 1.78,
+     "text": "Yes, you love me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Turkey/sony pics/_DSC6427.JPG",
+   "in": 0,
+   "why": "hook: Tal's face (photo, no lip flap)"
+  },
+  {
+   "at": "I landed in Istanbul",
+   "clip": "A:/COPY 12/Turkey/sony pics/IMG_1217.JPG",
+   "in": 0,
+   "why": "payoff: Tal at the Istanbul airport with his bag"
+  },
+  {
+   "at": "and skated across",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_6651.MP4",
+   "in": 1.4,
+   "why": "Tal with every bag he owns"
+  },
+  {
+   "at": "Number one",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-turkey-recap/gfx/card1.png",
+   "in": 0,
+   "why": "chapter card #1, the VO reads it"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.1,
+   "why": "sync: every single one said no (no reasons given, PRIVATE-RULES)"
+  },
+  {
+   "at": "Close to midnight",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0137.MP4",
+   "in": 0.5,
+   "why": "the yes near midnight and the treehouse it turned out to be (IMG_7292's frames are glare and a talking selfie)"
+  },
+  {
+   "at": "Number two",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-turkey-recap/gfx/card2.png",
+   "in": 0,
+   "why": "chapter card #2"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Turkey/iphone clips/b096630e4ae04e7394b2de381fc55e4c.mov",
+   "in": 0.0,
+   "why": "sync: the cave room for one video, his face - middle face anchor"
+  },
+  {
+   "at": "It was a five-star",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0246.MP4",
+   "in": 1.0,
+   "why": "Cappadocia rock"
+  },
+  {
+   "at": "and then the owner",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0245.MP4",
+   "in": 1.0,
+   "why": "the quad line"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7685.MP4",
+   "in": 0.0,
+   "why": "sync: talking to the horse - the joke"
+  },
+  {
+   "at": "And one morning before",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0199.MP4",
+   "in": 1.0,
+   "why": "dawn over Cappadocia"
+  },
+  {
+   "at": "the whole sky filled",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7549.MP4",
+   "in": 0.3,
+   "why": "balloons filling the sky"
+  },
+  {
+   "at": "Number three",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-turkey-recap/gfx/card3.png",
+   "in": 0,
+   "why": "chapter card #3"
+  },
+  {
+   "at": "where a guy on the bus",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0978.MP4",
+   "in": 2.0,
+   "why": "Pamukkale terraces"
+  },
+  {
+   "at": "spent the whole day",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_6906.MOV",
+   "in": 0.0,
+   "why": "Tal and the guy from the bus at the pools"
+  },
+  {
+   "at": "and wouldn't let me pay",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_6907.MOV",
+   "in": 0.0,
+   "why": "the two of them, thumbs up"
+  },
+  {
+   "at": "So, can a video pay",
+   "clip": "A:/COPY 12/Turkey/sony pics/DSC01173.JPG",
+   "in": 0,
+   "why": "Tal at sunrise in Cappadocia (photo), the verdict"
+  },
+  {
+   "at": "But the thing I'll",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_6906.JPEG",
+   "in": 0,
+   "why": "close: the guy on the bus and Tal, faces"
+  }
+ ],
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>",
+ "pop_hide_caps": true
+}

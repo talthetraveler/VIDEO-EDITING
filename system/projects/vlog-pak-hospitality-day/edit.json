@@ -1,0 +1,186 @@
+{
+ "name": "vlog-pak-hospitality-day",
+ "format": "no-money short vlog, T101 stakes-line (ref DZwxDDnMilN)",
+ "why_this_one": "His real last day in Pakistan was Independence Day: a deadline, small missions, price lines and a kindness payoff (the driver).",
+ "title_lines": [
+  "my last day",
+  "in Pakistan"
+ ],
+ "flag": "pakistan",
+ "title_hold": 3.0,
+ "cap_size": 56,
+ "src": {
+  "0160": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814121542_0160_D.MP4",
+  "0163": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814121949_0163_D.MP4",
+  "0171": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814123102_0171_D.MP4",
+  "0173": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814123412_0173_D.MP4",
+  "0175": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814182056_0175_D.MP4",
+  "0177": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814185050_0177_D.MP4",
+  "0189": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814190618_0189_D.MP4",
+  "0238": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814201101_0238_D.MP4",
+  "0193": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814191324_0193_D.MP4",
+  "0222": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814194356_0222_D.MP4",
+  "0247": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814202047_0247_D.MP4",
+  "0249": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814202203_0249_D.MP4",
+  "0292": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250814224535_0292_D.MP4",
+  "0299": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250815001901_0299_D.MP4",
+  "0307": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250815014428_0307_D.MP4",
+  "0312": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250815042653_0312_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0160",
+   "in": 5.6,
+   "out": 12.08,
+   "x": 0.5,
+   "why": "HOOK, the deadline: booked a flight, leaving for Oman at four in the morning"
+  },
+  {
+   "clip": "0163",
+   "in": 7.6,
+   "out": 14.0,
+   "x": 0.62,
+   "why": "the stakes: he stayed in Pakistan the whole time for this day"
+  },
+  {
+   "clip": "0171",
+   "in": 1.4,
+   "out": 3.1,
+   "x": 0.45,
+   "why": "mission one: a very local stall"
+  },
+  {
+   "clip": "0171",
+   "in": 12.5,
+   "out": 13.8,
+   "x": 0.5,
+   "why": "mango shake"
+  },
+  {
+   "clip": "0173",
+   "in": 0.0,
+   "out": 5.9,
+   "x": 0.5,
+   "why": "PRICE LINE: 200 rupees, less than a dollar"
+  },
+  {
+   "clip": "0175",
+   "in": 0.0,
+   "out": 7.9,
+   "x": 0.45,
+   "why": "the clock again: flight in 8 hours, a $1 taxi"
+  },
+  {
+   "clip": "0177",
+   "in": 5.2,
+   "out": 10.3,
+   "x": 0.45,
+   "why": "78 years, happy birthday Pakistan, with the driver"
+  },
+  {
+   "clip": "0189",
+   "in": 10.2,
+   "out": 17.9,
+   "x": 0.6,
+   "why": "the driver won't take his money"
+  },
+  {
+   "clip": "0189",
+   "in": 32.9,
+   "out": 35.9,
+   "x": 0.6,
+   "why": "why? because we are welcome people"
+  },
+  {
+   "clip": "0189",
+   "in": 38.0,
+   "out": 46.4,
+   "x": 0.6,
+   "why": "just remember me in your prayer"
+  },
+  {
+   "clip": "0238",
+   "in": 0.2,
+   "out": 6.6,
+   "x": 0.4,
+   "why": "skateboard holding a horse carriage"
+  },
+  {
+   "clip": "0193",
+   "in": 17.7,
+   "out": 21.95,
+   "x": 0.5,
+   "why": "holding the back of a donkey"
+  },
+  {
+   "clip": "0222",
+   "in": 1.1,
+   "out": 3.5,
+   "x": 0.45,
+   "why": "crossing the road in Pakistan"
+  },
+  {
+   "clip": "0222",
+   "in": 16.9,
+   "out": 18.8,
+   "x": 0.45,
+   "why": "I almost just died"
+  },
+  {
+   "clip": "0247",
+   "in": 0.0,
+   "out": 4.45,
+   "x": 0.45,
+   "why": "free food everywhere"
+  },
+  {
+   "clip": "0249",
+   "in": 0.0,
+   "out": 5.25,
+   "x": 0.45,
+   "why": "the craziest day of my life, so happy I stayed"
+  },
+  {
+   "clip": "0292",
+   "in": 0.2,
+   "out": 7.05,
+   "x": 0.5,
+   "why": "last meal in Pakistan"
+  },
+  {
+   "clip": "0292",
+   "in": 9.8,
+   "out": 14.3,
+   "x": 0.5,
+   "why": "surprising them with paintball"
+  },
+  {
+   "clip": "0299",
+   "in": 2.5,
+   "out": 9.0,
+   "x": 0.5,
+   "why": "flight in two hours: paintball first"
+  },
+  {
+   "clip": "0307",
+   "in": 0.0,
+   "out": 4.12,
+   "x": 0.5,
+   "why": "sad to leave because of the people"
+  },
+  {
+   "clip": "0312",
+   "in": 4.8,
+   "out": 6.6,
+   "x": 0.5,
+   "why": "on to the next adventure"
+  },
+  {
+   "clip": "0312",
+   "in": 9.2,
+   "out": 10.5,
+   "x": 0.5,
+   "why": "END: goodbye Pakistan"
+  }
+ ]
+}

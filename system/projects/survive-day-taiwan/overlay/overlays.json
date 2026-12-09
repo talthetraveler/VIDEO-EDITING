@@ -1,0 +1,44 @@
+[
+{
+"t0": 0.0,
+"t1": 0.4,
+"text": "can I",
+"style": "hook"
+},
+{
+"t0": 0.4,
+"t1": 1.1,
+"text": "can I\nsurvive",
+"style": "hook"
+},
+{
+"t0": 1.1,
+"t1": 1.55,
+"text": "a day",
+"style": "hook"
+},
+{
+"t0": 1.55,
+"t1": 2.2,
+"text": "a day\nin taiwan",
+"style": "hook"
+},
+{
+"t0": 2.2,
+"t1": 2.6,
+"text": "by trading",
+"style": "hook"
+},
+{
+"t0": 2.6,
+"t1": 3.0,
+"text": "by trading\nmy videos",
+"style": "hook"
+},
+{
+"t0": 3.0,
+"t1": 3.9,
+"text": "for food?",
+"style": "hook"
+}
+]

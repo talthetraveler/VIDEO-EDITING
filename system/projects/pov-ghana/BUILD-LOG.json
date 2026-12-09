@@ -1,0 +1,579 @@
+{
+  "built": "2026-11-21T13:35:45.643Z",
+  "total_s": 52.86,
+  "out": "POV_GHANA_V1.mp4",
+  "layout": "vertical",
+  "title": "HE IS FROM JAMAICA 🇯🇲 AND GHANA 🇬🇭\nAND LIVES IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-b6e4bcb7c5479f47",
+      0.807,
+      5.44,
+      0.5,
+      "Hey, excuse me, sorry. Are you from Israel? My mother is from Ghana and my father is from Jamaica.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      5.381,
+      9.08,
+      0.5,
+      "And you were born in Israel? Yeah, I was born in Israel. And are you Jewish? No, I'm a Christian.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      9.08,
+      14.044,
+      0.5,
+      "Wow, you're a Christian. Nice to meet you, man. And in Israel, as a Christian, do you feel safe? Yeah, I feel very safe here.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      13.981,
+      17.085,
+      0.5,
+      "Because a lot of the media says that in Israel, Christians can't feel safe.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      17.085,
+      19.76,
+      0.5,
+      "Yeah, I know, but you got to be here to experience that, you know.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      19.741,
+      22.259,
+      0.5,
+      "I was born here, raised here, so I feel very safe in Israel.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      38.081,
+      42.829,
+      0.5,
+      "And a lot of people think that in Israel, everyone wants war. Do you want war?",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      42.829,
+      44.425,
+      0.5,
+      "Nah, we don't want war. Israel wants peace, you know.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      47.289,
+      55.3,
+      0.5,
+      "And do you hate Muslim people? I don't hate nobody. Wow, man. And do you have friends that are Muslim? I have Muslim friends. I have Christian friends. I have Jewish friends. I have everything.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      131.23,
+      137.3,
+      0.5,
+      "What do you like to do? Tell me something interesting about yourself. I'm a model. I like to dance. I do sports. I do calisthenics. I'm a security guard.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      137.426,
+      142.08,
+      0.5,
+      "You do everything? Yeah, I do everything. You like to dance? All right, let me hit a quick dance move.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      143.301,
+      146.365,
+      0.5,
+      "I can't dance right now. Not right now. On part two of the video. Yeah, part two.",
+      null,
+      {}
+    ],
+    [
+      "local-b6e4bcb7c5479f47",
+      148.421,
+      151.67,
+      0.5,
+      "Yala, brother. Nice to meet you. Jamaican brother.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"}],10,false,null,null,null,[\"Israel\",\"Ghana\",\"Jamaica\",\"Christian\",\"safe\",\"experience\",\"born\",\"good\",\"peace\",\"hate\",\"Muslim\",\"Jewish\",\"everything\",\"model\",\"dance\",\"part two\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.35,
+      "text": "Hey excuse me sorry"
+    },
+    {
+      "beat": "01",
+      "at": 1.35,
+      "to": 2.39,
+      "text": "Are you from Israel"
+    },
+    {
+      "beat": "01",
+      "at": 2.39,
+      "to": 2.8,
+      "text": "My mother"
+    },
+    {
+      "beat": "01",
+      "at": 2.8,
+      "to": 3.36,
+      "text": "is from Ghana"
+    },
+    {
+      "beat": "01",
+      "at": 3.36,
+      "to": 3.73,
+      "text": "and my father"
+    },
+    {
+      "beat": "01",
+      "at": 3.73,
+      "to": 4.61,
+      "text": "is from Jamaica"
+    },
+    {
+      "beat": "02",
+      "at": 0.06,
+      "to": 0.88,
+      "text": "And you were born"
+    },
+    {
+      "beat": "02",
+      "at": 0.88,
+      "to": 1.52,
+      "text": "in Israel\nYeah"
+    },
+    {
+      "beat": "02",
+      "at": 1.52,
+      "to": 1.85,
+      "text": "I was born"
+    },
+    {
+      "beat": "02",
+      "at": 1.85,
+      "to": 2.12,
+      "text": "in Israel"
+    },
+    {
+      "beat": "02",
+      "at": 2.12,
+      "to": 3.02,
+      "text": "And are you Jewish"
+    },
+    {
+      "beat": "02",
+      "at": 3.02,
+      "to": 3.64,
+      "text": "No I'm a Christian"
+    },
+    {
+      "beat": "03",
+      "at": 0.06,
+      "to": 0.77,
+      "text": "Wow you're a Christian"
+    },
+    {
+      "beat": "03",
+      "at": 0.77,
+      "to": 1.6,
+      "text": "Nice to meet you man"
+    },
+    {
+      "beat": "03",
+      "at": 1.6,
+      "to": 2.27,
+      "text": "And in Israel"
+    },
+    {
+      "beat": "03",
+      "at": 2.27,
+      "to": 2.91,
+      "text": "as a Christian"
+    },
+    {
+      "beat": "03",
+      "at": 2.91,
+      "to": 4,
+      "text": "do you feel safe"
+    },
+    {
+      "beat": "03",
+      "at": 4,
+      "to": 4.35,
+      "text": "Yeah I feel"
+    },
+    {
+      "beat": "03",
+      "at": 4.35,
+      "to": 4.964,
+      "text": "very safe here"
+    },
+    {
+      "beat": "04",
+      "at": 0.06,
+      "to": 0.54,
+      "text": "Because a lot"
+    },
+    {
+      "beat": "04",
+      "at": 0.54,
+      "to": 1.08,
+      "text": "of the media"
+    },
+    {
+      "beat": "04",
+      "at": 1.08,
+      "to": 1.93,
+      "text": "says that in Israel"
+    },
+    {
+      "beat": "04",
+      "at": 1.93,
+      "to": 3.041,
+      "text": "Christians can't feel safe"
+    },
+    {
+      "beat": "05",
+      "at": 0.07,
+      "to": 0.54,
+      "text": "Yeah I know"
+    },
+    {
+      "beat": "05",
+      "at": 0.54,
+      "to": 0.9,
+      "text": "but you got"
+    },
+    {
+      "beat": "05",
+      "at": 0.9,
+      "to": 1.33,
+      "text": "to be here"
+    },
+    {
+      "beat": "05",
+      "at": 1.33,
+      "to": 2.01,
+      "text": "to experience that"
+    },
+    {
+      "beat": "05",
+      "at": 2.01,
+      "to": 2.675,
+      "text": "you know"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.75,
+      "text": "I was born here"
+    },
+    {
+      "beat": "06",
+      "at": 0.75,
+      "to": 1.63,
+      "text": "raised here so I"
+    },
+    {
+      "beat": "06",
+      "at": 1.63,
+      "to": 2.1,
+      "text": "feel very safe"
+    },
+    {
+      "beat": "06",
+      "at": 2.1,
+      "to": 2.518,
+      "text": "in Israel"
+    },
+    {
+      "beat": "07",
+      "at": 0.12,
+      "to": 0.89,
+      "text": "And a lot"
+    },
+    {
+      "beat": "07",
+      "at": 0.89,
+      "to": 1.53,
+      "text": "of people think"
+    },
+    {
+      "beat": "07",
+      "at": 1.53,
+      "to": 2.2,
+      "text": "that in Israel"
+    },
+    {
+      "beat": "07",
+      "at": 2.2,
+      "to": 3.88,
+      "text": "everyone wants war"
+    },
+    {
+      "beat": "07",
+      "at": 3.88,
+      "to": 4.748,
+      "text": "Do you want war"
+    },
+    {
+      "beat": "08",
+      "at": 0.03,
+      "to": 0.67,
+      "text": "Nah we don't want war"
+    },
+    {
+      "beat": "08",
+      "at": 0.67,
+      "to": 1.33,
+      "text": "Israel wants peace"
+    },
+    {
+      "beat": "08",
+      "at": 1.33,
+      "to": 1.596,
+      "text": "you know"
+    },
+    {
+      "beat": "09",
+      "at": 0.09,
+      "to": 0.48,
+      "text": "And do you"
+    },
+    {
+      "beat": "09",
+      "at": 0.48,
+      "to": 1.41,
+      "text": "hate Muslim people"
+    },
+    {
+      "beat": "09",
+      "at": 1.41,
+      "to": 2.59,
+      "text": "I don't hate nobody"
+    },
+    {
+      "beat": "09",
+      "at": 2.59,
+      "to": 3.19,
+      "text": "Wow man"
+    },
+    {
+      "beat": "09",
+      "at": 3.19,
+      "to": 3.94,
+      "text": "And do you"
+    },
+    {
+      "beat": "09",
+      "at": 3.94,
+      "to": 4.29,
+      "text": "have friends"
+    },
+    {
+      "beat": "09",
+      "at": 4.29,
+      "to": 4.87,
+      "text": "that are Muslim"
+    },
+    {
+      "beat": "09",
+      "at": 4.87,
+      "to": 5.95,
+      "text": "I have Muslim friends"
+    },
+    {
+      "beat": "09",
+      "at": 5.95,
+      "to": 6.71,
+      "text": "I have Christian friends"
+    },
+    {
+      "beat": "09",
+      "at": 6.71,
+      "to": 7.43,
+      "text": "I have Jewish friends"
+    },
+    {
+      "beat": "09",
+      "at": 7.43,
+      "to": 8.011,
+      "text": "I have everything"
+    },
+    {
+      "beat": "10",
+      "at": 0.12,
+      "to": 0.36,
+      "text": "What do you"
+    },
+    {
+      "beat": "10",
+      "at": 0.36,
+      "to": 0.62,
+      "text": "like to do"
+    },
+    {
+      "beat": "10",
+      "at": 0.62,
+      "to": 1.03,
+      "text": "Tell me something"
+    },
+    {
+      "beat": "10",
+      "at": 1.03,
+      "to": 1.65,
+      "text": "interesting about yourself"
+    },
+    {
+      "beat": "10",
+      "at": 1.65,
+      "to": 2.19,
+      "text": "I'm a model"
+    },
+    {
+      "beat": "10",
+      "at": 2.19,
+      "to": 2.94,
+      "text": "I like to dance"
+    },
+    {
+      "beat": "10",
+      "at": 2.94,
+      "to": 3.5,
+      "text": "I do sports"
+    },
+    {
+      "beat": "10",
+      "at": 3.5,
+      "to": 4.77,
+      "text": "I do calisthenics"
+    },
+    {
+      "beat": "10",
+      "at": 4.77,
+      "to": 6.05,
+      "text": "I'm a security guard"
+    },
+    {
+      "beat": "11",
+      "at": 0.12,
+      "to": 1,
+      "text": "You do everything\nYeah"
+    },
+    {
+      "beat": "11",
+      "at": 1,
+      "to": 1.98,
+      "text": "I do everything"
+    },
+    {
+      "beat": "11",
+      "at": 1.98,
+      "to": 3.08,
+      "text": "You like to dance"
+    },
+    {
+      "beat": "11",
+      "at": 3.08,
+      "to": 3.48,
+      "text": "All right let me"
+    },
+    {
+      "beat": "11",
+      "at": 3.48,
+      "to": 3.95,
+      "text": "hit a quick"
+    },
+    {
+      "beat": "11",
+      "at": 3.95,
+      "to": 4.654,
+      "text": "dance move"
+    },
+    {
+      "beat": "12",
+      "at": 0.12,
+      "to": 0.43,
+      "text": "I can't"
+    },
+    {
+      "beat": "12",
+      "at": 0.43,
+      "to": 0.98,
+      "text": "dance right now"
+    },
+    {
+      "beat": "12",
+      "at": 0.98,
+      "to": 1.47,
+      "text": "Not right now"
+    },
+    {
+      "beat": "12",
+      "at": 1.47,
+      "to": 1.93,
+      "text": "On part two"
+    },
+    {
+      "beat": "12",
+      "at": 1.93,
+      "to": 2.55,
+      "text": "of the video\nYeah"
+    },
+    {
+      "beat": "12",
+      "at": 2.55,
+      "to": 3.064,
+      "text": "part two"
+    },
+    {
+      "beat": "13",
+      "at": 0.12,
+      "to": 0.98,
+      "text": "Yalla brother"
+    },
+    {
+      "beat": "13",
+      "at": 0.98,
+      "to": 2.43,
+      "text": "Nice to meet you"
+    },
+    {
+      "beat": "13",
+      "at": 2.43,
+      "to": 3.249,
+      "text": "Jamaican brother"
+    }
+  ]
+}

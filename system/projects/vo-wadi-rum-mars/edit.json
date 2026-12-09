@@ -1,0 +1,275 @@
+{
+ "name": "vo-wadi-rum-mars",
+ "reference": "C-wtC14P9_0 (Kieran Brown, 'a country that doesn't exist'): G3 place explainer, map with the place glowing at frame 0 while the VO makes the claim, then fast footage, ALL-CAPS captions with RED key words",
+ "text": "I hitchhiked into a desert in Jordan where they film movies about Mars. That morning, I had a hotel waiting, but I didn't want to stay there alone. So I kept hitchhiking, and the man who picked me up took me to his brother's Bedouin tent. Over tea, I told his cousin about the videos I make, and he took me out on his jeep. Sand dunes, red canyons, and a cliff over the whole valley. So I messaged the hotel I'd turned down, and offered them a video instead. And they gave me a dome in the middle of the desert. Mars doesn't have Bedouin tea.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 52,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "cap_upper": true,
+ "cap_keys": [
+  "mars",
+  "jordan",
+  "desert",
+  "bedouin",
+  "tent",
+  "jeep",
+  "dunes",
+  "canyons",
+  "cliff",
+  "hotel",
+  "video",
+  "dome",
+  "tea",
+  "wadi",
+  "rum",
+  "crazy"
+ ],
+ "cap_key_color": [
+  235,
+  50,
+  45
+ ],
+ "breaths": {
+  "red canyons": 0.35,
+  "and a cliff over": 0.35
+ },
+ "tail": 0.6,
+ "pops": [],
+ "sfx": [
+  {
+   "t": 0.0,
+   "off": 0.0,
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/wadirum-map.sfx.wav",
+   "db": -6,
+   "len": 5.6
+  }
+ ],
+ "allow_short": true,
+ "inserts": [
+  {
+   "after": "his brother's Bedouin tent",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012120.MP4",
+   "in": 26.42,
+   "dur": 3.85,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.5,
+     "text": "Yalla habibi, come to Wadi Rum"
+    },
+    {
+     "t0": 1.55,
+     "t1": 2.9,
+     "text": "Try Bedouin tea"
+    },
+    {
+     "t0": 2.9,
+     "t1": 3.75,
+     "text": "and enjoy with us"
+    }
+   ],
+   "why": "LIVE 1: the brother's own invitation, in the tent (Rule 0). Groq 26.46-30.16; the earlier 'Talal' line is left out"
+  },
+  {
+   "after": "out on his jeep",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012123.MP4",
+   "in": 0.55,
+   "dur": 5.55,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.5,
+     "text": "It's crazy how life just works out"
+    },
+    {
+     "t0": 1.5,
+     "t1": 3.8,
+     "text": "from a moment of sitting at the Bedouin tent"
+    },
+    {
+     "t0": 3.8,
+     "t1": 5.45,
+     "text": "to now being on a Jeep"
+    }
+   ],
+   "why": "LIVE 2: on the jeep, his words (Groq 0.60-6.00)"
+  },
+  {
+   "after": "over the whole valley",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012169.MP4",
+   "in": 0.0,
+   "dur": 6.1,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 3.3,
+     "text": "It looks like Mars, man"
+    },
+    {
+     "t0": 4.0,
+     "t1": 6.0,
+     "text": "I cannot believe that this is Jordan"
+    }
+   ],
+   "why": "LIVE 3 / the hook paid off in his own words, red rock behind him (Groq 0.00-6.00)"
+  },
+  {
+   "after": "middle of the desert",
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012195.MP4",
+   "in": 0.0,
+   "dur": 7.4,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 3.5,
+     "text": "Alright, so I just woke up right now"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.68,
+     "text": "Check out this view"
+    },
+    {
+     "t0": 4.68,
+     "t1": 6.1,
+     "text": "Look at where I'm staying"
+    },
+    {
+     "t0": 6.1,
+     "t1": 7.3,
+     "text": "This is crazy"
+    }
+   ],
+   "why": "LIVE 4: waking up in the dome. Ends at 7.4, long before the 16.4 s line about crossing back (never used)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/wadirum-map.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "nosplit": true,
+   "why": "MAP HOOK: dotted map, title JORDAN, pin PETRA, route draws south to WADI RUM while the claim is said"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012107.MP4",
+   "in": 3.0,
+   "at": "That morning, I had",
+   "why": "the desert highway toward the rock towers, that morning"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0129.MOV",
+   "in": 0.8,
+   "at": "but I didn't want",
+   "why": "an empty road under the jagged rocks"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0128.MOV",
+   "in": 2.0,
+   "at": "So I kept hitchhiking",
+   "why": "his shadow skating the empty desert road"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012105.MP4",
+   "in": 19.0,
+   "at": "and the man who picked",
+   "why": "a pickup stops on the desert road"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0150.MOV",
+   "in": 1.0,
+   "at": "took me to his brother's",
+   "why": "the Bedouin tent under the cliff"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012120.MP4",
+   "in": 26.42,
+   "why": "LIVE 1"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0136.MOV",
+   "in": 4.5,
+   "at": "Over tea, I told",
+   "why": "laughing with the family in the striped tent (Tal grinning, not talking)"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012124.MP4",
+   "in": 1.5,
+   "at": "and he took me out",
+   "why": "a man in a red keffiyeh waves the Jordanian flag beside the jeep"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012123.MP4",
+   "in": 0.55,
+   "why": "LIVE 2"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012128.MP4",
+   "in": 1.0,
+   "at": "Sand dunes",
+   "why": "his shadow climbing the orange dune"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012170.MP4",
+   "in": 2.0,
+   "at": "red canyons",
+   "why": "red rock walls through the jeep window"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0143.MOV",
+   "in": 0.3,
+   "at": "and a cliff over",
+   "why": "Tal on the rock over the valley"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012169.MP4",
+   "in": 0.0,
+   "why": "LIVE 3"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012199.MP4",
+   "in": 2.0,
+   "at": "So I messaged the hotel",
+   "why": "his hand with the phone in front of a dome: the hotel he messaged"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012196.MP4",
+   "in": 8.5,
+   "at": "and offered them a video",
+   "why": "his hand pointing at the domes"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012196.MP4",
+   "in": 1.5,
+   "at": "And they gave me",
+   "why": "the dome tents in the desert, wide"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Jordan q/goprp VLOG/GX012195.MP4",
+   "in": 0.0,
+   "why": "LIVE 4"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/frameio-only-dl/Jordan q/iCloud missing originals (Tab, Oct 23 2026)/IMG_0144.MOV",
+   "in": 0.8,
+   "at": "Mars doesn't have",
+   "why": "END: Tal small, arms out, in the wide red valley, sharp and locked"
+  }
+ ]
+}

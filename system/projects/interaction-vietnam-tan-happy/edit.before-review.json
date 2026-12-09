@@ -1,0 +1,178 @@
+{
+ "name": "interaction-vietnam-tan-happy",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "hdr": true,
+ "why_this_one": "Tan, a homestay worker in Ha Giang, says he is happy on about 5 million dong (about $200) a month, 12 hours a day, because he meets people from all over and stays there free. Ends on 'you have a friend'. Skips the 'number three' exchange and the section about people with no money for Tet and food. Employer not named.",
+ "title": "I asked a hotel worker making $200 a month what makes him happy 🇻🇳",
+ "title_lines": [
+  "I asked a hotel worker making",
+  "$200 a month what makes him happy"
+ ],
+ "title_options": [
+  "pov: you ask a Vietnamese homestay worker on $200 a month if he's happy 🇻🇳",
+  "he works 12 hours a day for $200 a month and says he's happy 🇻🇳"
+ ],
+ "post_caption": "Little money, very happy. He told me why.",
+ "flag": "vietnam",
+ "src": {
+  "8207": "A:/COPY 12/Vietnam/iphone clips/IMG_8207.MOV"
+ },
+ "beats": [
+  {
+   "clip": "8207",
+   "in": 79.15,
+   "out": 81.35,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "hook: the question, his face as he thinks",
+   "say": [
+    "For you,",
+    "what makes you happy?"
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 82.38,
+   "out": 88.65,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "his answer. The 1 s of silence before it is cut",
+   "say": [
+    "I don't know,",
+    "I think",
+    "I'm happy",
+    "working here."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 100.8,
+   "out": 106.95,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "the number: 5 million dong a month",
+   "say": [
+    "How much",
+    "one month?",
+    "One month,",
+    "I think",
+    "five million."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 119.2,
+   "out": 121.4,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "how many hours",
+   "say": [
+    "12 hours.",
+    "12 hours every day."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 130.45,
+   "out": 135.85,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "it does not matter; the reason starts",
+   "say": [
+    "And it doesn't matter,",
+    "little money,",
+    "it makes you happy?",
+    "Yeah, little money,",
+    "but because I'm"
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 137.2,
+   "out": 143.2,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "punch-in on the reason: he stays here free",
+   "say": [
+    "staying here.",
+    "Free.",
+    "Yeah, free."
+   ],
+   "zoom": 1.25
+  },
+  {
+   "clip": "8207",
+   "in": 289.5,
+   "out": 294.65,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "the invitation",
+   "say": [
+    "You come America,",
+    "you come my home.",
+    "I invited you.",
+    "Yeah, I'm not rich."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 318.45,
+   "out": 322.95,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "no money, happy",
+   "say": [
+    "But you're very happy.",
+    "Yeah, I'm happy.",
+    "No money, happy.",
+    "Yeah, I'm happy."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 342.0,
+   "out": 346.2,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "his reason: people with money are very sad (translation of broken English kept word for word)",
+   "say": [
+    "Yes,",
+    "many people",
+    "have the money,",
+    "yes,",
+    "very sad,",
+    "very sad."
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 393.78,
+   "out": 396.65,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "the ending starts: you have a friend",
+   "say": [
+    "And when you come America",
+    "or they come Vietnam,"
+   ]
+  },
+  {
+   "clip": "8207",
+   "in": 396.65,
+   "out": 400.0,
+   "x": 0.2,
+   "y": 0.15,
+   "why": "punch-in on the warmest line, ends on his thank-you, no bye-bye",
+   "say": [
+    "they know",
+    "you have a friend.",
+    "Yeah, thank you."
+   ],
+   "zoom": 1.25
+  }
+ ]
+}

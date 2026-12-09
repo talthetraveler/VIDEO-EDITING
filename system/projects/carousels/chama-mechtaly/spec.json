@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/atlantic-council-headshot.jpg",
+   "pos": "50% 15%",
+   "kicker": "A story of identity",
+   "head": "She was raised Muslim.\n[Her grandfather was born Jewish]",
+   "body": "*Chama Mechtaly* grew up in Casablanca with a Muslim mother and a father with [Jewish roots], a history rarely spoken about. Today her art connects Muslims and Jews.",
+   "credit": "Chama Mechtaly · Atlantic Council"
+  },
+  {
+   "photo": "photos/jpost-jewelry-credit-mechtaly.jpg",
+   "pos": "50% 50%",
+   "kicker": "Roots and art",
+   "head": "Her grandfather had\n[a hidden story]",
+   "body": "Her grandfather came from a Jewish family and converted to marry her grandmother. *Chama* painted Amazigh Jewish women and, in [2019], launched a jewelry brand.",
+   "credit": "Jewelry image credited to Chama Mechtaly, not a portrait · Jerusalem Post"
+  },
+  {
+   "photo": "photos/jns-maktoub-jerusalem-theatre.jpg",
+   "pos": "30% 50%",
+   "kicker": "The bridge",
+   "head": "She brought Israeli and\n[Emirati artists together]",
+   "body": "After the Abraham Accords, *Chama* co-curated Maktoub with Lenore Cohen Mizrachi at the Jerusalem Theatre in 2021: [ten calligraphers], five from Israel and five from the UAE.",
+   "credit": "Maktoub exhibition, Jerusalem Theatre, Nov 2021 (visitors not named) · Courtesy, JNS"
+  },
+  {
+   "photo": "photos/jerusalem-biennale-maktoub-exhibit.jpg",
+   "pos": "60% 50%",
+   "kicker": "What comes next",
+   "head": "She saw art\n[as a path to peace]",
+   "body": "Maktoub was part of the 2021 Jerusalem Biennale. *Chama* later became an Atlantic Council fellow, in [2023 and 2024].",
+   "credit": "Maktoub exhibition, Nov 2021 (visitors not named) · Jerusalem Biennale"
+  },
+  {
+   "final": true,
+   "head": "Roots\nare a\n[bridge.]",
+   "size": 170,
+   "body": "Her family history was once rarely spoken about.\n\nShe turned it into art that brings people together."
+  }
+ ]
+}

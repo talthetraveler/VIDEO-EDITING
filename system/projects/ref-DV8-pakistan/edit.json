@@ -1,0 +1,115 @@
+{
+ "name": "ref-DV8-pakistan",
+ "format": "pov-song-montage (DV8-j_CDt0m)",
+ "bpm": 120,
+ "look": "none",
+ "title": "POV: people tell you not to go to Pakistan, so you go anyway",
+ "title_lines": [
+  "POV: people tell you",
+  "not to go to Pakistan,",
+  "so you go anyway"
+ ],
+ "flag": "pakistan",
+ "title_y": 280,
+ "title_size": 74,
+ "title_hold": 3.0,
+ "references_used": [
+  "DV8-j_CDt0m"
+ ],
+ "strategy": "open on Tal arriving (frame 1 = the pov), then a run of people happy to see him, warmest handshake near the end, bookend on the board and the peaks",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802142009_0042_D.MP4",
+   "in": 0.8,
+   "hb": 6,
+   "why": "frame 1 = the pov: Tal landing between the mountains, title on",
+   "x": 0.55
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0035.MP4",
+   "in": 2.4,
+   "hb": 6,
+   "why": "Tal on his board under the peaks, title on",
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250801215215_0011_D.MP4",
+   "in": 23.3,
+   "hb": 6,
+   "why": "the man who says 'I am your friend', smiling",
+   "x": 0.55
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+   "in": 2.5,
+   "hb": 5,
+   "why": "the family that squeezed him into their car"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005719_0130_D.MP4",
+   "in": 4.5,
+   "hb": 4,
+   "why": "the food a stranger brought out"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804194753_0291_D.MP4",
+   "in": 21.5,
+   "hb": 5,
+   "why": "hitching a motorbike on his skateboard, Passu peaks",
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804181227_0270_D.MP4",
+   "in": 5.5,
+   "hb": 4,
+   "why": "a driver laughing: 'making it too easy to hitchhike Pakistan'",
+   "x": 0.7
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803190511_0164_D.MP4",
+   "in": 13.5,
+   "hb": 4,
+   "why": "the street they hitch on, Ryan"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204617_0296_D.MP4",
+   "in": 5.5,
+   "hb": 4,
+   "why": "Irfan on the skateboard by the road",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806160630_0450_D.MP4",
+   "in": 2.6,
+   "hb": 5,
+   "why": "'rich in the heart': the laugh"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806183702_0476_D.MP4",
+   "in": 9.5,
+   "hb": 5,
+   "why": "first foreigners they ever met: the group photo"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803221013_0191_D.MP4",
+   "in": 31.0,
+   "hb": 6,
+   "why": "the zipline man's handshake, 'I never forget you' (warmest, near the end)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0054.MP4",
+   "in": 6.0,
+   "hb": 5,
+   "why": "arm raised on a rock, the peaks",
+   "look": "B"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0035.MP4",
+   "in": 0.2,
+   "hb": 8,
+   "why": "bookend: back on the board under the peaks",
+   "look": "B"
+  }
+ ],
+ "bed": "none: silent slot, the coordinator adds one joyful pop song (about 120 BPM) at delivery; all clip audio muted, no SFX, no captions"
+}

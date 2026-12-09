@@ -1,0 +1,54 @@
+{
+ "name": "interaction-portugal-festival-deadline",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Festival in three and a half hours, three hours away, thumbs out on a Portuguese road: the toll station, a driver says yes, and 'we officially made it'. Skipped: the police lines, the Israel line, the upside-down clip 0167, and the opinion about Europeans.",
+ "title": "hitchhiking to a festival in Lisbon with three and a half hours to spare",
+ "title_lines": [
+  "hitchhiking to a festival in Lisbon",
+  "with three and a half hours to spare"
+ ],
+ "title_options": [
+  "pov: your festival starts in three and a half hours and you're hitchhiking in Portugal",
+  "we hitchhiked across Portugal to make a festival on time"
+ ],
+ "post_caption": "We are slightly cooked on time.",
+ "flag": "portugal",
+ "src": {
+  "0145": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010162531_0145_D.MP4",
+  "0174": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010174242_0174_D.MP4",
+  "0177": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010174549_0177_D.MP4",
+  "0181": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010183616_0181_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0145", "in": 0.0, "out": 5.35,
+   "why": "hook: the deadline",
+   "say": ["We are slightly cooked on time.", "Festival's in three and a half hours.", "The ride there is three hours."]
+  },
+  {
+   "clip": "0174", "in": 0.05, "out": 6.7,
+   "why": "dropped at the toll station, still has to hitchhike to Lisbon",
+   "say": ["Alright guys, so she brought us", "to the toll station.", "From here we're going to have to try", "to hitchhike all the way to Lisbon."]
+  },
+  {
+   "clip": "0177", "in": 0.0, "out": 17.35,
+   "why": "asking drivers; a yes: 'Let's go'",
+   "say": ["Hello brother,", "are you going to Lisbon by any chance?", "Are you going to Lisbon?", "You going to Lisbon?", "By any chance, can you please help us?", "We need to get a ride to go to Lisbon.", "We're from Miami.", "From America.", "No way.", "Please bro.", "Let's go."]
+  },
+  {
+   "clip": "0181", "in": 0.8, "out": 13.75,
+   "why": "made it to Lisbon",
+   "say": ["Alright guys, we have officially made it", "right now to Lisbon.", "I don't even know how.", "Moments before we were literally", "at a toll station", "asking random people.", "We got picked up by this amazing guy.", "Super nice dude."]
+  },
+  {
+   "clip": "0181", "in": 18.55, "out": 23.0,
+   "why": "ends on the concert",
+   "say": ["And we're going to hit", "the craziest concert tonight."]
+  }
+ ]
+}

@@ -127,7 +127,8 @@ node system/scripts/frameio-deliver.mjs <file> --name "TITLE.mp4" \
 ```
 
 "Move it to Frame final videos … trial reels" (EDEN V12) went to APPROVED FOR
-TRIALS. A project with a face blur uploads its `_BLUR` file by path — never
+TRIALS. "Approved, upload" with no folder named (Myron x rabbi V3, 2026-12-05) went
+to APPROVED FOR TRIALS too, following the Hummus and Save a Child's Heart cuts. A project with a face blur uploads its `_BLUR` file by path — never
 through `finish.mjs`, which reads `edit.json`'s `out`, the UNBLURRED build.
 
 ## Moving a file between Frame.io folders (measured 2026-10-04)

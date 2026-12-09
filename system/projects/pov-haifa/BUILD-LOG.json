@@ -1,0 +1,378 @@
+{
+  "built": "2026-11-21T15:33:37.241Z",
+  "total_s": 47.58,
+  "out": "POV_HAIFA_V1.mp4",
+  "layout": "vertical",
+  "title": "HE IS MUSLIM ☪️ AND LIVES\nIN HAIFA, ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-be9ee337887fb068",
+      44.183,
+      53.81,
+      0.5,
+      "What message do you want to send to anyone that spreads hate? Love. Love for all. That's what our founder said. Love for all, hatred for none.",
+      null,
+      {}
+    ],
+    [
+      "local-be9ee337887fb068",
+      88.362,
+      94.742,
+      0.5,
+      "And as a Muslim, do you hate other religions? I don hate anybody I said love for all I love everybody",
+      null,
+      {}
+    ],
+    [
+      "local-be9ee337887fb068",
+      95.183,
+      106.858,
+      0.5,
+      "Because a lot of people seriously they think of Muslims they only think about the extremists what they see on the media And when they think of Jews they think only what they see on the media. We are more alike than different",
+      null,
+      {}
+    ],
+    [
+      "local-be9ee337887fb068",
+      25.121,
+      34.06,
+      0.5,
+      "How do you see the future of the Middle East? I think the future depends on how we see each other and how we respect each other.",
+      null,
+      {}
+    ],
+    [
+      "local-be9ee337887fb068",
+      40.62,
+      44.1,
+      0.5,
+      "And we can create peace among every people in this nation.",
+      null,
+      {}
+    ],
+    [
+      "local-be9ee337887fb068",
+      1.004,
+      8.48,
+      0.5,
+      "I think as soon as we get together and get to know each other, I think we realize that we have something a lot in common.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"},{\"match\":\"I don hate\",\"exact\":true,\"to\":\"I don't hate\"}],10,false,null,null,null,[\"hate\",\"Love\",\"love for all\",\"hatred for none\",\"Muslim\",\"everybody\",\"extremists\",\"media\",\"alike\",\"future\",\"respect\",\"trust\",\"peace\",\"together\",\"common\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.04,
+      "text": "What message"
+    },
+    {
+      "beat": "01",
+      "at": 1.04,
+      "to": 1.39,
+      "text": "do you"
+    },
+    {
+      "beat": "01",
+      "at": 1.39,
+      "to": 2.03,
+      "text": "want to send"
+    },
+    {
+      "beat": "01",
+      "at": 2.03,
+      "to": 2.45,
+      "text": "to anyone"
+    },
+    {
+      "beat": "01",
+      "at": 2.45,
+      "to": 3.72,
+      "text": "that spreads hate"
+    },
+    {
+      "beat": "01",
+      "at": 4.81,
+      "to": 6.71,
+      "text": "Love\nfor all"
+    },
+    {
+      "beat": "01",
+      "at": 6.71,
+      "to": 7.11,
+      "text": "That's what"
+    },
+    {
+      "beat": "01",
+      "at": 7.11,
+      "to": 8.09,
+      "text": "our founder said"
+    },
+    {
+      "beat": "01",
+      "at": 8.09,
+      "to": 8.81,
+      "text": "Love for all"
+    },
+    {
+      "beat": "01",
+      "at": 8.81,
+      "to": 9.627,
+      "text": "hatred for none"
+    },
+    {
+      "beat": "02",
+      "at": 0.12,
+      "to": 1.07,
+      "text": "And as a Muslim"
+    },
+    {
+      "beat": "02",
+      "at": 1.07,
+      "to": 1.47,
+      "text": "do you"
+    },
+    {
+      "beat": "02",
+      "at": 1.47,
+      "to": 2.82,
+      "text": "hate other religions"
+    },
+    {
+      "beat": "02",
+      "at": 2.82,
+      "to": 3.16,
+      "text": "I DON'T HATE"
+    },
+    {
+      "beat": "02",
+      "at": 3.16,
+      "to": 4.08,
+      "text": "anybody I said"
+    },
+    {
+      "beat": "02",
+      "at": 4.08,
+      "to": 4.7,
+      "text": "love for all"
+    },
+    {
+      "beat": "02",
+      "at": 4.7,
+      "to": 6.36,
+      "text": "I love everybody"
+    },
+    {
+      "beat": "03",
+      "at": 0.12,
+      "to": 1.08,
+      "text": "Because a lot"
+    },
+    {
+      "beat": "03",
+      "at": 1.08,
+      "to": 2.26,
+      "text": "of people"
+    },
+    {
+      "beat": "03",
+      "at": 2.26,
+      "to": 3.46,
+      "text": "seriously they"
+    },
+    {
+      "beat": "03",
+      "at": 3.46,
+      "to": 4.3,
+      "text": "think of Muslims"
+    },
+    {
+      "beat": "03",
+      "at": 4.3,
+      "to": 4.8,
+      "text": "they only think"
+    },
+    {
+      "beat": "03",
+      "at": 4.8,
+      "to": 5.62,
+      "text": "about the extremists"
+    },
+    {
+      "beat": "03",
+      "at": 5.62,
+      "to": 6.06,
+      "text": "what they see"
+    },
+    {
+      "beat": "03",
+      "at": 6.06,
+      "to": 7.08,
+      "text": "on the media"
+    },
+    {
+      "beat": "03",
+      "at": 7.08,
+      "to": 7.46,
+      "text": "And when they"
+    },
+    {
+      "beat": "03",
+      "at": 7.46,
+      "to": 8.09,
+      "text": "think of Jews"
+    },
+    {
+      "beat": "03",
+      "at": 8.09,
+      "to": 9.01,
+      "text": "they think only"
+    },
+    {
+      "beat": "03",
+      "at": 9.01,
+      "to": 10.15,
+      "text": "what they see"
+    },
+    {
+      "beat": "03",
+      "at": 10.15,
+      "to": 10.45,
+      "text": "on the media"
+    },
+    {
+      "beat": "03",
+      "at": 10.45,
+      "to": 11.15,
+      "text": "We are more alike"
+    },
+    {
+      "beat": "03",
+      "at": 11.15,
+      "to": 11.675,
+      "text": "than different"
+    },
+    {
+      "beat": "04",
+      "at": 0.12,
+      "to": 0.51,
+      "text": "How do you"
+    },
+    {
+      "beat": "04",
+      "at": 0.51,
+      "to": 1.05,
+      "text": "see the future"
+    },
+    {
+      "beat": "04",
+      "at": 1.05,
+      "to": 1.92,
+      "text": "of the Middle East"
+    },
+    {
+      "beat": "04",
+      "at": 2.74,
+      "to": 3.22,
+      "text": "I think"
+    },
+    {
+      "beat": "04",
+      "at": 3.22,
+      "to": 5.57,
+      "text": "the future depends"
+    },
+    {
+      "beat": "04",
+      "at": 5.57,
+      "to": 6.39,
+      "text": "on how we"
+    },
+    {
+      "beat": "04",
+      "at": 6.39,
+      "to": 7.21,
+      "text": "see each other"
+    },
+    {
+      "beat": "04",
+      "at": 7.21,
+      "to": 7.98,
+      "text": "and how we"
+    },
+    {
+      "beat": "04",
+      "at": 7.98,
+      "to": 8.92,
+      "text": "respect each other"
+    },
+    {
+      "beat": "05",
+      "at": 0.12,
+      "to": 1.45,
+      "text": "And we can create peace"
+    },
+    {
+      "beat": "05",
+      "at": 1.45,
+      "to": 2.6,
+      "text": "among every people"
+    },
+    {
+      "beat": "05",
+      "at": 2.6,
+      "to": 3.46,
+      "text": "in this nation"
+    },
+    {
+      "beat": "06",
+      "at": 0.12,
+      "to": 0.82,
+      "text": "I think as soon"
+    },
+    {
+      "beat": "06",
+      "at": 0.82,
+      "to": 1.97,
+      "text": "as we get"
+    },
+    {
+      "beat": "06",
+      "at": 1.97,
+      "to": 2.89,
+      "text": "together and get"
+    },
+    {
+      "beat": "06",
+      "at": 2.89,
+      "to": 4.15,
+      "text": "to know each other"
+    },
+    {
+      "beat": "06",
+      "at": 4.15,
+      "to": 4.43,
+      "text": "I think"
+    },
+    {
+      "beat": "06",
+      "at": 4.43,
+      "to": 5.32,
+      "text": "we realize that"
+    },
+    {
+      "beat": "06",
+      "at": 5.32,
+      "to": 6.04,
+      "text": "we have something"
+    },
+    {
+      "beat": "06",
+      "at": 6.04,
+      "to": 7.46,
+      "text": "a lot in common"
+    }
+  ]
+}

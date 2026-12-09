@@ -1,0 +1,195 @@
+{
+ "name": "interaction-mongolia-eagle-hunter",
+ "format": "no-money-interaction",
+ "why_this_one": "Scan3 entry 7: a Kazakh eagle hunter in Bayan-Olgii speaks straight to camera with his eagle on a cairn beside him: 33 years, an eagle is let go after 4-5 years, and eagles are not flown to get rich but to pass it to his children. Kazakh. Captions are my translation from the Kazakh corpus text plus a second pass: TRANSLATION UNVERIFIED. His daughter and her eagle (97-100 s) are cut and unnamed. Words 103.4-108.6 are not recognised by any model and are cut.",
+ "title": "he's hunted with eagles for 33 years and says it's not for money",
+ "title_lines": [
+  "he's hunted with eagles for 33 years",
+  "and says it's not for money"
+ ],
+ "title_options": [
+  "pov: you ask a Mongolian eagle hunter why he does it",
+  "he lets every eagle go after 4 years"
+ ],
+ "post_caption": "A Kazakh eagle hunter in Mongolia: 33 years with eagles, and he says it is not for money, it is what his ancestors left him.",
+ "flag": "mongolia",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "src": {
+  "2131": "A:/COPY 12/a mongolia/iCloud Photos/IMG_2131.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2131",
+   "in": 9.46,
+   "out": 13.5,
+   "zoom": 1.4,
+   "x": 0.3,
+   "y": 0.72,
+   "why": "hook: him and the eagle, '53 years old, 33 years with eagles'"
+  },
+  {
+   "clip": "2131",
+   "in": 32.45,
+   "out": 39.3,
+   "zoom": 1.4,
+   "x": 0.3,
+   "y": 0.72,
+   "why": "an eagle is flown only 4-5 years, then released to nature"
+  },
+  {
+   "clip": "2131",
+   "in": 50.43,
+   "out": 53.75,
+   "zoom": 1.4,
+   "x": 0.3,
+   "y": 0.72,
+   "why": "it has its own life and light to see"
+  },
+  {
+   "clip": "2131",
+   "in": 108.6,
+   "out": 119.45,
+   "zoom": 1.4,
+   "x": 0.3,
+   "y": 0.72,
+   "why": "the heart of it: not to get rich, not for profit"
+  },
+  {
+   "clip": "2131",
+   "in": 119.45,
+   "out": 131.8,
+   "zoom": 1.7,
+   "x": 0.28,
+   "y": 0.74,
+   "why": "punch-in: what his ancestors left him"
+  },
+  {
+   "clip": "2131",
+   "in": 131.8,
+   "out": 141.1,
+   "zoom": 1.4,
+   "x": 0.3,
+   "y": 0.72,
+   "why": "to pass it to his children"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "2131",
+   "t0": 9.6,
+   "t1": 10.7,
+   "text": "I'M 53,"
+  },
+  {
+   "clip": "2131",
+   "t0": 11.62,
+   "t1": 12.5,
+   "text": "33 YEARS"
+  },
+  {
+   "clip": "2131",
+   "t0": 12.5,
+   "t1": 13.4,
+   "text": "WITH EAGLES."
+  },
+  {
+   "clip": "2131",
+   "t0": 33.85,
+   "t1": 35.9,
+   "text": "FOUR OR FIVE YEARS,"
+  },
+  {
+   "clip": "2131",
+   "t0": 35.95,
+   "t1": 37.2,
+   "text": "THEN WE LET IT GO,"
+  },
+  {
+   "clip": "2131",
+   "t0": 37.25,
+   "t1": 38.95,
+   "text": "BACK TO NATURE."
+  },
+  {
+   "clip": "2131",
+   "t0": 50.55,
+   "t1": 51.85,
+   "text": "IT HAS A LIFE TO SEE,"
+  },
+  {
+   "clip": "2131",
+   "t0": 52.65,
+   "t1": 53.7,
+   "text": "A LIGHT TO SEE."
+  },
+  {
+   "clip": "2131",
+   "t0": 108.8,
+   "t1": 111.4,
+   "text": "EAGLES AREN'T FLOWN"
+  },
+  {
+   "clip": "2131",
+   "t0": 111.9,
+   "t1": 113.4,
+   "text": "TO GET RICH,"
+  },
+  {
+   "clip": "2131",
+   "t0": 115.2,
+   "t1": 117.0,
+   "text": "OR MAKE A PROFIT."
+  },
+  {
+   "clip": "2131",
+   "t0": 120.1,
+   "t1": 121.8,
+   "text": "OUR ANCESTORS LEFT IT,"
+  },
+  {
+   "clip": "2131",
+   "t0": 123.7,
+   "t1": 125.5,
+   "text": "WRITTEN IN KAZAKH FATE,"
+  },
+  {
+   "clip": "2131",
+   "t0": 125.8,
+   "t1": 129.4,
+   "text": "THE SKY'S OWN LANGUAGE,"
+  },
+  {
+   "clip": "2131",
+   "t0": 129.6,
+   "t1": 131.3,
+   "text": "THEY KNEW IT."
+  },
+  {
+   "clip": "2131",
+   "t0": 132.1,
+   "t1": 133.9,
+   "text": "FOLLOWING THEIR WAY,"
+  },
+  {
+   "clip": "2131",
+   "t0": 134.5,
+   "t1": 136.9,
+   "text": "TO PASS IT ON,"
+  },
+  {
+   "clip": "2131",
+   "t0": 137.2,
+   "t1": 138.9,
+   "text": "TO TEACH MY CHILDREN,"
+  },
+  {
+   "clip": "2131",
+   "t0": 139.0,
+   "t1": 140.4,
+   "text": "I KEEP FLYING."
+  }
+ ]
+}

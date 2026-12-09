@@ -1,0 +1,75 @@
+{
+ "name": "interaction-jordan-came-back",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A driver who had already passed them turns around and drives all the way back just to give his number in case they need a car, and refuses thanks. The reaction closes it: 'no way he drove all the way back just to tell us that'. WEAK PICTURE: the driver is never on screen (a white car at the roadside and his voice), so it rests on the line. The number itself is never shown. Left out: the dead stretch of repeated thank-yous.",
+ "title": "a stranger in Jordan drove all the way back just to check on us 🇯🇴",
+ "title_lines": [
+  "a stranger in Jordan drove all the way",
+  "back just to check on us"
+ ],
+ "title_options": [
+  "pov: a stranger in Jordan drives back just to check on you 🇯🇴",
+  "pov: you are a tourist in Jordan 🇯🇴",
+  "no way he drove all the way back just to tell us that 🇯🇴"
+ ],
+ "post_caption": "That's crazy, bro.",
+ "flag": "jordan",
+ "src": {
+  "1904": "A:/COPY 12/Jordan q/goprp VLOG/GX011904.MP4"
+ },
+ "beats": [
+  {
+   "clip": "1904",
+   "in": 6.1,
+   "out": 11.9,
+   "why": "setup in his words: hitchhiking down to Petra, a three or four hour drive",
+   "say": [
+    "Alright, so right now",
+    "we're trying to hitchhike",
+    "down to Petra.",
+    "It's like a three",
+    "or four hour drive."
+   ]
+  },
+  {
+   "clip": "1904",
+   "in": 14.0,
+   "out": 29.8,
+   "why": "the driver pulls over: 'if you need a car', 'no need, all good', thank-yous, 'Jordan, very kind people'",
+   "say": [
+    "If you need",
+    "this number,",
+    "if you need a car...",
+    "No, no need,",
+    "no need.",
+    "All good.",
+    "Thank you.",
+    "Thank you.",
+    "Habibi.",
+    "Jordan, good.",
+    "Jordan, very kind people.",
+    "Thank you.",
+    "Thank you.",
+    "Thank you."
+   ]
+  },
+  {
+   "clip": "1904",
+   "in": 33.9,
+   "out": 38.75,
+   "why": "the reaction: no way he drove all the way back just to tell us that. Ends on 'that's crazy, bro'",
+   "say": [
+    "No way",
+    "he drove all the way back",
+    "just to tell us that.",
+    "Yeah, he did.",
+    "That's crazy, bro."
+   ]
+  }
+ ]
+}

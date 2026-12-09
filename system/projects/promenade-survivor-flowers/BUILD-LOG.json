@@ -1,0 +1,366 @@
+{
+  "built": "2026-11-17T18:36:17.549Z",
+  "total_s": 190.45,
+  "out": "PROMENADE_V4_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      6.362,
+      15.637,
+      0.5,
+      "OPEN: What's the hardest thing you've been through and how did you get over it? - At five or six I was taken from my family",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      16.785,
+      22.796,
+      0.5,
+      "to Algeria, from Tunisia, to a Christian monastery",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.46,
+        "y": 0.33
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      104.18,
+      116.48,
+      0.5,
+      "So you went through this young - and how did you get over it? - I didn't do anything special. It all passed on its own.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      303.45,
+      313.663,
+      0.5,
+      "HOOK: Anything you feel like eating or drinking right now? - A hamburger. - And to drink? - Coke.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      315.93,
+      325.77,
+      0.5,
+      "Two and a half hours ago someone asked me... he never came back",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.46,
+        "y": 0.33
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      117.221,
+      128.9,
+      0.5,
+      "Saddest thing? - My wife passed a year ago, and now I'm alone.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      197.3,
+      203.905,
+      0.5,
+      "What makes you sad? - Being alone. Being alone.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.3,
+          1.3
+        ],
+        "x": 0.46,
+        "y": 0.33
+      }
+    ],
+    [
+      "0078b85d-37a7-49f9-8f5f-b0582ce678a0",
+      204.73,
+      210.549,
+      0.5,
+      "I live alone, and no one comes to see how I am",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "c4f0fd94-8669-490b-be42-d8a0633f4267",
+      28.012,
+      45.74,
+      0.5,
+      "THE HAND-OVER: you said you wanted a hamburger - and these are flowers - give them to someone",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "52f3456f-a9e0-4964-bd39-a1b1f1065989",
+      3,
+      6,
+      0.5,
+      "eating",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "d03eb34d-61c2-4e6f-ae94-80c19e3eb7b4",
+      2,
+      5.2,
+      0.5,
+      "he gets up on his cane",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "bc5288e8-0155-426c-a4a7-85a73fe3306d",
+      3,
+      5.4,
+      0.5,
+      "walking the promenade with the flowers",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "d71f4f23-edfa-4171-8cae-d700246d4fcb",
+      3.8,
+      7.3,
+      0.5,
+      "Excuse me, excuse me, please",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "7462d76a-1e0d-47f1-9ad9-aab289c30cf6",
+      11.9,
+      13.24,
+      0.5,
+      "Emily: Thank you so much",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            11.9,
+            13.3,
+            6
+          ]
+        ]
+      }
+    ],
+    [
+      "7462d76a-1e0d-47f1-9ad9-aab289c30cf6",
+      21.62,
+      29.05,
+      0.5,
+      "Emily, in Hebrew: Thank you, you did a mitzvah. My dad passed away a few days ago.",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            21.6,
+            29.1,
+            4
+          ]
+        ],
+        "keepOut": true
+      }
+    ],
+    [
+      "7462d76a-1e0d-47f1-9ad9-aab289c30cf6",
+      46.98,
+      52.926,
+      0.5,
+      "What's your name? - Emily.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "7462d76a-1e0d-47f1-9ad9-aab289c30cf6",
+      67.705,
+      76.883,
+      0.5,
+      "You look good. - Yes, I'm 91. - I'm 26.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      38.98,
+      49.295,
+      0.5,
+      "How did you feel when he gave you the flowers? - something told him to stop me, he knew I needed it",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      50.921,
+      55.34,
+      0.5,
+      "Maybe it was my dad intervening, and my mom.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      55.765,
+      64.097,
+      0.5,
+      "What's the hardest thing you've been through and how did you get over it? - Losing my mom... my dad last week.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      174.801,
+      177.369,
+      0.5,
+      "HOW SHE GETS OVER IT: Try to focus on the positive things,",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      180.216,
+      184.59,
+      0.5,
+      "I feel so lucky that I have such a good friend that flew in from Chicago to be with me.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.2,
+          1.2
+        ],
+        "x": 0.5,
+        "y": 0.4
+      }
+    ],
+    [
+      "3c23b4d2-5a45-4290-82a7-cc5d4642c9c5",
+      1.7,
+      9.359,
+      0.5,
+      "another flower: give it to make someone else happy. Spread the kindness.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "a5afca77-e16e-4998-b9b6-ae87afca6986",
+      0,
+      4.493,
+      0.5,
+      "Do you want flowers? For free. - No one wants flowers.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "eff27d1b-3595-42ba-b125-968f5dd2f1dd",
+      0,
+      8.416,
+      0.5,
+      "Want flowers for free? - Yes! - You don't know how many people said no",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.4,
+          1.4
+        ],
+        "x": 0.42,
+        "y": 0.45
+      }
+    ],
+    [
+      "eff27d1b-3595-42ba-b125-968f5dd2f1dd",
+      24.081,
+      34.1,
+      0.5,
+      "Oh, thank you. I love you. God bless you. - Can I give you a hug? Yes.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.4,
+          1.4
+        ],
+        "x": 0.38,
+        "y": 0.45,
+        "keepOut": true
+      }
+    ],
+    [
+      "f599edd0-51a8-414a-9ce0-9e94fadc3db8",
+      287.801,
+      292.2,
+      0.5,
+      "END: And the world needs more kindness. - Yeah. (held so the end card can be read)",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,\"vertical\",false,false,null,null,\"classic\",0.66,null,10,false,null,null,null,null,null,108,{},null]",
+  "captions": []
+}

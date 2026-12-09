@@ -25,7 +25,7 @@
 // assumes. Getting this wrong shifts every caption in the final cut.
 //
 // READ-ONLY: this only ever GETs. Nothing on Frame.io is modified.
-import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync, unlinkSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { join } from "node:path";
 import { makeClient } from "./lib/frameio-deliver.mjs";
@@ -155,6 +155,19 @@ for (const [id, sp] of spans) {
 
   if (r.status !== 0 || !existsSync(out)) {
     console.error(`  ! ${sp.tag} FAILED: ${(r.stderr || r.stdout || "").slice(0, 300)}`);
+    continue;
+  }
+  // A DROPPED CONNECTION ENDS THE DOWNLOAD EARLY AND FFMPEG STILL EXITS 0. Sivan's final (2026-11-17) had 107s of a
+  // 150s span and died at "probe_10.png: No such file". Compare what arrived with what was asked for (capped at the
+  // original's real end, so a span padded past the end of a short clip is not a false alarm).
+  const durOf = (f) => Number(spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
+    { encoding: "utf8" }).stdout.trim() || 0);
+  const got = durOf(out), srcDur = durOf(url) || Infinity;
+  const want = Math.min(len, srcDur - from);
+  if (got < want - 0.5) {
+    console.error(`  ! ${sp.tag} TRUNCATED: got ${got.toFixed(1)}s of ${want.toFixed(1)}s - deleted, run fetch-hq again`);
+    try { unlinkSync(out); } catch {}
+    process.exitCode = 1;
     continue;
   }
   const bytes = statSync(out).size;

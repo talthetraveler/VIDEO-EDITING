@@ -1,0 +1,45 @@
+{
+ "flat_md5": "00f341df911c680d0da4a291ef1ef3c2",
+ "out_md5": "7dd211b215057c281e4ac42d50947555",
+ "cues": [
+  [
+   "thin",
+   "n1",
+   "n1.end"
+  ],
+  [
+   "drop",
+   "n2",
+   "n2.end"
+  ],
+  [
+   "thin",
+   "n3",
+   "n5.end"
+  ],
+  [
+   "return",
+   "n6",
+   0
+  ],
+  [
+   "boom",
+   "n6"
+  ],
+  [
+   "gap",
+   "ot",
+   0.4
+  ],
+  [
+   "level",
+   "n9",
+   -2.5
+  ],
+  [
+   "cut",
+   "n10.end"
+  ]
+ ],
+ "auto": true
+}

@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/swift-eras-blue-dress-crop.jpg",
+   "pos": "60% 10%",
+   "kicker": "Vienna, August 2024",
+   "head": "An ISIS plot targeted Taylor Swift's Vienna concerts.\n[Mossad's chief says Israel helped stop it]",
+   "body": "In August 2024 Austria cancelled three sold-out Eras Tour shows after a terror plot was uncovered. Now Israel's intelligence chief says Mossad played a role.",
+   "credit": "Photo: Paolo V · CC BY 2.0 · Eras Tour, Aug 2023 (not Vienna)"
+  },
+  {
+   "photo": "photos/stadium.jpg",
+   "pos": "50% 50%",
+   "kicker": "Three shows",
+   "head": "Three shows were planned at Vienna's biggest stadium.\n[All were cancelled]",
+   "body": "Taylor Swift was due at the Ernst Happel Stadium on [August 8, 9 and 10, 2024]. About 200,000 tickets were sold. On August 7 the organizer cancelled everything.",
+   "credit": "Photo: Peter Gugerell · Public domain · Stadium file photo, 2010"
+  },
+  {
+   "photo": "photos/police_bracelets.jpg",
+   "pos": "35% 45%",
+   "kicker": "The arrest",
+   "head": "Austrian police arrested a 19-year-old suspect.\n[Fans were his target]",
+   "body": "Police raided the home of *Beran A.* on [August 7]. He is accused of planning to attack fans gathered outside the stadium. The CIA's tip helped Austria stop it.",
+   "credit": "Photo: Heinz-Peter Bader · AP · Austrian officer wearing fans' bracelets, Vienna, Aug 2024"
+  },
+  {
+   "photo": "photos/barnea.jpg",
+   "pos": "50% 22%",
+   "kicker": "Mossad's claim",
+   "head": "Mossad's chief says Israel helped stop the attack.\n[Austria sent the first warning]",
+   "body": "*David Barnea* said Mossad then used its [intelligence capabilities], helping prevent \"mass murder\" of young Europeans. He spoke at a Jerusalem conference on [November 23, 2026].",
+   "credit": "Photo: David Azagury, U.S. Embassy Jerusalem · CC BY 2.0 · 2023"
+  },
+  {
+   "photo": "photos/fans_corneliusgasse.jpg",
+   "pos": "35% 40%",
+   "kicker": "The fans",
+   "head": "The fans did not go home that day.\n[They gathered and sang together]",
+   "body": "Hundreds of Swifties filled a Vienna street the day after the cancellations. They [traded friendship bracelets] and sang her songs together.",
+   "credit": "Photo: Heinz-Peter Bader · AP · Vienna, August 9, 2024"
+  },
+  {
+   "photo": "photos/waited.jpg",
+   "pos": "45% 40%",
+   "kicker": "Her words",
+   "head": "Taylor Swift thanked the authorities who stopped it.\n[\"We were grieving concerts, not lives\"]",
+   "body": "On August 21 she wrote the cancellation was [\"devastating\"] but that, thanks to them, \"we were grieving concerts and not lives.\"",
+   "credit": "Photo: Heinz-Peter Bader · AP · Fan's hat, Vienna, August 2024"
+  },
+  {
+   "final": true,
+   "head": "Everyone\nwent home\n[safe.]",
+   "size": 170,
+   "body": "No one was hurt. Fans mourned a concert, not a loved one, because strangers worked together across borders."
+  }
+ ]
+}

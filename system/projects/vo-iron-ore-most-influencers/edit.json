@@ -1,0 +1,317 @@
+{
+ "name": "vo-iron-ore-most-influencers",
+ "text": "Most influencers I've seen ride the iron ore train in Mauritania either do it for the clickbait, or make it look like they're surviving a war zone. But I rode it with no money, and there's so much more to it than that. I sold four videos to a travel agency in Atar, and talked a guide into coming with me. At one in the morning, in a village with no lights, we had five minutes and one ladder. By sunrise there was nothing for miles, just one line of iron ore across the Sahara. I climbed across the wagons and met guys from Sudan and Guinea, so I gave them clothes and medicine, and they taught me Arabic. Then the train stopped, for goats. It's dusty, and it's hard, but turning it into a stunt doesn't do it justice.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 1,
+ "cap_upper": true,
+ "cap_font": "A:/CLAUDE WORK/reels/shorts/fonts/Poppins-ExtraBold.ttf",
+ "cap_size": 64,
+ "cap_stroke": 0,
+ "cap_y": 1460,
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104742_0567_D.mp4",
+   "in": 4.5,
+   "x": 0.65,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal's face with his guide on top of the stopped iron ore train"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the iron ore train across empty Sahara",
+   "at": "ride the iron ore train"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0179.MP4",
+   "in": 1.0,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the train curving away across the desert",
+   "at": "in Mauritania"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4139.MOV",
+   "in": 0.2,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the goggles selfie on top of the train",
+   "at": "either do it for the clickbait"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0164.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "dust blowing over the wagon edge",
+   "at": "or make it look like"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0110.MP4",
+   "in": 4.0,
+   "x": 0.8,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a wrapped-up rider against the sun",
+   "at": "surviving a war zone"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4140.MOV",
+   "in": 0.2,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal on the ore pile, desert behind",
+   "at": "But I rode it"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102518_0537_D.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal sitting with the men on the wagon",
+   "at": "and there's so much more"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0859.MP4",
+   "in": 2.5,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a desert town street, a van loaded on the roof (v1 had Tal talking to camera here)",
+   "at": "I sold four videos"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0776.MP4",
+   "in": 2.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a dusty town street with a donkey cart (v1 had a close selfie talking here); location not confirmed as Atar",
+   "at": "to a travel agency"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0071.MP4",
+   "in": 3.0,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the guide driving",
+   "at": "and talked a guide"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd  atar/C0070.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "in the car with the guide (as in vo-iron-ore-train-b)",
+   "at": "into coming with me"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0098.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "night, headlights, getting ready for the train",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0105.MP4",
+     "in": 8.0
+    }
+   ],
+   "at": "At one in the morning"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0098.MP4",
+   "in": 5.0,
+   "x": 0.75,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a man in the dark at the boarding spot",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0105.MP4",
+     "in": 8.0
+    }
+   ],
+   "at": "in a village with no lights"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0105.MP4",
+   "in": 2.5,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "night: Tal shouting as they board",
+   "at": "we had five minutes"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0105.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "night on the wagon",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0098.MP4",
+     "in": 2.5
+    }
+   ],
+   "at": "and one ladder"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0111.MP4",
+   "in": 0.5,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "silhouette against the rising sun",
+   "at": "By sunrise"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Sd iron ore/C0160.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "wagons and empty desert",
+   "at": "nothing for miles"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316110021_0569_D.mp4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a single wagon line through the desert",
+   "at": "just one line"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the train in the Sahara",
+   "at": "across the Sahara"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104023_0561_D.mp4",
+   "in": 18.0,
+   "x": 0.79,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal climbing across from one wagon to the next",
+   "at": "I climbed across"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102518_0537_D.MP4",
+   "in": 15.0,
+   "x": 0.57,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal with the men from Sudan and Guinea",
+   "at": "and met guys"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102820_0541_D.mp4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the men on the wagon, one in the shirt he was given",
+   "at": "so I gave them clothes"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103254_0551_D.mp4",
+   "in": 3.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal crouching with one of the men on the ore",
+   "at": "and medicine"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102605_0538_D.MP4",
+   "in": 30.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal in the middle of the group, the 'makana, maktab' lesson clip",
+   "at": "and they taught me Arabic"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104023_0561_D.mp4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal climbing out of a wagon when the train stopped",
+   "at": "Then the train stopped"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316103942_0559_D.mp4",
+   "in": 2.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "running across the ore with the guide: 'we're on a mission, see some goats'",
+   "at": "for goats"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4090.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "goggles and dust: it's dusty, and it's hard",
+   "at": "It's dusty"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102605_0538_D.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the group on the wagon",
+   "at": "but turning it"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104742_0567_D.mp4",
+   "in": 10.0,
+   "x": 0.65,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "close: Tal and the guide on the train",
+   "at": "doesn't do it justice"
+  }
+ ],
+ "allow_short": true
+}

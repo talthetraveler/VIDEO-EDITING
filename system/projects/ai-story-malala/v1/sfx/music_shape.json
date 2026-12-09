@@ -1,0 +1,50 @@
+{
+ "flat_md5": "b5958c03a8a061dde258cd69a58e4dfa",
+ "out_md5": "5ec7c2ccf47a36eaacff989f8b8e84d9",
+ "cues": [
+  [
+   "boom",
+   "h3@Malala"
+  ],
+  [
+   "thin",
+   "n1",
+   "n6.end"
+  ],
+  [
+   "riser",
+   "n7",
+   1.0
+  ],
+  [
+   "drop",
+   "n7",
+   "n10.end"
+  ],
+  [
+   "return",
+   "n11",
+   0
+  ],
+  [
+   "cut",
+   "n12.end"
+  ],
+  [
+   "return",
+   "n13",
+   -4
+  ],
+  [
+   "level",
+   "n17",
+   -5
+  ],
+  [
+   "level",
+   "o1",
+   -5
+  ]
+ ],
+ "auto": false
+}

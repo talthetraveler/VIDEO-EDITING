@@ -1,0 +1,40 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 5.249999872,
+ "text": " I am a member of the Saudi government and the UAE government.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 5.24,
+   "text": " I am a member of the Saudi government and the UAE government.",
+   "tokens": [
+    50365,
+    286,
+    669,
+    257,
+    4006,
+    295,
+    264,
+    18121,
+    2463,
+    293,
+    264,
+    32765,
+    36,
+    2463,
+    13,
+    50627
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.755926,
+   "compression_ratio": 1.0689656,
+   "no_speech_prob": 0.018585205
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyy4kcerps5s0r4rn6w924"
+ }
+}

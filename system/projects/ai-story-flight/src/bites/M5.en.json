@@ -1,0 +1,66 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 6.6,
+ "text": " and the rest of the people were crying in that",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 1.74,
+   "text": " and the rest of the people",
+   "tokens": [
+    50365,
+    293,
+    264,
+    1472,
+    295,
+    264,
+    561,
+    50452
+   ],
+   "temperature": 0,
+   "avg_logprob": -1.0744749,
+   "compression_ratio": 0.94,
+   "no_speech_prob": 0.18920898
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 1.74,
+   "end": 3.3999999,
+   "text": " were crying",
+   "tokens": [
+    50452,
+    645,
+    8554,
+    50535
+   ],
+   "temperature": 0,
+   "avg_logprob": -1.0744749,
+   "compression_ratio": 0.94,
+   "no_speech_prob": 0.18920898
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 3.3999999,
+   "end": 6.6,
+   "text": " in that",
+   "tokens": [
+    50535,
+    294,
+    300,
+    50695
+   ],
+   "temperature": 0,
+   "avg_logprob": -1.0744749,
+   "compression_ratio": 0.94,
+   "no_speech_prob": 0.18920898
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxyr4e6fsj1r4jr6mvw8t"
+ }
+}

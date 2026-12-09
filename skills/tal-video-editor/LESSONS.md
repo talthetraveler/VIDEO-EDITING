@@ -3956,3 +3956,1528 @@ Tal, asked whether a Bedouin man in Oman who first said "no video" was fine bein
 ## 184. A phone pointed at the ground can come out upside down (2026-11-08)
 
 Tal on the Georgia walnut reel: *"last video is wrong, it's flipped."* The iPhone clip was shot looking down at the ground, and its rotation tag (90°) turned it so the camera holder's own feet were at the TOP of the frame. Nothing in the file is wrong, so no check catches it. For any shot looking down, up, or at hands, judge orientation from the content: the holder's feet and hands come in from the bottom edge, and the other person faces the camera. Fix with `"rotate": 180` on the beat.
+
+## 185. Never rescue a black shot with a gamma lift (2026-11-09)
+Tal on the Pakistan watermelon-bike draft: "why is the colors messed up here". The night clip (0536) was near-black,
+and the builder lifted it with `eq=gamma=2.0:brightness=0.04` smuggled into the crop filter. Gamma 2.0 on 8-bit
+night footage turns the blacks to flat grey fog, crushes the colour to beige, and makes the noise boil; the faces
+still don't read. A dark shot is fixed by: (1) choosing a brighter moment of the same scene; (2) a gentle grade
+that keeps the black point (curves on the mids only, gamma <= 1.3, saturation back up ~1.15, `hqdn3d` before
+the lift); (3) if it still reads as mud, cut it and let the audio carry over a lit shot. Never push gamma past 1.3,
+and never hide a grade inside another filter's parameters where the review can't see it. Look at the frame, not the
+histogram: blacks must stay black.
+
+## 186. A 1080 re-render can silently come out shorter than the preview (2026-11-09)
+The ONE BOARD skate montage went to Frame.io at 9.8 s instead of 33.6 s. Two 1080 segments (s17, s18) had failed
+to cut earlier under machine load, `cut.sh` printed nothing visible, and the concat demuxer stopped at the first
+missing file without failing the script. The upload check (name + bytes) passed because it checks the file, not the
+edit. Before any upload: compare the 1080 duration with the approved preview's (within 0.2 s) and refuse if they
+differ. Re-run the cut: segments that already exist are skipped, so only the missing ones are re-made.
+
+## 187. Open on Tal doing the thing, not on the setup (2026-11-09)
+Victoria Falls reel opened on a no-face shot of the lip, then the guide's intro. Tal: "me sitting on the water,
+that's how the video should start... more viral." The first frame is Tal IN the moment the title promises (in the
+pool at the edge), then the context (guide, "can I hold you"), then the warmest second. Same rule for every
+"pov: you ..." reel: frame 1 = the pov.
+
+## 188. Cinematic film: no voiceover, open on the drone launch (2026-11-09)
+The 57 s cinematic film with three calm cloned-voice lines was "really not good". Tal: no voiceover, just music,
+and open on him holding the drone in his hand and it flying out, then into the drone shots. A human beat that
+explains the camera beats an attempted "I AM"-style VO.
+
+## 189. A studied reference has to change the next build (2026-11-10)
+Tal sent about a dozen voiceover, storytelling and colour-grade references in one day. The voiceover reels were
+already being built from the older notes. Tal: "i gave u so many ... study that and implement that into the
+voiceover and pacing." Cataloguing a reference is not enough. Turn the measurements into one build spec of numbers
+(words per second, shot length, pauses, opener, title, SFX, music level, grade chain), and hold every build in
+flight until that spec is applied to it.
+
+## 190. This ffmpeg has no `-filter_complex_script`; use `-/filter_complex <file>` (2026-11-10)
+The system ffmpeg here (Gyan build, v8 era) dropped `-filter_complex_script`. A render using it fails in under a
+second with "Unrecognized option 'filter_complex_script'", writes nothing, and the script then dies on ffprobe of a
+missing file. This happened twice in one day, on ONE BOARD big-flags and on v4. Load a filter graph from a file with
+`-/filter_complex fc.txt`. Grep any new build script for the old option before queueing it.
+
+## 191. VO reel v4 (China): too many cuts, sounded like AI, captions too high (2026-11-10)
+The first reel built to VO-STYLE-SPEC came out at 62 cuts a minute. It hit that number by splitting one take into
+1 s jumps, cut the gaps between sentences to 0.12 s, and put small captions at 0.23 H. Tal: "too many cuts, so it
+doesn't really flow ... it looks kind of weird", "it sounds like AI, it should flow like a human speaker, like
+speaking fast, with like, like", and "the captions low". He also wants the on-camera moments where he is actually
+talking to people: walking into the restaurant, asking at the hotel.
+Fix, which overrides the spec:
+- Flow over cut count. One shot per idea, held 2-3 s, and never jump-cut inside the same take.
+- Real live moments of Tal asking people (3-6 s each, 2-4 per reel) carry the story, with the VO bridging between them.
+- The voice must sound like a person talking fast and casually: contractions, "like", "so", run-on sentences, and
+  natural breaths left in. Don't squeeze gaps below about 0.2 s.
+- Captions go back to the lower third.
+Measuring a reference's cut rate is not a reason to fake it with jump cuts.
+
+## 192. Tell the story, don't act it out (2026-11-10)
+The China v5 test line, "So I walk into a hostel and I'm like, hey, can I make you a video? And they're like, yeah,
+two nights, free!", was wrong. Tal: say "So I walked into a hostel, offered to make a video in exchange for 2 nights
+for free, and they said yes. So then I spent the night there, but when I woke up the next morning..." Narrate in the
+past tense, as one action after another, and move it on with "so then / but when / the next morning" so each beat
+sets up the next. No acted-out "I'm like / they're like" dialogue, and no "you know what I mean". He picked voice
+take A (multilingual v2, stability 0.30, style 0.45, speed 1.05).
+
+## 193
+**2026-11-11. The voice was picked by measurement, and the reference's own song stays on a recreate.** Take A, the voice
+named in 192, was replaced. Tal still heard it as a robot, so the six takes were measured against six viral human
+references. Take E won: multilingual v2, stability 0.22, style 0.60, speed 1.12, natural pauses kept. The text matters
+too: comma-chained clauses and a full stop only at a real break. Separately, the Life in Taiwan and Pakistan POV
+montages first went up with a generated bed. Tal: "That needs to have the same music." A montage recreated from a
+reference is delivered with that reference's own song, laid from t=0 because the cuts sit on its beat grid
+(`_queue/refsong.sh`). He also changed the Pakistan POV title from "people are scared to go" to "people tell you not
+to go".
+
+## 194
+**2026-11-11. What he calls a viral clip.** Tal loved "What one dollar gets you in China" and "Everything is made out of
+yak milk": "it's like a nice like viral clip". He wants more like them, mostly ON-CAMERA:
+- His own live voice explaining a situation (40-60 s), or a few clips about one situation joined so they explain it.
+- B-roll from his own footage over the explaining parts.
+- **B-roll audio at zero, always**, so there's no background noise under him.
+- A voiceover only where it helps; the spine is his real voice.
+
+## 195
+**2026-11-11. New voiceover series Tal asked for.**
+- **"This is day one of ..."** Examples: "traveling the world with no money", "traveling Jordan with no money", "skateboarding across Jordan with no money". The voice tells what happened that day (the driver, the stranger, the bed) over his own on-camera GoPro and iPhone vlog clips and skateboarding B-roll, and ends on "follow for more". Tal: "Doesn't have to actually be day one". The framing is his call, so the private rule against claiming old footage is happening now does not block it.
+- **"This is everything you need to know about visiting X."** A country explainer in the shape of the Pamukkale and Ha Giang reels.
+- **Sharpness:** a GitHub sharpening or upscaling tool may be used, but a better real shot of the same moment comes first. Sharpening cannot fix motion blur.
+
+## 196
+**2026-11-11. Dark footage is fine.** I held Dakhla, Mauritania kidnapped and West Africa camels back as too dark or blurry. Tal: "its ok bro about the footage if its dark like thats fine". Night and low-light reels from real moments go out. Still replace a shot that is unreadable (a pure smear, a covered lens, a neck), but do not hold a whole reel over dark footage.
+
+## 197
+**2026-11-12. Too much space between sentences sounds robotic too.** Tal said take E "sometimes sounds way too robotic ... because it's too slow, there is too much space". Measured: the slowest reels were 18-30% silence and 3.0-3.7 w/s. Fix: cap the gaps (gap_max 0.42, gap_in 0.24) instead of re-voicing. Most reels land at 3.9-4.2 w/s with the voice unchanged.
+
+## 198
+**2026-11-12. Frame.io uploads of .insv, .insp and .avi all failed with SignatureDoesNotMatch.** `frameio-deliver.mjs` guessed the part Content-Type from a small MIME table and fell back to video/mp4. Frame.io signs each presigned PUT against its OWN media_type for the extension, so every part of an unknown type was rejected. 200 of the hard-drive files (360 clips and photos, old AVI) failed this way, over and over. Fix: send the `media_type` returned by `createLocalUpload`, and fall back to the guess only if it is missing.
+
+## 199
+**2026-11-12. "DONE" in a delivery log did not mean uploaded.** During a wifi drop, all 6 upload retries failed ("Token request failed: fetch failed"), yet `deliver-vo4.sh` still wrote DONE, and the runner had already put the slug in deliver-done. So 4 finished reels (Philippines zipline, Lahore, Sri Lanka storm, World average cost) sat unuploaded while the logs looked clean, and China one-dollar never got its 1080 built. Fix: the script tracks whether an upload actually succeeded (a view URL, or "exists but"). If not, it writes UPLOAD FAILED and removes the slug from deliver-done so the runner retries. Before telling Tal something is on Frame.io, check it against a Frame.io listing, not the log.
+
+## 200
+**2026-11-12. A good music-only clip gets a hook written over it.** Tal: "If there's a good music only video ... there's no text over it ... you can just literally write a text over it." Examples:
+- him jumping: "How life feels when you travel with no plan"
+- Ijen: "When you actually travel Indonesia (not just Bali)"
+- the photo ask: "Asking strangers around the world if I can take their picture"
+- a hotel promo, made shareable: "Send this to someone you'd spend a night in Jordan with"
+- 597: "Stuck in Japan for 24 hours with no money", "in a big font, on the top". It is filed under Mongolia, because that is the trip it belongs to.
+
+Tool: `tools/textover.py` (the white pill title, the clip's own audio kept at -14 LUFS, HDR tone-mapped, `--size` for a big title). The title says what the video is actually about.
+
+## 201
+**2026-11-12. Taking shots from an already-edited reel: the window must sit inside ONE of its shots.** Tal on the sleep-for-free montage: "there's some issues with the cuts." Its sources were his finished hotel reels (`copy_*.MOV`), so each 1.5 s window took in the source's own cuts: flashes of a flower shot, an orange transition frame, a burned "BEHLYS BOUTIQUE" title. The fix: run scene detection on every source (`select='gt(scene,0.15)'`, which caught cuts that 0.28 missed), choose an in-point whose window has no cut, drop any shot with burned-in brand text, and check a 6 fps strip of the render. The title also stays up for the whole reel ("keep the caption over it").
+
+## 202
+**2026-11-12. "The finger" and "blurry" mean replace the shot with a better one of HIM.** Skate reel: the cover-the-lens shot at 4 s read as "just a picture of a finger. It doesn't really make sense", and the end shot was blurry. "There's definitely better shots of me with the GoPro vlog." His GoPro selfies (GX011926 on the road with the skater behind, GX011951 in sunglasses) replaced both. "The intro shot is perfect, maybe make it a bit longer": it was made longer by starting EARLIER, so the skaters ride in from far away. Starting later would have held an empty road after they pass. In the Jordan GoPro footage, Tal is the one in the white tee and sunglasses; the red trousers belong to the skater friend.
+
+## 203
+**2026-11-12. Place reels: one-take arrival, then cinematic.** Tumpak Sewu: "You arrive at one of Indonesia's biggest waterfalls. You do that intro ... and then it becomes like super cinematic." The phone one-take with his voice is kept up to the reveal (10.4 s). After that come drone and Sony shots of the falls only, graded (`cine`: teal shadows, deep greens), with Dragonfly slowed under his voice. Petra got the same treatment: "make sure the shots are framed, and then put color grading" meant re-centring two Sony shots where he was cut off at the edge (`x`) and the `D` look.
+
+## 204
+**2026-11-12. Frame.io: ONE short-form folder per country.** "We shouldn't have a folder called edited content ... and then a tab edited. It should just be short form edited ... the videos from Tab should be there also. You can just write tab edit." Every edited-type folder (edited content, edited videos, short form edited, EDITED BY TAB, ...) goes into `<country>/SHORT FORM EDITED`, and Tab's files are renamed `TAB EDIT - <name>`. Anything over 3 min goes to LONG FORM EDITED. Script: `system/scripts/_merge-short-form.mjs` (dry run, then `--run`).
+
+## 205
+**2026-11-12. His "edited content" folders hold finished reels that only need a hook.** Philippines examples: a waterfall reel became "Send this to someone you want to go to the Philippines with". The scooter reel became "Send this to someone you'd rent a motorbike and ride across the Philippines with". The ferry reel became "I had 10 minutes to make it onto this ferry", and the free-stay reel became "Traveling around the Philippines with a $0 budget". If an edit opens on a business name (the "JoePro Canyoneering" title), the original goes to BUSINESS VIDEOS and a copy starting 4 s later gets a viral song. Look through every country's edited content for these before cutting anything new.
+
+## 206
+**2026-11-12. A song shorter than the reel goes silent at the end, and he hears it.** "On Jordan the music ends way too quick." The C-0y reference song is a 10.0 s clip; skate (13.2 s) and Petra (12.3 s) padded it with silence. `song()` pads with `apad`, so nothing errors. Before any upload: probe song length >= reel length, and run `silencedetect=n=-40dB:d=0.7` on the final; it must print nothing before the last second. A reference's own song is usually only as long as the reference, so use a full track from the viral folder and enter it where it is already full (Walking on a Dream at 18 s, Hand Covers Bruise at 10 s).
+
+## 207
+**2026-11-12. One LONG FORM EDITED folder per country too.** "In California I have a long form, then a YouTube edited, but it's the same, so should be one folder." `long form edited`, `edited youtube video`, `YOUTUBE EDITED VIDEO`, `long form content edited` and similar all go into `<country>/LONG FORM EDITED` (`system/scripts/_merge-long-form.mjs`). India, Pakistan and Thailand wait until the drive upload finishes, because it recreates their long-form folders by name.
+
+## 208
+**2026-11-12. An editor's guide tells the STORY first. It is not a clip list.** Tal on the first 38 guides: "first you need to explain what happened, the storyline ... 3 4 paragraphs of exactly what happened in that country ... without saying the clips", "you can use the part from the book", "the document should not literally say which clips". The new order:
+1. The story, 3 to 4 paragraphs, from the book (`transcribe/book_pages.txt`, up to Havana p158) and `sidequester-kit/story-read/`.
+2. What happened, in order, in words only.
+3. Best moments to include.
+4. Video ideas.
+5. Voiceover suggestions.
+6. Missing shots, each fixed with a graphic or AI scenery, never an AI person.
+7. Posting pace.
+8. A few lines on where things are.
+
+No file names and no counts tables. Growing up needs no guide. ALL PICTURES TAKEN must actually fill: its upload had been queued behind the 6,178-file video upload and never started. Run independent uploads side by side; don't chain them.
+
+## 209
+**2026-11-12. "Stop uploading X" means find every way X can still upload.** ALL PICTURES TAKEN kept uploading after Tal said stop, three times over:
+1. A forgotten `run-upload3.sh` loop restarted itself.
+2. A second copy of that loop was also running.
+3. The main video list itself held 2,954 of those photos. My per-folder count grouped by two path segments, so each photo looked like its own folder and none showed up.
+
+The fix: kill every loop, rename the list file so nothing can restart it, filter the main list by its top-level folder, and check the upload log afterwards.
+
+Frame.io also returns an HTML 403 for a few minutes when bulk metadata writes run on top of uploads. Back off and retry; don't treat it as a failure.
+
+Ranking: a sub-agent told "about 10 to 15% AMAZING" promoted 46 videos just to hit the number. Say it is not a quota, and spot-check the AMAZING pile.
+
+## 210
+**2026-11-13. "Is everything done?" is answered by an audit, not from memory.** Tal asked if everything was organised and rendered. I had said yes twice. The audit found:
+1. The top-40 photo upload had failed three runs in a row. The list file had Windows line endings, so every path ended in an invisible `\r` and no file was found. Strip `\r` from every line read from a list (`p="${p%$'\r'}"`), and print the real error on the first failure instead of retrying blind.
+2. The render dispatcher and the delivery runner were both dead. The A: drive dropped out for a minute, their working folder vanished, and they looped on "No medium found" for hours. After any drive dropout, restart every background loop that lives on that drive.
+3. Six negotiation reels and two voiceover reels had finished specs and were never rendered. The voiceover builds had stopped on a map graphic 0.2 to 0.5 s shorter than its shot. A build that stops on an ISSUE must go on a list that gets read, not only into its own log.
+4. The "2 years with no money in 45 seconds" reel Tal asked for on 2026-11-09 was still a draft that used the same 12 clips two or three times.
+5. Frame.io still had ten names for the long-form folder, 80 empty folders, the old guide PDFs beside the new ones, and loose files at country roots.
+
+How to audit: print the Frame.io tree, list every project with a spec and no render, and compare the delivery queue with the delivered list. Then fix what the audit finds before answering.
+
+## 211
+**2026-11-13. A Frame.io share link is Tal's pick list. Open it; don't edit from the whole folder.** He sent `f.io/zDliNdlB` with *"those are the clips that I like ... those are the clips that we should use"*, plus the folder path as a fallback. The folder (HOMELESS DAY) held 98 clips; the share held 52. Three of the 52 (IMG_6475/6476/6479, the POV cash-fan rejections that make the hook) weren't in the cached folder index at all, so editing from the folder would have lost the opening.
+- Resolve the short link: `curl -sI https://f.io/<code>` returns a Location header with `next.frame.io/share/<uuid>`.
+- `node system/scripts/frameio-share.mjs <uuid|url> --fetch projects/<slug>/share-clips.json` lists the share and pulls each `efficient` proxy into the shared proxy cache. It's read-only.
+- Some proxies are only served as **HLS** (`stream-download.frame.io/manifest/hls...`, seen on IMG_6476). A plain fetch silently skips them. Pull those with `ffmpeg -i <url> -c copy`.
+- Then run `frameio-transcribe.mjs --words --only <ids>`. Without `--only` it transcribes every untranscribed proxy in the cache, from every shoot.
+
+Same job, his caption direction: *"make the captions a bit bigger and put it up a bit higher"*. On this cut that meant `capSize` 104 and `capY` 0.60. He gave that for this video. Until he says it again it isn't a new default.
+
+## 212
+**2026-11-13, homeless-day. Tal's corrections on V2: "don't put a title card"; "the captions are big on top, make them a bit smaller, like the last one" (his own edit); then he sent his Social Accords POV clips: "make captions like this".**
+- No title box on this kind of story film. His own edit has none, and it opens straight on the cash ask.
+- Caption look for his Israel street stories: bold white **sentence case** (*"Are you from Israel?"*), a heavy dark outline, about 84 px, at about 0.68 of frame height. That's `"captionStyle": "street", "captionCase": "sentence", "captionKey": false, "capSize": 84, "capY": 0.68`. `captionCase` and `captionKey` are new in `build-edit.mjs`. GOTHIC ignores `capSize` (hard-coded 104), which is why "bigger" overshot.
+- His *"bigger and higher"* earlier in the same job was relative to the very small sentence-case captions in his own cut. Overshooting it to 104 px caps at 0.60 drew the next correction. A size note is a nudge, not a jump.
+- *"go faster"*, repeated three times. Every V2 fix (hand segments, alignment, rebuild) went out as its own 10-minute render. Batch the fixes and render once.
+
+## 211
+**2026-11-13. A reel about Tal's own story goes in GENERAL, not in a country folder.** I delivered "At seventeen I wasn't going to college" to Miami's SHORT FORM EDITED because the story starts in Miami. Tal: "that should be in like a general, cuz that's nothing to do with a country, just with my story." A country folder is for a reel about that country. His life story, the whole-trip recaps and "this is Tal" reels go to `ALL EDITED VIDEOS / GENERAL`.
+
+## 212
+**2026-11-13. File size is not proof that two files are the same, or that a file is already uploaded.** Checking the whole project for duplicates by byte size called 17,377 files duplicates. Two controls showed the instrument was wrong (LESSONS 53):
+1. Sony JPG and MTS sizes are rounded to 32 KB blocks, so thousands of different photos share a size.
+2. Sony XAVC clips (C0139.MP4 and the like) also share exact sizes. Hashing a sample on the drive: 153 of 302 size-matched groups were different videos.
+
+The same mistake had hidden missing uploads: the "not on Frame.io" list matched by size, so a Sony clip counted as uploaded when a different clip of the same size was there.
+
+What works:
+- Exact copies: a content fingerprint (size + md5 of the first and last 1 MB) of the drive file.
+- The same video saved twice as MP4 and MOV: same length, then 12 frames compared block by block, then the sound. A changed title on one copy must fail the test (the first threshold let a red price tag through).
+
+Tal's rule for deleting: "if you could confirm that they are the exact same, then you can delete them." Confirm on picture and sound first; anything unconfirmed stays.
+
+## 213
+**2026-11-13, homeless-day V4. A to-camera clip dropped into a finished story film, in the stacked-caption style of DffAyPyBO4r.**
+- Tool: `system/scripts/stack-captions.py <spec.json> <out_dir>` writes a transparent PNG per frame. Words pop in on their onsets and stay, in two sizes, with one emoji sticker. Spec example: `system/projects/homeless-day/selfie-stack.json`. Lay the frames on the clip with ffmpeg `overlay`.
+- Placement comes from `face-eyes.py` (`top`, `bot`, `cx`). Sentence 1 goes in the sky above the hair, sentence 2 on the chest below the chin. On pale sky white text needs the dark outline (7% of font size) plus the soft shadow. Small words at 58 px read as too small next to 104-128 px big words; 66 px held up.
+- **The text is NOT behind his head.** The reference draws the big line behind the speaker. That needs a person matte, `rembg` isn't installed, and it wasn't built. Say so when showing it.
+- Inserting a clip into a built film without a full rebuild: encode the clip as one more beat (1080x1920, 30 fps, yuv420p tv range, AAC 48k stereo), add it to a copy of `concat.txt`, re-stitch with the builder's own final settings (`libx264 medium crf 19`), then redo the music mix on the new length. It took about 4 minutes; a builder re-run takes 10.
+- iPhone HLG selfie: the same `HDR_TO_SDR` chain as `build-edit.mjs`, then `zoompan` for the slow push.
+- WhisperX alignment of a 5 s clip hung past 5 minutes on model load and was stopped. Groq word times minus the trim offset were used and checked against the energy envelope and the frames. For one short clip, don't wait on the aligner.
+- The whoosh and pops are synthesised in numpy (band-swept noise; a falling sine blip), so there's no licence question. Their level is set by measurement only. Nobody has heard them yet.
+
+## 214
+**2026-11-13, homeless-day V4. Tal: "The audio is completely messed up" / "I don't know what you do with the audio. Keep the audio normal" / "I can just give you music."**
+- Cause (diagnosed, not heard): the music bed was a demucs `no_vocals` stem of HIS finished edit, then levelled with an envelope follower that added up to +26 dB wherever his mix had ducked the music under speech. Those are the stretches where the stem is mostly separation residue of his dialogue. Whisper found no words in it, so it passed my leak test, but garbled voice residue played at full level under the whole film.
+- **Never lift a music bed out of a mixed edit.** A transcriber finding no words doesn't prove a stem is clean; it only proves the residue is unintelligible. If he wants "the same music", ask him for the track or its name before cutting. Until it arrives, deliver voices only and say so.
+- Same notes, the cut. He wants Ben's stop as a line list with nothing extra: the ask ("...we'll go do a good deed together") / "Bro, I'm a barber, I'm on my way to work" / "you live once, let's go make someone happy" / "let's go give a haircut to a homeless" / "A haircut to a homeless?" / "Are you serious? Are you down? Let's do it." He **cut** the "leave the money, we'll buy them food and clothes" turn that I had kept as an improvement, and "What do you say?" in the walk-up. When he gives a line list, the list is the cut.
+- Walk-up: the offer, then a shot of him walking away WITH the man ("come"), then the chair. **The music starts on the chair**, not at the top of the film.
+- Speed: only 7 shots changed, so they were rendered alone in a patch project (`homeless-day-p`) and stitched with the existing beat files. That took 4 minutes instead of a 10-minute full rebuild. Do this for every note round.
+
+## 213
+**2026-11-13. When asking Tal to confirm a delete, show both copies side by side, with length and size.** I sent sheets with one picture per duplicate and a line of text saying the files were "in both folders". Tal: "Show me the pictures side by side ... the length, the size." He could not confirm from one picture and a claim.
+
+The sheet that worked: one numbered row per folder pair; each sample is two pictures next to each other, one taken from each copy's own file; under each, the folder, the file size and the length; green outline for keep, red for delete, blue for "your call". He approved the red ones from the picture and told me to choose the blue ones.
+
+How I chose the blue ones (same clip filed under two countries):
+- A folder that holds strays from several other folders (the graduation trip "madrid", "Vietnam/iphone clips") loses; the specific folder keeps the file.
+- A travel-day run goes with the country where the story happens (the hitchhike to the flight was filmed in Greece, so Rhodes keeps it).
+- File modified dates on the drive are copy dates and proved nothing; the date in a DJI file name is real.
+
+## 215
+**2026-11-13, homeless-day V5 notes. Tal: "Do the captions like the example video I showed you that I did." "It doesn't make sense, 'anyone at all'." "Just say my grandmother, I don't need [the rest]." "Choose the part where the guy says social media is so negative, then I put the necklace on him and then he smiles. That makes sense."**
+- **When he hands over his own edit, its captions are the caption spec.** They aren't a starting point to improve. His are small bold white sentence case with punctuation, a thin dark outline, one line, and **one whole phrase per caption** ("and we'll go do a good deed together.", "Are you serious?", "To be clean."). Measured: text block 27-29 px tall at 720 wide (about 48 px font at 1080), centred at 0.67 of the height on the street shots. I went gothic caps at 104 px, then Montserrat at 84 px, before doing what he had shown me in the first hour.
+- `"captionStyle": "tal"` now exists (`render-caption.py` + `build-edit.mjs`), but **the builder's chunker can't produce phrase captions**. It splits "My friend and I want to give you a free haircut." into three 3-word pieces, strips commas, and still drops a quiet line ("I'm good bro, thank you"). For this look, render the beats `nocap` and lay captions on at the stitch from the timed phrase segments: `projects/homeless-day/make-cues.py` (cues derived from edit.json + the translate cache, snapped to WhisperX onsets, never hand-typed) and `stitch-v6.sh`. Fold this into the builder before the next film that needs it.
+- **A translated question must be the question he asked.** "יש לך בכלל?" came out as "Anyone at all?", which is literal and meaningless on screen. He asked "Do you have a family?" and the answer was "No". Read every translated caption as a viewer who can't hear the Hebrew.
+- **Answers end when the answer ends.** "Who do you miss most?" / "My grandma." is the beat. The follow-ups (how long ago, why) diluted it.
+- **His ending is three beats:** the helper's one line about why (social media hate / more love), then the gift (the chain goes on), then the smile. I had stacked five payoffs (happiest in the world, you look handsome, phone reveal, light of the soul, it was fun). One payoff per person.
+- Structure notes from the same round: a black fade out of the recruit scene and into the walk-up; a slight zoom on the man for his "Really?"; the chair as two quick 2-second cuts (chair down, he sits) with no dialogue, "like Erez"; the music starts there.
+
+## 216
+**2026-11-13, homeless-day V6 notes. The ending and the walk-up, in Tal's words.**
+- Ending: *"the last clip, change it without the words, just zooming in, and maybe the clip of us together, and then 'Follow our journey as we spread kindness and positivity'."* So the last shots carry **no dialogue and no captions**: a slow zoom in on the smile (z 1.0 to 1.22 over 4.5 s), then the helper, the man and Tal standing together, with the follow line on that shot. The follow line is white bold text, each line on its own black rounded box, near the top (y 190 of 1920), as in his own edit. `"endText": [...]` in edit.json, drawn by `make-cues.py`.
+- Walk-up: *"Me and my friend want to give you a free haircut. Are you down? And then no words, a cut of him shaking his head yes, then black fade, then me taking him."* "מה אתה אומר?" is captioned **"Are you down?"**, the way he says it in English, and not the literal "What do you say?". The man's yes is a silent zoomed shot. His spoken "Really?" isn't used.
+- I could not confirm a clear nod from 5 fps stills of the wide shot. He lifts his head and looks at them at 10.8-11.6 s of IMG_0559. I said so when I sent it.
+- Two beats changed, twice in a row. Each time they were rendered alone in a throwaway patch project, copied over the same numbered files in the beats folder, and re-stitched. A note round took about 3 minutes.
+
+## 217
+**2026-11-13. The Frame.io delivery folder `FINAL VIDEOS / EDITED BY CLAUDE` no longer exists.** `frameio-deliver.mjs` is locked to it and failed at "resolve". Under `SOCIAL ACCORDS / SHOT IN ISRAEL / FINAL VIDEOS` there is now: TO REVIEW, FOR MONTANA TO REVIEW, APPROVED FOR TRIALS, Approved To Post, SCHEDULED FOR TRIALS, POSTED, ariel.
+- When the locked folder doesn't resolve, list what is there and **ask Tal which folder**. Don't pick one and override the lock with `--allow-any-folder` on my own; that override was refused, correctly. Once he names the folder, `--folder "SHOT IN ISRAEL/FINAL VIDEOS/<name>" --allow-any-folder` uploads and verifies.
+- For Homeless Day he chose **FOR MONTANA TO REVIEW**, even with no music in it yet. `DELIVERY_PATH` in `lib/frameio-deliver.mjs`, CLAUDE.md and DELIVERY.md still name the old folder. Ask him what the default should be before changing them.
+- The custom-stitched film (nocap beats + `make-cues.py` + `stitch-v6.sh`) doesn't go through `finish.mjs`. The order was: `stitch-v6.sh <beats> <out>` at full size, then `stamp-logo.py`, then look at frames for logo/text collisions, then `frameio-deliver.mjs`.
+
+## 214
+**2026-11-13. Every delivered reel gets a sound check on the finished file: a silent stretch is a defect even when the picture is right.** A glitch check over all 331 delivered reels (`A:/CLAUDE WORK/guide/reelqa/qa.py`: silencedetect at -45 dB for 1.2 s, blackdetect, freezedetect, size, loudness) found:
+1. "POV: you photograph people across the world": the song was 1.9 s shorter than the reel, the same defect Tal caught on the Jordan reels (LESSONS 206). Remixed from the no-music render with a full-length song at the cut tempo (Another Love is 95.7 BPM, the cuts are 96).
+2. The grandpa helicopter reel: the last 16 s were silent. The camera recorded no sound at the reveal (source C0200 is -91 dB there). Fixed with a piano bed that sits low under the talking and swells at the reveal.
+3. Two "Recreation" reels and one of Tal's own Philippines edits are silent by design or at source: reported, not changed.
+
+What the check does not mean: short black frames were all real footage (a dark room before the lights, a covered lens, a night village). Look at the frames before calling a black flag a glitch.
+
+Also: stopping a background shell does not always stop the Python it started. The first run kept going, hit a drive dropout and wrote 84 error rows. Clear error rows and rerun; never count them as checked.
+
+## 218
+**2026-11-14, NEEDS TO BE EDITED batch (Sivan flower stand, Oasis of Peace). Two cameras, one sound, and a gate that hid its reasons.**
+- **Sync two cameras by the sound, not by eye.** Sivan was filmed on the phone (lapel mics) and on the glasses at once. Cross-correlating the two audio envelopes (8 kHz mono, 1 ms steps) gave the offset to the millisecond: IMG_0206 = VID_091 + 0.210 s, VID_092 = IMG_0217 + 8.702 s (correlation 0.75). A low correlation (0.20 on IMG_0214) means that clip is NOT inside the other recording; do not use the offset.
+- **The phone's lapel sound runs under both pictures.** It measured a 30 dB speech-to-floor range against 14 dB on the glasses mic. Glasses shots are `"audio": {"id": <phone>, "at": t}` with the in-point shifted by the offset. The glasses carry the faces, the money and the hand-outs; the phone carries Tal at the stall.
+- **`phrase-captions.py`** (new) is the Homeless Day caption method made general: render every beat `nocap`, then lay on one phrase per caption in his look. On a long conversation, write `phrases.json` by hand from the aligned words: the auto phrases break mid-thought ("Is inside a village where Israelis / And Palestinians...") and capitalise every line. Wrote them by hand for both films.
+- **`selfreview.mjs` printed "7 issues" with no reasons**: its filter dropped the indented line under each flagged beat. Fixed. Of the 7, three were real (her "Wow, thank you so much" reaction cut off; "You're welcome" clipped in half; the hug ending mid-sentence on "but I"). The other four were complete questions with no punctuation in a lowercase transcript. **Read the reason before changing a cut.**
+- **A builder film of speech only lands at -16 LUFS.** `phrase-captions.py` now measures it and applies one static gain + limiter to -14.
+- **Correction from Tal, same day: "DONT DO OASIS OR NISIIM OR ANY NAS DAILY ASTYLE."** Don't pick the scripted to-camera explainer shoots (Oasis of Peace, Nissim Black, Younes/Nova voiceover, Shield of Peace, Kama's scripted lines) from a batch unless he names one. The Oasis draft was built, then deleted. When choosing from a batch, sort the shoots into real moments and scripted narration first, and cut only the real moments.
+- **Tal's notes on Sivan V1 (2026-11-14), the shape of a two-camera kindness cut:**
+  1. **Open on the glasses walking in** ("Hi, how are you?" as he arrives), then switch between the phone (Tal at the stall) and the glasses (her face, the 1,000 shekels).
+  2. **The reveal goes after the hug:** "by the way, I've been recording this, and I'm going to raise money for your family." That is the payoff. Look for it in every kindness shoot before ending on the hug.
+  3. **Hand-outs go faster**, and every recipient goes in (he remembered the older woman I'd left out).
+  4. **Cut the long thank-yous** ("overwhelmed, blah blah"), and put a line on the other angle when it exists there, so the angle shifts.
+  5. **Keep it under 3 minutes.** V2 runs 2:40.
+
+## 219
+**2026-11-14, "Send this to someone" titles are plain text, not a boxed title; and a silent reel gets a song with the drop on the cut.**
+- Tal, about the Philippines motorbike reel, with a screenshot of a "Send this to your single friends" reel: *"have it like this more, send this to someone, not with the box title."* For any "Send this to someone you'd ... with" reel the line is **bold white sans, thin dark outline, soft shadow, no box, two or three centred lines in the upper third, one emoji at the end.** Built by `A:/CLAUDE WORK/reels/silent-fix/title.py` (Segoe UI Bold 64 px at 1080, top at y 300, widest line under 88% of the width; measure the emoji by its bbox, or the last line sits off-centre).
+- **Rebuild from the clean source, never over the old title.** The boxed version was my render of Tal's own edit; the clean one was on the drive (`PHILLIPINES/edited content/copy_B12916FD...MP4`). Found by matching the length (26.167 s) and looking at a frame strip.
+- **Song on a silent reel** (`silent-fix/song.py`): the song replaces all audio; find the song's drop on a fine loudness curve (20 ms steps) and start the song so the drop sits on the reel's main cut; stretch the song by under 2% when the cuts were made to a known beat (one-walk: 0.4343 s beat, After Dark 0.4287 s, atempo 0.987); one linear gain to -14 LUFS plus a limiter (loudnorm pumps a quiet intro); raise a quiet intro 5 dB up to the drop.
+- Used: Walking on a Dream (127.0 BPM, drop 15.36 s) on Philippines motorbike; After Dark (140.0 BPM, drop 30.84 s) on one walk; Sail (119.1 BPM, first hit 17.38 s, big hit every 8 beats) on best plan is no plan.
+- A beat tracker's grid is not a check for cut alignment (it reported 90 ms errors that were its own latency). Check the onset times against the cut times directly.
+
+## 220
+**2026-11-14, a file listed on Frame.io is not proof the footage is there: status `created` is an empty shell.**
+- While making picture sheets of the held duplicates, 193 "exact copies" turned out to be failed uploads. A Frame.io file with **status `created`** has a name and a size but **no bytes in storage** (`media_links.original.download_url` answers 403). A real file reads `transcoded` or `uploaded` and answers `206 bytes 0-15/<size>`. Probe: `node system/scripts/_probe-media.mjs <id>`.
+- That is why the "duplicates" existed: the first upload died and left a shell, the retry made a second file. In 89 pairs one is real and one is a shell (delete the SHELL, never "the extra"). In 104 pairs both were shells, and for twenty minutes I believed 21.5 GB was missing from Frame.io. **It was not:** the full scan showed a third, real file beside each pair. A pair list cannot answer "is the clip there"; only the whole folder can. Final count: 217 shells (216 dated Nov 10 to 12, my own failed uploads), every one with a real twin of the same name and size in the same folder, nothing missing.
+- **My first sheet marked the real file for deletion**, because "keep" and "extra" had been chosen by name before the status was known. Decide which copy is real from the status, then label. `_delete-dupes.mjs` refusing a keeper that is not `transcoded|uploaded` is what stopped this on 2026-11-13; that guard stays.
+- **Any "is everything on Frame.io" answer must count only `transcoded|uploaded` files.** The inventory now records status: `node system/scripts/_frameio-dump-status.mjs <out.jsonl>`. An inventory by name and size alone counts shells as present.
+- Sheets for Tal: `A:/CLAUDE WORK/guide/inv/all_sheets.py` (numbered tiles, two copies side by side with folder, size, length; red delete, green keep, blue his call, orange upload again). Pull the pictures six at a time; one ffmpeg per file in sequence took 25 s a tile.
+- **verify-cut's POST-RENDER check can flag a cut that chops nothing.** On Sivan V2 it flagged "Sure." and "me?" across two cuts. Both were padded 0.4 s+ in the source, and an RMS read every 0.1 s around each cut was -40 to -55 dB on both sides, so no speech crossed either cut. The one before it ("Hi." with a 0.02 s tail on the outgoing beat) was real. **Measure the energy around the cut before re-cutting.** Also: `build-edit.mjs <slug> --reuse` re-renders only changed beats. A 2-beat fix took about 2 minutes instead of 10.
+- **Never `"mute": true` a B-roll beat in a film with no music.** On Ahava, three muted scooter shots left about 7 s of digital silence (-180 dB), mid-film and under the end card. It's the same defect as LESSONS 214, and I made it myself. Use `"nocue": true` instead: it keeps the shot's own street sound and skips captions. Check the finished file for any half-second under -60 dB.
+- **A wide locked shot of two people talking needs a crop, not just a hold.** On the America hugs, the Walk of Fame wide put Montana and each stranger about 1/6 of frame height for 30 s at a time. A 1.4-1.6x crop centred between them (`"z": [1.6, 1.6], "x", "y"`, safe from the 4K originals) made faces and the sign readable. **A handheld second phone drifts:** the close angle on Juan swung to the umbrellas after 14 s. Sample its frames every 1-2 s before giving it a beat, and keep only the stretch where the subject is in frame.
+- **Brute-force `np.correlate` on minute-long envelopes ran past 10 minutes; `scipy.signal.fftconvolve` did all 24 clips in seconds.** Use FFT for two-camera sync.
+- **America GOOD NEWS (10/29) can't be synced by sound.** Each interaction is a Sony wide (C98xx, 1080p landscape, the picture) plus a phone file (IMG_70xx) whose AUDIO is the booth handset and whose picture is behind-the-scenes. Measured: the Sony track is steady hiss, median about -46 dB with p90-p10 about 5 dB, and carries no voice. So envelope cross-correlation gave offsets that jump from -15 s to +26 s, and voice-band within ±3 s was no better. The files are equal length to within 1 s (started together). A visual sync (handset lift, mouth movement) or Tal's own synced audio is needed. Never lay the phone audio on the Sony picture by guess.
+
+## 221
+**2026-11-14, Tal: "review everything, make sure everything is perfect." The duplicate sheets I had already sent had four defects that only an audit and a second look found.**
+- **Audit the index before sending a delete sheet.** `scratchpad audit` logic, now the rule: no id on both a keep side and a delete side; every kept copy has status `transcoded|uploaded`; every shell marked for delete is not a real file; no pair listed in two sections. It found 8 exact-copy pairs listed in both "saved twice" and "same file in two folders" (540 pairs were really 532).
+- **A thumbnail cache outlives the fix.** The EXIF-rotation fix did nothing on the sheets because the sideways pictures were already cached. When the way a picture is made changes, change the cache key (`|v2`).
+- **Read every label at its real width.** "keep, move to SHO" was a clipped "SHORT FORM". A label that names a destination must fit; drop the lead-in words before clipping the destination.
+- **A reason string written for one case gets reused for another.** "the same phone screenshot" was printed on 38 MB and 95 MB videos. Word the reason for the general case.
+- **A group with no pick must not carry a "my pick" header** (the Turkey/Greece edit said "keep the bigger copy" over two blue tiles with no side marked).
+- **Renumbering after a fix: resend the whole set and say the old numbers are dead.** Corrected ranges: #1-12 saved twice (my pick), #13 his call, #14-29 red, #30-53 blue with my pick, #54-67 blue no pick, #68-116 keep both, #117-132 empty shells, #133-156 look-alikes.
+- Reel check that passed on all three song reels: ffprobe streams, `ebur128` (-13.9 / -14.0 / -14.6 LUFS), `silencedetect`, `blackdetect` (the only black is the designed NO MONEY end card), 15-frame contact sheet, Frame.io `206` byte-range probe on each new id and `404` on each deleted id.
+
+## 222
+
+**2026-11-14 - Tal: "REVIEW ALL VIDEOS MAKE SURE THEY'RE ALL PERFECT, IN EVERY WAY."** Six drafts I had already sent (Sivan, Ahava, promenade, Vilma, Montana hugs, phone booth) went back through a measured review. Every one had defects I had not seen on the contact sheet. What the review found, and the rule each one becomes:
+
+- **Hand-typed out-points snap lines shut.** 61 of 130 beats ended under 0.2 s after the last word; three clipped a word ("thank", "all", "wow"); one two-camera pair overlapped 0.16 s, so "Oh" was heard twice. In/out points now come from `system/scripts/tidy_beats.py` (called from each `make-edit.py`): first word - 0.12 s, last word + 0.42 s, and when another word is inside that margin the cut goes to a quiet 20 ms in the source audio, nearest the wanted margin. `keepIn` / `keepOut` / `keep` on a beat hold a deliberate point.
+- **A caption can sit over nothing.** "Can I get a hug?" ran 3.5 s over a flat noise floor (the aligner had stretched a faint line across the silence), and "I'm happy." was a transcript guess at the market's floor level. Before a caption is trusted, read the source level under it: speech stands well above the floor. `bounds.py`-style check: 50 ms RMS under each cue against the 10th-percentile floor.
+- **Cached word times DRIFT on long clips, and everything built on them is wrong together.** In three clips the aligned times were off by 0.7 to 10 s for a stretch (Chrissy 3 s early over 20 s of a 3.6-minute clip; Vilma's last lines 0.9 s late; the older woman in Sivan 10 s early). The cut, the captions AND `tidy_beats` all read the same times, so nothing disagreed: one beat captioned "What's going on?" was really playing "Yes, please", and the older woman's lines sat over Sivan's back while the woman herself appeared, silent, right after. **The check that catches it: transcribe each beat's own source window again and compare the WORDS with the cached words for that window** (`beatcheck.mjs`: under 70% shared words, or a median shift over 0.5 s, means look). Where it drifted, time the phrases by hand from the level trace plus short window re-reads, and mark them `"exact": true` so `phrase-captions.py` does not snap them back onto the drifted onsets.
+- **Never force a language on a re-read.** A clip transcribed as English put "Wow, he's a Holocaust survivor." on screen. Nobody says it: Emily says, in Hebrew, "aba sheli niftar lifnei kama yamim" (my dad passed away a few days ago). The reverse also happened: a re-read FORCED to Hebrew turned the older woman's English "You're welcome" into "you're special". Leave the language on auto for a window re-read; when auto says another language than the cached transcript, the caption is suspect until a second read agrees.
+- **Something can fill the lens mid-line.** Vilma: a hand with coupons, then a straw hat, for 1.6 s under "You deserve all the blessings". Covered with the same framing from 1.7 s earlier under the real sound (the speaker has her back to the camera). A shirt covered 2 s of another beat: cut.
+- **Captions must not sit on the thing the video is about.** Montana's HUG ME sign was under the caption line in every Juan shot. Reframed (1.6x on the wide phone, 1.3x on the close one) so the sign is above the captions. Check where the caption line falls on every recurring object, not only faces.
+- **One beat can be 20 dB quieter than the film** and the whole-film loudness number will not show it (Vilma -14.8 LUFS with one beat at -32 dB). Measure the speech level per beat (90th percentile of 50 ms RMS); lift a far voice with `push.boost` (on a `push.audio` beat the window is on the PICTURE clip's timeline).
+- **The ending stops one line early.** Vilma ended before "Muchas gracias" and the hug; Sivan before "I truly appreciate it"; Christina before "Thank you for the hug". Read the 5 s after every last out-point before calling it the ending.
+- **A second instrument that disagrees is not automatically right.** Groq word times on the rendered file ran up to 1.3 s late after a pause and flagged correct captions; the energy envelope settled it. Word times after a silence are a hint, never a verdict.
+- **A locked wide shot cropped for one person is wrong for the next.** The phone-booth crop that suits a tall woman left the Shabbat man in a corner under a frame of sky. One crop per clip, checked on that clip.
+
+- **The builder silently dropped a cover shot.** A `push.audio` beat whose picture comes from earlier in the same clip was judged "entirely inside" the beat before it. `build-edit.mjs` now skips that guard for `push.audio` beats. A dropped beat only shows as a missing `NN.mp4`: count the beat files against the spec.
+
+The review tools are throwaway scripts kept in the session scratchpad (`measure.py`, `bounds.py`, `beatcheck.mjs`, `sheets.py`, `strip.py`, `seg.mjs`); `tidy_beats.py` and the `"exact"` phrase flag are the parts that stay. `tidy_beats.py` trusts the cached word times, so run the window check first.
+
+## 222
+**2026-11-14, Tal's answers on the duplicate sheets. Filing rules he stated, in his words where quoted.**
+- **"If it's a video about Egypt, that should be inside Egypt."** A country video lives in that country's folder, never only in ALL EDITED / TEMPLATE REELS. He read "keep, move to SHORT FORM" as moving it OUT of Egypt: on a sheet, write the END STATE ("stays in Egypt / SHORT FORM, better copy") not the operation.
+- **A business video goes in `<country>/BUSINESS VIDEOS`; "if there's no folder, make that."** (Vietnam C7629D8F, Georgia farm drone edit.)
+- **"If it's a picture, then put it in Sony Pics. Why are you putting it in short form?"** A photo never stays in SHORT FORM EDITED.
+- **The blue cave / Meis (Kastellorizo) day trip is TURKEY, not Greece** (day trip from Kas). Same for the "20 hotels said no", "are you the owner?" and boat-tour edits: Turkey. Snapshots moved to `Turkey/370 reframmed`. The other Oct 28 2023 blue-cave 360 files may still sit under Greece.
+- B ROLLS copies (e.g. Mauritania train GoPro) are fine: keep both. Best PICs: keep both.
+- **"Send this" title: no emoji.** Wording he chose: "Send this to someone you want to travel the Philippines with". Supersedes the emoji in LESSONS 219.
+- **A raw-looking edit is "not shareable" until it has a title over it.** His example: "Traveling Turkey with no money gone wrong". Title = plain white outlined text at the top, preview in chat first.
+- Deleting by approval: `_same-bytes.mjs` (sha1 of start, middle, end ranges on the stored originals) proved all 21 named pairs before `_delete-dupes.mjs` ran. Use it for every "exact same file" delete; size alone is not proof.
+- A file whose `files.show` answers 422 can be neither read nor deleted through the API (Turkey/iphone clips/IMG_7472.JPEG shell, id 50bc6240). Leave it and tell Tal; it has a real twin.
+- **He answers a sheet item by item, by voice. Items he did not name are NOT approved.** Act only on the named numbers and ask once for the rest.
+
+## 223
+**2026-11-14, Tal on the "saved twice" sheet: "why are you moving from Cyprus short form to all edited template reels? No, that's not good."** I was moving it the other way. The tile showed the kept copy's CURRENT folder (ALL EDITED / TEMPLATE REELS) on the line under the label "keep: goes INTO cyprus", and he read that folder line as the destination.
+- **On a sheet, a folder line must say "now in:", and the destination goes in the label ("KEEP, goes to Cyprus/BUSINESS").** Never let a current location read like a target.
+- **Business videos go to `<country>/BUSINESS VIDEOS`, not SHORT FORM**: a bar or karaoke (Cyprus), a hotel (Indonesia), a restaurant (Thailand pizza), a scooter rental (Taiwan). My rule "keep it in the country's SHORT FORM" was wrong for these; ask "is this a place I made a video FOR?" first. taiwan/BUSINESS VIDEOS was created for it.
+- Done the same turn, each kept copy read back as `transcoded`: 9 better copies moved into their country folders, 20 smaller encodes deleted (#1-8, #11, #12), 12 exact copies in the wrong country deleted after a 3-range sha1 match (#15, #16, #18, #20, #26, #27, #36). I read "Indonesia, that hotel. It's not a basic video" as "it's a business video" and filed it in BUSINESS; that reading is mine.
+
+## 224
+**2026-11-14, Tal on the series order PDF: "just write the order of the countries. Don't write episodes ... we're not going to make a whole episode about growing up and graduation, Europe trip, and Italy, Greece, Turkey. ... It's all going to be one."**
+- The 43-episode list in Editors_Guide_v2 (Ep1 trailer, Ep2 Turkey/Dubai/India, ...) is NOT his plan. Do not hand out episode numbers or splits. The opening stretch, Growing up through Turkey, is told as one piece.
+- The order document is the country list only: `A:/CLAUDE WORK/guide/Country_Order.pdf` (one page, built by `guide/order_pdf.py`), same numbers as the Frame.io country folders. The episode version is parked in `guide/_old/`.
+- Ask before adding structure he did not ask for: a "simple PDF of the order" means the order, nothing else.
+
+## 225
+**2026-11-14, Tal pasted the real order: "thats teh order".** It is 43 stops and it is NOT the Frame.io folder numbering, so do not rebuild the order from folders or footage dates:
+Graduation Trip in Europe, Italy, Greece, Turkey, Dubai, India, Malaysia, Thailand, Laos, Vietnam, Taiwan, Philippines, Indonesia, Japan, California, Miami, Ecuador, Cuba, Georgia, Cyprus, Egypt, Spain & Canary Islands, Dakhla (Western Sahara), Mauritania, Ethiopia, Tanzania, Zimbabwe, Botswana, Zambia, Jordan, Japan (one-day stop), Mongolia, China, Dubai, Pakistan, Oman, Sri Lanka, Rhodes, Albania, Barcelona/Madrid, Portugal, South of France, Bulgaria (series finale).
+- Differences from what I had built from the folders: no "Growing up" stop; the Africa tour is five countries; Japan and Dubai each appear twice; Barcelona/Madrid is its own stop after Albania, separate from Spain & Canary Islands.
+- Jamaica is a separate special released after Bulgaria. Shorts, Reels and archived travel videos go out in any order; only the main series follows the list.
+- Each country's Frame.io folder carries its own editor's guide.
+- `Country_Order.pdf` now holds this list (two columns, one page) and is on Frame.io at the top of THE SIDE QUESTER as `00 - Country order.pdf` (id 1d9533b2). When he hands over an order in his own words, use his words and his order exactly.
+
+## 223
+
+**2026-11-15 - INST, the instant-camera walk-ups (Frame.io SHOT IN ISRAEL / NEEDS TO BE EDITED / INST).** Tal's brief is in `formats/portraits-of-strangers.md` recipe 4. What the first build taught:
+
+- **A slow-motion beat plays REAL-TIME sound under slowed picture**, so the words that follow it in the clip are heard under the next beat as well. `polaroid-fx.py` now ducks every slow-mo beat to 22% (12% left a quiet clip at -49 dB). Pick slow-mo moments whose next 2-3 s of sound is not a line you also use.
+- **The slow-mo frame is a framing decision, not a leftover.** Two of the first four smiles had the face half off the right edge of the 9:16 crop, and one was the camera swinging. Look at the stills of every slow-mo beat. Move the crop with the beat's xc (0.85 put the Arab man's face back in frame), or take the smile from another clip of the same person (Adisalen beaming at his print came from 5801, not the long 6009).
+- **Cached word times drifted again**, about 0.9 s early on the family's "Welcome to Israel" (the cut fell mid-"Israel"). The window re-read plus the level trace found it; `"exact": true` phrases hold the measured times.
+- **A ducked snap can fall to near silence.** At 35% the Adisalen snap measured -51 dB p90 (floor -47), which reads as a dropout. The snap duck is now 60%.
+- **A name in his order can be missing from the footage.** The older couple in his photos has no clip among the 37. Say so, keep his order for everyone else, and leave the slot.
+- **Notes come one video at a time.** Tal, 2026-11-15: "I want to give you notes one by one." Send ONE preview, wait for its notes, then send the next. Do not send a batch and ask for notes on all of them.
+
+## 226
+
+**2026-11-15 - INST V2: I missed five clips, and "two videos" was the wrong fix.** Tal on V1: *"there were some u missed in the INST, like 6012 ... 6019 ... 5927, or 5833, or 5945."* When I started a second video for them: *"I don't think it's another video. It's just in one video. Just make things faster ... best moments."*
+
+- **Group every clip by PERSON before choosing, and account for all of them.** INST is 38 short clips, and each person is spread across 2-6 of them. Four people (the woman in the headscarf, the Ethiopian man on the bench, the man with the beard, the guy on the beach) had no beat in V1 even though his own photo set showed every one of them. **Check: every photo he hands over = one person who must be in the cut, or named as left out with the reason.**
+- **More people does not mean another video. It means each person gets shorter.** V2 has nine people in 2:47. For each: the ask, the count, the snap, one "printing" line, the hand-over, 1 s of slow-mo (was 1.5), and ONE best line. The long side-conversations came out.
+- **Measure who is speaking; do not assume.** On POV footage, Tal's voice runs about 6 dB above the person he films. The best line on the beach ("if people started meeting each other, the world would be a better place") is HIS (73.7 dB against the guy's 66).
+- **`frameio-transcribe.mjs --only` needs FULL ids.** A short id matches nothing and reports "nothing to do".
+- **The gates summed beat lengths as if every beat plays at normal speed.** Every slow-mo beat shifted the cut-check timeline 1 s early, and it flagged 5 clean cuts. Fixed in `verify-cut.mjs` and `selfreview.mjs`: a beat lasts (out - in) / speed. The three flags left were transcriber smear across the shutter sound (one "word" ran 3.4 s), and the source level trace cleared all three. **A flag at a snap or a slow-mo boundary means check the level trace, not re-cut.**
+
+## 227
+
+**2026-11-15 - INST V3, Tal's notes on V2 (a voice note).**
+
+- **His hair is in the frame on head-mounted POV.** He said *"my hair is kind of covering some of the shots"*, and then *"if u need them u can use them or zoom in a way or crop so u cant see the hair"*. Look for it on every contact sheet: a soft brown blur across the top third. **Crop it out, don't drop the shot:** set `autoFrame: false` and push `z: [1.5, 1.5], y: 0.68` on that beat, which cuts the top 35% of the frame. The cost is that a face high in frame goes with it, so keep that beat short.
+- **"Get more of that reaction"** means the laugh after the line, not the line. The Arab man's "I'm making you a picture, habibi" was cut right after the words, and the big laugh and wave came after them.
+- **"Give it to him really quickly. I don't even say goodbye ... I don't need the slow mo."** For him the hand-over is 1.3 s, ending before "goodbye" (measured on the level trace), with no slow-mo. A slow-mo smile is not a rule for every person.
+- **"When I'm saying 1, 2, 3 ... give me a slow mo."** After every countdown there is now 0.5 s of the pose at half speed (1 s on screen), then the shutter (`pose()` in `make-edit.py`). "We don't need to be zoomed in" came with it: no zoom on the count.
+- **His order beats my rule-of-thumb.** The couple opens, the Nigerian woman is second, and "the Jewish guy at the end". The end line is his own words: *"Follow my journey as I spread more kindness around the world."*
+- **A slow-mo plays real-time sound for 2x its picture length.** If the next beat is the same clip and starts inside that window, the line is heard twice. Shorten the slow-mo until its sound ends before the next word (0.6-0.7 s of picture). It happened three times this round.
+- **A caption under ~0.15 s ("one!") gets dropped.** Pin it with an `exact` phrase of at least 0.25 s.
+- **The cut-gate's transcriber is not stable on a shutter sound.** Two runs on the same file gave 7 and 11 flags, with "words" 3.5 s long. Check each flag against the source level trace and trust that, not the count.
+
+## 228
+
+**2026-11-15 - INST V4, Tal on V3:** *"im from nigeria, it got caught off, the audio is wrong, we dont need the wear and tear part, lets start with salam alkium, the first guy, dont need the slomo"*.
+
+- **No slow-mo on this film, smiles included.** He has now said "I don't need the slow mo" twice. A slowed picture with real-time sound under it is what he hears as "the audio is wrong". Each smile now plays at normal speed with its own sound, by letting the hand-over beat run on (for example "...thank you very much" into her smile and her "Thank you"). His first brief asked for a slow-mo smile, so this is a per-film call: ask before putting slow-mo back on the next walk-up film.
+- **A quiet answer gets clipped by a cut that looks safe on paper.** "I'm from Nigeria" sits about 5 dB above the street (54-58 against 51-53), so the aligner's word end (2.92) was early and the cut at 3.10 took its tail. Let a quiet answer run into the next speaker's reply, and lift it with `boost` (+8 dB here).
+- **He hears unclear speech as other words** ("wait and take" -> "wear and tear"). If he can't hear a line, the viewer can't either: take it out, don't re-caption it.
+- **`timeout 595` around `build-edit.mjs` kills the final join on a 3-minute film** (exit status 143). It cost two "mystery" failures today. Run long builds in the background without a timeout.
+
+## 229
+**2026-11-15, Tal handed over his OWN VO reel DT77olYDAJI ("this is why I quit traveling") and asked for the same beat "in presence": "I am traveling around the world, hitchhiking, get around".**
+- "In presence" = **present tense**. The take-E text rule ("comma-chained past-tense sentences") is for retelling a story; for this format write it in the present ("I'm traveling", "I walk up to businesses", "right now I'm on the side of a road").
+- **His own read is far tighter than take E:** 3.77 w/s with only 7 breaths in 38 s (0.18-0.30 s, all on full stops) and sentences of up to 28 words. For this format: take E at speed **1.16**, pauses over 0.30 s cut: 3.86 w/s by WhisperX, his pace, but with 19 breaths to his 7. Cutting harder (0.24 s on WhisperX times) gives 4.25 w/s, quicker than him: the clone speaks words faster and breathes more often than Tal. ElevenLabs' own timings hide silence, so cap pauses on WhisperX times.
+- **Groq turbo word times cannot measure pauses**: 134 of 141 gaps came back exactly 0.00 s, so it said "zero pauses". Use WhisperX (`system/tools/whisperx-align.py`) for any pause measurement.
+- His reel has Israel in it (flag, "skateboarded from Israel", bombed homes, a Hebrew university sign). A travel remake drops those lines and shots; Jordan stays.
+- Findings: `formats/no-money-voiceover.md` -> "Measured: Tal's OWN VO reel DT77olYDAJI".
+
+## 230
+
+**2026-11-15 - INST V6.** Tal on V4: *"i like it. There's only a problem with the audio on the black girl from Nigeria."* Then he sent a frame: *"look at these captions, do this"*.
+
+- **Find a soft-spoken guest's "bad audio" by re-transcribing the FINISHED file, not by levels.** Her beats looked normal on every level measure. The transcription showed the problem: "My birthday" gone, and "My husband" heard as "Oh". Two causes:
+  - **Denoise gated her quiet voice.** Fix: `push.denoise: 0` on every one of her beats, so the background stays even across them.
+  - **Her answers sit only 5-10 dB over the beach.** Fix: `boost` on each answer, and keep Tal's repeat of it ("Your husband?", "Your birthday?") so the line reads even where she can't be heard.
+- **A caption screenshot is a reference like any other.** Copy it, measure it on the frame (face, case, size as a share of width, outline or not), build it as a renderer style, and test it side by side with his frame. Segoe UI Bold looked lighter than his frame and Segoe UI Black matched it. That comparison picked the face, not a guess.
+- **Delivery (same day):** approved, then uploaded to `SHOT IN ISRAEL / FINAL VIDEOS / FOR MONTANA TO REVIEW` as "INSTANT PRINT PORTRAITS - TEL AVIV.mp4" (his pick). The first final failed because the internet dropped during `fetch-hq` ("ENOTFOUND api.frame.io"), which left a 261-byte original that broke the build. **Before a final build, check that every file in `cache/hq/` has both a video and an audio stream.** Delete any broken one and fetch again. `voice-isolate.py` has to run again on the HQ render, over the same film window.
+
+## 231
+
+**2026-11-16 - the classic caption look goes on every Shot-in-Israel / Social Accords cut.** After the INST delivery Tal asked about the other six drafts and said: *"do the captions similar to this one, make them better"* ... *"the recent 6 videos"*.
+- **A caption look he approves on one video is the look for the batch.** Vilma, phone booth, Montana's hugs, Ahava, Sivan and the promenade were all on `captionStyle: "tal"` (Arial bold, 52). Switched to `"classic"`, `capY 0.66`, `capSize 108`, in BOTH `edit.json` and `make-edit.py` (a rebuild from make-edit would otherwise put the old look back).
+- **Captions only, so no rebuild:** `phrase-captions.py <slug> preview` over the existing `_RAW` render. The cut, the sound and the end card are unchanged.
+- **Default from now on** for these street/kindness cuts: classic, unless he names another look.
+
+- **"Make them better" = no caption ends on a word that needs the next one.** Read as text, 40 of the six videos' captions broke mid-phrase ("About two and a" / "half hours", "Change is one of the" / ...). `phrase-captions.py` now has a `WEAK` word list: a length break carries trailing weak words into the next caption, and the two-line split pays a heavy penalty for ending on one. A break at a real pause (> 0.6 s) is left alone because the speaker stopped there. Scan `cues.json` for weak last words after every caption run.
+- **A bigger caption can land on a sign.** At `capY 0.66`, the classic captions covered the bottom of Montana's "HUG ME IF..." board, which V2 had been fixed to avoid. The hugs video uses `capY 0.75`. Check one still per video after any change to caption size.
+
+## 232
+
+**2026-11-17 - Promenade V3, and Premiere Pro XML for every draft.** Tal: *"the last one, lets fix it up, so like the first question, whats the hardest thing u been through and how u get over it, and can u give me all xml files for premiere pro"*.
+- **CORRECTED the same day (V4): he meant the OLD MAN's question, not Emily's.** *"nah it wasnt the question to emily, it was the question to the old guy"*. The same question is asked to two people in this shoot, and I chose the English one I could read. Both were candidates. When a request quotes a question that appears more than once, check every transcript, including the Hebrew ones, and if two people are asked it, say which one I'm using or ask. V4 opens on him: the question, being taken from his family at five, and the follow-up "how did you get over it?" / "I didn't do anything special. It all passed on its own." Emily's question goes back into her section.
+- **His question was already in the footage. V2 had cut it away.** In V2, Emily's answer ("Losing my mom... my dad last week") played without the question that drew it out. Before cutting a question, search every transcript for it (`hardest|been through|get over`). V3 opens on her question and answer as a cold open, and her section now answers both halves of it ("how are you holding up", "focus on the positive things", "I feel so lucky..."). For length, it drops the repeated "three hours went by" and one of the two refusals.
+- **Premiere export:**
+  - `node scripts/probe-originals.mjs <slug>` reads each original's size, fps and rotation over the presigned Frame.io URL without downloading it. It caches the result in `_frameio/cache/original-probe.json`.
+  - `python scripts/export-premiere-xml.py <slug>` writes `projects/<slug>/premiere/<NAME>.xml` (FCP7 xmeml v5, which Premiere imports) plus `<NAME>.srt`.
+  - The timeline has source in/out on the ORIGINALS, the borrowed-audio beats, and build-edit's cover crop and zoom as Scale/Center.
+  - Not carried over: denoise, boosts, voice isolation, the caption look, and INST's pop-ups.
+  - The originals vary: iPhone 4K at 29.97 / 30 / 60 fps, one 48 fps, and Insta360 at 120 fps, so the frame rate is set per clip.
+  - **Unverified:** the Center values were worked out by hand and haven't been checked inside Premiere. If Tal reports shots sitting off, this is the first thing to fix.
+- **"What about captions" = the captions go IN the XML, not beside it.** The .srt alone loses his caption look, and for an editor it's an extra step. `export-premiere-xml.py` now puts the captions on V2. Each one is a full-frame 1080x1920 transparent PNG, already placed exactly as in the preview, so Premiere needs no position or scale. Checked by laying a caption PNG over the RAW frame next to the preview frame: identical. Send it zipped, as the .xml plus its `<NAME>_captions/` folder.
+
+## 233
+
+**2026-11-17 - Text-list reel (ref DBoEAFJKcwt): the background shot should be HIM somewhere, not a room.** Tal on V1 (him sitting on a bed in a plain Jordan room, his face behind the list): *"CHANGE THE VIDEO FOR VIDOE 1, TO A DIFFERENT CLIP, MAYBE ME SOMEWHERE"*. The reference uses a bare room; his version wants a place that is itself part of the story.
+- V2: him standing on top of the iron ore train in Mauritania, arms out (`a. Mauritania/iCloud Photos/DJI_20250316102731_0540_D.MOV` at 8.5 s; the index calls it "drone" but it is a selfie-stick shot).
+- **Every shot with his face visible puts the face at about y 0.45-0.5**, so a full-height list covers it. Fix: keep the list in the top half (12 lines, list y 385 pitch 40 at 1080 scale, ends ~0.45 H), and put a soft dark band (black alpha 120, blur 45, y 150-870) behind the text, because white text on sand or sky is unreadable without it. Fewer lines beat covering him; the reference's ~20 is not the point.
+- Dropping lines is also where unverified ones go first (here: "stuck in Japan for 24 hours", the Ooty "stranger").
+
+## 233
+
+**2026-11-17 - the six finals (all approved, FOR MONTANA TO REVIEW, no logo).** Three things the finals found that the previews hadn't:
+- **A truncated 4K download passes everything except the build.** Sivan's chest-cam original arrived as 107 s of a 150 s span. ffmpeg exited 0 and the build died at beat 10 ("probe_10.png: No such file"). My own "BAD HQ" check flagged ALL of them, wrongly: `csv=p=0` prints "video," with a comma, so it was useless. `fetch-hq.mjs` now compares the length it received with the length it asked for (capped at the original's real end) and deletes a short file. Check lengths, not stream lists.
+- **Read the final's captions as one line of English before uploading.** The classic two-line splitter broke "Because my parents taught / me to help", "That gives me / happiness". A bonus for starting the second line on "to / for / when / in..." (`STARTERS`) fixed those, then broke "About two / and a half", "I'm going / to give", "feel / like eating", "passed / away", "how / many". `binds()` now keeps those pairs together. One rule tested against one video breaks another, so read every video's caption list after any splitter change.
+- **Hand phrases still need a human split** when no rule fits ("And God will give me / more years to do it", Chrissy's "I can't see you, / but thank you so much for hugging me"): fix them in make-edit.py, never only in phrases.json.
+
+## 234
+
+**2026-11-17 - Ban Gioc (vo-ban-gioc-swim-to-china, ref DcO47ZOu8uN): open COLD on his own live moment, then "wait, let me explain".** Tal on V1 (map hook + VO first, his live lines after): *"I think we should start right there, 'that's China', where I just explain, and then no voiceover there, and then I say 'check this out', then I do like explaining: welcome to Ban Gioc, and I arrived here as I'm biking across Vietnam, but wait let me explain how I got here, hi, my name is Tal and I'm on a challenge to travel the world with no money."*
+- When he has a strong on-camera moment at the destination, it is the hook: his live lines first, NO voiceover over them, the reveal ("check this out") second.
+- The voiceover starts only after the reveal, with "Welcome to <place>... but wait, let me explain how I got here. Hi, my name is Tal, and I'm on a challenge to travel the world with no money", then the how-I-got-here story. This is the Docu-hook shape from his episode guide, now for reels too.
+- A map hook before his live moment is weaker than the moment itself.
+- Same note, continued: after "let me explain", a FAST recap of how he got there (one short line per beat: the loop, the free motorbike, going alone, the locals he stopped with, where he slept), then back to the place with the open problem ("but now I've got nowhere to sleep") and a **cliffhanger CTA as the last line**: "Follow to see how I end up sleeping for free in a hotel, and exploring a hidden cave..." His words: *"I think based on the story that's a good idea"*: the beats come from the real story, in order.
+
+## 235
+
+**2026-11-18 - Template (song) reels: clips carry ZERO sound, the music is clean, and it never runs out.** Tal: *"maybe lower the background noise, that's a rule for template videos ... the clips need 0 sound, since it's a template, and then like make sure music doesn't finish"*, and *"lower background music for clips"*.
+- `songcut.py` played the reference's whole soundtrack (with the other creator's voice and ambience) and cut it at the video length; when the song offset left it shorter than the edit, the music stopped before the end. Now it prefers the reference's music-only stem (`assets/references/ig-2026-11-17/beds/<ID>.wav`, demucs), loops it (`-stream_loop -1`) so it always covers the edit, and fades out over the last 0.6 s.
+- Clip (live-sound) reels: the music bed sits LOWER than on voiceover reels (mixbed -24 dB instead of -20) so the live moment carries.
+
+236. **A Premiere XML must use the SEQUENCE frame rate on every clipitem (2026-11-18).** The first 7 exports gave each
+clipitem its source's rate (60/120/48 fps) while start/end were 30 fps sequence frames. xmeml reads start/end/in/out in
+the clipitem's own rate, so 5 of 7 timelines would have opened with shots at the wrong place and length; the end text also
+overlapped the last caption on V2. Found by `scripts/premiere-xml-check.py` (in/out vs the edit's in-points, overlaps,
+rates) before the editor opened them, fixed in `export-premiere-xml.py` + `premiere-xml-fix.py`. Caption PNGs now sit in
+`media/` with the originals so one Locate in Link Media relinks everything. Still never opened inside Premiere here.
+
+## 234
+
+**2026-11-18 - homeless-day V7. Tal: "make a version where I don't say it is World Kindness Day, just a version where I hope I can find someone, and I'll give you the caption font".**
+- V6's beats had been cleared after delivery, so V7 starts from the DELIVERED file. I downloaded it from Frame.io by file id, which works fine as a source when only one shot changes. The selfie (frames 293-387 of V6, `T0 = 9.7667`) was rebuilt from his original upload (`~/.claude/uploads/<session>/d16fb754-IMG_1674.mov`, still on disk), cut 2.90-4.967 s, with only the second caption block (`projects/homeless-day/v7/selfie-stack-hope.json`) and the logo at `--width 260` to match V6. The film's own mixed audio was kept, skipping 1.10 s from T0, so levels and the whoosh stay identical.
+- **A straight trim of the burned-in film was wrong.** The "World Kindness Day" block fades out OVER the first "I", so any cut point leaves either a ghost of the old text or a clipped "I". Rebuild the shot clean.
+- Checked by re-transcribing the spliced stretch: "I hope I can find someone to go with me. Excuse me, excuse me." Kindness Day is gone.
+- **CORRECTED the same day: a transcript that doesn't contain a word doesn't prove the word is gone.** Tal heard it: *"it says today, you hear that audio"*. My 2.90 s start kept the second half of "to-DAY" (2.92-2.96 s), and Groq's transcript simply didn't report a 40 ms fragment. The fix: cut at the energy dip right before the first wanted word (2.98 s), found on a 20 ms level trace. Check a cut point on the level trace AND by transcription, never the transcription alone.
+- The caption font he mentioned hasn't been sent yet. When it arrives, the selfie stack (`stack-captions.py`) and the film captions (`make-cues.py` / `render-caption.py`) both need re-rendering, and the film captions need the beats re-rendered first: V7's burned-in captions can't change font.
+
+237. **A voiceover with pauses inside a sentence sounds robotic to Tal (2026-11-18).** Survive-series intro at speed 1.16 with
+gap_max/gap_in 0.6: "there was a pause between [without] and [paying] ... there shouldn't be any pauses, it should just flow".
+Rebuilt at speed 1.2, gap_max 0.1, gap_in 0.04. And he cut the hook from four questions (day / week / month / 2 years) to the
+one strongest: "Can I survive 2 years traveling the world with no money? Well, in this series..."
+
+238. **The AI voice mispronounces foreign place names; respell them for the voice only (2026-11-18).** Ban Gioc preview:
+Tal, "the Hajang loop. That's not how you pronounce it correctly, or some other words." ElevenLabs reads Vietnamese
+spelling as English ("Ha Giang" -> "Ha Jang"). Fix: the text sent to the voice uses a respelling (Ha Giang -> "Ha Zang",
+Ban Gioc -> "Bahn Zock"; northern "gi" is a z sound), the captions keep the real spelling. Before sending any VO reel,
+transcribe the voice track and compare it word by word with the script: a place name or word that comes back different
+is the same defect. Applies to every non-English name in a voiceover, not only Vietnamese.
+
+    **The check has to use a SMALL model (2026-11-20, control-tested).** Groq whisper-large-v3 knows "Ha Giang" and
+    writes it correctly even when the voice says "Hajang", so it passed the take Tal rejected. The local whisper.cpp
+    `ggml-base.en.bin` (`~/.cache/video-studio/whisper.cpp/main.exe -m ggml-base.en.bin -f x.wav -nt`) writes what it
+    hears: the rejected Ban Gioc take came back "Hijang loop", the fixed one "Ha Jung Loop". Run base.en on the voice
+    track; a name spelled like an English mash-up ("Hajjang", "humong") is the defect. Audit of the older Vietnam reels
+    the same day: the Ha Giang guide says "Hajjang" twice, Hung says "humong" (Hmong is "Mong"); "Kaobang" for Cao Bang
+    is right.
+
+## 236. Local footage through tidy_beats + phrase-captions (2026-11-20)
+
+- `tidy_beats.py` found transcripts by the first 8 characters of the clip id. Frame.io uuids are unique there; local
+  ids all start `local-...`, so it silently read ANOTHER clip's words ("Yogyakarta", "Bali" on a Nigeria take) and
+  moved every boundary to them. Fixed: exact id first, and `src()` falls back to `local-sources.json` (local clips
+  have no proxy). Always read tidy's printed words: they must be words from THIS clip.
+- `phrase-captions.py` lays 1080-wide caption art on the RAW film and shrinks at the end. A RAW built with
+  `build-edit --preview` is already 540x960, so every caption landed below the frame and the end card was cut off at
+  both sides - the render ran clean and showed nothing. Build the RAW full size; `phrase-captions <slug> preview`
+  makes the small copy.
+- Run `tools/align-cache.py <ids>` before cutting a local clip: Groq's word times are loose, and both tidy and the
+  caption snap read the aligned ones.
+- tidy's out-point can keep a stray next word ("I lost him and", "Israel. By"): pin those beats with `keep=True`.
+
+## 237. A --preview build under phrase-captions = a video with no captions, sent to Tal (2026-11-20)
+INST V7 (the re-order): `build-edit.mjs inst-polaroid --preview` made a 540x960 RAW, then `phrase-captions.py
+inst-polaroid preview` placed every caption for a 1080x1920 frame (y ~1267) - all of them below the bottom edge.
+Only the end text (y 190) showed. selfreview passed the cuts, a contact sheet was looked at, and still nobody
+noticed the captions were missing; Tal did: *"u didnt have captions, or anything"*. Lesson 236 already said
+"build the RAW full size" - it was not read before the render.
+- Fixed in the script: `phrase-captions.py` now exits unless the film is exactly 1080x1920.
+- Never pass `--preview` to build-edit when captions go on afterwards. The small copy comes from
+  `phrase-captions <slug> preview`.
+- On a contact sheet, CHECK THAT A CAPTION IS VISIBLE in the frames where someone is speaking, not just the order.
+
+## 237. Street POV look: yellow captions + "POV: MEETING A ..." title (2026-11-20)
+
+Tal, showing his own reel "POV: MEETING A CHRISTIAN ✝️ FROM JAPAN 🇯🇵 IN ISRAEL 🇮🇱": *"need a title card like this"* and
+*"captions should be yellow"*, for all the POV street-stop videos.
+- Title: `"titleStyle": "pill", "titleY": 260, "titleSize": 64, "titleHold": 8` with the emoji in the text
+  (`make-title.py` draws flags itself - PIL cannot shape a flag pair). Write the emoji as `✡️` /
+  `\U0001F1EE\U0001F1F1` escapes in make-edit.py: a heredoc that expands them put a raw newline in the string.
+- Captions: classic layout with `"capColor": [255, 222, 0], "capCaps": true` - yellow, ALL CAPS, black outline.
+- No logo (the 2026-11-17 rule for these street videos still stands).
+
+## 238. Fast words were silently deleted from captions (2026-11-20)
+iCloud POV walk-ups, matching his reference Df0i--RRLjG. The rendered list showed "NO" for "No, I'm a Christian" and
+"NAH" for "Nah, we don't want war" - the identity line and the peace line, gone - and selfreview still said
+"0 flagged" (it only checks the captions that ARE shown). WhisperX packs fast speech tight, and `build-edit.mjs`
+deleted words in two places:
+- the "collision" rule dropped any caption starting < 0.12 s after the previous one (meant for duplicate overlapping
+  Groq segments). "No," and "I'm a Christian" start 0.11 s apart WITHOUT overlapping. Now: a non-overlapping line is
+  JOINED to the previous one; only a true overlap is dropped.
+- after `holdCaptions`, any line under 0.2 s was filtered out; a short line merges only while the total stays under
+  `captionMaxWords`, so "And I" + "wish more people" (5 > 4) was deleted. Now it is joined to its neighbour.
+`test-caption-timing.mjs` (0 0 0) and `test-caption-hold.mjs` (ALL PASS) still pass after both changes.
+- **New gate: `system/projects/icloud-pov/capcheck.py <slug>`** - every word of every beat's text must appear in that
+  beat's rendered captions (selfreview section 2b). Control-tested on the broken render: it named exactly the two lost
+  lines. Use it on any street-caption build; "0 flagged" does not catch a missing caption.
+- With the street style use `"captionMaxWords": 4` (st-uganda does), not 2: the look stays mostly 2 words.
+- A run-on transcript segment with no punctuation ("...i can feel safe wait so you feel safe in israel") makes a
+  caption that mixes his answer with Tal's question ("SAFE WAIT SO"). Split the beat at the speaker change.
+
+## 238. INST re-render dropped the photo pop-ups - the chain has THREE steps (2026-11-20)
+Tal on INST V7: *"Why did you change I like how the picture pops up"*. Nothing was changed on purpose: the re-render
+ran build-edit + phrase-captions and stopped, so the flash, shutter and printed photo never went on. The full
+INST chain is `build-edit.mjs` -> `phrase-captions.py` -> `polaroid-fx.py <slug> <_CAP.mp4> <_FINAL.mp4>`; the
+make-edit.py header and the edit's `pop` fields say so - read them before re-rendering an approved video.
+- polaroid-fx placed the pops from the beats_* folder, which had been cleaned up. It now falls back to
+  BUILD-LOG.json's lengths scaled to the film (V7: 176.263 -> 176.367 s, flashes within a frame of each cut).
+- Before calling a re-render the same as the approved one, compare a contact sheet of BOTH for every effect,
+  caption and card - not only the order that was asked for.
+
+## 238. Karaoke captions replace the plain yellow ones (2026-11-20)
+
+Same day as 237: Tal sent his reel Df8FR3ro9e5, *"Make captions like this!!!"*. Street-stop POV cuts now use
+`"captionStyle": "karaoke"` (one caps line, the spoken word yellow) - spec in formats/pov-meta-glasses.md section 6.
+237's all-yellow `capCaps` look is superseded for these cuts; the POV title box from 237 stays.
+
+## 239. The POV title is a STATEMENT about the person, not "POV: MEETING A ..." (2026-11-20)
+Tal, on the six iCloud walk-ups, sending a screenshot of his own posted reel of the same Ghana/Jamaica man (1M views):
+*"Look at the title card!"* His card reads **"HE IS FROM JAMAICA 🇯🇲 AND GHANA 🇬🇭 / AND LIVES IN ISRAEL 🇮🇱"**. I had
+copied the Japan reel's "POV: MEETING A CHRISTIAN ✝️ / BORN IN ISRAEL 🇮🇱" onto all six.
+- Title = what the person IS, in their own facts, flags after each country: "HE IS FROM NIGERIA 🇳🇬 / AND LIVES IN
+  ISRAEL 🇮🇱", "SHE IS MUSLIM ☪️ AND HER / BEST FRIEND IS A RELIGIOUS JEW ✡️". Only facts said on camera.
+- Measured on the screenshot (`assets/references/title-card-jamaica-ghana-2026-11-20/`): white rounded box ~0.78 of
+  the width, top edge ~161 px on 1080x1920, two lines, a rounder geometric bold than Arial -> `"titleFont":
+  "montserrat"` (make-title.py, Montserrat Bold; side-by-side with his card picked it over Arial). Flags drawn:
+  GH added (with LB, IN, DE the same day).
+- **The same screenshot shows that footage was already posted.** The iCloud "PPL ON STREET" album is not unedited
+  footage by definition: before cutting a clip from it, check his posted reels for the same person.
+- His posted cut also had bigger captions at mid-frame (~0.48 H, cap height ~60 px) than the Japan reel (~0.67 H).
+  Not changed: he pointed at the title only.
+- Same day: `"titleSize": 44` for every one of these cards, so a short title is not bigger than a long one (his card's
+  letters measure ~42-44 at our scale). `make-title.py` had a gap after every emoji (the flag slot was reserved at
+  1.5x size but drawn at 1.17x; colour emoji advanced by their font box): both now advance by what is drawn.
+
+## 240. The POV street cuts DO get the Social Accords logo, small, above the title (2026-11-21)
+
+Tal, on the eight iCloud POV videos: *"put it into frame io so I can add comments on a timeline - u need social accords logo on top right"*. This reverses the 2026-11-17 "no logo" choice for these POV walk-ups (that choice was for the FOR MONTANA street/kindness batch).
+
+The default stamp (260 px wide, y 96) sat ON the pill title, whose box starts at y~161 at titleY 130. Measured on a still. Fix: `stamp-logo.py ... --width 170 --y 40` (new `--y` flag), which clears the pill. Look at a top-of-frame still after every stamp on a titled video. For review where he wants to comment, upload to `SHOT IN ISRAEL/FINAL VIDEOS/TO REVIEW`.
+
+Same day, after seeing it: *"Move title card lower and logo lower"*. The POV pill title now sits at `titleY` 260 (box top ~y 291), and the logo at `--width 170 --y 190`, just above it. The top ~250 px is too high for both: that is where the phone's own top UI sits.
+
+## 241
+
+Kids gift montage after Dfu49J7I_P2 (`system/projects/kids-hate-the-world`). The first cut mixed dancing, hopscotch and a kid on his shoulders with two food shots. Tal: *"Use the shots of me giving them food."*
+
+**What was wrong:** the reference is about GIVING. Every shot is a gift changing hands. "Wholesome moments with kids" read as any joyful moment, so play shots filled the reel, and the act that makes it a giving video got diluted.
+
+**What to do:** copy the reference's ACTION, not just its mood.
+- If the reference shows giving, every shot shows something being handed over.
+- Sources: IMG_7233 (428 s, Zimbabwe 2025-04-22) holds nine distinct food handouts, at 46, 122, 140, 160, 208.5, 250, 308, 335 and 384 s.
+- Play shots stay in the drawer for a different reel.
+
+Same reel, v3. Tal: *"and the captions should come up railed"*, read as "right away" (voice-to-text). The quote now types on from frame 0 at 30 characters/s and is complete by ~3 s. Before, it started at 1.8 s at the reference's 14 characters/s and wasn't finished until ~9 s. On a 28 s reel, his words beat the reference's pace: a viewer who scrolls at 3 s should already have read the line.
+
+
+**CORRECTED the same day.** Tal: *"I mean, just the first shot, you could use that, and then you can use all the [other ones] from all over the world ... some stuff in the Philippines with kids and all over."* The note above over-read him.
+- He wanted the FOOD shot as the OPENER only.
+- The rest is kids from MANY countries, like a world montage.
+
+**The real lesson:** ask what a short correction applies to (one shot or the whole reel) before rebuilding everything around it. The country spread was the point of "from all over the world", and building on one Zimbabwe day was the deeper miss. Transcript search found kids only where someone said "kids", so it missed the Philippines entirely. Find kids moments by LOOKING at frames, country by country.
+Same day: the A: drive dropped off when the laptop restarted, and I stopped the kids search to ask Tal to reconnect it. Tal: *"the drive is back but u could have used frame io"*. All of THE SIDE QUESTER is on Frame.io, one folder per country. When A: is missing, fall back to Frame.io (`frameio-discover.mjs` proxies, `fetch-hq.mjs` for only the spans used) instead of waiting on him.
+
+Kids reel v4 notes from Tal (2026-11-21):
+- **Jamaica:** use the high-five where his hand is actually TOUCHED, not the attempt he misses. Check the contact frame, not just the moment of the lift.
+- **Cut:** the Vietnam arm-flexing shot ("that's not good") and the Mauritania street football ("not so good").
+- **Keep:** the Laos boy on his shoulders and Zakary (Jordan) laughing.
+- **What he wants more of:** "shots of actually helping people and giving out supplies, like Cuba or Jamaica". His kids reel is about GIVING. Play is a supporting beat, not the spine.
+- **The subagent's call was wrong:** it skipped Cuba C0233 (boys being handed items) and Jamaica's relief footage as "pity risk", but Tal wants exactly those. Show the gift and the faces, keep it warm, and leave out damage and despair.
+
+Kids reel v5 (2026-11-22). Tal: *"This video is shit honestly ... some shots there just didn't make sense."*
+- **Out:** the Cuba grandmother sitting and looking up, and the Cuba receiving shots.
+- **In:** the Jamaica man with his light, the Laos boy on his shoulders, and the Jamaica high-five.
+
+**Cause:** the 9:16 crop of a 16:9 Sony shot kept the receiver's FACE but cut out the hand and the gift. A face with no context, out of a story, reads as a random stranger.
+
+**Rule for montage giving shots:** the gift and the hand handing it over must be IN the vertical frame, then the reaction. Check the CROPPED frame, not the source. If the handover and the face can't both fit in 9:16, the shot doesn't belong in a fast montage.
+
+## 242. "I moved to Israel because" opens the Israel VO; countries get their flags; one-word captions were being dropped (2026-11-22)
+
+`system/projects/vo-israel-jew-quit`. v1 opened "I spent two years traveling the world as a Jew. And I quit." Tal: *"I moved to Israel. Start the hook. I moved to Israel because after traveling through Egypt, Jordan... all the countries, put the flags, like, jump there with no money by creating content for businesses and hitchhiking to get around. I had to pretend who I really was. I had to hide. Then you're gonna tell the story, kind of like the reference... There's other hitchhiking stuff with the Risky Reg and the Dead Sea, like Welcome to the Lowest Point on Earth."*
+- **Hook = the decision**, as his own DUGKCA7jDwC opens: "I moved to Israel because...". Then his credentials (over 60 countries, no money, content for businesses, hitchhiking), with a FLAG on each country name. Only then the cost ("I had to hide who I really was"), then the story.
+- **His own live lines beat VO lines:** his Dead Sea vlog line ("Welcome to the lowest point on earth. This is the Dead Sea in Israel") goes in as a sync insert. That camera recorded sideways: `"rot": "transpose=2"` on the insert's shot.
+- **Never add a country he didn't say with footage behind it** ("Syria, whatever" was not a list to copy; on the Israel page it would also read political).
+- **Builder bug, fixed:** `vo_build4.py`'s `nocaps` filter dropped EVERY caption under 6 frames, anywhere in the reel, not just under the graphic. With `cap_words: 1` that was half the captions (154 -> 76). A cue clear of the graphic is now kept whole (backup `.bak-nocapsdrop`). Check the cue count against the word count after any one-word build.
+- **Country lists said back to back** come out at about 0.45 s a name, and the builder refuses shots under 0.6 s. Use `breaths` of 0.25-0.3 s before the names: it gives each flag a beat.
+
+## 243. Tal's own Israel travel reels are TAL STUDIOS, not Social Accords (2026-11-22)
+
+Tal, as the five approved Israel reels (the "I moved to Israel because" VO and four Risky Regg vlog reels) were uploading to `SOCIAL ACCORDS / SHOT IN ISRAEL / FINAL VIDEOS / TO REVIEW`: *"These videos are not Social Accords. These videos are Tal Studios."* One had landed; it was deleted (logged in `A:/CLAUDE WORK/guide/_deleted.log`) and all five went to `TAL STUDIOS / FINAL VIDEOS!`, verified same bytes and transcoded.
+
+**Cause:** "shot in Israel" was read as "Social Accords". Social Accords is the client's page (the POV street interviews); his own travel/vlog content belongs to TAL STUDIOS (or THE SIDE QUESTER for other countries).
+**Rule:** pick the Frame.io PROJECT by whose content it is, not by where it was filmed; when a reel is his own travel or vlog content and the destination is not stated, ask. Two path facts found on the way: `SHOT IN ISRAEL / FINAL VIDEOS / EDITED BY CLAUDE` no longer exists, and `--folder` must start below the project name (the resolver matches the project's own folders, so "SOCIAL ACCORDS / ..." never resolves).
+
+## 244. Social Accords story carousels: REAL photos of the real person, credited, never AI (2026-11-23)
+
+Tal, on the Nissim Black / Yehudah Pryce / Mubin Shaikh carousels another tool made: *"use real pictures from online... Don't AI generate random pictures"*, *"you see how I chose real pictures? ... it literally wrote the source on the bottom."* Those drafts (zip folders named `*_AI`) had AI-made faces that changed from slide to slide, credited to real outlets ("PHOTO: TABLET MAGAZINE", "ASH.COM"), plus a "this was him" arrow onto a photo nobody had identified as Mubin.
+
+**Rule:** every slide photo is a real photo whose source page names the person; every slide a different photo; credit line names the outlet/photographer (+ licence for Commons); a fake photo with a real outlet's credit is the worst case, worse than no photo. Facts carry a URL in the carousel's SOURCES.md.
+**Tooling:** `system/scripts/make-accords-carousel.py <spec.json>` renders the house design (real brand logo from `assets/brand/social-accords-logo.png` top-left, yellow kicker, bracketed yellow words, credit bottom-left, SWIPE bottom-right, big Anton closer, HUMANITY OVER HATE). One headless-Chrome launch per carousel with its own `--user-data-dir` - without it Chrome attaches to Tal's open browser and hangs. Research brief for agents: `system/projects/carousels/BRIEF.md`. Wikimedia 429s after ~5 originals from one IP - use `iiurlwidth` thumbs, pace them, never spoof a user-agent.
+
+## 245. The carousel model is HIS OWN published post, not the account he pointed at for "inspo" (2026-11-23)
+
+I copied @jewishbusinessreport's devices (Swipe to read more, number badges, follow CTA) and swapped his text logo for the gold PNG. Tal: *"nah bro ... you need to do it from what I told you"* + his own Frank Meeink carousel. **Rule:** when he shows his own published post, that IS the format - match it exactly (text logo, 1/8 pill, two-line white/yellow headline, 50-word paragraph, honest photo note, 8 slides); outside accounts are only for storytelling ideas. Renderer rebuilt to the Meeink look; `formats/accords-story-carousel.md`.
+
+## 246. Carousel notes from the first big batch (2026-11-23)
+
+- **Cover title = the shock, short:** "Gang member. 24 years in prison. [Now a Hasidic Jew]", "Born a Muslim in Pakistan. [Now she stands up for Jews]". Avoid "Israel" on the cover. Every headline must make literal sense ("From a market to Yad Vashem" didn't).
+- **Less text:** 20-30 words per slide, about @meaningfulminute's amount, a bit under the Frank post.
+- **Never the same picture twice, even as two files** (Anila Ali had one Western Wall shot on slides 1 and 2). `make-accords-carousel.py` now refuses near-identical photos by difference hash (<40/256 bits).
+- **Say it the way he says it, but only as far as the sources go:** Ramin Parsa's torture at 16 came before his conversion, so the cover says "Persecuted as a Christian in Iran", not "tortured for being a Christian".
+- **Delivery:** `node system/scripts/frameio-upload-carousels.mjs <slug>... [--replace]` -> `SHOT IN ISRAEL / FINAL VIDEOS / FOR MONTANA TO REVIEW / CAROUSEL / <NAME>/` with every slide + `<NAME> - REVIEW.jpg` (all slides on one sheet). `--replace` uploads the new file, then deletes the old one of the same name.
+- **Wikimedia 429s** for hours when several agents pull at once - run photo-heavy research agents a few at a time.
+
+## 247. Carousel headlines are complete sentences; no slide counter (2026-11-23)
+
+Tal on "Gang member. 24 years in prison. Now a Hasidic Jew.": *"That doesn't make sense ... it has to be complete sentences. That's a rule."* -> "He was a gang member sentenced to 24 years in prison. Now he is a Hasidic Jew." Every head on every slide, covers first. Also: *"we don't need on the top right 3 out of 6 ... take those out"* - the renderer no longer draws the 1/8 pill or the "08 / 08" on the closer. Both are in BRIEF.md.
+
+## 248. Frame.io carousel files are named 1, 2, 3 (2026-11-23)
+
+Tal: *"title the carousel post like 1, 2. That should just be the title."* Each person's folder under CAROUSEL now holds `1.png`, `2.png`... in posting order plus `REVIEW.jpg` (all slides on one sheet). `frameio-upload-carousels.mjs --replace` uploads the new set, verifies it, then deletes every stale file in that folder (old "NAME - 01.png" names, slides a carousel no longer has). He also caught the old uploads still carrying the 1/6 counter and Arno's two near-identical studio portraits - re-render and replace after every template change, never leave a superseded version up.
+
+## 249. Never an empty or black screen; the build refuses a missing picture (2026-11-23)
+
+Tal, after the first Dalia Ziada story draft: *"make sure they're super engaging. There's never anything empty on the screen, like empty black or whatever."*
+
+**What happened:** two photos (Cairo University, Tahrir 2011) were downloaded into `raw/` AFTER `ai-story-kit/new.sh` had copied `raw/` into `v1/photos/`. PLAN named them, the engine wrote `<img>` tags for files that did not exist, and the render showed 5.3s and 4.4s of black. A plain black text card ("then came OCTOBER 7") also reads as empty black.
+
+**Fixed in the pipeline:**
+- `engine.py` now refuses to build if any photo in PLAN is missing from `photos/`.
+- `ai-story-kit/blackcheck.sh <render>` exits 1 on any black stretch of 0.2s or more (except the last second). Control-tested: on the faulty draft it found all three stretches.
+- Run it on every render before it is sent.
+
+**Rule:** every second carries a picture, and a card with words sits over a photo, not over flat black. Photos added after `new.sh` are resized into `v1/photos/` by hand.
+
+**Same day, Mosab, and blackcheck did NOT catch it:** the `tall` interview window (`engine.py` CSS) ended at y=1546, leaving a 374 px band of the blurred clip under it. His suit is black, so the band read as an empty black bar under every interview shot. blackcheck.sh passed because only whole frames count as black. The window now runs to the bottom of the frame (height 1590). **Look at a contact sheet for dark bands as well as running blackcheck:** a passing blackcheck only means no frame is entirely black.
+
+Same day, will.i.am: the agent-built story still had a `card:#0b0b0d` ("the chorus") and blackcheck caught 1.4 s of black at 40.9 s. engine.py now refuses any `card:`/`count:` background darker than luma 70 (`_no_dark`; control-tested: #0b0b0d and #222 stop, #efe8dc and #FACC27 pass). Replaced with an illustration + `title:`.
+
+## 250. Build in a reference's style only after studying the reference and its account (2026-11-23)
+
+Tal, after Dalia, Mosab, Imam, will.i.am and Faiq: *"I feel like you're doing a bad job at editing videos. Whenever I send you a video that I want you to edit the same style, analyze everything according to it ... then look at other videos in every account I sent you."*
+
+**Cause:** the five stories were cut on our own ai-story engine, not on the reels he named. Three things went wrong:
+- The will.i.am script says "Tal's reference reel DdEZKTRANsk was not used".
+- The Mosab, Faiq and Lebanon reference reels were never downloaded.
+- `podcast-clip.md` had already measured DiploAct as "cropped full-bleed to 9:16, no blur fill, no letterbox, small sentence-case captions". Our builds still letterbox the A-roll under a 330 px dark band and use big bold caps.
+
+The measurement existed, and the build did not read it.
+
+**Rule:** before any build "in the style of" a reference:
+1. Download the reference and 3-6 more reels from its account.
+2. Study every dimension in `assets/references/podcast-refs-2026-11-23/STUDY-BRIEF.md`: story, A-roll, B-roll with words-to-picture, graphics, captions and how they appear, animation, music, SFX, pacing.
+3. Write the findings into the format file.
+4. After the render, put our contact sheet next to theirs and go item by item before sending.
+
+## 250. Speech is cleaned by default now, with DPDFNet; ffmpeg's adeclip does not fix over-gained audio (2026-11-23)
+
+Tal: *"send five agents on a research to find the best free software that reduces background sound and fixes your voice in post ... I have a couple of videos that the gain was too high"*, then *"whatever u think is best"*.
+
+**The gap it closed:** his 2026-11-02 rule (reduce wind and background while people speak) was in CLAUDE.md, but `build-edit.mjs` still defaulted to raw audio from the 2026-10-21 rule, so a cut was only cleaned if the edit remembered `"denoise"`. Now every beat is cleaned at 12 dB unless the edit says `"denoise": 0`.
+
+**Why DPDFNet** (Ceva, Apache-2.0, CPU ONNX, successor to DeepFilterNet). Measured on a Risky Regg roadside clip (`DJI_20260901181108_0562_D`, 49 s), with the words re-transcribed by Groq large-v3 and compared to the original transcript:
+
+| version | speech | between words | words heard (of 173) |
+|---|---|---|---|
+| untouched | -19.0 | -30.8 dB | 171 |
+| DeepFilterNet -a 10 (old house) | -19.7 | -35.3 dB | 169 |
+| **DPDFNet, limit 12 dB** | -20.1 | **-40.6 dB** | 170 |
+| DPDFNet, limit 20 dB | -20.3 | -45.7 dB | 168 |
+| ffmpeg highpass + afftdn | -20.3 | -39.5 dB | 171 |
+
+Then inside the builder on two beats of muslim-message (Arabic): quiet moments -35.8 -> -45.5 dB, speech -15.1 -> -15.3 dB, and the transcriber caught MORE of the Arabic in the cleaned version. Judged by numbers only, not yet by Tal's ear; an A/B mp3 is in `system/projects/voice-test/`.
+
+**Machine facts:** the packaged `dpdfnet` CLI re-optimises its ONNX graph on every start (about 11 s per beat). `scripts/dpdfnet-clean.py` saves the optimised graph once (`~/AppData/Local/dpdfnet/models/*.optimized.onnx`) and its output matches the CLI to 1 LSB; startup is ~3 s, then about real time. It lives in `system/tools/venv-dpdfnet` so its numpy/onnxruntime never touch the main Python. A DPDFNet failure on a beat falls back to DeepFilterNet and prints why.
+
+**Over-gained audio:** a level that is only too high is fixed by turning it down. Hard-clipped audio is not: ffmpeg `adeclip` was control-tested by overloading a clean clip +6 and +10 dB, and the "repaired" file scored the same SNR against the clean original as the broken one (23.9 vs 23.7, 13.6 vs 13.5 dB). Do not rely on adeclip. Measure clipping first (share of samples at full scale) before choosing a fix.
+
+**Rejected by the research:** Resemble Enhance (pins torch 2.1.1 + deepspeed, breaks on Python 3.12 Windows), ClearerVoice (heavy pinned stack; kept as a second opinion), audio-separator/Bandit (separation, for music under speech, not wind), Adobe Podcast (web-only, account, no batch).
+
+**VoiceFixer, tested and REJECTED (same day).** On 20 s of that clip overloaded +10 dB, transcribed by Groq against the clean original: turning it down kept 61/64 words (log-mel distance from clean 0.41); VoiceFixer mode 0 kept 36/64 (1.63), mode 1 38/64 (1.51). It re-synthesises the voice and loses words, and it ran at 8x slower than real time on CPU. Its installer also needs `wget` on Windows and silently left a half-downloaded checkpoint (vf.ckpt 228 of 489 MB) that fails as "failed finding central directory". Removed from the laptop.
+
+**Validate the meter (LESSONS 53 again):** a loudness scan that folded stereo to mono with `-ac 1` reported dozens of renders peaking +1.5 to +5.7 dB "over full scale". ffmpeg's stereo downmix adds up to +3 dB when the two channels agree, so the reading was the instrument, not the files. Measure peaks on the real channels with `ebur128=peak=true`.
+
+## 251
+**"Transcribe my clips" means transcribe, not edit.** 2026-11-23, SERIES UPLOAD (18 Sony clips): Tal asked how to transcribe his clips, then pointed at the folder ("C0062 is the voiceover, the rest are on-camera shots ... choose the best one ... use Groq to transcribe it"). I transcribed it, then also picked takes and cut and rendered a 64 s video. Tal: *"I don't know why you edited this video. I just asked you to transcribe the clips."* When the request is a transcription, deliver the transcripts (and, if he says "choose the best one", which take is best per line), then stop. Cut nothing until he says edit / make the video.
+
+## 251. A multi-piece cut must be frame-exact, or every overlay drifts (2026-11-23)
+
+The first podcast.py build cut 14 pieces with `-ss/-t` and `fps=30`. Each piece rounded up to a whole frame, so cut.mp4 ran 67.10 s against the computed 66.64 s. By 0:35 the photos landed 0.2 s late, and Dr. Phil's own "NOT GOING ANYWHERE" box showed through for a moment.
+
+**Fix:** pieces are rounded to whole frames and trimmed with `trim`/`atrim`. The engine also refuses to build when cut.mp4 differs from the sum of its pieces by more than 0.05 s.
+
+Same day: a stale index.html reached a render because the engine stopped on a 3 ms rounding edge and the render ran anyway. **Rule:** chain the build and the render with `&&`, never `;`.
+
+## 252. B-roll must make sense ON THE WORD, and places get a map or real footage of the place (2026-11-23)
+
+Tal on the five podcast/story drafts, timestamp by timestamp:
+- **Dr. Phil:** a full-screen photo of him as a kid while he speaks, and the show's own animated B/W photo left uncovered ("5 s, it doesn't make sense, it's just a black and white picture of him"). The 46 s photo was blurry ("just another good picture of him"). For "as that boy": *"put a little picture"*. For "which side of history": *"left side hate and violence, right side light and hope"*. For "Texas and Oklahoma ... the block": *"a map animation"*, **with the place NAMES written on the map**. For "the expulsions": *"show some shots for those"*.
+- **will.i.am:** *"it should start with him actually speaking and zoom in on him, with SFX, VFX"* (it opened on a photo). 16 s: a street photo under "I need a song" made no sense. 20 s: one dim DJ photo under "I hunted and hunted and hunted".
+- **Imam:** photos cropped off his face at 7-8 s and 31 s (object-position measured wrong: x 9-19 instead of 36-50 on the 1920 frames); the CNN "262" line *"needs to highlight that and be in the middle"*; "June 2018, Plateau State, Nigeria" *"needs to be a map of that"*.
+- **Mosab:** *"Israel is my home -> pop an Israel flag ... When I go to Israel -> a map of Israel, zoom in on Israel."* And the general rule: *"when he says I had a life back in Ramallah, the B-roll you don't want is pictures, just a random street. Put a map animation, or a video or a drone shot of Ramallah."*
+- **Captions:** *"like the way DiploAct popped it up, but more in the middle, in our own font."* Measured afterwards: DiploAct's words do not scale-pop; each appears at once and slides up ~1.25% of the height over 0.25 s (ANALYSIS-diploact-tal.md). "Our own font" = his Oasis of Peace / Dr. Yahunda edits: white sentence-case semibold sans (Inter 600 is the match) for captions, Anton-like heavy condensed caps for title words, the wordmark top right, and his **gold SA logo outro** at the end.
+
+**Rules:**
+1. Every B-roll shot must illustrate the exact word under it. If nothing real fits, use a map, a graphic, a text punch, or a small framed photo, never a random photo.
+2. A place name gets a map that flies in and lights the place in gold WITH ITS NAME ON IT (`system/tools/geomap.py`, kind `geo` in podcast.py, flag `geo:NAME` in engine.py), or real footage of that place (drone/street video), never a generic street still.
+3. A podcast clip opens on the speaker talking, with a punch-in + flash + hit (`OPEN = (zoom, until)` in clip.py). Never open on a still.
+4. A photo of the speaker while he speaks goes in SMALL (kind `inset`: framed photo over a blurred backdrop), never full screen.
+5. Measure the face position on every still before setting object-position, and look at the still.
+6. No cream "wash" flash between shots (podcast.py `WASH` is off by default).
+7. Every video ends on his gold SA outro (`assets/brand/social-accords-outro.mp4`, cut from Oasis.mov 113.80-118.80; `ai-story-kit/append-outro.sh`).
+
+## 253. One stray character in the generated timeline script silently kills every animation (2026-11-23)
+
+A Python comment was pasted inside an f-string in `tools/geomap.py`, so the composition's GSAP script contained `# the slow push...`.
+HyperFrames rendered anyway: no error, no black frames, right length, right loudness. But the script never ran, so the maps never
+zoomed (Dr. Phil's Israel map showed the UK), and no caption ever appeared, because every word starts at opacity 0. Four renders passed
+blackcheck and loudness and were wrong. Caught only by looking at the 1 fps sheet.
+**Fix:** `ai-story-kit/jscheck.mjs` parses every `<script>` in index.html; `queue.sh` refuses to render one that fails. Control-tested
+on the broken file (it fails), then on the fixed ones (they pass). **Rule:** look at the sheet before sending, every time. The
+automatic checks do not see captions.
+
+## 254
+**2026-11-24, Tal on the house-pass batch: "I like how you did for William. You did the title card on top."** The will.i.am V3
+headline (white Anton block pinned at the top for the whole clip: "HOW A JEWISH TOAST / SHAPED 'I GOTTA FEELING'") is a keeper.
+**Rule:** podcast clips get a top `HEADLINE` by default (podcast.py), written as the payoff in under 8 words. The other four in
+that batch went out without one; offer to add it before their trial dates (19-21 Dec).
+Also: Frame.io `FINAL VIDEOS / EDITED AI VIDEOS` no longer exists (FINAL VIDEOS = TO REVIEW, FOR MONTANA TO REVIEW, ariel,
+APPROVED FOR TRIALS, SCHEDULED FOR TRIALS, POSTED, Approved To Post). Booked trials go to SCHEDULED FOR TRIALS, named
+"AI STORY - ..." / "PODCAST CLIP - ..." so they stay findable.
+
+## 255
+**2026-11-24, Tal on AI shots (OpenArt connected + OpenArt skills installed): "wait, don't do anything yet ... first see Blender
+... then this".** He wants Yahunda-style AI shots inside the story videos, as realistic as possible, and the prompts written at
+the level of the seven examples he pasted (`assets/references/openart-prompts-2026-11-24/PROMPT-ANATOMY.md`): format, real camera
++ lens + film stock, realism details, a character lock, a timecoded shot list with moves and transitions, sound, negatives.
+**Cost rule (his words): "use Gemini only Flash, that way it doesn't cost so much. Seedance is expensive."** Default to the cheapest
+Gemini Flash image model; never run Seedance or another video model without his yes. Check the cost before any generation.
+Nothing is generated until he says go.
+
+## 244. Metricool: Frame.io links break, Google Drive works; Supabase is not the default (2026-11-24)
+
+Tal, when two Risky Regg trials were about to go through Supabase: *"It doesn't need to go on Supabase ... Just go directly"*, then *"download it locally and then put it there ... Maybe move it to a Google Drive."* Direct Frame.io failed: Metricool decodes the `%2520` in Frame.io's signed link and the signature breaks (403). Google Drive via rclone worked first time, same bytes, no 50 MB limit and no re-encode. Recipe in memory `metricool-scheduling-flow`. **Rule:** for Metricool use the Drive route; share only the files being booked, and delete them from Drive once Metricool shows its own copy.
+
+## 256
+**2026-11-24, Tal on the explainer batch.**
+- *"For the resort, we probably don't want Blender making the things."* A low-poly Blender diorama of a REAL place reads as a toy
+  and breaks the realism he wants. **Rule:** Blender is for OBJECTS and abstract explainers (an invention on a studio grid, a
+  crowd of figures counting down); real places and real events get real photos or realistic AI recreations, never a 3D diorama.
+  (The Blender 34-planes shot was also dropped: low-poly planes seen from above read as rows of crosses.)
+- Luai's top title "HE WENT TO ISRAEL / AND SAW THE TRUTH" was rejected: *"This guy from Yemen ... was taught to hate Jews."*
+  **Rule:** the HEADLINE names WHO (origin) + the paradox, in his own story's words: "TAUGHT TO HATE JEWS IN YEMEN / THEN HE WENT
+  TO ISRAEL". Never a vague claim like "saw the truth".
+- Frame.io: booked trials go in `FINAL VIDEOS / APPROVED FOR TRIALS` (*"it should be inside the folder approved for trials"*), not
+  SCHEDULED FOR TRIALS. The six moved there the same day.
+
+## 257
+**2026-11-24, found on the Nathan Straus sheet, not by any check:** the big key word "*Macy&rsquo;s" was upper-cased to
+`MACY&RSQUO;S` and printed raw; and a `num:64,000` number was wider than the frame and clipped on both sides. Both passed
+jscheck, blackcheck and loudness. **Fix:** both engines now lower-case HTML entities after upper-casing a key word; a long number
+goes in a `title:` (two lines) instead of `num:`. Also on Al Samawi: a Zoom bite flipped to the HOST for its last 0.5 s; cover a
+bite's tail with a photo whenever the source is a call. **Rule:** the 1 fps sheet is the only check that sees these. Look at it.
+
+## 258
+**2026-11-24, found on the Elizabeth Taylor and Save a Child's Heart sheets, not by any check:**
+- A `geo` map showed a **black band under the map** (Egypt, Uganda). The camera frames 720 px above the place and 1200 px below
+  it, and the story's `box` ended before that. blackcheck did not flag it, because most of the frame still had a picture.
+- `num:8,500+` was wider than the frame again (LESSONS 257 said "use title:", and agents still reach for `num:`).
+
+**Fix, in the tools, not the stories:**
+- `system/tools/geomap.py` grows the box to cover both camera views, and grows the picture with it so the landing view stays sharp.
+  A `_key.txt` beside each cached map forces a redraw when the box changes; a picture drawn for another box sits in the wrong place.
+- `engine.py` sizes every `num:` to fit 960 px (330 px for "18", 199 px for "$30,000+").
+
+**Rule:** a rebuild of a story with bites must not re-time them. `engine.py` re-transcribes `words.json` only when story.py is newer
+than voice.wav. So after a story.py edit, re-apply any hand-fixed bite timings (SACH: `fix_b3_words.py`). Compare words.json before
+and after.
+
+## 259
+**Tal, 2026-11-24, on Zar & Tova V1:** *"take out the top 30k and bottom 30k."* The same figure was on screen twice at once: a gold
+`num:$30,000+` at the top and the big Anton key word "$30,000" under it (and the figure had no public source). Both are removed;
+the narrator still says it, so it shows only as the small caption line.
+**Rule:** one number, one place. When a shot has `num:`, the caption must not also make that number the big key word (no `*`).
+Agents did this on several stories in this batch (669 + "669 CHILDREN", 8,500+ + "8,500 CHILDREN"), so check for it on every sheet.
+And a figure with no public source never gets a big on-screen treatment.
+Also on this video: delogo over burned-in TikTok captions leaves vertical streaks that read as a glitch. A feathered gaussian blur
+(`gblur=sigma=40` on a cropped band, alpha fading over 45 px, overlaid back) reads as soft focus instead. See D87 in
+`system/projects/ai-story-zar-tova/v1/story.py`.
+
+## 260
+**Tal, 2026-11-24, watching the AI-story batch:** *"social accords logo top right obv."* The logo sat top right as it should, but
+its white THE / SOCIAL lines vanished on bright photos (Elizabeth Taylor's white-background portrait: only ACCORDS read).
+**Fix:** `ai-story-kit/base.css` `.wordmark` now has a firm two-layer shadow (0 0 3px 90% black + 0 2px 14px 75%). Every story built
+after this picks it up. **Rule:** on the contact sheet, check that the logo reads in the first frame and on every bright picture.
+Also from Tal on Zar & Tova: an unsourced figure comes out of the voice too, not only off the screen ("fix it for both").
+
+## 261
+**Tal, 2026-11-24, on Zar & Tova V1:** *"never use the same picture ... I saw you use the same picture on 24 seconds, and then use it
+on 45 seconds ... it'd be way better if you zoomed in, like I'm a Muslim, I'm a Jew ... 45 seconds, the ten sentence, why is there
+just a random picture? ... 26 seconds, it's cut out ... You got to review these shots before you give them to me."*
+**Rules:**
+- **A picture (photo or clip) appears ONCE.** Allowed exceptions: a back-to-back punch-in on the same beat; the same speaker's bite
+  resuming after a cutaway inside that bite; and the final callback, which must be a tight zoom (z1.5+) on a different part of
+  the frame (his example: "A Muslim" punches in on Zar, "A Jew" on Tova). Check with `scratchpad/repeats2.py`-style listing of PLAN
+  in timeline order before rendering.
+- **A website screenshot is not a picture of the noun.** "Ten girls accepted to schools abroad" needs girls with suitcases, not the
+  foundation's stats page.
+- **A bite cut must land in silence.** Zar's "anything" was cut 40 ms before its end (95.32; the word ends 95.36, "because" starts
+  95.42). Measure RMS every 20 ms around every bite edge; whisper word ends are not precise enough, and a re-transcription that
+  "hears" the next word ("because") is the tell.
+- The 1 fps sheet I looked at showed all of this (same photo at 22 s and 48 s); I passed it. Look for repeats on the sheet on purpose.
+
+## 262
+**Tal, 2026-11-24, on Zar & Tova and Save a Child's Heart:** *"you zoomed in way too much, so it messed it up"* (the girl's TikTok was
+cropped 1.7x to hide its overlays, cutting her face) and *"you say 8,500 children, but it's written both times ... don't put it in
+the top, put it in the middle, but a bit smaller."* Then, on the uncropped TikTok frame with its own headline box: *"just use that
+full frame."*
+**Rules:**
+- Do not crop a 9:16 source to hide its overlays when the crop cuts the face. Use the full frame; his own boxes are fine.
+- A number is on screen ONCE. `num:` now sits in the middle (top 640 px, max 230 px) and `engine.py` drops any caption phrase with
+  a digit or a number word while a `num:` shot is up (NUMSHOT/NUMWORD).
+
+## 263
+**Tal, 2026-11-24, on the AI-story batch:** *"you have something called script writing ... you should know how to write scripts like
+this guy ... right now you're not doing the script writing. For the Afghanistan, you should start it better: This was the last Jew
+in Afghanistan. He was almost killed because of his religion. And this is his story."* And: *"You can generate AI shots or videos
+... Google Veo."*
+**Rules:**
+- Every AI-story script is written with `skills/toolbox/tal-scriptwriting/SKILL.md` (the playbook, hook library, skeleton E):
+  the hook tells the whole arc in one or two lines, then "This is his/her story." A fact-only opener ("In a country of 36
+  million people...") is not a hook. Check the hook claim against the sources (Simintov: "jailed and abused several times by
+  Taliban militants" is sourced; "almost killed" is not, so it says jailed and beaten).
+- Changing only the opening: `ai-story-kit/rescript.py <segs>` re-voices those segments and keeps every other segment's word
+  timings (hand-fixed bites survive).
+- AI motion: Veo 3.1 image2video, 720p, 4 s, 9:16, no audio, mode lite = 80 credits (cheaper than Gemini Omni Flash, 115).
+  Make the still first, check it, then animate. CHECK EVERY FRAME: the Sugihara train-window clip turned the hand into a man
+  leaning out with his face showing; a fake face on a real person, so it was not used.
+- A V shot longer than its source clip freezes on the last frame: `scratchpad verify_story.py` lists SHORT CLIP; fix any over 0.4 s.
+
+## 264
+**2026-11-25: no more collage illustrations in the AI stories: realistic OpenArt shots.** Tal, on Dalia and Mosab: *"we don't
+need the collage style now, with OpenArt you make it better."* Dalia and Mosab (built 2026-11-23) were the last stories still on
+the old look: Agnes `gen.py` paper-collage pictures, no `LOOK = "deploy"` (so not the Anton gold-shadow captions), a shared music
+bed, 4-5 repeated pictures each, and an opening that did not tell the story. Anything missing a picture now gets a **Nano Banana 2
+still** (OpenArt, 9:16, 1K, "a still frame from real filmed footage, not CGI: ARRI Alexa 35 ... Kodak Vision3 grain", hands and
+backs only, never a face standing in for a real person), animated with Veo 3.1 lite only where motion helps. `gen.py` / GENSTYLE
+collage is retired for stories. When a story is upgraded, check ALL of: `LOOK = "deploy"`, hook = the arc + "this is his/her
+story" (rescript.py), `repeats2.py` clean, `pickmusic.py` own track, `verify_story.py` no SHORT CLIP.
+
+## 265
+**2026-11-25: a named PLACE gets a moving shot, and objects POP on screen (Abraham's Daughters).** Tal, on Mosab: *"When he says I
+grew up in Ramallah ... a drone shot or a video of Ramallah"* — not a still photo of an alley. And on the Abraham's Daughters
+editor's cut: objects that pop up on the screen as cut-outs, *"this is just good ... have it in the skills and the AI video edits."*
+- Place named in a bite or the narration -> a drone/aerial or street VIDEO of it. If no real footage: Nano Banana 2 aerial still
+  ("a still from real DJI drone footage ...") -> Veo 3.1 image2video lite, 4 s, slow forward glide. Credit it "AI VIDEO" in PC
+  (a V shot in a bite segment otherwise inherits the BITE's credit, e.g. the podcast name).
+- Object pop: shoot the object on pure white (Nano Banana "product photograph ... isolated on a pure flat white background"),
+  `python ../../ai-story-kit/makecut.py <png> cut_<name>` (flood-fill background removal, white sticker edge, 3 boil frames),
+  then add `cuts:cut_<name>` to the shot's flags. It lands below the captions (y 1360-1420) with a slap + pop. The engine's
+  `cuts:` code existed but its position table (POS) was EMPTY — it would have crashed; fixed with POS_BY_N for 1-3 objects.
+- One pop per story beat that names a THING (a phone, a passport, books), never on a face, at most 2-3 per film.
+
+## 266
+**Glitches: a source clip carries its own edits (Tal 2026-11-25: "there's glitches", Zar Tova 4-5 s, Yossi ~30 s).**
+Downloaded films, TikToks and interviews are already edited. A range that touches one of their cuts shows a frame or two of
+the neighbouring shot right before our cut, a jump cut inside our shot (Zar: Tova stirring jumps to Tova holding the bowl),
+a whip or a burned-in text card (Save a Child's Heart: three frames of an article; Al Samawi: a gold title card), or a 0.3-0.5 s
+flash of another shot at the start of a bite. Found in 5 of 15 stories in FOR MONTANA TO REVIEW, none caught before he did.
+- Measure the source's own cuts BEFORE picking a range: `ffmpeg -ss A -t N -i SRC -vf "select='gt(scene,0.12)',metadata=print:file=-"`.
+  Start a shot >= 2 frames after a source cut and end it >= 2 frames before the next. A 2-frame cut pair (x.xx3 / x.xx6) is a
+  dissolve or whip: stay clear of both frames.
+- When a planned cut must sit on a source cut (a bite whose picture follows its own source edit), do NOT trust the offset
+  arithmetic: 29.97 fps sources drift a frame. Pull the cut off the source cut, or run the shot on from the previous picture.
+- A bite whose first 0.2-0.5 s is a different shot: cover it by running the previous shot on (continuous offset), never with a
+  0.3 s photo (Dalia: a 0.30 s flag flash).
+- GATE, every render: `python system/projects/ai-story-kit/glitchcheck.py <version dir>` compares every picture change with the
+  plan's shot boundaries and finds one-or-two-frame strays (frame-level, a stray scored only 0.11). Then
+  `bash glitchsheet.sh <dir> <out.png>` and LOOK at each strip: camera moves and the planned light-leak / flash transitions also
+  trip it. Validated on the known glitches (Zar 4.97, Yossi 29.43/31.03/54.40/57.30) before trusting it.
+**Same day, his notes on Yossi, now engine-wide (`engine.py`, deploy look):**
+- "This is his/her story" pops in a DIFFERENT font: gold EB Garamond italic, scale-in, the picture dims behind it (it sat on the
+  Mazal Tov sign's own lettering at 120 px and could not be read).
+- A big key word stays up at least 1.0 s ("for MILES" was on screen 0.33 s) in its own clip while the small line moves on.
+- The ending held 0.4 s before the outro ("it ends too abruptly"); now 1.8 s on the last picture with the music (`END_HOLD`).
+- My own fix made a new one: the dim behind "This is his story" switched off when its caption ended, 1-2 frames before the
+  picture cut, so the picture jumped bright for one frame (Yossi 9.23 s, Al Samawi 12.05 s). Caught by glitchcheck (score 0.45).
+  Anything that dims or covers the picture fades out over 0.2 s, never switches off near a cut.
+
+## 267
+**2026-11-26, Parastoo Ahmadi (from a Builders of the Middle East reel). Three corrections from Tal in one job:**
+1. **"Study every detail: SFX, VFX, captions, colors, everything, logo, ending screen."** A reference study is not the words and the
+   cut list. It is the shot table, the caption geometry and animation (frame strips), every transition's frame count, the grade per
+   section, every SFX and what it lands on, the music level and where it drops, the logo, and the last 10 s frame by frame. The
+   Abraham's Daughters cut had been "studied" from frames only (no audio) and Tal noticed: the proxy downloads from the share page's
+   Download menu (540x960) into Downloads, so get the real file first. A narrated reel's high-band scan mostly finds sibilants:
+   read spectrogram zooms at each cut instead, or split stems.
+2. **"Don't copy the exact same as builders. It cannot look the same."** Same story, our look: never their signature shot (their
+   red-wall whip-shadow AI open was already generated and was dropped), their caption style, their transitions or their ending.
+3. **"You don't need to use Veo, you can use the best and cheapest model."** For AI video pick by price for the job: MiniMax H3
+   Swift (~40 credits) or Vivix W1 (~25) before Veo 3.1 (120 default). Plan limit: 2 videos running at once, 4 images.
+**Our own way, what made it ours:** Tal's hook (point at her: "THIS WOMAN" + the gold arrow on her real face); her REAL voice found
+inside her own concert (57.5 s, she speaks to camera) as the ending; her real written statement card; her own band's instrumental
+as the bed, cut to silence when her voice arrives; AI only where no camera was. Look inside the source for the subject's own words
+before writing a narrator line for them.
+
+## 268
+**2026-11-26, Tal on Parastoo V1 + Yossi V2: "make sure it's perfect".**
+- **My big-word hold broke captions on every story it touched.** LESSONS 266 held a big word >= 1 s in its OWN clip while the small
+  line moved on, so PERFORMING sat under "and no leaving Iran", BAR MITZVAH under "I decided", WATER under "for these people".
+  Tal: "the captions are wrong". Fix: the WHOLE caption holds (small line + big word together) and the next line waits (capped so
+  the line after still gets >= 0.37 s). Re-rendered: Parastoo, Yossi, Mosab, Dalia, Al Samawi, Zar, Winton, Save a Child's Heart.
+  Rule: a timing fix to one layer of a caption must move the other layer with it; look at a strip of every changed caption.
+- **Say what happened, plainly.** "An old caravanserai on the Silk Road" said nothing to him: "In December 2024, she sang a
+  concert for YouTube." Scene-setting words that do not move the story are cut.
+- **The hook names the place:** "This woman IN IRAN was just lashed 74 times" — in OUR big-word font (like HIJAB), the arrow just
+  above the words and its tip ON her face, never a separate title card.
+- **A number gets a sound** ("when I said 3.5 million, there should be a sound effect"): every num: shot now carries a boom.
+- **The end must not go silent.** A story ending on someone's own voice/song had 1.8 s of picture with no sound before the outro:
+  END_HOLD 0.4 there, and her song runs to the outro.
+- **The arrow: "smaller and just faster. It was way too long. Again."** It started in the far corner (~800 px path), 18 px stroke,
+  0.42 s draw, and stayed 3 s. Now (engine, every story): starts 330 px from the face, 12 px stroke, 52 px head, 0.24 s draw, and
+  the hook arrow stays ~1.5 s. "Again" = this was said before; it is now the default, not a per-story setting.
+- **Every picture shows what is being said, on the word (Tal, Dalia: "when she says the American flag, put the American flag
+  burning ... when she was 18, make sure the picture actually correlates ... the organizers were the Muslim Brotherhood, so put
+  pictures of the Muslim Brotherhood").** A generic burning WHITE flag under "the Egyptian flag", a university building under
+  "at eighteen" and books under "the Muslim Brotherhood" were all wrong. Order of search: a real photo/clip (Wikimedia Commons API:
+  `list=search&srnamespace=6`, then `imageinfo` with `extmetadata` for licence + author; Instagram/YouTube B-roll), then AI.
+  Nano Banana refuses some images (a burning Israeli flag: NO_IMAGE) - a real photo existed (Cairo 2011, CC BY 2.0).
+
+## 269
+**Podcast clips, Tal 2026-11-26: "find the podcast ... no need AI voice, just B-rolls with AI rolls and SFX and VFX, the full
+podcast, you just the best moments, and use my texts and sound effects, make it entertaining, like DiploAct ... find B-rolls
+online, take over my computer or generate if you need ... with HyperFrames or Remotion."** The recipe: get the FULL episode,
+pick the moments that stand alone, the speaker's own voice only, the house caption/title style, real B-roll found online (his
+Chrome is allowed) on every noun, AI shots only for what has no footage, SFX on reveals and numbers, VFX transitions; built in
+HyperFrames (`ai-story-kit/podcast.py`) or Remotion. He also pasted a spec for the target: "takes a full episode, finds the
+moments that stand alone and cuts them into vertical clips with every speaker in frame, captions and optional B-roll or concept
+visuals; can translate captions and shorten long interviews; paste a YouTube link or upload the file and describe what you want."
+- **YouTube AI-dubbed audio tracks (Mosab, 2026-11-26).** `-f "bv*+ba"` took the highest-bitrate audio, which on a video with
+  auto-dubs is a DUB (20 languages here), tagged "eng" anyway: silent stretches and a nonsense transcript. Always pick the original
+  track: `yt-dlp -F` and choose the line marked "original (default)" (e.g. `-f "bv*[height<=1080]+251-20"`), or
+  `-f "bv*+ba[format_note*=original]"`; check a few spots with volumedetect before cutting.
+
+## 270
+**2026-11-26, the first batch in the new PODCAST-CLIP format (Dalia, Mosab "family", Dr Phil "too rich", Frank Meeink, Mohammed
+Al Samawi).** Engine `ai-story-kit/podcast.py` with `LEVEL = True` (zoom track, key word every ~1.6 s, video/card/count kinds).
+What bit, fixed in the engine or the recipe:
+- **Crop per camera angle, checked on a still of EVERY piece.** A multi-camera podcast changes angle inside a moment; one crop
+  per angle is not enough when a piece crosses into the other angle (Mohammed: the two-shot crop on his close-up showed only his
+  shirt; the close-up crop x 1060 cut his face off). Run scene detection per range, put the cut on the source cut, and look.
+- **A show's own on-screen graphics** (Dr Phil's "...CONTROL THE MEDIA" boards, his caption box at y 740-900) are covered by our
+  cards or cropped out; never shown under our captions.
+- **Paper cards: content words only** (one-at-a-time "AT", "FOR", "BEEN" was dull), and a word's fade-in must end before the next
+  word starts (a 0.07 s fade re-showed "JUST" under "TODAY").
+- **Re-transcribing the short cut can mishear what the full episode got right** ("the dude that owns the company" -> "to do
+  that"): compare the cut's words.json with the episode transcript and FIX the differences before rendering.
+- Third-party interviews are reused with credit only; Tal has not yet confirmed rights for the slate sources (asked 2026-11-26).
+
+## 271
+**2026-11-26, Tal: "new rule, the ending screens should only be one second."** His gold SA outro (a 5 s file) is now cut to its
+FIRST second (the gold flash, then the logo landing, clear from 0.6 s) with a 0.15 s audio fade - in `make-outro.mjs`, so
+`append-outro.sh` (podcast clips, AI stories) and `stamp-logo.py` (street cuts) all get it. The length is in the cache key.
+Every video of mine in FOR MONTANA TO REVIEW was re-joined to the 1 s ending and replaced (draft + exactly 1.0 s, checked).
+
+## 272
+**2026-11-26, Tal on Luai: "when he says, and then I came to Israel ... it shouldn't just be like a little picture of him. It
+should actually explain."** B-roll on a line about GOING somewhere shows the place he went to - the arrival ("WELCOME TO ISRAEL",
+Ben Gurion arrivals hall) and ordinary life there (Rothschild Boulevard) - not a portrait of the speaker. A photo of the person
+only answers "who"; the line asks "where / what happened". Same test for every overlay: does the picture explain the WORDS?
+
+## 273
+**2026-11-26, the remake + look-through of 9 podcast clips. Five engine defects, all now fixed in `podcast.py`:**
+- **The auto big word put MUSLIM alone on screen** (Mosab: "the chaos the Muslim Brotherhood ..."). A people or a faith is never
+  an automatic big word (`GROUPS`); only an explicit KEYS word, read in context, can be. `NOBIG` adds more per clip.
+- **A piece's pause FREEZES its last source frame.** An overlay ending with the piece stopped before the pause, so 3-6 frames of
+  whatever was under it flashed: the show's own Torah B-roll and "AI-GENERATED" painting (Dr Phil C3), a face between two photos
+  (Dalia A2, Frank, Rick). Overlays that end on a piece now run through its pause.
+- **Paper cards sat EMPTY until their first content word** (0.2-0.4 s of blank card). The first word is up from frame one.
+- **The "sides" card opened on a fully black frame** before its left half slid in. It now starts with the slide.
+- **A show's title-card WIPE outlasts the title card** by 3 frames (Dr Phil V2 opening): the covering still runs to 21.50.
+Plus, found by looking: Groq on a short cut can DROP words that are clearly in the audio ("people. Under the king," in Dalia A2,
+twice, same result on a re-ask) - check the cut's words.json against the episode transcript and the energy envelope, and fix it
+by hand (rebuilding PIECES throws the fix away). A first scene pass at threshold 0.28 missed a 2.4 s cutaway to the host (Dalia
+A3 125.17): scan each range at 0.1 too. And OpenArt ran out of credits mid-batch: real Commons photos filled the gaps (credited).
+
+## 274. His POV walk-up target, measured off three of his posts (2026-11-26)
+Tal handed over three of his own reels as THE look for the next POV walk-ups. What changed in the system:
+- **"Never a teaser" was too strong.** Two of the three open on a 3.5-4.6 s cold open: his own "Wait, so you're a ___?"
+  line and the answer, then the walk-up. What he rejected before (Tab's handbook) was a later clip that needs context.
+  The hook may be the contradiction itself, said by Tal, and nothing else.
+- **Tab's handbook numbers for the Nissim reel do not match the post.** Tab: "0 cuts in the first 15 s, plain white
+  captions, no music". The posted reel (123K): cuts at 7.7, 10.6 and 14.9 s, gold key words, keyword cards, a music bed.
+  Re-measure a handed-down number against the posted file before building to it.
+- **The jump cuts are hidden by alternating a ~1.17x punch-in** (17 of 21 cuts on the 123K reel). Measured by ORB
+  feature matching across each cut, not by eye.
+- **Built:** `titleMode: plain` + `titleFont: montserrat-italic` (make-title.py), karaoke `karaokeCase/Italic/Outline` +
+  per-phrase `sub` (the Arabic line), `captionStyle: povsub`, `pops` (phrase-captions.py / render-caption.py). Each was
+  laid over his own frame and matched before it was written down. Spec: `formats/pov-walk-up.md` section 0.
+
+## 275. Push in on the SPEAKER - and check who the camera actually shows (2026-11-26, Arno / Mubin / Antonio)
+Tal on the Arno edit: *"When Arno is speaking, then the camera needs to move to him ... or zoom in on him."* The POV
+specs now push in on the stranger's face while they talk and keep Tal's lines on the wide POV (`projects/_pov_common.py`,
+`on="him"`; face measured with face-eyes.py, never a guessed centre). Two things went wrong on the way:
+- **The iCloud walk-ups are reframed (360-style) exports that sometimes look at TAL while the stranger talks.** face-eyes
+  then found Tal's face and the first Arno render pushed in on Tal under Arno's words - the opposite of the note. Face size
+  does not tell them apart (0.18 vs 0.19 of the width). Fix: `python projects/_pov_who.py <slug> sheet.jpg` (6 frames per
+  pushed beat) is looked at before every build; a push stays only where the frames show the person whose words are heard;
+  a beat where the export swings is split at the swing. If the stranger is never on screen for a line, it stays wide
+  and Tal is told - only the 360 originals (.insv) could point the camera at him.
+- **Captions showed words nobody says in that shot** ("do you mind" over the hook). An unpunctuated Groq run became one long
+  auto phrase spanning two shots and was squeezed into the shorter one. `phrase-captions.py` now builds automatic phrases
+  from each beat's own words only.
+Also: IMG_1214 is stored 1920x1080 with the head pointing RIGHT - `b[5] = 2` (transpose=2); the builder's default for a
+landscape file (1) assumes heads point LEFT. Look at a frame of every landscape-stored clip.
+
+## 276. QA agents on every POV before Tal sees it - what they caught (2026-11-27, iCloud POVs: Maasai, France, Palestinian, Russian, Indonesia)
+Tal, 2026-11-26: *"you can run agents to make sure they're perfect before giving me it."* A `quality-control` agent per
+video (both versions: hook + approach) measured RMS at every cut in the SOURCE, read a still per beat, and read every
+caption. On the first two videos it found, every one real:
+- **Tal's lines under the guest's push-in.** The iCloud exports swing to Tal mid-answer; in France two 5 s "statements"
+  were TAL (pitch ~145 Hz vs her ~240 Hz, his mouth moving on the selfie side). Cut, not re-framed. Same in Palestinian
+  (5 beats). `projects/_pov_who.py` (LESSONS 275) before every build would have caught both.
+- **Word onsets earlier than WhisperX says** ("What" at 59.86, aligned 60.00) and **a sound after the last word** cut
+  mid-way at the end card. `povlib.py` now takes `a_in` / `a_out` = a measured point that tidy keeps.
+- **Names lost their capital at a sentence start** ("israel is your home", "shabbat shalom") and whisper's unpunctuated
+  runs gave "i love". `phrase-captions.py` spoken(): every capitalised word in a `captionFix` value is a name and keeps
+  its capital; a bare "i"/"i'm" becomes "I".
+- **A beat on Tal's profile against the sky** (camera turned) and **a whip pan under a push aimed at the guest**: split
+  the beat at the swing, no push on the half that is not the guest.
+- False alarm worth knowing: "picture steps back two frames" at same-take joins - build-edit already moves the in-point
+  (`!! beats overlap ... moving beat in-point`); read build-*.log before acting on it.
+Shared builder for these: `system/projects/povlib.py` (`Pov(slug).B(clip, first words, last words, on="them"|"deep")`),
+`_povbuild.sh <slug>` builds approach + hook, captions (preview), stamps logo + 1 s outro.
+
+## 277. Tal on the first POV previews: the lights, a dead start, and "pop the thing he names" (2026-11-27)
+- **"Are the lights wrong?" - yes.** The iCloud originals are HDR; `icloud-pov2/sdr.py` tone-mapped them with Hable
+  (npl=100) and the result was ~22 luma brighter and HALF the saturation of Apple's own SDR copy (med/): pale grey faces.
+  The originals were already deleted, so `scripts/match-apple-sdr.py ours.mp4 apple_lowres.mp4 x --lut-only` fits a
+  17^3 LUT per clip from frame pairs (error 15-29 -> 4-7 levels) and `edit.json "luts": {clipId: "x.cube"}` applies it
+  to each beat in build-edit (part of the --reuse signature). Before converting HDR again: compare one frame against
+  Apple's SDR copy FIRST. Tal: "you should download it like non-HDR ... like Apple SDR".
+- **A hook that starts with dead air** ("Wait, so ... [1 s] ... you used to be a neo-Nazi"): start on the words that
+  carry it. He hears a slow first second as "it starts on 2 seconds".
+- **Pop the thing the speaker names, on the word**: "friends that are Jewish" -> a Star of David, "gay" -> a pride flag,
+  "India and Pakistan" -> both flags, "the Taliban" / "9/11" / "a swastika" / "the Holocaust" -> a real archive picture
+  (public domain or credited CC from Wikimedia Commons, never generated). Every pop scales in (0.22 s) with a sound
+  (our own pop/whoosh, scripts/make-sfx.py). Word cards smaller (62 not 78). `pops` types icon / photo / pop / pill.
+- **Cut what the viewer can't follow** ("people don't know what the Sufis are, so take that one out") - keep the turn
+  it belongs to ("de-radicalized, came back to Canada").
+- Capitalised names in spoken captions come from the project's `captionFix` ("milwaukee" -> "Milwaukee").
+
+## 277. iPhone HDR -> SDR came out washed out and grey - match APPLE's own SDR copy (2026-11-27, iCloud POVs)
+Tal: *"the colors are wrong ... you didn't download SDR or something."* Our conversion (zscale `npl=100` +
+`tonemap=hable`) measured against the SDR copy iCloud itself serves (`resVidMedRes`, frame-aligned): luma 137 vs
+Apple's 110, chroma 36.5 vs 53.4, mean error 26/255. `tools/fit-hdr-lut.py` fits a cubic colour transform on pixel
+pairs (frames whose structure disagrees are skipped) and bakes `system/assets-luts/iphone-hlg-hable-to-apple.cube`:
+error 2.4/255 on held-out frames. Control: the Indonesia clips (never HDR) measure 0.9 against Apple - the instrument
+is sound. The LUT now runs right after the hable chain in `icloud-pov2/conv.py` and the studio's drop-in conversion.
+Rule: **an HDR conversion is checked against Apple's own SDR rendition before anything is edited from it.** Keep the
+`med/` copies until the conversion has been checked. Apply the LUT ONCE (files converted after 03:15 2026-11-27
+already carry it).
+
+## 278. Karaoke lines lit up early or late - the line split went by LETTER COUNT, not by when the words are said (2026-11-27)
+Tal, angry: *"the captions are wrong. They're not timed the same place."* Measured against the FINAL audio (WhisperX on
+the rendered file, word by word, `tools/caption-offset.py` / the `_capgate.sh` compare): most beats within 0.1 s, but
+whole lines 0.7-1.6 s off in 1-2 beats per video. Three causes:
+1. **phrase-captions.py split a long phrase into 3-word lines at a time interpolated by character count.** Any pause
+   inside a sentence ("So... just spread kindness") lit the next line early (Russian: 0.70 s). Fixed: the next line
+   starts at its first word's real onset; letter count only when spoken and caption words do not line up 1:1.
+   Russian went 29 -> 8 words off by more than 0.2 s on that alone.
+2. **False starts missing from the transcript** ("What is a..." then "What is your message to the world?"; "What was
+   it like being a..." then the full question). The aligner stretched the first words over the false start. Fixed
+   by re-timing that stretch with what is actually said (`tools/fix-words.py`, text from Groq on the short window +
+   the sound level) and starting the beat at the real line.
+3. **Words the transcript dropped** ("Inshallah", a guest's "I'm from Tanzania") shifted the rest of the line.
+The ruler itself lies too: Groq word times disagree with WhisperX by 0.06-0.14 s on the untouched source; the
+final-audio aligner misheard "Habibi" as "maybe" and ran 0.15 s early on one clip. **Every flag is checked against
+the SOUND LEVEL (RMS per 0.05-0.1 s) before anything is changed.** Per-beat re-alignment of whole projects
+(`tools/realign-beats.py`) made things worse where Groq dropped words ("Hey", "No") - fix only the flagged stretch.
+
+## 279. Re-timing captions word by word: three traps hit while applying 278 to Arno / Mubin / Antonio (2026-11-27)
+Measured on Antonio's preview against the final audio: 60 of 296 lit words more than 0.2 s off before 278's fix, 30 after;
+the rest came from the source transcript, not the caption code. Mubin after the fix: 12 of ~210.
+- **A dropped false start puts a word AND its pop-up early.** "they were, they practiced, they were Jewish" was in the
+  transcript as "They were Jewish." - "Jewish" and its Star of David lit 1.2 s early. Re-timed with fix-words.py from
+  the heard words. A pop-up that lands on a word inherits that word's error: check pops in the same pass.
+- **fix-words.py with two segments deleted everything between them** (313 words of IMG_1211 gone; restored from a copy).
+  Fixed: only words inside each segment are replaced. Copy the transcript before any re-time.
+- **A drawn-out word plus a pause defeats forced alignment.** "Theeen... 9/11 happened" (IMG_1885): whisperx, given the
+  right words, still packed all three into the first 0.7 s. Only hand times from the sound level fixed it ("byhand").
+- **The ruler is wrong sometimes too**: it put "me" 0.16 s after "tell" where the sound level shows a gap and "me" 0.5 s
+  later. Matching artefacts also appear where a speaker repeats words ("you just got to, and you got to") - the compare
+  pairs the caption with the wrong occurrence. Check every flag against the RMS trace before changing anything.
+
+## 280. A recreate shot that doesn't SHOW its line: "you need a lot of money" with no money on screen (2026-11-27, zero-dollar recreate of anyway.julia)
+Tal, on the first shot list of `zero-dollar-recreate`: *"You need to make sure you use the best shots ... You shouldn't put a
+picture of a thumb. It doesn't make sense ... 'you need a lot of money', so it should be like a picture of money ... why is
+there just like a picture of like a document?"*
+- **Cause:** shots were matched to the REFERENCE's shot TYPE (her goofy selfie, her hands on a bookshelf, her dog card), not
+  to what OUR line says. Her reel can be loose because her words are vague; ours name things (money, a plan, a camera, a
+  backpack, strangers), so each named thing must be on screen. A frame where his hand blurs over the lens ("a dream") and a
+  printed page (which was also a land-rights text: political, out) were in the cut.
+- **Rule:** on a recreate, copy the reference's DEVICE (white page + TV, panels, card, echo, B&W -> colour) but fill it with
+  the shot that SHOWS the words (say it, see it, `no-money-voiceover.md`). Before a preview: read every line next to its
+  frame and ask "does the picture show this?" Then drop any frame where a hand/thumb covers the lens or the shot is not his
+  best of that moment.
+
+## 281. Red-orange skin, over-saturated sky - a colour table used on a source it was never fitted to (2026-11-27, iCloud POVs Naomi + Ashraf)
+Tal: *"You messed up the colors."* The 277 table (`iphone-hlg-hable-to-apple.cube`) was fitted on the ORIGINAL iPhone HEVC
+files. Naomi, Ashraf and the rest of the 2026-11-27 batch came from Apple's **resVidLargeRes** 1080p copy instead: also
+HLG, but Dolby Vision profile 8.4 and graded differently. Through the same hable + table chain, skin went red-orange and
+hands orange (side-by-side: raw / hable / hable+table on IMG_1808). **A colour table belongs to the source it was fitted
+on; a new kind of source needs its own fit against Apple's SDR copy before anything is rendered with it.** Also: look at a
+still next to Apple's own SDR copy before sending, not only at the caption numbers.
+**Tal's pick, same evening:** shown raw / hable / hable+table side by side, he chose *"the middle is the correct one"*:
+the plain hable tone map with NO table, for Apple's 1080p copies. `_conv-large.sh` now does exactly that. The table stays
+only for original iPhone files (where 277 measured it). The 23 clips converted with the table get re-pulled and redone.
+
+## 282. Upside-down cut: a sideways-stored source turned the wrong way (2026-11-28, pov-ohio, EJ)
+Tal: *"the Christian guy who said he is nervous needs to be flipped, and the colours corrected."* `pov-ohio/src/IMG_0426.mp4`
+came out of `_conv-large.sh` stored 1920x1080 with no rotation tag (the only one of 23 clips). build-edit's automatic rule
+(`W > H` -> transpose=1) turned it upside down in every shot. A repeat of LESSONS 184 for a sideways source. **Fix:**
+set the beat rotation slot (`beat[5] = 2`, 90 counter-clockwise) in the make-edit, and look at one still of the RENDER
+before sending. Catch it earlier: after converting a batch, list `ffprobe width,height` of every src clip and treat any
+landscape one as suspect (found by the travel-editing session, read-only).
+
+## 283. Upside-down shot inside a cut: Apple clip tagged rotation +90 (2026-11-28, pov-honduras "capsule hotel")
+Most of Apple's 1080p iCloud copies carry rotation -90 and convert upright. IMG_1335 and IMG_1901 carry **+90** and came
+out of `_conv-large.sh` upside down, even though they were 1080x1920 (so the landscape check from 282 missed them).
+Found on a still of the render, not by any check. `_conv-large.sh` now adds `hflip,vflip` when the tag is +90; the two
+pool clips were flipped in place. **Check: list `stream_side_data=rotation` of a batch and look at one frame of any clip
+whose tag differs from the rest.**
+
+## 284. "Captions are wrong ... colour is wrong" on a video that was already fixed (2026-11-28, Ashraf / Lebanese)
+Tal watched the FIRST copy of Ashraf's POV in chat - sent before the colour fix (281). The fixed renders were booked
+but never re-sent, so the chat still held the red-orange version. **After any fix to a video already sent, re-send the
+fixed copy and say plainly that it replaces the earlier one.** Wording: "What's up, this?" was an Arabic word heard as
+English - it is "habibi" (two transcribers disagreed with each other too). Tal's greetings in Arabic (habibi, salaam
+alaikum, inshallah) need a listen, not a transcriber's guess.
+
+## 285. One clip number means the whole run of clips around it (2026-11-29)
+
+Tal, handing over IMG_1892, IMG_1765, IMG_8671, IMG_8096, IMG_7869, IMG_7188, IMG_7147, IMG_7002, IMG_6272: *"when I give you a clip, you have to look on the clips around it. There's all these videos where I go up and then there's a story that flows ... I stop them and the next clips are ... me asking a question about his life ... this is just a short clip."* Example: IMG_7002 is the Shabbat dinner with strangers; the clips around it tell the rest.
+
+**Rule:** a clip he names is a pointer, not the whole story. List every clip from the same hour (iCloud `assetDate`, or capture time on the drive), transcribe the run, and read it as ONE interaction before cutting: walk-up, the questions about their life, the turn, the payoff. Clip numbers alone mislead: two iPhones and several years reuse the same IMG numbers (Frame.io's IMG_8671 is Taiwan, his iCloud IMG_8671 is 16 Sep 2026), so always match by date.
+
+Found the same day: IMG_1765 = an American Muslim on his 75th country this year, first time in Israel ("Jews and Muslims are so similar and the world tries to divide us"); IMG_1810-1823 = the "I lost my wallet and I'm hungry" kindness test, Dor buys him malawach, refuses the money back, "give the next person a free meal". Neither had been cut.
+
+## 286. "No, I'll give you the footage" - study a style, don't build it on other footage (2026-11-29, @sherisesinabundance)
+After the cut-out host study, Tal answered "Build it now" to "build the template on one of your talking clips, or wait
+for your raw video?". Minutes into setting it up on the Skardu flight talk he stopped it: *"no, I'll give you the
+footage to do it with ... stop ... you just need to study how to edit ... like the storytelling ... I'll give you the
+video like Sheri does."*
+
+**Rule:** when Tal sends a reference he will shoot or supply footage for, the job is the STUDY - including the
+storytelling (line by line: what is said, in what order, and what is on screen for each line), written so his footage
+drops straight into it. Do not test-build the look on unrelated footage of his; wait for the footage he names. If an
+answer of his ("build it now") seems to say otherwise, his later "stop" wins at once.
+Left behind by the aborted build (harmless, text only): 5 Skardu transcripts in the cache (ids local-c5186215...,
+-e907199e..., -4877409e..., -267de80e..., -3c40bdf3...) and hardlinks in `A:/_links/skardu-cutout` (no extra space).
+
+## 286. Caption colour: YELLOW, not orange (2026-11-29)
+
+Tal, on the first cut built from his viral-edit recipe (pov-bestfriend): *"Make the font yellow, not orange."* The study read his viral captions as "mustard gold, about RGB 205,170,70". On the phone that renders as orange. Use bright yellow `capColor [252, 254, 0]` (the POV look-C yellow) with gold ALL CAPS geometry otherwise unchanged. pov-hummus was already booked with the gold version; it gets the same fix.
+
+## 287. The script he pastes may not be the take he sends: transcribe the footage before gathering B-roll (2026-11-29)
+Tal pasted a Dr. Rick Hodes script ("you can start gathering the B-rolls") and later sent the raw take. The take was a
+different story: Dr. Ami Cohen and Save a Child's Heart. An hour of Hodes B-roll and a fact check were gathered first.
+**Rule:** gather from the words actually spoken. When a script arrives before the footage, gather lightly; transcribe
+the take the moment it lands and compare it with the script before anything else. Keep what was gathered (the Hodes
+material is in `projects/cutout-hodes/`, BROLL.md has its fact check) for the video it belongs to.
+
+## 288. "The pop-outs should be very similar to the references": measure the reference's hook at 10 fps first (2026-11-29)
+My first hook put the three faces as separate floating photos far from the host. Hers are head-and-shoulder cut-outs
+peeking from BEHIND the host's head at her head height, a globe rising behind them, the subject rising on top of the
+globe on the mirrored line, the host framed big (face ~0.30 W). Found only after Tal asked.
+**Rule:** for any reference-copy job, extract the reference's hook at 10 fps (and every graphic entrance at 0.1 s)
+BEFORE placing a single element, and write the geometry down (formats/cutout-host-story.md now has it). When a card or
+article sits on the top half, the host moves to the lower half (hers do); a host that stays big covers the evidence.
+Also from this build: a "video_nested_in_timed_element" lint error means a timed card wrapper around a timed video -
+untime the wrapper and show it with GSAP; trim the take and its cut-out by FRAME NUMBER (select=between(t) gave 2034
+vs 2038 frames, a 4-frame drift that would double the host); cut B-roll clips between the source's own shot changes
+(scene detect), or a 0.25 s flash of the neighbouring shot rides in.
+
+## 289. Save a Child's Heart V4 notes: no globe, kindness behind her, pictures in front, no mid-sentence zoom jumps, music on the beat (2026-11-29)
+Tal on V4: *"Why is there a globe? ... when kindness goes viral, then the pictures pop in the front ... why is there a
+picture of the building in the background? That doesn't make sense ... it should be an act of kindness ... and it
+should be the one in front of her ... there's some glitches when they're speaking ... make the music on point."*
+- The globe is Sheri's world-leader prop; on HIS stories it means nothing. Copy the mechanism (faces beside her head,
+  the subject popping on the mirrored line), not her props. Kindness pictures pop IN FRONT of the host.
+- A background behind the host must say the story's point (an act of kindness: a nurse holding a baby, a doctor
+  laughing with a child), never the institution's building. Cards/photos sit in front of her.
+- The "glitches": framing was set per speech segment, and two segments joined with nothing cut out, so her zoom jumped
+  mid-sentence. Framing is now one per scene and back-to-back segments are merged; every voice join gets a 12 ms fade.
+- Music "on point": the in-point is chosen in the track's full section so the most picture changes land on its beats,
+  and every scene change / pop-in within 0.17 s of a beat is pulled onto it (20/28 on the beat for this video).
+
+## 290. Facebook has no trial reels: a post booked to his Facebook page goes out PUBLIC (2026-11-29)
+
+Tal: *"there was a post that went out on my facebook page ... it was supposed to go on trial reels"*, then *"write to me the mistake you made"*.
+
+**What happened.** On 2026-11-26 he asked for the extra trials to go to "the Facebook, directly on the Instagram trial reels for there". Every post on the MONTANA INSTRGAM brand (7448618) was then booked with providers instagram + facebook, `instagramData.type: TRIAL_REEL`, `facebookData.type: REEL`. Facebook has no trial mode, so the same post that went to non-followers on Instagram went out as a normal public reel on his Facebook page. Seven went out that way 27-29 Nov (Sri Lankan workers, the Jewish/Muslim man, Arno, Mubin, Shana Tova, good news, Dalia Ziada). The Arno neo-Nazi reel went viral on @talthetraveler the same morning it ran as a Social Accords trial. He was never told that Facebook would be public.
+
+**The real root cause (Tal, same night):** *"on Metricool it's connected to a page called MONTANA instagram, that was mistakenly connected to @talthetraveler"*. Measured with getBrandSettings: brand 7448618 "MONTANA INSTRGAM" is connected to Instagram **talthetraveler** + Facebook page 934138193123843 (first connected 2026-11-26 23:33). A brand NAMED Montana pointing at HIS account was a wrong connection, and I took it as intended, wrote "MONTANA INSTRGAM = @talthetraveler" into my notes, and booked 100+ posts on it without asking. **Before booking on any brand, read getBrandSettings and say which accounts it will post to; if the brand's name and its connected account don't match, stop and ask.**
+
+**The rule.** A trial reel is Instagram-only. Never add a Facebook provider to a trial booking without telling him first, in one line, that Facebook will post it publicly to his followers. And state where each booking will appear (which page, trial or public) before booking, not after. Since 2026-11-29 nothing goes on @talthetraveler or his Facebook at all; every pending Montana post is a draft.
+
+## 290. No Palestinian flag (2026-12-01, Save a Child's Heart)
+Tal on V8: *"don't use a Palestinian flag, take that out."* The line "From Palestinian children to children in Ethiopia,
+Nigeria, Iraq" now pops only the Ethiopian, Nigerian and Iraqi flags. **Rule:** no Palestinian flag graphic in his
+videos, even when the words name Palestinians; the spoken words and real footage stay. Also from this round:
+cut-out masks get cleaned before any render (`projects/cutout-sach/clean_matte.py`: largest shape only, holes filled,
+fringe tightened, 3-frame median), and SFX stay 5-9 dB under the voice - a whoosh at 0.32 drowned "train doctors".
+
+## "The colors are wrong": his yellow is his gold, #FACC27 (2026-12-01)
+
+Asked to make Ghost Editor's captions yellow, I picked a new bright yellow, #FFD400. Tal: *"the colors are wrong ... the yellow captions."* His captions already have a measured gold, #FACC27 (`render-caption.py`, sampled from his reels). **When he names a colour, use the one his own work already uses before inventing a shade.**
+
+## "Why is it only 24 seconds?": a test edit uses the whole encounter (2026-12-01)
+
+To test Ghost Editor I joined two of the three Amanda beats, 24 s. Tal: *"You should have used the other clips. More clips. That's just one of the videos. You should use the other clips around it."* Even a tool test is judged as a video of his. **Start from the whole interaction: every beat, and the raw run it came from** (the project's assembled cut, or the full source clip), never a slice picked for speed. The Amanda story is `projects/pov-amanda/POV_AMANDA_HOOK_RAW.mp4`, 84.5 s: hook + six beats from iCloud IMG_0427.
+
+## "Like the Yossi Uzan": the plumber story, same style, not the collage (2026-12-04)
+Tal, asking for a story on Yaniv Hayun (the plumber on Flydubai FZ1073): *"I love the video you made about Yossi Uzan ... I want
+to make one about the plumber ... in the same style"*, then, seeing the old flight project's paper-collage frames: *"Let's do it
+like the Yossi Uzan. Same style. Not with the VFX, not with that. Not the paper collage."*
+**Rule:** "like Yossi Uzan" = `ai-story-yossi-uzan/v1/story.py` as the template: format B, `LOOK = "deploy"`, the George narrator
+at 1.1, the subject's REAL voice carrying the decision and the ending, real footage and photos credited on screen, a geo map for
+the place, the first picture called back at the end. No collage, no title cards with arrows, no old-engine flags from the
+October stories (`title:`, `arrow:`, `map:`). AI only where no camera existed, as a realistic film still, hands and backs only.
+The October flight story (`ai-story-flight/v1`) is the OLD look: re-use its research, never its pictures.
+**Same job, two more notes from Tal while it was building:**
+- *"If he's speaking, like I felt the aircraft ... you should see his face speaking, and then you can put B-rolls over that."*
+  A bite opens on the SPEAKER'S FACE, then B-roll. When the voice comes from a phone call (no picture of him), open on a real
+  shot of his face from another interview where he is LISTENING (not mouthing other words): The National's hospital interview
+  gave 1.3-1.6 s of the captain listening. Check the crop on a still: the first pick showed the interviewer.
+- *"When they landed in Saudi Arabia ... the Muslims came to help ... a moment reminding us of humanity, that we all fight
+  against the same enemy, which is extremism."* Look for the kindness on the other side of the story and put it in. Say only
+  what a source supports: no source said "religious Muslims came to help"; a passenger on camera (i24) said the people there
+  "were so sweet and so helpful ... brought water, food, everything", so the narration says "Saudi medical teams and airport
+  staff took care of everyone" and her own voice carries it. His closing line ends the film.
+**Tal on Flight 1073 V1 (2026-12-04): "when someone's speaking, you want to see them, kind of how the video we did with Yossi ...
+1 minute and 6 seconds ... it's not the blonde girl ... Israel flag pop up ... Indian flag ... put an airplane flight on 'an hour
+before landing' ... for the chart, put the aircraft ... make it the best."**
+- **A bite = the speaker on camera, in sync.** Phone-call audio over B-roll (or over a face from another interview) is NOT a bite.
+  Find a recording where the person says it ON CAMERA, in any language, and caption it in English: the captain told the same
+  moment in Hindi on his video call with Modi; Yaniv said "Captain Smit is a hero ... you're not going to die today" in English
+  to India Today. A two-range bite plays its second range from a second clip of the same source so the lips stay in sync.
+- **Check WHO is talking before cropping a group shot.** Look at the mouths over 3-4 frames: the passenger was the headband
+  girl on the right, not the blonde woman the first crop held. The face moves, so each range gets its own crop.
+- **Nationality words get a flag pop** (`cuts:cut_il` / `cuts:cut_in`, sticker PNGs drawn with PIL, since makecut.py's
+  flood fill eats a flag's white).
+- **Show the thing, not a chart of it**: the aircraft diving, not an altitude chart; an airliner in the air on "an hour before landing".
+- **Length**: Yossi's 1:06 is the target; V2 came in at 74.6 s.
+
+## A livestream source carries its chat: crop it out, never paint it out (2026-12-04, Myron Gaines x the rabbi)
+Source: Myron Gaines' FIU livestream (1920x1080, Myron left, the guest right). The stream burns a live chat into
+Myron's top-left corner (x 0-295, y 0-400) and the chat is full of slurs. A median "clean plate" plus a person mask
+LEAKED chat on 4 of 15 checked stills: the camera reframes during a stream (the tree behind him changes scale between
+160 s and 385 s), so no single plate fits, and the mask then kept the text as "person". **Fix: crop the panel to start
+right of the chat column (x 300) and look at every beat's frame before rendering.** Also: ffmpeg 9 removed
+`-filter_complex_script` (use `-/filter_complex <file>`), and x264 refuses an odd output height (a 725 px panel exited
+127 with no message). Build: `system/projects/myron-shabbat-reel/build.py` (stacked split, title band, classic captions).
+
+## "The hook should be way better": write a famous person's hook with the scriptwriting skill, concrete numbers (2026-12-04, Warren Buffett)
+Tal, on the Buffett story V1: *"Using my script writing skills ... the hook should be way better."* V1 opened "Warren Buffett has died, at ninety-six. He was one of the richest men who ever lived, and he gave almost all of it away." That is the arc, but vague: "one of the richest" is an adjective doing the work (tal-scriptwriting sections 4 and 6). V2: "Warren Buffett just died, worth about a hundred and sixty billion dollars. Yet he lived in the house he bought in 1958 for thirty-one thousand five hundred dollars, and gave nearly all his billions away. This is his story." The hook library's "big number next to a small one" (Deel), the famous name first, and a picture of the small thing (his real house) under it.
+**Rule:** before voicing any AI-story hook, open `toolbox/tal-scriptwriting/SKILL.md` section 2, pick a named hook shape, and put a real number and a concrete contrast in it (a sourced figure, an object, a place). No "one of the most / richest / greatest". Check both numbers against two sources.
+**Tal on Flight 1073 V3 (2026-12-04): "when I say 17,000 feet, show graphics of 17,000 feet, then show bleeding or stabbed ... an AI
+shot of someone getting attacked, from the back" and "when you say Saudi Arabia, put it there, and put a flag ... Muslims came
+together to help the Jewish passengers."**
+- **A spoken number gets a GRAPHIC that acts it out**, not just a caption: a fall is an altimeter counting DOWN with a red arrow
+  over the aircraft (`ai-story-hayun/v1/_route/make_alt.py`; the engine's `count:` only rolls up). The caption phrase holding
+  the number is hidden with `~` so the number is on screen once.
+- **A violent beat gets its picture**: an AI still of the attack seen from behind the seats, and the wounded captain on the
+  floor reaching for the door: realistic, no faces, no gore. Agnes made both on the first try.
+- **Every place named gets its map + flag on the word** (geo TABUK with Saudi Arabia lit + a `cuts:cut_sa` flag sticker).
+- **Say the coexistence beat plainly, but only as true as the sources**: "There, in a Muslim country, medical teams and airport
+  staff came together to help the Jewish passengers." No source gives the helpers' religion, so "Muslim" describes the
+  country. A people or faith never goes in the big key-word font (LESSONS 273): the big word is CAME TOGETHER.
+- Searched YouTube for footage of the help at Tabuk: every clip online is the same passenger phone video (window, tarmac,
+  terminal). None shows the helping, so the passenger's own on-camera words carry it.
+**Tal on Flight 1073 V5 (2026-12-04): "You didn't change the voiceover. You changed the captions and the script, but you didn't
+change the voiceover."** Correct: the Saudi line `nS` was rewritten in story.py, but its cached `vo/nS.wav` / `vo/el_nS.mp3`
+were never deleted, so the narrator still said the OLD line under the NEW captions for two renders (V4, V5). I had cleared
+the cache for `n6` (the line before it) and assumed that covered it. Captions come from TEXT; the voice comes from the cache.
+- **Rule:** after ANY change to a line in `L`, delete that segment's `vo/<seg>.wav` and `vo/el_<seg>.mp3`, every one that
+  changed, by diffing L against the last build, not by memory.
+- **Gate before sending (now part of my render step):** transcribe the FINISHED file's audio (Groq) and read it against L
+  line by line. It took 30 seconds and showed the stale line at once. The contact sheet cannot see this; only the audio can.
+- Same pass: when a new line makes a segment longer, check every V clip in it against its new shot length (two Tabuk clips
+  would have frozen for 1.0 s and 0.4 s).
+**Then: "I watch Air Crash Investigation. He said that. So say yes, that's right, he watched a TV show and that's how he
+learned ... but then a dentist stepped in ... that's like funny."** When a bite lands a surprising line, the narrator CONFIRMS
+it straight after ("Yes, you heard that right. He learned it from a TV show.") and the story turns on the next beat ("Then a
+dentist stepped in"). Let the funny moment breathe instead of moving past it.
+
+## "Take out the Muslim and Jew emoji ... make the caption my style ... the title doesn't look so good there" (2026-12-04)
+Myron x rabbi V2 copied the split-debate references too literally: identity emoji pops (star of David / star and crescent),
+condensed Anton caps, and a 3 s title card mid-frame. Tal took all three out. **On a split-debate cut: no identity emoji,
+his classic captions (render-caption.py "classic", sentence case) on the seam, no title card over the footage.** What stayed
+from the references: the stacked halves and the hard cuts to one person full-screen, with a short whoosh on each.
+
+## Buffett V2 notes: a number on its word, a title on its own picture, no stock "aid" children, a big money figure on black (2026-12-05)
+Tal on the uploaded Buffett story:
+- **"He said $31,000 at second 7, but the number didn't show up there."** Groq transcribed "for $31,500" as ONE token. engine.py maps caption words to tokens by position, so one merged token pushed the big word a whole word late (onto "and", 2 s after it was said). **Fix:** `fix_words.py` in the project splits any multi-word token after a re-transcription (run engine, fix_words, engine). Check every big NUMBER's `tl.set("#kbN", {opacity:1}, t)` against the word time; a money figure is the usual offender.
+- **"The effect at 12 is weird."** The gold "This is his story" title popped over the C-SPAN band shot and the picture cut under it 0.5 s later. **Rule:** the picture under a story title starts with the title or before it, never after.
+- **"Take out the B-roll shot of the little black kids. That's weird."** Two CDC polio-vaccination photos stood in for "the Gates Foundation fights disease" and "you give it all back". To Tal they read as generic charity imagery of African children. **Rule:** no stock pictures of anonymous children receiving aid; show the giver, the place, or the real event.
+- **"At 35, $72 billion: just put a black screen and make $72 billion in the same font as GIVEN AWAY."** A headline money figure gets a black card with the figure as the big Anton key word (not the yellow `num:` style). Tal asked for this, so it overrides LESSONS 249's "no black" for a card that carries a big word; blackcheck may flag it, look at it rather than remove it.
+
+## 2026-12-05 - Romeo x Montana (Times Square homeless blessing), V1 -> V2, Tal's notes
+- **"I don't like the music."** V1 used "the most beautiful outro" (Dragonfly, Emotional folder) to match the 8.5M reference's soft build. V2: "Empire State of Mind" instrumental (Storytelling folder) for a Times Square story, checked instrumental with Demucs (vocal stem 40-70 dB under). Do not reuse Dragonfly on a street-kindness cut without asking.
+- **"You could reduce the background noise."** DPDFNet at the house 12 dB was not enough on Times Square footage. V2 used 18 dB, the house maximum. Measured between words: 2-6 dB lower on every beat with gaps, speech level unchanged. On loud-city footage start at 18.
+- **"It'll be him walking, and then it'll switch to her. How you doing?"** Open on the walk-up from behind (the friend turning her face is the hook), then HARD-CUT to the person being greeted ON the greeting line. If a passer-by blocks her at that moment, use her shot from a second later as a cutaway and get back in sync before anyone on screen speaks. `build.py` now takes a 6th shot field (source offset) and a `(cx0, cx1)` pan.
+
+## 2026-12-05 - Thaha & Sarah V1 -> V2, Tal's note on the hook
+- **"This Muslim man, then it should show him ... or should pop in."** V1 opened "This Muslim man still lights Shabbat candles" over the candles and a two-shot: the man named in the first three words was not on screen when named. A hook that says "this man" / "this woman" shows THAT person on the word. V2: "This Muslim man" = Thaha cut out, popping onto his street; "and this Jewish woman" = Sarah cut out, popping in; then the two of them together. Recipe: formats/ai-story-reel.md, CUT-OUT POP-IN HOOK.
+- **"I don't like the effects ... with the glitches ... but you can see how he pops in."** From his Arno & Mubin cut take ONLY the pop-in (cut-out + white silhouette flash on frames P, P+3, P+5), never the white smear transitions between shots.
+- **Hook lines voiced as one take must be named h1, h2, h3 ...** voice.py only joins segments matching h + digits; a segment called `h1b` was voiced as a separate take (chopped sound). Renumber instead.
+
+## 2026-12-05 - Romeo x Montana V2 -> V3, Tal's notes
+- **"You didn't include the shot with them on the escalator. Why not?"** The escalator (C1616 0-25 s: Jay telling Montana about her four kids and the ex who abused her) was transcribed but never LOOKED at, so it read as one more chat. **Rule:** before choosing beats, contact-sheet every clip every ~10 s. A location change (escalator, a car, a shop) is a scene the viewer would remember; give it a beat.
+- **"She speaks about her kids. That's super emotional ... zoom in on her."** I had left the kids out as "sensitive". Tal wants the hardest truth IN, tight on the face. Do not pre-censor a subject's own story; leave out only what could harm them (here: suicide attempts stay out).
+- **"The video's about Montana ... Montana goes and chooses them a sweater ... super emotional, which you just didn't show."** The giver choosing the gift by hand (C1611: "the pink one ... extra large ... I feel like that's meant to be ... does that feel good?") is the payoff shot. **Rule:** in a giving video, find the moment the giver picks the thing and keep it; keep the creator in focus (their face when they listen, their hands when they give).
+- **"You should stabilize the footage."** Long-lens handheld crops magnify shake ~2.4x. build.py now runs vidstab per beat before the crop.
+- **"Use Adobe Podcast to clean up the audio."** Done via his signed-in Chrome: one file of every beat's raw audio (0.3 s handles, 0.5 s gaps, map.json) -> Enhance v2 (free plan: speech 50%, not adjustable) -> sliced back per beat. **Chrome's Save As window is read-only to computer control, even with Tal's OK** - he has to press Save, or the file must come another way.
+- **"Go through all the footage in the drive. Transcribe it all yourself."** The Drive folder had exactly the four clips already transcribed; the miss was looking, not transcribing. Re-transcribe a section on its own when a long-file transcript shows round-number timings (C1616 had 1.00/2.00/5.00 s segments).
+- **"You shouldn't make it with music because music is way too loud."** The V1/V2 bed at -23 LUFS under -16 LUFS dialogue (7 dB under, as the 8.5M reference measured) was too loud on a busy Times Square street, where the city noise already fills every gap. Street-kindness cuts go out WITHOUT music unless Tal asks; if he asks, start at least 12 dB under the voices and let him raise it.
+- **"Look at the captions he did on the top. Let's copy the same color, same everything."** His Arno & Mubin title block, measured off his frames: a white SERIF caps line (closest installed match Source Serif 4 at 600) over a GOLD Anton word (#E0B058, sampled 224,176,88) with a thin pale edge and a dark drop, both lines fitted to the SAME width (~78% of frame: "AND THIS IS" 817 px, "OUR STORY" 814 px of 1056), at the TOP (white line from ~15% of height). Engine: `CAPLOOK = "arno"` (+ `GOLD = "#E0B056"`) in story.py; with it the big word is allowed every 0.8 s instead of 3.5 s. Cut-outs in a pop-in shot then sit LOWER (head top ~35% of height) so the title never covers a face.
+- **"Use the same kind of font, especially the yellow one with the word terrorism ... this Muslim man ... this Jewish woman."** Tal's direct instruction overrides LESSONS 273 for THIS device only: in the Arno title-block hook, the identity of the person popping in may be the gold word ("THIS / MUSLIM MAN", "AND THIS / JEWISH WOMAN"), because it is a matched pair, both shown with their face, in his own reel's grammar ("I USED TO BE A / NEO-NAZI"). Elsewhere a people or faith alone still never goes in the big word.
+- **Groq word times on a non-English bite are garbage (Thaha V2, 2026-12-05).** On a Malayalam bite (BITELANG "ml") whisper returned 15 "words" with starts up to 30 s past the end of a 12 s clip; the gold key word was timed at 92 s in a 76 s video and never showed ("OF" alone on screen for 5 s). For a translated bite, spread the English caption words evenly over the bite's speech (what V1 did) instead of trusting the times, and LOOK at the ending frames: a big word that never appears is invisible to every automated check.
+
+## 2026-12-05 - Romeo x Montana V3 -> V4, Tal's timestamped notes
+- **"It starts with how you doing."** No silent walk-in before the first line. The video's first sound is the greeting.
+- **"The camera should be on him ... because he's speaking."** Romeo's "What's going on?", "We're going to help you guys out" and "So we decided" were on the listener. **Rule:** know who says each line (look at the frame: whose mouth moves, who gestures) and put THAT person on screen for the line; the listener only gets the reply. Hand-place crops from gridded frames when the face tracker drifts (it drifted to Daniel and to Montana's hair).
+- **"We don't need 'Do you mind if I sit down?' / 'Is that okay?' / 'I had my first child at 25' / the Old Navy pay-to-stay talk."** Polite procedural lines and list details go; keep the line that moves the story.
+- **"You should see Montana and her"** on "It's been really hard": a two-shot when the creator is beside the subject, not a single on the subject.
+- **"Zoom in on him and then put crying."** Daniel's tears (C1609 51-61 s, hand over his face) were in the footage and left out. A crying reaction is the payoff of a reveal; tight shot + *Crying* note.
+- **"And then black, like black fade"** between "let's go get some clothes" and Old Navy: a 0.5 s dip to black marks the time jump. Tal asked for it, so it overrides "no transitions".
+- **"For [1:]31 you see the sign 40% off - we don't need that."** The crop followed a wrong keyframe onto a store sign. Check every hand-placed path on frames at the END of the shot, not just the start.
+- **"At 2 minutes you should see her speaking."** On the ending, put the creator on screen for her closing lines whenever she is visible; she is behind Romeo's jacket for her first sentence, so the camera goes to her the moment she is clear.
+- **"Move this down so it doesn't cover her face, maybe in the middle" (Thaha V2: "FOR / 37 YEARS", "JUST AS", "ABOUT / RELIGION").** In band mode (4:3 picture across the middle over its blurred copy) the faces sit at the TOP of the band, exactly under a top title. The arno title block now goes to the middle (y 1180) on every band shot automatically, over the bodies - where his own Arno "BUT NOW" sits. Full-frame shots keep the top. Check every band shot's faces on a still before sending.
+- **Three notes in a row, "move this to the middle" (couple photo, the embroidery-shop sign, the band shots).** Tal wants the
+  Arno title block in the MIDDLE of the frame (y 1180) on every shot, faces or not; only the hook's pop-in shots keep it at the
+  top (PLAN flag `captop`), like his Arno opener. Engine `_captop()` does this for CAPLOOK "arno". When he corrects the same thing
+  twice, change the rule, not the one shot.
+- **Tal's own Frame.io notes on "Birhan - All Jews Are White" (SOCIAL ACCORDS / SHOT IN ISRAEL / FINAL VIDEOS / TO REVIEW), read 2026-12-05:** 14.6 s cut "where are you from"; 24.4 s add an Ethiopia flag; 27.5 s put "BETA ISRAEL" in big letters; 47.7 s he re-records the Sigd line; 70.5 s flags on the country names. Pattern (also in his Nvidia notes and Flight 1073): **a country named on screen gets its flag; a key name gets the big gold word.** Recipe in formats/nas-explainer.md (2026-12-05 Birhan box).
+- **MD Motivator V1 (2026-12-05): a white caption over a white UI card is invisible** ("Today, ... people follow him" over the recreated profile card). Any fx/socialcard or white wcard shot gets `nocap` - the card itself carries the number. And an interview bite's out-point must be checked against the NEXT speaker's first word in the word timings: whisper stretched "heard." to 203.12 s, swallowing Maury's "And that changed your life"; the transcription gate on the finished file caught it.
+- **Hanukkah V2 -> V3 (Tal, 2026-12-05): "46 seconds - that part is the most interesting, so that should be in the intro."** The strongest picture of the story (the menorah under the Burj Khalifa) sat in the middle. Before rendering, ask of every beat: is this more surprising than my hook? If yes, it goes in the hook and the body stops repeating it. His hook wording: "In Bahrain, Muslims and Hasidic Jews celebrated Hanukkah together ... a Muslim from Pakistan celebrated it too" - plain, place-first, no titles ("king", "cleric") he did not ask for.
+- **Independent review, 2026-12-05 (system/projects/REVIEW-2026-12-05.md):** (1) the engine's opening gold "glow" over shot 1 tinted the hook's Bahrain flag orange and haloed a cut-out - `NO_GLOW = True` in story.py turns it off; (2) a quote said by someone NOT on screen (the London imam over a Karachi crowd) reads as the on-screen people's words - give it its own card; (3) name chips (WHO) over ~30 characters wrap and clip - keep them short; (4) finals peaked -0.6 to -0.9 dBTP and came out 96 kHz (loudnorm upsamples) - final encode now `loudnorm=I=-14:TP=-1.5:LRA=11` + `-ar 48000`; (5) the big gaps to the references are pace (ours 22-27 cuts/min vs 48-58), proof on screen for every claim, sound shape on every video, a clean frame (few blur bars / half-blurred bands), and caption contrast.
+- **MD Motivator V3 -> V4 (Tal, 2026-12-05): "not like the Deploy. It's way too long. The Deploy only does 5 or 6 seconds [of the subject talking]. Like the captions ... at 50 s, 20 million views - move that lower, maybe pop that in."** A cold open on the subject's voice is ~4-6 s (one strong line inside ONE camera shot - a camera cut inside the bite read as a glitch), not 25 s. Deploy captions: `CAPLOOK = "obsession"` + `CAPBLUR = True` + `OB_FS1, OB_FS2, OB_CAPS2, OB_Y, OB_Y_ON, OB_BOX = 70, 126, True, 900, 1325, True` (small line + CAPS key word 1.8x, dark box that builds word by word, y 0.47 on B-roll / 0.69 on a talking face). A number he SAYS becomes a counter that pops in the caption slot (`count:cap`). Whole film ~55 s at 40+ cuts/min (`PACE = (45, 60)` checks).
+- **Tal, 2026-12-05 (MD V4 -> V5): "Deploy colours are orange - Social Accords is yellow. You don't need to copy Deploy, copy Founded and all the other ones you studied ... every little detail: captions, music, graphics, everything."** Our explainer standard is now FOUNDED (DgGWaDZRkwD) detail by detail: `CAPLOOK = "rolefont"` (one small 51 px two-font line at y 0.50, content words heavy, function words + numbers serif italic, white + soft shadow, no box, no big word); cards are SOCIAL ACCORDS YELLOW `wcard:#FACC27` (black text), never red/orange, about one every 4-5 s as the spine and on every date; 4 quick portraits of the subject on the name; GRADE; IMPACTS on intros/dates/obstacle/end; no whooshes or ticks; music a beat with sub - full under the hook, thin under backstory, drop under the obstacle, return on the turn, dead stop on the last word; 45-60 cuts/min (`PACE`). A caption line of CAPS sized as if lower case overflowed ("MEDICAL SCHOOL") - the fit now measures caps wider.
+
+## 2026-12-05 - Romeo x Montana V4 -> V5
+- **"Number 41 - it's on the girl in white way too long, put it on his face."** After "So we decided", Montana held 5.3 s while Romeo told Daniel the plan. A listener single over ~1.5 s while someone else delivers news is too long: speaker for the news, then the RECEIVER's face for the words that land ("hotel for a week" -> "Are you serious?").
+- **"1:50 says 'going to this hotel', but that's Montana speaking."** The line played over Jay and Daniel because Montana was hidden behind Romeo's jacket. Hidden is not a reason to leave her off: take her from the nearest seconds where she is visible in the same scene (source-offset shot), without reusing any second the edit shows elsewhere.
+- **Tal's "editor package" (one link, timeline + everything) = `package.py`** in the job folder: FCP7 XML (Premiere + Resolve), every shot stabilised/cropped with 2 s handles, per-beat cleaned audio with handles, captions as full-frame PNGs + .srt, logo, outro, the reference render, README; zipped to the job's Drive folder. Verify by reading the XML back and matching a frame per shot to the render (a concat-with-inpoint rebuild drifts and is NOT a valid check).
+
+## 2026-12-06 - Yellow cards: the caption must read on the card (Holy Sepulchre V1, Erika V1)
+- A caption that STARTS on a picture and runs into a yellow `wcard` stayed white on the yellow ("dates to 1517"): unreadable.
+  engine.py now darkens that caption while the card is up (`tl.set` color #0b0b0b at the card's start, reset at its end).
+- On an empty yellow/white card, the 51 px rolefont line looked like an empty frame. The line IS the card, so it now prints
+  at 2x (`ROLEFONT_FS * 2`, fit to 960 px). Founded's cards carry their words big.
+- A green blob on the edge of a portrait was a party balloon, not a keying error. Look at the full frame before "fixing" a picture.
+- A hyperframes render can hang with an empty log and no chrome-headless (Naima, 50 min). `ai-story-kit/render-watchdog.sh`
+  kills a render that has had no chrome-headless for 10 minutes.
+- (2026-12-06, later) The render hangs had one root cause: DRIVE A: WAS UNPLUGGED. TEMP pointed at A:/_work/tmp, so every
+  render died with "ENOENT mkdtemp A:\_work\tmp\hf-render-XXXXXX" or hung inside npx with an empty log. Before blaming the tool,
+  check the drives (`Get-PSDrive`). `ai-story-kit/renderq2.sh` now renders with TEMP on C:, calls the installed hyperframes 0.8.133
+  directly (no npx), deletes the old draft first (a failed render had silently reused yesterday's draft), and runs
+  `hyperframes check --timeout 120000` before every render (lint errors block; contrast/layout/runtime are logged in _hfcheck.json).
+- TaskStop on a background bash does NOT kill its children: three render queues ended up running at once. Kill the process tree
+  (`taskkill /PID <pid> /T /F`) and list `renderq|hyperframes` processes before starting a new queue.
+- Never leave a second root .html with data-composition-id in a story folder (a backup `_index.prev.html` did): HyperFrames may
+  treat it as a second entry point and play the audio twice. `hyperframes check` flags it as multiple_root_compositions.
+- (2026-12-06) SNAPCUTS moved a cut onto a word onset but left the next clip's in-point where it was: a talking bite cut in two
+  slipped out of lip sync by up to 0.18 s (head-covering builder found Fatima 5 frames ahead). engine.py now shifts the clip's
+  data-media-start by the same amount (SNAPOFF). All queued stories were rebuilt with it.
+
+## 2026-12-06 - Reposting to TikTok/YouTube: the original first, Instagram last
+
+Tal asked for every reel on @thesocialaccords that is not on TikTok or YouTube to go into Frame.io
+`SHOT IN ISRAEL / FINAL VIDEOS / NEEDS TO BE POSTED ON OTHER PLATFORMS`. Before I downloaded anything he
+stopped me: *"before you go and download them ... connect to my iCloud photos ... maybe it's there"* and
+*"go into the CapCut or Frame.io saves"*. His finished exports live in iCloud Photos (`copy_<UUID>.mov`,
+`Afghan Women - v5 - 1080p.mp4`) and on Frame.io; an Instagram download is a re-compressed copy.
+
+- **Order: Frame.io file -> iCloud original -> Instagram download.** Only collabs posted from someone
+  else's account are usually missing from both.
+- **Match by length, not by name.** yt-dlp `--print duration` per reel; iCloud `duration` from the
+  CloudKit query; Frame.io by ffprobe on the signed URL (`_frameio-durations.mjs`). Within 0.05 s on the
+  post day was right every time; a 0.3-0.6 s hit weeks earlier was always a coincidence. Confirm an
+  unsure one with three frames side by side.
+- **Frame.io's own folders answer "is it already posted"**: four reels that looked missing (Jerry Stein =
+  "Papa", Eliya Cohen, Sara, the bread seller) sit in `POSTED / Posted to all platforms`.
+- Metricool's TikTok/YouTube post lists are the fast check; the TikTok/YouTube tabs in Chrome froze.
+- Instagram serves 1080x1920 as VP9; convert to H.264 (CRF 16) before it goes to TikTok.
+- Copy, do not move: `files.copy` (a version stack needs `versionStacks.copy`).
+- (2026-12-06) When YouTube blocks downloads with its bot check, Dailymotion's API search + yt-dlp works for FRANCE 24, DW, AFP,
+  euronews and beIN footage (women-afghanistan-iran builder). Credit the broadcaster on screen; nothing is cleared.
+- (2026-12-06) glitchcheck.py reads `_eng.log`. Engine runs that log elsewhere (_eng2.log...) leave it comparing a NEW render with
+  the OLD plan ("46 cuts not in the plan"). Always write the engine log to `_eng.log`.
+- (2026-12-06) Credits: engine looked credits up by exact `name@offset` and labelled any `g_` ref "AI IMAGE" - real AP footage
+  named g_* got the AI label. Now: fall back to the clip's `@0` credit; only a g_ PHOTO is an AI still.
+- (2026-12-06) A source clip's first frames can carry a text dissolve or a logo (Karachi: "ANTISEMITISM IS THE OLDEST FORM OF
+  HATE" fading out over the AMMWEC logo). Look at frame 0 of every clip's in-point, not just its middle.
+- (2026-12-06) Tal: "you see that there are glitches? ... both of them". A 2-fps contact sheet cannot see a 1-frame flash or a
+  stutter. Every finished render now also gets ai-story-kit/framescan.py + cutscan.py (frame by frame) and audioscan.py before
+  it is sent. Found: the gold SA outro was 25 fps footage padded to 30 (a repeated frame every 6th = judder in the last second of
+  EVERY video) - rebuilt with mpdecimate + minterpolate blend (backup outro-*.judder-bak.mp4); a 1-frame stale picture at a
+  bite's first frame; a shaky source clip with jump frames.
+- (2026-12-06) My own SNAPOFF fix caused glitches: shifting EVERY clip's in-point with its snapped cut pulled B-roll in-points
+  back across cuts inside the source = 1-3 frame flashes of the wrong picture (4 of 5 bad first frames in Shared Gold/Hatzalah).
+  Lip sync only matters on talking bites, so the shift now applies to `b_*` refs only. Any engine change that moves media
+  in-points must be followed by cutscan.py on the next render.
+- (2026-12-06) iPhone HDR (HLG, arib-std-b67/bt2020) clips push HyperFrames into its "layered HDR" capture, which crashed twice at
+  54% on this laptop ("Target closed", RAM). Tone-map such clips to BT.709 SDR in src/ first (zscale+tonemap=hable; originals
+  in src/_orig/). Check: ffprobe color_transfer on every src clip before rendering.
+- (2026-12-06) Two glitches no frame scanner flags: (a) a bite/clip that plays past the END of its file freezes on its last
+  frame (engine.py now prints "WARNING overrun" with the frozen span - fix every one before rendering); (b) a `count:` counter
+  overlapping its caption so the viewer sees 800 -> 0 -> 800. Also: CNN-style sources open inside their own dissolve - an @0
+  in-point can ghost the previous picture for ~0.4 s. Skim every film at 10 fps, not only the flagged spots.
+- (2026-12-06) Empty yellow cards: a card that cuts in before its first spoken word sat blank for up to 1 s (Shared Gold:
+  "No Rio.", "became 2021.", "In the final,"). That is an empty screen (Tal's rule). engine.py now shows the first word from the
+  card's first frame, for running captions pulled onto a blank card and for a card's own text. Check the contact sheet for
+  plain yellow tiles before sending.
+- (2026-12-06) The first "never an empty card" fix pulled a phrase onto a card even when the previous phrase was still on screen
+  there: two captions printed on top of each other (Victor: "he says," over "sold OxyContin,"; "The" over "my new drug.").
+  Now a pre-pass pulls only when the card would otherwise be empty, and every caption ends where the next begins. Check:
+  no two caption clips in index.html overlap by more than 0.01 s (rounding).
+- (2026-12-06) Tal, after every video passed frame/cut/audio/caption scans: "there's glitches on them ... I don't think you understand".
+  The scans measure what I can name, not what he sees. Fixed every remaining suspect at the pipeline level: no halftone dot grid in
+  the Founded look (it shimmers on zooming photos on a phone), renders at `-q standard` (draft = ultrafast CRF 28 + JPEG-80 frames),
+  phone copy CRF 19 lanczos (was CRF 26, ~1.3 Mbps). Still open: 25 fps news sources padded to 30 (a repeated frame every 6th).
+  When he says "glitches" without a time, ASK for one second in one video - it calibrates the whole hunt.
+- (2026-12-06) Tal's new series idea: "The Story You Never Knew" - open on something billions recognise (Barbie, WhatsApp, polio
+  vaccine, Wi-Fi), reveal the Jewish human story behind it. Chosen first: Salk, Koum, Handler, Lamarr, Spielberg/Shoah testimonies.
+- (2026-12-06) Tal finally named the glitches: (1) Hanukkah ~16 s "it like starts again" = the same clip cut back into itself at a
+  later moment with the same framing (igmenorah @0 -> @3.0 -> @5.0): a jump cut reads as the video restarting. engine.py now
+  compares the last frame of a shot with the first of the next when both come from one clip; if they look alike (mean grey diff
+  < 22) the 2nd shot is auto-joined (plays straight on, "NOTE jumpcut auto-joined" in _eng.log). (2) "in the world, they move
+  like down and up. They're not staying in the middle" = my caplow/bite LOW slot made the caption line jump between y 960 and
+  1480. rolefont now keeps EVERY caption and counter at the middle (ROLEFONT_LOWSLOT = True in a story restores the old slot).
+  Lesson: a viewer's "glitch" was a design choice of mine (moving captions, jump cuts), not a broken frame - my scanners could
+  never find it. Ask for the second, then generalise the fix.
+- (2026-12-06) Rules made for the old LOW caption slot must go when the slot goes: "end a low caption when a yellow card cuts
+  in" kept cutting "your question." to 0.25 s and left a 1.5 s EMPTY card (Shoah testimonies). Now gated on ROLEFONT_LOWSLOT.
+  Also: a flag sticker placed at fixed x,y (flag:pl@Poland@820,1050) can land on a mouth - look at the frame.
+
+### 2026-12-07 - Middle captions landed on faces in strip shots (Ruth Handler V1, Salk V1, Koum V1)
+Pinning rolefont captions to y 960 (Tal 2026-12-06: "they move like down and up") put every caption on a 16:9 letterbox strip's
+middle - Ruth's face, Salk's mouth, the Facebook logo. Ruth V1 was 45 of 70 shots strips. Fix in engine.py: with middle captions the
+strip sits ABOVE the caption line (`STRIPTOP` 296, picture y 296-904) and the caption reads on the black under it; captions never move.
+Check: a sheet of every strip shot (stripsheet) before sending. Salk and Koum re-queued for V2.
+
+## 2026-12-07 - Malala V2: dropped a bite from SEQ, the voice track kept it (Tal: "the words are not the same")
+Removing `("m2", ...)` from SEQ and re-running the engine after `touch voice.wav words.json` rebuilt the PICTURE and the
+captions without the bite, but the engine only re-assembles voice.wav when story.py is newer than it, and the touch made it
+older. So the old voice (with the 10 s Oslo bite) played under a timeline without it: everything after the cut ran 10 s late,
+and it was uploaded. **The touch trick is only for edits that do not change SEQ.** When SEQ changes: back up words.json,
+`mv voice.wav voice.old.wav`, run the engine once (it rebuilds voice.wav from vo/*.wav - no new TTS), restore the backed-up
+words.json (timings are per segment, so they still hold), touch it, run the engine again. Then CHECK: transcribe 10 s of
+voice.wav after the edit point and compare with timeline.json - the render read-back (_readback.txt) showed the bite still
+there and nobody read it. Read _readback.txt against the script on every render, not just glance at it.
+
+### 2026-12-09 - Montana "contrast" carousels: her line is a small complaint, not a freedom
+Tal, on the second Iran-women carousel: "I can speak up for my friends is not good, be more creative ... ugh I hate long train rides ... my lawyer is not answering the phone." The top line is a tiny everyday annoyance in her voice ("The passport line took forever.", "My lawyer still isn't answering my emails."), and the woman below is what that same everyday thing costs in Iran. A line that states a freedom ("I can sing onstage") reads as a lecture; the complaint lets the bottom half do the work. At most one or two lines start with "Ugh". Other rules he set the same day: top is ALWAYS Montana, bottom is ALWAYS one specific woman and what happened (no text-only slides, no law with no person); no years in the captions ("so it feels more relevant"); no "the authorities deny it" line; "Remember their names" is ONE slide with every face and "And so many more." at the bottom. Builder: system/projects/carousel-iran-women/make.py (split, faces, message), spec iran3.json.

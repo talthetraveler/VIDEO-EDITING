@@ -1,0 +1,42 @@
+{
+ "name": "interaction-spain-camel-man",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal meets a man on a Spanish boardwalk who is from Mauritania, where Tal is going in two days; the man promises to help, then shows photos of his camels. The reveal 'this guy owns camels' is the beat. Picture is phone-screen heavy after the first shot.",
+ "title": "I met a stranger on a boardwalk in Spain and he owns camels in Mauritania, where I'm going in two days",
+ "title_lines": [
+  "I met a stranger on a boardwalk in Spain and he",
+  "owns camels in Mauritania, where I'm going next"
+ ],
+ "title_options": [
+  "pov: you meet a stranger on a Spanish boardwalk and he owns camels in Mauritania",
+  "Yo, this guy owns camels in Mauritania"
+ ],
+ "post_caption": "Yo, this guy owns camels in Mauritania.",
+ "flag": "spain",
+ "src": {
+  "0007": "A:/COPY 12/Spain. Canary islands/CLIP/C0007.MP4",
+  "0009": "A:/COPY 12/Spain. Canary islands/CLIP/C0009.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0007", "in": 0.0, "out": 11.3,
+   "why": "hook: the two of them on the boardwalk, 'he's from Mauritania'",
+   "say": ["So I just met this guy right now", "and he told me he's from Mauritania.", "Viva Mauritania!", "And in two days", "I'm going to Mauritania.", "So maybe I'll meet his family there.", "Let's see what happens.", "Just met him walking", "on the boardwalk."]
+  },
+  {
+   "clip": "0009", "in": 5.4, "out": 16.8,
+   "why": "he promises to help, and the camels",
+   "say": ["So when I go to Mauritania,", "you can help me.", "No problem.", "I have, look, I have this.", "You have camels?", "Yeah.", "You have a camel?", "I like it.", "Yo, this guy owns camels", "in Mauritania."]
+  },
+  {
+   "clip": "0009", "in": 21.1, "out": 27.4,
+   "why": "is it yours, owner, yes. Ends on the punchline",
+   "say": ["Is it yours?", "Yeah.", "Owner?", "Yes, it's mine.", "Bro, this guy owns", "a hell of camels.", "So you're hopping on that."]
+  }
+ ]
+}

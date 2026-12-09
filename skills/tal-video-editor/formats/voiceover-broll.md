@@ -1,5 +1,81 @@
 # FORMAT — VOICEOVER + B-ROLL (his voice drives, the picture illustrates)
 
+## CURRENT RECIPE (2026-12-05) — Talking to camera + B-roll. Read this first; the evidence is below it.
+
+**Input:** him (or someone) talking to camera in one take, selfie or studio; that sync sound IS the voiceover
+(ROUTING.md section 0). Reference: `Ddg_B1-gXCf` (@montanatucker, measured 2026-12-05, box below) + his own two films
+(sections 1-7). A held take with few cutaways is `talking-head.md`; a script + his own B-roll explainer is `nas-explainer.md`.
+
+1. **Tag every phrase** PIVOT / NOUN / LIST / ABSTRACT / QUOTE / SUBJECT (section 1) in `SCENE-PLAN.md`. The job decides
+   the shot; the picture changes when the thing named changes, never by mood or on a timer.
+2. **PIVOT = his face**: jump cuts alternating ~1.0x / 1.15x every 1-2 s (A-roll ~30 %, median visit ~1.4 s).
+3. **NOUN = literal B-roll** of exactly that thing, from his own archive first; **LIST** = one clip per item (~1 s);
+   inside an abstract clause a new clip every 1-2 words. **A country named = its flag; a number = its own graphic**
+   (Tal's notes on Birhan / NVIDIA / Flight 1073, 2026-12-05).
+4. **ABSTRACT or "they said" = a receipt**: the real tweet / post / headline as a card (~90-95 % width) over his blurred
+   A-roll, an article punched in by steps to a highlighted quote. Never a white caption over a white card (`nocap`).
+5. **QUOTE = the other side's own clip with its own audio**, uncut, his captions OFF, the bed ducked 9-14 dB.
+6. **Hook in ~1 s on the strongest picture** ("Imagine doing **this**" with the receipt landing on "this"); the most
+   surprising picture of the story goes in the hook (LESSONS 2026-12-05).
+7. **Pace:** ~40-42 cuts/min, median shot ~1 s, 193-199 wpm, the voice never stops (every pause and breath cut).
+8. **Captions:** white, sentence case with punctuation, soft shadow, no outline or box, 1-3 words, one line, hard swap.
+   His own films: `"captionStyle": "nas"`, `"captionKeys": []`, `"capY": 0.61` (section 5); the Montana reference sits
+   bigger (~95 px) and higher (y 0.57). No gold key word; emphasis = one CAPS word at most.
+9. **Sound:** a bed ~18 dB under the voice, ducked under quote clips, faded over the last 4 s; a low boom on each section
+   turn, no whooshes; DPDFNet cleanup; -14 LUFS, -1 dBTP.
+10. **End on his face with the thesis line.** On a Social Accords post: the brand line ("...the headlines will not show
+    you"), then the 1 s gold SA outro. Keep her gore register out: structure only (claim -> receipt -> their words ->
+    answer -> identity -> thesis). Third-party clips only when Tal supplies them.
+
+**Pipeline:** `build-edit.mjs` has `push.audio` (one beat's picture over another beat's sound), `push.nocap`, jump-cut
+zooms, the 16:9 band over blur and `"hit"` on a cut. The receipt card over blurred A-roll and stepped punch-ins with a
+highlight were NOT built on 2026-12-05: check `IMPLEMENTATION-AUDIT.md` before promising them.
+
+---
+
+> **2026-12-05: THE "TALKING TO CAMERA + B-ROLL" REFERENCE, MEASURED.** Tal sent
+> `instagram.com/reel/Ddg_B1-gXCf` (@montanatucker, 165 s, 35.7K likes; views
+> unknown). It is his 5th style (ROUTING.md §0): **one person talks into a
+> selfie camera, and HER sync sound is the voiceover.** It belongs in this
+> preset, not a new one. The numbers match his own two films here (195 wpm vs
+> 193-199; 42 cuts/min vs ~40), and so does the rule that the script decides
+> each shot (§1). It differs in four ways: **selfie A-roll instead of the
+> studio**, **receipt cards over her own blurred A-roll**, **the opponent's own
+> words as uncut quote clips**, and the cut rate *inside* B-roll.
+> Full study: `assets/references/ig-Ddg_B1-gXCf-2026-12-05/NOTES.md`.
+>
+> | | measured |
+> |---|---|
+> | pace | **117 shots, 42 cuts/min (51 without the quote clips), median 0.97 s**; 54 % of shots < 1 s |
+> | screen time | A-roll 32 % · full-bleed B-roll 37 % · quote clips 19 % · cards over blurred A-roll 6 % · 16:9 band over blurred fill 5 % |
+> | A-roll | selfie at arm's length, chest-up, plain wall, ungraded. 29 visits, **median 1.4 s**; jump cuts alternate **~1.0x / 1.15x**; one accent punch-in on a gesture |
+> | B-roll | runs of **~3 shots / 2.8 s** between face visits. On a LIST, one clip per item (~1 s). Inside an abstract clause a **new clip every 1-2 words** (5 war clips on "one of the most serious accusations under international law") |
+> | receipts | tweet / IG post / article / 3 headlines as **cards (~90-95 % width, centred) over her heavily blurred A-roll**, 4-frame fade+scale in, slow push; article **punched in by steps to a yellow-highlighted quote** |
+> | quotes | the opponent's OWN audio, 2-13.5 s uncut, 3 times + a 2 s callback later; **her captions switch off**, the source's subtitles stay |
+> | captions | white #FCFCFC, **Helvetica-Neue-Bold-like, sentence case with punctuation, soft drop shadow, no outline/box, ~95 px (0.088 W), centre y ≈ 0.57, 1-3 words (mean ~2), one line, hard swap, no animation**; emphasis is a single CAPS word ("The QUEEN") |
+> | sound | voice never stops (0 gaps ≥ 0.3 s); bed ~18 dB under, **ducked 9-14 dB under the quote clips**, faded over the last 4 s; **~6 low "boom" hits on section turns** (0.7 / 8.0 / 32.7 / 80.1 / 100.9 / 158.3 s), no whooshes; war clips keep their own sound under her voice |
+> | open / close | hook in 1.2 s: "Imagine doing **this**" with the receipt photo landing on "this". She ends on her own face with the thesis line: **no CTA, no logo, no end card, no made graphics** |
+>
+> **Recipe for Tal:** film the take in one go into the phone (or the studio),
+> then: (1) tag every phrase PIVOT / NOUN / LIST / ABSTRACT / QUOTE (§1);
+> (2) PIVOT = his face, with a jump cut every 1-2 s; (3) ABSTRACT or "they
+> said" = a real screenshot as a card over his blurred A-roll; (4) the other
+> side's own clip with its own audio, captions off, the bed ducked;
+> (5) B-roll on each noun, from his own archive first (as she uses her Gaza
+> and family footage); (6) a low hit on each section turn; (7) end on his face.
+> **His positioning differs from hers:** the "who did you forget" list montage
+> of Oct-7 violence and the face-blurred atrocity footage are *her* register.
+> For "Israel beyond headlines" keep the structure (claim -> receipt -> their
+> words -> answer -> identity -> thesis) and leave the gore out. Third-party
+> clips only when Tal supplies them (§4).
+>
+> **NOT BUILT YET** (build-edit.mjs cuts beats that each carry their own audio):
+> a B-roll track laid over one continuous A-roll audio; the receipt card over
+> blurred A-roll; stepped punch-ins and a highlight on a screenshot; SFX hits
+> placed on cuts; ducking the bed under chosen beats (the bed is one fixed
+> level today). Already there: captions off per beat (`push.nocap`), the
+> 16:9-band-over-blur (build-edit's square path) and jump-cut zooms.
+
 Tal, 2026-09-28, handing over a zip of his own cuts: *"see like how I did that
 video where it showed the references ... 'For two years, I traveled the whole
 world hiding that I was Jewish.' You can see the script and how I wrote it and

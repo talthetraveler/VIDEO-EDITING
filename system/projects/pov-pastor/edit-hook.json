@@ -1,0 +1,170 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "martha luther king": "Martin Luther King",
+  "david ben gurin": "David Ben-Gurion",
+  "anti-semitic": "antisemitic"
+ },
+ "title": "POV: MEETING A PASTOR BRINGING\n500 PASTORS TO ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_PASTOR_HOOK_RAW.mp4",
+ "beats": [
+  [
+   "local-f5bbae390af769a4",
+   45.509,
+   48.505,
+   0.5,
+   "he had a dream of bringing 4 000 pastors to israel",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.505,
+    "y": 0.454
+   }
+  ],
+  [
+   "local-f5bbae390af769a4",
+   1.389,
+   15.515,
+   0.5,
+   "Hey, excuse me. Sorry. Are you guys from Israel? No, actually not the States. You're from America? Nice to meet you. What brings you guys to Israel? I'm a pastor back in the States, and we're bringing some pastors to Israel in a few weeks, a few days, actually, and it's going to be huge.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-f5bbae390af769a4",
+   15.44,
+   27.479,
+   0.5,
+   "Wait, so you're a Christian that's visiting Israel? Yeah. Wow, welcome home, man. Is it your first time? No, no, no. Many times, man. Many times. How many times have you been here? This will be my 30th path. You've been to Israel 30 times? Yeah, 20 years.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-f5bbae390af769a4",
+   33.706,
+   55.34,
+   0.5,
+   "wait so you're bringing 500 pastors to israel yeah yeah 500 pastors to israel why historical back in 1967 dr martha luther king he was writing letters to david ben gurin who was the prime minister at that time he had a dream of bringing 4 000 pastors to israel right 1967 six-day war breaks out he postpones it to 68 he gets assassinated the trip never happens",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.461,
+    "y": 0.447
+   }
+  ],
+  [
+   "local-f5bbae390af769a4",
+   66.94,
+   81.7,
+   0.5,
+   "So me and a few buddies, we got together and said, you know what? Let's finish the project. Let's get it done. I was here last year with, there was 1,000 passengers here last year. I was here for that. But here's the problem. There was not enough of us on that trip. So we said, let's do our own. Let's make it, let's call it unfinished business.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.358,
+    "y": 0.452
+   }
+  ],
+  [
+   "local-f5bbae390af769a4",
+   82.601,
+   93.55,
+   0.5,
+   "We had 1,000 passengers sign up. We can only take 500. We've got 25 Jewish rabbis coming with us. We got another 100 pastors from Africa coming. I have goosebumps, man. It's real. It's real, man. It's happening.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.38
+    ],
+    "manual": true,
+    "x": 0.366,
+    "y": 0.464
+   }
+  ],
+  [
+   "local-90594816eafaac31",
+   8.14,
+   44.485,
+   0.5,
+   "when there's an anti-semitic event we want to make sure within 72 hours we get boots on the ground so we will deploy a pastor particular african-american pastor within 72 hours or less to be at that synagogue that federation you you organize that we organize it fully funded you said you send pastors to and not only are they there just to be in presence but they will have an op-ed they'll have a press or they'll make sure there's an active service. So maybe we're washing the swastikas off the wall. Maybe we're providing lunch for the Federation. Maybe we're just standing and sitting in shiva. Whatever it takes, we wanna show our Jewish friends that we're standing shoulder to shoulder. And that's the name of the initiative, shoulder to shoulder initiative.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.491,
+    "y": 0.494
+   }
+  ],
+  [
+   "local-90594816eafaac31",
+   52.18,
+   54.691,
+   0.5,
+   "It's Saturday people today, Sunday people tomorrow.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.22,
+     1.22
+    ],
+    "manual": true,
+    "x": 0.458,
+    "y": 0.464
+   }
+  ]
+ ]
+}

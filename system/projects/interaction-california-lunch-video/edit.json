@@ -1,0 +1,159 @@
+{
+ "name": "interaction-california-lunch-video",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "He asks 'what do you lose, only gain', the owner says yes, the tray arrives, and his real reaction. Cards 325 and 326 are the same scene (C0048 then C0049), so one reel.",
+ "title": "a restaurant in California traded me lunch for a video 🇺🇸",
+ "title_lines": [
+  "a restaurant in California traded me",
+  "lunch for a video"
+ ],
+ "title_options": [
+  "pov: you travel California with no money and a restaurant feeds you 🇺🇸",
+  "he gave me fish and chips for a video 🇺🇸"
+ ],
+ "post_caption": "I offered a restaurant owner a free video. He gave me fish and chips and clam chowder.",
+ "flag": "usa",
+ "src": {
+  "C0048": "A:/COPY 12/california/sony videos/C0048.MP4",
+  "C0049": "A:/COPY 12/california/sony videos/C0049.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0048",
+   "in": 36.0,
+   "out": 40.5,
+   "x": 0.5,
+   "why": "cold open: his face and the payoff line, 'no way bro, I just got a free meal right now in California'. Then back to how it happened",
+   "say": [
+    "No way, bro.",
+    "I just got a free meal",
+    "right now in California.",
+    "This is crazy."
+   ]
+  },
+  {
+   "clip": "C0048",
+   "in": 15.62,
+   "out": 35.8,
+   "x": [
+    [
+     4.0,
+     0.21
+    ],
+    [
+     7.38,
+     0.25
+    ],
+    [
+     10.18,
+     0.45
+    ],
+    [
+     11.18,
+     0.4
+    ],
+    [
+     12.48,
+     0.0
+    ],
+    [
+     24.18,
+     0.0
+    ]
+   ],
+   "why": "the pitch: 'you just lose a meal, nothing to lose, only gain', the owner's yes and the order. Starts after 'that was me'",
+   "say": [
+    "You don't lose much,",
+    "you just lose a meal",
+    "if you're a businessman,",
+    "you know",
+    "Yeah, yeah.",
+    "No, no, I say that.",
+    "Nothing much to lose,",
+    "only gain.",
+    "Yeah, I think",
+    "that's acceptable.",
+    "What I'll do is",
+    "our most popular items",
+    "are fish and chips.",
+    "So I'll grab",
+    "a fish and chips",
+    "and a cup of",
+    "clam chowder",
+    "for you",
+    "and then just",
+    "work your magic.",
+    "All right,",
+    "I'll give it to you",
+    "before I leave.",
+    "All right, thank you,",
+    "I appreciate it."
+   ]
+  },
+  {
+   "clip": "C0049",
+   "in": 0.58,
+   "out": 8.05,
+   "x": [
+    [
+     0.58,
+     0.43
+    ],
+    [
+     3.5,
+     0.43
+    ],
+    [
+     5.0,
+     1.0
+    ],
+    [
+     8.05,
+     1.0
+    ]
+   ],
+   "why": "the food arrives on a tray; 'it's not about that, I'll take care of you'. Ends before 'what's your name' so no question is left unanswered",
+   "say": [
+    "Amazing.",
+    "I'll shoot you the video.",
+    "No problem.",
+    "If nothing else,",
+    "you get a nice meal, man.",
+    "No, no, no,",
+    "it's not about that.",
+    "Yeah.",
+    "I'll shoot you something,",
+    "take care of you."
+   ]
+  },
+  {
+   "clip": "C0049",
+   "in": 25.4,
+   "out": 29.8,
+   "x": [
+    [
+     4.0,
+     0.5
+    ],
+    [
+     5.6,
+     0.5
+    ],
+    [
+     8.4,
+     0.43
+    ]
+   ],
+   "why": "the ending line: 'this would cost like $20, this is insane'. Ends on the warmest second",
+   "say": [
+    "This would cost",
+    "like $20.",
+    "This is insane."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "name": "vo-ecuador-tribe-v6",
+ "text": "I was on my way to one of the last hunter-gatherer tribes on earth, and in twenty-four hours, the people who follow me raised nearly ten thousand dollars for them. This is how it all started. I flew to Ecuador with no plan. I got myself to a town called Coca, some of it on my skateboard holding onto the back of whatever was moving, and found the son of a Waorani leader. He offered me the normal trip, with a translator and a chef, and I said no, whatever you eat, I eat, wherever you sleep, I sleep. So then a guide told me Bameno was eleven or twelve hours up the river, and then he told me a little more than I wanted to know. By dark we had no map and no food left. Then an elder called Minigua took out his blowgun. He missed, and missed again, then put a dart straight through the fruit and handed it to me. A few days later I dented one of their cooking pots, so I promised her a new one, posted one story about it, and the people who follow me did the rest. A canoe went back up that river full of pots and rice, without me in it.",
+ "look": "C",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "nearly ten thousand dollars",
+   "text": "$10,000",
+   "color": "yellow",
+   "dur": 1.4
+  },
+  {
+   "at": "town called Coca",
+   "text": "COCA",
+   "color": "white",
+   "dur": 1.0
+  },
+  {
+   "at": "eleven or twelve hours",
+   "text": "11-12 HOURS",
+   "color": "yellow",
+   "dur": 1.2
+  }
+ ],
+ "sfx": [
+  {
+   "at": "nearly ten thousand dollars",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/boom.mp3",
+   "off": 0.0
+  },
+  {
+   "at": "eleven or twelve hours",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6057.MP4",
+   "in": 0.0,
+   "dur": 7.9,
+   "post": 0.15,
+   "why": "cold open (Tal): him under the tarp, speaking: '(We're) currently hiding under this tarp right now because we're going to be passing by an area where there's a tribe that has no contact with the outside world' (Groq 0.00-7.88; stops before 'and if they see a gringo')",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.94,
+     "text": "Hiding under this tarp right now"
+    },
+    {
+     "t0": 1.94,
+     "t1": 3.8,
+     "text": "because we're passing by an area"
+    },
+    {
+     "t0": 3.8,
+     "t1": 5.62,
+     "text": "where there's a tribe"
+    },
+    {
+     "t0": 5.62,
+     "t1": 7.9,
+     "text": "with no contact with the outside world"
+    }
+   ]
+  },
+  {
+   "after": "Ecuador with no plan",
+   "clip": "A:/COPY 12/Ecuador/long form/4K Video Edit.mp4",
+   "in": 11.68,
+   "dur": 7.62,
+   "why": "his own words in Miami, holding up the $100 bill: 'I'm only bringing $100. Let's see what I can do in Ecuador with $100. Let's see how long it lasts. When it runs out, I'm back home.' (Groq 11.68-19.26)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.3,
+     "text": "I'm only bringing $100"
+    },
+    {
+     "t0": 2.3,
+     "t1": 4.4,
+     "text": "Let's see what I can do in Ecuador"
+    },
+    {
+     "t0": 4.4,
+     "t1": 5.76,
+     "text": "Let's see how long it lasts"
+    },
+    {
+     "t0": 5.76,
+     "t1": 7.62,
+     "text": "When it runs out, I'm back home"
+    }
+   ]
+  },
+  {
+   "after": "than I wanted to know",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00328.MTS",
+   "in": 29.22,
+   "dur": 2.4,
+   "why": "the warning lands on his face: 'Okay, better you don't tell me this.' (v4 verified)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.94,
+     "text": "Okay, better you"
+    },
+    {
+     "t0": 0.94,
+     "t1": 2.3,
+     "text": "don't tell me this."
+    }
+   ]
+  },
+  {
+   "after": "no map and no food left",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00033 (1).MTS",
+   "in": 3.4,
+   "dur": 6.05,
+   "why": "the turn in his words, at night: 'we saw some light and we just approached it, and I think we ended up at his family's house. They're all staring at me.' (Groq 3.46-9.44)",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.0,
+     "text": "We saw some light"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.7,
+     "text": "and we just approached it"
+    },
+    {
+     "t0": 2.7,
+     "t1": 4.8,
+     "text": "and I think we ended up at his family's house"
+    },
+    {
+     "t0": 5.0,
+     "t1": 6.05,
+     "text": "They're all staring at me"
+    }
+   ]
+  },
+  {
+   "after": "and handed it to me",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "in": 57.5,
+   "dur": 3.75,
+   "why": "the payoff: 'I hit it on my first try. No way! Oh my god!' (v4 verified)",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 2.05,
+     "text": "I hit it on my first try."
+    },
+    {
+     "t0": 2.05,
+     "t1": 3.7,
+     "text": "No way! Oh my god!"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6057.MP4",
+   "in": 0.0
+  },
+  {
+   "at": "I was on my",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240616121342_0125_D.MP4",
+   "in": 1.0,
+   "why": "the jungle from above: where he was going"
+  },
+  {
+   "at": "and in twenty-four hours",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 13.0,
+   "why": "Tal in the village the day the donations came in (audio never heard: it names a donor)"
+  },
+  {
+   "at": "raised nearly ten thousand",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6425.MP4",
+   "in": 1.0,
+   "why": "real proof: the canoe being loaded with what the money bought; $10,000 pop + boom"
+  },
+  {
+   "at": "This is how it",
+   "clip": "A:/COPY 12/Ecuador/long form/4K Video Edit.mp4",
+   "in": 8.48,
+   "x": 0.55,
+   "why": "Tal in his Miami apartment, plays straight on into his own line (same take, contiguous)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Ecuador/long form/4K Video Edit.mp4",
+   "in": 11.68,
+   "x": 0.55
+  },
+  {
+   "at": "I got myself to",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00312.MTS",
+   "in": 3.0,
+   "why": "Tal arriving in Coca"
+  },
+  {
+   "at": "some of it on",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "in": 0.5,
+   "why": "the skate tow, holding onto a moving truck"
+  },
+  {
+   "at": "and found the son",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00320.MTS",
+   "in": 33.0,
+   "x": 0.43,
+   "why": "the man himself: the son of the Waorani leader, in his red shirt"
+  },
+  {
+   "at": "He offered me the",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00320.MTS",
+   "in": 35.58,
+   "layout": "middle",
+   "why": "same take, contiguous, opened out to the full frame: Tal and the son side by side"
+  },
+  {
+   "at": "whatever you eat",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 0.5,
+   "why": "Tal living in the village (replaces the rule card)"
+  },
+  {
+   "at": "So then a guide",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00325.MTS",
+   "in": 12.5,
+   "layout": "middle",
+   "why": "the guide saying 'eleven, twelve hours' (full frame, not a face close-up)"
+  },
+  {
+   "at": "and then he told",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00327.MTS",
+   "in": 0.5,
+   "layout": "middle",
+   "why": "the guide's warning (audio never heard)"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00328.MTS",
+   "in": 29.22,
+   "layout": "middle"
+  },
+  {
+   "at": "By dark we had",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6057.MP4",
+   "in": 30.0,
+   "why": "on the river with his driver, the long day"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00033 (1).MTS",
+   "in": 3.4,
+   "layout": "middle"
+  },
+  {
+   "at": "Then an elder called",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "in": 20.0,
+   "x": 0.62,
+   "why": "Tal and Minigua, chest-up"
+  },
+  {
+   "at": "He missed, and missed",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00098 (1).MTS",
+   "in": 1.0,
+   "zoom": 1.4,
+   "x": 0.52,
+   "y": 0.05,
+   "why": "Minigua with the blowgun, cropped chest-up, one continuous take through the dart"
+  },
+  {
+   "at": "and handed it to",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "in": 14.0,
+   "zoom": 1.5,
+   "y": 0.05,
+   "why": "the blowgun handed over, chest-up"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00099 (1).MTS",
+   "in": 57.5,
+   "zoom": 1.5,
+   "y": 0.1
+  },
+  {
+   "at": "A few days later",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00121 (1).MTS",
+   "in": 1.0,
+   "x": 0.6,
+   "why": "Tal on the river, days later"
+  },
+  {
+   "at": "so I promised her",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "in": 24.0,
+   "why": "Tal in the village, the story (audio never heard)"
+  },
+  {
+   "at": "and the people who follow me did",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240617063249_0126_D.MP4",
+   "in": 0.5,
+   "why": "the river from above, the way the canoe went"
+  },
+  {
+   "at": "A canoe went back",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6425.MP4",
+   "in": 6.0,
+   "why": "the canoe going back up the river: the last line"
+  }
+ ]
+}

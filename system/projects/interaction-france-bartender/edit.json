@@ -1,0 +1,49 @@
+{
+ "name": "interaction-france-bartender",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Turned away at a club in the south of France, they run into the bartender who served them two years ago in Paris and who follows Tal on Instagram. Tal explains how asking for an Instagram became this, they change outfits, go back, and get in. 'Vagabond' banter, the club entry price and the long monologue are left out.",
+ "title": "the bartender who served us two years ago spotted me in the south of France and helped us get into the club",
+ "title_lines": [
+  "the bartender who served us two years ago",
+  "spotted me in France and got us into a club"
+ ],
+ "title_options": [
+  "pov: you meet the bartender from two years ago in the south of France",
+  "I asked a bartender for his Instagram two years ago and now he's hooking us up"
+ ],
+ "post_caption": "So we pulled up to the club and we met this guy.",
+ "flag": "france",
+ "src": {
+  "0119": "A:/COPY 12/AFTER PORTUGAL= south of france/GORPO VLOG/DJI_20251019024451_0119_D.MP4",
+  "0122": "A:/COPY 12/AFTER PORTUGAL= south of france/GORPO VLOG/DJI_20251019024940_0122_D.MP4",
+  "0123": "A:/COPY 12/AFTER PORTUGAL= south of france/GORPO VLOG/DJI_20251019031115_0123_D.MP4",
+  "0127": "A:/COPY 12/AFTER PORTUGAL= south of france/GORPO VLOG/DJI_20251019032448_0127_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0119", "in": 0.0, "out": 17.9,
+   "why": "hook: pulled up to the club, met this guy; two years ago in Paris; small world",
+   "say": ["So we pulled up to the club", "and we met this guy.", "Look who we meet.", "Two years ago", "we met in Paris.", "And now we're in the south", "and now he's gonna help us.", "I hope so.", "Nice to see you.", "That's crazy,", "that's a small world.", "We met two years ago", "at a club."]
+  },
+  {
+   "clip": "0122", "in": 0.0, "out": 17.6,
+   "why": "how it happened: asked the bartender for his Instagram, he followed, Tal started posting content",
+   "say": ["I don't ever know", "who you're gonna meet.", "Literally, two years ago at a club,", "I just went up to the guy", "who was serving us drinks,", "and I was like, hey,", "can I get your Instagram?", "And he started following me", "on Instagram,", "I started posting content,", "and just like that,", "I'm now hooking up the boys", "for our last night in France.", "Well, we gotta put", "better outfits."]
+  },
+  {
+   "clip": "0123", "in": 0.0, "out": 5.7,
+   "why": "back in new outfits",
+   "say": ["Yo, so we got dripped out right now.", "Are we ready to go back", "into the club?", "Let's go.", "Let's go."]
+  },
+  {
+   "clip": "0127", "in": 0.0, "out": 3.7,
+   "why": "inside the club: great success",
+   "say": ["Oh, great success.", "We got it."]
+  }
+ ]
+}

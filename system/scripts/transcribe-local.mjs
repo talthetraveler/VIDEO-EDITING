@@ -24,7 +24,7 @@
 //
 // COST: cached by content, never re-paid. --force is the only way to redo it.
 // The originals are opened read-only and never modified.
-import { readdirSync, statSync, existsSync, mkdirSync, writeFileSync, readFileSync, createReadStream } from "node:fs";
+import { readdirSync, statSync, existsSync, mkdirSync, writeFileSync, readFileSync, createReadStream , renameSync} from "node:fs";
 import { join, basename, extname, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { loadEnv, extractAudio, probeAudio, looksSilent, groqTranscribe, groqTranslate, pool, scrub, GROQ_TURBO } from "./lib/stt.mjs";
@@ -116,7 +116,13 @@ await pool(files, 3, async (path) => {
   }
 });
 
-writeFileSync(SRCMAP, JSON.stringify(srcMap, null, 2), "utf8");
+// Re-read and merge just before writing: two runs at once (different slugs) used to overwrite each other's entries
+// (2026-11-27, pov-lebanese's 5 clips vanished while pov-yemen transcribed).
+{ const disk = existsSync(SRCMAP) ? JSON.parse(readFileSync(SRCMAP, "utf8")) : {};
+  for (const [k, v] of Object.entries(srcMap)) if (v && v.slug === slug) disk[k] = v;
+  for (const k of Object.keys(srcMap)) if (!(k in disk)) disk[k] = srcMap[k];
+  writeFileSync(SRCMAP + ".tmp", JSON.stringify(disk, null, 2), "utf8"); renameSync(SRCMAP + ".tmp", SRCMAP);
+  Object.assign(srcMap, disk); }
 console.log(`\ntranscribed ${done}, cached ${cached}, failed ${failed}`);
 console.log(`billed ~${billed.toFixed(1)} min -> ~$${(billed / 60 * 0.04).toFixed(4)}`);
 console.log(`sources -> cache/local-sources.json  (build-edit reads real files from here)`);

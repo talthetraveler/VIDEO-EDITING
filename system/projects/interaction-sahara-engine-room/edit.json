@@ -1,0 +1,112 @@
+{
+ "name": "interaction-sahara-engine-room",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "What it really is: at night in Dakhla's fishing port a local (Mohammed) takes Tal and his friends to a working fishing boat; the crew welcomes him on deck (cheering, 'I am a YouTuber'), he climbs down into the ENGINE ROOM and says 'This is crazy', crew shout 'Welcome, welcome'. All Sony. He says 'in the middle of Morocco in the Western Sahara' on camera; kept as spoken (his words). No iPhone clips from 2018-08-27 exist in the indexed footage (the iCloud Photos folder is all the 2025 trip).",
+ "title": "a stranger took me down into the engine room of a fishing boat in Western Sahara",
+ "title_lines": [
+  "a stranger took me down into the engine room",
+  "of a fishing boat in Western Sahara"
+ ],
+ "title_options": [
+  "pov: you ask a stranger what the port is like and end up in a fishing boat's engine room",
+  "the whole fishing crew welcomed me aboard in Western Sahara"
+ ],
+ "post_caption": "Night at the fishing port in Dakhla. The crew welcomed me aboard and showed me the engine room.",
+ "flag": "none",
+ "src": {
+  "0231": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0231.MP4",
+  "0221": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0221.MP4",
+  "0224": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0224.MP4",
+  "0230": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0230.MP4",
+  "0228": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0228.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0231",
+   "in": 0.0,
+   "out": 7.3,
+   "why": "hook on his face, first word on the first frame: in the back of an engine room, 'This is crazy'",
+   "say": [
+    "I'm just right now",
+    "in the back of an engine room",
+    "in the middle of Morocco",
+    "in the Western Sahara.",
+    "This is crazy."
+   ]
+  },
+  {
+   "clip": "0221",
+   "in": 6.38,
+   "out": 13.4,
+   "why": "how he got there: Mohammed brought him to the port with his friends",
+   "say": [
+    "Mohammed has brought me",
+    "all the way to the port",
+    "with his friends right here.",
+    "And we're looking at",
+    "all the local life here."
+   ]
+  },
+  {
+   "clip": "0224",
+   "in": 8.9,
+   "out": 17.5,
+   "why": "onto the fishing boat, greeted by the crew",
+   "say": [
+    "Yo, this is so cool.",
+    "Wow.",
+    "I'm just on the fishing boat",
+    "right now.",
+    "Salam alaikum.",
+    "How are you?",
+    "Alhamdulillah."
+   ]
+  },
+  {
+   "clip": "0230",
+   "in": 19.0,
+   "out": 24.9,
+   "why": "the climb down: looking down into the engine room",
+   "say": [
+    "Crazy.",
+    "Crazy.",
+    "Okay, bye bye."
+   ]
+  },
+  {
+   "clip": "0231",
+   "in": 7.9,
+   "out": 14.9,
+   "why": "in the engine room, the crew: 'Welcome, welcome'",
+   "say": [
+    "Shukran, very good.",
+    "Welcome, welcome.",
+    "Welcome, welcome."
+   ]
+  },
+  {
+   "clip": "0228",
+   "in": 0.0,
+   "out": 8.5,
+   "why": "the crew on deck crowd round the YouTuber",
+   "say": [
+    "I am a YouTuber."
+   ]
+  },
+  {
+   "clip": "0228",
+   "in": 29.9,
+   "out": 41.0,
+   "why": "lobsters, a drink raised, the whole crew laughing: the warmest seconds, end",
+   "say": [
+    "We're in a fishing boat",
+    "with a bunch of lobsters right now."
+   ]
+  }
+ ]
+}

@@ -128,3 +128,27 @@ Download note: the vimeo.com page wants a login; the public `player.vimeo.com/vi
 - SFX DESIGN and STORYTELLING from 5A: a hook claim in the first 2 s, a rule-of-three set-up ("no money for food, no money for a bed, no money for a ride") with a tick/hit per item, a turn line, literal picture-per-line, hits on title cards and surprise beats, one moral line, a sign-off.
 - STRUCTURE from Into the Wild where it helps: the black before the drop, the rising stinger into the title card, the 12-13 cut flash montage with 0.25 s dips to black and hits on the cuts, the tagline, 2 s of silence at the end.
 - Conflicts decided: 5A is loud and flat, Vimeo dynamic (-44 to -11 dB), Into the Wild quiet and compressed. The trailer follows Vimeo's dynamics. 5A's comic spoken SFX ("Bam!") are not copied (wrong tone for a cinematic).
+
+---
+
+# ADDED 2026-11-11: the SHORT cinematic music montage ("Life in Java", DdHYDeaRTLL)
+
+Not a trailer: it has no VO, no drop, no black and no tagline. It is the 15-second version of the travel-montage act (section 2, item 8), cut tight to a song. Use it for "life in <place>" reels. Measured in `toolbox/tal-reference-library/references.md` (DdHYDeaRTLL); grade in `no-money-grades.md` section 7.
+
+| | measured |
+|---|---|
+| Length | 14.4 s, 14 shots, 54 cuts/min |
+| Frame | 3:2 landscape (1080x720). On a 9:16 canvas: a 1080x720 band at y=600, pure black bars (`no-money-grades.md` section 5) |
+| Opener | **3.40 s hold**: people in motion toward and past the lens, in a huge landscape. Title on it only |
+| Title | "Life" (beat 0, 0.16 s) / small script "in" (beat 1) / place name in red serif (beat 2.5). Centred, ~49% W. Off at the first cut, which is on beat 5 |
+| Body | 12 shots of 0.32-1.40 s (2-4 half-beats at 93 BPM). Wide / person / wide alternation. One 0.32 s motion-blur rush insert as the only "transition". No dissolves |
+| Sync | 93 BPM; 10 of 13 cuts within 2 frames of an onset (not listened to) |
+| End | a still human hold, 1.28 s (a silhouette at sunset), music out with it |
+| Sound | the song only (sung lyrics), -17.4 LUFS. No SFX found |
+
+**Build recipe** (`A:/CLAUDE WORK/reels/shorts/work/life-in-taiwan/tools/build.py`):
+- Lay out a half-beat grid. The opener is 10 half-beats plus a 5-frame lead, so "Life" lands on beat 1 at 0.16 s.
+- Body shots are 2-4 half-beats, with one 1-half-beat rush insert in the middle third.
+- The second-to-last shot is the biggest picture; the last is a calm human or sky hold of 4-5 half-beats.
+- Horizontal clips sit in the 3:2 band and are never cropped to fill 9:16.
+- Silent bed: the music is added at delivery, at the grid's BPM.

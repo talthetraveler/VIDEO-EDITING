@@ -1,0 +1,49 @@
+{
+ "flat_md5": "3bff181d5aa51a19b87321d390833cf4",
+ "out_md5": "95d309ddd57c3fd4aafe455ba85c3bb2",
+ "cues": [
+  [
+   "cut",
+   "t1-0.08"
+  ],
+  [
+   "return",
+   "h3",
+   -3
+  ],
+  [
+   "boom",
+   "h3@Emmanuel"
+  ],
+  [
+   "thin",
+   "n1",
+   "n2.end"
+  ],
+  [
+   "drop",
+   "n3",
+   "n4.end"
+  ],
+  [
+   "level",
+   "n5",
+   -6
+  ],
+  [
+   "level",
+   "a2",
+   -7
+  ],
+  [
+   "level",
+   "o1",
+   -5
+  ],
+  [
+   "cut",
+   "o2.end"
+  ]
+ ],
+ "auto": false
+}

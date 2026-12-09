@@ -1,0 +1,12 @@
+{
+ "duration": 4.8,
+ "points": [
+  {"label": "PETRA", "lon": 35.444, "lat": 30.329},
+  {"label": "WADI RUM", "lon": 35.42, "lat": 29.575}
+ ],
+ "icon": "none",
+ "title": "JORDAN",
+ "pad": 0.55,
+ "curve": 0.22,
+ "seed": 7
+}

@@ -1,0 +1,159 @@
+{
+ "name": "interaction-tanzania-school",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "2018, Tanzania: strangers on a path invite Tal to their school, he walks into a classroom, ends up at the blackboard, and the kids wave him off. 2018 Sony 4K, one trip (the 2025 clips are a different school walk and an iPhone copy of the same line).",
+ "title": "Locals in Tanzania invited me to their school and I ended up teaching 🇹🇿",
+ "title_lines": [
+  "Locals in Tanzania invited me",
+  "to their school and I ended up teaching"
+ ],
+ "title_options": [
+  "pov: you meet strangers in Tanzania and they take you to their school 🇹🇿",
+  "I walked into a school in Africa and they handed me the chalk 🇹🇿"
+ ],
+ "post_caption": "This is the experience I wasn't expecting to have, but this is the best thing when you come to Africa.",
+ "flag": "tanzania",
+ "src": {
+  "C0667": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0667.MP4",
+  "C0670": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0670.MP4",
+  "C0675": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0675.MP4",
+  "C0676": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0676.MP4",
+  "C0679": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0679.MP4",
+  "C0693": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0693.MP4",
+  "C0694": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0694.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0667",
+   "in": 7.26,
+   "out": 10.9,
+   "say": [
+    "These locals",
+    "just invited us",
+    "to their school",
+    "right now"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0670",
+   "in": 10.38,
+   "out": 18.2,
+   "say": [
+    "Right now we're pulling up",
+    "to this local school",
+    "in Africa",
+    "Here is local school, Africa",
+    "It's very good",
+    "You speak English good"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0679",
+   "in": 0.0,
+   "out": 1.6,
+   "say": [
+    "Now we're in the African school"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0679",
+   "in": 1.6,
+   "out": 3.95,
+   "say": [
+    "teaching the kids",
+    "some English",
+    "Let's go, bro"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0675",
+   "in": 0.0,
+   "out": 2.85,
+   "say": [
+    "Mathematics teacher?",
+    "Oh yeah",
+    "Come on, welcome"
+   ],
+   "x": 0.5
+  },
+  {
+   "clip": "C0675",
+   "in": 3.85,
+   "out": 5.0,
+   "say": [
+    "Give me chalk"
+   ],
+   "x": 0.5
+  },
+  {
+   "clip": "C0676",
+   "in": 0.0,
+   "out": 7.8,
+   "say": [
+    "Hello sir!",
+    "Now we are giving you mathematics",
+    "Are you ready?",
+    "Are you ready?",
+    "Let's go!"
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "C0676",
+   "in": 9.0,
+   "out": 11.8,
+   "say": [
+    "Nice, man!",
+    "Nice, man!"
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "C0693",
+   "in": 7.55,
+   "out": 12.28,
+   "say": [
+    "This is the experience",
+    "that I wasn't expecting to have",
+    "but this is the best thing",
+    "when you come to Africa"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0693",
+   "in": 12.28,
+   "out": 15.77,
+   "say": [
+    "Come visit Tanzania",
+    "The best place"
+   ],
+   "layout": "middle",
+   "why": " | middle layout so the whole face stays in frame (face is wider than a 9:16 crop window)"
+  },
+  {
+   "clip": "C0694",
+   "in": 0.0,
+   "out": 2.9,
+   "say": [
+    "Bye bye, love you!",
+    "Bye!"
+   ],
+   "x": 0.45
+  }
+ ]
+}

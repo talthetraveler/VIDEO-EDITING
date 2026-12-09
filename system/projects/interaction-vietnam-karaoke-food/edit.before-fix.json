@@ -1,0 +1,37 @@
+{
+ "name": "interaction-vietnam-karaoke-food",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Kindness passed on: Tal gives the food a Vietnamese family gave him to a group singing karaoke on New Year night. Night, noise, a crowd; the singing is atmosphere. Sequel to interaction-vietnam-tet (the family who fed him), so say 'the family fed me' if both are posted. 8565 is stored sideways and is rotated upright.",
+ "title": "pov: a family gave you food in Vietnam, so you give it to strangers singing karaoke 🇻🇳",
+ "title_lines": [
+  "pov: a family fed you in Vietnam, so you give",
+  "the food to strangers singing karaoke"
+ ],
+ "title_options": [
+  "I passed on the food I was given in Vietnam 🇻🇳",
+  "pov: a family gave you food in Vietnam, so you give it to strangers singing karaoke 🇻🇳",
+  "Kindness on New Year's night in Vietnam 🇻🇳"
+ ],
+ "post_caption": "Someone fed me, so I passed it on.",
+ "flag": "vietnam",
+ "src": {
+  "8566": "A:/COPY 12/Vietnam/iphone clips/IMG_8566.MP4",
+  "8568": "A:/COPY 12/Vietnam/iphone clips/IMG_8568.MP4",
+  "8565": "A:/COPY 12/Vietnam/iphone clips/IMG_8565.MP4"
+ },
+ "beats": [
+  {"clip": "8566", "in": 3.2, "out": 10.3, "why": "hook: pulls over at a karaoke, gives them the food the other family gave him. Cut before the 'Oh, fuck' line",
+   "say": ["So I pulled over right here", "These people are doing karaoke", "And the same food", "that the other family gave me", "I'm gonna give to them", "For you,", "for you"]},
+  {"clip": "8566", "in": 16.3, "out": 21.4, "why": "'I bring for you food', the man reaches for the bag",
+   "say": ["I bring for you food", "Okay, wait, wait", "Take it, take it", "No problem"]},
+  {"clip": "8568", "in": 0.0, "out": 9.0, "why": "they try it: 'Have some. It's very good.'",
+   "say": ["They're all asking for some taste", "I eat, I eat", "Don't worry", "Good", "For you, for you", "Have some", "Ah, okay, okay", "It's very good", "Okay, okay"]},
+  {"clip": "8565", "in": 11.7, "out": 18.5, "rotate": 270, "why": "the group on New Year: 'Happy New Year, bro. Oh, thank you, thank you.' Warmest second",
+   "say": ["Happy New Year, bro!", "Happy New Year!", "Oh, thank you,", "thank you!"]}
+ ]
+}

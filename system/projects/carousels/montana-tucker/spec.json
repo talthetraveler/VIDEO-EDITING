@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/toi-auschwitz-railcar-crew.jpg",
+   "pos": "85% 45%",
+   "kicker": "Dancer turned educator",
+   "head": "A dancer took her camera\n[to Auschwitz]",
+   "body": "*Montana Tucker*, known for dance videos, filmed *How To: Never Forget* in Poland in June 2022. The ten-part TikTok series reached [7 million views].",
+   "credit": "Photo: courtesy Montana Tucker / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-lead-bw-mother.jpg",
+   "pos": "50% 30%",
+   "kicker": "Her family",
+   "head": "Her grandparents survived\n[the Holocaust]",
+   "body": "Her grandmother Lilly was sent to Auschwitz at 13. Her grandfather Michael Schmidmayer and his brother survived the camps. Their parents were murdered.",
+   "credit": "Photo: courtesy Montana Tucker / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-krakow-guide.jpg",
+   "pos": "65% 40%",
+   "kicker": "The journey",
+   "head": "She walked the places\n[her family could not forget]",
+   "body": "With JRoots guide Zak Jeffay she visited Krakow, Markowa, Belzec and Birkenau, where her grandmother last saw her parents, and met families who saved Jews.",
+   "credit": "Photo: courtesy Montana Tucker / The Times of Israel"
+  },
+  {
+   "photo": "photos/toi-birkenau-ruins.jpg",
+   "pos": "70% 55%",
+   "kicker": "Why",
+   "head": "She said telling it\n[was her responsibility]",
+   "body": "\"This has been my responsibility to do this, for me and my grandparents and everyone else,\" she told The Times of Israel. Over 100 hours of footage became [22 minutes].",
+   "credit": "Photo: courtesy Montana Tucker / The Times of Israel"
+  },
+  {
+   "final": true,
+   "head": "Survivors\nwon't be here\nforever.\n[Their stories can be.]",
+   "size": 120,
+   "body": "Montana Tucker: \"In a few years, there will be no more survivors left.\""
+  }
+ ]
+}

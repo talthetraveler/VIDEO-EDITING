@@ -1,0 +1,30 @@
+{
+ "name": "interaction-skate-hold-on-barcelona",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "One stranger, one tow: Tal skates up to a food-delivery rider in Barcelona, 'can I hold on?', 'okay', and they swap a word of Bengali (dhonnobad = thank you) while rolling. Ends on the rider's 'you are number one taxi' and thank-you. FLAG: road danger, Tal's call; the rider's face is mostly turned away.",
+ "title": "I asked a delivery rider in Barcelona to tow my skateboard 🇪🇸",
+ "title_lines": ["I asked a delivery rider in Barcelona", "to tow my skateboard"],
+ "title_options": [
+  "pov: you hold on to a stranger's bike in Barcelona 🇪🇸",
+  "he said yes and taught me how to say thank you in Bengali",
+  "no money, so I hold on to strangers 🇪🇸"
+ ],
+ "post_caption": "He is from Bangladesh. I learned dhonnobad.",
+ "flag": "spain",
+ "src": {
+  "bcn": "A:/COPY 12/albania/gopro vlog/DJI_20250930155214_0028_D.MP4"
+ },
+ "beats": [
+  {"clip": "bcn", "in": 0.0, "out": 16.7, "x": 0.5, "why": "the ask, the yes, where are you from, and the word for thank you",
+   "say": ["Hello, excuse me.", "You're driving this way?", "Yes.", "I can hold on to you", "with skateboard?", "Okay.", "Where are you from?", "I'm from Bangladesh.", "Ah, dhonnobad.", "Dhonnobad.", "Dhonnobad?", "Dhonnobad.", "How do you say thank you?", "Dhonnobad.", "Dhonnobad.", "Ah, Bangladesh dhonnobad."]},
+  {"clip": "bcn", "in": 33.5, "out": 43.6, "x": 0.5, "why": "he delivers food for a living",
+   "say": ["So you work in Barcelona?", "What do you do?", "I do food delivery.", "Food delivery?", "You like it?", "Good job?", "Yeah."]},
+  {"clip": "bcn", "in": 48.7, "out": 53.0, "x": 0.5, "zoom": 1.25, "why": "warm ending: number one taxi, thank you",
+   "say": ["You are number one taxi.", "Cabify, very good.", "Thank you."]}
+ ]
+}

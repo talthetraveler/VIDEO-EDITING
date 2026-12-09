@@ -1,0 +1,640 @@
+{
+"T": {
+"h1": [
+0.0,
+2.031,
+2.031
+],
+"h2": [
+2.031,
+3.75,
+3.75
+],
+"h3": [
+3.75,
+6.153,
+6.153
+],
+"h4": [
+6.153,
+7.535,
+7.535
+],
+"h5": [
+7.535,
+9.334,
+9.634
+],
+"n2": [
+9.634,
+18.272,
+18.522
+],
+"b3": [
+18.522,
+31.622,
+31.872
+],
+"n4": [
+31.872,
+36.563,
+36.813
+],
+"b5": [
+36.813,
+53.713,
+53.963
+],
+"n6": [
+53.963,
+61.811,
+62.061
+],
+"n7": [
+62.061,
+68.098,
+68.348
+],
+"b8": [
+68.348,
+86.198,
+86.498
+],
+"n9": [
+86.498,
+90.399,
+90.799
+],
+"end": [
+90.799137,
+94.0,
+94.0
+]
+},
+"shots": [
+[
+0.0,
+2.03,
+"open",
+0.1,
+"tall50",
+"glow arrow:540,700,2.0,330 title:this_woman|SURVIVED|AUSCHWITZ",
+"h1"
+],
+[
+2.03,
+3.75,
+"P",
+"fence_3.jpg",
+50,
+"title:her_niece_wanted_to|GIVE|UP",
+"h2"
+],
+[
+3.75,
+6.15,
+"wait",
+0.1,
+"tall50",
+"title:she_told_her|WAIT_ONE|MORE_DAY",
+"h3"
+],
+[
+6.15,
+7.54,
+"P",
+"warsaw_1.jpg",
+50,
+"title:this_is|THE_STORY|OF",
+"h4"
+],
+[
+7.54,
+9.63,
+"smile",
+0.1,
+"tall50",
+"bigflash title:|ELLA|BLUMENTHAL",
+"h5"
+],
+[
+9.63,
+11.41,
+"P",
+"warsaw_2.jpg",
+50,
+"whip",
+"n2"
+],
+[
+11.41,
+14.08,
+"X2",
+"paper.jpg",
+50,
+"count:#111111|the_youngest_of|7|CHILDREN",
+"n2"
+],
+[
+14.08,
+15.59,
+"P",
+"ghetto_2.jpg",
+50,
+"",
+"n2"
+],
+[
+15.59,
+18.52,
+"X2",
+"paper.jpg",
+50,
+"check:#efe8dc|Three_camps|Majdanek|Auschwitz|Bergen-Belsen",
+"n2"
+],
+[
+18.52,
+24.02,
+"V",
+"b_b3_0.mp4@0",
+"tall50",
+"whip",
+"b3"
+],
+[
+24.02,
+27.62,
+"P",
+"birkenau_gate_tracks_2019.jpg",
+50,
+"",
+"b3"
+],
+[
+27.62,
+31.87,
+"V",
+"b_b3_0.mp4@9.1",
+"tall50",
+"z1.15",
+"b3"
+],
+[
+31.87,
+34.34,
+"P",
+"fence_2.jpg",
+50,
+"whip",
+"n4"
+],
+[
+34.34,
+36.81,
+"P",
+"g_hands.jpg",
+50,
+"",
+"n4"
+],
+[
+36.81,
+43.01,
+"V",
+"b_b5_0.mp4@0",
+"tall50",
+"whip",
+"b5"
+],
+[
+43.01,
+46.41,
+"P",
+"g_tally.jpg",
+50,
+"",
+"b5"
+],
+[
+46.41,
+49.41,
+"P",
+"fence_1.jpg",
+50,
+"",
+"b5"
+],
+[
+49.41,
+53.96,
+"V",
+"b_b5_0.mp4@12.6",
+"tall50",
+"z1.15",
+"b5"
+],
+[
+53.96,
+56.07,
+"P",
+"g_tally.jpg",
+50,
+"whip",
+"n6"
+],
+[
+56.07,
+58.01,
+"P",
+"g_gate.jpg",
+50,
+"",
+"n6"
+],
+[
+58.01,
+62.06,
+"X2",
+"paper.jpg",
+50,
+"count:#111111|of_27_in_her_family|2|SURVIVED",
+"n6"
+],
+[
+62.06,
+63.63,
+"P",
+"capetown_1.jpg",
+50,
+"whip",
+"n7"
+],
+[
+63.63,
+65.2,
+"P",
+"g_cake.jpg",
+50,
+"",
+"n7"
+],
+[
+65.2,
+68.35,
+"X2",
+"paper.jpg",
+50,
+"count:#111111|in_July_2026_she_turned|105",
+"n7"
+],
+[
+68.35,
+74.35,
+"V",
+"b_b8_0.mp4@0",
+"tall50",
+"whip",
+"b8"
+],
+[
+74.35,
+77.75,
+"P",
+"g_sunrise.jpg",
+50,
+"",
+"b8"
+],
+[
+77.75,
+80.75,
+"P",
+"capetown_2.jpg",
+50,
+"",
+"b8"
+],
+[
+80.75,
+86.5,
+"V",
+"b_b8_0.mp4@12.4",
+"tall50",
+"z1.15",
+"b8"
+],
+[
+86.5,
+88.65,
+"P",
+"g_sunrise.jpg",
+50,
+"whip",
+"n9"
+],
+[
+88.65,
+90.8,
+"smile",
+0.6,
+"tall50",
+"shim",
+"n9"
+],
+[
+90.8,
+94.0,
+"P",
+"capetown_2.jpg",
+50,
+"",
+"end"
+]
+],
+"caps": [
+[
+9.654,
+"Ella was born",
+"n2",
+null
+],
+[
+10.314,
+"in <span class=\"k\">Warsaw</span>",
+"n2",
+10.494
+],
+[
+10.754000000000001,
+"in 1921,",
+"n2",
+null
+],
+[
+14.094000000000001,
+"She lived through",
+"n2",
+null
+],
+[
+15.294,
+"the Warsaw Ghetto,",
+"n2",
+null
+],
+[
+18.541999999999998,
+"When I was",
+"b3",
+null
+],
+[
+19.502,
+"in <span class=\"k\">Auschwitz,</span>",
+"b3",
+19.822
+],
+[
+21.002,
+"I had already lost",
+"b3",
+null
+],
+[
+23.982,
+"my entire <span class=\"k\">family</span>",
+"b3",
+25.241999999999997
+],
+[
+25.901999999999997,
+"and survived",
+"b3",
+null
+],
+[
+28.082,
+"only with",
+"b3",
+null
+],
+[
+29.982,
+"my niece,",
+"b3",
+null
+],
+[
+31.541999999999998,
+"<span class=\"k\">Roma.</span>",
+"b3",
+31.541999999999998
+],
+[
+31.892,
+"One day,",
+"n4",
+null
+],
+[
+32.292,
+"Roma told her",
+"n4",
+null
+],
+[
+33.052,
+"she could not",
+"n4",
+null
+],
+[
+33.512,
+"<span class=\"k\">go on.</span>",
+"n4",
+33.512
+],
+[
+34.452,
+"She wanted them both",
+"n4",
+null
+],
+[
+35.272,
+"to <span class=\"k\">give up.</span>",
+"n4",
+35.472
+],
+[
+36.953,
+"I convinced her",
+"b5",
+null
+],
+[
+38.653000000000006,
+"to wait",
+"b5",
+null
+],
+[
+39.933,
+"<span class=\"k\">one more day,</span>",
+"b5",
+39.933
+],
+[
+41.373000000000005,
+"and then again",
+"b5",
+null
+],
+[
+43.553000000000004,
+"to wait",
+"b5",
+null
+],
+[
+45.393,
+"<span class=\"k\">another day,</span>",
+"b5",
+45.393
+],
+[
+46.513000000000005,
+"because I wasn&rsquo;t",
+"b5",
+null
+],
+[
+48.833,
+"ready to die.",
+"b5",
+null
+],
+[
+52.033,
+"I wanted",
+"b5",
+null
+],
+[
+52.693000000000005,
+"to <span class=\"k\">live.</span>",
+"b5",
+52.993
+],
+[
+53.983000000000004,
+"They <span class=\"k\">waited.</span>",
+"n6",
+54.143
+],
+[
+55.223,
+"One more day",
+"n6",
+null
+],
+[
+55.783,
+"became <span class=\"k\">liberation.</span>",
+"n6",
+56.143
+],
+[
+62.081,
+"Ella built",
+"n7",
+null
+],
+[
+62.541,
+"a new life",
+"n7",
+null
+],
+[
+62.891,
+"in <span class=\"k\">South Africa.</span>",
+"n7",
+63.141
+],
+[
+68.348,
+"I have lived my life",
+"b8",
+null
+],
+[
+69.868,
+"always believing",
+"b8",
+null
+],
+[
+72.16799999999999,
+"that <span class=\"k\">tomorrow</span>",
+"b8",
+73.068
+],
+[
+74.30799999999999,
+"will be better",
+"b8",
+null
+],
+[
+76.768,
+"than <span class=\"k\">today,</span>",
+"b8",
+78.728
+],
+[
+79.268,
+"and that I will",
+"b8",
+null
+],
+[
+81.328,
+"<span class=\"k\">never give up,</span>",
+"b8",
+81.328
+],
+[
+83.148,
+"no matter what.",
+"b8",
+null
+],
+[
+86.53800000000001,
+"This story is proof",
+"n9",
+null
+],
+[
+87.498,
+"that sometimes,",
+"n9",
+null
+],
+[
+88.238,
+"hope is just",
+"n9",
+null
+],
+[
+89.11800000000001,
+"<span class=\"k\">one more day.</span>",
+"n9",
+89.11800000000001
+]
+],
+"DUR": 94.0
+}

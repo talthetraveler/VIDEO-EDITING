@@ -1,0 +1,122 @@
+{
+ "name": "interaction-ethiopia-home",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Card 239 (dinner) beats 241 (the 'one of us' card has no dressing moment on camera, the clip is welding). Stranger invite, injera, the host confirms it is the first time a tourist has eaten in their house, Tal's own 'I'm really happy'.",
+ "title": "strangers invited me home for dinner. I was the first tourist they ever hosted 🇪🇹",
+ "title_lines": [
+  "strangers invited me home for dinner.",
+  "I was the first tourist they ever hosted"
+ ],
+ "title_options": [
+  "pov: strangers invite you home for dinner in Ethiopia 🇪🇹",
+  "it was the first time a tourist ate in their house 🇪🇹"
+ ],
+ "post_caption": "They invited me and my grandfather to their home.",
+ "flag": "ethiopia",
+ "src": {
+  "52": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0052.MP4",
+  "56": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0056.MP4",
+  "58": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0058.MP4",
+  "59": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/sd card 1/SD CARD 1/CLIP/Mp4 vids/C0059.MP4"
+ },
+ "beats": [
+  {
+   "clip": "52",
+   "in": 0.0,
+   "out": 6.55,
+   "why": "opens inside it: the street, then his face; the invite, his grandfather comes too",
+   "say": [
+    "We just stumbled across",
+    "these local people",
+    "celebrating",
+    "and right now",
+    "they invited me",
+    "and my grandfather",
+    "to their home"
+   ]
+  },
+  {
+   "clip": "56",
+   "in": 40.4,
+   "out": 49.2,
+   "why": "the table: injera, 'it is our food', konjo. Starts after he calls his grandfather to the camera",
+   "say": [
+    "This is injera.",
+    "~It is our food.",
+    "Injera, injera, injera.",
+    "Local Ethiopian food.",
+    "Yes.",
+    "Konjo."
+   ],
+   "crop": [
+    2560,
+    1440,
+    1280,
+    0
+   ]
+  },
+  {
+   "clip": "58",
+   "in": 0.0,
+   "out": 7.9,
+   "why": "his question to the host: is this the first time a tourist has a meal with them",
+   "say": [
+    "I'm so happy",
+    "to share this experience.",
+    "And I ask you,",
+    "is the first time",
+    "that a tourist",
+    "have a meal with them",
+    "like this?"
+   ]
+  },
+  {
+   "clip": "58",
+   "in": 17.8,
+   "out": 22.0,
+   "why": "the answer, part 1 (the repeated question and a garbled reply, 7.9-17.8, are cut)",
+   "say": [
+    "Yeah, yeah, yeah.",
+    "Yeah, first time."
+   ],
+   "crop": [
+    2880,
+    1620,
+    0,
+    0
+   ]
+  },
+  {
+   "clip": "58",
+   "in": 22.0,
+   "out": 23.95,
+   "crop": [
+    2400,
+    1350,
+    144,
+    0
+   ],
+   "why": "punch-in on the payoff: 'no, no, no, it's the first time'",
+   "say": [
+    "No, no, no,",
+    "it's the first time."
+   ]
+  },
+  {
+   "clip": "59",
+   "in": 10.3,
+   "out": 14.0,
+   "why": "warmest second: his own line, ends the reel on 'I'm really happy'",
+   "say": [
+    "That's amazing",
+    "experience for me.",
+    "I'm really happy."
+   ]
+  }
+ ]
+}

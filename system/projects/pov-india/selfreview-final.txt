@@ -1,0 +1,113 @@
+
+SELF-REVIEW  POV_INDIA_V1.mp4  63.9s
+
+1. CONTACT SHEET -> projects\pov-india\_review\SHEET.jpg   (LOOK AT IT — framing, decapitation, overlapping text)
+
+2. CAPTIONS — read every line. If a line does not make sense, it is wrong.
+
+     0.0s  local-91080bbe9f1b8fe0  Hey, excuse me, sorry. Where are you from? I'm from India.
+     3.8s  local-91080bbe9f1b8fe0  And what are you doing in Israel? Well, I'm a Jew from India.
+     7.2s  local-91080bbe9f1b8fe0  Wait, you are Jewish from India? Yeah.
+     9.8s  local-91080bbe9f1b8fe0  You're the first Indian Jew I've ever met. Nice to meet you. Nice to meet you too.
+    12.7s  local-91080bbe9f1b8fe0  And why do you live in Israel? Well, I decided to move here because I'm Jewish and I wanted to be close to Judaism. And it is the safest place for Jew
+    22.9s  local-91080bbe9f1b8fe0  And what's your favorite part about Israel? Well, look at the beach. That's my favorite part of Israel and the beautiful people.
+    32.2s  local-91080bbe9f1b8fe0  A lot of people, they hate Israel because they don't know the people. Right, so I would suggest they get a flight and come to Israel and experience Is
+    40.3s  local-91080bbe9f1b8fe0  And what I would like to tell everybody is, you know, we are as humans as everybody else. We're just humans that just need to live in peace.
+    47.4s  local-91080bbe9f1b8fe0  And you know, most people here on the beach right now just want to live. They don't want war. They don't want to raise their kids in pop shelters. The
+    56.2s  local-91080bbe9f1b8fe0  Well, I hope I can visit you in India one day. Well, come with me. I'm hopefully flying soon. Yeah, maybe I'll come to India with you. Yala! Yala, let
+
+   83 captions, 0 flagged as possible ASR errors.
+
+2b. RENDERED CAPTIONS (74) — exactly what is on screen, in order:
+
+   01   0.12-1.41   Hey excuse me sorry
+   01   1.41-2.70   Where are you from
+   01   2.70-3.75   I'm from India
+   02   0.12-0.58   And what are you
+   02   0.58-1.51   doing in Israel
+   02   1.51-2.81   Well I'm a Jew
+   02   2.81-3.47   from India
+   03   0.04-1.03   Wait you are Jewish
+   03   1.03-2.51   from India? Yeah
+   04   0.09-0.52   You're the first
+   04   0.52-0.74   Indian Jew
+   04   0.74-1.54   I've ever met
+   05   0.12-0.49   And why do you
+   05   0.49-1.50   live in Israel
+   05   1.50-2.60   Well I decided
+   05   2.60-4.01   to move here
+   05   4.01-5.27   because I'm Jewish
+   05   5.27-5.69   and I wanted
+   05   5.69-6.22   to be close
+   05   6.22-7.18   to Judaism
+   05   7.18-7.44   And it
+   05   7.44-8.03   is the safest
+   05   8.03-9.01   place for Jews
+   05   9.01-9.29   to live
+   05   9.29-10.22  in at the moment
+   06   0.12-0.79   And what's your favorite
+   06   0.79-1.92   part about Israel
+   06   1.92-2.63   Well
+   06   2.63-3.64   look at the beach
+   06   3.64-4.74   That's my favorite
+   06   6.13-8.13   part of Israel
+   06   8.13-9.29   and the beautiful people
+   07   0.12-0.70   A lot of people
+   07   0.70-1.31   they hate Israel
+   07   1.31-1.75   because they don't
+   07   1.75-2.66   know the people
+   07   2.66-3.38   Right so I
+   07   3.38-5.25   would suggest they
+   07   5.25-5.87   get a flight
+   07   5.87-6.61   and come to Israel
+   07   6.61-7.18   and experience
+   07   7.18-8.09   Israel for themselves
+   08   0.12-0.56   And what
+   08   0.56-0.90   I would like
+   08   0.90-2.53   to tell everybody is
+   08   2.53-3.05   you know
+   08   3.05-4.04   we are as humans
+   08   4.04-5.50   as everybody else
+   08   5.50-5.87   We're just
+   08   5.87-6.47   humans that just
+   08   6.47-6.82   need to live
+   08   6.82-7.07   in peace
+   09   0.08-0.92   And you know
+   09   0.92-1.83   most people here
+   09   1.83-2.23   on the beach
+   09   2.23-2.69   right now just
+   09   2.69-3.00   want to live
+   09   3.00-3.92   They don't want war
+   09   3.92-4.18   They don't
+   09   4.18-4.55   want to raise
+   09   4.55-4.95   their kids
+   09   4.95-6.20   in bomb shelters
+   09   6.20-8.09   They want as routine
+   09   8.09-8.79   as possible
+   10   0.12-0.52   Well I hope
+   10   0.52-0.97   I can visit
+   10   0.97-1.41   you in India
+   10   1.41-2.20   one day / Well
+   10   2.20-2.71   come with me
+   10   2.71-3.63   I'm hopefully flying soon
+   10   3.63-4.44   Yeah maybe I'll
+   10   4.44-5.01   come to India
+   10   5.01-5.71   with you
+   10   5.71-7.71   Yalla! / let's go
+
+   74 rendered captions, 0 flagged.
+
+3. BOUNDARY + AUDIO VERIFICATION
+  01  local-91080bbe9f1b8fe0 1.609->5.377  clean
+  02  local-91080bbe9f1b8fe0 5.929->9.4  clean
+  03  local-91080bbe9f1b8fe0 9.4->11.93  clean
+  04  local-91080bbe9f1b8fe0 11.9->14.79  clean
+  05  local-91080bbe9f1b8fe0 14.961->25.198  clean
+  06  local-91080bbe9f1b8fe0 36.261->45.573  clean
+  07  local-91080bbe9f1b8fe0 48.041->56.135  clean
+  08  local-91080bbe9f1b8fe0 85.32->92.385  clean
+  09  local-91080bbe9f1b8fe0 92.385->101.173  clean
+  10  local-91080bbe9f1b8fe0 103.745->111.452  clean
+No boundary problems. Safe to send.
+
+DO NOT SEND until the contact sheet has been LOOKED AT and every flagged caption resolved.

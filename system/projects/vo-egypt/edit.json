@@ -1,0 +1,297 @@
+{
+ "name": "vo-egypt",
+ "script": "vo-scripts-FINAL.md #16, re-told in v5 past tense. No border words; nothing says where they came from or how they left. Cut for length and the v5 sync count: the goat story and the camel truck (C0422's 'No way' runs straight into a swear). C1560 now carries the Dahab ask and the yes in their own words.",
+ "text": "A Bedouin man in the Sinai made us tea, and when we got up to leave, he told us to wait. Let me back up. My friend Ryan and I had one weekend, and the plan was to hitchhike all of Egypt, on a road with almost no cars. So when a truck finally stopped, we rode in the back through the mountains, and down the coast, the men greeted each other with a kiss on each cheek. We liked it so much we started doing it to everyone, and we only had one goal. So a Bedouin who picked us up drove us around his village to his favourite places, and I was sure no foreigner had ever stood there. In Dahab, I walked into a hotel and made them an offer. Then a man waved us in for tea, and every five minutes, somebody new walked in, so I asked him why. And that's the man who wouldn't let us leave. And on our last day, a man called Sharif fed us fish and shrimp, and I asked what he wants people to know about Egypt.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "A Bedouin told us to wait",
+ "hook_key": "WAIT",
+ "hook_color": "yellow",
+ "tail": 2.6,
+ "pops": [
+  {
+   "at": "in the Sinai",
+   "text": "SINAI",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "In Dahab",
+   "text": "DAHAB",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "told us to wait",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 4.75,
+   "dur": 2.85,
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 2.85,
+     "text": "This is for guests."
+    }
+   ]
+  },
+  {
+   "after": "only had one goal",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0775.MP4",
+   "in": 27.35,
+   "dur": 1.9,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.9,
+     "text": "The goal is just"
+    },
+    {
+     "t0": 0.9,
+     "t1": 1.9,
+     "text": "not to see any tourists."
+    }
+   ]
+  },
+  {
+   "after": "had ever stood there",
+   "clip": "A:/COPY 12/Egypt/iCloud Photos/IMG_0370.MP4",
+   "in": 0.9,
+   "dur": 2.0,
+   "caps": [
+    {
+     "t0": 0.3,
+     "t1": 1.1,
+     "text": "Oh, tourists,"
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.0,
+     "text": "bro, there's tourists."
+    }
+   ]
+  },
+  {
+   "after": "made them an offer",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1560.MP4",
+   "in": 2.2,
+   "dur": 6.3,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.44,
+     "text": "So I make one video,"
+    },
+    {
+     "t0": 1.44,
+     "t1": 2.84,
+     "text": "around 30 seconds to one minute,"
+    },
+    {
+     "t0": 2.84,
+     "t1": 3.84,
+     "text": "showing the place,"
+    },
+    {
+     "t0": 3.84,
+     "t1": 4.88,
+     "text": "in exchange for one night free."
+    },
+    {
+     "t0": 4.88,
+     "t1": 5.6,
+     "text": "Yes."
+    },
+    {
+     "t0": 5.64,
+     "t1": 6.3,
+     "text": "Deal."
+    }
+   ]
+  },
+  {
+   "after": "asked him why",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0764.MP4",
+   "in": 17.86,
+   "dur": 2.2,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.0,
+     "text": "Anyone who can come here"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.2,
+     "text": "can eat with us."
+    }
+   ]
+  },
+  {
+   "after": "know about Egypt",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+   "in": 14.9,
+   "dur": 2.1,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.2,
+     "text": "For Egypt,"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.1,
+     "text": "come and see."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+   "in": 0.5,
+   "why": "hook: the Bedouin host at his door"
+  },
+  {
+   "at": "and when we got up",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 2.63,
+   "why": "tea on the floor, continuous into his 'This is for guests' (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0811.MP4",
+   "in": 4.75,
+   "why": "sync: the host - why he made them wait"
+  },
+  {
+   "at": "Let me back up",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1852.MP4",
+   "in": 1.0,
+   "why": "Tal in the Sinai mountains (picture only; never its border words)"
+  },
+  {
+   "at": "and the plan was",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08719.JPG",
+   "in": 0,
+   "why": "the empty road, arms up"
+  },
+  {
+   "at": "So when a truck",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0295.MP4",
+   "in": 3.0,
+   "why": "in the back of the truck, mountains"
+  },
+  {
+   "at": "and down the coast",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08800.JPG",
+   "in": 0,
+   "why": "a Bedouin man on the coast road"
+  },
+  {
+   "at": "We liked it so much",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08798.JPG",
+   "in": 0,
+   "x": 0.35,
+   "why": "Tal's selfie in the truck, laughing"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0775.MP4",
+   "in": 27.35,
+   "why": "sync: the goal, no tourists (Tal and Ryan)"
+  },
+  {
+   "at": "So a Bedouin who picked",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08730.JPG",
+   "in": 0,
+   "why": "the Bedouins by their pickup (photo; was a talking selfie)"
+  },
+  {
+   "at": "and I was sure",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0796.MP4",
+   "in": 3.0,
+   "why": "the village road"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Egypt/iCloud Photos/IMG_0370.MP4",
+   "in": 0.9,
+   "why": "sync: the joke - tourists (cut before the swear at 3.3 s)"
+  },
+  {
+   "at": "In Dahab",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08766.JPG",
+   "in": 0,
+   "why": "the Dahab coast (photo; was a talking selfie)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1560.MP4",
+   "in": 2.2,
+   "why": "sync: the ask and the yes, one night for one video"
+  },
+  {
+   "at": "Then a man waved",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0767.MP4",
+   "in": 5.0,
+   "why": "the tea fire"
+  },
+  {
+   "at": "and every five minutes",
+   "clip": "A:/COPY 12/Egypt/egypt pics'/DSC08901.JPG",
+   "in": 0,
+   "why": "more men at the tea"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0764.MP4",
+   "in": 17.86,
+   "why": "sync: anyone who comes can eat - the answer, in his words"
+  },
+  {
+   "at": "And that's the man",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C0762.MP4",
+   "in": 5.0,
+   "why": "callback to the host"
+  },
+  {
+   "at": "And on our last day",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1096.MP4",
+   "in": 2.0,
+   "why": "Sharif with the fish"
+  },
+  {
+   "at": "and I asked what",
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+   "in": 12.08,
+   "why": "Sharif and Tal, continuous into his line (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 5,
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+   "in": 14.9,
+   "why": "sync: 'For Egypt, come and see' - close on faces"
+  }
+ ],
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>",
+ "pop_hide_caps": true
+}

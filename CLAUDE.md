@@ -96,6 +96,18 @@ means install ALL of it, working, not a trimmed selection.
 > titles WEAK — report its number, never reject a hook of his on it**; and his
 > voice file is `~/.claude/instagram/voice.md`.
 
+**THIRD EXCEPTION, 2026-11-28 (Tal: *"this is the skill to copy other videos"*): `copy-video-style` is loadable**
+(`skills/copy-video-style`, from `jasonc00person/claude-copy-style`, MIT; REPOS.md has the test). It turns ONE reference
+video into a style card + one short ORIGINAL HyperFrames example. It cannot cut his footage: FOOTAGE stays
+`tal-video-editor`; its style card is still filed as a reference (copy, measure, formats/, catalogue).
+
+**FOURTH EXCEPTION, 2026-12-05 (Tal asked to install `lemomo-ai/lemo-opuscar` as a skill): `lemo-opuscar` is loadable**
+(`skills/lemo-opuscar`, our own wrapper; library at `A:/CLAUDE WORK/repos/lemo-opuscar`; REPOS.md has the test). It draws
+a film ENTIRELY IN CODE in one of 100 styles (maps, counters, newsreel, watercolor). Its upstream trigger is *"a video,
+film, short, promo, explainer"*, the same words as his edit requests. **FOOTAGE stays `tal-video-editor`, always.** Reach
+for `lemo-opuscar` only when the picture is to be DRAWN (an insert, an explainer graphic, "in the transit-map style"),
+and even then the edit it goes into stays `tal-video-editor`.
+
 ## 0a-2. SUPERPOWERS — kept, and scoped
 
 Tal, 2026-09-27: *"Can I use superpowers? ... I think it makes it better."*
@@ -113,6 +125,28 @@ stays out of EDITING:
 
 This instruction outranks those skills' own "MUST use before any creative
 work" triggers.
+
+## 0a-3. TAL STUDIO — his local editor (2026-11-27)
+
+Tal: *"an in-house editor ... I can change the captions or change the title
+... drop in footage ... see what's rendering ... tap moves to Frame.io, tap
+schedule to trials, all in one place."* Double-click **`OPEN TAL STUDIO.cmd`**
+(also "Tal Studio" on his desktop) -> http://localhost:4400.
+`system/studio/server.mjs` + `public/index.html` + `look.py`, no dependencies.
+It drives the SAME pipeline as Claude (`edit-<version>.json` -> build-edit
+`--reuse` -> phrase-captions -> stamp-logo; a caption-only change re-captions
+the kept `_RAW` in about a minute). It may change only title and caption keys
+(`EDITABLE` in server.mjs), never the cut. Final -> `frameio-deliver.mjs`, then
+the local final is deleted.
+
+> **Check `system/studio/queue.json` at the start of every session and
+> whenever Tal mentions the studio.** Metricool has no API key on this machine,
+> so "Trial on Social Accords / @talthetraveler", "Correction" and dropped
+> footage ("cut") arrive there as requests with status `waiting`. Do each, then
+> set `status: "done"` and an `answer` line (the studio shows it to him).
+> Dropped footage is already converted to SDR, transcribed and aligned in
+> `projects/<slug>/src`; cut it with `projects/povlib.py` (hook + approach) so
+> it appears in the studio. Keep every new edit in `edit-<version>.json` files.
 
 ## 0b. EDITING A VIDEO — LOAD THIS FIRST, ALWAYS
 

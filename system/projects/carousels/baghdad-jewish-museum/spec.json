@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/museum-visitors-sign-afp.jpg",
+   "pos": "0% 25%",
+   "kicker": "Baghdad, Al-Rashid Street",
+   "head": "Iraq once had 130,000 Jews.\n[Now Iraqis flock to their museum]",
+   "body": "In late October 2026, Baghdad's first Jewish museum opened in an old Jewish school. More than [1,000 people] came on day one.",
+   "credit": "Iraqi visitors at the Shamash Jewish Museum, Oct 30, 2026 · Ahmad al-Rubaye / AFP via Kurdistan24"
+  },
+  {
+   "photo": "photos/school-children-1959.jpg",
+   "pos": "50% 55%",
+   "kicker": "The beginning",
+   "head": "Jews have lived in Iraq for 2,600 years.\n[They built schools in Baghdad]",
+   "body": "In [1928] Yaqub Shlomo Shamash founded a Jewish school on Al-Rashid Street. By 1939 it had [900 students].",
+   "credit": "Jewish schoolchildren in Baghdad, 1959, not the Shamash school itself · Maurice Shohet, Wikimedia Commons, public domain"
+  },
+  {
+   "photo": "photos/immigrants-1951.jpg",
+   "pos": "50% 40%",
+   "kicker": "The exodus",
+   "head": "Then almost all of them\n[left within two years]",
+   "body": "After the 1941 Farhud riots killed more than 100 Jews, over [120,000] left Iraq in 1950-52.",
+   "credit": "Iraqi Jewish immigrants arriving at Lod Airport, 1951, not in Iraq · GPO photographer, public domain"
+  },
+  {
+   "photo": "photos/museum-exhibit-man-reuters.jpg",
+   "pos": "55% 40%",
+   "kicker": "What remained",
+   "head": "The state took their school.\n[A court gave it back in 1992]",
+   "body": "The building was seized in the 1970s. In [1992] a court returned it to the community. Today only [a handful] of Jews live in Baghdad.",
+   "credit": "Visitors inside the restored school, 2026 · Reuters via Arab News"
+  },
+  {
+   "photo": "photos/museum-documents-afp.jpg",
+   "pos": "50% 50%",
+   "kicker": "The museum",
+   "head": "A Jewish dentist filled the school\n[with her people's memories]",
+   "body": "*Khalida Fouad Eliyahu*, who heads Iraq's tiny Jewish community, led the project: [ID cards], school certificates, family photos, a brass menorah.",
+   "credit": "Documents of Iraqi Jews on display, Oct 30, 2026 · Ahmad al-Rubaye / AFP via Kurdistan24"
+  },
+  {
+   "photo": "photos/museum-elders-reuters.jpg",
+   "pos": "42% 50%",
+   "kicker": "The visitors",
+   "head": "Iraqis came to meet\n[their old neighbours]",
+   "body": "*Nabil Abdul Hameed*, 71, came twice, the second time with his grandchildren: [\"I hope it is a seed of goodness that grows in the future.\"]",
+   "credit": "Unnamed visitors inside the museum, Nov 6, 2026 · Thaier al-Sudani / Reuters via The National"
+  },
+  {
+   "final": true,
+   "head": "Memory\nlives\n[on.]",
+   "size": 170,
+   "body": "A school Baghdad's Jews built in 1928 is open again.\n\nThis time, [everyone] is walking in."
+  }
+ ]
+}

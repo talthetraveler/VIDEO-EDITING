@@ -1,0 +1,70 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/schweitzer-eth-portrait.jpg",
+   "pos": "50% 22%",
+   "kicker": "A story of service",
+   "head": "He left a famous career at thirty.\n[He became a doctor in Africa]",
+   "body": "*Albert Schweitzer* was a celebrated organist and theologian. In [1905] he went back to school to study medicine, and in 1913 he opened a hospital in Gabon.",
+   "credit": "Portrait · Comet Photo AG, ETH-Bibliothek Zürich (CC BY-SA 4.0)"
+  },
+  {
+   "photo": "photos/schweitzer-organ-1929.png",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The beginning",
+   "head": "He was a star of the pipe organ.\n[He was also a Bach scholar]",
+   "body": "Born in Alsace in [1875], he studied theology at Strasbourg and was ordained in 1900. His writing on Bach shaped how the music is played.",
+   "credit": "Organ recital in Tübingen, 3 February 1929 · Archiv Ev. Stift (public domain)"
+  },
+  {
+   "photo": "photos/schweitzer-bach-nancy-1952.jpg",
+   "pos": "50% 30%",
+   "kicker": "The turn",
+   "head": "He wanted to serve people directly.\n[So he went back to university]",
+   "body": "At [30] he gave up his posts and began studying medicine. He finished his studies and chose to work in Africa.",
+   "credit": "Later photograph, playing Bach in Nancy, 1952 · Photos Hugy (CC0)"
+  },
+  {
+   "photo": "photos/schweitzer-helene-lambarene-1913.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The hospital",
+   "head": "He and his wife opened a hospital in Gabon.\n[It saw 2,000 patients in nine months]",
+   "body": "He married *Helene Bresslau* in [1912]. Her father, Harry Bresslau, was a Jewish historian. In 1913 they reached Lambaréné and began treating patients.",
+   "credit": "Albert and Helene Schweitzer, Lambaréné, 1913 · Renate007 (CC BY-SA 3.0)"
+  },
+  {
+   "photo": "photos/schweitzer-lambarene-1964.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "Fifty years",
+   "head": "He worked there for most of his life.\n[He died in Lambaréné at ninety]",
+   "body": "War and French internment interrupted the work in [1917], but he returned. *Schweitzer* died in Lambaréné on 4 September 1965, aged 90.",
+   "credit": "Later photograph, Lambaréné, 1964 · Gert Chesi (CC BY-SA 4.0)"
+  },
+  {
+   "photo": "photos/schweitzer-nobel-portrait.jpg",
+   "pos": "50% 18%",
+   "kicker": "The prize",
+   "head": "He spent his Nobel prize on a leprosy hospital.\n[It was $33,000]",
+   "body": "The Nobel Peace Prize honored his idea of [Reverence for Life]: the belief that respect for all living things should guide human ethics.",
+   "credit": "Official Nobel portrait · Nobel Foundation (public domain)"
+  },
+  {
+   "photo": "photos/schweitzer-anefo-1965.jpg",
+   "pos": "50% 22%",
+   "kicker": "The full picture",
+   "head": "Critics say he saw Africans as children.\n[His legacy is mixed]",
+   "body": "Writers such as Chinua Achebe criticized his paternalism. His life shows a man who gave everything to others, and a view of Africa many now reject.",
+   "credit": "Later photograph, 1 September 1965 · Anefo / Nationaal Archief (CC0)"
+  },
+  {
+   "final": true,
+   "head": "Respect\nall\n[life.]",
+   "size": 170,
+   "body": "He believed one person's kindness is never too small.\n\nHis hospital in Lambaréné still carries his name."
+  }
+ ]
+}

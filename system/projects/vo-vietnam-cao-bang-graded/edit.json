@@ -1,0 +1,251 @@
+{
+ "name": "vo-vietnam-cao-bang-graded",
+ "text": "So I heard that apparently if you fly to Vietnam, skip past the Ha Giang Loop, and ride a motorbike alone up north, you'll see the most unbelievable views in the world. So I tried it, and rode up fifteen turns to the roof of the country, and stopped at a bonfire in a little village. Then the next day, a local walked up to me with an idea. So we crawled into a cave no tourists go to, and when every homestay was closed for the New Year, This is Cao Bang, in the north of Vietnam.",
+ "look": "A",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "references_used": [
+  "DWg9EfWj4_l"
+ ],
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "fifteen turns",
+   "text": "15 TURNS",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "Cao Bang, in",
+   "text": "CAO BANG",
+   "color": "yellow",
+   "dur": 1.6
+  }
+ ],
+ "inserts": [
+  {
+   "after": "in a little village",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8307.MP4",
+   "in": 5.3,
+   "dur": 6.4,
+   "post": 0.0,
+   "why": "Tal on camera at the bonfire: hands freezing, purple, and the guy who ran inside (replaces VO over his talking face: lip flap)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.9,
+     "text": "They're absolutely freezing"
+    },
+    {
+     "t0": 1.9,
+     "t1": 2.75,
+     "text": "It's purple"
+    },
+    {
+     "t0": 3.98,
+     "t1": 4.6,
+     "text": "It's crazy"
+    },
+    {
+     "t0": 4.6,
+     "t1": 6.4,
+     "text": "So he just ran inside"
+    }
+   ]
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8310.MP4",
+   "in": 0.14,
+   "dur": 2.92,
+   "why": "chained straight after his bonfire line: the man walking off after handing him gloves",
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.05,
+     "text": "Just gave me some gloves"
+    },
+    {
+     "t0": 1.05,
+     "t1": 1.72,
+     "text": "What a homie"
+    },
+    {
+     "t0": 1.72,
+     "t1": 2.9,
+     "text": "Thank you, bro"
+    }
+   ],
+   "chain": true
+  },
+  {
+   "after": "with an idea",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8346.MP4",
+   "in": 0.92,
+   "dur": 5.15,
+   "why": "Tal on camera that day: a local offering to show him a cave",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.2,
+     "text": "This guy approached me"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.1,
+     "text": "and we started speaking"
+    },
+    {
+     "t0": 2.1,
+     "t1": 3.8,
+     "text": "he told me that he's a local here"
+    },
+    {
+     "t0": 3.8,
+     "t1": 5.15,
+     "text": "and he wants to show me a cave"
+    }
+   ]
+  },
+  {
+   "after": "closed for the New Year",
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8321.MP4",
+   "in": 0.0,
+   "dur": 4.65,
+   "why": "the yes on camera the next morning: the owner let him stay for free",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 0.72,
+     "text": "Woke up here"
+    },
+    {
+     "t0": 0.72,
+     "t1": 2.3,
+     "text": "I ended up staying here for free"
+    },
+    {
+     "t0": 2.3,
+     "t1": 3.24,
+     "text": "The owner left"
+    },
+    {
+     "t0": 3.24,
+     "t1": 4.6,
+     "text": "and just let me stay here"
+    }
+   ]
+  }
+ ],
+ "tail": 2.0,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0987 (2).MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "why": "hook: Tal on his motorbike, waving at the drone (open on Tal, not on a talking selfie: lip flap)"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0005.MP4",
+   "in": 4.0,
+   "at": "skip past the",
+   "why": "the Ha Giang Loop riders everyone does"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0965.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "at": "and ride a motorbike",
+   "why": "the switchbacks north"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0979 (2).MP4",
+   "in": 1.0,
+   "at": "you'll see the most",
+   "why": "the view: the mountain with a hole through it"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0969.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "at": "So I tried it",
+   "why": "the pass from the top"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/729961151641.mp4",
+   "in": 839.0,
+   "at": "fifteen turns to the",
+   "why": "the fifteen-turn pass sign"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8307.MP4",
+   "in": 3.01,
+   "x": 0.5,
+   "at": "and stopped at a",
+   "why": "the bonfire, plays straight into his line"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8307.MP4",
+   "in": 5.3,
+   "x": 0.5
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8310.MP4",
+   "in": 0.14,
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0980 (2).MP4",
+   "in": 3.0,
+   "at": "Then the next day",
+   "why": "the mountain with the hole, where he met the local"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8346.MP4",
+   "in": 0.92,
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8352.MP4",
+   "in": 0.3,
+   "x": 0.6,
+   "at": "So we crawled into",
+   "why": "the cave mouth with the local"
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/long form content/729961151641.mp4",
+   "in": 987.0,
+   "at": "and when every homestay",
+   "why": "the homestay that was closed for Tet"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Vietnam/iphone clips/IMG_8321.MP4",
+   "in": 0.0,
+   "x": 0.35
+  },
+  {
+   "clip": "A:/COPY 12/Vietnam/drone clips/DJI_0980 (2).MP4",
+   "in": 14.0,
+   "at": "This is Cao Bang",
+   "why": "payoff: through the hole, the longest hold"
+  }
+ ],
+ "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+ "pop_hide_caps": true
+}

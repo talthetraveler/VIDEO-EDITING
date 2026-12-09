@@ -1,0 +1,54 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/ynet-levi-bassili-duet.jpg",
+   "fit": "group",
+   "top": "12%",
+   "kicker": "One song, two countries",
+   "head": "Their countries are enemies.\n[They sang one prayer together]",
+   "body": "Israeli singer *Yair Levi* wrote a healing prayer. A Lebanese singer heard it on Instagram and asked to sing it in Arabic.",
+   "credit": "Frame from their duet video, 2021 · via Ynet"
+  },
+  {
+   "photo": "photos/jpost-yair-levi.jpg",
+   "pos": "50% 30%",
+   "kicker": "The prayer",
+   "head": "He wrote a song for his sick grandmother.\n[He called it Refa Na]",
+   "body": "*Yair Levi*, a former navy commando from Jaffa, released \"Refa Na\", Hebrew for [\"please heal\"], in April 2020 for his grandmother Ziona.",
+   "credit": "Photo via The Jerusalem Post"
+  },
+  {
+   "photo": "photos/jpost-carine-bassili.jpg",
+   "pos": "50% 25%",
+   "kicker": "Across the border",
+   "head": "A Lebanese singer found it online.\n[She asked to sing it in Arabic]",
+   "body": "*Carine Bassili* grew up in Lebanon. She said: [\"I was born and raised in war and all I've seen is hate.\"]",
+   "credit": "Photo via The Jerusalem Post"
+  },
+  {
+   "photo": "photos/algemeiner-god-of-israel.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "Two months on Zoom",
+   "head": "He learned the Arabic word by word.\n[Their duet came out in 2021]",
+   "body": "They rehearsed over Zoom for two months. Levi said: [\"I believe there is healing in song and there is peace.\"]",
+   "credit": "Frame from a later music video, 2023 · via The Algemeiner"
+  },
+  {
+   "photo": "photos/ain-bassili-2024.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The price",
+   "head": "She was banned from Lebanon.\n[They kept singing together]",
+   "body": "Threats and boycott calls followed. In 2023 they released [\"God of Israel\"] in Hebrew, Arabic and English.",
+   "credit": "Carine Bassili, 2024 · via All Israel News"
+  },
+  {
+   "final": true,
+   "head": "Healing\nhas no\n[border.]",
+   "size": 170,
+   "body": "\"Singing together (with someone from Lebanon) is not a crime in Israel.\"\n\nYair Levi"
+  }
+ ]
+}

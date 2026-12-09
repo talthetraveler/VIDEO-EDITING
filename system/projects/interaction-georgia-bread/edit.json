@@ -1,0 +1,52 @@
+{
+ "name": "interaction-georgia-bread",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Wide static shot of the bakery: he insists, she refuses, he insists again. Cropped around the two of them so Karina stays out.",
+ "title": "I tried to pay a Georgian baker and she kept saying no",
+ "title_lines": [
+  "I tried to pay a Georgian baker",
+  "and she kept saying no"
+ ],
+ "title_options": [
+  "pov: you help bake bread in Georgia and try to pay for it",
+  "the baker would not take it"
+ ],
+ "post_caption": "Please, please. Take it.",
+ "flag": "georgia",
+ "src": {
+  "1258": "A:/COPY 12/georgia/sony clips/C1258.MP4"
+ },
+ "beats": [
+  {
+   "clip": "1258",
+   "in": 26.15,
+   "out": 36.0,
+   "zoom": 1.25,
+   "x": 0.39,
+   "y": 0.45,
+   "why": "static wide shot cropped on Tal and the baker, kept clear of Karina (she steps in at about 36 s from the left)",
+   "say": [
+    "Please, please, please.",
+    "Please, please, please.",
+    "Take it."
+   ]
+  },
+  {
+   "clip": "1258",
+   "in": 36.0,
+   "out": 37.7,
+   "zoom": 1.25,
+   "x": 0.43,
+   "y": 0.45,
+   "why": "static wide shot cropped on Tal and the baker, kept clear of Karina (she steps in at about 36 s from the left). Cut at 37.7: from about 38 s Karina walks in at the left edge and the pan to the right would lose the baker",
+   "say": [
+    "No, no, no."
+   ]
+  }
+ ]
+}

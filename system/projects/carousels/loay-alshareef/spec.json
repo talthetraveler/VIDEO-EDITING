@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/jinsider_portrait_courtesy.jpg",
+   "pos": "55% 30%",
+   "kicker": "Building bridges",
+   "head": "He uses his voice\n[to build bridges between Muslims and Jews]",
+   "body": "Raised in Saudi Arabia on distrust of Jews, *Loay Alshareef* changed after a Paris homestay with a Jewish family. Now he speaks out to [connect Muslims and Jews].",
+   "credit": "Photo: Courtesy, via Jewish Insider"
+  },
+  {
+   "photo": "photos/jj_pioneers_2025.jpg",
+   "pos": "50% 25%",
+   "kicker": "Where he came from",
+   "head": "In Jeddah he was\n[taught to distrust Jews]",
+   "body": "He grew up in a religious, middle-class Muslim home in Jeddah. He says he was told that Jews were [conspiring against Muslims].",
+   "credit": "Later photograph · via Jewish Journal"
+  },
+  {
+   "photo": "photos/jj_iajf_2024.jpg",
+   "pos": "0% 20%",
+   "kicker": "Paris, 2010",
+   "head": "He asked to leave\n[a Jewish home]",
+   "body": "At 28, studying French in Paris, he found his host home full of Stars of David and wanted to switch. The school said take your time. [He stayed almost a year.]",
+   "credit": "Later photograph — not from Paris · Aaron Bandler, Jewish Journal"
+  },
+  {
+   "photo": "photos/jinsider_handshake_2018.jpg",
+   "pos": "100% 25%",
+   "kicker": "The change",
+   "head": "A host mother\n[changed his mind]",
+   "body": "Through her gentle guidance, shared meals and reading the Bible, he says [negative views slowly gave way]. From 2017 he told his story openly.",
+   "credit": "Photo: Arab Media Forum, 2018 · Courtesy, via Jewish Insider"
+  },
+  {
+   "photo": "photos/israelhayom_holocaust_event.jpg",
+   "pos": "0% 30%",
+   "kicker": "Today",
+   "head": "Now he speaks\n[across divides]",
+   "body": "He lives in Abu Dhabi, has spoken at a Holocaust memorial event there, and toured US campuses. Critics call him a normalizer — [he keeps going].",
+   "credit": "Photo: Israel Hayom"
+  },
+  {
+   "final": true,
+   "head": "Hate\nis taught.\n[So is\nkindness.]",
+   "size": 170,
+   "body": "One host mother's patience changed a man's mind."
+  }
+ ]
+}

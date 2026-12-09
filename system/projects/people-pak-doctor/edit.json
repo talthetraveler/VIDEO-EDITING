@@ -1,0 +1,93 @@
+{
+ "name": "people-pak-doctor",
+ "format": "no-money-interaction, interesting-person (Ty Travels DZXVJgNsWGd shape)",
+ "why_this_one": "A hitchhike that turns into a person: the man who stops is a doctor in a provincial TB programme with six sons and five daughters and one wife, and he says his name at the end. Setup line to camera, then the scene plays live.",
+ "cap_style": "ty",
+ "title_lines": [
+  "Hitchhiking in Pakistan, you never",
+  "know who picks you up"
+ ],
+ "title_y": 150,
+ "title_hold": 6.0,
+ "cap_y": 1300,
+ "layout": "middle",
+ "post_caption": "Oh, 11 kids.",
+ "flag": "pakistan",
+ "src": {
+  "0586": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807144011_0586_D.MP4",
+  "0587": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807144118_0587_D.MP4",
+  "0588": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807144201_0588_D.MP4",
+  "0589": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250807144300_0589_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0586",
+   "in": 0.0,
+   "out": 3.68,
+   "why": "the setup line to camera, like the reference. Stops before 'Hopefully I got an exam soon'",
+   "say": [
+    "All right, now we're trying",
+    "to get a hitchhike to Skardu"
+   ]
+  },
+  {
+   "clip": "0587",
+   "in": 0.0,
+   "out": 8.7,
+   "why": "the ask at the window",
+   "say": [
+    "Assalamu alaikum",
+    "Where are you going?",
+    "§I am going to here, near",
+    "~We only",
+    "We need to go\nthree kilometers"
+   ]
+  },
+  {
+   "clip": "0587",
+   "in": 13.32,
+   "out": 16.6,
+   "why": "the yes. Place names cut. Stops before the roadside where a young person walks into frame at 17 s",
+   "say": [
+    "You can take us?",
+    "§Yes",
+    "Okay, thank you"
+   ]
+  },
+  {
+   "clip": "0588",
+   "in": 0.0,
+   "out": 7.28,
+   "why": "who he is. The file starts on his first word. Every pass hears '... is doctor, I'm also a provincial, the Pro-C TB control program': the word before TB is not captioned (the shortlist corpus says leprosy, unverified)",
+   "say": [
+    "~There is",
+    "§Doctor",
+    "§I'm also a provincial",
+    "~the proceed",
+    "§TB control program",
+    "Mashallah, mashallah"
+   ]
+  },
+  {
+   "clip": "0589",
+   "in": 2.88,
+   "out": 16.95,
+   "why": "the reveal and the joke, then his name. Starts on 'You have six sons?'",
+   "say": [
+    "You have six sons?",
+    "§Sons and five daughters",
+    "And five daughters",
+    "§Yes",
+    "How many wives?",
+    "§Only one",
+    "Only one wife?",
+    "§Yes",
+    "Are you sure?",
+    "§Yes",
+    "Oh, 11 kids",
+    "§My name is Abdul Rashid",
+    "Abdul Rashid,\nsalam alaikum"
+   ]
+  }
+ ]
+}

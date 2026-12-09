@@ -1,0 +1,82 @@
+{
+ "name": "interaction-japan-mom-surprise",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Cold open on the hug, then the setup in his own words (ten months alone, mom flew 20 hours, he is about to surprise her), then the full reveal: she walks in with her shopping bags, drops to the floor, and they hug. The reveal has almost no words, so the faces carry it. The 'sorry, sorry' at the start of the lobby clip is Tal to someone off camera and is left uncaptioned.",
+ "title": "I surprised my mom in Japan after 10 months backpacking alone 🇯🇵",
+ "title_lines": [
+  "I surprised my mom in Japan after",
+  "10 months backpacking alone"
+ ],
+ "title_options": [
+  "pov: you surprise your mom in Japan after ten months on the road 🇯🇵",
+  "she flew 20 hours and had no idea I was walking in",
+  "Seeing my mom after 10 months 🇯🇵"
+ ],
+ "post_caption": "Last time she surprised me in India. This time it was my turn.",
+ "flag": "japan",
+ "src": {
+  "5895": "A:/COPY 12/japan/iphone clips/IMG_5895.MP4",
+  "5901": "A:/COPY 12/japan/iphone clips/IMG_5901.MOV"
+ },
+ "beats": [
+  {
+   "clip": "5901",
+   "in": 12.0,
+   "out": 14.2,
+   "why": "cold open: the hug, his smile, her face in his shoulder. No words",
+   "say": []
+  },
+  {
+   "clip": "5895",
+   "in": 0.0,
+   "out": 16.45,
+   "why": "his setup on the street at night, emotional already: ten months alone, mom flew 20 hours, about to surprise her",
+   "say": [
+    "Backpacking the world",
+    "in the past 10 months",
+    "alone,",
+    "I haven't seen",
+    "any of my family,",
+    "but I told my mom",
+    "to come visit me in Japan,",
+    "so she just flew here",
+    "20 hours",
+    "and I just flew",
+    "from Indonesia.",
+    "I'm about to go",
+    "surprise her right now",
+    "in the hotel."
+   ]
+  },
+  {
+   "clip": "5895",
+   "in": 16.45,
+   "out": 23.1,
+   "zoom": 1.2,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "punch-in on 'I can't believe I'm about to see my mom'; ends on the India line before the sign-off",
+   "say": [
+    "Wow.",
+    "I can't believe",
+    "I'm about to see my mom",
+    "after 10 months.",
+    "Last time I saw her",
+    "she came to surprise me",
+    "in India."
+   ]
+  },
+  {
+   "clip": "5901",
+   "in": 0.0,
+   "out": 24.8,
+   "why": "the reveal in full: she walks in with her bags, drops to the floor, the hug. Ends on the hug",
+   "say": []
+  }
+ ]
+}

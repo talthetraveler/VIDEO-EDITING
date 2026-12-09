@@ -1,0 +1,134 @@
+{
+  "built": "2026-11-20T14:31:12.181Z",
+  "total_s": 77.18,
+  "out": "NIGERIA_PHD_V1_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "local-96dd375dde73f6b6",
+      2.81,
+      17.943,
+      0.5,
+      "HOOK: are you from Israel? Nigeria. What are you doing here? I just finished my PhD. You came to Israel to get a PhD? Are you Jewish? No, Christian.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      34.41,
+      36.901,
+      0.5,
+      "Why did you choose to come to Israel to study?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      39.79,
+      44.12,
+      0.5,
+      "Israel chose me. I was inspired to do research",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      44.8,
+      47.599,
+      0.5,
+      "by the loss of my brother. I lost my brother",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      48.61,
+      50.5,
+      0.5,
+      "he was a special child, I lost him",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      52.36,
+      56.29,
+      0.5,
+      "I was drawn to doing research and I came to Israel",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      58.98,
+      63.91,
+      0.5,
+      "research in liquid biopsy of glioblastoma",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      145.52,
+      149.34,
+      0.5,
+      "Tal: message to your younger self?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      151.21,
+      171.11,
+      0.5,
+      "You did it, you pulled through... I was going to be a professor, and I did it. Tal: I'm so proud of you.",
+      null,
+      {
+        "nocap": true,
+        "keep": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      179.83,
+      194.608,
+      0.5,
+      "TWIST: did you come here alone? I came alone, but I met my husband here. That's why Israel chose me. He's from Kenya. Wow.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-96dd375dde73f6b6",
+      201.06,
+      204.239,
+      0.5,
+      "END: I'm happy Israel chose you, and welcome home. Thank you.",
+      null,
+      {
+        "nocap": true
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,\"vertical\",false,false,null,null,\"classic\",0.66,null,10,false,null,null,null,null,null,108,{},null]",
+  "captions": []
+}

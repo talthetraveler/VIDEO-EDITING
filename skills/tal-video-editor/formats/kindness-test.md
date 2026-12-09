@@ -224,3 +224,58 @@ Full file: `skills/toolbox/tal-reference-library/instagram-2026-09-28/mdmotivato
 
 **Never copy:** a faked disability or injury as the test; the money / sponsor /
 celebrity escalation; true peaks over 0 dBFS.
+
+---
+
+# HOMELESS BLESSING - measured 2026-12-05 (Romeo x Montana brief)
+
+Tal: *"like this, watch these, deeply study them, and music and everything."* Files + frames + transcripts + separated
+stems: `assets/references/romeo-montana-refs/` (`_f/sep/htdemucs/<id>/vocals|no_vocals.wav`).
+
+| | **DOkA3FmgMQH** @mdmotivator "I'm so tired of being homeless" | **DRANNlKEclc** @joshlilj "Blessing a Homeless Mom" |
+|---|---|---|
+| size | 157.6 s, 8.5M likes, 205K comments | 152.5 s, 1.04M likes |
+| camera | ONE long lens from across the pavement, through foreground (flowers, railings); he never looks at it | ONE static wide, almost no cuts |
+| cuts | 48 (18/min), inside the same take: wide <-> tighter | 11 (4/min): the take runs, the words carry it |
+| shape | approach + "how much is a hotel?" (0-24) -> "I'll be back" -> *20 minutes later* food (25) -> eat together, prayer, dream for the kids, backstory (40-96) -> blanket offered back -> "$1000" (115) -> *Crying*, hug (119-140) -> her lines go YELLOW: "I'm so tired of being homeless" -> phone number for a job -> goodbye, crowdfund | "Hey, what's wrong?" -> her story -> "what's your biggest prayer?" -> friend joins -> "$500 + a fundraiser" (85-104) -> hug -> baby reveal (127) -> what she'll do with it -> "we don't just post a video and leave" |
+| captions | sentence case, condensed bold, EVERY line ends "...", white thin outline, ~0.62 H. Stage notes in YELLOW italic asterisks (*20 minutes later*, *Crying*, *Hands me blanket*). From the reveal on, her lines turn YELLOW. Last: *CrowdFund Link in Bio* | comic italic CAPS, white outline, ~0.66 H; "CROWDFUND LINK IN BIO" yellow |
+| music | soft, low (centroid ~860 Hz), ~136 BPM; builds from near-silent over the first 25 s; voices -15.3 LUFS vs music -20.5 (5 dB under) | soft, slow (~65 BPM, centroid ~570 Hz); in from ~5 s, almost level with the voices (-16.7 vs -17.1) |
+
+The question that opens both: *what's your biggest prayer / dream* - it makes the stranger say what they need in their
+own words before anything is given. The gift lands as a number said out loud, then the face, then the hug.
+Song names are not in either post's metadata; neither track is ours to reuse.
+
+## How they move between camera angles - measured 2026-12-05 (cut pairs before/after every cut)
+Tal: *"study these deeply, how they move between one camera angle to the other."* Frames:
+`assets/references/romeo-montana-refs/_f/<id>_cutpairs.jpg` (frame -0.12 s | frame +0.08 s for every cut).
+
+| | **DgX9I6LJsnl** @stevenschapiro, Walmart Thanksgiving (88.6 s, 291K likes) | **DgN08XZzWYM** @emanblendit, haircut for a kid (136.7 s, 397K likes) |
+|---|---|---|
+| cuts | 42 = **28/min** | 73 = **32/min** |
+| angles | (A) two-shot over his shoulder, (B) tight single on HER face, (C) tight single on HIM, sometimes shot through a blurred foreground object | (A) kid close-up, (B) barber mid, (C) extreme close inserts: clippers, a hand on the head, the fade |
+| when the angle changes | on the SPEAKER CHANGE, ~a beat early: the cut lands on the person about to answer | same, plus the listener's face held while the other one talks |
+| caption across the cut | the SAME caption sits on both sides of most cuts - the cut falls mid-line, the sound runs through (J/L cuts) | same |
+| transitions | none: hard cuts only, no zoom moves, no whips | hard cuts; the 1 s detail insert IS the transition between two faces |
+
+Recipe on ONE wide camera (Romeo x Montana, 1080p 16:9): the two angles are two crops of the same frame - a wide 9:16
+crop holding both people and a tight crop on one face - switched on the speaker change, the reaction held under the
+other person's words, ~25-30 cuts/min. Never animate between crops; cut.
+
+### Back-and-forth, measured on DggkgdPNiXC (@kenichimario x Happea's owner, 124.6 s) - 2026-12-05
+Tal: *"if you watch this example, you can see how it moves ... do a deep study case on this, on how it moves back and
+forth."* Files: `assets/references/romeo-montana-refs/DggkgdPNiXC.mp4`, `_f/Dggk/` (cuts.txt, groq.json, first17s.jpg,
+shots.jpg). Measured with scdet + Groq word times; every cut checked against the nearest word.
+
+| | measured |
+|---|---|
+| cuts | 32 shots in 124.6 s = **15/min overall**, but **14 shots in the first 17 s** (~50/min) |
+| the greeting (0-17 s) | ping-pong on EVERY line: "Hi sir, excuse me" (Ken, from behind) -> "Sorry for interrupting" (Danny's face) -> "Are you the guy..." (Ken) -> "I am" (Danny). Shots 0.5-1.3 s. The reply is always on the face of whoever answers |
+| where a cut lands | **within 0.1 s of the first word of the next line** (27 of 31 cuts; median offset -0.02 s). Never mid-word, never on a pause |
+| the story (16 s on) | ONE face holds while its owner tells the story: 13.8 s, 5.2 s, 4.6 s...; the asker only gets the screen for his question. Inside a long answer the cut is a SIZE change on the same person (wide -> tight, 43.8 / 46.9 / 50.6 s), on a sentence start |
+| inserts | 3.3-8.2 s: his earlier POV clips, letterboxed, as context for "your first time" |
+| captions | white sentence case, 2-3 words, mid-frame, a yellow key line; no "..." |
+
+**The rule it gives a two-person street cut:** fast back-and-forth while they greet and size each other up (a cut on every
+line, the listener's face on the reply); once someone starts their story, stay on them and change the size instead of
+cutting away; go back to the other person only when they speak. Tal's version for Romeo x Montana: *"How you doing? And it
+switches to her. Look at her. And switches back. This is my friend Montana. And then switches back to her."*

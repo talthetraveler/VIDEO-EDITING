@@ -1,0 +1,724 @@
+{
+  "built": "2026-11-20T14:57:33.746Z",
+  "total_s": 176.26,
+  "out": "INST_POLAROID_V7_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "87861a6a-4013-46d9-a41d-381c984cb131",
+      5.3,
+      7.994,
+      0.5,
+      "I take pictures of strangers. Can I take a picture of you?",
+      null,
+      {
+        "nocap": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "9638c226-1ae2-4223-8d61-feb14e253a86",
+      4.615,
+      9.4,
+      0.5,
+      "Okay. Wait a minute, let me remove this. Nah, you look beautiful. No, no, let me remove this.",
+      null,
+      {
+        "nocap": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "81d2cd35-c3f9-49f7-adf5-598ad4eefb6a",
+      0.35,
+      5.077,
+      0.5,
+      "Where are you from? I'm from Nigeria. - You're from Nigeria? Nice to meet you.",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            1.95,
+            3.12,
+            10
+          ]
+        ],
+        "denoise": 0
+      }
+    ],
+    [
+      "81d2cd35-c3f9-49f7-adf5-598ad4eefb6a",
+      7.95,
+      10.6,
+      0.5,
+      "Are you ready? One, two, three.",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "81d2cd35-c3f9-49f7-adf5-598ad4eefb6a",
+      10.6,
+      12.6,
+      0.5,
+      "SNAP: her photo",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/3.jpg",
+        "denoise": 0
+      }
+    ],
+    [
+      "f45dfc88-3085-454d-801d-e07317a1eafc",
+      22.061,
+      24.928,
+      0.5,
+      "Look, I'm printing you out a picture. Okay.",
+      null,
+      {
+        "nocap": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "f45dfc88-3085-454d-801d-e07317a1eafc",
+      26.9,
+      31.413,
+      0.5,
+      "When's the last time someone told you you are beautiful? My husband.",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            29.7,
+            30.55,
+            8
+          ]
+        ],
+        "denoise": 0
+      }
+    ],
+    [
+      "f45dfc88-3085-454d-801d-e07317a1eafc",
+      31.75,
+      36.55,
+      0.5,
+      "When's the last time he told you that? My birthday. - Your birthday? (her answer sits ~5 dB over the beach; Tal's repeat carries it)",
+      null,
+      {
+        "nocap": true,
+        "boost": [
+          [
+            34.15,
+            35.4,
+            10
+          ]
+        ],
+        "denoise": 0,
+        "keepOut": true
+      }
+    ],
+    [
+      "f45dfc88-3085-454d-801d-e07317a1eafc",
+      43.1,
+      46.35,
+      0.5,
+      "So now I'm going to remind you again. Look how beautiful you are. - Thank you. (she smiles down at her photo)",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true,
+        "denoise": 0
+      }
+    ],
+    [
+      "f2cb528f-41b1-4836-b8a9-778d7b28a543",
+      11.6,
+      14.53,
+      0.5,
+      "Can I make your day a bit better by taking a picture of you?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "f2cb528f-41b1-4836-b8a9-778d7b28a543",
+      20.95,
+      23.5,
+      0.5,
+      "Three, two, one.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "f2cb528f-41b1-4836-b8a9-778d7b28a543",
+      23.5,
+      25.5,
+      0.5,
+      "SNAP: him on the planter wall",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/10.jpg",
+        "popY": 0.5,
+        "popZoom": 1.9
+      }
+    ],
+    [
+      "f2cb528f-41b1-4836-b8a9-778d7b28a543",
+      26.31,
+      27.86,
+      0.5,
+      "I'm going to print it out now.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "4b1c8a71-9894-4af2-9a20-c3cadc9a0624",
+      3.09,
+      12.7,
+      0.5,
+      "END: Hi, my brother. This is for you. Wow. Thank you. - grinning - Shabbat shalom. My brother, enjoy. Have a good day.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "ff99545c-8802-4fb3-a54e-a4868f42be75",
+      1.9,
+      5.967,
+      0.5,
+      "HOOK: Salaam alaikum, salaam alaikum. I take a photo for you.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "ff99545c-8802-4fb3-a54e-a4868f42be75",
+      5.967,
+      7.55,
+      0.5,
+      "Wahid... itnein... (one, two)",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "ff99545c-8802-4fb3-a54e-a4868f42be75",
+      12.3,
+      14.3,
+      0.5,
+      "SNAP: him posing by his cart",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/2.jpg"
+      }
+    ],
+    [
+      "86cbfe76-4a6c-4784-90f0-2d991a0b9427",
+      1.7,
+      6.05,
+      0.5,
+      "I'm making you a picture, habibi - he laughs and waves - yes, like that",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "86cbfe76-4a6c-4784-90f0-2d991a0b9427",
+      6.05,
+      7,
+      0.5,
+      "masha'Allah (cropped below the hair)",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true,
+        "z": [
+          1.35,
+          1.35
+        ],
+        "x": 0.5,
+        "y": 0.64
+      }
+    ],
+    [
+      "0c4aefa1-e6f1-4e93-b4a2-9897ba551835",
+      3.5,
+      4.8,
+      0.5,
+      "the hand-over: Thank you, habibi. (cropped below the hair)",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true,
+        "z": [
+          1.5,
+          1.5
+        ],
+        "x": 0.5,
+        "y": 0.68
+      }
+    ],
+    [
+      "a6bfc188-e275-46a2-b711-d088378ef6b1",
+      12.769,
+      16.1,
+      0.5,
+      "We'll do a peace sign. Three, two, one.",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "a6bfc188-e275-46a2-b711-d088378ef6b1",
+      16.1,
+      18,
+      0.5,
+      "SNAP: the peace sign",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/8.jpg"
+      }
+    ],
+    [
+      "a6bfc188-e275-46a2-b711-d088378ef6b1",
+      25.041,
+      30.42,
+      0.5,
+      "Your family's from Ethiopia? Are you Jewish? Yes. My brother, I'm also Jewish.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "a6bfc188-e275-46a2-b711-d088378ef6b1",
+      40.13,
+      41.299,
+      0.5,
+      "I'm going to give you a gift.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "b18b2b8e-dafe-4208-b6b9-9e6e2205fea9",
+      9.197,
+      12.435,
+      0.5,
+      "beaming at the print in his hand: my brother. Enjoy. God bless you.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      3.07,
+      4.3,
+      0.5,
+      "I don't think you're allowed to do that here.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      6.67,
+      13.13,
+      0.5,
+      "Allowed what? - To look this beautiful and not let me take a picture of you guys. - We are the beautiful. You guys are amazing.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      13.13,
+      16.346,
+      0.5,
+      "Are you guys a couple? Yes. How long have you been together? 38.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      28.42,
+      30.9,
+      0.5,
+      "Alright, ready? 3, 2, 1.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      30.9,
+      32.9,
+      0.5,
+      "SNAP: the two of them, arm in arm",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/7.jpg",
+        "popY": 0.55,
+        "popZoom": 1.6
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      34.7,
+      36.88,
+      0.5,
+      "Now I'm going to print the picture for you guys.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "17bf1b8c-0452-463e-a04f-daadc7d085b2",
+      116.2,
+      121.779,
+      0.5,
+      "This is for you guys. Wow, thank you very much. - her smile with the print - Thank you.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "baf4a538-99ad-40ee-ac6c-7f3f74e5e1bd",
+      0.93,
+      4.1,
+      0.5,
+      "Hi, excuse me, sorry. Can I take a picture of you? - Why?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "baf4a538-99ad-40ee-ac6c-7f3f74e5e1bd",
+      22.5,
+      24.85,
+      0.5,
+      "Three, two, one.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "baf4a538-99ad-40ee-ac6c-7f3f74e5e1bd",
+      24.85,
+      26.85,
+      0.5,
+      "SNAP: her by her bags",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/9.jpg",
+        "popY": 0.5,
+        "popZoom": 1.9
+      }
+    ],
+    [
+      "baf4a538-99ad-40ee-ac6c-7f3f74e5e1bd",
+      27.68,
+      28.9,
+      0.5,
+      "I'm gonna print it out now.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "9b99a5b3-9cf6-4791-af1c-7133f4b779d7",
+      7.26,
+      16.218,
+      0.5,
+      "This is a picture for you as a gift. Thank you. Look at it. - her face lights up - Wow, nice. You like it? Yes.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "e70e86cd-c705-44a3-b99d-8cde5a6a729d",
+      3.65,
+      6.5,
+      0.5,
+      "Hi, excuse me, I'm sorry to bother. Can I take a picture of you guys?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "e70e86cd-c705-44a3-b99d-8cde5a6a729d",
+      32.2,
+      35.25,
+      0.5,
+      "Uno, dos, tres. (one, two, three)",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "e70e86cd-c705-44a3-b99d-8cde5a6a729d",
+      35.25,
+      37.25,
+      0.5,
+      "SNAP: the three of them posing",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/5.jpg"
+      }
+    ],
+    [
+      "e70e86cd-c705-44a3-b99d-8cde5a6a729d",
+      39.8,
+      42.118,
+      0.5,
+      "Now I'm going to print it for you guys.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "e70e86cd-c705-44a3-b99d-8cde5a6a729d",
+      48.773,
+      52.941,
+      0.5,
+      "Is it your first time in Israel? Yes. Welcome home. This is your home.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "4b2142cf-ff3c-4d3e-91d1-bfa73e047360",
+      62.2,
+      65.4,
+      0.5,
+      "the dad and his son smiling - Thank you very much. - Welcome to Israel!",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "f366f501-dfce-430d-8786-eedc9a0cab0c",
+      4.91,
+      7.42,
+      0.5,
+      "Hey, excuse me brother, can I take a picture of you?",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "631f2104-1140-4f35-a4d9-94fddaaf5064",
+      5.8,
+      8.3,
+      0.5,
+      "Okay, ready? One, two, three.",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "631f2104-1140-4f35-a4d9-94fddaaf5064",
+      8.3,
+      10.3,
+      0.5,
+      "SNAP: him on the bench",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/4.jpg",
+        "popX": 0.47,
+        "popY": 0.45
+      }
+    ],
+    [
+      "8302b6af-8fbf-4c90-b6f7-d992acc78fd4",
+      3.19,
+      8.514,
+      0.5,
+      "Where are you from? Ethiopia. Nice to meet you. Konjo (beautiful).",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "8302b6af-8fbf-4c90-b6f7-d992acc78fd4",
+      14.73,
+      16.11,
+      0.5,
+      "I'm printing it out for you.",
+      null,
+      {
+        "nocap": true,
+        "keepIn": true
+      }
+    ],
+    [
+      "4e0d4fe4-0b48-4606-ae23-aa9079fa7960",
+      1.53,
+      4.434,
+      0.78,
+      "Look at this picture, man. You look beautiful. (he sits at the right edge: crop right)",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "4e0d4fe4-0b48-4606-ae23-aa9079fa7960",
+      8.19,
+      11.4,
+      0.65,
+      "Have an amazing day. Keep smiling. - his big smile with the print",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "cfa171d8-bb37-45f5-9fc9-5af4191fb187",
+      34.2,
+      36.4,
+      0.5,
+      "Alright, I'm going to take a picture of you, man. Are you ready?",
+      null,
+      {
+        "nocap": true,
+        "keepOut": true
+      }
+    ],
+    [
+      "cfa171d8-bb37-45f5-9fc9-5af4191fb187",
+      36.4,
+      38.4,
+      0.5,
+      "SNAP: his thumbs-up on the bench",
+      null,
+      {
+        "nocap": true,
+        "nocue": true,
+        "keep": true,
+        "pop": "photos/6.jpg",
+        "popX": 0.52,
+        "popY": 0.45
+      }
+    ],
+    [
+      "cfa171d8-bb37-45f5-9fc9-5af4191fb187",
+      40.35,
+      41.7,
+      0.5,
+      "I'm going to print the picture for you, man.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "20093125-8f4d-4ac8-b3fe-797de0906d54",
+      3.05,
+      7.834,
+      0.5,
+      "People are going to take this and you as an inspiration. This is for you, my brother.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "1943158b-3fc6-4caf-9f2d-33c801d36803",
+      1.13,
+      8.609,
+      0.5,
+      "(Tal) I feel like the world is so divided... if people started meeting each other, the world would be a better place, man. - You know it, you know it.",
+      null,
+      {
+        "nocap": true
+      }
+    ]
+  ],
+  "sig": "[\"raw-1\",null,\"vertical\",false,false,\"lift\",null,\"classic\",0.66,null,10,false,null,null,null,null,null,108,{},null]",
+  "captions": []
+}

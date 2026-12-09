@@ -1,0 +1,87 @@
+{
+ "name": "interaction-oman-room",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "His own line is the reel: 'You open your house for me. I'm stranger, but you do that.' The man he hitchhiked with gives him a room and shows it; the joke lands at 'five-star hotel'.",
+ "title": "pov: you're a stranger in Oman and a man you hitchhiked with gives you a room in his house 🇴🇲",
+ "title_lines": [
+  "pov: you're a stranger in Oman and the man",
+  "you hitchhiked with gives you a room in his house"
+ ],
+ "title_options": [
+  "he opened his house to a stranger 🇴🇲",
+  "pov: you're a stranger in Oman and a man you hitchhiked with gives you a room in his house 🇴🇲",
+  "I'm stranger, but you do that 🇴🇲",
+  "You open your house for me 🇴🇲"
+ ],
+ "post_caption": "You open your house for me. Yes. I'm stranger, but you do that.",
+ "flag": "oman",
+ "src": {
+  "0640": "A:/COPY 12/oman/gopro vlog/DJI_20250817225856_0640_D.MP4",
+  "0641": "A:/COPY 12/oman/gopro vlog/DJI_20250817230044_0641_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0640",
+   "in": 0.0,
+   "out": 9.3,
+   "why": "the turn: the meeting failed, the man he hitchhiked with offers his house. Cut at 9.3 before the child's name that follows 'good night'",
+   "say": [
+    "All right,",
+    "the meeting ended up",
+    "being unsuccessful",
+    "But the guy that I hitchhiked with,",
+    "he just came back",
+    "and he told me I could sleep",
+    "at his house",
+    "So we're gonna go there"
+   ]
+  },
+  {
+   "clip": "0641",
+   "in": 21.0,
+   "out": 48.55,
+   "why": "walking to the house, thanks and the line of the reel, then breakfast tomorrow",
+   "say": [
+    "Is there one more?",
+    "No problem.",
+    "Thank you so much, man.",
+    "For you.",
+    "Thank you, thank you.",
+    "You're very good man.",
+    "Oh yeah, very good.",
+    "You open your house",
+    "for me.",
+    "Stranger,",
+    "but you do that.",
+    "Thanks so much bro.",
+    "Morning, tomorrow.",
+    "Breakfast.",
+    "Wake up?",
+    "Yes."
+   ]
+  },
+  {
+   "clip": "0641",
+   "in": 61.4,
+   "out": 77.6,
+   "why": "the room: a guest house, gifts for him and his family, his joke. Ends on 'five-star hotel'",
+   "say": [
+    "This for you.",
+    "Okay.",
+    "No problem.",
+    "This is for you.",
+    "Thank you.",
+    "This for your family.",
+    "Wow, this is like",
+    "a guest house.",
+    "Wow.",
+    "This is a five-star hotel."
+   ]
+  }
+ ]
+}

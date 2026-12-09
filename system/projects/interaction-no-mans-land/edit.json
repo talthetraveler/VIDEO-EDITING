@@ -1,0 +1,126 @@
+{
+ "name": "interaction-no-mans-land",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The strip between two countries that belongs to nobody, covered in garbage, and he crouches at the road with his thumb out until a huge truck pulls up.",
+ "title": "Hitchhiking through no man's land 🇲🇷",
+ "title_lines": [
+  "Hitchhiking through",
+  "no man's land"
+ ],
+ "title_options": [
+  "pov: you hitchhike through no man's land 🇲🇷",
+  "the craziest hitchhike I've ever done 🇲🇷",
+  "not many men would wanna live here 🇲🇷"
+ ],
+ "post_caption": "The craziest hitchhike I've ever done.",
+ "flag": "mauritania",
+ "src": {
+  "204": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_095515_00_204/VID_20250312_095515_00_204.mp4",
+  "205": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_095551_00_205/VID_20250312_095551_00_205.mp4",
+  "206": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_095823_00_206/VID_20250312_095823_00_206.mp4",
+  "207": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_100013_00_207/VID_20250312_100013_00_207.mp4",
+  "209": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_100858_00_209/VID_20250312_100858_00_209.mp4",
+  "212": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250312_105847_00_212/VID_20250312_105847_00_212.mp4"
+ },
+ "beats": [
+  {
+   "clip": "204",
+   "in": 0.8,
+   "out": 11.5,
+   "why": "opens inside it, says where he is",
+   "say": [
+    "I just crossed into a place\nthey call no man's land",
+    "It's basically the land between\nMauritania and Morocco",
+    "And right now I'm gonna\ntry to hitchhike through it",
+    "Let's see what happens here"
+   ]
+  },
+  {
+   "clip": "205",
+   "in": 0.49,
+   "out": 10.8,
+   "why": "the place. Re-aimed: the default lost him",
+   "say": [
+    "Look at all the garbage around me",
+    "This is crazy",
+    "This right here, no man's land",
+    "Literally, no man's land",
+    "I mean, there's not many men\nthat would wanna live here"
+   ]
+  },
+  {
+   "clip": "206",
+   "in": 0.2,
+   "out": 7.9,
+   "why": "the thumb goes out",
+   "say": [
+    "All right, let's try to hitchhike\nthrough no man's land right now",
+    "This is probably the craziest\nhitchhike I've ever done",
+    "Let's see what happens"
+   ]
+  },
+  {
+   "clip": "206",
+   "in": 19.8,
+   "out": 29.3,
+   "nocap": true,
+   "why": "the truck comes up the road and stops beside him. Hand aimed at the truck"
+  },
+  {
+   "clip": "207",
+   "in": 4.25,
+   "out": 7.85,
+   "why": "in the cab. The corpus line about somebody's house is a mishearing: frames and two passes say truck",
+   "say": [
+    "Right now, hitchhiking down",
+    "Got picked up by the truck"
+   ]
+  },
+  {
+   "clip": "209",
+   "in": 8.8,
+   "out": 14.1,
+   "why": "the truck on the bad road, his arm out of the cab",
+   "say": [
+    "The roads here are so bad",
+    "We're almost at Mauritania",
+    "~we can go down there"
+   ]
+  },
+  {
+   "clip": "212",
+   "in": 0.1,
+   "out": 4.25,
+   "why": "through",
+   "say": [
+    "I'm just crossing in right now\ninto Mauritania",
+    "Just finished getting my visa"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "206",
+   "t0": 23.8,
+   "t1": 25.7,
+   "text": "Get in, hop in"
+  },
+  {
+   "clip": "206",
+   "t0": 27.1,
+   "t1": 28.3,
+   "text": "Salam alaikum"
+  },
+  {
+   "clip": "206",
+   "t0": 28.35,
+   "t1": 29.2,
+   "text": "How are you?"
+  }
+ ]
+}

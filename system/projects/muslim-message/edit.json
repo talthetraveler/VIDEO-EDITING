@@ -5,59 +5,112 @@
    5.7,
    12.8,
    0.5,
-   "Tal: I'm Jewish / you're Muslim? / Muslim, yes, God willing peace for everyone"
+   "Tal: I'm Jewish / you're Muslim? / Muslim, yes, God willing peace for everyone",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-9d88f49adda371b7",
    0.63,
    5.7,
    0.5,
-   "I love you, habibi, love of my heart"
+   "I love you, habibi, love of my heart",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-a5eb610775ea9cc4",
    0.38,
    8.95,
    0.5,
-   "what makes him happy: that people love each other; nature, the sea, people"
+   "what makes him happy: that people love each other; nature, the sea, people",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-a5eb610775ea9cc4",
    15.58,
    20.25,
    0.5,
-   "no matter what kind, no matter who's who, as long as they love each other"
+   "no matter what kind, no matter who's who, as long as they love each other",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-a5eb610775ea9cc4",
    41.23,
    53.65,
    0.5,
-   "my heart is clean, I love everyone, I hope for peace for all here"
+   "my heart is clean, I love everyone, I hope for peace for all here",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-a5eb610775ea9cc4",
    110.98,
    136.45,
    0.5,
-   "the planet has room for everyone; whoever hates by religion has no sense; one God made us all"
+   "the planet has room for everyone; whoever hates by religion has no sense; one God made us all",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-a5eb610775ea9cc4",
    138.88,
    148.45,
    0.5,
-   "the ones who spread hate are sick in the head - they need a psychiatrist"
+   "the ones who spread hate are sick in the head - they need a psychiatrist",
+   null,
+   {
+    "nocap": true
+   }
   ],
   [
    "local-9d88f49adda371b7",
    12.82,
    29.25,
    0.5,
-   "ending: peace for everyone, I love all human beings, all one, one God for everyone, God keep you"
+   "ending: peace for everyone, I love all human beings, all one, one God for everyone, God keep you",
+   null,
+   {
+    "nocap": true
+   }
   ]
  ],
  "title": "A Muslim man's message\nto the haters",
- "out": "MUSLIM_MESSAGE_V1.mp4",
- "snap": false
+ "out": "MUSLIM_MESSAGE_V2_RAW.mp4",
+ "snap": false,
+ "layout": "vertical",
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "capY": 0.67,
+ "capSize": 74,
+ "capColor": [
+  255,
+  222,
+  0
+ ],
+ "endText": [
+  "Follow our journey as we spread",
+  "kindness and positivity"
+ ],
+ "titleStyle": "pill",
+ "titleY": 260,
+ "titleSize": 64,
+ "titleHold": 8,
+ "_brief": "V2 2026-11-21: V1's cut unchanged, karaoke captions (Tal's reel Df8FR3ro9e5), wording from the hand translation cache, for trial reels."
 }

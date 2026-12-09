@@ -1,0 +1,232 @@
+{
+ "name": "vo-slow-boat-thailand-laos",
+ "text": "I traded a video for a two-day slow boat from Thailand to Laos. The ticket was around fifty dollars, so I offered a tourist agency the videos I'd made, and they gave me the ticket and the immigration form. At five in the morning I grabbed my skateboard, and just like that, I was out of Thailand. The boat sailed for seven hours down the Mekong, and the views were unreal. Then we stopped for the night in a small village, and I went from guesthouse to guesthouse, trying to sleep for free. The first place was fully booked, so I made a video of their restaurant instead, and they gave me dinner and breakfast. I ended up in a four dollar motel. The next morning, another seven hours on the river, and at five PM, we arrived in Luang Prabang. And that same night, a hostel gave me three nights for free.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 42,
+ "cap_stroke": 0,
+ "cap_words": 4,
+ "cap_lower": true,
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 177.0,
+   "x": 0.57,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal leaning out of the green slow boat's window over the river (no burned caption here)"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 147.3,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "at": "from Thailand to Laos",
+   "why": "the slow boats at the Thai pier"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 100.6,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the boat ticket on the agency desk",
+   "at": "The ticket was"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 79.0,
+   "x": 0.17,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "Tal in the agency office pitching his videos",
+   "at": "so I offered"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 104.2,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the agency owner at her desk, the deal done",
+   "at": "and they gave me the ticket"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 102.3,
+   "x": 0.45,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the ticket and the immigration form on the desk",
+   "at": "and the immigration form"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 133.6,
+   "x": 0.61,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "5:15 am, grabbing the skateboard in the hotel room",
+   "at": "At five in the morning"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 143.2,
+   "x": 0.53,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "grinning at the Thai exit booth: officially out of Thailand",
+   "at": "and just like that"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 151.3,
+   "x": 0.44,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "Tal at the pier: the boat he's sailing on today for seven hours",
+   "at": "The boat sailed"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 289.0,
+   "x": 0.28,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the slow boat's side on the brown Mekong",
+   "at": "down the Mekong"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 164.6,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the river and hills from his seat on the boat",
+   "at": "and the views were unreal"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 184.3,
+   "x": 0.43,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "off the boat in the halfway village",
+   "at": "Then we stopped"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 199.2,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "walking the village street",
+   "at": "and I went from guesthouse"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 204.4,
+   "x": 0.43,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "at the first guesthouse",
+   "at": "trying to sleep for free"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 229.4,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "on the phone with the owner: fully booked",
+   "at": "The first place"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 237.4,
+   "x": 0.37,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "pitching a restaurant video instead",
+   "at": "so I made a video"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 254.4,
+   "x": 0.63,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the free meal on the table",
+   "at": "and they gave me dinner"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 261.4,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the four dollar motel room",
+   "at": "I ended up"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 269.4,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "leaving the motel: another seven hours",
+   "at": "The next morning"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 299.4,
+   "x": 0.57,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "Tal on the boat on the second day",
+   "at": "another seven hours on the river"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 295.4,
+   "x": 0.57,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "arriving in Luang Prabang at dusk",
+   "at": "and at five PM"
+  },
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 337.0,
+   "x": 0.37,
+   "y": 0.0,
+   "zoom": 1.3,
+   "at": "And that same night",
+   "why": "in the hostel room he got for three nights free",
+   "alt": [
+    {
+     "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+     "in": 317.4
+    }
+   ]
+  }
+ ],
+ "allow_short": true
+}

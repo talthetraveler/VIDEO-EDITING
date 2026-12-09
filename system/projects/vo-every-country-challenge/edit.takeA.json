@@ -1,0 +1,204 @@
+{
+ "name": "vo-every-country-challenge",
+ "script": "vo-scripts-FINAL.md #17, rebuilt as a 3-chapter reel with numbered cards (VO-STYLE-SPEC 11.4, coordinator: multi-story reels get chapter cards). Kept: Mauritania train + four videos, Turkey twenty hotels + treehouse, Jordan watermelon. Dropped for the 3-chapter shape: Amazon blowgun, Georgia bread, Pakistan driver, Oman, Egypt tea, Jordan hospital (Egypt, Jordan and Georgia each have their own reel). T0542's 'supposed to be illegal ... smuggle on' line is never played (no sneaking): the sync stops at 'Sahara Desert'. Cards are static PNGs (no flag, no drop-in, no riser/whoosh: the builder has neither).",
+ "text": "I'm trying to travel every country in the world with no money for food or beds. My camera pays, and my thumb does the rest. I'm nearly fifty countries in, and here are three times it actually worked. Number one, Mauritania, where I rode on top of an iron ore train across the Sahara. And I only got on it by selling four videos to a travel agency. Number two, Turkey, where one night, twenty hotels said no. Close to midnight, one said yes, and in the morning I found out I'd slept in a treehouse. Number three, Jordan, where a man selling watermelon by the road wouldn't take my money, so I asked him why. So that's the challenge, and I'm nowhere near done. Where should I go next?",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "Every country in the world. No money for food or beds",
+ "hook_key": "NO",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "nearly fifty countries",
+   "text": "NEARLY 50",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "four videos",
+   "text": "4 VIDEOS",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "across the Sahara",
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102849_0542_D.MP4",
+   "in": 0.0,
+   "dur": 5.4,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.56,
+     "text": "Y'all, this is insane"
+    },
+    {
+     "t0": 1.56,
+     "t1": 2.6,
+     "text": "right now."
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.1,
+     "text": "I mean, we're just going"
+    },
+    {
+     "t0": 4.1,
+     "t1": 5.4,
+     "text": "through the Sahara Desert."
+    }
+   ]
+  },
+  {
+   "after": "twenty hotels said no",
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.1,
+   "dur": 3.85,
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.4,
+     "text": "So far, every single one"
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.85,
+     "text": "has said no."
+    }
+   ]
+  },
+  {
+   "after": "asked him why",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0285.MOV",
+   "in": 28.0,
+   "dur": 5.3,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "text": "No money?"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.4,
+     "text": "No, no."
+    },
+    {
+     "t0": 2.5,
+     "t1": 4.0,
+     "text": "Why no money?"
+    },
+    {
+     "t0": 4.0,
+     "t1": 5.3,
+     "text": "My friend."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802192807_0082_D.MP4",
+   "in": 1.5,
+   "why": "hook: Tal in a car full of smiling locals"
+  },
+  {
+   "at": "My camera pays",
+   "clip": "A:/COPY 12/oman/iCloud Photos/dji_mimo_20250816_132638_20250816142639_1755410580432_video.MOV",
+   "in": 4.0,
+   "why": "Tal skating an empty road (was a talking selfie)"
+  },
+  {
+   "at": "I'm nearly fifty",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0285.MOV",
+   "in": 40.0,
+   "why": "flash-forward: the watermelon held out to him"
+  },
+  {
+   "at": "Number one",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-challenge/gfx/card1.png",
+   "in": 0,
+   "why": "chapter card #1, the VO reads it"
+  },
+  {
+   "at": "an iron ore train",
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 2.0,
+   "why": "the iron ore train across the Sahara"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102849_0542_D.MP4",
+   "in": 0.0,
+   "why": "sync: Tal on top of the train (stops before 'illegal / smuggle')"
+  },
+  {
+   "at": "And I only got on",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00316.JPG",
+   "in": 0,
+   "why": "the desert town where he sold the four videos (photo)"
+  },
+  {
+   "at": "Number two",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-challenge/gfx/card2.png",
+   "in": 0,
+   "why": "chapter card #2"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+   "in": 14.1,
+   "why": "sync: every single one said no - face anchor near the middle"
+  },
+  {
+   "at": "Close to midnight",
+   "clip": "A:/COPY 12/Turkey/drone clipas/DJI_0137.MP4",
+   "in": 0.5,
+   "why": "the yes near midnight and the treehouse it turned out to be (IMG_7292's frames are glare and a talking selfie)"
+  },
+  {
+   "at": "Number three",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-challenge/gfx/card3.png",
+   "in": 0,
+   "why": "chapter card #3"
+  },
+  {
+   "at": "wouldn't take my money",
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0285.MOV",
+   "in": 26.05,
+   "why": "the watermelon seller, continuous into the sync (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0285.MOV",
+   "in": 28.0,
+   "why": "sync: no money, my friend"
+  },
+  {
+   "at": "So that's the challenge",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00246.JPG",
+   "in": 0,
+   "why": "close: Tal on the iron ore train (photo, his face)"
+  }
+ ],
+ "gfx_plan": "After the re-voice: (1) shot 'I'm nearly fifty' -> gfx-kit countries-pop (only countries he has footage from, no Israel/West Bank/disputed), headline ['NEARLY','FIFTY'], head_at on 'fifty'; (2) shot 'My camera pays' could stay footage; optional zero-dollars-card kicker 'NO MONEY FOR' big 'FOOD OR BEDS' on the hook's 'with no money for food or beds' if a hook split is wanted. Add each sfx stem. Remove the 'NEARLY 50' pop if countries-pop is used.",
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>"
+}

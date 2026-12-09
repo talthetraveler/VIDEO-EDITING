@@ -1,0 +1,38 @@
+{
+ "name": "interaction-cuba-giving-3",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Power cuts every night, so he walks door to door in the mountains and the town with donations. Two doorways, two smiles. Ends on 'my love'.",
+ "title": "I went door to door in Cuba giving out donations 🇨🇺",
+ "title_lines": ["I went door to door in Cuba", "giving out donations"],
+ "title_options": [
+  "pov: a stranger knocks on your door in Cuba with a donation 🇨🇺",
+  "in Cuba the power cuts out every night, so I brought lights 🇨🇺"
+ ],
+ "post_caption": "Good day to you too, my love.",
+ "flag": "cuba",
+ "src": {
+  "8430": "A:/COPY 12/cuba/iphone clips/IMG_8430.MP4",
+  "8308": "A:/COPY 12/cuba/iphone clips/IMG_8308.MP4",
+  "7829": "A:/COPY 12/cuba/iphone clips/IMG_7829.MP4"
+ },
+ "beats": [
+  {"clip": "8430", "in": 0.0, "out": 13.85, "x": 0.5, "why": "hook: his face in the dark, the government turns the power off, we bring lights",
+   "say": ["Right now we're in Cuba", "and the government just turns off", "the light and the power", "randomly throughout the day", "or throughout the night.", "So it's like 10 p.m.", "No one has power, nothing.", "So we got a bunch of donations", "of lights and stuff.", "We're going to go give them out", "to people in need."]},
+  {"clip": "8308", "in": 7.05, "out": 24.6, "x": 0.5, "why": "the mountains, a woman in a window",
+   "orig": "Hola mami, yo tengo una donacion para ti. Eso. Gracias. Para las mujeres, ok? Gracias. De nada. Besitos, mami. Gracias por todo. Buen dia.",
+   "say": ["Hello, mommy,", "I have a donation for you.", "That's it.", "Thank you.", "For the women, okay?", "Thank you.", "Thank you, you're welcome.", "Kisses, mommy.", "Thank you for everything.", "Good day."]},
+  {"clip": "7829", "in": 15.75, "out": 19.85, "x": 0.5, "why": "the town, a doorway",
+   "orig": "Hola, como estas? Ven, yo tengo donacion para tu familia.",
+   "say": ["Hello, how are you?", "Come, I have a donation", "for your family."]},
+  {"clip": "7829", "in": 19.85, "out": 24.5, "x": 0.5, "zoom": 1.25, "why": "punch-in: Oh, how lovely. Where are you from, my love? The United States",
+   "orig": "Ay, que lindo. Gracias. De donde eres, mi amor? Yo soy de Estados Unidos.",
+   "say": ["Oh, how lovely.", "Thank you.", "Where are you", "from, my love?", "I'm from", "the United States."]},
+  {"clip": "7829", "in": 24.55, "out": 32.5, "x": 0.5, "why": "another door, thank you, ends on 'my love'",
+   "orig": "Hola amigo, como esta? Yo tengo donacion para tu familia. Muchas gracias. Tranquilo. Buen dia para ti. Y buen dia para ti tambien, mi amor.",
+   "say": ["Hello, friend, how are you?", "I have a donation", "for your family.", "Thank you very much.", "Easy.", "Good day to you.", "Good day to you too,", "my love."]}
+ ]
+}

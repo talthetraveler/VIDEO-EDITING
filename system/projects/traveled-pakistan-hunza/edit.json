@@ -1,0 +1,138 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/De93WpLtWzO.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_094012_0177_1754460159817_video.MP4",
+   "ss": 0.3,
+   "dur": 2.13,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "HOOK, moving: Passu Cones from the drone",
+   "overlay": "overlay.png"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/copy_AFDEE707-E673-49A4-B6C9-7B7FCF8E5B7D.MP4",
+   "ss": 11.5,
+   "dur": 0.74,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "Attabad lake: speedboat below the cliff"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_093906_0174_1754460138614_video.MP4",
+   "ss": 1.0,
+   "dur": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: glacier river and peak"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/IMG_4481.MOV",
+   "ss": 1.0,
+   "dur": 0.66,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the turquoise lake from the boat"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_094114_0180_1754460165564_video.MP4",
+   "ss": 1.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: river between the peaks"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_162114_0200_1754481967906_video.MP4",
+   "ss": 2.7,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: speedboat spray under the cliff"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804194753_0291_D.MP4",
+   "ss": 20.2,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.3,
+   "y": 0.5,
+   "why": "valley road, poplars, peaks"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/iCloud Photos/dji_mimo_20250806_165024_20250806165024_1754482189749_video.MOV",
+   "ss": 6.5,
+   "dur": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "Tal on the speedboat bow, arms out"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_162248_0204_1754481985102_video.MP4",
+   "ss": 2.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "cliff wall above the lake"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806133502_0413_D.MP4",
+   "ss": 1.2,
+   "dur": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "plank bridge over the river"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_162134_0201_1754481972618_video.MP4",
+   "ss": 2.7,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: boat on the lake"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_111330_0185_1754472797268_video.MP4",
+   "ss": 2.7,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: road toward the cones"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_094012_0177_1754460159817_video.MP4",
+   "ss": 4.2,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the cones again"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/drone shots/dji_fly_20240404_162354_0206_1754481991798_video.MP4",
+   "ss": 2.7,
+   "dur": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: boat on the lake, last shot"
+  }
+ ]
+}

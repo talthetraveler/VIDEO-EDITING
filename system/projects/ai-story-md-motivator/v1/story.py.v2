@@ -1,0 +1,99 @@
+# MD Motivator (Zachery Dereniowski) - AI creator explainer, V1, 2026-12-05. Tal: "a high quality AI explainer video ... about MD
+# Motivator ... similar to ... all the AI explainer videos that you've studied" (look E, @theobsession person-explainer: his own
+# clips + literal B-roll + proof screens + his real voice on the turns). Research + sources: A:/CLAUDE WORK/mdmotivator/RESEARCH.md,
+# clips.md; fact ledger: script.md. Avoided (RESEARCH.md): the Tory Lanez call, the 2021 vaccination hug videos, his darkest Divot
+# passage, the conflicting $5M/$10M money claims. Look: Tal's Arno captions (middle of frame), blurred strips over his own burned captions.
+M = "A:/CLAUDE WORK/mdmotivator/"
+CL, BI, LG = M + "clips/", M + "bites/", M + "long/"
+MAURY_LO = LG + "1HTp8woprck.mp4"           # On Par with Maury Povich, 2025-08-25 (480p full)
+_BLN = [0]
+def BL(y0, h, extra=""):          # blur his own burned-in caption strip (y0, h as fractions of height) so only our caption reads
+    _BLN[0] += 1; n = _BLN[0]          # unique pad labels, so two strips can chain in one filter
+    s = f"split[a{n}][b{n}];[b{n}]crop=iw:ih*{h}:0:ih*{y0},gblur=sigma=22:steps=2[c{n}];[a{n}][c{n}]overlay=0:main_h*{y0}"
+    return (extra + "," + s) if extra else s
+MAURY_HI = "crop=608:1080:796:0"           # 1080p Maury sections: his face at ~57% of width
+MAURY_BAND = "crop=640:480:167:0"          # 480p full episode, 4:3 around him (band mode)
+LOOK = "deploy"
+CAPLOOK = "arno"
+GOLD = "#E0B056"
+VOICE = "JBFqnCBsd6RMkjVDRZzb"      # George
+SPEED = 1.1
+L = [("h1", "This video has 171 million views."),
+     ("h2", "The man filming it was supposed to be a doctor."),
+     ("n1", "His name is Zach. He grew up in Windsor, Canada, and in 2020 he moved to Sydney for medical school."),
+     ("n2", "Then classes went online. His relationship ended. He tore his knee. He was alone."),
+     ("n3", "One night, in the rain, he sat by the Opera House and cried. Two strangers stopped."),
+     ("n4", "He started posting on TikTok, hoping to find one friend. Then he called his parents."),
+     ("n5", "Then a viewer handed him a hundred dollars, and said: give it to someone."),
+     ("n6", "That became the format. He plays the one in need, and gives back a lot to the ones who say yes."),
+     ("n7", "A thousand-dollar slice of pizza: 140 million views. A homeless man's bike: 76 million. Today, 10 million people follow him."),
+     ("n8", "And those two women from that night?"),
+     ("n9", "They have no idea what they started.")]
+ON = {"m1": (MAURY_LO, [(76.38, 78.81)], (76.38, 78.81), MAURY_BAND),                                     # "My dream my whole life was to be a doctor."
+      "m2": (BI + "maury_140-210.mp4", [(53.76, 62.50)], (53.76, 62.50), MAURY_HI),          # ends before Maury's "And that changed your life" (heard. ~202.1 s in the full episode)
+       # "and these two women walked by and they saw me sitting there in the wet cement crying" + "they sat on the wet cement and listened to a stranger for 30 minutes and I never forgot how good it felt to feel seen and to feel heard."
+      "m3": (BI + "maury_318-335.mp4", [(6.68, 12.75)], (6.68, 12.75), MAURY_HI),                          # "So I told my parents back home, I'm like, I want to quit med school to move back home into their basement to make TikToks."
+      "m4": (CL + "STBoQf5kBEQ.mp4", [(19.68, 23.77)], (19.68, 23.77), BL(0.63, 0.10)),     # 1 Billion Followers Summit: "So I took his hundred bucks and then I gave it away."
+      "m5": (MAURY_LO, [(272.26, 277.85)], (272.26, 277.85), MAURY_BAND)}                                  # "I've never reconnected with those two women that night. They had no idea what they were doing."
+BITELANG = {}
+CLIPS = {"aiden": (CL + "tB5oys5uHBA.mp4", 18.6, 23.4, 1.0, BL(0.50, 0.16)),          # 171.3M views: Aiden and the chocolate box
+         "candle": (CL + "Phhr9k84ics.mp4", 0.4, 5.4, 1.0, BL(0.17, 0.10)),           # 2021, the early him, to camera, purple light
+         "hugme": (CL + "lyykM2U7kP0.mp4", 0.0, 1.95, 1.0),            # blindfolded, the HUG ME sign
+         "rainsign": (CL + "Pflqj88BrzI.mp4", 0.5, 6.5, 1.0, BL(0.17, 0.13)),         # the origin format: night, rain, cardboard sign
+         "pizza": (CL + "LFm6_cQ4j1E.mp4", 0.0, 3.4, 1.0, BL(0.58, 0.12)),            # 140.1M: "Can I get a $1000 slice of pizza?"
+         "bike": (CL + "IsfcSvnjekc.mp4", 44.9, 48.4, 1.0, BL(0.58, 0.11)),           # 76.7M: the homeless man's bike
+         "michael": (CL + "CcyT0e_lYrb.mp4", 38.2, 43.4, 1.0, BL(0.61, 0.12)),        # Michael, 127th St, Harlem
+         "stage": (CL + "STBoQf5kBEQ.mp4", 0.2, 4.6, 1.0, BL(0.63, 0.10, BL(0.52, 0.11, BL(0.0, 0.14)))),   # he tells it on stage
+         "dollar": (CL + "dk_2oZwEiSM.mp4", 2.0, 8.0, 1.0, BL(0.60, 0.13)),          # 25.4M: "Looks like you dropped $20"
+         "taco": (CL + "6EFPKUENRMs.mp4", 30.0, 36.0, 1.0, BL(0.52, 0.12)),          # 95.9M: the taco-stand family
+         "profile": ("md_profile.mp4", 0, 3.2, 1.0)}                                 # recreated profile, followers 400K -> 10M (fx/socialcard.py)
+SEQ = [("h1", .05), ("h2", .25), ("n1", .15), ("m1", .25), ("n2", .15), ("n3", .25), ("m2", .30), ("n4", .20), ("m3", .25),
+       ("n5", .15), ("m4", .25), ("n6", .15), ("n7", .20), ("n8", .20), ("m5", .25), ("n9", .30)]
+WHO = {"m1": "ZACH DERENIOWSKI &middot; ON PAR WITH MAURY POVICH, 2025", "m4": "1 BILLION FOLLOWERS SUMMIT"}
+TEXT = {
+    "h1": "This video has | *171 million views.",
+    "h2": "The man filming it | was supposed | to be a *doctor.",
+    "n1": "His name is Zach. | He grew up | in Windsor, Canada, | and in 2020 | he moved to *Sydney | for medical school.",
+    "n2": "Then classes | went online. | His relationship | ended. | He tore | his *knee. | He was *alone.",
+    "n3": "One night, | in the rain, | he sat by | the Opera House | and cried. | Two *strangers | stopped.",
+    "m1": "My dream | my whole life | was to be a *doctor.",
+    "m2": "They sat | on the wet cement | and listened | to a stranger | for *30 minutes. | And I never forgot | how good it felt | to feel seen | and to feel *heard.",
+    "n4": "He started posting | on TikTok, | hoping to find | *one friend. | Then he called | his parents.",
+    "m3": "So I told my parents | back home, | I want to quit | med school | to move back home | into their *basement | to make TikToks.",
+    "n5": "Then a viewer | handed him | a *hundred dollars, | and said: | give it to someone.",
+    "m4": "So I took | his hundred bucks | and then I *gave it away.",
+    "n6": "That became | the format. | He plays | the one in need, | and gives back | a *lot | to the ones | who say yes.",
+    "n7": "A thousand-dollar | slice of pizza: | *140 million views. | A homeless man&rsquo;s bike: | 76 million. | Today, | *10 million | people follow him.",
+    "n8": "And those *two women | from that night?",
+    "m5": "I&rsquo;ve never reconnected | with those two women | that night. | They had no idea | what they were *doing.",
+    "n9": "They have | no idea | what they *started.",
+}
+CREDIT = {"X": "", "V": ""}
+BITECREDIT = {"m1": "ON PAR WITH MAURY POVICH", "m2": "ON PAR WITH MAURY POVICH", "m3": "ON PAR WITH MAURY POVICH", "m4": "1 BILLION FOLLOWERS SUMMIT", "m5": "ON PAR WITH MAURY POVICH"}
+MD = "@MDMOTIVATOR"
+PC = {"paper.jpg": "", "g_online.jpg": "AI IMAGE", "g_knee.jpg": "AI IMAGE", "g_rain.jpg": "AI IMAGE", "g_cement.jpg": "AI IMAGE"}
+for c_, cr_ in [("aiden", MD + " &middot; 171M VIEWS"), ("candle", MD + ", 2021"), ("hugme", MD), ("rainsign", MD + ", 2021"), ("pizza", MD + " &middot; 140M VIEWS"),
+                ("bike", MD + " &middot; 76M VIEWS"), ("michael", MD + " &middot; HARLEM, 2022"), ("stage", "1 BILLION FOLLOWERS SUMMIT"),
+                ("dollar", MD + ", 2021"), ("taco", MD + " &middot; 96M VIEWS"), ("profile", "")]:
+    PC[f"{c_}.mp4@0"] = cr_
+PLAN = [
+    ("h1", [(1, "V", "aiden.mp4@0", 50, "")]),
+    ("h2", [(1, "V", "candle.mp4@0", 50, "")]),
+    ("n1", [(.5, "P", "paper.jpg", 50, "geo:SYDNEY"), (.5, "V", "candle.mp4@2.5", 50, "")]),
+    ("m1", [(1, "V", "b_m1_0.mp4@0", "band", "")]),
+    ("n2", [(.55, "P", "g_online.jpg", 50, ""), (.45, "P", "g_knee.jpg", 50, "")]),
+    ("n3", [(.6, "P", "g_rain.jpg", 50, ""), (.4, "P", "g_cement.jpg", 50, "")]),
+    ("m2", [(1, "V", "b_m2_0.mp4@0", 50, "")]),
+    ("n4", [(-1.9, "V", "hugme.mp4@0", 50, ""), (1, "V", "rainsign.mp4@0", 50, "")]),
+    ("m3", [(1, "V", "b_m3_0.mp4@0", 50, "")]),
+    ("n5", [(1, "V", "stage.mp4@0", 50, "")]),
+    ("m4", [(1, "V", "b_m4_0.mp4@0", 50, "")]),
+    ("n6", [(.34, "V", "rainsign.mp4@2.5", 50, ""), (.33, "V", "dollar.mp4@0", 50, ""), (.33, "V", "taco.mp4@0", 50, "")]),
+    ("n7", [(.35, "V", "pizza.mp4@0", 50, ""), (.3, "V", "bike.mp4@0", 50, ""), (.35, "V", "profile.mp4@0", 50, "nocap")]),
+    ("n8", [(1, "P", "g_rain.jpg", 50, "z1.5")]),
+    ("m5", [(1, "V", "b_m5_0.mp4@0", "band", "")]),
+    ("n9", [(1, "V", "michael.mp4@1.5", 50, "")]),
+    ("end", [(1, "V", "aiden.mp4@2.4", 50, "z1.5")]),
+]
+GEO = {"SYDNEY": {"box": (100, 170, -50, 0), "view0": (134, -26, 40), "view1": (150.5, -33.6, 12.0), "lines": [],
+                  "hl": [("countries.geojson", "NAME", "Australia")], "labels": [("SYDNEY", 151.21, -33.87, 66), ("AUSTRALIA", 134.0, -25.0, 58)]}}

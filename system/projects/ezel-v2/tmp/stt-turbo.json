@@ -1,0 +1,407 @@
+{
+ "language": "English",
+ "duration": 60.000002048,
+ "segments": [
+  {
+   "start": 0,
+   "end": 23.48,
+   "text": "I Wanna Take You Somewhere",
+   "avg_logprob": -0.651,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 23.48,
+   "end": 29.3,
+   "text": "You know I care, but it's so cold and I don't know where",
+   "avg_logprob": -0.171,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 29.3,
+   "end": 33.3,
+   "text": "I brought you daffodils on a pretty string",
+   "avg_logprob": -0.171,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 33.3,
+   "end": 38.34,
+   "text": "But they won't flower like they did last spring",
+   "avg_logprob": -0.171,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 38.34,
+   "end": 45.64,
+   "text": "And I wanna kiss you, make you feel alright",
+   "avg_logprob": -0.171,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 45.64,
+   "end": 50,
+   "text": "I'm just so tired to share my nights",
+   "avg_logprob": -0.171,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 50,
+   "end": 54,
+   "text": "I wanna cry and I wanna love",
+   "avg_logprob": -0.199,
+   "no_speech_prob": 0
+  },
+  {
+   "start": 54,
+   "end": 60,
+   "text": "But all my tears have been used all",
+   "avg_logprob": -0.199,
+   "no_speech_prob": 0
+  }
+ ],
+ "words": [
+  {
+   "word": "I",
+   "start": 0,
+   "end": 1.02
+  },
+  {
+   "word": "Wanna",
+   "start": 1.02,
+   "end": 21.58
+  },
+  {
+   "word": "Take",
+   "start": 21.58,
+   "end": 22.22
+  },
+  {
+   "word": "You",
+   "start": 22.22,
+   "end": 22.58
+  },
+  {
+   "word": "Somewhere",
+   "start": 22.58,
+   "end": 23.32
+  },
+  {
+   "word": "You",
+   "start": 23.48,
+   "end": 23.84
+  },
+  {
+   "word": "know",
+   "start": 23.84,
+   "end": 24.12
+  },
+  {
+   "word": "I",
+   "start": 24.12,
+   "end": 24.5
+  },
+  {
+   "word": "care,",
+   "start": 24.5,
+   "end": 25.84
+  },
+  {
+   "word": "but",
+   "start": 25.84,
+   "end": 26.02
+  },
+  {
+   "word": "it's",
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "word": "so",
+   "start": 26.3,
+   "end": 26.52
+  },
+  {
+   "word": "cold",
+   "start": 26.52,
+   "end": 27.14
+  },
+  {
+   "word": "and",
+   "start": 27.14,
+   "end": 27.74
+  },
+  {
+   "word": "I",
+   "start": 27.74,
+   "end": 27.98
+  },
+  {
+   "word": "don't",
+   "start": 27.98,
+   "end": 28.28
+  },
+  {
+   "word": "know",
+   "start": 28.28,
+   "end": 28.58
+  },
+  {
+   "word": "where",
+   "start": 28.58,
+   "end": 29.08
+  },
+  {
+   "word": "I",
+   "start": 29.84,
+   "end": 30.02
+  },
+  {
+   "word": "brought",
+   "start": 30.02,
+   "end": 30.38
+  },
+  {
+   "word": "you",
+   "start": 30.38,
+   "end": 30.78
+  },
+  {
+   "word": "daffodils",
+   "start": 30.78,
+   "end": 31.7
+  },
+  {
+   "word": "on",
+   "start": 31.7,
+   "end": 32.02
+  },
+  {
+   "word": "a",
+   "start": 32.02,
+   "end": 32.12
+  },
+  {
+   "word": "pretty",
+   "start": 32.12,
+   "end": 32.58
+  },
+  {
+   "word": "string",
+   "start": 32.58,
+   "end": 33.16
+  },
+  {
+   "word": "But",
+   "start": 33.78,
+   "end": 34.16
+  },
+  {
+   "word": "they",
+   "start": 34.16,
+   "end": 34.44
+  },
+  {
+   "word": "won't",
+   "start": 34.44,
+   "end": 34.92
+  },
+  {
+   "word": "flower",
+   "start": 34.92,
+   "end": 35.48
+  },
+  {
+   "word": "like",
+   "start": 35.48,
+   "end": 36.08
+  },
+  {
+   "word": "they",
+   "start": 36.08,
+   "end": 36.36
+  },
+  {
+   "word": "did",
+   "start": 36.36,
+   "end": 36.5
+  },
+  {
+   "word": "last",
+   "start": 36.5,
+   "end": 37.16
+  },
+  {
+   "word": "spring",
+   "start": 37.16,
+   "end": 38.2
+  },
+  {
+   "word": "And",
+   "start": 41.84,
+   "end": 42.12
+  },
+  {
+   "word": "I",
+   "start": 42.12,
+   "end": 42.34
+  },
+  {
+   "word": "wanna",
+   "start": 42.34,
+   "end": 42.72
+  },
+  {
+   "word": "kiss",
+   "start": 42.72,
+   "end": 43.44
+  },
+  {
+   "word": "you,",
+   "start": 43.44,
+   "end": 43.94
+  },
+  {
+   "word": "make",
+   "start": 43.94,
+   "end": 44.16
+  },
+  {
+   "word": "you",
+   "start": 44.16,
+   "end": 44.36
+  },
+  {
+   "word": "feel",
+   "start": 44.36,
+   "end": 44.78
+  },
+  {
+   "word": "alright",
+   "start": 44.78,
+   "end": 45.38
+  },
+  {
+   "word": "I'm",
+   "start": 45.18,
+   "end": 46.5
+  },
+  {
+   "word": "just",
+   "start": 46.5,
+   "end": 46.7
+  },
+  {
+   "word": "so",
+   "start": 46.7,
+   "end": 47.02
+  },
+  {
+   "word": "tired",
+   "start": 47.02,
+   "end": 47.68
+  },
+  {
+   "word": "to",
+   "start": 47.68,
+   "end": 48.44
+  },
+  {
+   "word": "share",
+   "start": 48.44,
+   "end": 48.76
+  },
+  {
+   "word": "my",
+   "start": 48.76,
+   "end": 49.2
+  },
+  {
+   "word": "nights",
+   "start": 49.2,
+   "end": 49.76
+  },
+  {
+   "word": "I",
+   "start": 50,
+   "end": 50.48
+  },
+  {
+   "word": "wanna",
+   "start": 50.48,
+   "end": 50.9
+  },
+  {
+   "word": "cry",
+   "start": 50.9,
+   "end": 51.62
+  },
+  {
+   "word": "and",
+   "start": 51.62,
+   "end": 52.46
+  },
+  {
+   "word": "I",
+   "start": 52.46,
+   "end": 52.62
+  },
+  {
+   "word": "wanna",
+   "start": 52.62,
+   "end": 53.04
+  },
+  {
+   "word": "love",
+   "start": 53.04,
+   "end": 54.12
+  },
+  {
+   "word": "But",
+   "start": 54.24,
+   "end": 54.74
+  },
+  {
+   "word": "all",
+   "start": 54.74,
+   "end": 54.9
+  },
+  {
+   "word": "my",
+   "start": 54.9,
+   "end": 55.26
+  },
+  {
+   "word": "tears",
+   "start": 55.26,
+   "end": 56.34
+  },
+  {
+   "word": "have",
+   "start": 56.34,
+   "end": 56.72
+  },
+  {
+   "word": "been",
+   "start": 56.72,
+   "end": 56.98
+  },
+  {
+   "word": "used",
+   "start": 56.98,
+   "end": 58.34
+  },
+  {
+   "word": "all",
+   "start": 58.34,
+   "end": 58.88
+  }
+ ],
+ "provider": "groq",
+ "model": "whisper-large-v3-turbo",
+ "rate_limit": {
+  "remaining_requests": "199999",
+  "remaining_seconds": null,
+  "reset": "432ms"
+ },
+ "elapsed_s": 2.3
+}

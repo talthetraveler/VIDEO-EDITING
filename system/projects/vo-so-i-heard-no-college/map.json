@@ -1,0 +1,55 @@
+{
+ "duration": 4.0,
+ "icon": "skate",
+ "title": "",
+ "pad": 0.55,
+ "curve": 0.22,
+ "seed": 4,
+ "points": [
+  {
+   "label": "MIAMI",
+   "lon": -80.19,
+   "lat": 25.76
+  },
+  {
+   "label": "",
+   "lon": 2.35,
+   "lat": 48.86
+  },
+  {
+   "label": "",
+   "lon": -15.98,
+   "lat": 18.08
+  },
+  {
+   "label": "",
+   "lon": 31.24,
+   "lat": 30.04
+  },
+  {
+   "label": "",
+   "lon": 36.68,
+   "lat": -3.37
+  },
+  {
+   "label": "",
+   "lon": 76.27,
+   "lat": 9.93
+  },
+  {
+   "label": "",
+   "lon": 112.6,
+   "lat": -7.9
+  },
+  {
+   "label": "",
+   "lon": 106.9,
+   "lat": 47.9
+  },
+  {
+   "label": "PAKISTAN",
+   "lon": 74.65,
+   "lat": 36.3
+  }
+ ]
+}

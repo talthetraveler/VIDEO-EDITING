@@ -1,0 +1,319 @@
+{
+ "name": "vo-every-country-under-100",
+ "reference": "Dak91grsAJf (section O of formats/ig-refs-2026-11-17.md)",
+ "text": "Can I visit every country in the world for less than a hundred dollars? I started in Ecuador. A trip costs money in three places. A bed, food, and getting around. The bed: a hostel gets a video, and I get the room. Food: same deal, with a pizza place. Getting around: my skateboard. And the hundred dollars? Then the businesses started paying me for the videos. Nearly a month later, I flew home and counted. Almost six hundred dollars. So, every country for under a hundred? Ecuador says yes.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "allow_short": true,
+ "hook": "Can I visit every country for under $100?",
+ "hook_key": "$100?",
+ "hook_color": "yellow",
+ "hook_y": 300,
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00001.MTS",
+   "in": 12.54,
+   "dur": 2.4,
+   "post": 0.1,
+   "why": "his real voice and the real $100 bill (Tal: 'use the shot of the 100 dollars from Ecuador'). 00001.MTS, Miami, the day he flew; out before 'Let's see'",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 2.35,
+     "text": "I'm only bringing $100"
+    }
+   ]
+  },
+  {
+   "after": "my skateboard",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "in": 1.76,
+   "dur": 3.16,
+   "why": "getting around in his own words: holding on to the back of a family's scooter on his skateboard, Ecuador",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 0.98,
+     "text": "I'm just holding on"
+    },
+    {
+     "t0": 0.98,
+     "t1": 2.44,
+     "text": "to the back of these people"
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.16,
+     "text": "Vamos!"
+    }
+   ]
+  },
+  {
+   "after": "the hundred dollars",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00083.MTS",
+   "in": 19.32,
+   "dur": 6.06,
+   "why": "the score in his own words, mid-trip in Ecuador, right after closing the chocolate factory deal",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 2.3,
+     "text": "I still have not spent"
+    },
+    {
+     "t0": 2.3,
+     "t1": 4.84,
+     "text": "any money in Ecuador"
+    },
+    {
+     "t0": 4.84,
+     "t1": 6.06,
+     "text": "So I still have $100"
+    }
+   ]
+  },
+  {
+   "after": "home and counted",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00540.MTS",
+   "in": 9.9,
+   "dur": 5.95,
+   "why": "the payoff in his own words, back home with the cash fanned out",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.64,
+     "text": "I went to Ecuador with $100"
+    },
+    {
+     "t0": 1.64,
+     "t1": 3.88,
+     "text": "and I just came back"
+    },
+    {
+     "t0": 3.88,
+     "t1": 5.95,
+     "text": "with all this"
+    }
+   ]
+  }
+ ],
+ "pops": [
+  {
+   "at": "A trip costs",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_dim.png",
+   "until": "bed food and",
+   "text": "tracker"
+  },
+  {
+   "at": "bed food and",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_bed.png",
+   "until": "food and getting",
+   "text": "tracker"
+  },
+  {
+   "at": "food and getting",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_food.png",
+   "until": "getting around The",
+   "text": "tracker"
+  },
+  {
+   "at": "getting around The",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_ride.png",
+   "until": "The bed",
+   "text": "tracker"
+  },
+  {
+   "at": "The bed",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_bed.png",
+   "until": "Food same deal",
+   "text": "tracker"
+  },
+  {
+   "at": "Food same deal",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_food.png",
+   "until": "Getting around my",
+   "text": "tracker"
+  },
+  {
+   "at": "Getting around my",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_ride.png",
+   "until": "And the hundred",
+   "text": "tracker"
+  },
+  {
+   "at": "And the hundred",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_all.png",
+   "until": "Then the businesses",
+   "text": "tracker"
+  },
+  {
+   "at": "Then the businesses",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_all.png",
+   "until": "Almost six hundred",
+   "text": "tracker"
+  },
+  {
+   "at": "Almost six hundred",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-every-country-under-100/gfx/tr_600.png",
+   "until_end": true,
+   "text": "tracker"
+  }
+ ],
+ "sfx": [
+  {
+   "at": "The bed",
+   "kind": "pop",
+   "off": -0.03
+  },
+  {
+   "at": "Food same deal",
+   "kind": "pop",
+   "off": -0.03
+  },
+  {
+   "at": "Getting around my",
+   "kind": "pop",
+   "off": -0.03
+  },
+  {
+   "at": "Almost six hundred",
+   "kind": "sting",
+   "off": -0.03,
+   "db": -3
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00001.MTS",
+   "in": 12.54,
+   "layout": "middle",
+   "why": "hook: his grin and the real $100 bill, Miami the day he flew (horizontal Sony shown whole so face and bill are both in)"
+  },
+  {
+   "at": "Can I visit every",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00000.MTS",
+   "in": 0.8,
+   "why": "the plane window on the way to Ecuador, under the question"
+  },
+  {
+   "at": "I started in Ecuador",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240624160809_0218_D.MP4",
+   "in": 4.0,
+   "why": "Ecuador named as it's said: highland pasture, llamas, the volcano"
+  },
+  {
+   "at": "bed, food, and",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240625131756_0234_D.MP4",
+   "in": 14.0,
+   "why": "the dome hostel on the hill while the three costs are listed and the tracker lights each"
+  },
+  {
+   "at": "The bed",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240625131211_0223_D.MP4",
+   "in": 0.5,
+   "why": "the bed: inside a dome hostel room he filmed with his drone"
+  },
+  {
+   "at": "Food same deal",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7350.MP4",
+   "in": 0.2,
+   "why": "food: pizza dough in the air at the place he traded a video with (IMG_7349: free pizza for a video)"
+  },
+  {
+   "at": "pizza place",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7370.MOV",
+   "in": 0.5,
+   "why": "the pizza being sliced"
+  },
+  {
+   "at": "Getting around my",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5929.MP4",
+   "in": 4.0,
+   "why": "his feet on the skateboard beside a car (Ecuador)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5934.MP4",
+   "in": 1.76,
+   "why": "sync: holding on to a stranger's scooter, grinning"
+  },
+  {
+   "at": "And the hundred",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240624160809_0218_D.MP4",
+   "in": 9.0,
+   "why": "the question over Ecuador's highlands"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00083.MTS",
+   "in": 19.32,
+   "why": "sync: still $100, his face on the street in Ecuador"
+  },
+  {
+   "at": "Then the businesses",
+   "lead": 0.4,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_7368.MP4",
+   "in": 0.3,
+   "why": "the pizza place that paid him $30 on top of the pizza (00527.MTS)"
+  },
+  {
+   "at": "paying me for",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5586.MOV",
+   "in": 3.0,
+   "why": "the chocolate factory he closed a paid video deal with (00083.MTS)"
+  },
+  {
+   "at": "Nearly a month",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240624160809_0218_D.MP4",
+   "in": 13.0,
+   "why": "Ecuador from the air, leaving"
+  },
+  {
+   "at": "I flew home",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00540.MTS",
+   "in": 0.3,
+   "why": "home in Miami on the couch, before he speaks; runs into the sync"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Ecuador/sony videos/00540.MTS",
+   "in": 9.9,
+   "why": "sync: 'I went to Ecuador with $100 and I just came back with all this', the cash"
+  },
+  {
+   "at": "Almost six hundred",
+   "clip": "A:/COPY 12/Ecuador/sony videos/00540.MTS",
+   "in": 16.1,
+   "why": "the cash fanned to his face, silent (he speaks again at 19.0)"
+  },
+  {
+   "at": "So every country",
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240625131211_0223_D.MP4",
+   "in": 14.0,
+   "why": "the question asked again over Ecuador's hills"
+  },
+  {
+   "at": "Ecuador says yes",
+   "clip": "A:/COPY 12/Ecuador/IMG_9871.MOV",
+   "in": 0.0,
+   "why": "END: Tal at a viewpoint over misty mountains, back to camera (CINEMATIC, 2 s clip)",
+   "x": 0.78
+  }
+ ],
+ "hook_dur": 5.0
+}

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="captions.css" />
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond.ttf"); font-weight: 400 800; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.ttf"); font-weight: 400 800; font-style: italic; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic.ttf"); font-weight: 300 700; font-style: italic; }
+      @font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4.ttf"); font-weight: 200 900; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0d0b0a; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background-color: #0d0b0a;
+        background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 60px 60px; }
+      .clip { position: absolute; inset: 0; }
+      video.footage { width: 1080px; height: 1920px; object-fit: cover; }
+      img.footage { width: 1080px; height: 1920px; object-fit: cover; }   /* 2026-11-23: without this a landscape photo sat at natural size in the top-left, leaving a dark band at the bottom (LESSONS 249) */
+      video.footage.win { inset: auto; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; box-shadow: 0 24px 70px rgba(0,0,0,.6); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+      .dim, .solid { position: absolute; inset: 0; }
+      .dim { background: rgba(8,6,5,.55); }
+      .credit { position: absolute; left: 44px; top: 178px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .14em; color: #fff; background: rgba(0,0,0,.6); padding: 8px 10px; border-radius: 5px; }
+      .credit.lowc { top: 340px; left: 56px; }
+      .leak { position: absolute; inset: -10%; opacity: 0; mix-blend-mode: screen; background: radial-gradient(60% 80% at 30% 50%, rgba(255,214,90,.95) 0%, rgba(250,150,40,.7) 38%, rgba(250,120,30,0) 72%); }
+      .capwrap { position: absolute; left: 0; top: 65%; width: 1080px; height: 0; display: flex; justify-content: center; align-items: center; }
+      .capwrap .cap { position: static; transform: none; }
+      .qw { display: inline-block; opacity: 0; }
+      .cap-tal-quote .hl-gold { text-shadow: none; }
+      .glow { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: linear-gradient(0deg, rgba(250,204,39,.82) 0%, rgba(250,150,40,.42) 38%, rgba(250,150,40,0) 100%); mix-blend-mode: screen; }
+      .arrow { position: absolute; left: 0; top: 0; filter: drop-shadow(0 3px 6px rgba(0,0,0,.5)); }
+      .big-black { top: 47%; font: 800 270px/1 "Montserrat", sans-serif; color: #0b0b0d; letter-spacing: -0.03em; }
+      .nameblocks { position: absolute; left: 0; top: 54%; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+      .nb { display: block; background: #FACC27; padding: 14px 58px 34px; transform-origin: 0 50%; }
+      .nb i { display: block; font: 600 150px/1 "Cormorant Garamond", Georgia, serif; font-style: normal; color: #0b0b0d; }
+      .yearbox { position: absolute; left: 0; top: 520px; width: 1080px; display: flex; justify-content: center; gap: 14px; }
+      .ycol { display: block; width: 190px; height: 250px; overflow: hidden; background: #0b0b0d; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+      .ystrip { display: block; }
+      .ystrip b { display: block; height: 250px; font: 800 210px/250px "Montserrat", sans-serif; color: #FACC27; text-align: center; }
+      .vf { position: absolute; left: 150px; top: 470px; width: 780px; height: 700px; }
+      .vf .c { position: absolute; width: 90px; height: 90px; border: 7px solid #fff; }
+      .vf .tl { left: 0; top: 0; border-right: 0; border-bottom: 0; } .vf .tr { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+      .vf .bl { left: 0; bottom: 0; border-right: 0; border-top: 0; } .vf .br { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+      .vfname { position: absolute; left: 0; top: 1490px; width: 1080px; text-align: center; font: italic 500 104px/1 "EB Garamond", Georgia, serif; color: #fff; }
+      .vfsub { position: absolute; left: 0; top: 1616px; width: 1080px; text-align: center; font: 700 30px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .page { position: absolute; left: 0; top: 0; width: 1080px; padding: 230px 54px 0; color: #17171a; }
+      .meta { display: flex; justify-content: space-between; font: 600 21px/1.4 "Inter", sans-serif; letter-spacing: .16em; color: #4a4a50; padding-bottom: 20px; border-bottom: 2px solid #d9d8dc; }
+      .headline { font: 500 76px/1.14 "EB Garamond", Georgia, serif; padding: 30px 0 34px; border-bottom: 2px solid #d9d8dc; margin-bottom: 36px; }
+      .greek { height: 15px; border-radius: 4px; background: #cfced3; margin-bottom: 26px; }
+      .gap { height: 22px; }
+      .pola { position: absolute; width: 600px; padding: 26px 26px 92px; background: #fff; box-shadow: 0 18px 50px rgba(0,0,0,.32); }
+      .pola img { display: block; width: 548px; height: 411px; object-fit: cover; }
+    
+      /* Recovered 2026-10-12 from the session record after ai-story-daryl-davis/v10/index.html was lost; .wordmark, .strike, .e2 and .e3 base rules were rebuilt by eye. */
+      .who { position: absolute; left: 0; width: 1080px; text-align: center; font: 800 26px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .who span { background: rgba(8,6,5,.78); padding: 10px 16px; border-radius: 8px; }
+      .big-black { color: #0b0b0d; text-shadow: 0 0 40px rgba(250,204,39,.6); }
+      .endwrap { position: absolute; left: 0; top: 560px; width: 1080px; text-align: center; }
+      .e1 { position: relative; display: inline-block; font: 800 150px/0.98 "Inter", sans-serif; letter-spacing: -0.06em; color: #fff; }
+      .strike { position: absolute; left: -3%; top: 50%; width: 106%; height: 16px; margin-top: -8px; background: #FACC27; border-radius: 8px; transform-origin: 0 50%; }
+      .e2 { display: block; margin-top: 30px; font: 900 132px/1 "Montserrat", sans-serif; letter-spacing: -0.04em; color: #FACC27; }
+      .e3 { margin-top: 70px; font-family: "Montserrat", sans-serif; font-weight: 700; }
+      .wordmark { position: absolute; left: 722px; top: 88px; text-align: left; line-height: 1; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 2px 14px rgba(0,0,0,.75); }          /* Tal 2026-11-24 "logo top right obv": the white lines vanished on bright photos, so a firmer shadow */          /* house logo, measured on Tal's Oasis of Peace 2026-11-23 (was right-aligned 17/29/31 px) */
+      .wordmark span { display: block; font-family: "Montserrat", sans-serif; }
+      .wordmark .w1 { font-weight: 400; font-size: 22px; letter-spacing: 0.48em; color: #fff; }
+      .wordmark .w2 { font-weight: 400; font-size: 38px; letter-spacing: 0.40em; color: #fff; margin-top: 9px; }
+      .wordmark .w3 { font-weight: 700; font-size: 38px; letter-spacing: 0.39em; color: #CD9F3C; margin-top: 7px; }
+      .footage.bandbg { filter: blur(28px) brightness(0.42); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+
+.mapcam { position: absolute; left: 0; top: 0; height: 1920px; transform-origin: 0 0; }
+.mdot { position: absolute; width: 52px; height: 52px; border-radius: 50%; background: #ff3b30; border: 5px solid #fff; box-sizing: border-box; box-shadow: 0 4px 14px rgba(0,0,0,.6); }
+.mlab { position: absolute; width: 600px; text-align: center; font: 900 96px/1 "Montserrat", Arial, sans-serif; letter-spacing: .02em; color: #fff; -webkit-text-stroke: 10px #0b0b0d; paint-order: stroke fill; }
+
+      .glab { position: absolute; width: 1000px; text-align: center; font: 900 74px/1 "Montserrat", Arial, sans-serif; letter-spacing: .06em; color: #fff; text-transform: uppercase; text-shadow: 0 4px 18px rgba(0,0,0,.9), 0 0 2px #000; }
+
+      .capwrap .cap { white-space: nowrap; }
+      .cap-tal { font-size: 46px; }
+      .capx { position: absolute; left: 90px; width: 900px; text-align: center; font: 900 72px/1.12 "Montserrat", "Inter", Arial, sans-serif; letter-spacing: -0.03em; color: #fff; text-shadow: 0 3px 0 rgba(0,0,0,.55), 0 4px 14px rgba(0,0,0,.75), 0 0 50px rgba(0,0,0,.55); text-transform: none; -webkit-text-stroke: 0; }
+      .capx.dk { color: #16130f; text-shadow: none; }
+      .capx.dp { left: 40px; width: 1000px; font: 400 80px/1.05 "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; text-shadow: 0 2px 6px rgba(0,0,0,.6), 0 3px 18px rgba(0,0,0,.45); }
+      .kwd { position: absolute; left: 0; width: 1080px; text-align: center; font: 400 230px/0.9 "Anton", sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0.035em 0.035em 0 #D2AE6E, 0 4px 16px rgba(0,0,0,.45); white-space: nowrap; }          /* gold offset shadow: Tal's Sheikh Musa reel, 2026-11-24 */
+      .halftone { position: absolute; inset: -40%; background-image: radial-gradient(circle, rgba(0,0,0,.95) 30%, transparent 33%); background-size: 7px 7px; transform: rotate(45deg); mix-blend-mode: multiply; opacity: .13; }
+      .leakh { position: absolute; inset: -10%; mix-blend-mode: screen; background: linear-gradient(225deg, rgba(255,255,255,1) 0%, rgba(255,248,225,.95) 18%, rgba(255,196,110,.85) 32%, rgba(255,110,60,.55) 46%, rgba(220,60,160,.28) 58%, rgba(80,120,255,.12) 68%, rgba(0,0,0,0) 80%); }
+      @font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf"); font-weight: 400; }
+      .capx.dp .k { font-size: 1em; text-transform: none; letter-spacing: -0.01em; }
+      .capx .k { color: #FACC27; font-size: 1.16em; text-transform: uppercase; letter-spacing: -0.02em; }
+      .capx.dk .k { color: #c8102e; }
+      .e2 { font-size: 132px !important; white-space: nowrap; }
+      .e3 { font-size: 42px; line-height: 1.55; letter-spacing: .14em; color: #fff; text-align: center; }
+      .tagchip { position: absolute; left: 70px; top: 240px; font: 900 46px/1 "Montserrat", Arial, sans-serif; letter-spacing: 0.05em; color: #0b0b0d; background: #FACC27; padding: 16px 24px 14px; border-radius: 10px; box-shadow: 0 12px 34px rgba(0,0,0,.55); transform-origin: 0 50%; }
+      .bignum { position: absolute; left: 0; width: 1080px; top: 640px; text-align: center; font: 900 330px/1 "Montserrat", Arial, sans-serif; letter-spacing: -0.04em; color: #FACC27; -webkit-text-stroke: 18px #0b0b0d; paint-order: stroke fill; text-shadow: 0 16px 50px rgba(0,0,0,.6); }
+      .cinev.full { left: 0; top: 0; width: 1080px; height: 1920px; border-radius: 0; }
+      .yearsub { position: absolute; left: 0; width: 1080px; top: 1400px; text-align: center; font: 800 54px/1 'Montserrat', sans-serif; letter-spacing: .18em; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.7); }
+      video.footage.tall { inset: auto; left: 0; top: 330px; width: 1080px; height: 1590px; object-fit: cover; }   /* 2026-11-23: runs to the frame bottom; ending at 1546 left a near-black band of blurred dark clothing (LESSONS 249) */
+      video.footage.band { inset: auto; left: 0; top: 560px; width: 1080px; height: 608px; object-fit: cover; }
+      video.footage.band { inset: auto; left: 0; top: 420px; width: 1080px; height: 810px; object-fit: cover; }
+      video.footage.wide { inset: auto; left: 0; top: 600px; width: 1080px; height: 608px; object-fit: cover; }
+      video.footage.bandbg { filter: blur(26px) brightness(0.62) saturate(1.15); }
+      .tw { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+      .tw.dark { color: #1b1712; text-shadow: none; }
+      .cnsuf { font: 900 96px/1 "Montserrat", Arial, sans-serif; letter-spacing: -0.02em; color: #FACC27; margin-top: 14px; }
+      .ckwrap { position: absolute; left: 80px; top: 470px; width: 920px; color: #1a1a1a; }
+      .ckrule { width: 120px; height: 8px; background: #c2412d; margin-bottom: 34px; }
+      .cktitle { font: italic 500 100px/1.05 "EB Garamond", Georgia, serif; margin-bottom: 54px; }
+      .ckrow { display: flex; align-items: center; gap: 34px; margin-bottom: 40px; background: #fff; border-radius: 34px; padding: 34px 38px; box-shadow: 0 18px 44px rgba(40,30,10,.22), 0 2px 0 rgba(0,0,0,.06); transform-origin: 50% 50%; }
+      .ckdot { flex: none; width: 108px; height: 108px; border-radius: 50%; background: #34c759; color: #fff; font: 900 66px/108px Arial, sans-serif; text-align: center; }
+      .cktxt { font: 800 70px/1.12 "Montserrat", Arial, sans-serif; letter-spacing: -0.03em; }
+      .tw .lead { font: italic 500 70px/1 "EB Garamond", Georgia, serif; }
+      .tw .big { font: 900 230px/0.98 "Montserrat", Arial, sans-serif; letter-spacing: -0.04em; margin-top: 8px; white-space: nowrap; }
+      img.cut { position: absolute; height: auto; filter: drop-shadow(0 18px 22px rgba(0,0,0,.35)); }
+      video.footage.inset { inset: auto; left: 130px; top: 600px; width: 820px; height: 615px; object-fit: cover; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+      img.footage.bandbg { inset: 0; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(30px) brightness(0.4); }
+      video.footage.bandbg { inset: 0; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(30px) brightness(0.4); transform: scale(1.2); }
+      .cinev { position: absolute; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 38%, rgba(0,0,0,.78) 100%); }
+
+      .capx { font-size: 56px; letter-spacing: -0.01em; }
+      .capx .k { font-size: 1.0em; text-transform: none; }
+      .credit { top: auto !important; bottom: 120px; left: 40px !important; font-size: 18px; background: rgba(0,0,0,.45); }
+      .endlogo { position: absolute; left: 0; width: 1080px; top: 860px; text-align: center; font: 900 70px/1 "Montserrat", Arial, sans-serif; letter-spacing: .03em; color: #0b0b0d; white-space: nowrap; }
+      .endcur { margin-left: 6px; }
+      .endsub { position: absolute; left: 0; width: 1080px; top: 980px; text-align: center; font: 700 30px/1 "Montserrat", Arial, sans-serif; letter-spacing: .22em; color: #0b0b0d; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="73.58" data-width="1080" data-height="1920">
+      <img id="v0" class="clip footage" src="photos/portrait-1942.jpg" data-start="0.00" data-duration="3.76" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr0" class="clip" data-start="0.00" data-duration="3.76" data-track-index="1"><div class="credit">IRENA SENDLER, 1942 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <video id="v1" class="clip footage" src="src/v_face.mp4" data-start="3.76" data-duration="1.60" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:50% 30%;transform-origin:50% 34%;"></video>
+      <div id="cr1" class="clip" data-start="3.76" data-duration="1.60" data-track-index="1"><div class="credit">IRENA SENDLER &middot; USHMM, GIFT OF SY ROTTER</div></div>
+      <img id="v2" class="clip footage" src="photos/ghetto-wall.jpg" data-start="5.36" data-duration="2.58" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr2" class="clip" data-start="5.36" data-duration="2.58" data-track-index="1"><div class="credit">BUILDING THE WARSAW GHETTO WALL, 1940 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v3" class="clip footage" src="photos/portrait-1944.jpg" data-start="7.94" data-duration="2.02" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr3" class="clip" data-start="7.94" data-duration="2.02" data-track-index="1"><div class="credit">IRENA SENDLER, DECEMBER 1944 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v4" class="clip footage" src="photos/portrait-1944.jpg" data-start="9.96" data-duration="2.46" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr4" class="clip" data-start="9.96" data-duration="2.46" data-track-index="1"><div class="credit">IRENA SENDLER, DECEMBER 1944 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <div id="tw4" class="clip" data-start="9.96" data-duration="2.46" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl4">Her father&rsquo;s rule</span><span class="big" id="twb4" style="font-size:150px">JUMP IN.</span></div></div>
+      <img id="v5" class="clip footage" src="photos/ghetto-wall.jpg" data-start="12.42" data-duration="1.72" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr5" class="clip" data-start="12.42" data-duration="1.72" data-track-index="1"><div class="credit">BUILDING THE WARSAW GHETTO WALL, 1940 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <div id="gz5" class="clip" data-start="12.420" data-duration="1.720" data-track-index="3"><div class="solid" style="background:#040c14"></div><div id="gz5c" style="position:absolute;left:0;top:0;width:4470px;height:6507px;transform-origin:0 0"><img src="photos/_geo5_base.jpg" style="position:absolute;left:0;top:0;width:4470px;height:6507px" /><img id="gz5h" src="photos/_geo5_hl.png" style="position:absolute;left:0;top:0;width:4470px;height:6507px;opacity:0" /></div><div class="glab" id="gz5l0" style="left:42px;top:728px;font-size:76px">WARSAW</div><div class="glab" id="gz5l1" style="left:-266px;top:927px;font-size:56px">POLAND</div></div>
+      <div id="fz5" class="clip" data-start="12.42" data-duration="0.30" data-track-index="7"><div class="solid" id="fzs5" style="background:#fff"></div></div>
+      <img id="v6" class="clip footage" src="photos/krochmalna.jpg" data-start="14.14" data-duration="2.00" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%;" />
+      <div id="cr6" class="clip" data-start="14.14" data-duration="2.00" data-track-index="1"><div class="credit">KROCHMALNA STREET, WARSAW GHETTO &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v7" class="clip footage" src="photos/ghetto-children.jpg" data-start="16.14" data-duration="2.01" data-track-index="0" style="object-position:45% 30%;transform-origin:45% 34%;" />
+      <div id="cr7" class="clip" data-start="16.14" data-duration="2.01" data-track-index="1"><div class="credit">CHILDREN IN THE WARSAW GHETTO &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v8" class="clip footage" src="photos/ghetto-children.jpg" data-start="18.15" data-duration="3.13" data-track-index="0" style="object-position:30% 30%;transform-origin:30% 34%;" />
+      <div id="cr8" class="clip" data-start="18.15" data-duration="3.13" data-track-index="1"><div class="credit">CHILDREN IN THE WARSAW GHETTO &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v9" class="clip footage" src="photos/g_slips.jpg" data-start="21.28" data-duration="2.55" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr9" class="clip" data-start="21.28" data-duration="2.55" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <video id="v10" class="clip footage" src="src/b_b1_0.mp4" data-start="23.83" data-duration="2.20" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:50% 30%;transform-origin:50% 34%;"></video>
+      <div id="cr10" class="clip" data-start="23.83" data-duration="2.20" data-track-index="1"><div class="credit">USHMM, GIFT OF SY ROTTER</div></div>
+      <div id="tg10" class="clip" data-start="23.83" data-duration="1.80" data-track-index="8"><div class="tagchip" id="tgc10">IRENA SENDLER</div></div>
+      <img id="v11" class="clip footage" src="photos/ghetto-girl-care.jpg" data-start="26.03" data-duration="7.19" data-track-index="0" style="object-position:85% 30%;transform-origin:85% 34%;" />
+      <div id="cr11" class="clip" data-start="26.03" data-duration="7.19" data-track-index="1"><div class="credit">CARING FOR A CHILD, WARSAW GHETTO &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <div id="tw11" class="clip" data-start="26.03" data-duration="7.19" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl11">Marysia Kowalska</span><span class="big" id="twb11" style="font-size:65px">= Rachela Rosenberg</span></div></div>
+      <video id="v12" class="clip footage" src="src/g_jars.mp4" data-start="33.22" data-duration="3.60" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:50% 30%;transform-origin:50% 34%;"></video>
+      <div id="cr12" class="clip" data-start="33.22" data-duration="3.60" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <img id="v13" class="clip footage" src="photos/pawiak.jpg" data-start="36.82" data-duration="3.50" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%;" />
+      <div id="cr13" class="clip" data-start="36.82" data-duration="3.50" data-track-index="1"><div class="credit">PAWIAK PRISON, WARSAW, BEFORE 1939 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <div id="bn13" class="clip" data-start="36.82" data-duration="3.50" data-track-index="4"><div class="bignum" id="bnt13" style="font-size:230px">1943</div></div>
+      <div id="fz13" class="clip" data-start="36.82" data-duration="0.30" data-track-index="7"><div class="solid" id="fzs13" style="background:#fff"></div></div>
+      <video id="v14" class="clip footage" src="src/b_b2_0.mp4" data-start="40.32" data-duration="4.00" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:50% 30%;transform-origin:50% 34%;"></video>
+      <div id="cr14" class="clip" data-start="40.32" data-duration="4.00" data-track-index="1"><div class="credit">USHMM, GIFT OF SY ROTTER</div></div>
+      <img id="v15" class="clip footage" src="photos/serbia.jpg" data-start="44.32" data-duration="4.27" data-track-index="0" style="object-position:45% 30%;transform-origin:45% 34%;" />
+      <div id="cr15" class="clip" data-start="44.32" data-duration="4.27" data-track-index="1"><div class="credit">&ldquo;SERBIA&rdquo;, PAWIAK&rsquo;S WOMEN&rsquo;S PRISON &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <video id="v16" class="clip footage" src="src/b_b3_0.mp4" data-start="48.59" data-duration="1.60" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:50% 30%;transform-origin:50% 34%;"></video>
+      <div id="cr16" class="clip" data-start="48.59" data-duration="1.60" data-track-index="1"><div class="credit">USHMM, GIFT OF SY ROTTER</div></div>
+      <img id="v17" class="clip footage" src="photos/pawiak-cell.jpg" data-start="50.19" data-duration="1.10" data-track-index="0" style="object-position:28% 30%;transform-origin:28% 34%;" />
+      <div id="cr17" class="clip" data-start="50.19" data-duration="1.10" data-track-index="1"><div class="credit">A CELL IN PAWIAK PRISON &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v18" class="clip footage" src="photos/ghetto-kids-1941.jpg" data-start="51.29" data-duration="2.90" data-track-index="0" style="object-position:30% 30%;transform-origin:30% 34%;" />
+      <div id="cr18" class="clip" data-start="51.29" data-duration="2.90" data-track-index="1"><div class="credit">2,500 IS HER OWN COUNT &middot; USHMM: &ldquo;SEVERAL HUNDRED&rdquo; &middot; PHOTO: A. CUSIAN, BUNDESARCHIV, CC BY-SA 3.0 DE</div></div>
+      <div id="bn18" class="clip" data-start="51.29" data-duration="2.90" data-track-index="4"><div class="bignum" id="bnt18" style="font-size:230px">2,500</div></div>
+      <img id="v19" class="clip footage" src="photos/2005-ceremony.jpg" data-start="54.19" data-duration="2.80" data-track-index="0" style="object-position:22% 30%;transform-origin:22% 34%;" />
+      <div id="cr19" class="clip" data-start="54.19" data-duration="2.80" data-track-index="1"><div class="credit">WITH THE CHILDREN OF THE HOLOCAUST ASSOCIATION, 2005 &middot; MARIUSZ KUBIK, CC BY 3.0</div></div>
+      <img id="v20" class="clip footage" src="photos/zegota-1946.jpg" data-start="56.99" data-duration="2.00" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%;" />
+      <div id="cr20" class="clip" data-start="56.99" data-duration="2.00" data-track-index="1"><div class="credit">&#379;EGOTA MEMBERS, WARSAW, 1946 &middot; PUBLIC DOMAIN (PAP), WIKIMEDIA COMMONS</div></div>
+      <img id="v21" class="clip footage" src="photos/pawiak-gate-1945.jpg" data-start="58.99" data-duration="2.43" data-track-index="0" style="object-position:90% 30%;transform-origin:90% 34%;" />
+      <div id="cr21" class="clip" data-start="58.99" data-duration="2.43" data-track-index="1"><div class="credit">PAWIAK&rsquo;S GATE, 1945 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v22" class="clip footage" src="photos/yad-vashem-tree.jpg" data-start="61.42" data-duration="4.58" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%;" />
+      <div id="cr22" class="clip" data-start="61.42" data-duration="4.58" data-track-index="1"><div class="credit">HER TREE AT YAD VASHEM, JERUSALEM &middot; FALLANER, CC BY-SA 4.0</div></div>
+      <div id="fz22" class="clip" data-start="61.42" data-duration="0.30" data-track-index="7"><div class="solid" id="fzs22" style="background:#fff"></div></div>
+      <img id="v23" class="clip footage" src="photos/2005-home.jpg" data-start="66.00" data-duration="3.44" data-track-index="0" style="object-position:45% 30%;transform-origin:45% 34%;" />
+      <div id="cr23" class="clip" data-start="66.00" data-duration="3.44" data-track-index="1"><div class="credit">IRENA SENDLER AT HOME, 2005 &middot; MARIUSZ KUBIK, CC BY 3.0</div></div>
+      <img id="v24" class="clip footage" src="photos/portrait-1942.jpg" data-start="69.44" data-duration="3.74" data-track-index="0" style="object-position:38% 30%;transform-origin:38% 34%;" />
+      <div id="cr24" class="clip" data-start="69.44" data-duration="3.74" data-track-index="1"><div class="credit">IRENA SENDLER, 1942 &middot; PUBLIC DOMAIN, WIKIMEDIA COMMONS</div></div>
+      <img id="v25" class="clip footage" src="photos/portrait-1942.jpg" data-start="73.18" data-duration="0.40" data-track-index="0" style="object-position:38% 30%;transform-origin:38% 34%;" />
+      <div id="shade" class="clip" data-start="0" data-duration="73.58" data-track-index="2"><div class="shade"></div></div>
+      <div id="logo" class="clip" data-start="0" data-duration="73.58" data-track-index="9"><div class="wordmark"><span class="w1">THE</span><span class="w2">SOCIAL</span><span class="w3">ACCORDS</span></div></div>
+      <div id="lk5" class="clip" data-start="23.65" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh5"></div></div>
+      <div id="lk8" class="clip" data-start="40.14" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh8"></div></div>
+      <div id="lk9" class="clip" data-start="48.41" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh9"></div></div>
+      <div id="ht0" class="clip" data-start="0.00" data-duration="3.76" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht2" class="clip" data-start="5.36" data-duration="2.58" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht3" class="clip" data-start="7.94" data-duration="2.02" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht4" class="clip" data-start="9.96" data-duration="2.46" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht5" class="clip" data-start="12.42" data-duration="1.72" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht6" class="clip" data-start="14.14" data-duration="2.00" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht7" class="clip" data-start="16.14" data-duration="2.01" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht8" class="clip" data-start="18.15" data-duration="3.13" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht9" class="clip" data-start="21.28" data-duration="2.55" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht11" class="clip" data-start="26.03" data-duration="7.19" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht13" class="clip" data-start="36.82" data-duration="3.50" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht15" class="clip" data-start="44.32" data-duration="4.27" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht17" class="clip" data-start="50.19" data-duration="1.10" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht18" class="clip" data-start="51.29" data-duration="2.90" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht19" class="clip" data-start="54.19" data-duration="2.80" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht20" class="clip" data-start="56.99" data-duration="2.00" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht21" class="clip" data-start="58.99" data-duration="2.43" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht22" class="clip" data-start="61.42" data-duration="4.58" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht23" class="clip" data-start="66.00" data-duration="3.44" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht24" class="clip" data-start="69.44" data-duration="3.74" data-track-index="2"><div class="halftone"></div></div>
+      <div id="ht25" class="clip" data-start="73.18" data-duration="0.40" data-track-index="2"><div class="halftone"></div></div>
+      <div id="open" class="clip" data-start="0.00" data-duration="3.76" data-track-index="3"><div class="glow" id="glow"></div></div>
+      <div id="c0" class="clip" data-start="0.04" data-duration="0.53" data-track-index="5"><div class="capx dp" style="top:1150px">The Gestapo</div></div>
+      <div id="c1" class="clip" data-start="0.60" data-duration="0.63" data-track-index="5"><div class="kwd" id="kb1" style="font-size:137px;top:1170px;opacity:0">TORTURED HER</div></div>
+      <div id="c2" class="clip" data-start="1.26" data-duration="0.55" data-track-index="5"><div class="capx dp" style="top:1150px">for the names</div></div>
+      <div id="c3" class="clip" data-start="1.84" data-duration="0.39" data-track-index="5"><div class="capx dp" style="top:1150px">of hidden</div></div>
+      <div id="c4" class="clip" data-start="2.26" data-duration="1.48" data-track-index="5"><div class="capx dp" style="top:1150px">Jewish children.</div></div>
+      <div id="c5" class="clip" data-start="4.12" data-duration="0.75" data-track-index="5"><div class="kwd" id="kb5" style="font-size:110px;top:1170px;opacity:0">IRENA SENDLER</div></div>
+      <div id="c6" class="clip" data-start="4.90" data-duration="0.79" data-track-index="5"><div class="capx dp" style="top:1150px">never gave them</div></div>
+      <div id="c7" class="clip" data-start="5.72" data-duration="0.35" data-track-index="5"><div class="capx dp" style="top:1150px">one.</div></div>
+      <div id="c8" class="clip" data-start="6.10" data-duration="1.79" data-track-index="5"><div class="kwd" id="kb8" style="font-size:110px;top:1170px;opacity:0">AND THIS IS<br>HER STORY</div></div>
+      <div id="c9" class="clip" data-start="7.96" data-duration="0.55" data-track-index="5"><div class="capx dp" style="top:1150px">Her father,</div></div>
+      <div id="c10" class="clip" data-start="8.54" data-duration="0.59" data-track-index="5"><div class="capx dp" style="top:1150px">a doctor,</div></div>
+      <div id="c11" class="clip" data-start="9.16" data-duration="0.47" data-track-index="5"><div class="capx dp" style="top:1150px">taught her:</div></div>
+      <div id="c12" class="clip" data-start="9.66" data-duration="0.28" data-track-index="5"><div class="capx dp" style="top:1150px">if someone</div></div>
+      <div id="c13" class="clip" data-start="12.44" data-duration="0.73" data-track-index="5"><div class="capx dp" style="top:1150px">In</div><div class="kwd" id="kb13" style="font-size:230px;top:1262px;opacity:0">WARSAW</div></div>
+      <div id="c14" class="clip" data-start="13.20" data-duration="0.39" data-track-index="5"><div class="capx dp" style="top:1150px">with a pass</div></div>
+      <div id="c15" class="clip" data-start="13.62" data-duration="0.35" data-track-index="5"><div class="capx dp" style="top:1150px">to check</div></div>
+      <div id="c16" class="clip" data-start="14.00" data-duration="0.85" data-track-index="5"><div class="capx dp" style="top:1150px">for typhus,</div></div>
+      <div id="c17" class="clip" data-start="14.88" data-duration="0.55" data-track-index="5"><div class="capx dp" style="top:1150px">she walked into</div></div>
+      <div id="c18" class="clip" data-start="15.46" data-duration="0.37" data-track-index="5"><div class="capx dp" style="top:1150px">the ghetto,</div></div>
+      <div id="c19" class="clip" data-start="15.86" data-duration="0.47" data-track-index="5"><div class="capx dp" style="top:1150px">and got</div></div>
+      <div id="c20" class="clip" data-start="16.36" data-duration="1.76" data-track-index="5"><div class="capx dp" style="top:1150px">children out.</div></div>
+      <div id="c21" class="clip" data-start="18.15" data-duration="0.77" data-track-index="5"><div class="capx dp" style="top:1150px">Polish families</div></div>
+      <div id="c22" class="clip" data-start="18.95" data-duration="0.47" data-track-index="5"><div class="capx dp" style="top:1150px">and Catholic</div></div>
+      <div id="c23" class="clip" data-start="19.45" data-duration="0.55" data-track-index="5"><div class="kwd" id="kb23" style="font-size:206px;top:1170px;opacity:0">CONVENTS</div></div>
+      <div id="c24" class="clip" data-start="20.03" data-duration="0.35" data-track-index="5"><div class="capx dp" style="top:1150px">hid them,</div></div>
+      <div id="c25" class="clip" data-start="20.41" data-duration="0.89" data-track-index="5"><div class="capx dp" style="top:1150px">under new names.</div></div>
+      <div id="c26" class="clip" data-start="21.33" data-duration="1.15" data-track-index="5"><div class="capx dp" style="top:1150px">She wrote down</div></div>
+      <div id="c27" class="clip" data-start="22.51" data-duration="1.29" data-track-index="5"><div class="capx dp" style="top:1150px">the real ones.</div></div>
+      <div id="c28" class="clip" data-start="23.83" data-duration="0.57" data-track-index="5"><div class="capx dp" style="top:1150px">Narrow strips</div></div>
+      <div id="c29" class="clip" data-start="24.43" data-duration="1.58" data-track-index="5"><div class="capx dp" style="top:1150px">of</div><div class="kwd" id="kb29" style="font-size:230px;top:1262px;opacity:0">PAPER</div></div>
+      <div id="c30" class="clip" data-start="33.24" data-duration="0.37" data-track-index="5"><div class="capx dp" style="top:1150px">The lists</div></div>
+      <div id="c31" class="clip" data-start="33.64" data-duration="0.85" data-track-index="5"><div class="capx dp" style="top:1150px">went into</div><div class="kwd" id="kb31" style="font-size:230px;top:1262px;opacity:0">JARS</div></div>
+      <div id="c32" class="clip" data-start="34.52" data-duration="0.69" data-track-index="5"><div class="capx dp" style="top:1150px">buried under</div></div>
+      <div id="c33" class="clip" data-start="35.24" data-duration="1.53" data-track-index="5"><div class="capx dp" style="top:1150px">an apple tree.</div></div>
+      <div id="c34" class="clip" data-start="37.84" data-duration="1.21" data-track-index="5"><div class="capx dp" style="top:1150px">The</div><div class="kwd" id="kb34" style="font-size:230px;top:1262px;opacity:0">GESTAPO</div></div>
+      <div id="c35" class="clip" data-start="39.08" data-duration="1.22" data-track-index="5"><div class="capx dp" style="top:1150px">came for her.</div></div>
+      <div id="c36" class="clip" data-start="40.40" data-duration="1.57" data-track-index="5"><div class="capx dp" style="top:1150px">They beat me.</div></div>
+      <div id="c37" class="clip" data-start="42.00" data-duration="1.07" data-track-index="5"><div class="capx dp" style="top:1150px">Tortured me.</div></div>
+      <div id="c38" class="clip" data-start="43.10" data-duration="0.43" data-track-index="5"><div class="capx dp" style="top:1150px">Hence</div></div>
+      <div id="c39" class="clip" data-start="43.56" data-duration="0.67" data-track-index="5"><div class="capx dp" style="top:1150px">my bad legs.</div></div>
+      <div id="c40" class="clip" data-start="44.26" data-duration="1.15" data-track-index="5"><div class="capx dp" style="top:1150px">And very quickly</div></div>
+      <div id="c41" class="clip" data-start="45.44" data-duration="1.03" data-track-index="5"><div class="capx dp" style="top:1150px">I got a</div></div>
+      <div id="c42" class="clip" data-start="46.50" data-duration="2.04" data-track-index="5"><div class="capx dp" style="top:1150px">death</div><div class="kwd" id="kb42" style="font-size:206px;top:1262px;opacity:0">SENTENCE</div></div>
+      <div id="c43" class="clip" data-start="48.59" data-duration="0.85" data-track-index="5"><div class="capx dp" style="top:1150px">If I were</div></div>
+      <div id="c44" class="clip" data-start="49.47" data-duration="1.57" data-track-index="5"><div class="capx dp" style="top:1150px">killed,</div></div>
+      <div id="c45" class="clip" data-start="51.07" data-duration="0.32" data-track-index="5"><div class="capx dp" style="top:1150px">2,500</div></div>
+      <div id="c46" class="clip" data-start="51.42" data-duration="1.74" data-track-index="5"><div class="capx dp" style="top:1150px">Jewish children</div></div>
+      <div id="c47" class="clip" data-start="53.19" data-duration="0.99" data-track-index="5"><div class="capx dp" style="top:1150px">would never</div></div>
+      <div id="c48" class="clip" data-start="54.21" data-duration="1.19" data-track-index="5"><div class="capx dp" style="top:1150px">return to</div></div>
+      <div id="c49" class="clip" data-start="55.43" data-duration="0.79" data-track-index="5"><div class="capx dp" style="top:1150px">the Jewish</div></div>
+      <div id="c50" class="clip" data-start="56.25" data-duration="0.69" data-track-index="5"><div class="kwd" id="kb50" style="font-size:183px;top:1170px;opacity:0">COMMUNITY</div></div>
+      <div id="c51" class="clip" data-start="56.99" data-duration="0.47" data-track-index="5"><div class="capx dp" style="top:1150px">Her friends</div></div>
+      <div id="c52" class="clip" data-start="57.49" data-duration="0.35" data-track-index="5"><div class="capx dp" style="top:1150px">bribed</div></div>
+      <div id="c53" class="clip" data-start="57.87" data-duration="0.37" data-track-index="5"><div class="capx dp" style="top:1150px">a guard,</div></div>
+      <div id="c54" class="clip" data-start="58.27" data-duration="0.87" data-track-index="5"><div class="capx dp" style="top:1150px">and she was freed</div></div>
+      <div id="c55" class="clip" data-start="59.17" data-duration="0.39" data-track-index="5"><div class="capx dp" style="top:1150px">on the way</div></div>
+      <div id="c56" class="clip" data-start="59.59" data-duration="1.78" data-track-index="5"><div class="capx dp" style="top:1150px">to her</div><div class="kwd" id="kb56" style="font-size:183px;top:1262px;opacity:0">EXECUTION</div></div>
+      <div id="c57" class="clip" data-start="61.42" data-duration="0.93" data-track-index="5"><div class="capx dp" style="top:1150px">In 1965,</div></div>
+      <div id="c58" class="clip" data-start="62.38" data-duration="0.89" data-track-index="5"><div class="capx dp" style="top:1150px">Yad Vashem</div></div>
+      <div id="c59" class="clip" data-start="63.30" data-duration="0.43" data-track-index="5"><div class="capx dp" style="top:1150px">named her</div></div>
+      <div id="c60" class="clip" data-start="63.76" data-duration="0.35" data-track-index="5"><div class="kwd" id="kb60" style="font-size:183px;top:1170px;opacity:0">RIGHTEOUS</div></div>
+      <div id="c61" class="clip" data-start="64.14" data-duration="0.37" data-track-index="5"><div class="capx dp" style="top:1150px">Among</div></div>
+      <div id="c62" class="clip" data-start="64.54" data-duration="1.40" data-track-index="5"><div class="capx dp" style="top:1150px">the Nations.</div></div>
+      <div id="c63" class="clip" data-start="66.02" data-duration="0.53" data-track-index="5"><div class="capx dp" style="top:1150px">She said:</div></div>
+      <div id="c64" class="clip" data-start="66.58" data-duration="0.67" data-track-index="5"><div class="capx dp" style="top:1150px">every child</div></div>
+      <div id="c65" class="clip" data-start="67.28" data-duration="0.32" data-track-index="5"><div class="capx dp" style="top:1150px">saved</div></div>
+      <div id="c66" class="clip" data-start="67.63" data-duration="0.58" data-track-index="5"><div class="capx dp" style="top:1150px">with my help</div></div>
+      <div id="c67" class="clip" data-start="68.24" data-duration="0.73" data-track-index="5"><div class="capx dp" style="top:1150px">is the</div><div class="kwd" id="kb67" style="font-size:126px;top:1262px;opacity:0">JUSTIFICATION</div></div>
+      <div id="c68" class="clip" data-start="69.00" data-duration="0.97" data-track-index="5"><div class="capx dp" style="top:1150px">of my existence</div></div>
+      <div id="c69" class="clip" data-start="70.00" data-duration="0.77" data-track-index="5"><div class="capx dp" style="top:1150px">on this Earth,</div></div>
+      <div id="c70" class="clip" data-start="70.80" data-duration="0.57" data-track-index="5"><div class="capx dp" style="top:1150px">and not</div></div>
+      <div id="c71" class="clip" data-start="71.40" data-duration="0.35" data-track-index="5"><div class="capx dp" style="top:1150px">a title</div></div>
+      <div id="c72" class="clip" data-start="71.78" data-duration="1.25" data-track-index="5"><div class="capx dp" style="top:1150px">to glory.</div></div>
+      <audio id="music" data-start="0" data-duration="73.58" data-track-index="80" src="sfx/music_lo.wav"></audio>
+      <audio id="vo" data-start="0" data-duration="73.18" data-track-index="10" src="voice.wav"></audio>
+      <audio id="fx0" data-start="0.02" data-duration="0.72" data-track-index="11" src="sfx/pop.wav"></audio>
+      <audio id="fx1" data-start="0.60" data-duration="0.3" data-track-index="12" src="sfx/thud.wav"></audio>
+      <audio id="fx2" data-start="4.12" data-duration="0.3" data-track-index="13" src="sfx/thud.wav"></audio>
+      <audio id="fx3" data-start="6.10" data-duration="0.3" data-track-index="14" src="sfx/thud.wav"></audio>
+      <audio id="fx4" data-start="7.92" data-duration="1.2" data-track-index="15" src="sfx/impact.wav"></audio>
+      <audio id="fx5" data-start="10.39" data-duration="0.17" data-track-index="16" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx6" data-start="12.34" data-duration="0.57" data-track-index="17" src="sfx/whoosh.wav"></audio>
+      <audio id="fx7" data-start="12.42" data-duration="0.35" data-track-index="18" src="sfx/swish.wav"></audio>
+      <audio id="fx8" data-start="12.62" data-duration="0.3" data-track-index="19" src="sfx/thud.wav"></audio>
+      <audio id="fx9" data-start="13.38" data-duration="0.5" data-track-index="20" src="sfx/marker.wav"></audio>
+      <audio id="fx10" data-start="19.45" data-duration="0.3" data-track-index="21" src="sfx/thud.wav"></audio>
+      <audio id="fx11" data-start="22.58" data-duration="0.3" data-track-index="22" src="sfx/riser.wav"></audio>
+      <audio id="fx12" data-start="23.78" data-duration="0.4" data-track-index="23" src="sfx/whoosh.wav"></audio>
+      <audio id="fx13" data-start="23.88" data-duration="0.48" data-track-index="24" src="sfx/stamp.wav"></audio>
+      <audio id="fx14" data-start="25.09" data-duration="0.3" data-track-index="25" src="sfx/thud.wav"></audio>
+      <audio id="fx15" data-start="26.46" data-duration="0.17" data-track-index="26" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx16" data-start="34.10" data-duration="0.3" data-track-index="27" src="sfx/thud.wav"></audio>
+      <audio id="fx17" data-start="36.74" data-duration="0.57" data-track-index="28" src="sfx/whoosh.wav"></audio>
+      <audio id="fx18" data-start="36.90" data-duration="1.2" data-track-index="29" src="sfx/impact2.wav"></audio>
+      <audio id="fx19" data-start="38.70" data-duration="0.3" data-track-index="30" src="sfx/thud.wav"></audio>
+      <audio id="fx20" data-start="39.07" data-duration="0.3" data-track-index="31" src="sfx/riser.wav"></audio>
+      <audio id="fx21" data-start="40.27" data-duration="0.4" data-track-index="32" src="sfx/whoosh.wav"></audio>
+      <audio id="fx22" data-start="46.98" data-duration="0.3" data-track-index="33" src="sfx/thud.wav"></audio>
+      <audio id="fx23" data-start="47.34" data-duration="0.3" data-track-index="34" src="sfx/riser.wav"></audio>
+      <audio id="fx24" data-start="48.54" data-duration="0.4" data-track-index="35" src="sfx/whoosh.wav"></audio>
+      <audio id="fx25" data-start="51.37" data-duration="1.2" data-track-index="36" src="sfx/impact2.wav"></audio>
+      <audio id="fx26" data-start="56.25" data-duration="0.3" data-track-index="37" src="sfx/thud.wav"></audio>
+      <audio id="fx27" data-start="59.87" data-duration="0.3" data-track-index="38" src="sfx/thud.wav"></audio>
+      <audio id="fx28" data-start="61.34" data-duration="0.57" data-track-index="39" src="sfx/whoosh.wav"></audio>
+      <audio id="fx29" data-start="63.76" data-duration="0.3" data-track-index="40" src="sfx/thud.wav"></audio>
+      <audio id="fx30" data-start="68.62" data-duration="0.3" data-track-index="41" src="sfx/thud.wav"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#v0", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:3.76, ease:"none"}, 0.00);
+      tl.fromTo("#v1", {scale:1.0, x:0}, {scale:1.06, x:0, duration:1.60, ease:"none"}, 3.76);
+      tl.fromTo("#v2", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.58, ease:"none"}, 5.36);
+      tl.fromTo("#v3", {scale:1.2, x:-18}, {scale:1.32, x:18, duration:2.02, ease:"none"}, 7.94);
+      tl.fromTo("#twl4", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 10.01); tl.fromTo("#twb4", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 10.41); tl.to("#twb4", {scale:1.06, duration:1.76, ease:"none"}, 10.57);
+      tl.fromTo("#v4", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.46, ease:"none"}, 9.96);
+      tl.fromTo("#gz5c", {x:-64.8, y:-86.3, scale:0.33045}, {x:-2440.8, y:-2720.7, scale:1.43195, duration:1.066, ease:"power3.inOut"}, 12.420);
+      tl.to("#gz5c", {scale:1.48922, x:-2560.0, y:-2932.4, duration:0.654, ease:"none"}, 13.486);
+      tl.fromTo("#gz5h", {opacity:0}, {opacity:1, duration:0.22, ease:"power2.out"}, 13.380);
+      tl.fromTo("#gz5l0", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 13.500);
+      tl.fromTo("#gz5l1", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 13.640);
+      tl.fromTo("#fzs5", {opacity:0.9}, {opacity:0, duration:0.24, ease:"power2.out"}, 12.42);
+      tl.fromTo("#v5", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.72, ease:"none"}, 12.42);
+      tl.fromTo("#v6", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.00, ease:"none"}, 14.14);
+      tl.fromTo("#v7", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.01, ease:"none"}, 16.14);
+      tl.fromTo("#v8", {scale:1.35, x:18}, {scale:1.485, x:-18, duration:3.13, ease:"none"}, 18.15);
+      tl.fromTo("#v9", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.55, ease:"none"}, 21.28);
+      tl.fromTo("#tgc10", {scale:1.9, opacity:0, rotation:-7}, {scale:1, opacity:1, rotation:-3, duration:0.12, ease:"power4.out"}, 23.89); tl.to("#tgc10", {opacity:0, duration:0.10}, 25.51);
+      tl.fromTo("#v10", {scale:1.0, x:0}, {scale:1.06, x:0, duration:2.20, ease:"none"}, 23.83);
+      tl.fromTo("#twl11", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 26.08); tl.fromTo("#twb11", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 26.48); tl.to("#twb11", {scale:1.06, duration:6.49, ease:"none"}, 26.64);
+      tl.fromTo("#v11", {scale:1.1, x:-18}, {scale:1.21, x:18, duration:7.19, ease:"none"}, 26.03);
+      tl.fromTo("#v12", {scale:1.0, x:0}, {scale:1.06, x:0, duration:3.60, ease:"none"}, 33.22);
+      tl.fromTo("#bnt13", {scale:2.4, opacity:0}, {scale:1, opacity:1, duration:0.16, ease:"back.out(2.2)"}, 36.92); tl.to("#bnt13", {scale:1.08, duration:3.10, ease:"none"}, 37.08); tl.to("#bnt13", {opacity:0, duration:0.10}, 40.20);
+      tl.fromTo("#fzs13", {opacity:0.9}, {opacity:0, duration:0.24, ease:"power2.out"}, 36.82);
+      tl.fromTo("#v13", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:3.50, ease:"none"}, 36.82);
+      tl.fromTo("#v14", {scale:1.0, x:0}, {scale:1.06, x:0, duration:4.00, ease:"none"}, 40.32);
+      tl.fromTo("#v15", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:4.27, ease:"none"}, 44.32);
+      tl.fromTo("#v16", {scale:1.0, x:0}, {scale:1.06, x:0, duration:1.60, ease:"none"}, 48.59);
+      tl.fromTo("#v17", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.10, ease:"none"}, 50.19);
+      tl.fromTo("#bnt18", {scale:2.4, opacity:0}, {scale:1, opacity:1, duration:0.16, ease:"back.out(2.2)"}, 51.39); tl.to("#bnt18", {scale:1.08, duration:2.50, ease:"none"}, 51.55); tl.to("#bnt18", {opacity:0, duration:0.10}, 54.07);
+      tl.fromTo("#v18", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.90, ease:"none"}, 51.29);
+      tl.fromTo("#v19", {scale:1.1, x:-18}, {scale:1.21, x:18, duration:2.80, ease:"none"}, 54.19);
+      tl.fromTo("#v20", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.00, ease:"none"}, 56.99);
+      tl.fromTo("#v21", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.43, ease:"none"}, 58.99);
+      tl.fromTo("#fzs22", {opacity:0.9}, {opacity:0, duration:0.24, ease:"power2.out"}, 61.42);
+      tl.fromTo("#v22", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:4.58, ease:"none"}, 61.42);
+      tl.fromTo("#v23", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:3.44, ease:"none"}, 66.00);
+      tl.fromTo("#v24", {scale:1.6, x:18}, {scale:1.76, x:-18, duration:3.74, ease:"none"}, 69.44);
+      tl.fromTo("#v25", {scale:1.6, x:-18}, {scale:1.76, x:18, duration:0.40, ease:"none"}, 73.18);
+      tl.fromTo("#lkh5", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 23.65); tl.to("#lkh5", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 23.83);
+      tl.fromTo("#lkh8", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 40.14); tl.to("#lkh8", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 40.32);
+      tl.fromTo("#lkh9", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 48.41); tl.to("#lkh9", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 48.59);
+      tl.fromTo("#glow", {opacity:0, yPercent:30}, {opacity:1, yPercent:0, duration:0.3, ease:"power2.out"}, 0);
+      tl.set("#kb1", {opacity:1}, 0.60);
+      tl.set("#kb5", {opacity:1}, 4.12);
+      tl.set("#kb8", {opacity:1}, 6.10);
+      tl.set("#kb13", {opacity:1}, 12.62);
+      tl.set("#kb23", {opacity:1}, 19.45);
+      tl.set("#kb29", {opacity:1}, 25.09);
+      tl.set("#kb31", {opacity:1}, 34.10);
+      tl.set("#kb34", {opacity:1}, 38.70);
+      tl.set("#kb42", {opacity:1}, 46.98);
+      tl.set("#kb50", {opacity:1}, 56.25);
+      tl.set("#kb56", {opacity:1}, 59.87);
+      tl.set("#kb60", {opacity:1}, 63.76);
+      tl.set("#kb67", {opacity:1}, 68.62);
+      tl.to({}, { duration: 0.01 }, 73.57);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+{
+ "name": "interaction-cuba-giving",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A woman in Cuba who cannot get her medicine is handed pills and batteries for her glucose meter. Her face carries it.",
+ "title": "I gave a woman in Cuba the medicine she can't get 🇨🇺",
+ "title_lines": ["I gave a woman in Cuba", "the medicine she can't get"],
+ "title_options": [
+  "pov: you bring medicine to a stranger in Cuba who can't find it 🇨🇺",
+  "in Cuba you can't just buy this, so I brought it 🇨🇺"
+ ],
+ "post_caption": "Some things we never think about. Some people can't get them at all.",
+ "flag": "cuba",
+ "src": {
+  "C0337": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+  "C0338": "A:/COPY 12/cuba/sony clips/C0338.MP4"
+ },
+ "beats": [
+  {"clip": "C0337", "in": 14.05, "out": 24.9, "x": 0.55, "why": "hook: you don't know what it is to have stomach pain and nothing to take",
+   "orig": "Tu no sabes lo que es tener un dolor en la boca del estomago y no tener que tomar. Si, yo comprendo.",
+   "say": ["You don't know what it is", "to have a pain", "in your stomach", "and have nothing to take.", "~Yes.", "Of course.", "I understand."]},
+  {"clip": "C0337", "in": 24.98, "out": 35.1, "x": 0.55, "why": "60 tablets, 'we don't have this here'",
+   "orig": "Aqui hay 60 tablas. Que es esto? Esto es lo maximo. Eso no lo hay aqui.",
+   "say": ["Here are 60 tablets.", "What is this?", "This is the best there is.", "We don't have this here."]},
+  {"clip": "C0337", "in": 35.6, "out": 41.4, "x": 0.55, "why": "thank you, son. Oh my God.",
+   "orig": "Bueno, muchas gracias hijo. Tranquilo. Ay, Dios mio.",
+   "say": ["Well, thank you so much.", "Easy.", "Oh my God."]},
+  {"clip": "C0338", "in": 5.65, "out": 10.0, "x": 0.55, "why": "she says she is a type 1 diabetic",
+   "orig": "Y yo soy diabetica, tipo 1, hipertensa.",
+   "say": ["And I'm diabetic,", "type one,", "hypertensive."]},
+  {"clip": "C0338", "in": 10.0, "out": 13.7, "x": 0.55, "zoom": 1.25, "why": "punch-in: Are you very happy now? Of course I'm happy, I have my medicine. Ends on the warmest second",
+   "orig": "Estas muy feliz ahora? Claro que estoy feliz. Estoy con medicamentos.",
+   "say": ["Are you very happy now?", "Of course I'm happy.", "I have my medicine."]}
+ ]
+}

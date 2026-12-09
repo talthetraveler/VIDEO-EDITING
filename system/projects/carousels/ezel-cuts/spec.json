@@ -1,0 +1,52 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/gfm-ezel-cutting-woman.jpg",
+   "pos": "70% 30%",
+   "kicker": "Ezel Cuts",
+   "head": "He cuts homeless people's hair.\n[He never charges them]",
+   "body": "*Ezel Alsaadi*, an Iraqi barber living in Bolton, UK, gives [free haircuts] to people sleeping rough in Manchester, right there on the street.",
+   "credit": "Ezel cutting a client's hair · Ezel Cutz, via his GoFundMe page"
+  },
+  {
+   "photo": "photos/gfm-ezel-setting-up.jpg",
+   "pos": "60% 30%",
+   "kicker": "The beginning",
+   "head": "He started with his siblings in 2024.\n[He set up a chair on the street]",
+   "body": "*Ezel* sets up a folding chair on the pavement and works outdoors. He began about [nine months] before the BBC filmed him in January 2025.",
+   "credit": "Ezel unpacking his kit beside a client · Ezel Cutz, via his GoFundMe page"
+  },
+  {
+   "photo": "photos/gfm-ezel-manchester-night.jpg",
+   "pos": "50% 42%",
+   "kicker": "The stories",
+   "head": "He listens while he cuts.\n[Then he shares their stories]",
+   "body": "*Ezel* films each haircut and tells the person's story on TikTok. His videos have drawn [millions of views], BBC News reported.",
+   "credit": "Ezel with a client at night · Ezel Cutz, via his GoFundMe page"
+  },
+  {
+   "photo": "photos/gfm-ezel-mirror.jpg",
+   "pos": "50% 45%",
+   "kicker": "The mirror",
+   "head": "Then he hands them a mirror.\n[One man found a job a week later]",
+   "body": "A man named *Conno* got a haircut and found work [within a week], Ezel told The Northern Quota. He calls a haircut a tangible way to show care.",
+   "credit": "Ezel shows a client his new cut (not Conno) · Ezel Cutz, via his GoFundMe page"
+  },
+  {
+   "photo": "photos/bbc-ezel-1920.jpg",
+   "kicker": "Strangers joined in",
+   "head": "Strangers sent him money.\n[He turned it into warm coats]",
+   "body": "Two GoFundMe appeals by *Ezel* for coats, blankets, food and haircut kit have each passed [£25,000], from more than 2,700 donations.",
+   "credit": "Ezel (right) with a client · Video still, BBC News, Jan. 2025",
+   "fit": "group",
+   "top": "12%"
+  },
+  {
+   "final": true,
+   "head": "A haircut\ncan restore\n[dignity.]",
+   "size": 150,
+   "body": "Ezel says small acts of kindness \"can significantly impact someone's life.\"\n\nHis dream: free haircuts for homeless people across the UK."
+  }
+ ]
+}

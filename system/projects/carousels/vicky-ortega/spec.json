@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/cover.jpg",
+   "pos": "50% 20%",
+   "kicker": "A story of choice",
+   "head": "Her great-grandfather served the Nazis.\n[She chose to become Jewish]",
+   "body": "*Vicky Ortega* was born in Germany to a German mother and a Peruvian father. She says her family's silence about the war made her ask questions.",
+   "credit": "Frame from Fuente Latina interview · YouTube"
+  },
+  {
+   "photo": "photos/wwii-cologne-1945.jpg",
+   "pos": "0% 50%",
+   "kicker": "The beginning",
+   "head": "At eight she watched a WWII documentary.\n[Then she asked her mother a question]",
+   "body": "She says she watched it with her grandfather. A couple of years later she asked her mother what role their own family had played in the war.",
+   "credit": "Archival WWII photo, not from the documentary she watched · Cologne, 1945 · U.S. Army, public domain"
+  },
+  {
+   "photo": "photos/wehrmacht-workshop-1942.jpg",
+   "pos": "50% 4%",
+   "kicker": "The family secret",
+   "head": "Her mother told her the truth.\n[Her great-grandfather was a Nazi]",
+   "body": "*Vicky* says he was a mechanic in the Wehrmacht and his brother worked at a concentration camp. She says little is known, and most of that family has died.",
+   "credit": "German Wehrmacht soldiers in a workshop, 1942 · Bundesarchiv / Götze, CC BY-SA 3.0 de · not her relative"
+  },
+  {
+   "photo": "photos/conversion.jpg",
+   "pos": "50% 20%",
+   "kicker": "The turn",
+   "head": "She began converting to Judaism in 2025.\n[She says it felt like coming home]",
+   "body": "She says she converts for herself, not for him. Her best friend called her [no better than her great-grandfather], and coworkers went silent. Many others gave her love.",
+   "credit": "Interview frame, not from the moment described · Fuente Latina"
+  },
+  {
+   "photo": "photos/israel.jpg",
+   "pos": "50% 25%",
+   "kicker": "Today",
+   "head": "She says she feels free in Israel.\n[She can be who she is]",
+   "body": "She hopes her conversion will be accepted by Israel so she can move and serve. In Germany, she says, she was careful where she wore her Star of David.",
+   "credit": "Frame from Fuente Latina film · YouTube"
+  },
+  {
+   "final": true,
+   "head": "Her past\nwas given.\n[Her path\nis chosen.]",
+   "size": 170,
+   "body": "Her story does not change her family's past. It shows what the next generation can choose to do with it."
+  }
+ ]
+}

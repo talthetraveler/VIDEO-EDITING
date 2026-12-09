@@ -1,0 +1,288 @@
+{
+ "name": "vo-taiwan-no-plan",
+ "text": "What happens if you fly to Taiwan with no plan and no money? Well, on the first night, you might end up sleeping on the street. Almost. So I landed in Kaohsiung, a city I'd never heard of, and a mom and her daughter I'd helped on the plane drove me to the night market, which was great, right up until I needed a bed. Because it was New Year, every room left was at least a hundred dollars. So then the girl from the plane posted on her Instagram that I had nowhere to sleep, and one person answered. Her English teacher. At twelve thirty, he pulled up with snacks from 7-Eleven. So I slept on his couch, and the next morning, he drew my whole trip down the east coast on a piece of cardboard. So I followed the cardboard. In a surf town called Dulan, a video got me a tent by the sea, and then I hitchhiked a hundred miles to Hualien, where a hostel said no, but then changed its mind. And at a lantern festival near the end, I somehow ended up as staff. Taiwan. The hotels were full. The people weren't.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "Almost",
+   "text": "ALMOST",
+   "color": "white",
+   "dur": 0.9
+  },
+  {
+   "at": "a hundred dollars",
+   "text": "$100",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "twelve thirty",
+   "text": "12:30 AM",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "hundred miles",
+   "text": "100 MILES",
+   "color": "yellow",
+   "dur": 1.1
+  }
+ ],
+ "sfx": [
+  {
+   "at": "a hundred dollars",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "after": "until I needed a bed",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 5.42,
+   "dur": 3.18,
+   "why": "SYNC the problem, on the night: five hostels, all fully booked",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.2,
+     "text": "We've arrived at five hostels"
+    },
+    {
+     "t0": 1.95,
+     "t1": 3.18,
+     "text": "Everything's fully booked"
+    }
+   ]
+  },
+  {
+   "after": "snacks from 7-Eleven",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8699.MP4",
+   "in": 6.4,
+   "dur": 2.46,
+   "why": "SYNC the yes: Tal to the English teacher who answered the Instagram story at 12:30",
+   "caps": [
+    {
+     "t0": 0.3,
+     "t1": 1.2,
+     "text": "You are the nicest person"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.46,
+     "text": "I've ever met"
+    }
+   ]
+  },
+  {
+   "after": "then changed its mind",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9043.MP4",
+   "in": 1.42,
+   "dur": 5.13,
+   "why": "SYNC the turn at the Hualien hostel: from no to two nights, and her 'Yes'",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.95,
+     "text": "So you go from saying"
+    },
+    {
+     "t0": 1.95,
+     "t1": 2.6,
+     "text": "you don't want me to stay,"
+    },
+    {
+     "t0": 2.6,
+     "t1": 3.6,
+     "text": "and now I stay two nights"
+    },
+    {
+     "t0": 4.85,
+     "t1": 5.13,
+     "text": "Yes"
+    }
+   ]
+  },
+  {
+   "after": "ended up as staff",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9744.MP4",
+   "in": 4.45,
+   "dur": 4.55,
+   "why": "SYNC the payoff: handed a staff pass at the lantern festival",
+   "caps": [
+    {
+     "t0": 0.4,
+     "t1": 1.5,
+     "text": "Let's go!"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.55,
+     "text": "I'm staff now"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9014.MOV",
+   "in": 2.0,
+   "why": "hook face (flash-forward, sharp daylight): Tal on the east coast he ends up on"
+  },
+  {
+   "at": "Well, on the first night",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8698.MP4",
+   "in": 10.0,
+   "why": "Tal out on the street at night with nowhere to sleep"
+  },
+  {
+   "at": "So I landed in Kaohsiung",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8661.MP4",
+   "in": 0.5,
+   "why": "the plane window, landing"
+  },
+  {
+   "at": "and a mom and her daughter",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8669.MP4",
+   "in": 2.9,
+   "alt": [
+    {
+     "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8674.MOV",
+     "in": 7.0
+    }
+   ],
+   "why": "in the car with the mom from the plane (in 2.0 measured luma 39 and was dropped; alt is the girl at the night market)"
+  },
+  {
+   "at": "drove me to the night market",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8673.MOV",
+   "in": 1.0,
+   "why": "the Kaohsiung night market crowd"
+  },
+  {
+   "at": "right up until I needed a bed",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 4.1,
+   "why": "outside the hostel, runs continuous into the 'five hostels' line"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 5.42
+  },
+  {
+   "at": "Because it was New Year",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8676.MP4",
+   "in": 1.0,
+   "why": "the market signs and stalls on New Year, every room gone"
+  },
+  {
+   "at": "So then the girl from the plane",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8674.MOV",
+   "in": 1.0,
+   "why": "the girl from the plane, who posted the story"
+  },
+  {
+   "at": "and one person answered",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8696.MP4",
+   "in": 0.3,
+   "why": "Tal on the side of the road at night, waiting for him"
+  },
+  {
+   "at": "At twelve thirty",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8700.MP4",
+   "in": 0.3,
+   "why": "the English teacher and the 7-Eleven snacks; runs on into the sync audio"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8700.MP4",
+   "in": 3.2
+  },
+  {
+   "at": "So I slept on his couch",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8714.MP4",
+   "in": 0.0,
+   "why": "the couch in the teacher's place, bags on it"
+  },
+  {
+   "at": "on a piece of cardboard",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8704.MOV",
+   "in": 0.0,
+   "why": "the cardboard trip plan in his hand"
+  },
+  {
+   "at": "So I followed the cardboard",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9011.MOV",
+   "in": 2.0,
+   "why": "the east coast road between mountains and sea"
+  },
+  {
+   "at": "In a surf town called Dulan",
+   "clip": "A:/COPY 12/taiwan/drone/DJI_0014.MP4",
+   "in": 3.0,
+   "why": "a surfer off Dulan from the drone"
+  },
+  {
+   "at": "a video got me a tent",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8975.MP4",
+   "in": 0.3,
+   "why": "the glamping tents by the sea"
+  },
+  {
+   "at": "and then I hitchhiked",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8997.MP4",
+   "in": 3.0,
+   "why": "the driver who took him to Hualien"
+  },
+  {
+   "at": "where a hostel said no",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9040.MP4",
+   "in": 3.0,
+   "why": "the hostel owner at reception"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9043.MP4",
+   "in": 1.42
+  },
+  {
+   "at": "And at a lantern festival",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_0169.MP4",
+   "in": 0.5,
+   "why": "the giant dragon lantern over the festival crowd"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9744.MP4",
+   "in": 4.45
+  },
+  {
+   "at": "Taiwan. The hotels were full",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9323-1.MP4",
+   "in": 7.0,
+   "why": "close: Tal's face at the festival with the verdict line"
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "single story, no chapter cards: hook question over Tal's 11 pm face -> problem sync (five hostels) -> yes sync (the teacher) -> turn sync (hostel no to two nights) -> payoff sync (staff) -> verdict line on his face",
+ "notes": "Retold from the approved second-person script in v5 past tense. The lantern drone (0175) is near-black (luma 3-18) and the builder would drop it, so the hundreds-of-lanterns line is cut from the voice with the builder's cuts list (no new TTS). IMG_8693 and IMG_9048 are recorded sideways, so unused. Dropped for length: the Dulan $100 film job and the cheapest-flight-from-Vietnam detail. The teacher's face only appears in IMG_8699 (blurry night) as in the approved script.",
+ "pop_hide_caps": true,
+ "allow_short": true
+}

@@ -1,0 +1,35 @@
+{
+ "name": "interaction-albania-free-porsche",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The barter he teaches, shown end to end: he messages a car company with his work, a stranger he has never met says wait outside the airport, and he leaves in a Porsche for three days plus 400 euros. His face and live reactions are in every shot. FLAG: the laptop with the chat is skipped on purpose (phone numbers on screen); the 400 euros and 3 days are said three times in the footage; no company name shown.",
+ "title": "I messaged a company and got a free Porsche in Albania 🇦🇱",
+ "title_lines": ["I messaged a company and got", "a free Porsche in Albania"],
+ "title_options": [
+  "pov: you offer to make a video and a stranger hands you a Porsche 🇦🇱",
+  "how I got a free car for 3 days with no money",
+  "he said wait outside the airport, I have no idea who this is 🇦🇱"
+ ],
+ "post_caption": "I offered to make content. They gave me a Porsche for three days and paid me.",
+ "flag": "albania",
+ "src": {
+  "a": "A:/COPY 12/albania/gopro vlog/DJI_20250925152356_0082_D.MP4",
+  "b": "A:/COPY 12/albania/gopro vlog/DJI_20250925234641_0105_D.MP4",
+  "c": "A:/COPY 12/albania/gopro vlog/DJI_20250926001523_0108_D.MP4",
+  "d": "A:/COPY 12/albania/gopro vlog/DJI_20250926002245_0109_D.MP4"
+ },
+ "beats": [
+  {"clip": "a", "in": 0.0, "out": 7.65, "x": 0.45, "why": "hook: the result first",
+   "say": ["So that's how I got", "a free Porsche", "for the next three days", "with my best friends", "and 400 euros."]},
+  {"clip": "b", "in": 1.1, "out": 12.4, "x": 0.55, "why": "the unknown: a stranger tells him to wait outside the airport",
+   "say": ["I'm waiting for him to show up.", "He just told me to wait", "outside the airport", "and he'll come pick me up.", "I have no idea who this guy is.", "We've just been messaging on WhatsApp", "about me creating content", "for his business.", "I have no idea what to expect."]},
+  {"clip": "c", "in": 0.0, "out": 12.8, "x": 0.5, "why": "meeting the owner, checking out the car",
+   "say": ["I just met up with the owner", "of the car rental company.", "This is him.", "Hello, guys.", "We're checking out the car.", "We're going to be traveling", "throughout Albania.", "Check it out.", "We just got the Porsche."]},
+  {"clip": "d", "in": 0.0, "out": 15.75, "x": 0.45, "zoom": 1.2, "why": "ends on the payoff in his own words",
+   "say": ["Check this out right now,", "I'm in a Porsche", "that I just got by creating content", "for this guy.", "Right now we're gonna drive to the hotel", "and I just got paid 400 euros.", "That's how much I'm getting paid", "to film for this guy.", "Crazy.", "It's one of the biggest deals", "I've made in my travels."]}
+ ]
+}

@@ -1,0 +1,5 @@
+# DSnkLpnDETp - T15 "How did you afford the whole world?" > "Homelessmaxxing." (preview)
+Reference: 9.23 s, 12 shots (hook 0-2.57 s, then cuts 3.8 4.8 5.4 5.83 6.0 6.33 6.67 7.37 8.17 8.6), a woman's "how can you travel so much?!" then "i have a boyfriend in every country". Queue words used, same positions: hook line on shot 1, answer on every later shot; bold 34 px at the top (~10%), clear of faces.
+Song: not identified; reference audio baked in, full length, -14.0 LUFS (see qa), 9.23 s.
+Shots: Tal selfie in Sri Lanka (hook, 2.57 s), Cuba supermarket, a Jordan driver, Vietnam old man with tea, Sri Lanka x4 (incl. drone shots cropped), Jordan tent/dome, Vietnam meal, Cuba, Japan-style room (Sri Lanka), Jordan desert selfie.
+Flags: "Homelessmaxxing." is a template joke word from the library; Tal must OK it (it could read as a claim about being homeless). Several shots are very short. Shot 2 shows a driver, not Tal. Mixed sources, no grade. I did not run qa.py on this one beyond the audio/video length check (9.233 s each).

@@ -134,7 +134,9 @@ POST-RENDER CHECK — re-transcribing the finished audio`);
   if (words.length) {
     let acc = 0, bad = 0;
     edit.beats.forEach((b, i) => {
-      acc += (b[2] - b[1]);
+      // a slow-mo beat (push.speed < 1) lasts (out - in) / speed on screen; summing source seconds put
+      // every later cut ~1 s early per slow-mo and flagged 5 clean cuts (INST V2, 2026-11-15)
+      acc += (b[2] - b[1]) / ((b[6] && b[6].speed) || 1);
       if (i === edit.beats.length - 1) return;
       // Tolerance 0.45s: at a concatenation JOIN the transcriber blurs the tail of
       // one beat into the head of the next and places boundary words ~0.3s early.

@@ -1,0 +1,68 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/paradesi-gateway-visitors.jpg",
+   "pos": "50% 55%",
+   "kicker": "A little-known story",
+   "head": "Jews have lived in India for about 2,000 years.\n[Most people have never heard of them]",
+   "body": "India's Jewish story has four chapters: the Bene Israel, the Cochin Jews, the Baghdadi Jews and the Bnei Menashe. Each one arrived differently.",
+   "credit": "Entrance to the Paradesi Synagogue, Kochi, 2010 · Vyacheslav Argenberg, CC BY 4.0"
+  },
+  {
+   "photo": "photos/bene-israels-johnson-1855-cropped.jpg",
+   "pos": "50% 30%",
+   "kicker": "The Bene Israel",
+   "head": "The Bene Israel say their ancestors arrived by shipwreck.\n[Seven men and seven women survived]",
+   "body": "By tradition, [14 survivors] came ashore on the Konkan coast, fleeing persecution in Judea. They pressed oil but rested every Saturday, so neighbours called them Shanivar Teli, \"Saturday oil-pressers\".",
+   "credit": "Bene Israel men, 19th-century album · William Johnson, SMU Libraries, public domain"
+  },
+  {
+   "photo": "photos/paradesi-clock-tower-2025.jpg",
+   "pos": "50% 55%",
+   "kicker": "The Cochin Jews",
+   "head": "Jews in Kerala built the Paradesi Synagogue in 1568.\n[It is still in use today]",
+   "body": "Most sources date it to [1568]. It stands in Kochi's Jew Town and holds 10th-century copper plates granting privileges to Joseph Rabban, the earliest known Cochin Jew.",
+   "credit": "Clock tower of the Paradesi Synagogue, Kochi, 2025 · Oleg Yunakov, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/cochin-jews-c1900.jpg",
+   "pos": "50% 40%",
+   "kicker": "Living together",
+   "head": "Jews in India faced little hostility from their Hindu neighbours.\n[Persecution came from the Portuguese in Goa]",
+   "body": "Historians describe [relatively little antisemitism] from India's Hindu majority. The Jewish Encyclopedia photographed Cochin Jews around 1900.",
+   "credit": "Cochin Jews, c. 1901-06 · Jewish Encyclopedia, public domain",
+   "fit": "group"
+  },
+  {
+   "photo": "photos/david-sassoon-library-mumbai.jpg",
+   "pos": "50% 45%",
+   "kicker": "The Baghdadi Jews",
+   "head": "David Sassoon left Baghdad and settled in Bombay in 1832.\n[They called him the merchant prince]",
+   "body": "He had been persecuted in Baghdad. In Bombay he founded a trading firm in [1832]. Mumbai's Sassoon Docks and library carry the family name, and he built a synagogue in Byculla.",
+   "credit": "David Sassoon Library, Mumbai, 2025 (not a photo of Sassoon) · Timothy A. Gonsalves, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/magen-david-kolkata-interior.jpg",
+   "pos": "50% 45%",
+   "kicker": "Kolkata",
+   "head": "Kolkata's Magen David Synagogue opened in 1884.\n[Its stained glass still glows]",
+   "body": "Baghdadi Jews who settled in Calcutta built it in [1884]. India's Jewish population is now only a few thousand people, down from about 20,000 in 1948.",
+   "credit": "Window inside the Magen David Synagogue, Kolkata, 2018 · Kritzolina, CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/bnei-menashe-purim-carmiel.jpg",
+   "pos": "50% 45%",
+   "kicker": "The Bnei Menashe",
+   "head": "Thousands in India's northeast turned to Judaism.\n[Many now live in Israel]",
+   "body": "The Bnei Menashe of Mizoram and Manipur say they descend from the tribe of Menasseh. Scholars debate that, but about [5,000] have moved to Israel.",
+   "credit": "Bnei Menashe children at a Purim parade, Carmiel, 2007 · Jusmine, Wikimedia Commons (attribution)"
+  },
+  {
+   "final": true,
+   "head": "India's Jews\nare few.\n[Their story\nis long.]",
+   "size": 150,
+   "body": "Tens of thousands of Bene Israel now live in Israel, but the synagogues of Kochi, Mumbai and Kolkata still stand.\n\nA small community with a remarkable history."
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "_brief": "Tal 2026-11-26: his iCloud POV walk-ups in the style of his reference reels (formats/pov-walk-up.md look C).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "karaokeCase": "spoken",
+ "karaokeItalic": true,
+ "karaokeOutline": true,
+ "karaokeWords": 3,
+ "capSize": 74,
+ "capColor": [
+  252,
+  254,
+  0
+ ],
+ "capY": 0.623,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "shabbat": "Shabbat",
+  "china": "China",
+  "chinese": "Chinese",
+  "miami": "Miami",
+  "english": "English",
+  "tal": "Tal"
+ },
+ "title": "POV: ASKING STRANGERS IF I CAN\nJOIN THEIR SHABBAT DINNER 🇮🇱",
+ "titleStyle": "pill",
+ "titleSize": 46,
+ "titleY": 260,
+ "titleHold": 3.0,
+ "out": "POV_SHABBAT_RAW.mp4",
+ "beats": [
+  [
+   "local-d8e6639a540ea32c",
+   1.333,
+   8.44,
+   0.5,
+   "Hi, Shabbat Shalom. Random question. I'm looking for a place to have Shabbat dinner and I was wondering if I can join your family.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-d8e6639a540ea32c",
+   22.862,
+   24.32,
+   0.5,
+   "Let me ask my mom for a second.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-d8e6639a540ea32c",
+   33.761,
+   40.32,
+   0.5,
+   "We're here with the whole family, and we haven't been having this dinner for half a year altogether.",
+   null,
+   {
+    "nocap": true,
+    "z": [
+     1.15,
+     1.3
+    ],
+    "manual": true,
+    "x": 0.546,
+    "y": 0.379
+   }
+  ],
+  [
+   "local-d8e6639a540ea32c",
+   46.682,
+   53.829,
+   0.5,
+   "And I'm looking for a place to have Shabbat dinner with strangers tonight. Okay, you're almost welcome. Really? Yes, please join us. That easy?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-d8e6639a540ea32c",
+   64.035,
+   69.463,
+   0.5,
+   "I'm sorry to interrupt your dinner. It's good. Wow, this is amazing. You're eating with us? I would love to. Can I?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-89a15fc05bc04a59",
+   1.048,
+   9.759,
+   0.5,
+   "What do you want to eat? We have chicken, we have fish. I mean, whatever you can give me. Wow, thank you so much.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-ad15c0722a954df6",
+   0.0,
+   5.518,
+   0.5,
+   "Wait, so how many dogs do you guys have? Oh, here there are four. Four dogs? Four dogs. Wow, amazing.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-17f99107d3e77ee5",
+   1.411,
+   5.216,
+   0.5,
+   "This looks amazing. Who made it? You made it? You're the best.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-0d8ee7766adbb29d",
+   3.168,
+   14.009,
+   0.5,
+   "Wait, so do you do every Friday night, every Friday night, do you have dinner with your family? Oh, no, I live in China, dude. What do you do in China? I got 30 million followers and I manage a bunch of other- You have 30 million followers in China?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-0d8ee7766adbb29d",
+   14.72,
+   26.531,
+   0.5,
+   "What do you do there? I make content in Chinese, connecting the world to China, making them understand the world better. Also Israel, the US, Europe, anywhere, and just making sure there's a better bridge made, like content, just like you do, bro.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-0d8ee7766adbb29d",
+   26.74,
+   29.32,
+   0.5,
+   "You've seen my videos before? Yeah, of course. No way.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-0d8ee7766adbb29d",
+   29.54,
+   34.06,
+   0.5,
+   "you let me into your house i have dinner with you um honestly i wouldn't let you my mom did",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-0d8ee7766adbb29d",
+   46.349,
+   50.63,
+   0.5,
+   "it's exactly the same content maybe but in chinese you're like my english version",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-fe74ef7f26a4b682",
+   0.0,
+   3.449,
+   0.5,
+   "Thank you so much for having me. It was so nice to meet you. Real pleasure.",
+   null,
+   {
+    "nocap": true
+   }
+  ]
+ ]
+}

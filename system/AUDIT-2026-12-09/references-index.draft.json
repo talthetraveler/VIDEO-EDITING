@@ -1,0 +1,3319 @@
+{
+ "_note": "DRAFT. Only values read from existing files. style is left null where no file names one; creator comes from yt-dlp info.json. key_numbers.source says where numbers came from.",
+ "schema": [
+  "id",
+  "creator",
+  "style",
+  "format",
+  "path",
+  "has_video",
+  "catalogue_status",
+  "key_numbers"
+ ],
+ "refs": [
+  {
+   "id": "AfEV3OB5Jrk",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/AfEV3OB5Jrk",
+   "size_mb": 103.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 229
+   }
+  },
+  {
+   "id": "C-0yIm-ykQo",
+   "creator": "Jack Rosenthal",
+   "title": "Video by jackrosen6",
+   "style": null,
+   "format": [
+    "aesthetic-beat-montage.md"
+   ],
+   "path": "assets/references/C-0yIm-ykQo",
+   "size_mb": 1.0,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 58.0,
+    "shots": 11,
+    "duration_s": 10.265999794006348
+   }
+  },
+  {
+   "id": "C-AevfTo_Ma",
+   "creator": "Josh",
+   "title": "Video by joshukzz",
+   "style": null,
+   "format": [
+    "quote-then-rich-burst.md"
+   ],
+   "path": "assets/references/C-AevfTo_Ma",
+   "size_mb": 6.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 35.0,
+    "shots": 11,
+    "wpm": 259,
+    "duration_s": 8.300000190734863
+   }
+  },
+  {
+   "id": "C7o8OY9pXuE",
+   "creator": "colin",
+   "title": "Video by colinduthie",
+   "style": null,
+   "format": [
+    "name-line-then-places-burst.md",
+    "no-money-craft.md",
+    "no-money-grades.md",
+    "no-money-templates.md"
+   ],
+   "path": "assets/references/C7o8OY9pXuE",
+   "size_mb": 2.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "c7o8oy9pxue.scenes.txt",
+    "c7o8oy9pxue.shots.json",
+    "c7o8oy9pxue.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 39.0,
+    "shots": 15,
+    "duration_s": 16.933000564575195
+   }
+  },
+  {
+   "id": "C8Ijt77Mliq",
+   "creator": "Phoenix",
+   "title": "Video by phoeography",
+   "style": null,
+   "format": [
+    "portraits-of-strangers.md"
+   ],
+   "path": "assets/references/C8Ijt77Mliq",
+   "size_mb": 3.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 46.0,
+    "shots": 11,
+    "duration_s": 89.60399627685547
+   }
+  },
+  {
+   "id": "DCB2GfbsCFZ",
+   "creator": "Auré & Ysée | French Travel Couple ✈︎",
+   "title": "Video by aureandysee",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DCB2GfbsCFZ",
+   "size_mb": 2.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dcb2gfbscfz.scenes.txt",
+    "dcb2gfbscfz.shots.json",
+    "dcb2gfbscfz.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 12.119000434875488
+   }
+  },
+  {
+   "id": "DCJ9miNxCxz",
+   "creator": "Carolina  Giraldo",
+   "title": "Video by carolinagiraldov",
+   "style": null,
+   "format": [
+    "aesthetic-beat-montage.md"
+   ],
+   "path": "assets/references/DCJ9miNxCxz",
+   "size_mb": 0.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 58.0,
+    "shots": 11,
+    "duration_s": 5.5329999923706055
+   }
+  },
+  {
+   "id": "DH579seyGPO",
+   "creator": "𝐆𝐮𝐫𝐥𝐞𝐞𝐧 𝐊𝐚𝐮𝐫",
+   "title": "Video by gurleendahelay",
+   "style": null,
+   "format": [
+    "aesthetic-beat-montage.md"
+   ],
+   "path": "assets/references/DH579seyGPO",
+   "size_mb": 1.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 58.0,
+    "shots": 11,
+    "duration_s": 23.132999420166016
+   }
+  },
+  {
+   "id": "DHv-7gRt4tm",
+   "creator": "Sean Hammond",
+   "title": "Video by seanhammonds",
+   "style": null,
+   "format": [
+    "no-money-templates.md"
+   ],
+   "path": "assets/references/DHv-7gRt4tm",
+   "size_mb": 0.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 35.0,
+    "shots": 9,
+    "wpm": 259,
+    "duration_s": 20.700000762939453
+   }
+  },
+  {
+   "id": "DKfol4cvifn",
+   "creator": "Carrie ☀︎ Solo travel",
+   "title": "Video by carriemalak",
+   "style": null,
+   "format": [
+    "one-take-reveal-pan.md"
+   ],
+   "path": "assets/references/DKfol4cvifn",
+   "size_mb": 0.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 15,
+    "duration_s": 8.63599967956543
+   }
+  },
+  {
+   "id": "DPHe1svk772",
+   "creator": "Rashid Lumunye",
+   "title": "Video by rashidlumunye",
+   "style": null,
+   "format": [
+    "years-in-seconds-recap.md"
+   ],
+   "path": "assets/references/DPHe1svk772",
+   "size_mb": 2.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 37.6,
+    "shots": 31,
+    "wpm": 229,
+    "duration_s": 47.92499923706055
+   }
+  },
+  {
+   "id": "DR7WUo_iAAh",
+   "creator": "Florian Brioude",
+   "title": "Video by florianbrioude",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DR7WUo_iAAh",
+   "size_mb": 7.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dr7wuo-iaah.scenes.txt",
+    "dr7wuo-iaah.shots.json",
+    "dr7wuo-iaah.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 73.697998046875
+   }
+  },
+  {
+   "id": "DRXzUQdkpYA",
+   "creator": "Brittney | Travel & Adventure",
+   "title": "Video by the.passport.diary",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DRXzUQdkpYA",
+   "size_mb": 1.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "drxzuqdkpya.scenes.txt",
+    "drxzuqdkpya.shots.json",
+    "drxzuqdkpya.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 6.175000190734863
+   }
+  },
+  {
+   "id": "DRmsrIhDrvL",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DRmsrIhDrvL",
+   "size_mb": 1.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 17.8,
+    "duration_s": 30.2549991607666
+   }
+  },
+  {
+   "id": "DRw49dUDE2N",
+   "creator": "Danyel and Joia",
+   "title": "Video by daydreamrfilms",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DRw49dUDE2N",
+   "size_mb": 2.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "drw49dude2n.scenes.txt",
+    "drw49dude2n.shots.json",
+    "drw49dude2n.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 17.80900001525879
+   }
+  },
+  {
+   "id": "DUJUIrwkpvX",
+   "creator": "Sayan Nath",
+   "title": "Video by sayannath",
+   "style": null,
+   "format": [
+    "aesthetic-beat-montage.md"
+   ],
+   "path": "assets/references/DUJUIrwkpvX",
+   "size_mb": 6.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 58.0,
+    "shots": 11
+   }
+  },
+  {
+   "id": "DUNrX8zkTn6",
+   "creator": "ANDERSON 196 🛰️",
+   "title": "Video by 196sonhos",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DUNrX8zkTn6",
+   "size_mb": 4.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "duration_s": 75.88099670410156
+   }
+  },
+  {
+   "id": "DUthF_2j-oP",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DUthF_2j-oP",
+   "size_mb": 3.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 59.0,
+    "duration_s": 45.78799819946289
+   }
+  },
+  {
+   "id": "DV8-j_CDt0m",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DV8-j_CDt0m",
+   "size_mb": 1.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 46.7,
+    "duration_s": 21.826000213623047
+   }
+  },
+  {
+   "id": "DVEVY0biK95",
+   "creator": "TAYLOR PAUL",
+   "title": "Video by taylorjoypaul",
+   "style": null,
+   "format": [
+    "no-money-templates.md",
+    "quote-then-rich-burst.md"
+   ],
+   "path": "assets/references/DVEVY0biK95",
+   "size_mb": 3.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 15,
+    "duration_s": 20.80500030517578
+   }
+  },
+  {
+   "id": "DVRKn2sjCpi",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DVRKn2sjCpi",
+   "size_mb": 1.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 38.1,
+    "duration_s": 29.884000778198242
+   }
+  },
+  {
+   "id": "DVi6-vOCPwc",
+   "creator": "Explore With Lotta",
+   "title": "Video by explorewithlotta",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DVi6-vOCPwc",
+   "size_mb": 6.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dvi6-vocpwc.scenes.txt",
+    "dvi6-vocpwc.shots.json",
+    "dvi6-vocpwc.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 56.16600036621094
+   }
+  },
+  {
+   "id": "DWRaq9xEQfd",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DWRaq9xEQfd",
+   "size_mb": 1.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 55.4,
+    "duration_s": 37.917999267578125
+   }
+  },
+  {
+   "id": "DWWh0BmDmny",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DWWh0BmDmny",
+   "size_mb": 1.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 33.1,
+    "duration_s": 34.48099899291992
+   }
+  },
+  {
+   "id": "DWbsundjoYM",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DWbsundjoYM",
+   "size_mb": 1.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 48.5,
+    "duration_s": 35.85100173950195
+   }
+  },
+  {
+   "id": "DWg9EfWj4_l",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "ig-refs-2026-11-17.md",
+    "no-money-grades.md",
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DWg9EfWj4_l",
+   "size_mb": 2.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 53.4,
+    "duration_s": 31.46299934387207
+   }
+  },
+  {
+   "id": "DWjeCATkRig",
+   "creator": "Malakai Barclay | Evangelist & Travel Creator",
+   "title": "Video by malakai.barclay",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DWjeCATkRig",
+   "size_mb": 1.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 47.9,
+    "duration_s": 30.04599952697754
+   }
+  },
+  {
+   "id": "DX10Xrhs7cW",
+   "creator": "ANDERSON 196 🛰️",
+   "title": "Video by 196sonhos",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DX10Xrhs7cW",
+   "size_mb": 4.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 20.1,
+    "duration_s": 158.39999389648438
+   }
+  },
+  {
+   "id": "DY9xrzPoJST",
+   "creator": "Josie Stoffan",
+   "title": "Video by josiestoffan",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DY9xrzPoJST",
+   "size_mb": 3.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dy9xrzpojst.scenes.txt",
+    "dy9xrzpojst.shots.json",
+    "dy9xrzpojst.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 39.400001525878906
+   }
+  },
+  {
+   "id": "DYk_VCsshJA",
+   "creator": "Elijah",
+   "title": "Video by elijahummel",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DYk_VCsshJA",
+   "size_mb": 0.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 12.305000305175781
+   }
+  },
+  {
+   "id": "DYr9un-O66q",
+   "creator": "Peyton",
+   "title": "Video by peyton.sharkey",
+   "style": null,
+   "format": [
+    "no-money-grades.md"
+   ],
+   "path": "assets/references/DYr9un-O66q",
+   "size_mb": 1.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 26.7,
+    "duration_s": 20.246000289916992
+   }
+  },
+  {
+   "id": "DZV4abXOSrE",
+   "creator": "Hampton",
+   "title": "Video by hamptonfounders",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DZV4abXOSrE",
+   "size_mb": 5.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 35.0,
+    "shots": 45,
+    "wpm": 259,
+    "duration_s": 77.36699676513672
+   }
+  },
+  {
+   "id": "Dc_v5GuTROa",
+   "creator": "MOON🇰🇷 l Seoul Videographer",
+   "title": "Video by way2moon_",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/Dc_v5GuTROa",
+   "size_mb": 3.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 52.4,
+    "duration_s": 87.00299835205078
+   }
+  },
+  {
+   "id": "DdHYDeaRTLL",
+   "creator": "Α L Ξ X O N",
+   "title": "Video by alexoonnn",
+   "style": null,
+   "format": [
+    "cinematic-trailer.md",
+    "no-money-grades.md"
+   ],
+   "path": "assets/references/DdHYDeaRTLL",
+   "size_mb": 2.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [
+    "shots.json"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 54.0,
+    "shots": 14
+   }
+  },
+  {
+   "id": "DdOzBfCoUN1",
+   "creator": "Laurin Strele",
+   "title": "Video by laurinstrele",
+   "style": null,
+   "format": [
+    "portraits-of-strangers.md"
+   ],
+   "path": "assets/references/DdOzBfCoUN1",
+   "size_mb": 0.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 46.0,
+    "shots": 11,
+    "duration_s": 15.555000305175781
+   }
+  },
+  {
+   "id": "DeFGdNVtr97",
+   "creator": "Heyden Hansen",
+   "title": "Video by heydenhansen",
+   "style": null,
+   "format": [
+    "line-above-picture-no-plan.md",
+    "move-one-walk-montage.md"
+   ],
+   "path": "assets/references/DeFGdNVtr97",
+   "size_mb": 0.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 39.6,
+    "wpm": 184,
+    "duration_s": 15.265000343322754
+   }
+  },
+  {
+   "id": "DeRyrlPRtEo",
+   "creator": "ANDERSON 196 🛰️",
+   "title": "Video by 196sonhos",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DeRyrlPRtEo",
+   "size_mb": 3.9,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "duration_s": 80.0
+   }
+  },
+  {
+   "id": "DerKqMcIZWC",
+   "creator": "The Social Accords",
+   "title": "Video by thesocialaccords",
+   "style": null,
+   "format": [
+    "pov-kindness.md"
+   ],
+   "path": "assets/references/DerKqMcIZWC",
+   "size_mb": 42.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 16.8,
+    "shots": 42
+   }
+  },
+  {
+   "id": "DexOwL-CtJa",
+   "creator": "I’m on holiday",
+   "title": "Video by iam_on_holiday",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DexOwL-CtJa",
+   "size_mb": 5.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dexowl-ctja.scenes.txt",
+    "dexowl-ctja.shots.json",
+    "dexowl-ctja.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 66.01200103759766
+   }
+  },
+  {
+   "id": "DeyXUv9uY4k",
+   "creator": "Madie Poullet",
+   "title": "Video by madie",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/DeyXUv9uY4k",
+   "size_mb": 1.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 25.365999221801758
+   }
+  },
+  {
+   "id": "Df0i--RRLjG",
+   "creator": "Tal Dooreck Aloni",
+   "title": "Video by talthetraveler",
+   "style": null,
+   "format": [
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/Df0i--RRLjG",
+   "size_mb": 37.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "df0i-rrljg.scenes.txt",
+    "df0i-rrljg.shots.json",
+    "df0i-rrljg.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 12.5,
+    "shots": 19,
+    "duration_s": 100.5
+   }
+  },
+  {
+   "id": "DfEKzdHCNNu",
+   "creator": "Laurin Strele",
+   "title": "Video by laurinstrele",
+   "style": null,
+   "format": [
+    "portraits-of-strangers.md"
+   ],
+   "path": "assets/references/DfEKzdHCNNu",
+   "size_mb": 0.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 46.0,
+    "shots": 11,
+    "duration_s": 15.555000305175781
+   }
+  },
+  {
+   "id": "DfPAhqyKXq2",
+   "creator": "ANDERSON 196 🛰️",
+   "title": "Video by 196sonhos",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DfPAhqyKXq2",
+   "size_mb": 3.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 19.9,
+    "duration_s": 72.51399993896484
+   }
+  },
+  {
+   "id": "DfUCjrqIrTL",
+   "creator": "Towardsiran",
+   "title": "Video by towardsiran",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DfUCjrqIrTL",
+   "size_mb": 5.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "shots.json"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 38.0,
+    "shots": 14,
+    "duration_s": 78.96600341796875
+   }
+  },
+  {
+   "id": "DfUsHxmRL6f",
+   "creator": "ANDERSON 196 🛰️",
+   "title": "Video by 196sonhos",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DfUsHxmRL6f",
+   "size_mb": 2.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 45.6,
+    "duration_s": 40.83300018310547
+   }
+  },
+  {
+   "id": "DfW-5TIz2QC",
+   "creator": "MOON🇰🇷 l Seoul Videographer",
+   "title": "Video by way2moon_",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/DfW-5TIz2QC",
+   "size_mb": 4.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 40.3,
+    "duration_s": 77.45999908447266
+   }
+  },
+  {
+   "id": "DffAyPyBO4r",
+   "creator": "Juliet Simone",
+   "title": "Video by girlwhoeatsart",
+   "style": null,
+   "format": [
+    "talking-to-camera-effects.md"
+   ],
+   "path": "assets/references/DffAyPyBO4r",
+   "size_mb": 21.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dffaypybo4r.scenes.txt",
+    "dffaypybo4r.shots.json",
+    "dffaypybo4r.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 81.0,
+    "shots": 60,
+    "wpm": 214,
+    "duration_s": 94.12699890136719
+   }
+  },
+  {
+   "id": "Dfl6Fw9Mt5a",
+   "creator": "Peter Maier",
+   "title": "Video by piet_flosse",
+   "style": null,
+   "format": [
+    "country-template-reels.md"
+   ],
+   "path": "assets/references/Dfl6Fw9Mt5a",
+   "size_mb": 0.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 12,
+    "wpm": 194,
+    "duration_s": 13.373000144958496
+   }
+  },
+  {
+   "id": "E_MfrwyIqpo",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/E_MfrwyIqpo",
+   "size_mb": 28.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 39.0,
+    "wpm": 258
+   }
+  },
+  {
+   "id": "Kt4pYz0y8xY",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/Kt4pYz0y8xY",
+   "size_mb": 62.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 39.0,
+    "wpm": 241
+   }
+  },
+  {
+   "id": "Qz7yyfet7jQ",
+   "creator": "Random Acts",
+   "title": "Travelling the world in 1 minute | Move by Rick Mereki | Short Film | Random Act",
+   "style": null,
+   "format": [
+    "move-one-walk-montage.md"
+   ],
+   "path": "assets/references/Qz7yyfet7jQ",
+   "size_mb": 15.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 72
+   }
+  },
+  {
+   "id": "UB-F9a3SHiU",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/UB-F9a3SHiU",
+   "size_mb": 93.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 246
+   }
+  },
+  {
+   "id": "abrahams-daughters-c6-2026-11-25",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/abrahams-daughters-c6-2026-11-25",
+   "size_mb": 74.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "bands.npy",
+    "correction6-540.scenes.txt",
+    "correction6-540.shots.json",
+    "correction6-540.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 32,
+    "wpm": 164
+   }
+  },
+  {
+   "id": "ai-stories-2026-11-24",
+   "creator": "Marshall G",
+   "title": "Video by marshall_g07",
+   "style": null,
+   "format": [
+    "ai-story-reel.md",
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/ai-stories-2026-11-24",
+   "size_mb": 40.9,
+   "has_video": true,
+   "videos": 4,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "df0m2u6hvdk.scenes.txt",
+    "df0m2u6hvdk.shots.json",
+    "df0m2u6hvdk.shots.md",
+    "dgalmpgmz2s.scenes.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 40.0,
+    "duration_s": 179.74400329589844
+   },
+   "bundle_members": {
+    "ids": 4,
+    "catalogued": 4,
+    "cited_in_formats": 4
+   }
+  },
+  {
+   "id": "ai-story-reels",
+   "creator": "FOUNDED",
+   "title": "Video by founded",
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ai-story-reels",
+   "size_mb": 134.5,
+   "has_video": true,
+   "videos": 45,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 43.0,
+    "shots": 85,
+    "wpm": 222,
+    "duration_s": 80.33300018310547
+   },
+   "bundle_members": {
+    "ids": 41,
+    "catalogued": 21,
+    "cited_in_formats": 32
+   }
+  },
+  {
+   "id": "arno-mubin-popin-2026-12-05",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/arno-mubin-popin-2026-12-05",
+   "size_mb": 19.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 42.0,
+    "shots": 117
+   }
+  },
+  {
+   "id": "caption-classic-what-makes-you-happy",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "portraits-of-strangers.md"
+   ],
+   "path": "assets/references/caption-classic-what-makes-you-happy",
+   "size_mb": 0.2,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "caption-gold-italic-animated",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [],
+   "path": "assets/references/caption-gold-italic-animated",
+   "size_mb": 0.1,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 19.7,
+    "shots": 20,
+    "wpm": 131
+   }
+  },
+  {
+   "id": "caption-yellow-Df8FR3ro9e5",
+   "creator": "The Social Accords",
+   "title": "Video by thesocialaccords",
+   "style": null,
+   "format": [
+    "pov-meta-glasses.md",
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/caption-yellow-Df8FR3ro9e5",
+   "size_mb": 47.0,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt",
+    "df8fr3ro9e5.scenes.txt",
+    "df8fr3ro9e5.shots.json",
+    "df8fr3ro9e5.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 45.0,
+    "shots": 9,
+    "wpm": 197,
+    "duration_s": 137.16600036621094
+   }
+  },
+  {
+   "id": "cinematic-trailer-XZG1FzyB8DI",
+   "creator": "Rotten Tomatoes Classic Trailers",
+   "title": "Into the Wild (2007) Trailer #1 | Movieclips Classic Trailers",
+   "style": null,
+   "format": [
+    "cinematic-trailer.md"
+   ],
+   "path": "assets/references/cinematic-trailer-XZG1FzyB8DI",
+   "size_mb": 18.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 155
+   }
+  },
+  {
+   "id": "copy-refs-2026-11-29",
+   "creator": "Dr. Jonna Cohen. | Women. Joy. Impact. Alignment.",
+   "title": "Video by sherisesinabundance",
+   "style": null,
+   "format": [
+    "cutout-host-story.md"
+   ],
+   "path": "assets/references/copy-refs-2026-11-29",
+   "size_mb": 44.0,
+   "has_video": true,
+   "videos": 7,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt",
+    "dfmrqjyaly.scenes.txt",
+    "dfmrqjyaly.shots.json",
+    "dfmrqjyaly.shots.md"
+   ],
+   "key_numbers": {
+    "duration_s": 42.5369987487793
+   },
+   "bundle_members": {
+    "ids": 7,
+    "catalogued": 7,
+    "cited_in_formats": 3
+   }
+  },
+  {
+   "id": "creator-stack-113",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "talking-to-camera-effects.md"
+   ],
+   "path": "assets/references/creator-stack-113",
+   "size_mb": 0.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "homeless-day-tal-edit",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "pov-kindness.md"
+   ],
+   "path": "assets/references/homeless-day-tal-edit",
+   "size_mb": 52.0,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "tal-edit.scenes.txt",
+    "tal-edit.shots.json",
+    "tal-edit.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 26.0,
+    "shots": 44,
+    "wpm": 161
+   }
+  },
+  {
+   "id": "ig-2026-11-17",
+   "creator": "François Pearce",
+   "title": "Video by walkwithfran",
+   "style": null,
+   "format": [
+    "ig-refs-2026-11-17.md"
+   ],
+   "path": "assets/references/ig-2026-11-17",
+   "size_mb": 656.4,
+   "has_video": true,
+   "videos": 50,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "c-av-soicuf.scenes.txt",
+    "c-av-soicuf.shots.json",
+    "c-av-soicuf.shots.md",
+    "c-wtc14p9-0.scenes.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 6.25600004196167
+   },
+   "bundle_members": {
+    "ids": 52,
+    "catalogued": 9,
+    "cited_in_formats": 52
+   }
+  },
+  {
+   "id": "ig-2026-11-21",
+   "creator": "Carmen Pereira",
+   "title": "Video by carmenpereiraph",
+   "style": null,
+   "format": [
+    "giving-things.md",
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/ig-2026-11-21",
+   "size_mb": 39.5,
+   "has_video": true,
+   "videos": 3,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [
+    "Dfu49J7I_P2-cuts.txt",
+    "DUGKCA7jDwC-cuts.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 52.5
+   }
+  },
+  {
+   "id": "ig-2026-11-27",
+   "creator": "julia ☁️ lifestyle & travel",
+   "title": "Video by anyway.julia",
+   "style": null,
+   "format": [
+    "this-is-me-from-zero.md"
+   ],
+   "path": "assets/references/ig-2026-11-27",
+   "size_mb": 41.4,
+   "has_video": true,
+   "videos": 5,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dfedsmtguhd.scenes.txt",
+    "dfedsmtguhd.shots.json",
+    "dfedsmtguhd.shots.md",
+    "dfmbdeogolh.scenes.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 38.52000045776367
+   },
+   "bundle_members": {
+    "ids": 5,
+    "catalogued": 1,
+    "cited_in_formats": 5
+   }
+  },
+  {
+   "id": "ig-DS-Viv5jv9Z-2026-12-05",
+   "creator": "NobilMotivique™",
+   "title": "Video by nobilmotivique",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-DS-Viv5jv9Z-2026-12-05",
+   "size_mb": 18.0,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 29.0
+   }
+  },
+  {
+   "id": "ig-DaxyCl-kjV3",
+   "creator": "DiploAct",
+   "title": "Video by diplo.act",
+   "style": null,
+   "format": [
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/ig-DaxyCl-kjV3",
+   "size_mb": 5.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 29,
+    "wpm": 204,
+    "duration_s": 55.529998779296875
+   }
+  },
+  {
+   "id": "ig-Dd3wxLQttl0",
+   "creator": "Jewish Business Report",
+   "title": "Video by jewishbusinessreport",
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-Dd3wxLQttl0",
+   "size_mb": 3.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 19,
+    "wpm": 218,
+    "duration_s": 27.839000701904297
+   }
+  },
+  {
+   "id": "ig-DdDvS3ZC1gg-2026-12-05",
+   "creator": "Hex Creatives",
+   "title": "Video by hex_creatives",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DdDvS3ZC1gg-2026-12-05",
+   "size_mb": 6.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 54.0,
+    "wpm": 176
+   }
+  },
+  {
+   "id": "ig-DdbcjHet2Bo",
+   "creator": "Jewish Business Report",
+   "title": "Video by jewishbusinessreport",
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-DdbcjHet2Bo",
+   "size_mb": 3.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 19,
+    "wpm": 218,
+    "duration_s": 28.441999435424805
+   }
+  },
+  {
+   "id": "ig-Ddg_B1-gXCf-2026-12-05",
+   "creator": "Montana Tucker",
+   "title": "Video by montanatucker",
+   "style": null,
+   "format": [
+    "voiceover-broll.md"
+   ],
+   "path": "assets/references/ig-Ddg_B1-gXCf-2026-12-05",
+   "size_mb": 0.1,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 42.0,
+    "shots": 117,
+    "wpm": 195
+   }
+  },
+  {
+   "id": "ig-De9Mk8GphXi-2026-12-05",
+   "creator": "Danalyst",
+   "title": "Video by danalystt",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-De9Mk8GphXi-2026-12-05",
+   "size_mb": 19.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [
+    "loud.txt",
+    "shots.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 63,
+    "wpm": 201
+   }
+  },
+  {
+   "id": "ig-DeZAw23S31i-2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DeZAw23S31i-2026-12-05",
+   "size_mb": 1.7,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 48.0,
+    "wpm": 183
+   }
+  },
+  {
+   "id": "ig-DeoY3BsSaH--2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DeoY3BsSaH--2026-12-05",
+   "size_mb": 1.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 54.0,
+    "wpm": 176
+   }
+  },
+  {
+   "id": "ig-Dez7Jh-smFp-2026-12-05",
+   "creator": "saasflash studio",
+   "title": "Video by saasflash",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-Dez7Jh-smFp-2026-12-05",
+   "size_mb": 14.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": null
+  },
+  {
+   "id": "ig-DezNk6biQ5d",
+   "creator": "DiploAct",
+   "title": "Video by diplo.act",
+   "style": null,
+   "format": [
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/ig-DezNk6biQ5d",
+   "size_mb": 11.9,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 29,
+    "wpm": 204,
+    "duration_s": 36.928001403808594
+   }
+  },
+  {
+   "id": "ig-DfFHYOJtB9y-2026-12-05",
+   "creator": "Deploy TLV",
+   "title": "Video by deploytlv",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DfFHYOJtB9y-2026-12-05",
+   "size_mb": 6.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 20.0,
+    "wpm": 196
+   }
+  },
+  {
+   "id": "ig-DfFZ1E8ufOG-2026-12-05",
+   "creator": "FOUNDED",
+   "title": "Video by founded",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DfFZ1E8ufOG-2026-12-05",
+   "size_mb": 2.1,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 87.0,
+    "wpm": 196
+   }
+  },
+  {
+   "id": "ig-DfIkFJ-oR6S",
+   "creator": "DiploAct",
+   "title": "Video by diplo.act",
+   "style": null,
+   "format": [
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/ig-DfIkFJ-oR6S",
+   "size_mb": 6.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 29,
+    "wpm": 204,
+    "duration_s": 67.60399627685547
+   }
+  },
+  {
+   "id": "ig-DfLPQ-9kXWe",
+   "creator": "DiploAct",
+   "title": "Video by diplo.act",
+   "style": null,
+   "format": [
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/ig-DfLPQ-9kXWe",
+   "size_mb": 15.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 29,
+    "wpm": 204,
+    "duration_s": 48.91600036621094
+   }
+  },
+  {
+   "id": "ig-DfMFQO6t4B9",
+   "creator": "Deploy TLV",
+   "title": "Video by deploytlv",
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-DfMFQO6t4B9",
+   "size_mb": 3.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 28,
+    "wpm": 170,
+    "duration_s": 50.24599838256836
+   }
+  },
+  {
+   "id": "ig-DfPxxvsSp6E-2026-12-05",
+   "creator": "Business Bulls | AI",
+   "title": "Video by businessbulls.in",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DfPxxvsSp6E-2026-12-05",
+   "size_mb": 12.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 63,
+    "wpm": 183
+   }
+  },
+  {
+   "id": "ig-Dfo4Qn5Ce2t-2026-12-05",
+   "creator": "Deploy TLV",
+   "title": "Video by deploytlv",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-Dfo4Qn5Ce2t-2026-12-05",
+   "size_mb": 10.1,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 28.0,
+    "wpm": 177
+   }
+  },
+  {
+   "id": "ig-DfwmvCkydzn-2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DfwmvCkydzn-2026-12-05",
+   "size_mb": 11.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 54.0,
+    "wpm": 176
+   }
+  },
+  {
+   "id": "ig-DgGWaDZRkwD-2026-12-05",
+   "creator": "FOUNDED",
+   "title": "Video by founded",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgGWaDZRkwD-2026-12-05",
+   "size_mb": 10.2,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "loud.txt",
+    "shots.json",
+    "shots.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 67.0,
+    "shots": 88,
+    "wpm": 188
+   }
+  },
+  {
+   "id": "ig-DgK4cCHNUBT-2026-11-25",
+   "creator": "Builders of the Middle East",
+   "title": "Video by buildersofmideast",
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-DgK4cCHNUBT-2026-11-25",
+   "size_mb": 17.4,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 32,
+    "wpm": 164,
+    "duration_s": 48.64400100708008
+   }
+  },
+  {
+   "id": "ig-DgKb-8QySub-2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgKb-8QySub-2026-12-05",
+   "size_mb": 1.7,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 56.0,
+    "wpm": 183
+   }
+  },
+  {
+   "id": "ig-DgLqSBnuVA5-2026-12-05",
+   "creator": "BoltMotivation™",
+   "title": "Video by bolt.motivation",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/ig-DgLqSBnuVA5-2026-12-05",
+   "size_mb": 27.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 24.0,
+    "wpm": 200
+   }
+  },
+  {
+   "id": "ig-DgS9LxSiwSI-2026-12-05",
+   "creator": "USVC",
+   "title": "Video by usvchq",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgS9LxSiwSI-2026-12-05",
+   "size_mb": 11.0,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 73.0,
+    "shots": 51,
+    "wpm": 266
+   }
+  },
+  {
+   "id": "ig-DgXGYZGyTVH-2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgXGYZGyTVH-2026-12-05",
+   "size_mb": 1.9,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 73.0,
+    "wpm": 219
+   }
+  },
+  {
+   "id": "ig-DgaoGGrx6Z1-2026-12-05",
+   "creator": "Deploy TLV",
+   "title": "Video by deploytlv",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgaoGGrx6Z1-2026-12-05",
+   "size_mb": 6.9,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "audio.txt",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 58.0,
+    "wpm": 165
+   }
+  },
+  {
+   "id": "ig-DgfgxCjNsPx-2026-12-05",
+   "creator": "Business Bulls | AI",
+   "title": "",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgfgxCjNsPx-2026-12-05",
+   "size_mb": 3.6,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "loud.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 45.0,
+    "wpm": 195
+   }
+  },
+  {
+   "id": "ig-DghtN6QtY6d-2026-12-05",
+   "creator": "Obsession",
+   "title": "Video by theobsession",
+   "style": null,
+   "format": [
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DghtN6QtY6d-2026-12-05",
+   "size_mb": 15.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 73.0,
+    "shots": 51,
+    "wpm": 266
+   }
+  },
+  {
+   "id": "ig-DgiZ-6vJgw3-2026-12-05",
+   "creator": "wandora",
+   "title": "",
+   "style": null,
+   "format": [
+    "IMPLEMENTATION-AUDIT.md",
+    "ai-explainer.md"
+   ],
+   "path": "assets/references/ig-DgiZ-6vJgw3-2026-12-05",
+   "size_mb": 11.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "loud.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 45.0,
+    "wpm": 195
+   }
+  },
+  {
+   "id": "instagram-harvest",
+   "creator": "Aija Mayrock",
+   "title": "Video by aija",
+   "style": null,
+   "format": [
+    "erez-fast-cut.md",
+    "no-money-recipes.md",
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/instagram-harvest",
+   "size_mb": 1305.0,
+   "has_video": true,
+   "videos": 62,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "ddkkqfbmxyq.scenes.txt",
+    "ddkkqfbmxyq.shots.json",
+    "ddkkqfbmxyq.shots.md",
+    "ddr6p4wik-n.scenes.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 79.04000091552734
+   },
+   "bundle_members": {
+    "ids": 61,
+    "catalogued": 6,
+    "cited_in_formats": 9
+   }
+  },
+  {
+   "id": "jewishbusinessreport-carousel",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "accords-story-carousel.md"
+   ],
+   "path": "assets/references/jewishbusinessreport-carousel",
+   "size_mb": 1.5,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "nas-daily",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "nas-explainer.md"
+   ],
+   "path": "assets/references/nas-daily",
+   "size_mb": 43.3,
+   "has_video": true,
+   "videos": 2,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 85
+   }
+  },
+  {
+   "id": "openart-prompts-2026-11-24",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [],
+   "path": "assets/references/openart-prompts-2026-11-24",
+   "size_mb": 0.0,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "NO",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "podcast-edit-refs-2026-11-26",
+   "creator": "Tapos | Video Editor",
+   "title": "Video by tapos.patikar",
+   "style": null,
+   "format": [
+    "podcast-clip.md",
+    "podcast-rulebook.md"
+   ],
+   "path": "assets/references/podcast-edit-refs-2026-11-26",
+   "size_mb": 52.1,
+   "has_video": true,
+   "videos": 10,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [
+    "De9cuYlCJ6Y.bands.json",
+    "DfmfGigjoCd.bands.json",
+    "DgFRzvOBNxI.bands.json",
+    "DTK_xqoD4Q7.bands.json"
+   ],
+   "key_numbers": {
+    "duration_s": 20.607999801635742
+   },
+   "bundle_members": {
+    "ids": 9,
+    "catalogued": 1,
+    "cited_in_formats": 0
+   }
+  },
+  {
+   "id": "podcast-level-refs-2026-11-26",
+   "creator": "Chris Griffin",
+   "title": "Video by morechrisgriffin",
+   "style": null,
+   "format": [
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/podcast-level-refs-2026-11-26",
+   "size_mb": 29.3,
+   "has_video": true,
+   "videos": 3,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "r1_bands.npy",
+    "df9yw4ijqez.scenes.txt",
+    "df9yw4ijqez.shots.json",
+    "df9yw4ijqez.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 228,
+    "duration_s": 60.369998931884766
+   }
+  },
+  {
+   "id": "podcast-refs-2026-11-23",
+   "creator": "Being Jewish | World’s №1 Jewish Podcast",
+   "title": "Video by beingjewishpodcast",
+   "style": null,
+   "format": [
+    "ai-story-reel.md",
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/podcast-refs-2026-11-23",
+   "size_mb": 302.7,
+   "has_video": true,
+   "videos": 25,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "df2gsgbq7x8.scenes.txt",
+    "df2gsgbq7x8.shots.json",
+    "df2gsgbq7x8.shots.md",
+    "df5intfpoua.scenes.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 120.02200317382812
+   },
+   "bundle_members": {
+    "ids": 29,
+    "catalogued": 16,
+    "cited_in_formats": 5
+   }
+  },
+  {
+   "id": "pov-DeXlBu5R0Tu",
+   "creator": "Tal Dooreck Aloni",
+   "title": "Video by talthetraveler",
+   "style": null,
+   "format": [
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/pov-DeXlBu5R0Tu",
+   "size_mb": 51.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt",
+    "dexlbu5r0tu.scenes.txt",
+    "dexlbu5r0tu.shots.json",
+    "dexlbu5r0tu.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 197,
+    "duration_s": 124.1780014038086
+   }
+  },
+  {
+   "id": "pov-DewAic1INGP",
+   "creator": "The Social Accords",
+   "title": "Video by thesocialaccords",
+   "style": null,
+   "format": [
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/pov-DewAic1INGP",
+   "size_mb": 12.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt",
+    "dewaic1ingp.scenes.txt",
+    "dewaic1ingp.shots.json",
+    "dewaic1ingp.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 228,
+    "duration_s": 77.97100067138672
+   }
+  },
+  {
+   "id": "pov-extras-2026-11-26",
+   "creator": "The Social Accords",
+   "title": "Video by thesocialaccords",
+   "style": null,
+   "format": [
+    "nas-explainer.md",
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/pov-extras-2026-11-26",
+   "size_mb": 33.6,
+   "has_video": true,
+   "videos": 3,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "df-v3xfojog.scenes.txt",
+    "df-v3xfojog.shots.json",
+    "df-v3xfojog.shots.md",
+    "dgjmhqriwef.scenes.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 19,
+    "duration_s": 82.66600036621094
+   }
+  },
+  {
+   "id": "pov-hook-ref-2026-11-26",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/pov-hook-ref-2026-11-26",
+   "size_mb": 13.7,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "hook-ref.scenes.txt",
+    "hook-ref.shots.json",
+    "hook-ref.shots.md"
+   ],
+   "key_numbers": null
+  },
+  {
+   "id": "pov-refs2-2026-11-26",
+   "creator": "Tal Dooreck Aloni",
+   "title": "Video by talthetraveler",
+   "style": null,
+   "format": [
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/pov-refs2-2026-11-26",
+   "size_mb": 131.8,
+   "has_video": true,
+   "videos": 4,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt",
+    "dagxcvrr7ib.scenes.txt",
+    "dagxcvrr7ib.shots.json",
+    "dagxcvrr7ib.shots.md"
+   ],
+   "key_numbers": {
+    "duration_s": 54.750999450683594
+   }
+  },
+  {
+   "id": "pov-zoom-emoji-pops",
+   "creator": "Talia Yoseph | Speaker & Advocate",
+   "title": "Video by itstalia___",
+   "style": null,
+   "format": [
+    "split-debate.md"
+   ],
+   "path": "assets/references/pov-zoom-emoji-pops",
+   "size_mb": 33.8,
+   "has_video": true,
+   "videos": 2,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 24.0,
+    "wpm": 200,
+    "duration_s": 97.54499816894531
+   }
+  },
+  {
+   "id": "refs-2026-11-23b",
+   "creator": "FOUNDED",
+   "title": "Video by founded",
+   "style": null,
+   "format": [
+    "ai-story-reel.md",
+    "podcast-clip.md"
+   ],
+   "path": "assets/references/refs-2026-11-23b",
+   "size_mb": 486.4,
+   "has_video": true,
+   "videos": 16,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dbdstndtcuu.scenes.txt",
+    "dbdstndtcuu.shots.json",
+    "dbdstndtcuu.shots.md",
+    "dd34vp-ufhk.scenes.txt"
+   ],
+   "key_numbers": {
+    "duration_s": 80.33300018310547
+   },
+   "bundle_members": {
+    "ids": 14,
+    "catalogued": 3,
+    "cited_in_formats": 3
+   }
+  },
+  {
+   "id": "romeo-montana-refs",
+   "creator": "Kenichi Mario",
+   "title": "Video by kenichimario",
+   "style": null,
+   "format": [
+    "kindness-test.md"
+   ],
+   "path": "assets/references/romeo-montana-refs",
+   "size_mb": 275.7,
+   "has_video": true,
+   "videos": 5,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "DgN08XZzWYM.cuts.txt",
+    "DgX9I6LJsnl.cuts.txt",
+    "DOkA3FmgMQH.cuts.txt",
+    "DRANNlKEclc.cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 32.0,
+    "shots": 14,
+    "duration_s": 124.63300323486328
+   },
+   "bundle_members": {
+    "ids": 5,
+    "catalogued": 5,
+    "cited_in_formats": 5
+   }
+  },
+  {
+   "id": "sa-birhan-all-jews-white-2026-12-05",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "nas-explainer.md"
+   ],
+   "path": "assets/references/sa-birhan-all-jews-white-2026-12-05",
+   "size_mb": 2.1,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "shots.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 188
+   }
+  },
+  {
+   "id": "sa-fabian-avi-ig-DeDBrNIosDd-2026-12-05",
+   "creator": "The Social Accords",
+   "title": "",
+   "style": null,
+   "format": [
+    "nas-explainer.md"
+   ],
+   "path": "assets/references/sa-fabian-avi-ig-DeDBrNIosDd-2026-12-05",
+   "size_mb": 0.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": null
+  },
+  {
+   "id": "sa-nissim-ig-DfXceQEiWTw-2026-12-05",
+   "creator": "The Social Accords",
+   "title": "",
+   "style": null,
+   "format": [
+    "nas-explainer.md"
+   ],
+   "path": "assets/references/sa-nissim-ig-DfXceQEiWTw-2026-12-05",
+   "size_mb": 1.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 33.0,
+    "wpm": 192
+   }
+  },
+  {
+   "id": "sheikh-musa-2026-11-24",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "ai-story-reel.md"
+   ],
+   "path": "assets/references/sheikh-musa-2026-11-24",
+   "size_mb": 0.5,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "sidequester-kit",
+   "creator": "Tab / Tal travel kit",
+   "style": "travel (private)",
+   "format": [
+    "no-money-episodes.md",
+    "no-money-templates.md",
+    "no-money-travel.md",
+    "pov-walk-up.md"
+   ],
+   "path": "assets/references/sidequester-kit",
+   "private": true,
+   "size_mb": 148.8,
+   "has_video": false,
+   "catalogue_status": "MEASURED BY TAB"
+  },
+  {
+   "id": "social-accords-frank-meeink",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "accords-story-carousel.md"
+   ],
+   "path": "assets/references/social-accords-frank-meeink",
+   "size_mb": 3.2,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 19,
+    "wpm": 218
+   }
+  },
+  {
+   "id": "storytelling-carousels-2026-11-23",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "accords-story-carousel.md"
+   ],
+   "path": "assets/references/storytelling-carousels-2026-11-23",
+   "size_mb": 1.2,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "shots": 19,
+    "wpm": 218
+   }
+  },
+  {
+   "id": "tab-finished",
+   "creator": "אורי לירון | נווד במשרה מלאה | Uri Liron",
+   "title": "Video by uri_liron",
+   "style": null,
+   "format": [
+    "no-money-interaction.md",
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/tab-finished",
+   "size_mb": 327.3,
+   "has_video": true,
+   "videos": 13,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "shots.json",
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 43.0,
+    "shots": 58
+   }
+  },
+  {
+   "id": "tal-nvidia-israel-2026-12-05",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "nas-explainer.md"
+   ],
+   "path": "assets/references/tal-nvidia-israel-2026-12-05",
+   "size_mb": 0.5,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "cuts.txt"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 27.0,
+    "wpm": 200
+   }
+  },
+  {
+   "id": "tal-own-reels",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [],
+   "path": "assets/references/tal-own-reels",
+   "size_mb": 671.5,
+   "has_video": true,
+   "videos": 27,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "stats.json",
+    "stats.json",
+    "stats.json",
+    "stats.json"
+   ],
+   "key_numbers": {
+    "source": "stats.json",
+    "duration_s": 179,
+    "cuts_per_min": 25.1,
+    "avg_shot_s": 2.36,
+    "band": "FAST (many people — the cut IS the structure)"
+   },
+   "bundle_members": {
+    "ids": 26,
+    "catalogued": 17,
+    "cited_in_formats": 6
+   }
+  },
+  {
+   "id": "tal-own-vo-DT77olYDAJI",
+   "creator": "Tal Dooreck Aloni",
+   "title": "Video by talthetraveler",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/tal-own-vo-DT77olYDAJI",
+   "size_mb": 48.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "dt77olydaji.scenes.txt",
+    "dt77olydaji.shots.json",
+    "dt77olydaji.shots.md"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 81.0,
+    "shots": 52,
+    "duration_s": 38.26599884033203
+   }
+  },
+  {
+   "id": "tal-viral",
+   "creator": "Nolan Saumure",
+   "title": "Video by sealontour",
+   "style": null,
+   "format": [
+    "no-money-interaction.md",
+    "pov-meta-glasses.md"
+   ],
+   "path": "assets/references/tal-viral",
+   "size_mb": 100.0,
+   "has_video": true,
+   "videos": 16,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null,
+   "bundle_members": {
+    "ids": 16,
+    "catalogued": 0,
+    "cited_in_formats": 14
+   }
+  },
+  {
+   "id": "tal-viral-2026-11-29",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "no-money-interaction.md",
+    "pov-meta-glasses.md"
+   ],
+   "path": "assets/references/tal-viral-2026-11-29",
+   "size_mb": 184.3,
+   "has_video": true,
+   "videos": 3,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "tiktok-aidan-7693943349891304717",
+   "creator": "aidan.cottar",
+   "title": "My dream is to see all 7 wonders of the world in 1 years time #fyp #t...",
+   "style": null,
+   "format": [],
+   "path": "assets/references/tiktok-aidan-7693943349891304717",
+   "size_mb": 2.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "tt-7693943349891304717.scenes.txt",
+    "tt-7693943349891304717.shots.json",
+    "tt-7693943349891304717.shots.md"
+   ],
+   "key_numbers": {
+    "duration_s": 15
+   }
+  },
+  {
+   "id": "title-card-jamaica-ghana-2026-11-20",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [],
+   "path": "assets/references/title-card-jamaica-ghana-2026-11-20",
+   "size_mb": 5.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 45.0,
+    "shots": 9
+   }
+  },
+  {
+   "id": "video-carousel-builders-mideast",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "accords-story-carousel.md"
+   ],
+   "path": "assets/references/video-carousel-builders-mideast",
+   "size_mb": 0.8,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "NO",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": null
+  },
+  {
+   "id": "vimeo-462366773",
+   "creator": "Flo Nick",
+   "title": "I AM | a travel short film",
+   "style": null,
+   "format": [
+    "cinematic-trailer.md"
+   ],
+   "path": "assets/references/vimeo-462366773",
+   "size_mb": 30.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 146,
+    "duration_s": 93
+   }
+  },
+  {
+   "id": "voiceover-broll-drive-2026-09-28",
+   "creator": null,
+   "title": null,
+   "style": null,
+   "format": [
+    "kindness-test.md",
+    "voiceover-broll.md"
+   ],
+   "path": "assets/references/voiceover-broll-drive-2026-09-28",
+   "size_mb": 1251.4,
+   "has_video": true,
+   "videos": 5,
+   "catalogue_status": "MENTIONED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 41.0
+   }
+  },
+  {
+   "id": "youtube-longform",
+   "creator": "Drew Binsky",
+   "title": "Visiting the Tribe that EATS HUMANS (Papua Island)",
+   "style": null,
+   "format": [],
+   "path": "assets/references/youtube-longform",
+   "size_mb": 1.3,
+   "has_video": false,
+   "videos": 0,
+   "catalogue_status": "NO",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "duration_s": 1478
+   }
+  },
+  {
+   "id": "yt-0e3GPea1Tyg",
+   "creator": "MrBeast",
+   "title": "$456,000 Squid Game In Real Life!",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-0e3GPea1Tyg",
+   "size_mb": 25.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 32.4,
+    "shots": 31,
+    "wpm": 160,
+    "duration_s": 1541
+   }
+  },
+  {
+   "id": "yt-5A_4_k1nwzk",
+   "creator": "Nas Daily",
+   "title": "This Guy Will Never Die!",
+   "style": null,
+   "format": [
+    "cinematic-trailer.md"
+   ],
+   "path": "assets/references/yt-5A_4_k1nwzk",
+   "size_mb": 30.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "wpm": 146,
+    "duration_s": 73
+   }
+  },
+  {
+   "id": "yt-DhquWR68ARU",
+   "creator": "Drew Binsky SHORTS",
+   "title": "The TRUTH about NORTH KOREA",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-DhquWR68ARU",
+   "size_mb": 5.5,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 41.0,
+    "duration_s": 57
+   }
+  },
+  {
+   "id": "yt-Eg16loquTyk",
+   "creator": "Drew Binsky",
+   "title": "The World’s Craziest Bread Makers 🍞 #shorts",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-Eg16loquTyk",
+   "size_mb": 5.8,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "shots.json"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 55.2,
+    "duration_s": 28
+   }
+  },
+  {
+   "id": "yt-XNfhCDX_aQE",
+   "creator": "Nas Daily",
+   "title": "He never eats after 12 pm",
+   "style": null,
+   "format": [
+    "narrated-stranger-story.md"
+   ],
+   "path": "assets/references/yt-XNfhCDX_aQE",
+   "size_mb": 25.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 19.7,
+    "shots": 20,
+    "wpm": 131,
+    "duration_s": 58
+   }
+  },
+  {
+   "id": "yt-YlvcFJOE-OE",
+   "creator": "MrBeast",
+   "title": "Giving iPhones Instead Of Candy on Halloween",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-YlvcFJOE-OE",
+   "size_mb": 4.3,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": false,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 50.0,
+    "shots": 31,
+    "duration_s": 40
+   }
+  },
+  {
+   "id": "yt-cnmS5H2Lwiw",
+   "creator": "Drew Binsky",
+   "title": "3 Scariest Travel Days Of My Life",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-cnmS5H2Lwiw",
+   "size_mb": 8.6,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [
+    "shots.json"
+   ],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 40.5,
+    "duration_s": 49
+   }
+  },
+  {
+   "id": "yt-fudHDyirZeY",
+   "creator": "Drew Binsky SHORTS",
+   "title": "North Korea vs. Turkmenistan",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-fudHDyirZeY",
+   "size_mb": 6.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": true,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 41.0,
+    "duration_s": 48
+   }
+  },
+  {
+   "id": "yt-jZlWScl9wS8",
+   "creator": "Jeremy Hutchins",
+   "title": "I Tried 6 Levels of Waterparks!",
+   "style": null,
+   "format": [
+    "no-money-voiceover.md"
+   ],
+   "path": "assets/references/yt-jZlWScl9wS8",
+   "size_mb": 28.2,
+   "has_video": true,
+   "videos": 1,
+   "catalogue_status": "MEASURED",
+   "has_contact_sheet": false,
+   "has_transcript": true,
+   "measure_files": [],
+   "key_numbers": {
+    "source": "references.md text, regex-extracted (verify)",
+    "cuts_per_min": 39.6,
+    "wpm": 184,
+    "duration_s": 1552
+   }
+  }
+ ]
+}

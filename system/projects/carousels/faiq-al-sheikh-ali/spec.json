@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/faiq-alarabiya-frame.jpg",
+   "pos": "50% 25%",
+   "kicker": "Naming a wrong",
+   "head": "Iraq expelled its Jews.\n[He said it was wrong]",
+   "body": "*Faiq al-Sheikh Ali*, a former Iraqi MP who fled Saddam's Iraq in 1991, told Al Arabiya in 2026: \"We took them, deported them.\"",
+   "credit": "Frame from Al Arabiya interview, April 2026 · via i24NEWS"
+  },
+  {
+   "photo": "photos/baghdad-great-synagogue.jpg",
+   "pos": "50% 40%",
+   "kicker": "Before 1950",
+   "head": "Iraq was home to\n[about 150,000 Jews]",
+   "body": "Before 1950 they prayed in synagogues like this one in Baghdad, seen in an early 20th-century photo.",
+   "credit": "Archival photo, early 20th century · Wikimedia Commons, public domain"
+  },
+  {
+   "photo": "photos/iraqi-jews-arriving-1950.jpg",
+   "pos": "50% 35%",
+   "kicker": "1950 and 1951",
+   "head": "About 120,000 Jews\n[had to leave]",
+   "body": "After losing their citizenship and seeing their property frozen, roughly [120,000] Iraqi Jews left in 1950 and 1951.",
+   "credit": "Iraqi Jews arriving in Israel, 1950 · Hans Pinn, Wikimedia Commons (public domain)"
+  },
+  {
+   "photo": "photos/lod-airport-1951.jpg",
+   "pos": "50% 30%",
+   "kicker": "His own words",
+   "head": "\"We stole their\n[property]\"",
+   "body": "He called Iraq's Jews \"the gentlest sect in Iraq\" and said: \"They never attacked anyone.\"",
+   "credit": "Jewish immigrants from Iraq, Lod Airport, 1951 · GPO, Wikimedia Commons"
+  },
+  {
+   "final": true,
+   "head": "Name\nthe wrong.\n[Heal it.]",
+   "size": 170,
+   "body": "Honest words about the past are where healing starts."
+  }
+ ]
+}

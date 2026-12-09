@@ -1,0 +1,27 @@
+AHAVA_V2 - Premiere Pro timeline (FCP7 XML). Works in Premiere Pro 2025 / 2026, Mac or Windows.
+
+1. Download this whole folder (keep the "media" folder next to the .xml).
+2. Download the 12 original clips below from Frame.io (SOCIAL ACCORDS / SHOT IN ISRAEL / NEEDS TO BE EDITED / YEMNE WOMEN)
+   and put them INSIDE the "media" folder, with the caption PNGs.
+3. Premiere: File > Import > AHAVA_V2.xml. It opens as a sequence called AHAVA_V2 (1080x1920, 30 fps).
+4. Premiere will say media is offline (the paths were written on a Windows laptop). In "Link Media" click Locate,
+   open the media folder, pick the file it asks for, keep "Relink others automatically" ticked: every clip and caption links.
+
+Tracks: V1 = every shot at its exact in/out with the 9:16 crop (Motion > Scale/Position). V2 (+V3 for the end text) =
+the captions as transparent PNGs in the preview's look - move, retime or delete freely. A1/A2 = the original sound.
+AHAVA_V2.srt = the same captions as text, if you want Premiere's own editable captions instead (File > Import, then drag
+onto the timeline; turn V2/V3 off). Not in the XML: denoise, loudness, music, and any slow-motion or photo pop-up effects.
+
+Originals (1687 MB):
+  IMG_0304.mov  (69 MB)
+  IMG_0305.mov  (102 MB)
+  IMG_0307.mov  (396 MB)
+  IMG_0308.mov  (196 MB)
+  IMG_0311.mov  (80 MB)
+  IMG_0313.mov  (33 MB)
+  IMG_0315.mov  (52 MB)
+  IMG_0317.mov  (441 MB)
+  IMG_0320.mov  (48 MB)
+  IMG_0323.mov  (158 MB)
+  IMG_0324.mov  (79 MB)
+  IMG_0314.mov  (33 MB)

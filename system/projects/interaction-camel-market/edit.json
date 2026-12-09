@@ -1,0 +1,64 @@
+{
+ "name": "interaction-camel-market",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The picture: standing in the back of a pickup at sunset with camels to the horizon, greeting herders as they pass. Thin as an exchange, strong as a place. Tal said camels are viral.",
+ "title": "pov: you drive through a camel market in the Sahara 🇲🇷",
+ "title_lines": [
+  "pov: you drive through a",
+  "camel market in the Sahara"
+ ],
+ "title_options": [
+  "pov: you drive through a camel market in the Sahara 🇲🇷",
+  "I've never seen so many camels in my life 🇲🇷",
+  "a country I never planned on visiting 🇲🇷"
+ ],
+ "post_caption": "A country I never planned on visiting.",
+ "flag": "mauritania",
+ "src": {
+  "251": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250313_185122_00_251/VID_20250313_185122_00_251.mp4",
+  "253": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250313_185239_00_253/VID_20250313_185239_00_253.mp4"
+ },
+ "beats": [
+  {
+   "clip": "251",
+   "in": 0.0,
+   "out": 11.2,
+   "why": "driving in, greeting a herder and getting a reply",
+   "say": [
+    "I'm right now driving\nthrough the camel market",
+    "Look how many camels there are",
+    "Salam alaikum",
+    "How are you?",
+    "Alhamdulillah, Mashallah"
+   ]
+  },
+  {
+   "clip": "251",
+   "in": 20.1,
+   "out": 27.35,
+   "why": "cuts 'I'm the only white guy here' just before it",
+   "say": [
+    "This is insane, man",
+    "We're in Mauritania",
+    "A country I never\nplanned on visiting"
+   ]
+  },
+  {
+   "clip": "253",
+   "in": 0.95,
+   "out": 6.05,
+   "why": "his line, end",
+   "say": [
+    "Look how many camels there are",
+    "This is insane",
+    "I've never seen so many\ncamels in my life"
+   ]
+  }
+ ],
+ "extra": []
+}

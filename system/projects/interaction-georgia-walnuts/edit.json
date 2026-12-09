@@ -1,0 +1,78 @@
+{
+ "name": "interaction-georgia-walnuts",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "His own closing line is the reel: no shared language, total welcome. Hands-only phone footage, then his line to camera cropped to him so Karina stays out.",
+ "title": "two Georgian grandmas gave us a bag of walnuts and we don't even speak the same language",
+ "title_lines": [
+  "two Georgian grandmas gave us a bag of walnuts",
+  "and we don't even speak the same language"
+ ],
+ "title_options": [
+  "pov: two babushkas in Georgia fill your hands with walnuts",
+  "this is why I travel"
+ ],
+ "post_caption": "Like we couldn't even communicate, but they were so welcoming. And this is why I travel.",
+ "flag": "georgia",
+ "src": {
+  "9936": "A:/COPY 12/georgia/phone clips/IMG_9936.MP4",
+  "1055": "A:/COPY 12/georgia/sony clips/C1055.MP4"
+ },
+ "beats": [
+  {
+   "clip": "9936",
+   "in": 3.55,
+   "out": 11.3,
+   "layout": "fill",
+   "why": "hook: walnuts offered, 'all of them? I'll take this one' | rotated 180: Tal 2026-11-08 \"its flipped\" (his white sneakers were at the top)",
+   "say": [
+    "All of them?",
+    "I'll take this one.",
+    "Okay, okay.",
+    "Thank you."
+   ],
+   "rotate": 180
+  },
+  {
+   "clip": "9936",
+   "in": 20.4,
+   "out": 24.35,
+   "layout": "fill",
+   "why": "'I got walnuts. Oh my God.' | rotated 180: Tal 2026-11-08 \"its flipped\" (his white sneakers were at the top)",
+   "say": [
+    "I got walnuts.",
+    "Oh, my God."
+   ],
+   "rotate": 180
+  },
+  {
+   "clip": "1055",
+   "in": 0.0,
+   "out": 15.85,
+   "crop": [
+    2100,
+    2160,
+    0,
+    0
+   ],
+   "layout": "middle",
+   "why": "his line to camera, cropped to him so Karina is out of frame; ends on 'this is why I travel'",
+   "say": [
+    "Driving through the mountain range,",
+    "and then these locals",
+    "gave us a bunch of walnuts.",
+    "Two babushkas.",
+    "Like we don't even speak",
+    "the same language.",
+    "Like we couldn't even communicate,",
+    "but they were so friendly to us.",
+    "They were so welcoming.",
+    "And this is why I travel."
+   ]
+  }
+ ]
+}

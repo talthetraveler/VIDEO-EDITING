@@ -1,0 +1,6 @@
+{
+ "out": "preview.mp4", "w": 540, "h": 960,
+ "audio": {"src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DM5HTvXzZC0.mp4", "ss": 0, "dur": 10.4},
+ "segs": [{"clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4", "ss": 8.0, "dur": 10.4, "x": 0.5, "y": 0.5, "zoom": 1.0, "overlay": "overlay.png"}],
+ "stills": false
+}

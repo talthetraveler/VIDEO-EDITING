@@ -1,0 +1,114 @@
+{
+ "name": "interaction-oman-bangladesh-scooter",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The ride itself: Tal waves down traffic in Oman, a Bangladeshi man on a little scooter stops, and he rides on the back. Hook = 'I'm hitchhiking this little scooter right now' (from the end of the ride, placed first); then hail, 'where are you from', 'Bangladesh', 'taking me to the signal', thanks. FLAG: road danger (two on a scooter, no helmet on Tal); the rider is only identified by his own word 'Bangladesh'. The 'Bangladesh brother' car rides (0317/0320) are a different story and were not mixed in.",
+ "title": "hitchhiking in Oman on the back of a stranger's scooter \ud83c\uddf4\ud83c\uddf2",
+ "title_lines": [
+  "hitchhiking in Oman on the back",
+  "of a stranger's scooter"
+ ],
+ "title_options": [
+  "pov: you're hitchhiking in Oman and a Bangladeshi guy gives you a ride on his scooter \ud83c\uddf4\ud83c\uddf2",
+  "no taxi, no money, so I flagged down a scooter in Oman \ud83c\uddf4\ud83c\uddf2"
+ ],
+ "post_caption": "No taxi. Someone pick me up. Oman, day one.",
+ "flag": "oman",
+ "src": {
+  "0359": "A:/COPY 12/oman/gopro vlog/DJI_20250815114709_0359_D.MP4",
+  "0360": "A:/COPY 12/oman/gopro vlog/DJI_20250815114926_0360_D.MP4",
+  "0361": "A:/COPY 12/oman/gopro vlog/DJI_20250815114958_0361_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0360",
+   "in": 0.0,
+   "out": 3.15,
+   "why": "hook, first word on the first frame",
+   "say": [
+    "I'm hitchhiking",
+    "this little scooter right now.",
+    "Let's go."
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 29.9,
+   "out": 37.0,
+   "why": "flashback to the hail",
+   "say": [
+    "Salam, hello.",
+    "You go where?",
+    "Where you go?",
+    "I come, I come, wait.",
+    "I come, bro."
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 44.75,
+   "out": 49.3,
+   "why": "he pulls up",
+   "say": [
+    "Hello, bro.",
+    "Come on.",
+    "We go one kilometer."
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 59.3,
+   "out": 63.9,
+   "why": "on the back: 'Good driver? Where are you from?'",
+   "say": [
+    "Good driver?",
+    "Where are you from?",
+    "From where?"
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 66.5,
+   "out": 70.2,
+   "why": "the answer: Bangladesh",
+   "say": [
+    "Which country?",
+    "Bangladesh."
+   ]
+  },
+  {
+   "clip": "0359",
+   "in": 74.15,
+   "out": 76.3,
+   "why": "'Bangladesh man, very good taxi'",
+   "say": [
+    "Bangladesh man,",
+    "very good taxi."
+   ]
+  },
+  {
+   "clip": "0360",
+   "in": 11.5,
+   "out": 13.55,
+   "why": "'This guy is taking me to the signal'",
+   "say": [
+    "This guy is taking me",
+    "to the signal."
+   ]
+  },
+  {
+   "clip": "0361",
+   "in": 0.6,
+   "out": 3.6,
+   "why": "warmest second",
+   "say": [
+    "Thank you, bro,",
+    "have a good day."
+   ]
+  }
+ ]
+}

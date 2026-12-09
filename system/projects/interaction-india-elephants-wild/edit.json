@@ -1,0 +1,130 @@
+{
+ "title": "wild elephants walked right up to our jeep in India 🇮🇳",
+ "title_lines": [
+  "wild elephants walked right",
+  "up to our jeep in India"
+ ],
+ "title_options": [
+  "pov: you ask for a tiger on an Indian safari and get a herd of elephants 🇮🇳",
+  "we went looking for a tiger and found elephants 🇮🇳"
+ ],
+ "post_caption": "We asked for a tiger.",
+ "flag": "india",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0453": "A:/COPY 12/India/sony clips/C0453.MP4",
+  "0454": "A:/COPY 12/India/sony clips/C0454.MP4",
+  "0455": "A:/COPY 12/India/sony clips/C0455.MP4",
+  "0456": "A:/COPY 12/India/sony clips/C0456.MP4",
+  "tmp": "A:/COPY 12/India/360 reframmed/temp_video_1699182796672.mp4"
+ },
+ "why_this_one": "the night-safari clips (Sony C0453-C0456) and the flattened 360 export; the dark phone clips IMG_2201-2206 are skipped as weak. temp_video is a flattened export, no raw .insv exists for it.",
+ "beats": [
+  {
+   "clip": "0453",
+   "in": 7.3,
+   "out": 17.2,
+   "why": "hook: his face in the jeep, off to find a tiger",
+   "say": [
+    "That's how we do it",
+    "Maybe we'll see",
+    "some tigers right now",
+    "Look, I don't really know",
+    "what we're gonna see",
+    "Maybe we'll see a dinosaur?",
+    "I don't know, but just",
+    "let's see what we're",
+    "about to see"
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "0455",
+   "in": 0.0,
+   "out": 3.2,
+   "x": 0.4,
+   "why": "a hillside of deer, the jeep stops",
+   "say": [
+    "Wait, wait, wait",
+    "stop, stop, stop"
+   ]
+  },
+  {
+   "clip": "0456",
+   "in": 2.0,
+   "out": 5.6,
+   "x": 0.4,
+   "why": "the deer joke",
+   "say": [
+    "Are deer dangerous",
+    "or no?",
+    "No, no, no"
+   ]
+  },
+  {
+   "clip": "0454",
+   "in": 5.2,
+   "out": 16.2,
+   "x": [
+    [
+     4.0,
+     0.38
+    ],
+    [
+     8.8,
+     0.42
+    ],
+    [
+     15.0,
+     0.45
+    ]
+   ],
+   "why": "a herd of elephants walks across right next to the jeep",
+   "say": [
+    "Oh my god!",
+    "It's okay",
+    "It's okay",
+    "Relax, relax",
+    "Oh no",
+    "Oh no"
+   ]
+  },
+  {
+   "clip": "tmp",
+   "in": 24.0,
+   "out": 29.8,
+   "x": 0.5,
+   "why": "a second angle: the elephants step toward the road",
+   "say": [
+    "Relax",
+    "Oh no, oh no",
+    "oh no, oh no"
+   ]
+  },
+  {
+   "clip": "tmp",
+   "in": 29.8,
+   "out": 34.4,
+   "x": 0.5,
+   "y": 0.62,
+   "zoom": 1.3,
+   "why": "punch-in on the elephant walking out onto the road",
+   "say": [
+    "Oh!"
+   ]
+  },
+  {
+   "clip": "tmp",
+   "in": 37.2,
+   "out": 40.4,
+   "x": 0.5,
+   "why": "ends on his laugh",
+   "say": [
+    "Oh my god, video!"
+   ]
+  }
+ ],
+ "name": "interaction-india-elephants-wild",
+ "format": "no-money-interaction"
+}

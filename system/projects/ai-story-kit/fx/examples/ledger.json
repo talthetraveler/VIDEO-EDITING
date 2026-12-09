@@ -1,0 +1,4 @@
+{"mode":"ledger","dur":4.2,"bg":"wood","title":"THE TRUCK, YEAR ONE",
+ "rows":[["Truck","$45,000"],["Registration","$2,000"],["Transport to Austin","$3,000"],["Lot and setup","$7,000"],["Legal fees","$5,000"],[],["Total truck costs","$66,000"],[],["Projected truck sales","$70,000"]],
+ "big":"+$4,000","big_label":"Projected truck profit",
+ "hl":[{"text":"$66,000","t":0.9},{"text":"$70,000","t":1.5}],"circle":{"text":"+$4,000 Projected truck profit","t":3.2,"pad":30}}

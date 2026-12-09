@@ -1,0 +1,85 @@
+{
+ "name": "interaction-india-nosleep",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "title": "no place to sleep in India at 10pm. then strangers stepped in 🇮🇳",
+ "title_lines": [
+  "no place to sleep in India at 10pm.",
+  "then strangers stepped in"
+ ],
+ "title_options": [
+  "pov: it's 10pm in a small town in India and you have nowhere to sleep 🇮🇳",
+  "I had zero plan and it all worked out 🇮🇳"
+ ],
+ "post_caption": "Zero plan. Everything just works out.",
+ "flag": "india",
+ "src": {
+  "50": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0950.MP4",
+  "51": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0951.MP4",
+  "52": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0952.MP4",
+  "70": "A:/COPY 12/India/long form content/HORIZONTAL CIPS FOR LONG FORM/DJI_0970.MP4"
+ },
+ "beats": [
+  {
+   "clip": "50",
+   "in": 9.9,
+   "out": 16.8,
+   "why": "no data, restaurant closing, no bed",
+   "say": [
+    "So now the only news is",
+    "how I'm going to find",
+    "where I'm going to sleep.",
+    "They're closing up",
+    "the restaurant right now,",
+    "so let's see."
+   ]
+  },
+  {
+   "clip": "51",
+   "in": 0.0,
+   "out": 11.8,
+   "why": "the restaurant guy takes him to a tuk-tuk and suggests a place to stay",
+   "say": [
+    "Thank you.",
+    "This guy, my brother,",
+    "he's going to take me",
+    "to the tuk-tuk",
+    "so I can get a ride to the hotel.",
+    "They just suggested me",
+    "a place to stay.",
+    "It's $2.",
+    "I don't know."
+   ]
+  },
+  {
+   "clip": "52",
+   "in": 0.0,
+   "out": 4.3,
+   "why": "thank you",
+   "say": [
+    "Thank you, my brother."
+   ]
+  },
+  {
+   "clip": "70",
+   "in": 0.0,
+   "out": 16.65,
+   "why": "warmest: a bed, zero plan, it works out",
+   "say": [
+    "And that's how you do it.",
+    "It's 11 o'clock.",
+    "I have my bed.",
+    "Yeah, that's how you do it.",
+    "I had zero plan.",
+    "I thought I was going to",
+    "sleep maybe outside,",
+    "have to go somewhere else,",
+    "and everything just works out."
+   ]
+  }
+ ]
+}

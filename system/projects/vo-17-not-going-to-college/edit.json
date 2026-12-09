@@ -1,0 +1,240 @@
+{
+ "name": "vo-17-not-going-to-college",
+ "text": "At seventeen, I wasn't going to college. I'd only ever been on luxury vacations, and I didn't even know what backpacking was. So before graduation, when everyone at my school wore the shirt of the college they were going to, I wrote GAP on mine. But my parents said it was too dangerous, too young, focus on your degree. So I sold everything I didn't need, packed two backpacks and a skateboard, and left to travel the world with no money, paying my way with my camera. But when I got to the airport, they wouldn't let me on the plane, because I was seventeen. So I asked the man behind me in line to be my legal guardian, and he said yes. A total stranger. And I know that sounds crazy, but isn't that the point? To go see it for yourself? To find out what you can do with nothing? So nearly fifty countries later, yes, I did end up in college, online, from the road.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "GAP on mine",
+   "text": "GAP",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "too dangerous",
+   "text": "TOO DANGEROUS",
+   "color": "yellow",
+   "dur": 0.8
+  },
+  {
+   "at": "focus on your degree",
+   "text": "FOCUS ON YOUR DEGREE",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "nearly fifty countries",
+   "text": "NEARLY 50 COUNTRIES",
+   "color": "yellow",
+   "dur": 1.2
+  }
+ ],
+ "inserts": [
+  {
+   "after": "from the road",
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815174710_0424_D.MP4",
+   "in": 0.0,
+   "dur": 8.6,
+   "post": 0.0,
+   "why": "the problem on camera, all of it in his words: the Wi-Fi died, a university exam in seven minutes (replaces a VO-over-his-face shot: lip flap)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.8,
+     "text": "So their Wi-Fi wasn't working"
+    },
+    {
+     "t0": 1.8,
+     "t1": 3.0,
+     "text": "so I gotta go to a different place"
+    },
+    {
+     "t0": 3.0,
+     "t1": 4.2,
+     "text": "right now with Wi-Fi"
+    },
+    {
+     "t0": 4.5,
+     "t1": 5.75,
+     "text": "I got a university exam"
+    },
+    {
+     "t0": 5.75,
+     "t1": 7.15,
+     "text": "in seven minutes"
+    },
+    {
+     "t0": 7.55,
+     "t1": 8.5,
+     "text": "Hopefully I find somewhere soon"
+    }
+   ]
+  },
+  {
+   "chain": true,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815185850_0428_D.MP4",
+   "in": 0.0,
+   "dur": 7.05,
+   "post": 0.0,
+   "why": "the resolution to camera: he made it to the exam, then back to hitchhiking (the close, his face)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.25,
+     "text": "I made it to this guesthouse"
+    },
+    {
+     "t0": 1.25,
+     "t1": 3.6,
+     "text": "to do some exam work right now"
+    },
+    {
+     "t0": 3.8,
+     "t1": 4.6,
+     "text": "Let's go"
+    },
+    {
+     "t0": 4.6,
+     "t1": 5.7,
+     "text": "Hopefully I get a 100"
+    },
+    {
+     "t0": 5.7,
+     "t1": 7.0,
+     "text": "then I gotta continue hitchhiking"
+    }
+   ]
+  }
+ ],
+ "tail": 15.85,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Greece/IPHONE CLIPS/IMG_5169.MOV",
+   "in": 0.2,
+   "x": 0.45,
+   "why": "hook: Tal at 17 with his pack"
+  },
+  {
+   "clip": "A:/COPY 12/EUROPE TRIP GRADUATION/paris.. south of france/drone/DJI_0684.MP4",
+   "in": 7.0,
+   "x": 0.38,
+   "at": "I'd only ever been",
+   "why": "luxury: the graduation-trip yacht"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0193.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "at": "and I didn't even",
+   "why": "Miami, where he's from"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/graduation video.MP4",
+   "in": 32.5,
+   "x": 0.5,
+   "at": "So before graduation",
+   "why": "his class at graduation, wide only; one continuous shot through 'I wrote GAP on mine' with a GAP pop (no photo of the shirt exists)"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0193.MP4",
+   "in": 14.0,
+   "x": 0.5,
+   "at": "But my parents said",
+   "why": "home, the parents' no"
+  },
+  {
+   "clip": "A:/COPY 12/Greece/IPHONE CLIPS/IMG_5169.JPEG",
+   "in": 0.0,
+   "x": 0.5,
+   "at": "So I sold everything",
+   "why": "the real photo: Tal at 17 with his backpack and skateboard"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0035.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "at": "and left to travel",
+   "why": "on the board, on the road"
+  },
+  {
+   "clip": "A:/COPY 12/miami/all content/DJI_0192.MP4",
+   "in": 0.3,
+   "x": 0.5,
+   "at": "But when I got",
+   "why": "Miami, the day he left (no airport footage exists)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/college-miami-london.mp4",
+   "in": 0.0,
+   "gfx": true,
+   "at": "So I asked the",
+   "why": "gfx-kit map-route: the yes paid off, Miami to London by plane (guide EP02 E: one way to London)"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0054.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "at": "And I know that",
+   "why": "arm raised on a rock, the peaks"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316072831_0509_D.mp4",
+   "in": 21.5,
+   "x": 0.5,
+   "at": "To go see it",
+   "why": "standing on the ore train"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316102259_0535_D.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "at": "To find out what",
+   "why": "the train across the Sahara"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815165925_0419_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "at": "So nearly fifty",
+   "why": "the boat back, the day of the exam"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815174710_0424_D.MP4",
+   "in": 0.0,
+   "x": 0.5
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250815185850_0428_D.MP4",
+   "in": 0.0,
+   "x": 0.55
+  }
+ ],
+ "sfx": [
+  {
+   "at": "So I asked the",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/college-miami-london.sfx.wav",
+   "off": -0.06,
+   "len": 4.85,
+   "db": -4
+  }
+ ],
+ "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+ "pop_hide_caps": true
+}

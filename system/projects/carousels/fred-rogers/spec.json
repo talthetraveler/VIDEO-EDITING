@@ -1,0 +1,68 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/fred-1988.jpg",
+   "pos": "47% 20%",
+   "kicker": "A story of kindness",
+   "head": "He won over a tough senator in minutes.\n[Mister Rogers just spoke gently]",
+   "body": "In [1969], *Fred Rogers* asked the US Senate to protect public television. He used no tricks, only a calm voice and the words of one of his songs.",
+   "credit": "Fred Rogers, 1988 · Family Communications, Inc. (public domain)"
+  },
+  {
+   "photo": "photos/fred-1951-rollins.jpg",
+   "pos": "50% 30%",
+   "kicker": "The beginning",
+   "head": "He was born in a small Pennsylvania town.\n[He studied music first]",
+   "body": "*Fred Rogers* was born in Latrobe in [1928]. He earned a music degree at Rollins College in 1951, then trained as a minister.",
+   "credit": "College yearbook photo, 1951 · Rollins College (public domain)"
+  },
+  {
+   "photo": "photos/fred-king-friday.jpg",
+   "pos": "50% 30%",
+   "kicker": "The neighborhood",
+   "head": "His church became a television set.\n[He was ordained to speak to children]",
+   "body": "Ordained in [1963], he never led a congregation. Instead he wrote and hosted all [895] episodes of *Mister Rogers' Neighborhood*, from 1968 to 2001.",
+   "credit": "Fred Rogers with King Friday XIII, undated · Public domain (Wikimedia Commons)"
+  },
+  {
+   "photo": "photos/fred-tatiana.jpg",
+   "pos": "50% 30%",
+   "kicker": "A towel and a pool",
+   "head": "He shared a wading pool with a Black neighbor.\n[It broke a color barrier]",
+   "body": "In [1969], while integrated pools were still contested, Rogers invited *François Clemmons* to cool his feet beside him, and they shared one towel.",
+   "credit": "Rogers on set with Tatiana Vedeneyeva, undated — not the 1969 pool scene · Public domain (Wikimedia Commons)"
+  },
+  {
+   "photo": "photos/fred-senate-1969.jpg",
+   "fit": "group",
+   "top": "14%",
+   "kicker": "The testimony",
+   "head": "He gave a senator goose bumps.\n[Then public TV kept its funding]",
+   "body": "President Nixon wanted to cut public broadcasting from [$20 million] to $10 million. Senator Pastore told Rogers: \"Looks like you just earned the $20 million.\"",
+   "credit": "Senate hearing, 1 May 1969 · Robert Lerner (public domain)"
+  },
+  {
+   "photo": "photos/fred-divorce-1981.jpg",
+   "pos": "70% 28%",
+   "kicker": "Hard topics",
+   "head": "He never talked down to children.\n[He tackled divorce on air]",
+   "body": "In [1981] the show ran five programs about divorce. Rogers also spoke on camera with young guests about physical disabilities.",
+   "credit": "Press photo for the 1981 \"Divorce\" series · Walt Seng (public domain)"
+  },
+  {
+   "photo": "photos/fred-medal-2002.jpg",
+   "pos": "50% 30%",
+   "kicker": "Today",
+   "head": "The country thanked him with its highest civilian honor.\n[He died the next year]",
+   "body": "President George W. Bush gave him the Presidential Medal of Freedom in [July 2002]. *Fred Rogers* died in February 2003, aged 74.",
+   "credit": "Medal of Freedom ceremony, 9 July 2002 · Paul Morse, George W. Bush Presidential Library"
+  },
+  {
+   "final": true,
+   "head": "Kindness\nis not\n[weakness.]",
+   "size": 170,
+   "body": "A quiet man changed a senator's mind and a generation of children's hearts.\n\nHe always began the same way: with a neighbor."
+  }
+ ]
+}

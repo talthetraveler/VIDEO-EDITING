@@ -1,0 +1,36 @@
+{
+ "out": "slides",
+ "DRAFT": "only 3 distinct real photos found; needs 2+ more (Commons Rutgers 2010 PD file Ishmael_Khaldi.png when rate limit clears)",
+ "slides": [
+  {
+   "photo": "photos/miami_consulate_portrait_jns.jpg",
+   "pos": "50% 12%",
+   "kicker": "A shepherd's son",
+   "head": "He herded sheep.\n[Now he's an ambassador]",
+   "body": "Born in a Bedouin tent in the Galilee, *Ishmael Khaldi* became [Israel's first Bedouin diplomat]. He says his Jewish neighbors never made him feel different.",
+   "credit": "Photo: Israeli Consulate Miami, via JNS"
+  },
+  {
+   "photo": "photos/forward_interview.jpg",
+   "pos": "50% 25%",
+   "kicker": "The beginning",
+   "head": "Born in a tent,\n[third of eleven]",
+   "body": "Raised in Khawalid, he lived in a tent until age eight, walked miles to school, and often joined his father at nearby Kibbutz Kfar Hamaccabi.",
+   "credit": "Photo: The Forward"
+  },
+  {
+   "photo": "photos/ap_portrait_israelhayom.jpg",
+   "pos": "50% 20%",
+   "kicker": "The path",
+   "head": "Failed twice.\n[Then he got in]",
+   "body": "Jewish visitors he met at the kibbutz inspired him. In 1993 he began [bringing Jewish visitors to his village]. He joined the Foreign Ministry, serving in San Francisco.",
+   "credit": "Photo: AP, via Israel Hayom"
+  },
+  {
+   "final": true,
+   "head": "Meet\nyour\n[neighbor.]",
+   "size": 170,
+   "body": "A shepherd's son says friendship made him a diplomat."
+  }
+ ]
+}

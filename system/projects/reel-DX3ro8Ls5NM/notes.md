@@ -1,0 +1,6 @@
+# DX3ro8Ls5NM - T21 family-voice line (preview)
+Reference measured (10.37 s, 720x1280, 12 shots; cuts 0.90 1.64 2.81 3.98 4.55 5.45 6.38 7.19 8.26 8.86 9.33). One caption held all reel, white bold sans, 2 lines, centred at ~24-28% height.
+Caption (queue line): "Giving my mom anxiety / instead of a college degree". Reference says "mum ... grandchild".
+Song: "Tubthumping" - Chumbawamba (per Tab's library, IG-licensed). Reference audio baked in, full length; -14.1 LUFS, TP -3.7. Preview only; in Instagram use the original audio.
+Shots (all Mauritania iron-ore train, A:/COPY 12/a. Mauritania/): 0 smile selfie w/ friend (GoPro 0568 @3.1), 1 crouch (IMG_3032), 2 night cheer (IMG_4030), 3 jump arms out (IMG_3102), 4 goggles point selfie (IMG_4139), 5 goggle selfie (IMG_4090), 6 sunset standing (IMG_4063), 7 sunset dance (IMG_4060), 8 sit (IMG_4062), 9 goggle close (IMG_4089), 10 wide arms out (DJI 0540), 11 arms out on ore (IMG_4111).
+Flags: family-voice lines need Tal's yes on the specific line (queue note). Tal is masked/goggled in most shots, like the reference. Shot 2 is dark by nature (night). Audio stream is 0.08 s shorter than video (AAC priming). Sources are the 720p iCloud proxies in places, fine at 540x960. Honesty: "college degree" is a family-style joke line, not a verified fact: Tal to approve.

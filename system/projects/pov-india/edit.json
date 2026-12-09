@@ -1,0 +1,143 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  },
+  {
+   "match": "pop shelters",
+   "to": "bomb shelters"
+  }
+ ],
+ "title": "SHE IS FROM INDIA 🇮🇳\nAND LIVES IN ISRAEL 🇮🇱",
+ "captionKeys": [
+  "India",
+  "Jew",
+  "Jewish",
+  "first",
+  "Judaism",
+  "safest",
+  "beach",
+  "beautiful",
+  "flight",
+  "different",
+  "love",
+  "humans",
+  "peace",
+  "India",
+  "Yala"
+ ],
+ "beats": [
+  [
+   "local-91080bbe9f1b8fe0",
+   1.609,
+   5.377,
+   0.5,
+   "Hey, excuse me, sorry. Where are you from? I'm from India.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   5.929,
+   9.4,
+   0.5,
+   "And what are you doing in Israel? Well, I'm a Jew from India.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   9.4,
+   11.93,
+   0.5,
+   "Wait, you are Jewish from India? Yeah.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   11.9,
+   14.79,
+   0.5,
+   "You're the first Indian Jew I've ever met. Nice to meet you. Nice to meet you too.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   14.961,
+   25.198,
+   0.5,
+   "And why do you live in Israel? Well, I decided to move here because I'm Jewish and I wanted to be close to Judaism. And it is the safest place for Jews to live in at the moment.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   36.261,
+   45.573,
+   0.5,
+   "And what's your favorite part about Israel? Well, look at the beach. That's my favorite part of Israel and the beautiful people.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   48.041,
+   56.135,
+   0.5,
+   "A lot of people, they hate Israel because they don't know the people. Right, so I would suggest they get a flight and come to Israel and experience Israel for themselves.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   85.32,
+   92.385,
+   0.5,
+   "And what I would like to tell everybody is, you know, we are as humans as everybody else. We're just humans that just need to live in peace.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   92.385,
+   101.173,
+   0.5,
+   "And you know, most people here on the beach right now just want to live. They don't want war. They don't want to raise their kids in pop shelters. They want as routine as possible.",
+   null,
+   {}
+  ],
+  [
+   "local-91080bbe9f1b8fe0",
+   103.745,
+   111.452,
+   0.5,
+   "Well, I hope I can visit you in India one day. Well, come with me. I'm hopefully flying soon. Yeah, maybe I'll come to India with you. Yala! Yala, let's go.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_INDIA_V1.mp4"
+}

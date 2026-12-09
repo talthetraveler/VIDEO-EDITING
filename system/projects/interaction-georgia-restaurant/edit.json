@@ -1,0 +1,23 @@
+{
+ "name": "interaction-georgia-restaurant",
+ "format": "no-money-interaction",
+ "why_this_one": "A refusal of his money by an owner on a video call from America, then his own best line on why he travels.",
+ "title": "pov: a restaurant in Georgia won't let you pay 🇬🇪",
+ "title_lines": ["pov: a restaurant in", "Georgia won't let you pay"],
+ "title_options": ["pov: a restaurant in Georgia won't let you pay 🇬🇪", "why is everything free for me? 🇬🇪", "It's Georgian hospitality 🇬🇪"],
+ "post_caption": "Not for the views, not for the nature, not for the passport stamp. For this.",
+ "flag": "georgia",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "2400": "A:/COPY 12/georgia/phone clips/IMG_2400.MP4",
+  "2401": "A:/COPY 12/georgia/phone clips/IMG_2401.MP4",
+  "1c4b": "A:/COPY 12/georgia/phone clips/1c4b0ea7b0e04aef971255783cecaa7f.MP4"
+ },
+ "beats": [
+  {"clip": "2400", "in": 0.0, "out": 11.9, "why": "opens on the question and the owner's face on the phone"},
+  {"clip": "2401", "in": 0.0, "out": 13.6, "why": "the answer, from a man in America: Georgian hospitality"},
+  {"clip": "1c4b", "in": 30.4, "out": 50.7, "why": "the food on the table and his line. Stops before the talk turns to the funeral"}
+ ],
+ "fix": {"um ": ""}
+}

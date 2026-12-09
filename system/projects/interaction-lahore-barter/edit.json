@@ -1,0 +1,161 @@
+{
+ "name": "interaction-lahore-barter",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "One pitch at the best rooftop restaurant in Lahore: the manager says the boss is in America, Tal offers a barter for tonight, the manager agrees, and the table fills with food. He plans to give the leftovers away.",
+ "title": "pov: you offer the best restaurant in Lahore a barter 🇵🇰",
+ "title_lines": [
+  "pov: you offer the best",
+  "restaurant in Lahore",
+  "a barter"
+ ],
+ "title_options": [
+  "pov: you offer the best restaurant in Lahore a barter 🇵🇰",
+  "from a client to the king of the restaurant 🇵🇰",
+  "You're top negotiator 🇵🇰"
+ ],
+ "post_caption": "We've gone from walking in being a client to now being like the king of the restaurant.",
+ "flag": "pakistan",
+ "src": {
+  "0770": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808214132_0770_D.MP4",
+  "0772": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808215247_0772_D.MP4",
+  "0777": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808222011_0777_D.MP4",
+  "0778": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250808222702_0778_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0770",
+   "in": 2.12,
+   "out": 9.0,
+   "zoom": 1.0,
+   "x": 0.55,
+   "y": 0.4,
+   "why": "the walk-up: the manager in the green polo, face in frame at night (frames 4-16 s). Opens on 'I was looking to speak to you'",
+   "say": [
+    "I was looking to speak to you",
+    "because I make videos for\nthe best restaurants in Pakistan.",
+    "Yes, sir. Thank you.",
+    "And I wanted to make\na video at this restaurant."
+   ]
+  },
+  {
+   "clip": "0772",
+   "in": 0.0,
+   "out": 12.3,
+   "zoom": 1.0,
+   "x": 0.75,
+   "y": 0.35,
+   "why": "the offer at the table. The manager sits to the right of frame, his knee fills the left: x pushed right. Stops on 'for free tonight'",
+   "say": [
+    "You're basically doing\nthe marketing business?",
+    "Correct, but what I'm\noffering to do tonight",
+    "is I'll film a video.",
+    "He's my video editor.",
+    "Okay, sir.",
+    "We'll film it for free tonight.",
+    "In exchange, you'll give us\nour food for free tonight"
+   ]
+  },
+  {
+   "clip": "0772",
+   "in": 22.2,
+   "out": 29.7,
+   "zoom": 1.0,
+   "x": 0.75,
+   "y": 0.35,
+   "why": "the soft no: the boss is in America. Tal answers with the barter",
+   "say": [
+    "Now currently\nhe's in America.",
+    "Correct.",
+    "But for tonight,",
+    "we'll do an exchange.",
+    "We'll do a barter"
+   ]
+  },
+  {
+   "clip": "0772",
+   "in": 33.8,
+   "out": 40.4,
+   "zoom": 1.0,
+   "x": 0.75,
+   "y": 0.35,
+   "why": "the yes. Groq's word times here are smeared (0.02 s steps), so these lines will need a hand check. The manager's words are 'I'm happy' (Groq and the iCloud copy) or 'I'm agree' (corpus): hidden, only '100%' is shown",
+   "say": [
+    "Done?",
+    "~I fully understand.",
+    "You agree?",
+    "~I'm happy. I'm happy.",
+    "~100%.",
+    "No worries."
+   ]
+  },
+  {
+   "clip": "0777",
+   "in": 0.0,
+   "out": 6.4,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "his face against the lit fort behind him",
+   "say": [
+    "It's crazy.",
+    "We've gone from walking in\nbeing a client",
+    "to now being like\nthe king of the restaurant."
+   ]
+  },
+  {
+   "clip": "0777",
+   "in": 24.2,
+   "out": 29.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "his friend's verdict, both of them laughing at the table. Stops before 'That's my go-to'",
+   "say": [
+    "And what do you think\nabout this negotiation?",
+    "You're top negotiator."
+   ]
+  },
+  {
+   "clip": "0778",
+   "in": 0.0,
+   "out": 10.1,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "the table filling with food (frames 6-18 s)",
+   "say": [
+    "Alright, I'm completely\nshocked right now.",
+    "Look how much food\nthey're bringing out for us.",
+    "This is actually crazy.",
+    "The whole table is\nfilled with food now."
+   ]
+  },
+  {
+   "clip": "0778",
+   "in": 34.2,
+   "out": 41.95,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "the warm end. Stops before 'Done? Yeah. I'm joking' (Groq only, speaker unknown, and it may undo the line). Whether the leftovers were given is not on camera",
+   "say": [
+    "All right, so we got\nall this food for free.",
+    "What we're gonna do",
+    "is we're gonna pack up\nthe leftovers",
+    "and give it to the homeless.",
+    "Yeah, 100%.",
+    "100%?",
+    "Yeah."
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0772",
+   "t0": 38.9,
+   "t1": 39.85,
+   "text": "100%."
+  }
+ ]
+}

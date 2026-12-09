@@ -1,0 +1,91 @@
+{
+ "name": "interaction-china-one-dollar-meal",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0,
+ "why_this_one": "Food scan 2026-11-11, rank 4. A night street-food stall in a small village in China (GoPro, 2025-07-31, the night he caught the train to Xi'an): the cook in the pink apron makes his dinner while he guesses her age ('50? No, no, no ... This lady is 55 years old, no'), then 'One dollar ... I love it here', and she answers 'I'm from China'. A warm, funny price reveal with the local on camera and audible. Not used: 0233 (the clearest price line, '10 Chinese dollars, which is around one US dollar', is over his night selfie at luma 36: dark, so DROPPED, never lifted; the stall part of that take is fine but carries no line), 0231 (ordering, dark first half, mostly 'Hello' and pointing), 0232 (all Mandarin, speaker unsure: 'no spicy'). Money: the meal was paid (about $1), the reel does not claim it was free. Unused by any other reel (checked every edit.json and used-clips.txt).",
+ "title": "pov: a street cook in a Chinese village makes your dinner for one dollar 🇨🇳",
+ "title_lines": [
+  "pov: a street cook in a Chinese village",
+  "makes your dinner for one dollar"
+ ],
+ "title_options": [
+  "pov: a street cook in a Chinese village makes your dinner for one dollar 🇨🇳",
+  "what one dollar gets you in China 🇨🇳",
+  "I guessed the street cook's age wrong in China 🇨🇳"
+ ],
+ "post_caption": "I love it here.",
+ "flag": "china",
+ "src": {
+  "0234": "A:/COPY 12/china/gopro vlog/DJI_20250731004126_0234_D.MP4",
+  "0235": "A:/COPY 12/china/gopro vlog/DJI_20250731004217_0235_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0234",
+   "in": 15.98,
+   "out": 33.3,
+   "x": 0.42,
+   "why": "HOOK and the funny exchange: the cook at her wok on frame 1 (luma 64), 'Wow, look at this meal they're cooking up for me', then the age guessing, 'This lady is 55 years old, no' (he can't believe it: a compliment). In at the -30 dB dip 16.01 just before 'Wow' (16.10), after the earlier '20' exchange; out in the -38 dB quiet 33.29 after 'no' (32.90), before 'Bleh, ooh' (34.32)",
+   "say": [
+    "Wow, look at this meal",
+    "they're cooking up for me",
+    "50?",
+    "No, no, no, no",
+    "You're not 50",
+    "You 50?",
+    "You 50?",
+    "No",
+    "55?",
+    "This lady is 55 years old,",
+    "no"
+   ]
+  },
+  {
+   "clip": "0235",
+   "in": 0.0,
+   "out": 12.45,
+   "x": 0.35,
+   "why": "the payoff and the close: her cooking his plate (frames 0-6, luma 86), the price, 'I love it here' on his grinning face (frames 8-10, luma 54), and her own line to end on, 'I'm from China'. Runs to the end of the clip (12.5 s). 'What one dollar gets you in China' is hand-timed: Groq heard 'One dollar gets you in China' without 'What' (not readable English), the corpus engine heard 'What $1 gets you in China', so the corpus wording is used and flagged. 'she's cooking up for me right now', 'Amazing' and 'One dollar' are hand-timed from Groq's word STARTS (its ends for 'now' and 'Amazing' are stretched over the next words, which put 'One dollar' before 'Amazing')",
+   "say": [
+    "Look at this meal",
+    "~she's cooking up for me right now",
+    "~Amazing",
+    "~One dollar",
+    "~One dollar gets you in China",
+    "I love it here",
+    "I love it",
+    "Where are you from?",
+    "I'm from China"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0235",
+   "t0": 0.76,
+   "t1": 2.42,
+   "text": "she's cooking up\nfor me right now"
+  },
+  {
+   "clip": "0235",
+   "t0": 2.46,
+   "t1": 3.56,
+   "text": "Amazing"
+  },
+  {
+   "clip": "0235",
+   "t0": 3.6,
+   "t1": 4.8,
+   "text": "One dollar"
+  },
+  {
+   "clip": "0235",
+   "t0": 5.82,
+   "t1": 7.98,
+   "text": "What one dollar\ngets you in China"
+  }
+ ]
+}

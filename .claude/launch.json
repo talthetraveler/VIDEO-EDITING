@@ -4,8 +4,20 @@
     {
       "name": "approve-page",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["system/scripts/approve-server.mjs", "--port", "4300"],
+      "runtimeArgs": [
+        "system/scripts/approve-server.mjs",
+        "--port",
+        "4300"
+      ],
       "port": 4300
+    },
+    {
+      "name": "tal-studio",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "system/studio/server.mjs"
+      ],
+      "port": 4400
     }
   ]
 }

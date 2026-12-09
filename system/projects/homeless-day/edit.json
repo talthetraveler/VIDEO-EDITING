@@ -1,0 +1,681 @@
+{
+ "_brief": "Tal 2026-11-13: Homeless Day. Frame.io share f.io/zDliNdlB = 52 picked clips from SOCIAL ACCORDS/SHOT IN ISRAEL/NEEDS TO BE EDITED/HOMELESS DAY. Tal offers strangers 1000 shekels to do a good deed; Ben the barber says leave the money, let's give a homeless man a haircut, food and clothes. Make it emotional. Captions bigger and higher. A to-camera clip of Tal ('Today is World Kindness Day...') goes after the rejections - NOT FILMED YET, slot marked in beats.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "tal",
+ "capY": 0.68,
+ "capSize": 52,
+ "out": "HOMELESS_DAY_V6_RAW.mp4",
+ "beats": [
+  [
+   "54396895-c505-4599-bb47-3762da4bd1a5",
+   1.72,
+   8.2,
+   0.5,
+   "HOOK POV cash: the ask, 'I'm good bro, thank you', then 'Will you guys do an act of kindness with me?' and no answer",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "bbe13b99-ae2d-4054-a2a7-79e2d1d30664",
+   1.06,
+   4.35,
+   0.5,
+   "cyclist: 'I don't have time'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "8b2641f3-e145-4561-9ddb-e9a6a8158edb",
+   2.2,
+   7.4,
+   0.5,
+   "the ask to Ben, cut after 'good deed together'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "8b2641f3-e145-4561-9ddb-e9a6a8158edb",
+   8.36,
+   10.0,
+   0.5,
+   "'Bro, I'm a barber. I'm on my way to work.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "8b2641f3-e145-4561-9ddb-e9a6a8158edb",
+   10.72,
+   12.27,
+   0.5,
+   "'Bro, you live once. Let's go make someone happy.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "8b2641f3-e145-4561-9ddb-e9a6a8158edb",
+   17.8,
+   20.8,
+   0.5,
+   "'Let's go give a haircut to a homeless together.' 'A haircut to a homeless?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "8b2641f3-e145-4561-9ddb-e9a6a8158edb",
+   29.9,
+   32.36,
+   0.5,
+   "'Are you serious?' 'Are you down?' 'Let's do it right now.'  -> FADE TO BLACK after",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "5dea8371-dbce-407b-8d98-7a69436a8161",
+   4.8,
+   9.62,
+   0.5,
+   "FADE IN: 'My friend and I want to give you a free haircut.' 'Are you down?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "5dea8371-dbce-407b-8d98-7a69436a8161",
+   10.6,
+   12.6,
+   0.5,
+   "no words: zoom on Ron as he lifts his head to them - the yes  -> FADE TO BLACK after",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1.8,
+     1.95
+    ],
+    "x": 0.2,
+    "y": 0.6,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "5dea8371-dbce-407b-8d98-7a69436a8161",
+   15.9,
+   18.7,
+   0.5,
+   "FADE IN: walking off with him",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "36930fb6-a6d6-4427-9793-7338d4b56474",
+   0.3,
+   2.2,
+   0.5,
+   "quick cut: the chair goes down (music starts here)",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "36930fb6-a6d6-4427-9793-7338d4b56474",
+   5.0,
+   6.9,
+   0.5,
+   "quick cut: he sits",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "2f00a711-0dc9-43d4-a297-4025a8652335",
+   1.4,
+   3.9,
+   0.5,
+   "the cape goes on",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "89bb3780-fda2-459b-8a4f-568e2fe89433",
+   0.3,
+   3.55,
+   0.5,
+   "'How many years have you been homeless?' 'Three years.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "audio": {
+     "id": "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+     "at": 3.0
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "49b10771-a94d-4c0c-86a4-652392967e6d",
+   0.5,
+   3.4,
+   0.5,
+   "Q: 'What makes you happy, Ron?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "audio": {
+     "id": "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+     "at": 10.5
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+   13.4,
+   18.55,
+   0.5,
+   "'Today? Nothing.' 'Why? Was today hard?' 'Every day is hard.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "0a09f045-c6f5-407b-8819-2624617789fa",
+   0.8,
+   2.2,
+   0.5,
+   "Q: 'How did you end up like this?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "audio": {
+     "id": "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+     "at": 28.9
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+   30.3,
+   33.15,
+   0.5,
+   "'Because of drugs.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "3d051e5f-b179-4714-b3fe-26ac0c29f188",
+   5.14,
+   6.62,
+   0.5,
+   "'Do you have a family or not?' 'No.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "3d051e5f-b179-4714-b3fe-26ac0c29f188",
+   8.18,
+   11.58,
+   0.5,
+   "'Father, mother, brothers, sisters?' 'Nothing.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "2c4d1a11-1eeb-4856-89d2-065a9c75a6a0",
+   1.5,
+   3.15,
+   0.5,
+   "Q: 'What's your dream, Ron?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "audio": {
+     "id": "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+     "at": 38.4
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "0dd7ab60-5d0d-45c5-a504-ee076679539b",
+   40.05,
+   42.5,
+   0.5,
+   "'To be clean.' 'That's your dream?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "c82b45b5-1bd9-4e05-ace1-7f8f42074cd5",
+   1.0,
+   2.45,
+   0.5,
+   "Q: 'What do you tell the young generation?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "audio": {
+     "id": "3d051e5f-b179-4714-b3fe-26ac0c29f188",
+     "at": 44.3
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "3d051e5f-b179-4714-b3fe-26ac0c29f188",
+   57.85,
+   63.05,
+   0.5,
+   "'Don't touch drugs. Not at all. Not even a little, with friends, nothing.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "48da2835-ea16-4aff-a5d3-fd78a5e07122",
+   0.4,
+   2.6,
+   0.5,
+   "Tal fills the bucket",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "aec2e3ce-7d78-4583-a016-ce113da3e881",
+   7.4,
+   10.4,
+   0.5,
+   "water poured over his head",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "c36052bd-f6fe-48e5-bf7d-f3b33d9367c5",
+   1.0,
+   3.6,
+   0.5,
+   "shampoo lather",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "0766fa0c-ed33-4104-a815-a957f2037347",
+   9.2,
+   12.95,
+   0.5,
+   "'Brother, you're going to be the most handsome man in the country'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "15d4e320-364e-4a9d-8369-d27c0f5febaa",
+   15.95,
+   20.6,
+   0.5,
+   "'Who's the person you miss most in your life?' 'My grandma.' - and nothing after (Tal)",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "237e484c-4e0b-48ee-afd6-45565ec77821",
+   1.85,
+   5.05,
+   0.5,
+   "Tal to Ben: 'What is your message to anyone watching this video?'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "237e484c-4e0b-48ee-afd6-45565ec77821",
+   8.58,
+   14.13,
+   0.5,
+   "Ben: 'There's so much hate on social media. We need to bring more good things like this. More love.'",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "37b9db16-35cb-4bc2-bef7-69b2d0535046",
+   4.2,
+   6.2,
+   0.5,
+   "Ben: 'Ron, this is my last gift, brother' (takes off his chain)",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "37b9db16-35cb-4bc2-bef7-69b2d0535046",
+   7.0,
+   11.0,
+   0.5,
+   "the chain goes on Ron",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true
+   }
+  ],
+  [
+   "3a94ceed-93c8-4fe4-ba84-34a70080a144",
+   0.6,
+   5.1,
+   0.5,
+   "END 1: his smile, no words, slow zoom in (Tal 2026-11-13)",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1.0,
+     1.22
+    ],
+    "x": 0.5,
+    "y": 0.33,
+    "nocap": true,
+    "mute": true
+   }
+  ],
+  [
+   "6f23e383-e54d-4ba5-8d57-ceb7e8d6f787",
+   0.0,
+   3.6,
+   0.5,
+   "END 2: the three of them together, no words; 'Follow our journey' text sits on this shot",
+   null,
+   {
+    "manual": true,
+    "z": [
+     1,
+     1
+    ],
+    "x": 0.5,
+    "y": 0.5,
+    "nocap": true,
+    "mute": true
+   }
+  ]
+ ],
+ "_v1": "V1 = my own order (HOMELESS_DAY_V1.mp4), built before Tal sent his own edit.",
+ "_v2": "V2 = Tal's storyline from his own edit (assets/references/homeless-day-tal-edit): Q&A intercut over haircut angles, water montage, his music (demucs no_vocals stem of his edit). Plus his notes 2026-11-13: barber holds 'I'm a barber, on my way to work' (watch), punch in on Ron, then the chair.",
+ "_captions": "V6: every beat is rendered WITHOUT captions (nocap). Captions are laid on at the stitch by projects/homeless-day/make-cues.py from the timed phrase segments (translate cache), one phrase per caption, in the style of Tal's own edit (render-caption.py style 'tal'). The builder's chunker split phrases into 2-3 word pieces and dropped quiet lines.",
+ "_v6": "V6, Tal's notes 2026-11-13 (LESSONS 214-215): his line list for Ben; black fades around the walk-up; zoom on Ron; chair as two quick muted cuts; family = 'Do you have a family? No. / Father, mother...? Nothing.'; grandma answer only; ending = Ben's social media line -> the chain -> his smile; captions in the style of his own edit (captionStyle tal). No music until he sends the track; it starts on the chair. selfie-beat.mp4 is stitched in after beat 2 by hand (concat-v6.txt).",
+ "endText": [
+  "Follow our journey as we spread",
+  "kindness and positivity"
+ ]
+}

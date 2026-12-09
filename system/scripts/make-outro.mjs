@@ -21,7 +21,10 @@ const BRAND = join(ROOT, "../assets/brand");
 const src = ["mp4", "mov", "webm", "MP4", "MOV"].map((e) => join(BRAND, `social-accords-outro.${e}`)).find(existsSync);
 if (!src) process.exit(3);
 
-const key = createHash("sha1").update(readFileSync(src)).digest("hex").slice(0, 10);
+// Tal, 2026-11-26: "new rule, the ending screens should only be one second." His 5 s file is cut to its FIRST second: the gold
+// flash and the logo landing (clear from 0.6 s). The length is part of the cache key, so the old 5 s copy is never reused.
+const SECONDS = 1.0;
+const key = createHash("sha1").update(readFileSync(src)).update(`len=${SECONDS}`).digest("hex").slice(0, 10);
 const DIR = join(ROOT, "projects/_brand");
 const out = join(DIR, `outro-${key}.mp4`);
 if (existsSync(out) && statSync(out).size > 0 && !process.argv.includes("--force")) { console.log(out); process.exit(0); }
@@ -40,6 +43,7 @@ const vf = `${tone}scale=1080:1920:force_original_aspect_ratio=decrease:flags=la
 execFileSync("ffmpeg", ["-v", "error", "-y", "-i", src,
   ...(hasAudio ? [] : ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]),
   "-map", "0:v:0", "-map", hasAudio ? "0:a:0" : "1:a", ...(hasAudio ? [] : ["-shortest"]),
+  "-t", String(SECONDS), "-af", `afade=t=out:st=${SECONDS - 0.15}:d=0.15`,
   "-vf", vf, "-c:v", "libx264", "-crf", "15", "-preset", "medium", "-color_range", "tv",
   "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]);
 for (const f of readdirSync(DIR)) if (/^outro-[0-9a-f]+\.mp4$/.test(f) && join(DIR, f) !== out) rmSync(join(DIR, f));

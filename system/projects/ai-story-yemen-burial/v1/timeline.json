@@ -1,0 +1,637 @@
+{
+"T": {
+"h1": [
+0.0,
+2.966,
+2.966
+],
+"h2": [
+2.966,
+5.921,
+5.921
+],
+"h3": [
+5.921,
+8.197,
+8.197
+],
+"h4": [
+8.197,
+9.462,
+9.462
+],
+"h5": [
+9.462,
+11.192,
+11.492
+],
+"n2": [
+11.492,
+19.712,
+19.962
+],
+"n3": [
+19.962,
+26.231,
+26.481
+],
+"n4": [
+26.481,
+34.655,
+34.905
+],
+"n5": [
+34.905,
+41.871,
+42.121
+],
+"b6": [
+42.121,
+50.911,
+51.161
+],
+"n7": [
+51.161,
+57.662,
+57.912
+],
+"n8": [
+57.912,
+61.442,
+61.692
+],
+"n9": [
+61.692,
+65.36,
+65.76
+],
+"end": [
+65.760498,
+68.96,
+68.96
+]
+},
+"shots": [
+[
+0.0,
+2.97,
+"yahya",
+0.1,
+"wide",
+"glow arrow:690,810,2.2,200 title:this_man_was_one_of_the|LAST_SIX_JEWS|IN_YEMEN",
+"h1"
+],
+[
+2.97,
+5.92,
+"P",
+"door_1.jpg",
+50,
+"title:no_one_was_left|TO_BURY|HIM",
+"h2"
+],
+[
+5.92,
+8.2,
+"lift",
+0.1,
+"wide",
+"title:so_his|MUSLIM|NEIGHBOURS_DID",
+"h3"
+],
+[
+8.2,
+9.46,
+"P",
+"village_3.jpg",
+50,
+"title:this_is|THE_STORY|OF",
+"h4"
+],
+[
+9.46,
+11.49,
+"yahya2",
+0.1,
+"wide",
+"bigflash title:|YAHYA|BEN_YOSEF",
+"h5"
+],
+[
+11.49,
+14.03,
+"X2",
+"paper.jpg",
+50,
+"map:YEMEN,44.2,15.4;ISRAEL,35.0,31.5@26,54,8,36",
+"n2"
+],
+[
+14.03,
+15.56,
+"P",
+"jew_2.jpg",
+40,
+"whip",
+"n2"
+],
+[
+15.56,
+17.0,
+"P",
+"synagogue_1.jpg",
+50,
+"",
+"n2"
+],
+[
+17.0,
+18.52,
+"P",
+"exodus_1.jpg",
+50,
+"",
+"n2"
+],
+[
+18.52,
+19.96,
+"X2",
+"paper.jpg",
+50,
+"count:#111111|flown_to_Israel|49|THOUSAND",
+"n2"
+],
+[
+19.96,
+21.66,
+"yahya",
+2.6,
+"wide",
+"whip",
+"n3"
+],
+[
+21.66,
+23.22,
+"P",
+"village_4.jpg",
+50,
+"",
+"n3"
+],
+[
+23.22,
+24.85,
+"P",
+"amran_1.jpg",
+50,
+"",
+"n3"
+],
+[
+24.85,
+26.48,
+"P",
+"door_2.jpg",
+40,
+"",
+"n3"
+],
+[
+26.48,
+29.01,
+"X2",
+"paper.jpg",
+50,
+"card:#111111|in_June_2024|HE_DIED",
+"n4"
+],
+[
+29.01,
+31.03,
+"P",
+"siddur_1.jpg",
+50,
+"whip",
+"n4"
+],
+[
+31.03,
+32.97,
+"P",
+"g_shawl.jpg",
+50,
+"",
+"n4"
+],
+[
+32.97,
+34.91,
+"P",
+"street_1.jpg",
+60,
+"",
+"n4"
+],
+[
+34.91,
+37.07,
+"slope",
+0.1,
+"wide",
+"whip",
+"n5"
+],
+[
+37.07,
+39.96,
+"lift",
+0.1,
+"wide",
+"",
+"n5"
+],
+[
+39.96,
+42.12,
+"crowd",
+0.1,
+"wide",
+"",
+"n5"
+],
+[
+42.12,
+51.16,
+"V",
+"b_b6_0.mp4@0",
+"wide",
+"whip",
+"b6"
+],
+[
+51.16,
+53.46,
+"P",
+"street_2.jpg",
+50,
+"whip",
+"n7"
+],
+[
+53.46,
+55.68,
+"P",
+"village_2.jpg",
+30,
+"",
+"n7"
+],
+[
+55.68,
+57.91,
+"yahya",
+4.6,
+"wide",
+"",
+"n7"
+],
+[
+57.91,
+59.8,
+"P",
+"g_window.jpg",
+50,
+"whip",
+"n8"
+],
+[
+59.8,
+61.69,
+"P",
+"g_candles.jpg",
+50,
+"",
+"n8"
+],
+[
+61.69,
+63.73,
+"hill",
+0.1,
+"wide",
+"whip",
+"n9"
+],
+[
+63.73,
+65.76,
+"P",
+"g_stones.jpg",
+50,
+"shim",
+"n9"
+],
+[
+65.76,
+68.96,
+"P",
+"highlands_1.jpg",
+50,
+"",
+"end"
+]
+],
+"caps": [
+[
+14.812000000000001,
+"In 1949,",
+"n2",
+null
+],
+[
+16.352,
+"about <span class=\"k\">forty-nine thousand</span>",
+"n2",
+16.492
+],
+[
+17.692,
+"of them",
+"n2",
+null
+],
+[
+18.042,
+"were flown",
+"n2",
+null
+],
+[
+20.041999999999998,
+"Yahya <span class=\"k\">stayed.</span>",
+"n3",
+20.382
+],
+[
+21.022,
+"He lived in Madar,",
+"n3",
+null
+],
+[
+22.362,
+"a small village",
+"n3",
+null
+],
+[
+23.002,
+"north of <span class=\"k\">Sana&rsquo;a,</span>",
+"n3",
+23.522
+],
+[
+24.122,
+"and he would not",
+"n3",
+null
+],
+[
+24.942,
+"leave <span class=\"k\">his home.</span>",
+"n3",
+25.201999999999998
+],
+[
+29.481,
+"There were",
+"n4",
+null
+],
+[
+29.841,
+"not enough Jews",
+"n4",
+null
+],
+[
+30.581000000000003,
+"left in Yemen",
+"n4",
+null
+],
+[
+31.341,
+"to <span class=\"k\">bury him,</span>",
+"n4",
+31.581000000000003
+],
+[
+32.061,
+"or to say",
+"n4",
+null
+],
+[
+33.161,
+"the mourner&rsquo;s <span class=\"k\">prayer.</span>",
+"n4",
+33.701
+],
+[
+34.925000000000004,
+"So the men",
+"n5",
+null
+],
+[
+35.425000000000004,
+"of his village",
+"n5",
+null
+],
+[
+35.945,
+"<span class=\"k\">came.</span>",
+"n5",
+35.945
+],
+[
+36.295,
+"They wrapped him",
+"n5",
+null
+],
+[
+37.385,
+"in a Jewish",
+"n5",
+null
+],
+[
+37.985,
+"<span class=\"k\">prayer shawl,</span>",
+"n5",
+37.985
+],
+[
+38.605000000000004,
+"and carried him",
+"n5",
+null
+],
+[
+39.685,
+"up the hill",
+"n5",
+null
+],
+[
+40.225,
+"to <span class=\"k\">his grave.</span>",
+"n5",
+40.405
+],
+[
+42.121,
+"The men",
+"b6",
+null
+],
+[
+42.601,
+"of his village,",
+"b6",
+null
+],
+[
+45.561,
+"<span class=\"k\">non-Jews,</span>",
+"b6",
+45.561
+],
+[
+45.911,
+"carrying his body",
+"b6",
+null
+],
+[
+47.281000000000006,
+"wrapped in",
+"b6",
+null
+],
+[
+47.821000000000005,
+"a prayer shawl,",
+"b6",
+null
+],
+[
+48.17100000000001,
+"and giving him",
+"b6",
+null
+],
+[
+49.601,
+"a <span class=\"k\">respectful burial.</span>",
+"b6",
+49.801
+],
+[
+51.161,
+"One man",
+"n7",
+null
+],
+[
+51.661,
+"from the area",
+"n7",
+null
+],
+[
+52.321,
+"told reporters:",
+"n7",
+null
+],
+[
+53.741,
+"Yahya was <span class=\"k\">beloved</span>",
+"n7",
+54.361000000000004
+],
+[
+54.721000000000004,
+"by his village.",
+"n7",
+null
+],
+[
+56.081,
+"He was",
+"n7",
+null
+],
+[
+56.431000000000004,
+"a <span class=\"k\">good man.</span>",
+"n7",
+56.461
+],
+[
+57.952,
+"A year later,",
+"n8",
+null
+],
+[
+58.592,
+"his wife,",
+"n8",
+null
+],
+[
+59.172,
+"<span class=\"k\">Badra,</span>",
+"n8",
+59.172
+],
+[
+59.592,
+"reached <span class=\"k\">Israel.</span>",
+"n8",
+60.172
+],
+[
+61.712,
+"This story is proof",
+"n9",
+null
+],
+[
+62.652,
+"that a good neighbour",
+"n9",
+null
+],
+[
+63.412,
+"never asks",
+"n9",
+null
+],
+[
+64.172,
+"what you <span class=\"k\">believe.</span>",
+"n9",
+64.512
+]
+],
+"DUR": 68.96
+}

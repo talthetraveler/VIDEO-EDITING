@@ -1,0 +1,45 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/keffiyeh_earlier.jpg",
+   "pos": "50% 40%",
+   "kicker": "A story of changing minds",
+   "head": "She was a pro-Palestine activist at Stanford.\n[Then she started asking questions]",
+   "body": "*Taryn Thomas* marched, chanted and wore a keffiyeh. Then she went to see things for herself, and lost friends for saying what she found.",
+   "credit": "Her own earlier photo · via The Telegraph",
+   "fit": "group",
+   "top": "10%"
+  },
+  {
+   "photo": "photos/fp_interview.jpg",
+   "pos": "50% 30%",
+   "kicker": "The beginning",
+   "head": "She joined the protests\n[after October 7]",
+   "body": "Her activism began at the 2020 racial-justice marches. After October 7 she joined Stanford's first encampment. She says she [barely saw] the attack on Israeli civilians.",
+   "credit": "Interview still · The Free Press"
+  },
+  {
+   "photo": "photos/jpost_nova_ambassador_1280.jpg",
+   "pos": "50% 30%",
+   "kicker": "The first crack",
+   "head": "A Nova exhibit\n[changed what she saw]",
+   "body": "In Los Angeles she saw objects from the festival and heard a gunman's recorded call home. She says she knew the state's sins, [not its people].",
+   "credit": "Official portrait, courtesy · The Jerusalem Post"
+  },
+  {
+   "photo": "photos/jerusalem.jpg",
+   "pos": "50% 25%",
+   "kicker": "Seeing for herself",
+   "head": "She went to Israel\n[to see it for herself]",
+   "body": "She stayed with a Druze family and met Rami, a Palestinian guide. Today *Taryn* speaks about Black-Jewish solidarity and is a [Nova exhibition ambassador].",
+   "credit": "Jerusalem, later photograph · supplied"
+  },
+  {
+   "final": true,
+   "head": "She lost friends.\n[She spoke up anyway.]",
+   "size": 140,
+   "body": "She still wants Palestinians to be free. She says supporting that never required erasing October 7."
+  }
+ ]
+}

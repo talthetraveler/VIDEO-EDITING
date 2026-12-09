@@ -1,0 +1,164 @@
+{
+ "slides": [
+  {
+   "words": {
+    "img": "iran/P2_tehran_keshavarz_blvd_2022_CCBYSA.jpg",
+    "fy": 0.5,
+    "dark": 0.7,
+    "size": 74,
+    "lines": [
+     [
+      "Under the shadow of the Islamic regime,",
+      250
+     ],
+     [
+      "Iranian women",
+      640
+     ],
+     [
+      "are not just fighting for their rights.",
+      1040
+     ]
+    ]
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p18.jpg",
+    "fy": 0.3,
+    "text": "my mom keeps calling to check where I am"
+   },
+   "bottom": {
+    "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+    "fy": 0.35,
+    "name": "Nika Shakarami, 16",
+    "text": "She went to a protest and never came home. Her family learned she was dead ten days later.",
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "fy": 0.3,
+    "text": "I don't feel like going to rehearsal"
+   },
+   "bottom": {
+    "img": "iran/K2_sarina_esmailzadeh_16_FAIRUSE.jpg",
+    "fy": 0.35,
+    "name": "Sarina Esmailzadeh, 16",
+    "text": "Died from baton blows by security forces at a protest.",
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p05.jpg",
+    "fy": 0.3,
+    "text": "I don't feel like going out tonight"
+   },
+   "bottom": {
+    "img": "iran/K3_hadis_najafi_FAIRUSE.png",
+    "fy": 0.35,
+    "name": "Hadis Najafi",
+    "text": "She went out to protest. She was shot with birdshot in Karaj.",
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p09.jpg",
+    "fy": 0.3,
+    "text": "I'll call my mom back later",
+    "tpos": "top"
+   },
+   "bottom": {
+    "img": "iran/K4_minoo_majidi_62_FAIRUSE.jpg",
+    "fy": 0.35,
+    "name": "Minoo Majidi, 62",
+    "text": "Killed at a protest in Kermanshah.",
+    "fit": true,
+    "maxs": 2.0
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p14.jpeg",
+    "fy": 0.3,
+    "text": "my dad is so overprotective"
+   },
+   "bottom": {
+    "img": "iran/F1_hana_face.jpg",
+    "fy": 0.35,
+    "name": "Hana Rakan, 16",
+    "text": "Shot in the head by her own father while she slept.",
+    "fit": true
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p22.webp",
+    "fy": 0.3,
+    "text": "I can't wait to see my mom this weekend"
+   },
+   "bottom": {
+    "img": "iran/F2_aylar_face.jpg",
+    "fy": 0.35,
+    "name": "Aylar Zaherpour, 12",
+    "text": "Shot by her father with a hunting rifle for contacting her mother.",
+    "fit": true
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p21.jpg",
+    "fy": 0.3,
+    "text": "I need to get my nails done",
+    "fit": true
+   },
+   "bottom": {
+    "img": "iran/F3_fatemeh_face.jpg",
+    "fy": 0.35,
+    "name": "Fatemeh Soltani, 18",
+    "text": "Stabbed by her father at the nail salon where she worked.",
+    "fit": true
+   }
+  },
+  {
+   "message": {
+    "img": "tal/19_group_black.webp",
+    "fx": 0.5,
+    "fy": 0.35,
+    "lines": [
+     "To the women of Iran:",
+     "I see you. I haven’t forgotten you.",
+     "I won’t stop using my voice for you.",
+     "You are not alone."
+    ],
+    "call": "Let’s fight all forms of hatred together, and use social media to spread good.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo.png"
+   }
+  },
+  {
+   "words": {
+    "img": "iran/01_mahsa_amini_grave_saqqez_CCBYSA.jpg",
+    "fy": 0.5,
+    "dark": 0.45,
+    "size": 70,
+    "lines": [
+     [
+      "They are fighting for their lives.",
+      110
+     ]
+    ],
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+    "logow": 620,
+    "logoy": 330,
+    "call": "Let’s start using social media for good.",
+    "cally": 1180
+   }
+  }
+ ]
+}

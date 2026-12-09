@@ -1,0 +1,43 @@
+{
+ "name": "sleep-free-hotel-rejections",
+ "format": "no-money-interaction",
+ "reference": "Dc4Sxp1KlwV (section N of formats/ig-refs-2026-11-17.md)",
+ "why_this_one": "Tal's note on Dc4Sxp1KlwV: 'Can I sleep for free at this hotel by exchanging a video, here we go. Then boom, a bunch of rejection shots, and then yes.' Opens at a hotel in Ecuador in his own words, a fast run of real no's from six countries (live sound), then back at the same Ecuador hotel: the staff say room and breakfast, and he is in the room.",
+ "title": "Can I sleep for free at this hotel by exchanging a video?",
+ "title_lines": ["Can I sleep for free", "at this hotel by", "exchanging a video?"],
+ "title_options": ["Can I sleep for free at this hotel by exchanging a video?", "pov: every hotel says no, then one says yes"],
+ "post_caption": "Got my place to stay tonight. That's how you do it.",
+ "flag": "none",
+ "title_hold": 4.4,
+ "src": {
+  "6535": "A:/COPY 12/Ecuador/iphone clips/IMG_6535.MP4",
+  "0325": "A:/COPY 12/oman/gopro vlog/DJI_20250815100248_0325_D.MP4",
+  "9039": "A:/COPY 12/taiwan/iphone clips/IMG_9039.MP4",
+  "0206": "A:/COPY 12/china/gopro vlog/DJI_20250730212134_0206_D.MP4",
+  "2360": "A:/COPY 12/a mongolia/gopro vlogf/GX012360.MP4",
+  "8690": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+  "7290": "A:/COPY 12/Turkey/iphone clips/IMG_7290.MP4",
+  "6539": "A:/COPY 12/Ecuador/iphone clips/IMG_6539.MP4",
+  "6540": "A:/COPY 12/Ecuador/iphone clips/IMG_6540.MP4"
+ },
+ "beats": [
+  {"clip": "6535", "in": 3.58, "out": 8.0, "why": "Ecuador, 2024-06-24: his face at the hotel he is about to ask, the question in his own words under the title. Starts on 'I want to see' (the first 3 s point at a car)",
+   "say": ["I want to see if I can", "make them a video", "and stay for free.", "Let's see what I can do."]},
+  {"clip": "0325", "in": 5.84, "out": 8.6, "why": "Oman, 2025-08-15: the first no of the montage, his face outside the coffee shop. Out before 'Now I'm on to the next place'",
+   "say": ["Alright, got my", "first rejection."]},
+  {"clip": "9039", "in": 3.1, "out": 5.8, "why": "Taiwan: a hostel owner saying no to his face, sharp. Out before 'But you have room available?'",
+   "say": ["We are not really interested", "in this moment."]},
+  {"clip": "0206", "in": 0.42, "out": 2.66, "why": "China, 2025-07-30: hotel lobby, backpack on: 'this hotel said no'",
+   "say": ["So this hotel said no."]},
+  {"clip": "2360", "in": 0.64, "out": 4.18, "why": "Mongolia: walking out of a hotel hallway",
+   "say": ["Alright, they said no,", "so now we gotta go", "to the next place."]},
+  {"clip": "8690", "in": 5.62, "out": 8.8, "why": "Taiwan: five hostels, all full. Out before 'This one is available' (that hostel's story is not this reel)",
+   "say": ["We've arrived at five hostels.", "Everything has been fully booked."]},
+  {"clip": "7290", "in": 14.04, "out": 17.9, "why": "Turkey, 10 pm, backpack on: the low point. No reason for the no's is given (PRIVATE-RULES: Turkey rejections only without their reason)",
+   "say": ["So far, every single one", "has said no."]},
+  {"clip": "6539", "in": 21.3, "out": 23.42, "why": "back at the Ecuador hotel: the staff member says room and breakfast, he says perfect. The turn",
+   "say": ["Room and breakfast.", "And breakfast, perfect."]},
+  {"clip": "6540", "in": 0.0, "out": 5.75, "why": "the yes and the room: peace sign in the room he got. Ends on 'Let's go', before 'Follow to learn more'",
+   "say": ["Got my place to stay tonight.", "I'm sleeping here,", "and I'm getting paid $70.", "That's how you do it.", "Let's go."]}
+ ]
+}

@@ -1,0 +1,111 @@
+diff --git a/scripts/build.mjs b/scripts/build.mjs
+index bedfce3..4c2a34f 100644
+--- a/scripts/build.mjs
++++ b/scripts/build.mjs
+@@ -518,7 +518,7 @@ const platform = spec.platform || "instagram";
+ const facePath = path.join(proj, spec.face || "build/face.json");
+ const face = fs.existsSync(facePath) ? JSON.parse(fs.readFileSync(facePath, "utf8")) : null;
+ if (!face) warn.push(`no ${path.relative(proj, facePath)}: captions sit at a fixed height and may cover the face; run scripts/face_track.py first`);
+-const placer = makePlacer({ face, takes, zoom: { ...zoom, snapsEdit: snaps, pushesEdit }, TOTAL, platform, ideal: spec.captions?.y ?? 1180 });
++const placer = makePlacer({ face, takes, zoom: { ...zoom, snapsEdit: snaps, pushesEdit }, TOTAL, platform, ideal: spec.captions?.y ?? 1180, belowOnly: !!spec.captions?.belowOnly });
+ 
+ // ---------- overlays ----------
+ const CARD = { x: 60, y: spec.layout?.cardY ?? 990, w: 870 };
+diff --git a/scripts/finals.py b/scripts/finals.py
+index d9bb358..13d24bd 100644
+--- a/scripts/finals.py
++++ b/scripts/finals.py
+@@ -50,7 +50,11 @@ import argparse
+ import contextlib
+ import csv
+ import datetime as dt
+-import fcntl
++try:
++    import fcntl
++except ImportError:  # Windows
++    fcntl = None
++    import msvcrt
+ import hashlib
+ import json
+ import os
+@@ -474,16 +478,24 @@ def tracker_lock(content):
+     t0 = time.time()
+     while True:
+         try:
+-            fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
++            if fcntl:
++                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
++            else:
++                f.seek(0)
++                msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+             break
+-        except BlockingIOError:
++        except (BlockingIOError, PermissionError, OSError):
+             if time.time() - t0 > 120:
+                 raise SystemExit("TRACKER.csv is locked by another writer for 120 s")
+             time.sleep(0.5)
+     try:
+         yield
+     finally:
+-        fcntl.flock(f, fcntl.LOCK_UN)
++        if fcntl:
++            fcntl.flock(f, fcntl.LOCK_UN)
++        else:
++            f.seek(0)
++            msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+         f.close()
+ 
+ 
+diff --git a/scripts/lib/motion.mjs b/scripts/lib/motion.mjs
+index ccf86af..296e463 100644
+--- a/scripts/lib/motion.mjs
++++ b/scripts/lib/motion.mjs
+@@ -82,7 +82,7 @@ export const MOTION_CSS = (brand) => `
+   .eblock { position: absolute; left: 130px; right: 130px; text-align: center; }
+   .ebacked { background: rgba(8,8,10,.5); border-radius: 26px; padding: 10px 0 14px; }
+   .eline { display: block; font-size: ${brand.capSize}px; line-height: 1.08; letter-spacing: -1px; white-space: nowrap; }
+-  .ew { display: inline-block; margin: 0 0.13em; color: #fff; font-weight: 700; text-shadow: 0 3px 14px rgba(0,0,0,.35); }
++  .ew { display: inline-block; margin: 0 0.13em; color: ${brand.capColor || "#fff"}; font-weight: 700; text-shadow: 0 3px 14px rgba(0,0,0,.35); }
+   .etag { display: inline-block; background: ${brand.accent}; color: ${brand.onAccent || "#fff"}; font-weight: 700; border-radius: 16px; padding: 2px 18px 8px; margin-bottom: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.25); font-size: ${Math.round(brand.capSize * 0.95)}px; }
+   .ehl { position: relative; display: inline-block; margin: 0 0.13em; }
+   .ehl i { position: absolute; left: -8px; right: -8px; top: 12%; bottom: 2%; background: ${brand.accent}; transform-origin: 0 50%; }
+@@ -384,7 +384,7 @@ export function buildEditorialCaptions(words, cap, ctx, hidden) {
+         tl.push(`ft("#${lid}", { autoAlpha: 0, scale: 0.5, rotation: -16 }, { autoAlpha: 1, scale: 1, rotation: -6, duration: 0.3, ease: "back.out(1.7)" }, ${r3(t)});`);
+         return `<span class="eline"><span id="${lid}" class="etag">${esc(ln.words.map((w) => w.word.replace(/[.,!?]$/, "")).join(" "))}</span></span>`;
+       }
+-      if (li > 0 && !bl[li - 1].tag && bl[li - 1].words) tl.push(`tl.to("#eb${bi}l${li - 1} .ew:not(.eser)", { fontWeight: 300, color: "rgba(255,255,255,0.86)", duration: 0.2, ease: "power2.out" }, ${r3(ln.words[0].start - 0.03)});`);
++      if (li > 0 && !bl[li - 1].tag && bl[li - 1].words) tl.push(`tl.to("#eb${bi}l${li - 1} .ew:not(.eser)", { fontWeight: 300, opacity: 0.86, duration: 0.2, ease: "power2.out" }, ${r3(ln.words[0].start - 0.03)});`);
+       return `<span id="${lid}" class="eline">${ln.words.map((w, wi) => {
+         const wid = `${lid}w${wi}`;
+         tl.push(`ft("#${wid}", { autoAlpha: 0, y: 10, filter: "blur(10px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 0.26, ease: "power3.out" }, ${r3(w.start - 0.03)});`);
+diff --git a/scripts/lib/safezone.mjs b/scripts/lib/safezone.mjs
+index 8bc4018..dd8bd3d 100644
+--- a/scripts/lib/safezone.mjs
++++ b/scripts/lib/safezone.mjs
+@@ -23,7 +23,7 @@ export const PLATFORMS = {
+   all: { top: 220, bottom: 480, right: 150, name: "Reels + TikTok + Shorts" },
+ };
+ 
+-export function makePlacer({ face, takes, zoom, TOTAL, platform = "instagram", ideal = 1180, gap = 36, H = 1920, W = 1080 }) {
++export function makePlacer({ face, takes, zoom, TOTAL, platform = "instagram", ideal = 1180, gap = 36, H = 1920, W = 1080, belowOnly = false }) {
+   const P = PLATFORMS[platform] || PLATFORMS.instagram;
+   const safeTop = P.top, safeBottom = H - P.bottom;
+   const [ox, oy] = (zoom.origin || "50% 29%").split(/\s+/).map((v, i) => (parseFloat(v) / 100) * (i ? H : W));
+@@ -100,11 +100,16 @@ export function makePlacer({ face, takes, zoom, TOTAL, platform = "instagram", i
+       else if (top - gap - safeTop >= h * 0.7) { opts["above-compact"] = safeTop; scaleFor["above-compact"] = (top - gap - safeTop) / h; }
+       // last resort: as LOW as the platform allows (chest/hands, least face covered)
+       opts["lower-face"] = Math.max(safeTop, Math.min(maxY, Math.max(mouth + 60, maxY)));
++      // captions.belowOnly: never above the head; with no room under the chin, the lowest safe line
++      if (belowOnly) {
++        if (opts.below === undefined) opts.floor = maxY;
++        delete opts.above; delete opts["above-compact"]; delete opts["lower-face"];
++      }
+     }
+     // zone lock: stay in the previous block's zone while it still fits, so
+     // captions don't jump between the top and the bottom of the frame
+     let mode = prev && opts[prev.mode] !== undefined && prev.mode !== "lower-face" ? prev.mode
+-      : ["no-face", "below", "above", "above-compact", "lower-face"].find((m) => opts[m] !== undefined);
++      : ["no-face", "below", "floor", "above", "above-compact", "lower-face"].find((m) => opts[m] !== undefined);
+     let y = opts[mode];
+     // step around a card on screen at the same time: just below it, else the other zone
+     const c = clash(t0, t1, y, h);

@@ -1,0 +1,89 @@
+{
+ "name": "interaction-taiwan-shop-dinner",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "The wife cooking is the image. It opens on her at the stove, then his own account of how he got there, the free room, and ends back at the noodles with a thank-you. The video-for-room deal is only the setup line, not the centre.",
+ "title": "pov: i offered a stranger's shop a video. she cooked me dinner. 🇹🇼",
+ "title_lines": [
+  "pov: i offered a stranger's shop a video.",
+  "she cooked me dinner."
+ ],
+ "title_options": [
+  "I offered a shop a video, she cooked me dinner 🇹🇼",
+  "pov: i offered a stranger's shop a video. she cooked me dinner. 🇹🇼",
+  "This is unreal 🇹🇼",
+  "pov: you arrive in Taiwan with no plan 🇹🇼"
+ ],
+ "post_caption": "Just arrived here without a plan. Told them I'll make them a video, and then they brought me to their coffee shop.",
+ "flag": "taiwan",
+ "src": {
+  "9880": "A:/COPY 12/taiwan/iphone clips/IMG_9880.MP4",
+  "9879": "A:/COPY 12/taiwan/iphone clips/IMG_9879.MP4",
+  "9847": "A:/COPY 12/taiwan/iphone clips/IMG_9847.MP4"
+ },
+ "beats": [
+  {
+   "clip": "9880",
+   "in": 0.0,
+   "out": 3.25,
+   "why": "the hook: her at the stove, 'she's cooking us some local Taiwanese dinner'. First word on the first frame",
+   "say": [
+    "She's cooking us some",
+    "local Taiwanese dinner"
+   ]
+  },
+  {
+   "clip": "9879",
+   "in": 7.5,
+   "out": 22.9,
+   "why": "how he got there in his own words: no plan, offered a video, the coffee shop, the wife",
+   "say": [
+    "She brought us to their shop",
+    "This is unreal",
+    "Unreal experience",
+    "Just arrived here without a plan",
+    "I told them I'll make them a video",
+    "And then they brought me",
+    "to their coffee shop",
+    "Then I met the wife",
+    "And then now she's showing us",
+    "how to make some local",
+    "Taiwanese dinner",
+    "This is insane"
+   ]
+  },
+  {
+   "clip": "9847",
+   "in": 10.1,
+   "out": 20.4,
+   "why": "the free room and the line of the reel, ends on Woo-hoo",
+   "say": [
+    "I cannot believe we just arrived",
+    "here without a plan",
+    "from hitchhiking with some random guy",
+    "And we got a free place to stay",
+    "We got free dinner tonight",
+    "and free breakfast tomorrow",
+    "Let's go",
+    "Woo-hoo"
+   ]
+  },
+  {
+   "clip": "9880",
+   "in": 3.55,
+   "out": 11.7,
+   "why": "back at the stove: fried noodles, thank you. Ends on the warmest second",
+   "say": [
+    "Fried noodles",
+    "Fried noodles",
+    "Fried noodles",
+    "Very nice, thank you"
+   ]
+  }
+ ],
+ "note": "Final 29-37 s mixes Mandarin (炒面 / do you have fried noodles) with English; the English \"Fried noodles\" x3 and \"Very nice, thank you\" are heard (Groq auto-language) but WhisperX cannot align them over the Mandarin. Captions kept on purpose, UNSURE. \"Yeah\" removed (that slot is Mandarin 炒面)."
+}

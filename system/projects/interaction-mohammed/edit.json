@@ -1,0 +1,297 @@
+{
+ "name": "interaction-mohammed",
+ "format": "no-money-interaction",
+ "title": "pov: a stranger picks you up in Jordan 🇯🇴",
+ "title_lines": [
+  "pov: a stranger picks",
+  "you up in Jordan"
+ ],
+ "title_options": [
+  "pov: a stranger picks you up in Jordan 🇯🇴",
+  "pov: you hitchhike in Jordan 🇯🇴",
+  "we got in a stranger's car in Jordan 🇯🇴"
+ ],
+ "post_caption": "You are welcome in my home.",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "beats": [
+  {
+   "clip": "0464",
+   "in": 0.0,
+   "out": 16.6,
+   "x": 0.15,
+   "why": "opens on the candy in his hand and 'What is this?'; one take from strangers to 'Mohammed candy', his name and his laugh"
+  },
+  {
+   "clip": "9952",
+   "in": 17.85,
+   "out": 21.85,
+   "x": 0.45,
+   "why": "they arrive, his first welcome, the dog runs in"
+  },
+  {
+   "clip": "9952",
+   "in": 23.5,
+   "out": 25.25,
+   "x": 0.9,
+   "why": "the title of the whole thing: you are welcome in my home. 1.6 s of silence removed before it"
+  },
+  {
+   "clip": "9952",
+   "in": 33.05,
+   "out": 37.5,
+   "x": 0.55,
+   "why": "the payoff on screen: he shakes out his carpets for them. No talk needed"
+  },
+  {
+   "clip": "9941",
+   "in": 0.0,
+   "out": 5.6,
+   "x": 0.45,
+   "why": "the tea poured and handed over, Tal says what it is"
+  },
+  {
+   "clip": "9944",
+   "in": 6.1,
+   "out": 13.0,
+   "x": 0.35,
+   "why": "he sends them off with a bag of water; Mohammed's shy smile when he hears legend"
+  },
+  {
+   "clip": "9944",
+   "in": 15.0,
+   "out": 22.2,
+   "x": 0.45,
+   "why": "the hug, then his face right after: the half second that matters"
+  },
+  {
+   "clip": "9944",
+   "in": 23.9,
+   "out": 33.2,
+   "x": 0.45,
+   "why": "Dale's hug, American Bedouin, and Tal's own laugh on the warmest second, ending on Let's go"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "0464",
+   "t0": 0.72,
+   "t1": 1.4,
+   "text": "What is this?"
+  },
+  {
+   "clip": "0464",
+   "t0": 3.47,
+   "t1": 4.7,
+   "text": "Ah, it's a candy"
+  },
+  {
+   "clip": "0464",
+   "t0": 5.05,
+   "t1": 5.6,
+   "text": "Candy"
+  },
+  {
+   "clip": "0464",
+   "t0": 5.8,
+   "t1": 6.4,
+   "text": "Nice to meet you"
+  },
+  {
+   "clip": "0464",
+   "t0": 6.4,
+   "t1": 7.15,
+   "text": "my brother"
+  },
+  {
+   "clip": "0464",
+   "t0": 7.7,
+   "t1": 8.42,
+   "text": "It's not a problem"
+  },
+  {
+   "clip": "0464",
+   "t0": 8.44,
+   "t1": 9.65,
+   "text": "we can go\nhave tea with you?"
+  },
+  {
+   "clip": "0464",
+   "t0": 10.85,
+   "t1": 11.33,
+   "text": "Some chai"
+  },
+  {
+   "clip": "0464",
+   "t0": 11.35,
+   "t1": 12.1,
+   "text": "Habibi, habibi"
+  },
+  {
+   "clip": "0464",
+   "t0": 12.1,
+   "t1": 12.68,
+   "text": "What's your name?"
+  },
+  {
+   "clip": "0464",
+   "t0": 12.7,
+   "t1": 13.3,
+   "text": "Mohammed"
+  },
+  {
+   "clip": "0464",
+   "t0": 13.32,
+   "t1": 14.55,
+   "text": "Mohammed candy"
+  },
+  {
+   "clip": "0464",
+   "t0": 14.7,
+   "t1": 15.5,
+   "text": "You're welcome"
+  },
+  {
+   "clip": "0464",
+   "t0": 15.7,
+   "t1": 16.5,
+   "text": "This for you"
+  },
+  {
+   "clip": "9952",
+   "t0": 17.96,
+   "t1": 18.95,
+   "text": "Habibi, thank you"
+  },
+  {
+   "clip": "9952",
+   "t0": 19.87,
+   "t1": 20.6,
+   "text": "I'm very happy"
+  },
+  {
+   "clip": "9952",
+   "t0": 20.62,
+   "t1": 21.62,
+   "text": "to meet you"
+  },
+  {
+   "clip": "9952",
+   "t0": 23.6,
+   "t1": 24.9,
+   "text": "You are welcome\nin my home"
+  },
+  {
+   "clip": "9952",
+   "t0": 33.16,
+   "t1": 34.84,
+   "text": "Mohammed"
+  },
+  {
+   "clip": "9952",
+   "t0": 35.46,
+   "t1": 36.5,
+   "text": "Habibi, Mohammed"
+  },
+  {
+   "clip": "9941",
+   "t0": 0.06,
+   "t1": 1.0,
+   "text": "Thank you, my brother"
+  },
+  {
+   "clip": "9941",
+   "t0": 1.7,
+   "t1": 2.15,
+   "text": "Wow"
+  },
+  {
+   "clip": "9941",
+   "t0": 2.23,
+   "t1": 3.6,
+   "text": "having Bedouin"
+  },
+  {
+   "clip": "9941",
+   "t0": 3.99,
+   "t1": 5.3,
+   "text": "hospitality in Jordan"
+  },
+  {
+   "clip": "9944",
+   "t0": 6.5,
+   "t1": 7.6,
+   "text": "Habibi, thank you"
+  },
+  {
+   "clip": "9944",
+   "t0": 8.5,
+   "t1": 9.45,
+   "text": "Thank you"
+  },
+  {
+   "clip": "9944",
+   "t0": 9.71,
+   "t1": 10.85,
+   "text": "You're such a legend"
+  },
+  {
+   "clip": "9944",
+   "t0": 10.87,
+   "t1": 11.4,
+   "text": "You just gave us"
+  },
+  {
+   "clip": "9944",
+   "t0": 11.42,
+   "t1": 12.2,
+   "text": "all this water"
+  },
+  {
+   "clip": "9944",
+   "t0": 12.38,
+   "t1": 12.95,
+   "text": "You're welcome"
+  },
+  {
+   "clip": "9944",
+   "t0": 18.74,
+   "t1": 19.5,
+   "text": "Habibi"
+  },
+  {
+   "clip": "9944",
+   "t0": 19.86,
+   "t1": 20.6,
+   "text": "Mashallah"
+  },
+  {
+   "clip": "9944",
+   "t0": 27.85,
+   "t1": 28.8,
+   "text": "American Bedouin"
+  },
+  {
+   "clip": "9944",
+   "t0": 29.28,
+   "t1": 30.25,
+   "text": "Indonesia"
+  },
+  {
+   "clip": "9944",
+   "t0": 32.1,
+   "t1": 32.8,
+   "text": "Let's go"
+  }
+ ],
+ "limit": 0.68,
+ "src": {
+  "0464": "A:/COPY 12/Jordan q/Meta ray/IMG_0464.MOV",
+  "9941": "A:/COPY 12/Jordan q/Meta ray/IMG_9941.MOV",
+  "9944": "A:/COPY 12/Jordan q/Meta ray/IMG_9944.MOV",
+  "9952": "A:/COPY 12/Jordan q/Meta ray/IMG_9952.MOV"
+ },
+ "built_with_before": "A:/CLAUDE WORK/reels/jordan-interaction/build.py (moved to shorts/tools/build.py 2026-11-02 for clean speech; src added)",
+ "highpass": 0,
+ "denoise_note": "first clean-speech build: floor 3.7 dB louder between words (AAC overshoot pulled the limiter to -3.6 dBTP); retried without the high-pass (2026-11-02)"
+}

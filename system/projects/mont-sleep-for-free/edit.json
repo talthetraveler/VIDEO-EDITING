@@ -1,0 +1,93 @@
+{
+ "name": "mont-sleep-for-free",
+ "title_text": "POV: you learned how to make videos, so now you sleep in places like this for free",
+ "frame_io_name": "POV - You learned how to make videos, so now you sleep in places like this for free.mp4",
+ "format": "Tal 2026-11-12: 'pov you learned how to make videos, so you sleep at places like this for free, then different shots from hotels or villas'",
+ "bpm": 118,
+ "music": {
+  "mood": "upbeat bright travel pop",
+  "bed": "vo-upbeat-118",
+  "bpm": 118
+ },
+ "title_lines": [
+  "POV: you learned how to make videos,",
+  "so now you sleep in places",
+  "like this for free"
+ ],
+ "title_hold": 999,
+ "flag": "none",
+ "title_y": 300,
+ "look": "A",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_3DF30299-7C66-44DC-A36F-984CA722F43A.MOV",
+   "in": 6.2,
+   "hb": 6,
+   "look": "A",
+   "why": "OPENER under the title: the Paolyn houseboat lagoon from above (Philippines)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_3DF30299-7C66-44DC-A36F-984CA722F43A.MOV",
+   "in": 8.72,
+   "hb": 6,
+   "look": "A",
+   "why": "the Paolyn houseboat (second half of the opener, own shot)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MOV",
+   "in": 17.9,
+   "hb": 6,
+   "look": "A",
+   "why": "Wadi Rum dome tent bed (Jordan)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_B14E0728-83D7-4A4D-8476-A7ED8CC66AFC.MOV",
+   "in": 1.5,
+   "hb": 6,
+   "look": "A",
+   "why": "vineyard cabin hot tub (Georgia)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_CBAB2B54-1C4F-420F-B3AF-8CD42FE75DB9.MP4",
+   "in": 18.7,
+   "hb": 6,
+   "look": "A",
+   "why": "Ngai Lung homestay valley (Vietnam)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_F0541C1A-06BD-47FB-B569-98A4436EE43D.MOV",
+   "in": 23.59,
+   "hb": 6,
+   "look": "A",
+   "why": "pool slide (Indonesia)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_67FFD775-E907-4A87-8815-EDCA2AC75AB3.MOV",
+   "in": 6.7,
+   "hb": 6,
+   "look": "A",
+   "why": "Kas hotel pool and bay (Turkey)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_12103303-DAFC-49EE-8B4F-41724675D9C0.mov",
+   "in": 13.65,
+   "hb": 5,
+   "look": "A",
+   "why": "Whale Camp on the beach (Oman)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_0BE56C99-F6A0-451F-9A59-20F567E87E6B.MOV",
+   "in": 4.6,
+   "hb": 6,
+   "look": "A",
+   "why": "dome room (Thailand)"
+  },
+  {
+   "clip": "A:/COPY 12/ALL EDITED VIDEOS. REELS AND MORE FROM TRAVELS/copy_49769363-001E-4CEE-9032-8BDD13F7A0D0.MP4",
+   "in": 25.4,
+   "hb": 10,
+   "look": "A",
+   "why": "END: Tal waving from the Trang An homestay (Vietnam)"
+  }
+ ]
+}

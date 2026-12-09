@@ -1,0 +1,51 @@
+{
+ "name": "viral-clip-wadi-rum",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "His proven format (one real night, live sound, title on top) in his most viral country (Jordan), on the beat he says goes viral (Muslim hospitality, stuck with no place to sleep). The twist nobody else has: he already had a hotel, and picked the Bedouin tent and the goats. Ends on his own thesis line over his smile. Unbuilt: no clip from GX012050-069 is in any earlier spec.",
+ "title": "I had a hotel for tonight. Then a Bedouin invited me 🇯🇴",
+ "title_lines": [
+  "I had a hotel for tonight.",
+  "Then a Bedouin invited me"
+ ],
+ "title_options": [
+  "pov: you pick a Bedouin tent over your hotel 🇯🇴",
+  "This is why I travel 🇯🇴"
+ ],
+ "post_caption": "This is what life's about. Sharing moments like this with strangers.",
+ "flag": "jordan",
+ "src": {
+  "2051": "A:/COPY 12/Jordan q/goprp VLOG/GX012051.MP4",
+  "2052": "A:/COPY 12/Jordan q/goprp VLOG/GX012052.MP4",
+  "2056": "A:/COPY 12/Jordan q/goprp VLOG/GX012056.MP4",
+  "2057": "A:/COPY 12/Jordan q/goprp VLOG/GX012057.MP4",
+  "2059": "A:/COPY 12/Jordan q/goprp VLOG/GX012059.MP4",
+  "2061": "A:/COPY 12/Jordan q/goprp VLOG/GX012061.MP4"
+ },
+ "beats": [
+  {"clip": "2051", "in": 0.48, "out": 5.6, "x": 0.59, "why": "HOOK: frame 1 is his face at golden hour, first words are the setup (friend gone, alone, no plan)",
+   "say": ["All right, and now it's just me", "All alone\nwith no plan"]},
+  {"clip": "2051", "in": 7.64, "out": 9.78, "x": 0.59, "why": "the stakes: nowhere to sleep. Skips the camera swing at 4-7 s",
+   "say": ["Don't know where\nI'm gonna sleep"]},
+  {"clip": "2052", "in": 23.4, "out": 30.95, "picture": {"clip": "2052", "in": 6.0, "x": 0.5}, "why": "the setup the twist needs: he traded content for a hotel night. Picture is the dusk road from the same clip: his own phone shot shows a readable chat, so it is not used",
+   "say": ["I told them that I can\nmake content for them", "and he said that they can\nhost me tonight", "So we have a place to sleep"]},
+  {"clip": "2056", "in": 0.0, "out": 5.75, "why": "the turn, live in the car 12 minutes later (17:09 -> 17:21 capture times)",
+   "say": ["Okay, we just got invited", "to stay here\nwith these Bedouins"]},
+  {"clip": "2057", "in": 19.35, "out": 23.95, "x": 0.55, "why": "his decision, his face by lamplight",
+   "say": ["I guess my plans changed", "I'll be sleeping\nwith the Bedouins", "It's gonna be interesting", "This is why I travel"]},
+  {"clip": "2059", "in": 1.3, "out": 5.6, "x": 0.3, "why": "the host's welcome, both faces laughing in one selfie (host said on 2065 'I don't have problem' with the camera)",
+   "say": ["Habibi", "~it's good", "Yalla habibi", "Bedouin good!", "Bedouin good!"]},
+  {"clip": "2059", "in": 8.8, "out": 10.55, "x": 0.5, "why": "the line the title promises, part 1",
+   "say": ["Look, I had a hotel\nto stay tonight"]},
+  {"clip": "2059", "in": 10.55, "out": 18.0, "x": 0.5, "y": 0.4, "zoom": 1.25, "why": "PUNCH-IN on the payoff ('but I prefer this'), hard cut, contiguous sound. A 1.5 s lamp glare at ~15 s is real, kept",
+   "say": ["but I prefer this", "This is more interesting", "Sleeping with\nthe goats tonight", "And the Bedouins"]},
+  {"clip": "2061", "in": 7.4, "out": 9.3, "x": 0.4, "why": "the tea on the fire inside the tent",
+   "say": ["So preparing\nsome tea tonight"]},
+  {"clip": "2061", "in": 12.7, "out": 18.2, "x": 0.5, "why": "END on the warmest second: his thesis line over his smile, no tail (loop-friendly)",
+   "say": ["This is what life's about", "sharing moments like this\nwith strangers"]}
+ ],
+ "extra": []
+}

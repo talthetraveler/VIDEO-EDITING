@@ -196,6 +196,11 @@ Notation: **S-F** Sony full · **S-L** Sony light · **D-F** drone full · **D-L
 | "good green" A (natural phone colour, gentle fade) | the reel has no green cast | `curves=master='0/0.05 0.25/0.26 0.6/0.63 1/0.93':red='0/0.02 0.5/0.52 1/1':blue='0/0.06 0.5/0.48 1/0.97',eq=saturation=1.06:contrast=1.02,colorbalance=rm=0.03:gm=0.0:bm=-0.03:rh=0.02:bh=-0.02` |
 | "good green" B (lush greens, teal shadows, warm skin; Tab recommended it) | **unconfirmed**: one source says B was cut off, another gives this string | `curves=master='0/0.05 0.25/0.25 0.6/0.62 1/0.94':green='0/0.03 0.5/0.52 1/1':blue='0/0.07 0.5/0.49 1/0.96',selectivecolor=greens='-0.25 0 -0.05 0':yellows='-0.15 0.05 -0.15 0':cyans='0.1 0 0 0',colorbalance=rs=-0.03:gs=0.03:bs=0.02:rm=0.03:gm=0.01:bm=-0.03,eq=saturation=1.08:contrast=1.03` |
 | photo reel "Bro said..." | matte film, blacks about 0.07, highs capped 0.93, cool shadows | built as a per-photo-set percentile LUT, refit per country, plus saturation x0.6. No single filter |
+| **"Ha Giang" muted mist (DWg9EfWj4_l, Malakai; [TAL] 2026-11-10 "nice colour grading, music; can do this for Vietnam, and skip past and go to Cao Bang")**, any camera | measured on 29 shots: Y 124.6, p5/p50/p95 22/118/230, contrast (luma std) 68.1, **saturation 0.254 (low)**, highlights neutral white (R-B +1.7), mids slightly warm (+12.9, content: earth). Tested on Cao Bang `DJI_0980 (2)`, `IMG_8346`, `DJI_0965` | `curves=all='0/0.00 0.5/0.47 1/0.98',eq=contrast=1.10:saturation=0.95:gamma=1.0,colorbalance=rs=-0.03:bs=0.04:rm=0.03:gm=-0.02:bm=-0.03:rh=-0.02:bh=0.03`. Exposure-match each shot first (`eq=brightness` only, to a mean luma of about 120); the overcast drone `DJI_0965` comes out at 84 without that |
+| **"Colin" warm gold (C7o8OY9pXuE)** | measured on 8 shots, letterbox cropped: Y 124.4, contrast 51.0, **saturation 0.548**, **highlights warm gold (R-B +32.8)** | `eq=contrast=1.15:saturation=1.30:gamma=1.0,colorbalance=rs=0.06:bs=-0.06:rm=0.02:bm=-0.02:rh=0.10:bh=-0.10`. On our frames: saturation 0.35-0.45. **The machine fit (saturation 1.7, gm +0.135) turned green hills neon: don't use it.** On all-green scenes, saturation 1.2 |
+| **"cinematic" rich dark (DYr9un-O66q)** | measured on 10 shots: **Y 94.4 (dark)**, p5/p95 22/190, **saturation 0.514**, deep green mids (+21.9) | `curves=all='0/0.01 1/0.985',eq=contrast=1.12:brightness=-0.03:saturation=1.50:gamma=0.90,colorbalance=rs=0.03:bs=-0.03:gm=0.03:rh=-0.06:bh=0.06`. On our frames: Y 96-103, saturation 0.42-0.46. The closest of the three to its reference |
+
+**How the three 2026-11-10 rows were made:** grade stats were taken on one frame per shot of each reference. A machine fit was run with ffmpeg in the loop (a coordinate search over curves, eq and colorbalance) against two Cao Bang frames, with a third held out. The fits over-fitted to content: DWg9EfWj4_l's turned the greens magenta, and Colin's went neon. So the rows above are **hand-corrected v2 chains**, checked on a three-frame sheet. All keep gamma at or under 1.0 (LESSONS 185). They were tested on stills only, not on a moving render. The full measurement table and the before/after numbers are in `A:/CLAUDE WORK/reels/shorts/work/VO-STYLE-SPEC.md` section 7. **DWg9EfWj4_l's music:** one continuous upbeat bed at about 118 BPM (strong pulse, hi-hats about every 0.5 s on the spectrogram), loud under the VO, never ducked, cuts not on the beat. **DWg9EfWj4_l's shape:** one 15 s hearsay chain ("So I heard that apparently if you fly to Vietnam, skip past the dog meat, take a seven hour sleeper bus, wake up in a small mountain village, get on a motorbike with a complete stranger and drive for four days straight, you will see the most unbelievable views in the world, all for only $250."), with one shot per clause (28 cuts in 31.5 s, 53.4/min, median shot 1.12 s), then a 0.52 s pause, then "This is the Ha Giang Loop…", then the verdict ("Even after visiting over 40 countries in the last two years, this was easily one of my favorite things"). It opens on a selfie of him and a friend on a ridge. Captions are small white sentence case at 0.23 H. Plan for Tal: `A:/CLAUDE WORK/reels/shorts/work/vo-scripts-refs4.md`, `vietnam-cao-bang-graded`.
 
 Marking: **"good green" is an open question for Tal** ("good, green-light this" or "make it lush green"). `huesaturation` is a newer ffmpeg filter and **was not tested here**: check `ffmpeg -filters` on the Gyan build before relying on the Petra, burnt-orange and jade-mist rows.
 
@@ -247,3 +252,49 @@ Heights are % of frame height; type is small. Tab measured 1.4-3.5% across about
 Positions seen (% from top): letterbox top band for every "POV" and Plan A reel; 22-25% quotes; 28-35% sky captions; 38-50% held one-liners; about 55% one-word karaoke; 60-70% chest-height vlog captions. Sizes: 2% deliberately tiny, about 3% default, 4-4.5% only for the loudest lines, about 5% one-word karaoke, about 10% an activity-vlog title.
 Colour: white by default; cream or pale orange for an understated line; yellow for key words and clock stamps; red serif for a country dropped into the landscape. Containers: black text on a white rounded box ("Classic with background"), white text on black rounded boxes, a dark semi-transparent rounded box, or none.
 Rules: one question, one size, one place. Hard swap on the cut, no animation, no fade. Hook text stays on the hold shot and is gone at the first beat. Never over a face.
+
+---
+
+## 7. "Life in Java" film look, extended to night city light (DdHYDeaRTLL; [TAL] 2026-11-11 "copy like the edit filters ... with all the lights")
+
+**Read this first:** the reference (alexoonnn, East Java) is a DAYTIME nature reel: sand sea, waterfalls, a volcano, dirt bikes, a sunset silhouette. **It has no night city, no neon and no point light sources.** Its tone curve and colour split were measured, and they carry over. The bloom for neon and lanterns is **our addition**, built for Tal's "with all the lights". It is not a measurement.
+
+**Measured on the reference** (14 shots, one frame each, RGB from the decoded 1080x720). The instrument was validated first: a grey 128 card returned 128 with 0 tint; a ramp with a +15 blue shadow returned +15.0; a sharp light gave bloom 0 and a blurred one 30.8.
+
+| | value |
+|---|---|
+| mean Y | 100 (median 106). Dark shots 55-77, bright sand 135-143 |
+| black / white | p1 22, p99 202. **0.0% of pixels >= 250 and 0.0% <= 5, on every shot.** Black floor ~11-17 on the darkest shots, shoulder ~200-229 |
+| contrast | luma std 44.5 |
+| saturation | 0.33 mean (0.19 haze, 0.58 jungle) |
+| highlights | cream: B-G -22, R-G +9 |
+| shadows | neutral to faintly navy on the dark shots (B-G +5); greens go teal-cyan |
+| bloom / halation | none measurable (nothing reaches 235); no red fringe on the silhouette edge at 2x zoom |
+| grain | not resolvable at IG bitrate |
+
+**Chain (1080 output, applied AFTER the scale/crop, so the glow radius is in output pixels).** For the 540 preview, use `sigma=10`.
+```
+split[g0][g1];[g1]curves=all='0/0 0.50/0 0.80/0.65 1/1',gblur=sigma=20,colorchannelmixer=rr=1.0:gg=0.80:bb=0.55[g2];[g0][g2]blend=all_mode=screen:all_opacity=0.45,curves=all='0/0.055 0.12/0.11 0.5/0.49 0.82/0.78 1/0.865',colorbalance=rs=-0.02:gs=0.0:bs=0.035:rm=0.02:bm=-0.02:rh=0.04:gh=0.02:bh=-0.06,eq=saturation=0.95,noise=c0s=3:c0f=t
+```
+- The first line is the **warm bloom**. It isolates everything above 0.5, blurs it, tints the glow amber (G 0.80, B 0.55), and screens it back at 0.45. Lanterns and neon get a soft halo; the dark sky stays dark.
+- The curve is the reference's tone shape: the black floor lifted to 0.055 (~14/255), the shoulder capped at 0.865 (~220). Nothing clips at either end.
+- The colorbalance is navy shadows (`bs +0.035`) and cream highlights (`bh -0.06`, `rh +0.04`).
+- **Exposure match before it, by GAIN only:** `colorlevels=rimax=1/g:gimax=1/g:bimax=1/g` to brighten, `romax=g:gomax=g:bomax=g` to darken. The target is mean Y 82 for night, with g clamped to 0.80-1.30. No gamma and no brightness offset (LESSONS 185): gain keeps the black point where it is. `colorlevels` rejects rimax > 1, so darkening must use romax.
+- Shots under mean Y ~35 are dropped, not lifted, unless they are neon-on-black that reads (the lantern drone: Y 22 -> 34 after the look).
+
+**Test on Tal's Taiwan night frames** (grade_test.py, same chain as the build, gain then look):
+
+| frame | before: Y / p1 / p99 / sat / clipLo | after: Y / p1 / p99 / sat / clipLo | bloom index (relative) |
+|---|---|---|---|
+| IMG_8673 neon night market (HLG, tone-mapped) | 97 / 16 / 245 / 0.50 / 0% | 80 / 19 / 206 / 0.51 / 0% | 93 -> 104 |
+| IMG_9514 Jiufen, red lanterns, rain | 83 / 13 / 201 / 0.44 / 0.1% | 82 / 20 / 202 / 0.44 / 0% | 63 -> 72 |
+| IMG_0160 Tal at a night roadside | 60 / 2 / 164 / 0.28 / 2.6% | 76 / 14 / 208 / 0.30 / 0% | 42 -> 64 |
+| DJI_..._0175 lantern sky, drone | 22 / 0 / 165 / 0.72 / 37% | 34 / 13 / 196 / 0.50 / 0% | 24 -> 25 |
+
+- **What matches:** p1 13-20 (reference 11-22) and p99 196-208 (reference 202). 0% clipped at both ends on all four, as on the reference. Navy floor, cream top.
+- **What does not:** saturation stays 0.44-0.51 on neon content, against the reference's 0.33. That is deliberate: at 0.33 the neon goes grey, and the lights are the point. Mean Y is 76-82, not 100, because these are night shots; the reference's own dark shots sit at 55-77.
+- The relative bloom index is ring luminance around the top 0.5% of pixels, minus the 30th percentile. It was validated on a synthetic light (sharp 0.0, blurred 23.4).
+- **Stills only, not a moving render.** Watch the first render for grain shimmer and the glow on fast motion.
+- Before/after sheet: `A:/CLAUDE WORK/reels/shorts/work/life-in-taiwan/gradetest2.jpg`. Tools: `.../life-in-taiwan/tools/` (measure.py, onsets.py, grid.py, grade_test.py, build.py).
+
+**Title on this look** (from the reference): "Life" cream (239,215,151) + "in" small cream script + place name in red (201,3,5). Same size, centred at 0.465 of the picture, words popping on beats 0, 1 and 2.5, gone at the first cut. We set it in Bookman Old Style + Ink Free. **Red on a dark night plate reads worse than on the reference's bright haze:** put the opener's brightest area behind the place name, or give it a faint shadow (`title_shadow`).

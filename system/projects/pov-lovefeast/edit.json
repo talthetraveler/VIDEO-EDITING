@@ -1,0 +1,178 @@
+{
+ "titleStyle": "pill",
+ "titleFont": "montserrat",
+ "titleSize": 44,
+ "titleY": 260,
+ "titleHold": 5.5,
+ "captionStyle": "street",
+ "captionMaxWords": 4,
+ "capY": 0.67,
+ "capSize": 74,
+ "autoFrame": false,
+ "snap": false,
+ "denoise": 10,
+ "captionFix": [
+  {
+   "match": "Yala",
+   "to": "Yalla"
+  },
+  {
+   "match": "Yana",
+   "to": "Yalla"
+  },
+  {
+   "match": "Masalaam",
+   "to": "Ma'a salama"
+  },
+  {
+   "match": "share gifts",
+   "to": "we share gifts"
+  },
+  {
+   "match": "you i",
+   "exact": true,
+   "to": "you"
+  },
+  {
+   "match": "have a question",
+   "exact": true,
+   "to": "I have a question"
+  },
+  {
+   "match": "as a very safe",
+   "exact": true,
+   "to": "very safe"
+  },
+  {
+   "match": "and a",
+   "exact": true,
+   "to": null
+  },
+  {
+   "match": "woman from africa",
+   "exact": true,
+   "to": "a woman from Africa"
+  }
+ ],
+ "title": "THEY ARE FROM NIGERIA 🇳🇬\nAND LIVE IN ISRAEL 🇮🇱",
+ "captionKeys": [
+  "Nigeria",
+  "Christians",
+  "16 years",
+  "dressed up",
+  "love feast",
+  "gifts",
+  "Christmas",
+  "Jewish",
+  "safe",
+  "safest",
+  "Africa",
+  "same rights",
+  "same",
+  "happy",
+  "welcome",
+  "Always"
+ ],
+ "beats": [
+  [
+   "local-e867c765abaeb279",
+   7.433,
+   13.978,
+   0.5,
+   "excuse me i'm sorry to bother you i have a question where are you guys from from nigeria from nigeria",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   13.978,
+   15.844,
+   0.5,
+   "and you guys are christians yes",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   35.1,
+   40.569,
+   0.5,
+   "how many days have you been in Israel 16 years",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   50.76,
+   54.51,
+   0.5,
+   "and why is everyone dressed up today what is it",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   59.12,
+   65.229,
+   0.5,
+   "love feast yeah for the christian we we share gifts really loved ones before the christmas",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   65.229,
+   71.614,
+   0.5,
+   "it's funny because people think that in israel you cannot be christian you can only be jewish no no no it's not like that",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   71.614,
+   77.018,
+   0.5,
+   "you feel safe as a very safe this is one of the most safest place",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   76.999,
+   79.987,
+   0.5,
+   "and a woman from africa it's safe to live in israel",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   81.254,
+   84.524,
+   0.5,
+   "and you feel you get the same rights you get treated the same",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   84.93,
+   87.455,
+   0.5,
+   "they treat us the same since we are walking we are okay",
+   null,
+   {}
+  ],
+  [
+   "local-e867c765abaeb279",
+   88.783,
+   92.635,
+   0.5,
+   "We are so happy to have you here in Israel. You're welcome. You are welcome here. Always.",
+   null,
+   {}
+  ]
+ ],
+ "out": "POV_LOVEFEAST_V1.mp4"
+}

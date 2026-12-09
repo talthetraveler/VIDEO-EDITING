@@ -1,0 +1,116 @@
+# Flydubai FZ1073, 30 Sep 2026: Yaniv Hayun (Israeli plumber) and Captain Smit Machchhar (India). V1, 2026-12-04.
+# Tal: "like the Yossi Uzan, same style, same music, same pacing ... not the VFX, not the paper collage" and the hook
+# "an Israeli plumber, a pilot from India, came together to save 200 strangers on a flight. This is the story of flight ___".
+# REAL-IMAGE STORY (format B), template ai-story-yossi-uzan/v1. Facts + sources: script.md. Footage NOT cleared, credited on screen.
+#   QSc  = QScNQ10Jd7g  IsraeliPM / GPO, 30 Sep 2026: Netanyahu meets Hayun at Ben Gurion (Hayun's own Hebrew voice, on camera)
+#   G    = hLPZ1NJav4o  IsraeliPM, 3 Oct 2026: Netanyahu's call with Captain Smit (his English voice; AUDIO ONLY, picture never shown)
+#   M    = REmnuDhRZuE  ANI / PMO India: Modi's video call with the captain (his face, left half of the split screen)
+#   X    = xjp10oaHObk  CNN-News18, 12 Oct 2026: Hayun in Hebrew, "the first hero on the plane was Captain Smit" (AUDIO ONLY: the picture is a news collage)
+#   LV   = lvyo4W8mJWI  News Central / Reuters: a passenger's phone video at Tabuk (window, wing, terminal)
+#   K9   = k9eRxzU9uhU  i24NEWS: the passengers home at Ben Gurion (hugs)
+#   HZ   = zjfT5t9CrgQ  i24NEWS / GPO: President Herzog at the civilian-heroism award, 8 Oct 2026
+# AI stills (Agnes 2.5 flash, realistic film-still prompt, hands and backs only, no faces): photos/g_*.jpg - only where no camera was.
+W = "A:/CLAUDE WORK/hayun/"
+QSC, G, M, X, LV, K9, HZ, NT = (W + f + ".mp4" for f in ("QScNQ10Jd7g", "hLPZ1NJav4o", "REmnuDhRZuE", "xjp10oaHObk", "lvyo4W8mJWI", "k9eRxzU9uhU", "zjfT5t9CrgQ", "Tf2vWK4_QPo"))
+#   NT   = Tf2vWK4_QPo  The National (via NDTV World): the captain in hospital in Abu Dhabi, on camera. Used for his FACE while his phone-call voice plays (Tal 2026-12-04: "if he's speaking ... you should see his face")
+def C(x0): return f"crop=607:1080:{x0}:0"
+LOOK = "deploy"
+VOICE = "JBFqnCBsd6RMkjVDRZzb"      # George
+SPEED = 1.1
+L = [("h1", "An Israeli plumber, and a pilot from India,"),
+     ("h2", "came together to save nearly two hundred strangers. This is the story of Flight ten seventy-three."),
+     ("n1", "Yaniv Hayun was flying home from Dubai to Tel Aviv with his family."),
+     ("n2", "An hour before landing, Captain Smit Machchhar was attacked in his own cockpit."),
+     ("n3", "The plane dropped about seventeen thousand feet."),
+     ("n4", "Yaniv was the first passenger inside."),
+     ("n5", "Then he saw the controls, with no one flying the plane."),
+     ("n6", "A dentist stopped the captain's bleeding. Off-duty pilots landed the plane in Saudi Arabia."),
+     ("nS", "There, Saudi medical teams and airport staff took care of everyone."),
+     ("n7", "Everyone on board survived. When Israel called Yaniv a hero, he said this:"),
+     ("n8", "It was a moment of humanity. A reminder that we all fight the same enemy: extremism.")]
+# Bites. Ranges from Groq whisper-large-v3 word timings (A:/CLAUDE WORK/hayun/tr/), edges on silence.
+ON = {"cap1": (G, [(158.00, 164.40)], (10.0, 17.0), "crop=270:480:292:0"),                     # "I felt the aircraft, and the whooshing sound, and people screaming."
+      "cap2": (G, [(181.30, 183.12), (187.90, 191.72)], (20.0, 26.0), "crop=270:480:292:0"),   # "if I don't do it, I'm going to die." + "everything that I had, and just went for the door and opened the door."
+      "yb1": (QSC, [(50.30, 56.05)], (50.30, 55.78), C(1150)),                    # Hebrew: "I grabbed the attacker, put him in a chokehold and pulled him out, first of all." (source cut 55.84: picture stops before it)
+      "yb2": (QSC, [(58.85, 64.92)], (58.85, 64.92), C(1150)),    # Netanyahu: "You pulled the yoke?" "Yes." "Back?" "Back. I watch Air Crash Investigation, Mr. Prime Minister." + "And the plane started to level out a bit, and then the pilot told me he's taking control from here."
+      "yb3": (X, [(130.86, 141.50)], (130.86, 141.50), "crop=607:1080:656:0")}    # Hebrew: "But I want to say clearly, the first hero on the plane was Captain Smit. He was badly wounded, and still he opened the cockpit door for us. Without him none of us could have done anything." (picture never shown)
+      # (yb3 above) ...
+ON["sw1"] = (K9, [(151.00, 158.98)], (151.00, 158.70), "crop=470:836:345:20")      # Hebrew, a passenger at Ben Gurion: "The people there were so sweet and so helpful. When there was such fear there, everyone helped, brought water, food, everything. They're really sweet." (source cut 158.80)
+BITELANG = {"yb1": "he", "yb2": "he", "yb3": "he", "sw1": "he", "cap1": "en", "cap2": "en"}
+CLIPS = {"meet": (QSC, 2.20, 9.00, 1.0, C(1000)),            # Netanyahu's hands on Hayun's shoulders, Hayun smiling (one handheld shot 0-26.7; the scene hits are camera flashes)
+         "wife": (QSC, 24.60, 26.62, 1.0, C(1313)),          # his wife and daughter (source cut 26.72)
+         "smit": (M, 149.0, 153.2, 1.0, "crop=607:1080:150:0"),    # Captain Smit on the Modi call (left half of the split)
+         "smit2": (M, 435.6, 440.4, 1.0, "crop=607:1080:150:0"),
+         "smit3": (M, 300.0, 304.0, 1.0, "crop=607:1080:150:0"),
+         "smit4": (M, 240.0, 244.0, 1.0, "crop=607:1080:150:0"),
+         "hay4": (QSC, 44.80, 48.05, 1.0, C(1150)),          # Hayun at the meeting (source cuts 44.70 / 48.12)
+         "wing": (LV, 0.30, 2.05, 1.0, C(656)),              # a passenger's window: the wing of FZ1073 (phone video inside a 16:9 frame; crop = the phone picture)
+         "tarmac": (LV, 21.92, 25.90, 1.0, C(656)),          # the wing on the ground at Tabuk
+         "lounge": (LV, 39.42, 44.60, 1.0, C(656)),          # the passengers in the Tabuk terminal
+         "hug1": (K9, 101.10, 104.90, 1.0, "crop=500:888:710:20"),    # hugs at Ben Gurion (crop keeps the i24 logo and the burned Hebrew subtitles out)
+         "herzog": (HZ, 7.0, 10.0, 1.0, "crop=576:1024:748:0"),
+         "hay2": (QSC, 30.05, 34.20, 1.0, C(1150)),          # Hayun telling it, hands moving (source cuts 30.00 / 42.90)
+         "hay3": (QSC, 67.70, 72.95, 1.0, C(1150)),
+         "tfa": (NT, 55.95, 57.62, 1.0, "crop=540:960:815:0"),     # the captain listening (the interviewer's question is not heard; source cut 57.68)
+         "tfb": (NT, 139.95, 141.25, 1.0, "crop=540:960:916:0"),   # ... listening again (source cut 139.88; he answers at 141.30)
+         "tfc": (NT, 50.40, 54.40, 1.0, "crop=540:960:815:0")}     # ... smiling in his hospital bed          # ... the thumbs up (source cut 73.06)
+SEQ = [("h1", .05), ("h2", .25), ("n1", .15), ("n2", .20), ("cap1", .20), ("n3", .15), ("cap2", .20), ("n4", .10), ("yb1", .15), ("n5", .10), ("yb2", .20), ("n6", .15), ("nS", .10), ("sw1", .20), ("n7", .10), ("yb3", .30), ("n8", .20)]
+WHO = {"yb1": "YANIV HAYUN &middot; PLUMBER, NESS ZIONA", "cap1": "CAPTAIN SMIT MACHCHHAR &middot; HIS VOICE", "sw1": "A PASSENGER ON FLIGHT 1073"}
+TEXT = {
+    "h1": "An Israeli *plumber, | and a pilot | from *India,",
+    "h2": "came together | to save nearly | 200 *strangers. | !This is the story of Flight 1073.",
+    "n1": "Yaniv Hayun | was flying home | from Dubai | to *Tel Aviv | with his family.",
+    "n2": "An hour | before landing, | Captain Smit Machchhar | was attacked | in his own | *cockpit.",
+    "cap1": "I felt the aircraft, | and the whooshing sound, | and people | *screaming.",
+    "n3": "The plane dropped | about *17,000 feet.",
+    "cap2": "If I don&rsquo;t do it, | I&rsquo;m going to *die. | Everything that I had, | and just went | for the door, | and *opened the door.",
+    "n4": "Yaniv was | the *first passenger | inside.",
+    "yb1": "I grabbed | the attacker, | put him in | a *chokehold, | and pulled him | out first.",
+    "n5": "Then he saw | the controls, | with *no one | flying the plane.",
+    "yb2": "You pulled the yoke? | Yes. | Back? | Back. | I watch | *Air Crash Investigation, | Mr. Prime Minister.",
+    "n6": "A dentist | stopped the captain&rsquo;s | *bleeding. | Off-duty pilots | landed the plane | in *Saudi Arabia.",
+    "nS": "There, | Saudi medical teams | and airport staff | took *care | of everyone.",
+    "sw1": "The people there | were so sweet | and so *helpful. | When I had | a panic attack there, | everyone helped, | brought water, | food, | *everything. | They&rsquo;re really sweet.",
+    "n7": "Everyone on board | *survived. | When Israel | called Yaniv a hero, | he said this:",
+    "n8": "It was a moment | of *humanity. | A reminder | that we all fight | the same enemy: | !Extremism.",
+    "yb3": "The first hero | on the plane | was *Captain Smit. | He was | badly wounded, | and still | he opened | the cockpit door | for us. | Without him, | none of us | could have done | *anything.",
+}
+GPO = "GPO / ISRAELIPM"
+PMOI = "SOURCE: PMO INDIA / ANI"
+CREDIT = {"X": "", "V": ""}
+BITECREDIT = {"sw1": "I24NEWS / KAN 11", "yb1": GPO, "yb2": GPO, "yb3": "CNN-NEWS18", "cap1": "CAPTAIN SMIT MACHCHHAR &middot; GPO / ISRAELIPM", "cap2": "CAPTAIN SMIT MACHCHHAR &middot; GPO / ISRAELIPM"}
+AI = "AI RECREATION"
+PC = {"plane_a6fkf_dxb.jpg": "FLYDUBAI A6-FKF &middot; ULF BOIE, CC BY-SA 4.0",
+      "fz1073_altitude_chart.jpg": "FLIGHT FZ1073 ALTITUDE &middot; WIKIMEDIA COMMONS",
+      "tabuk_airport.jpg": "TABUK AIRPORT, SAUDI ARABIA &middot; WIKIMEDIA COMMONS",
+      "paper.jpg": "", "hook_still.jpg": GPO}
+for g_ in ("cruise", "dive", "cabin", "door", "handle", "open", "aisle", "seats", "dentist", "yoke"):
+    PC[f"g_{g_}.jpg"] = AI
+for c_, o_, cr_ in [("meet", 0, GPO), ("wife", 0, GPO), ("hay2", 0, GPO), ("hay3", 0, GPO), ("smit", 0, PMOI), ("smit2", 0, PMOI), ("smit3", 0, PMOI), ("smit4", 0, PMOI), ("hay4", 0, GPO), ("tfa", 0, "THE NATIONAL / NDTV"), ("tfb", 0, "THE NATIONAL / NDTV"), ("tfc", 0, "THE NATIONAL / NDTV"),
+                    ("wing", 0, "PASSENGER VIDEO &middot; NEWS CENTRAL"), ("tarmac", 0, "TABUK &middot; PASSENGER VIDEO, NEWS CENTRAL"), ("lounge", 0, "FZ1073 PASSENGERS &middot; NEWS CENTRAL"),
+                    ("hug1", 0, "BEN GURION AIRPORT &middot; I24NEWS"), ("herzog", 0, "PRESIDENT HERZOG &middot; GPO")]:
+    PC[f"{c_}.mp4@{o_}"] = cr_
+# Picture plan. Shares: negative = fixed seconds, positive = share of what is left. x = object-position %.
+PLAN = [
+    ("h1", [(.55, "V", "meet.mp4@0", 50, ""), (.45, "V", "smit.mp4@0", 50, "")]),
+    ("h2", [(.30, "P", "plane_a6fkf_dxb.jpg", 30, ""), (.35, "P", "g_cabin.jpg", 50, "z1.3"), (.35, "V", "wing.mp4@0", 50, "")]),
+    ("n1", [(.76, "P", "paper.jpg", 50, "geo:ROUTE"), (.24, "V", "wife.mp4@0", 50, "")]),
+    ("n2", [(.50, "P", "g_cruise.jpg", 50, ""), (.50, "V", "smit2.mp4@0", 50, "")]),
+    ("cap1", [(-1.62, "V", "tfa.mp4@0", 50, ""), (.50, "P", "g_dive.jpg", 50, "flash"), (.50, "P", "g_dive.jpg", 50, "z1.35")]),
+    ("n3", [(.50, "P", "fz1073_altitude_chart.jpg", 50, ""), (.50, "P", "fz1073_altitude_chart.jpg", 50, "z1.4")]),
+    ("cap2", [(-1.28, "V", "tfb.mp4@0", 50, ""), (.50, "P", "g_door.jpg", 50, ""), (.50, "P", "g_handle.jpg", 50, "")]),
+    ("n4", [(1, "P", "g_aisle.jpg", 50, "")]),
+    ("yb1", [(-5.46, "V", "b_yb1_0.mp4@0", 50, ""), (1, "P", "g_seats.jpg", 50, "")]),
+    ("n5", [(1, "P", "g_seats.jpg", 50, "z1.3")]),
+    ("yb2", [(-2.90, "P", "g_yoke.jpg", 50, ""), (1, "V", "b_yb2_0.mp4@2.90", 50, "")]),
+    ("n6", [(.50, "P", "g_dentist.jpg", 50, "flash"), (.50, "V", "tarmac.mp4@0", 50, "")]),
+    ("nS", [(.40, "P", "tabuk_airport.jpg", 50, ""), (.60, "V", "lounge.mp4@0", 50, "")]),
+    ("sw1", [(1, "V", "b_sw1_0.mp4@0", 50, "")]),
+    ("n7", [(.50, "V", "hug1.mp4@0", 50, ""), (.50, "V", "hay4.mp4@0", 50, "")]),
+    ("yb3", [(-2.7, "V", "smit4.mp4@0", 50, ""), (-2.6, "P", "g_open.jpg", 50, ""), (-2.5, "V", "hay2.mp4@0", 50, ""), (1, "V", "hay3.mp4@0", 50, "")]),
+    ("n8", [(.45, "V", "tfc.mp4@0", 50, ""), (.55, "P", "hook_still.jpg", 71, "z1.5")]),
+    ("end", [(1, "P", "hook_still.jpg", 71, "z1.7")]),          # callback to the FIRST picture, a tight punch-in on Hayun (LESSONS 261)
+]
+GEO = {"ROUTE": {"box": (26, 64, 16, 40), "view0": (45, 28.5, 40), "view1": (44.0, 28.7, 31.0), "lines": [],
+                 "hl": [("countries.geojson", "NAME", "Israel"), ("countries.geojson", "NAME", "United Arab Emirates")],
+                 "labels": [("TEL AVIV", 34.8, 32.1, 62), ("DUBAI", 55.3, 25.25, 62)]}}

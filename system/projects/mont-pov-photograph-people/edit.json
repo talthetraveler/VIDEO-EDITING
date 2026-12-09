@@ -1,0 +1,91 @@
+{
+ "name": "mont-pov-photograph-people",
+ "title_text": "POV: you photograph people across the world",
+ "frame_io_name": "POV YOU PHOTOGRAPH PEOPLE ACROSS THE WORLD.mp4",
+ "format": "formats/portraits-of-strangers.md, recipe 1 (DdOzBfCoUN1 shape): 6 s real POV clip then portrait stills, 3-beat holds, last held 2x",
+ "references_used": [
+  "DdOzBfCoUN1",
+  "DfEKzdHCNNu"
+ ],
+ "bpm": 96,
+ "music": {
+  "mood": "warm cinematic piano/ambient, steady pulse, no vocals",
+  "bpm": 96,
+  "beat_grid_needed": true,
+  "note": "a still is hb 4 = 2 beats = 1.25 s; opener 19 hb; last still 8 hb. Bed must be beat-gridded at 96 or cuts drift. Reference song is not reused."
+ },
+ "title_lines": [
+  "POV: you photograph",
+  "people across the world"
+ ],
+ "title_hold": 3.4,
+ "flag": "none",
+ "title_y": 300,
+ "look": "A",
+ "stills_note": "stills pre-rendered 1080x1920 (3 s, 5% push-in) by work/mont-pov-photograph-people/mk.py; portraits fill, square/landscape letterboxed. 'look none' on stills so the photo keeps its own colour (reference: no overlay grade).",
+ "beats": [
+  {
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3239.MP4",
+   "in": 0.4,
+   "hb": 19,
+   "look": "A",
+   "why": "OPENER: Tal's hands raise the camera to a man in a white turban on the beach (real POV, 12.9 s source, rotation -90 handled by ffmpeg autorotate). 6 s like the reference's 6.4 s."
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC03227.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Thailand, woman with hat"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC06906.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Cuba, old man reading"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC02299.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "India, man in red"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC03883.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Vietnam, woman in boots"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC06236.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Ecuador, tailor"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC08530.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Georgia, woman in shop door"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/IMG_2320.mp4",
+   "in": 0.0,
+   "hb": 4,
+   "look": "none",
+   "why": "Mongolia, old eagle hunter (square, letterboxed)"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/mont-pov-photograph-people/stills/DSC04714.mp4",
+   "in": 0.0,
+   "hb": 8,
+   "look": "none",
+   "why": "Indonesia, old man with cigarette: final hold"
+  }
+ ]
+}

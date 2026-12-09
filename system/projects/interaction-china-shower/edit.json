@@ -1,0 +1,56 @@
+{
+"name": "interaction-china-shower",
+"format": "no-money-interaction",
+"why_this_one": "The funny one: no shared language, her gestures, a bottle of shampoo, and it ends with the two of them on her phone.",
+"layout": "middle",
+"title_style": "pill",
+"title": "pov: you ask a stranger in China for a shower 🇨🇳",
+"title_lines": [
+"pov: you ask a stranger",
+"in China for a shower"
+],
+"title_options": [
+"pov: you ask a stranger in China for a shower 🇨🇳",
+"I don't know what this means 🇨🇳",
+"Who said China isn't friendly? 🇨🇳"
+],
+"post_caption": "Cost me nothing.",
+"flag": "china",
+"title_y": 392,
+"title_hold": 0,
+"src": {
+"0226": "A:/COPY 12/china/gopro vlog/DJI_20250730235504_0226_D.MP4",
+"0227": "A:/COPY 12/china/gopro vlog/DJI_20250730235945_0227_D.MP4",
+"0229": "A:/COPY 12/china/gopro vlog/DJI_20250731003059_0229_D.MP4",
+"0230": "A:/COPY 12/china/gopro vlog/DJI_20250731003243_0230_D.MP4"
+},
+"beats": [
+{
+"clip": "0226",
+"in": 0.0,
+"out": 15.7,
+"why": "opens in the language gap, her gestures, a towel"
+},
+{
+"clip": "0227",
+"in": 0.0,
+"out": 12.8,
+"why": "his confusion, then she brings the shampoo and sets it up"
+},
+{
+"clip": "0229",
+"in": 0.0,
+"out": 7.1,
+"why": "clean, happy, cost me nothing. Stops before the flight plan"
+},
+{
+"clip": "0230",
+"in": 0.0,
+"out": 5.9,
+"why": "the joke ending, she films them on her phone. His line here is unclear in three passes, so it stays uncaptioned"
+}
+],
+"drop": [
+"chuchu"
+]
+}

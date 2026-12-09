@@ -1,0 +1,120 @@
+{
+ "name": "interaction-taiwan-taken-in",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A real low point (11 pm, every hotel full, a park for a bed) turned by a stranger who saw an Instagram story, and the host says on camera why he did it. The girl who posted the story is only in a spoken line.",
+ "title": "pov: you land in Taiwan with no hotel and a stranger takes you in 🇹🇼",
+ "title_lines": [
+  "pov: you land in Taiwan with no hotel",
+  "and a stranger takes you in"
+ ],
+ "title_options": [
+  "a stranger I'd never met took me in for the night 🇹🇼",
+  "pov: you land in Taiwan with no hotel and a stranger takes you in 🇹🇼",
+  "You are the nicest person I've ever met 🇹🇼",
+  "I'm always willing to help others 🇹🇼"
+ ],
+ "post_caption": "You are the nicest person I've ever met.",
+ "flag": "taiwan",
+ "src": {
+  "8693": "A:/COPY 12/taiwan/iphone clips/IMG_8693.MP4",
+  "8698": "A:/COPY 12/taiwan/iphone clips/IMG_8698.MP4",
+  "8700": "A:/COPY 12/taiwan/iphone clips/IMG_8700.MP4",
+  "8707": "A:/COPY 12/taiwan/iphone clips/IMG_8707.MP4"
+ },
+ "beats": [
+  {
+   "clip": "8693",
+   "in": 0.0,
+   "out": 8.45,
+   "layout": "middle",
+   "why": "the low point, first word on the first frame: 11 o'clock, fully booked, the park",
+   "say": [
+    "Oh my god, it's 11 o'clock",
+    "I don't know where",
+    "I'm gonna sleep",
+    "Everywhere is fully booked",
+    "It's getting bad",
+    "I'm a little nervous",
+    "I'm gonna have to",
+    "sleep in the park"
+   ],
+   "rotate": 270
+  },
+  {
+   "clip": "8698",
+   "in": 2.7,
+   "out": 12.4,
+   "why": "the turn, in his words: a story posted online, the English teacher says he will host him",
+   "say": [
+    "So that girl that I met",
+    "at the airport",
+    "she posted on her Instagram story",
+    "that I didn't have a place to stay",
+    "And her English teacher responded",
+    "and said that he will host me"
+   ]
+  },
+  {
+   "clip": "8698",
+   "in": 21.0,
+   "out": 33.7,
+   "why": "she calls, the teacher is coming to pick him up",
+   "say": [
+    "And she called me",
+    "and she told me that her",
+    "English teacher is going to come",
+    "pick me up and host me",
+    "So he's going to come",
+    "He's going to be here in 10 minutes",
+    "and I'm gonna go stay",
+    "with a random guy",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "8700",
+   "in": 0.0,
+   "out": 6.1,
+   "why": "the stranger arrives, snacks first",
+   "say": [
+    "Alright, so the English teacher",
+    "I'm with him right now",
+    "Get some snacks, let's go"
+   ]
+  },
+  {
+   "clip": "8707",
+   "in": 20.5,
+   "out": 29.75,
+   "layout": "middle",
+   "why": "the host says why: 'I'm always willing to help others.' Really? Yes. Ends on the second yes",
+   "say": [
+    "Really?",
+    "And that's why you reached out",
+    "to the Instagram, her Instagram?",
+    "It's one of the reasons",
+    "What other reason?",
+    "Other reasons?"
+   ],
+   "rotate": 270
+  },
+  {
+   "clip": "8707",
+   "in": 29.75,
+   "out": 33.85,
+   "layout": "middle",
+   "why": "the host says why: 'I'm always willing to help others.' Ends there: the Really?/Yes exchange after it is murmured and unclear (Groq heard Yes in one pass, No in another), so it is cut.",
+   "say": [
+    "I'm always willing to help others"
+   ],
+   "zoom": 1.25,
+   "rotate": 270
+  }
+ ],
+ "rotate_note": "8693 and 8707 are shot looking up at the ceiling and their -90 rotation tag leaves the faces sideways. rotate 270 on the beat (checked on frames: faces upright, ceiling above), layout middle so the whole landscape picture and the speaker stay in frame."
+}

@@ -1,0 +1,35 @@
+{
+ "name": "interaction-egypt-smile",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Sinai, Jan 2025: a driver turned around to pick him up 'because we saw your smile', then in a pickup truck bed the locals offer a village tour and he says they have a good smile, a good heart, good eyes. Two rides on the same trip, told as one idea (kindness to a smiling stranger). The driver's line is reported by Tal, not on mic. Different day and outfit between the two rides, so the title does not claim one ride.",
+ "title": "A stranger turned around to pick me up in Egypt because of my smile 🇪🇬",
+ "title_lines": [
+  "A stranger turned around to pick me up",
+  "in Egypt because of my smile"
+ ],
+ "title_options": [
+  "pov: you're hitchhiking in Egypt and strangers come back for you 🇪🇬",
+  "hitchhiking Egypt: they said we saw your smile 🇪🇬"
+ ],
+ "post_caption": "We saw your smile and you have good energy, so we came back to pick you up.",
+ "flag": "egypt",
+ "src": {
+  "0256": "A:/COPY 12/Egypt/iCloud Photos/IMG_0256.MP4",
+  "0365": "A:/COPY 12/Egypt/iCloud Photos/IMG_0365.MP4"
+ },
+ "beats": [
+  {"clip": "0256", "in": 0.0, "out": 6.8, "x": 0.5,
+   "why": "opens on his face by the road: someone turned around to pick him up",
+   "say": ["All right, so right now", "I'm on the side of the road.", "I'm hitchhiking and someone", "just turned around,", "came to pick me up", "and I asked them", "why they come pick me up."]},
+  {"clip": "0256", "in": 6.8, "out": 15.8, "x": 0.5, "y": 0.3, "zoom": 1.25,
+   "why": "punch-in on the line: we saw your smile and you have good energy, so we came back",
+   "say": ["And they said,", "we saw your smile", "and you have good energy,", "so we came back", "to pick you up.", "And so I got a ride", "and right now I'm just on the side", "of the highway walking.", "Hopefully someone", "picks me up right here."]},
+  {"clip": "0365", "in": 1.0, "out": 21.6, "x": 0.5,
+   "why": "next ride in a pickup: locals offer a tour of their village, 'good smile, good heart, good eyes'. Cut before the 'awkward' joke so it ends on 'good people'",
+   "say": ["All right, so right now", "we're hitchhiking.", "~Oh my God.", "And these locals were like,", "do you want us to give you", "a tour of our village?", "So we're like, sure, we guess.", "I don't know, we don't have a plan,", "so why not?", "Yeah, very nice people.", "You know why?", "It's because they have a good smile,", "they have a good heart,", "good eyes.", "Not like attraction,", "but like good people."]}
+ ]
+}

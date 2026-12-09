@@ -1,0 +1,102 @@
+{
+ "name": "interaction-greece-two-deals",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "Two deals said out loud, back to back: a video for a free ferry ride to a Greek island ('Deal, man'), then on the island a video for a boat tour to the blue caves, in broken English on both sides ('Video of boat. Yes. Deal.'). Both faces are in frame both times.",
+ "title": "pov: you pay for a Greek island trip with videos 🇬🇷",
+ "title_lines": [
+  "pov: you pay for a",
+  "Greek island trip",
+  "with videos"
+ ],
+ "title_options": [
+  "pov: you pay for a Greek island trip with videos 🇬🇷",
+  "Video of boat. Yes. Deal. 🇬🇷",
+  "Deal, man 🇬🇷"
+ ],
+ "post_caption": "Video of boat. Yes. Deal.",
+ "flag": "greece",
+ "src": {
+  "ferry": "A:/COPY 12/Greece/360 vids/temp_video_1697333289709.mp4",
+  "onboard": "A:/COPY 12/Greece/360 vids/temp_video_1697333166261.mp4",
+  "arrive": "A:/COPY 12/Greece/360 vids/temp_video_1697029669182.mp4",
+  "boat": "A:/COPY 12/Greece/360 vids/temp_video_1697029542228.mp4"
+ },
+ "beats": [
+  {
+   "clip": "ferry",
+   "in": 0.0,
+   "out": 13.2,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the first ask and the first deal, on the quay. Already a 9:16 reframe of his 360 clip, both men in frame. Whole file",
+   "say": [
+    "Excuse me, how are you?",
+    "Nice to meet you.",
+    "~Hi, nice to meet you. Nice to meet you.",
+    "Hey, I'm wondering,\nyou do Blue Cave tours?",
+    "Yes, we have.",
+    "Okay, so I want to come\nmake a video for you guys",
+    "in exchange for\na free ferry ride.",
+    "Okay, yes.",
+    "Is this okay with you?",
+    "Deal, man."
+   ]
+  },
+  {
+   "clip": "onboard",
+   "in": 0.0,
+   "out": 4.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "on the ferry, the wake behind him. Groq garbles the second half, so only the first half is captioned (the corpus reads 'So I got the ferry ride for free to the island')",
+   "say": [
+    "I got the ferry ride",
+    "~from Free City Island to get out."
+   ]
+  },
+  {
+   "clip": "arrive",
+   "in": 0.0,
+   "out": 7.5,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "walking off the quay on the island. Whole file",
+   "say": [
+    "I just arrived to this Greek island.",
+    "I got a free ferry ride,",
+    "and now I need to find someone",
+    "to take me to the blue caves.",
+    "Let's do it."
+   ]
+  },
+  {
+   "clip": "boat",
+   "in": 0.0,
+   "out": 15.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "the second deal with the boat man in the white shirt, both in frame. Whole file, ends on 'Thank you, brother' and the handshake",
+   "say": [
+    "Hello, how are you?",
+    "Tal, nice to meet you.",
+    "~Yes, good to meet you.",
+    "I'm wondering if I can\nmake a video for you",
+    "and you take me boat tour.",
+    "This is okay for you?",
+    "I make you one minute video.",
+    "Okay.",
+    "We have deal?",
+    "Video, video.",
+    "Video of boat.",
+    "Yes.",
+    "Deal.",
+    "Thank you, brother."
+   ]
+  }
+ ]
+}

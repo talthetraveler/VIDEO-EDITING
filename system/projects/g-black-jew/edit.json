@@ -1,0 +1,145 @@
+{
+ "_brief": "Tal 2026-11-20: 'work on a couple, whatever you want'. Full story from the 2026-10-28 TO EDIT zip (720p Apple export). House look 2026-11-16: classic captions, no title, no music, end text.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 10,
+ "captionStyle": "karaoke",
+ "capY": 0.67,
+ "capSize": 74,
+ "capColor": [
+  255,
+  222,
+  0
+ ],
+ "endText": [
+  "Follow our journey as we spread",
+  "kindness and positivity"
+ ],
+ "title": "POV: MEETING A BLACK JEW ✡️\nIN ISRAEL 🇮🇱",
+ "titleStyle": "pill",
+ "titleY": 260,
+ "titleSize": 64,
+ "titleHold": 8,
+ "out": "G_BLACK_JEW_V3_RAW.mp4",
+ "beats": [
+  [
+   "local-9a1fe3691f94c196",
+   1.4,
+   17.05,
+   0.5,
+   "HOOK: I love your style. Connecticut. Are you Jewish? Hell yeah. A Black Jew? People think Jews only come from Europe - Jews come from all over the world",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-30f02aaea3054b91",
+   0.22,
+   10.4,
+   0.5,
+   "You want to live here? Why? Israel is beautiful, closer friends than my hometown",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-30f02aaea3054b91",
+   20.48,
+   33.85,
+   0.5,
+   "I'm Jewish, I practice the holidays, Shabbat is amazing. Favourite part about being Jewish? The community",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-ca6b1f84fb711717",
+   80.68,
+   85.48,
+   0.5,
+   "Have you ever been hated because you're Jewish? Yes, absolutely",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-ca6b1f84fb711717",
+   100.966,
+   112.464,
+   0.5,
+   "Magen David, Hebrew tattoo, very open - 'oh you're a Jew, we don't mess with that'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-ca6b1f84fb711717",
+   131.64,
+   134.3,
+   0.5,
+   "Tal: from one Jew to another, I love you man. G: I love you too",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-9a1fe3691f94c196",
+   50.2,
+   60.17,
+   0.5,
+   "Message to people who hate: live your life, talk to people, learn, get educated",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-9a1fe3691f94c196",
+   73.525,
+   80.27,
+   0.5,
+   "If people met each other and didn't judge from online, we're more similar than different. Exactly.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-9a1fe3691f94c196",
+   214.27,
+   217.94,
+   0.5,
+   "If people spread more love the world would be a better place. Absolutely.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "local-9a1fe3691f94c196",
+   218.77,
+   222.7,
+   0.5,
+   "END: what's your name? G. Yes sir.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ]
+ ]
+}

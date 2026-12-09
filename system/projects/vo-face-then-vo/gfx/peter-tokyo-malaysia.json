@@ -1,0 +1,17 @@
+{
+ "duration": 5.1,
+ "icon": "none",
+ "title": "",
+ "points": [
+  {
+   "label": "TOKYO",
+   "lon": 139.69,
+   "lat": 35.69
+  },
+  {
+   "label": "MALAYSIA",
+   "lon": 101.69,
+   "lat": 3.14
+  }
+ ]
+}

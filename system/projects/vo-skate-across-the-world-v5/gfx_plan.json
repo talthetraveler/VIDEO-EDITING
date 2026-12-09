@@ -1,0 +1,298 @@
+{
+ "map": {
+  "lon0": -95,
+  "lon1": 145,
+  "lat0": -28,
+  "lat1": 58,
+  "route": [
+   {
+    "label": "MIAMI",
+    "lon": -80.19,
+    "lat": 25.76
+   },
+   {
+    "label": "",
+    "lon": -82.37,
+    "lat": 23.11
+   },
+   {
+    "label": "",
+    "lon": -77.3,
+    "lat": 18.1
+   },
+   {
+    "label": "",
+    "lon": -77.0,
+    "lat": -0.5
+   },
+   {
+    "label": "",
+    "lon": -15.95,
+    "lat": 23.7
+   },
+   {
+    "label": "",
+    "lon": -13.05,
+    "lat": 20.5
+   },
+   {
+    "label": "",
+    "lon": 25.86,
+    "lat": -17.92
+   },
+   {
+    "label": "",
+    "lon": 35.7,
+    "lat": -6.2
+   },
+   {
+    "label": "",
+    "lon": 38.7,
+    "lat": 9.0
+   },
+   {
+    "label": "",
+    "lon": 31.24,
+    "lat": 30.04
+   },
+   {
+    "label": "",
+    "lon": 35.42,
+    "lat": 29.58
+   },
+   {
+    "label": "",
+    "lon": 32.86,
+    "lat": 39.93
+   },
+   {
+    "label": "",
+    "lon": 23.73,
+    "lat": 37.98
+   },
+   {
+    "label": "",
+    "lon": 19.82,
+    "lat": 41.33
+   },
+   {
+    "label": "",
+    "lon": 44.8,
+    "lat": 41.7
+   },
+   {
+    "label": "",
+    "lon": 58.4,
+    "lat": 23.6
+   },
+   {
+    "label": "",
+    "lon": 74.6,
+    "lat": 36.3
+   },
+   {
+    "label": "",
+    "lon": 79.8,
+    "lat": 11.9
+   },
+   {
+    "label": "",
+    "lon": 80.7,
+    "lat": 7.3
+   },
+   {
+    "label": "",
+    "lon": 112.9,
+    "lat": -7.9
+   },
+   {
+    "label": "",
+    "lon": 98.9,
+    "lat": 8.1
+   },
+   {
+    "label": "",
+    "lon": 102.1,
+    "lat": 19.9
+   },
+   {
+    "label": "",
+    "lon": 104.98,
+    "lat": 22.8
+   },
+   {
+    "label": "",
+    "lon": 108.0,
+    "lat": 34.0
+   },
+   {
+    "label": "",
+    "lon": 106.9,
+    "lat": 47.9
+   },
+   {
+    "label": "",
+    "lon": 121.5,
+    "lat": 25.0
+   },
+   {
+    "label": "",
+    "lon": 139.7,
+    "lat": 35.7
+   }
+  ],
+  "note": "illustrative sweep through countries he has footage from (folders in A:/COPY 12); NOT his travel order; no pin in Israel or the West Bank"
+ },
+ "items": [
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "PAKISTAN",
+   "t": "ins0+1.50",
+   "until": "ins1+0",
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "TAIWAN",
+   "t": "ins1+1.36",
+   "until": "ins2+0",
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "CHINA",
+   "t": "ins2+0.84",
+   "until": "ins3+0",
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "OMAN",
+   "t": "ins3+0.78",
+   "until": "ins4+0",
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "JORDAN",
+   "t": "ins4+0.70",
+   "until": "ins5+0",
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "title",
+   "t": "at:Hi, my name's Tal",
+   "until": "at:skateboarding across the world"
+  },
+  {
+   "type": "cards",
+   "t": "at:no money",
+   "until": "end:using my camera+0.1",
+   "cards": [
+    [
+     "NO MONEY",
+     "at:money"
+    ],
+    [
+     "NO PLAN",
+     "at:plan"
+    ],
+    [
+     "ONE CAMERA",
+     "at:my camera"
+    ]
+   ]
+  },
+  {
+   "type": "map_home",
+   "t": "at:I left Miami",
+   "age_t": "at:seventeen",
+   "until": "at:with a backpack"
+  },
+  {
+   "type": "map_route",
+   "t": "at:and nearly fifty",
+   "t2": "end:countries later",
+   "until": "at:a bed"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "CHINA",
+   "t": "at:In China",
+   "dur": 1.0,
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "2 NIGHTS",
+   "t": "at:two nights",
+   "dur": 1.0,
+   "pin": false,
+   "style": "num"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "2 BURGERS",
+   "t": "at:two burgers",
+   "dur": 1.0,
+   "pin": false,
+   "style": "num"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "PAKISTAN",
+   "t": "at:In Pakistan",
+   "dur": 1.1,
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "MONGOLIA",
+   "t": "at:In Mongolia",
+   "dur": 1.1,
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "THE AMAZON",
+   "t": "at:In the Amazon",
+   "dur": 1.1,
+   "pin": true,
+   "style": "place"
+  },
+  {
+   "type": "pop",
+   "slot": "pop",
+   "text": "VICTORIA FALLS",
+   "t": "at:Victoria Falls",
+   "dur": 1.2,
+   "pin": true,
+   "style": "place",
+   "size": 78
+  },
+  {
+   "type": "skate_out",
+   "t": "at:not done skating",
+   "dur": 1.6
+  }
+ ]
+}

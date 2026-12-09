@@ -1,0 +1,77 @@
+{
+ "name": "interaction-dakhla-brother-talal",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A stranger he met on the street in Dakhla waited 20 minutes to feed him at sunset with his whole family; the host welcomes him 'dear brother Talha ... my home' through a translation phone. FLAG: Sony picture is soft on the host beats. Not the 'welcome sign' Tal remembered: the footage shows a spoken/translated welcome and a translator screen, no sign found. Camera date says August but the speech says Ramadan/breaking the fast, so the reel says 'break the fast'.",
+ "title": "a stranger in Western Sahara waited 20 minutes to feed me at sunset",
+ "title_lines": [
+  "a stranger in Western Sahara waited",
+  "20 minutes to feed me at sunset"
+ ],
+ "title_options": [
+  "pov: a stranger in Western Sahara invites you home to break the fast",
+  "dear brother Talal, welcome to my home"
+ ],
+ "post_caption": "A stranger I met walking in Dakhla invited me to break the fast with his whole family.",
+ "flag": "none",
+ "src": {
+  "0105": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0105.MP4",
+  "0114": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0114.MP4",
+  "0129": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0129.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0105",
+   "in": 0.46,
+   "out": 17.0,
+   "why": "hook: he is eating, gets a call, a man has waited 20 minutes for him to come eat, everyone is fasting until sunset (Ramadan). Starts on 'I was just sitting down'",
+   "say": [
+    "I was just sitting down",
+    "enjoying the meal",
+    "and then I got a call",
+    "from someone saying",
+    "that he's been waiting for me",
+    "for like 20 minutes to come eat",
+    "because basically like everyone",
+    "is not eating right now.",
+    "They're waiting till the sunset",
+    "to eat because they haven't been eating",
+    "all day because of Ramadan."
+   ]
+  },
+  {
+   "clip": "0114",
+   "in": 2.0,
+   "out": 8.7,
+   "why": "the welcome, read through a translation phone: 'dear brother Talha ... my home'",
+   "orig": "translator voice, English",
+   "say": [
+    "I was so happy,",
+    "dear brother Talha,",
+    "to have you in Dakhla City,",
+    "my home.",
+    "Brother Talha is one of",
+    "the American nationalities."
+   ]
+  },
+  {
+   "clip": "0129",
+   "in": 8.15,
+   "out": 24.5,
+   "why": "payoff: food, the whole family, 'strangers that just have become my friends'. Ends on 'this is so nice'",
+   "say": [
+    "I've met like a bunch of new people.",
+    "Look at the food that they gave me.",
+    "And it's crazy to be sitting here right now,",
+    "just in the middle of the Western Sahara,",
+    "with strangers",
+    "that just have become my friends.",
+    "And this is so nice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "name": "interaction-china-decathlon",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A shop worker he met minutes earlier turns up at his table with bags of drinks she bought for him, for no reason. Then he says what it meant.",
+ "title": "Who said China isn't friendly? 🇨🇳",
+ "title_lines": [
+  "Who said China isn't friendly?"
+ ],
+ "title_options": [
+  "Who said China isn't friendly? 🇨🇳",
+  "You're the nicest Decathlon worker 🇨🇳",
+  "They wanna share their culture 🇨🇳"
+ ],
+ "post_caption": "You're the nicest Decathlon worker.",
+ "flag": "china",
+ "src": {
+  "0087": "A:/COPY 12/china/gopro vlog/DJI_20250728134109_0087_D.MP4",
+  "0088": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+  "0089": "A:/COPY 12/china/gopro vlog/DJI_20250728134506_0089_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0087",
+   "in": 0.0,
+   "out": 15.4,
+   "x": 0.42,
+   "why": "the gift, one unbroken shot from the first word to the nicest worker line",
+   "say": [
+    "Coffee? Coconut? Orange?",
+    "Yeah, I can't",
+    "You bought this for us?",
+    "Yes",
+    "Wow!",
+    "No worries",
+    "That's so nice!",
+    "~Yeah, no, just because",
+    "You're the nicest\nDecathlon worker"
+   ]
+  },
+  {
+   "clip": "0088",
+   "in": 11.29,
+   "out": 25.42,
+   "why": "what she brought and why. Stops on his laugh, before 'also I buy those for my family', where the clip ends mid-sentence | MIDDLE 2026-11-02: her face was cut at the left edge on \"Yes, this is special Chinese drink\"",
+   "say": [
+    "Yes, this is special\nChinese drink",
+    "black tea coffee",
+    "And it's popular\ncoconut tea",
+    "Why did you buy\nall this for us?",
+    "I just wanted to\nshare with you",
+    "You just wanted to\nshare with us?",
+    "Yes",
+    "That's so nice"
+   ],
+   "layout": "middle"
+  },
+  {
+   "clip": "0089",
+   "in": 0.18,
+   "out": 13.05,
+   "x": 0.41,
+   "why": "he says what it meant",
+   "say": [
+    "That's actually crazy",
+    "like a random girl that\nI just met at Decathlon",
+    "like in the middle of\nnowhere in China",
+    "just bought for me and my friend",
+    "tea and coffee\nand a bunch of things",
+    "like she's a stranger"
+   ]
+  },
+  {
+   "clip": "0089",
+   "in": 13.5,
+   "out": 17.78,
+   "x": 0.41,
+   "why": "the title's answer",
+   "say": [
+    "I mean, I didn't know people\nin China were that friendly"
+   ]
+  },
+  {
+   "clip": "0089",
+   "in": 23.08,
+   "out": 28.4,
+   "x": 0.41,
+   "why": "the end word. Stops before the food-for-video talk",
+   "say": [
+    "they want to share\ntheir culture",
+    "their food, their drinks",
+    "whatever it is",
+    "it's amazing",
+    "We're so lucky"
+   ]
+  }
+ ]
+}

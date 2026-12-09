@@ -1,0 +1,275 @@
+{
+ "name": "vo-like-DWjeCATkRig",
+ "text": "So I stayed with one of these families, way out at the far end of Mongolia. So the first thing I did was go meet the eagle. And if that wasn't crazy enough on its own, right next to the eagle, they keep two little wolves. But the craziest part was inside the house. And then the temperature dropped. So if you ever stay with an eagle hunter in Mongolia, be nice to the eagle. I'm kidding. But for these families, this is just normal life. I'm traveling the world with no money, paying my way with my camera, so follow for more stories like this.",
+ "look": "B-green",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pop_y": 330,
+ "pops": [
+  {
+   "at": "far end of Mongolia",
+   "text": "MONGOLIA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "two little wolves",
+   "text": "2 WOLVES",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012428.MP4",
+   "in": 0.55,
+   "dur": 5.3,
+   "post": 0.05,
+   "why": "open on Tal on camera saying the hook in his own words (the real eagle hunters of Mongolia)",
+   "caps": [
+    {
+     "t0": 0.07,
+     "t1": 1.0,
+     "text": "We've come here to meet"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.7,
+     "text": "the eagle hunters"
+    },
+    {
+     "t0": 2.7,
+     "t1": 3.9,
+     "text": "the real eagle hunters"
+    },
+    {
+     "t0": 3.9,
+     "t1": 5.25,
+     "text": "of Mongolia"
+    }
+   ]
+  },
+  {
+   "after": "go meet the eagle",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 9.3,
+   "dur": 2.2,
+   "why": "his live reaction to the eagle",
+   "caps": [
+    {
+     "t0": 0.3,
+     "t1": 1.2,
+     "text": "Look at that thing"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.2,
+     "text": "Look at that beast"
+    }
+   ]
+  },
+  {
+   "after": "two little wolves",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012432.MP4",
+   "in": 1.6,
+   "dur": 5.55,
+   "why": "Tal on tape explaining why the wolves are there (the escalation, in his words)",
+   "caps": [
+    {
+     "t0": 0.06,
+     "t1": 1.0,
+     "text": "They catch these wolves"
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.35,
+     "text": "and they keep them"
+    },
+    {
+     "t0": 2.35,
+     "t1": 3.5,
+     "text": "and then in the wintertime"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.3,
+     "text": "they train the eagles"
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.5,
+     "text": "how to catch them and come back"
+    }
+   ]
+  },
+  {
+   "after": "inside the house",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012433.MP4",
+   "in": 0.4,
+   "dur": 6.6,
+   "why": "walking into the yurt: the falcon, the fastest animal in the world (stops well before 'that's his kid'); runs on to 7.0 s so the falcon itself is on screen (dark yurt floor, ~L28: a short payoff glimpse, exposure-matched not gamma-lifted)",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.4,
+     "text": "We just entered their home"
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.75,
+     "text": "and inside their home lives a falcon"
+    },
+    {
+     "t0": 2.75,
+     "t1": 4.65,
+     "text": "the fastest animal in the world"
+    },
+    {
+     "t0": 4.65,
+     "t1": 5.55,
+     "text": "I'm not even joking"
+    },
+    {
+     "t0": 5.55,
+     "t1": 6.6,
+     "text": "Look at this"
+    }
+   ]
+  },
+  {
+   "after": "the temperature dropped",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012435.MP4",
+   "in": 0.34,
+   "dur": 4.25,
+   "why": "the cow-poop fire, said by Tal as it happened",
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.6,
+     "text": "So it's starting to get freezing"
+    },
+    {
+     "t0": 1.6,
+     "t1": 2.76,
+     "text": "so we're making a fire"
+    },
+    {
+     "t0": 2.76,
+     "t1": 4.2,
+     "text": "We're using cow poop to make the fire"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012428.MP4",
+   "in": 0.55,
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234320_0033_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "at": "So I stayed with",
+   "why": "the family's yurts, far from anything"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012429.MP4",
+   "in": 7.0,
+   "x": 0.5,
+   "at": "So the first thing",
+   "why": "walking up to the eagle"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 9.3,
+   "x": 0.5
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 11.87,
+   "x": 0.5,
+   "at": "And if that wasn't",
+   "why": "same take continued: the eagle on its rock, the yard"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012431.MP4",
+   "in": 0.1,
+   "x": 0.2,
+   "at": "right next to the",
+   "why": "the wolves' rock (kept left of the people standing at right)"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012432.MP4",
+   "in": 1.6,
+   "x": 0.4
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012428.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "at": "But the craziest part",
+   "why": "walking to the house"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012433.MP4",
+   "in": 0.4,
+   "x": 0.4
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234320_0033_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "at": "And then the temperature",
+   "why": "the open steppe, nothing around"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012435.MP4",
+   "in": 0.34,
+   "x": 0.3
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012430.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "at": "So if you ever",
+   "why": "the joke lands on the eagle, not the family"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012503.MP4",
+   "in": 7.0,
+   "x": 0.55,
+   "at": "I'm kidding",
+   "why": "normal life: riding out across the valley, adult only"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234410_0034_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "at": "I'm traveling the world",
+   "why": "CTA over the yurts in the valley (drone; no lip flap)"
+  }
+ ],
+ "voice_take": "F (provisional, coordinator 2026-11-11 02:45): multilingual v2, stab 0.22, sim 0.80, style 0.60, speed 1.12, natural pauses (gaps 9.0)",
+ "pop_hide_caps": true
+}

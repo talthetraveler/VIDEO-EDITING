@@ -1,0 +1,19 @@
+# torch and torchvision come from https://download.pytorch.org/whl/cu128 for the GPU
+open_clip_torch
+faiss-cpu
+fastapi
+uvicorn[standard]
+python-multipart
+librosa
+scenedetect
+opencv-python-headless
+numpy
+scipy
+pillow
+pydantic
+rapidfuzz
+soundfile
+pytest
+httpx
+faster-whisper
+whisperx

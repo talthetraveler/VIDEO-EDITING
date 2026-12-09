@@ -1,0 +1,32 @@
+{
+ "total": 12.37,
+ "cuts": [
+  0.0,
+  1.63,
+  2.6,
+  3.57,
+  4.57,
+  5.53,
+  6.5,
+  7.47,
+  8.47,
+  9.43,
+  10.4,
+  11.37,
+  12.37
+ ],
+ "beats": [
+  " 0 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@18.0 1.63s luma 119 clip 22.6s hdr False | HOOK: Tal walks toward camera across the desert, dome behind (shot 17.83-20.0 s of the source)",
+  " 1 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@2.25 0.98s luma 114 clip 22.6s hdr False | dome with stairs (shot 2.2-3.27)",
+  " 2 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@3.32 0.98s luma 120 clip 22.6s hdr False | wide camp, domes (3.27-4.37)",
+  " 3 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@7.85 0.98s luma 132 clip 22.6s hdr False | Tal opens the curtains, back to camera (7.8-8.9)",
+  " 4 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@5.58 0.98s luma 105 clip 22.6s hdr False | interior bed, gold ceiling (5.53-6.63)",
+  " 5 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@16.75 0.98s luma 114 clip 22.6s hdr False | domes against the rocks (16.7-17.83)",
+  " 6 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@10.02 0.98s luma 147 clip 22.6s hdr False | glass dome view out (9.97-11.1)",
+  " 7 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@21.25 0.98s luma 113 clip 22.6s hdr False | glass dome close (21.2-22.57)",
+  " 8 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@0.1 0.98s luma 114 clip 22.6s hdr False | Tal walks into the dome (0-1.2)",
+  " 9 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@12.28 0.98s luma 104 clip 22.6s hdr False | bed, pillows (12.23-13.37)",
+  "10 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@14.48 0.98s luma 109 clip 22.6s hdr False | (14.43-15.57) unverified content, swap if weak",
+  "11 KEEP copy_A387E0B2-0D72-46E9-8F41-71A35C1E6F15.MP4@20.05 0.98s luma 115 clip 22.6s hdr False | END: dome by the hedge, calm (20.0-21.2)"
+ ]
+}

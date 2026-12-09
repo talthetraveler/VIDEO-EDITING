@@ -1,0 +1,138 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/De93WpLtWzO.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6316.MP4",
+   "ss": 1.0,
+   "dur": 2.13,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "HOOK, moving: motorboat on the jungle river",
+   "overlay": "overlay.png"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6434.MP4",
+   "ss": 10.0,
+   "dur": 0.74,
+   "zoom": 1.4,
+   "x": 0.9,
+   "y": 0.5,
+   "why": "canoe, smiling man"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240617063249_0126_D.MP4",
+   "ss": 3.0,
+   "dur": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: the village"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00091 (1).MTS",
+   "ss": 1.0,
+   "dur": 0.66,
+   "zoom": 1,
+   "x": 0.6,
+   "y": 0.5,
+   "why": "Minigua prepares a dart"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6283.MP4",
+   "ss": 50.0,
+   "dur": 0.67,
+   "zoom": 1.5,
+   "x": 0.3,
+   "y": 0.3,
+   "why": "man smiling"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6230.MP4",
+   "ss": 38.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "village hut"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00320.MTS",
+   "ss": 45.0,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.4,
+   "y": 0.5,
+   "why": "the son of the Waorani leader"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6434.MP4",
+   "ss": 16.0,
+   "dur": 0.7,
+   "zoom": 1.4,
+   "x": 0.9,
+   "y": 0.5,
+   "why": "canoe, smiling man 2"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/drone/DJI_20240617063356_0127_D.MP4",
+   "ss": 5.0,
+   "dur": 0.67,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "drone: river and village"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/sony videos/00090 (1).MTS",
+   "ss": 20.0,
+   "dur": 0.7,
+   "zoom": 1,
+   "x": 0.8,
+   "y": 0.5,
+   "why": "Minigua smiling"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6316.MP4",
+   "ss": 3.5,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "river driver"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6241.MP4",
+   "ss": 3.0,
+   "dur": 0.63,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "why": "palm tree, villager far away"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6283.MP4",
+   "ss": 100.0,
+   "dur": 0.67,
+   "zoom": 1.4,
+   "x": 0.5,
+   "y": 0.4,
+   "why": "two men smiling"
+  },
+  {
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_6425.MP4",
+   "ss": 9.0,
+   "dur": 0.6,
+   "zoom": 1.3,
+   "x": 0,
+   "y": 0.5,
+   "why": "canoe loaded with supplies"
+  }
+ ]
+}

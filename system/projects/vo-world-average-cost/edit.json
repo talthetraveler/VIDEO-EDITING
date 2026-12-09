@@ -1,0 +1,289 @@
+{
+ "name": "vo-world-average-cost",
+ "text": "A year of backpacking around the world costs about twenty thousand dollars on average, and I've been doing it for years now, nearly fifty countries, and I almost never pay for a meal, a bed or a ride. Because it turns out every hotel and restaurant and car company out there needs videos, and I make videos. So in Albania, a car rental company took the deal, for three days. Then in China, it worked at a burger place. At Victoria Falls, a video got me a seat right on the edge of the waterfall, for free. And in Pakistan, a guy I'd met twenty minutes before took me home. And in the Amazon, nobody asked me for a single dollar. None of it was luck. I just asked, and I had something to give. So the average year is twenty thousand dollars. Mine was a camera.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "twenty thousand dollars on average",
+   "text": "$20,000",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "So in Albania",
+   "text": "#1 ALBANIA",
+   "color": "yellow",
+   "dur": 1.3
+  },
+  {
+   "at": "Then in China",
+   "text": "#2 CHINA",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "At Victoria Falls",
+   "text": "#3 VICTORIA FALLS",
+   "color": "yellow",
+   "dur": 1.3
+  },
+  {
+   "at": "And in Pakistan",
+   "text": "#4 PAKISTAN",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "And in the Amazon",
+   "text": "#5 THE AMAZON",
+   "color": "yellow",
+   "dur": 1.3
+  }
+ ],
+ "sfx": [
+  {
+   "at": "twenty thousand dollars on average",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "after": "for three days",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250926002245_0109_D.MP4",
+   "in": 0.0,
+   "dur": 6.1,
+   "why": "SYNC the payoff of the Albania deal, on the night: in the Porsche he got for content",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.95,
+     "text": "Yo guys, check this out"
+    },
+    {
+     "t0": 2.1,
+     "t1": 3.5,
+     "text": "I'm in a Porsche"
+    },
+    {
+     "t0": 3.5,
+     "t1": 4.8,
+     "text": "that I just got by"
+    },
+    {
+     "t0": 4.8,
+     "t1": 6.1,
+     "text": "creating content for this guy"
+    }
+   ]
+  },
+  {
+   "after": "at a burger place",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "in": 2.2,
+   "dur": 5.38,
+   "why": "SYNC the deal said on the spot: two burgers for a video",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.9,
+     "text": "We're here at this restaurant"
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.3,
+     "text": "They're giving us this burger"
+    },
+    {
+     "t0": 3.25,
+     "t1": 4.2,
+     "text": "Two burgers for free"
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.38,
+     "text": "in exchange for a video"
+    }
+   ]
+  },
+  {
+   "after": "took me home",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "in": 5.05,
+   "dur": 5.95,
+   "why": "SYNC three on one motorbike to the stranger's house",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.4,
+     "text": "This is how you can fit"
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.4,
+     "text": "three people on a motorbike"
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.0,
+     "text": "Not bad"
+    },
+    {
+     "t0": 3.9,
+     "t1": 5.95,
+     "text": "Pakistani way, Pakistani style"
+    }
+   ]
+  },
+  {
+   "after": "for a single dollar",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5742.MP4",
+   "in": 19.7,
+   "dur": 3.4,
+   "why": "SYNC the Amazon payoff in his words on the day: they wanted him to stay two weeks",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.9,
+     "text": "The chairman's trying to convince me"
+    },
+    {
+     "t0": 1.9,
+     "t1": 3.4,
+     "text": "to stay here two weeks"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250925152251_0079_D.MP4",
+   "in": 0.5,
+   "why": "hook face: Tal at the airport, the year-of-travel number"
+  },
+  {
+   "at": "and I've been doing it",
+   "clip": "A:/COPY 12/taiwan/drone/DJI_0021.MP4",
+   "in": 20.0,
+   "why": "drone over fields to the coast: years of countries"
+  },
+  {
+   "at": "and I almost never pay",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803185713_0162_D.MP4",
+   "in": 3.0,
+   "why": "a free ride on the back of a van over a river in Pakistan"
+  },
+  {
+   "at": "Because it turns out",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3683.MP4",
+   "in": 0.2,
+   "why": "inside a restaurant: every business needs videos"
+  },
+  {
+   "at": "and car company out there",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250926161857_0133_D.MP4",
+   "in": 10.0,
+   "why": "a car company's car: the Porsche on the road"
+  },
+  {
+   "at": "and I make videos",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_7010.MOV",
+   "in": 5.0,
+   "why": "Tal at the table pitching a video deal (Taiwan)"
+  },
+  {
+   "at": "So in Albania",
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250926161857_0133_D.MP4",
+   "in": 2.0,
+   "why": "the payoff picture: Tal and Max in the Porsche, daytime"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/albania/gopro vlog/DJI_20250926002245_0109_D.MP4",
+   "in": 0.0
+  },
+  {
+   "at": "Then in China",
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3686.MP4",
+   "in": 0.5,
+   "why": "the burger itself"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/china/iphone clips/IMG_3684.MP4",
+   "in": 2.2
+  },
+  {
+   "at": "At Victoria Falls",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 4.5,
+   "why": "the falls, spray and rainbow"
+  },
+  {
+   "at": "right on the edge of the waterfall",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "in": 10.5,
+   "why": "the payoff: Tal in the pool on the edge of the falls"
+  },
+  {
+   "at": "And in Pakistan",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "in": 2.09,
+   "why": "the stranger's motorbike; same take runs into the sync"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250804204926_0298_D.MP4",
+   "in": 5.05
+  },
+  {
+   "at": "And in the Amazon",
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5676.MP4",
+   "in": 2.0,
+   "why": "the canoe into the Amazon"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/Ecuador/iphone clips/IMG_5742.MP4",
+   "in": 19.7
+  },
+  {
+   "at": "None of it was luck",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9036.MP4",
+   "in": 19.0,
+   "why": "Tal asking a hostel owner face to face (Taiwan)"
+  },
+  {
+   "at": "So the average year",
+   "clip": "A:/COPY 12/albania/drone/DJI_0370.MP4",
+   "in": 2.0,
+   "why": "his own drone shot: the camera that paid for it"
+  },
+  {
+   "at": "Mine was a camera",
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "in": 0.5,
+   "why": "close: Tal at the falls, 'mine was a camera'"
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "list reel with numbered place pops (#1-#5) instead of full chapter cards; each place is one VO setup line and the person/moment says the payoff in sync; bookended by the $20,000 average and 'mine was a camera'",
+ "notes": "VO lines that the syncs now say were removed so no fact is said twice (Porsche, two burgers, three on a motorbike, two weeks). The $20,000 is the approved script's planning-baseline figure ('on average'). The Porsche sync (0109) is at night, mean luma ~35 before the builder's exposure match.",
+ "pop_hide_caps": true
+}

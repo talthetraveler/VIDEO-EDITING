@@ -1,0 +1,17 @@
+{
+ "duration": 6.3,
+ "icon": "none",
+ "title": "",
+ "points": [
+  {
+   "label": "MALAYSIA",
+   "lon": 101.69,
+   "lat": 3.14
+  },
+  {
+   "label": "FRANCE",
+   "lon": 2.35,
+   "lat": 48.86
+  }
+ ]
+}

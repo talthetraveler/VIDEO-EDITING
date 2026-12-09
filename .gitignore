@@ -162,3 +162,104 @@ system/projects/*/posting.json
 
 # Resemble Enhance (AI speech cleanup) - its own Python env, never pushed
 system/.venv-audio/
+
+# rclone (Google Drive move, 2026-11-10): binary + OAuth token config, never commit
+system/bin/rclone/
+system/bin/rclone-dl/
+
+# Tal Studio runtime files
+system/studio/state.json
+system/studio/queue.json
+system/studio/thumbs/
+
+# ==== 2026-12-09 backup audit (repo is PUBLIC: system + rules only, nothing private) ====
+# runtimes that escaped .venv*
+system/tools/sd-venv/
+system/tools/venv-*/
+**/*-venv/
+**/venv/
+.tools/
+system/tools/pexels-cache/
+# fonts (restorable) and archives
+system/assets-fonts/
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.zip
+# media hiding behind a second extension, backups
+*.pre-glitch
+*.mp4.*
+*.mov.*
+*.wav.*
+*.mp3.*
+*.m4a.*
+**/_bak/
+*.bak
+*.bak-*
+# frames and contact sheets anywhere
+AI VIDEO STYLE COOL STORIES EDITED BY AI/
+**/.thumbnails/
+**/snapshots/
+**/*contact*.png
+**/*contact*.jpg
+**/*-sample-*.png
+# people's words under other names
+**/words*.json
+**/phrases*.json
+**/cues*.json
+**/_readback.txt
+**/*.srt
+**/*.vtt
+**/_capverify/
+system/projects/_podcast-moments-*/
+# Frame.io / publishing state and auth
+system/projects/_frameio/.authorize_url
+system/projects/_frameio/delivered.json
+system/projects/_frameio/removed.json
+system/projects/_frameio/scheduled-queue.json
+system/projects/_frameio/approve-picks.json
+system/projects/_metricool-upload/
+system/scratch/
+# private kits, money, QA reports
+assets/references/sidequester-kit/
+**/PRIVATE-RULES*
+**/*.qa.json
+system/studio/queue.json
+system/studio/state.json
+system/studio/jobs/
+# signed iCloud/Frame.io download links live in these lists
+system/projects/icloud-*/**/*.json
+system/projects/icloud-*/*.json
+system/projects/_frameio/.pkce_verifier
+system/projects/_frameio/spa-config.json
+system/projects/_frameio/token-state.json
+system/projects/_frameio/*token*
+system/repos/
+# Studio v2: Tal's own words and project chat stay private
+system/projects/*/thread.jsonl
+system/projects/*/brief.json
+system/projects/*/brief/
+system/projects/*/director/
+system/projects/*/consent-*.json
+system/projects/_voice-cache/
+system/projects/_index/
+system/projects/*/index/
+assets/references/*/analysis/
+assets/references/_analysis-costs.jsonl
+assets/references/_semantic-progress.log
+# transcripts under other names, test images, big datasets (2026-12-09 hook findings)
+**/*TRANSCRIPT*.md
+**/*transcript*.md
+**/transcript/
+**/transcripts/
+system/tools/sd-test/
+system/tools/blender/*.jpg
+system/tools/maps/*.jpg
+system/tools/maps/geo/*.geojson
+**/*TRANSCRIPT*.html
+**/*.qa.jpg
+skills/toolbox/motion-graphics-starter-kit/practice-screenshots/
+system/bin/realesrgan/*.jpg
+skills/toolbox/collage-broll-explainers/examples/*.gif
+*.pdf

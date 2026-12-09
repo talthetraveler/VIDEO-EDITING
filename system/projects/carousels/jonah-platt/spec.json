@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/headshot.jpg",
+   "pos": "50% 30%",
+   "kicker": "A story of identity",
+   "head": "He became a Broadway star.\n[Then he became a voice for Jews]",
+   "body": "*Jonah Platt* played Fiyero in Wicked. Now he hosts a top-ranked Jewish podcast.",
+   "credit": "Photo: Evan Hansen · Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/performing.jpg",
+   "pos": "50% 25%",
+   "kicker": "The beginning",
+   "head": "He was a Hollywood kid\n[at Jewish camp]",
+   "body": "Born in Los Angeles in 1986, son of producer Marc Platt and Julie Platt, who chaired the Jewish Federations of North America. Jewish day school, then Camp Ramah.",
+   "credit": "Earlier performance photo · Evan Hansen · CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/birthright.jpg",
+   "pos": "50% 25%",
+   "kicker": "Roots",
+   "head": "Jewish camp felt magical to him.\n[Then he went on Birthright]",
+   "body": "Camp was “all Jewish all the time. And there’s something kind of magical about that,” he says. He later joined Birthright Israel and married under Rabbi David Wolpe in 2016.",
+   "credit": "Birthright Israel event · Evan Hansen · CC BY-SA 4.0"
+  },
+  {
+   "photo": "photos/podcast.jpg",
+   "pos": "50% 30%",
+   "kicker": "The podcast",
+   "head": "He launched a show\n[for Jewish pride]",
+   "body": "In October 2024 he launched *Being Jewish*. “Every guest is going to be celebratory about being Jewish. That’s the show.” Guests include Jewish and non-Jewish allies.",
+   "credit": "Podcast photo · Evan Hansen · CC BY-SA 4.0"
+  },
+  {
+   "final": true,
+   "head": "Jewish\npride is\n[normal.]",
+   "size": 170,
+   "body": "“Talking about Jewish stuff is normal. It should be acceptable.” — Jonah Platt"
+  }
+ ]
+}

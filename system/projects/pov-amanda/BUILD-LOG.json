@@ -1,0 +1,130 @@
+{
+  "built": "2026-11-28T16:02:34.220Z",
+  "total_s": 84.41,
+  "out": "POV_AMANDA_HOOK_RAW.mp4",
+  "layout": "vertical",
+  "title": "POV: MEETING A CHRISTIAN\nFROM BRAZIL IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-ff93fb92c1f40093",
+      55.902,
+      61.275,
+      0.5,
+      "And as I'm also Christian, it's my dream and the dream of all the Christians to be here.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.22,
+          1.22
+        ],
+        "manual": true,
+        "x": 0.399,
+        "y": 0.34
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      1.75,
+      20.909,
+      0.5,
+      "Hi, excuse me. Sorry. Where are you from? I'm from Brazil. Oh, you're from Brazil? Nice to meet you. You have a nice jersey, Brazil jersey. What's your name? Amanda. Amanda. And are you visiting Israel? Yes. Is it your first time? Yes, my first time. Wow, welcome home. Thank you. Are you Muslim? No, I'm Christian. Oh, you're Christian. Yes. Wow, amazing.",
+      null,
+      {
+        "nocap": true
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      20.909,
+      34.713,
+      0.5,
+      "And what surprised you the most from being here in Israel? Actually, I love the country. I really want to be where Jesus is, being and walking through",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.15,
+          1.3
+        ],
+        "manual": true,
+        "x": 0.461,
+        "y": 0.402
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      39.885,
+      51.688,
+      0.5,
+      "My family, I came from a pastor's family. So all my aunties, my cousins, they are pastors. And for me, it was very important to be here",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.22,
+          1.38
+        ],
+        "manual": true,
+        "x": 0.417,
+        "y": 0.302
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      72.606,
+      84.96,
+      0.5,
+      "And what makes you happy? My family. My family makes me happy. Yes, they support me a lot. And if it wasn't them, I would not be able to be here.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.15,
+          1.3
+        ],
+        "manual": true,
+        "x": 0.366,
+        "y": 0.405
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      90.12,
+      99.82,
+      0.5,
+      "My message to the world is, I mean, it's always to be yourself and don't be scared of what people are going to think about you.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.15,
+          1.3
+        ],
+        "manual": true,
+        "x": 0.329,
+        "y": 0.432
+      }
+    ],
+    [
+      "local-ff93fb92c1f40093",
+      149.88,
+      162.086,
+      0.5,
+      "But like, I mean, my religion is everything to me and I hope like everyone could respect the other religions. Everything for me is about respect and I hope everything will be fine.",
+      null,
+      {
+        "nocap": true,
+        "z": [
+          1.15,
+          1.3
+        ],
+        "manual": true,
+        "x": 0.432,
+        "y": 0.417
+      }
+    ]
+  ],
+  "sig": "[\"dn-2\",null,null,null,\"vertical\",false,false,null,null,\"karaoke\",0.623,{\"israel\":\"Israel\",\"jewish\":\"Jewish\",\"jews\":\"Jews\",\"muslim\":\"Muslim\",\"muslims\":\"Muslims\",\"christian\":\"Christian\",\"shabbat shalom\":\"Shabbat shalom\",\"jesus\":\"Jesus\",\"brazil\":\"Brazil\",\"amanda\":\"Amanda\"},10,false,null,null,null,null,null,74,{},null]",
+  "captions": []
+}

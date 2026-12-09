@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/amir_main.jpg",
+   "pos": "50% 30%",
+   "kicker": "Save a Child's Heart",
+   "head": "He was born in Gaza with a sick heart.\n[A Jewish Israeli doctor saved his life]",
+   "body": "In November 2022, five-year-old *Amir* from Jabalia in Gaza became the [3,000th] child from Gaza and the Palestinian territories to get free heart surgery in Israel.",
+   "credit": "Amir · Photo courtesy of SACH, via ISRAEL21c"
+  },
+  {
+   "photo": "photos/amir_family.jpg",
+   "pos": "50% 20%",
+   "kicker": "The beginning",
+   "head": "He had a blocked artery\n[at two months old]",
+   "body": "His father and grandmother came with him. *Amir*'s mother, Maha, said: \"I know there is always tension between Gaza and Israel, but that [doesn't change my child's story].\"",
+   "credit": "From ISRAEL21c's report on Amir · Photo courtesy of SACH"
+  },
+  {
+   "photo": "photos/sasson_with_child.jpg",
+   "pos": "60% 25%",
+   "kicker": "The hands behind it",
+   "head": "He called Palestinian children\n[seeds for peace]",
+   "body": "*Dr. Lior Sasson* leads Save a Child's Heart's pediatric cardiac surgery. In 2015 he was doing [200 to 250] operations a year and training surgeons from abroad.",
+   "credit": "Dr. Sasson with a young patient · Save a Child's Heart"
+  },
+  {
+   "photo": "photos/amir_or.jpg",
+   "pos": "50% 45%",
+   "kicker": "In the operating room",
+   "head": "Then he had\n[heart surgery]",
+   "body": "On [November 20, 2022], a team led by Dr. Hagi Dekel operated on *Amir* at the Sylvan Adams Children's Hospital in Holon. He then recovered in intensive care.",
+   "credit": "A Save a Child's Heart operating room · Photo courtesy of SACH, via ISRAEL21c"
+  },
+  {
+   "photo": "photos/amir_jn.jpg",
+   "pos": "55% 38%",
+   "kicker": "Beyond one heart",
+   "head": "The Israeli team trains\n[Palestinian doctors too]",
+   "body": "*Amir* is one of more than [8,500 children] from 75 countries treated since 1995. Pediatric doctors from the West Bank have also trained with the Israeli team.",
+   "credit": "Amir in hospital · Jewish News"
+  },
+  {
+   "final": true,
+   "head": "A heart\nhas no\n[border.]",
+   "size": 170,
+   "body": "Amir's family came from Gaza, his surgeons from Israel.\n\nCare can cross the hardest borders."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="captions.css" />
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond.ttf"); font-weight: 400 800; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.ttf"); font-weight: 400 800; font-style: italic; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic.ttf"); font-weight: 300 700; font-style: italic; }
+      @font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4.ttf"); font-weight: 200 900; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0d0b0a; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background-color: #0d0b0a;
+        background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 60px 60px; }
+      .clip { position: absolute; inset: 0; }
+      video.footage { width: 1080px; height: 1920px; object-fit: cover; }
+      video.footage.win { inset: auto; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; box-shadow: 0 24px 70px rgba(0,0,0,.6); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+      .dim, .solid { position: absolute; inset: 0; }
+      .dim { background: rgba(8,6,5,.55); }
+      .credit { position: absolute; left: 44px; top: 178px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .14em; color: #fff; background: rgba(0,0,0,.6); padding: 8px 10px; border-radius: 5px; }
+      .credit.lowc { top: 340px; left: 56px; }
+      .leak { position: absolute; inset: -10%; opacity: 0; mix-blend-mode: screen; background: radial-gradient(60% 80% at 30% 50%, rgba(255,214,90,.95) 0%, rgba(250,150,40,.7) 38%, rgba(250,120,30,0) 72%); }
+      .capwrap { position: absolute; left: 0; top: 65%; width: 1080px; height: 0; display: flex; justify-content: center; align-items: center; }
+      .capwrap .cap { position: static; transform: none; }
+      .qw { display: inline-block; opacity: 0; }
+      .cap-tal-quote .hl-gold { text-shadow: none; }
+      .glow { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: linear-gradient(0deg, rgba(250,204,39,.82) 0%, rgba(250,150,40,.42) 38%, rgba(250,150,40,0) 100%); mix-blend-mode: screen; }
+      .arrow { position: absolute; left: 0; top: 0; filter: drop-shadow(0 3px 6px rgba(0,0,0,.5)); }
+      .big-black { top: 47%; font: 800 270px/1 "Montserrat", sans-serif; color: #0b0b0d; letter-spacing: -0.03em; }
+      .nameblocks { position: absolute; left: 0; top: 54%; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+      .nb { display: block; background: #FACC27; padding: 14px 58px 34px; transform-origin: 0 50%; }
+      .nb i { display: block; font: 600 150px/1 "Cormorant Garamond", Georgia, serif; font-style: normal; color: #0b0b0d; }
+      .yearbox { position: absolute; left: 0; top: 520px; width: 1080px; display: flex; justify-content: center; gap: 14px; }
+      .ycol { display: block; width: 190px; height: 250px; overflow: hidden; background: #0b0b0d; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+      .ystrip { display: block; }
+      .ystrip b { display: block; height: 250px; font: 800 210px/250px "Montserrat", sans-serif; color: #FACC27; text-align: center; }
+      .vf { position: absolute; left: 150px; top: 470px; width: 780px; height: 700px; }
+      .vf .c { position: absolute; width: 90px; height: 90px; border: 7px solid #fff; }
+      .vf .tl { left: 0; top: 0; border-right: 0; border-bottom: 0; } .vf .tr { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+      .vf .bl { left: 0; bottom: 0; border-right: 0; border-top: 0; } .vf .br { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+      .vfname { position: absolute; left: 0; top: 1490px; width: 1080px; text-align: center; font: italic 500 104px/1 "EB Garamond", Georgia, serif; color: #fff; }
+      .vfsub { position: absolute; left: 0; top: 1616px; width: 1080px; text-align: center; font: 700 30px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .page { position: absolute; left: 0; top: 0; width: 1080px; padding: 230px 54px 0; color: #17171a; }
+      .meta { display: flex; justify-content: space-between; font: 600 21px/1.4 "Inter", sans-serif; letter-spacing: .16em; color: #4a4a50; padding-bottom: 20px; border-bottom: 2px solid #d9d8dc; }
+      .headline { font: 500 76px/1.14 "EB Garamond", Georgia, serif; padding: 30px 0 34px; border-bottom: 2px solid #d9d8dc; margin-bottom: 36px; }
+      .greek { height: 15px; border-radius: 4px; background: #cfced3; margin-bottom: 26px; }
+      .gap { height: 22px; }
+      .pola { position: absolute; width: 600px; padding: 26px 26px 92px; background: #fff; box-shadow: 0 18px 50px rgba(0,0,0,.32); }
+      .pola img { display: block; width: 548px; height: 411px; object-fit: cover; }
+    
+      /* Recovered 2026-10-12 from the session record after ai-story-daryl-davis/v10/index.html was lost; .wordmark, .strike, .e2 and .e3 base rules were rebuilt by eye. */
+      .who { position: absolute; left: 0; width: 1080px; text-align: center; font: 800 26px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .who span { background: rgba(8,6,5,.78); padding: 10px 16px; border-radius: 8px; }
+      .big-black { color: #0b0b0d; text-shadow: 0 0 40px rgba(250,204,39,.6); }
+      .endwrap { position: absolute; left: 0; top: 560px; width: 1080px; text-align: center; }
+      .e1 { position: relative; display: inline-block; font: 800 150px/0.98 "Inter", sans-serif; letter-spacing: -0.06em; color: #fff; }
+      .strike { position: absolute; left: -3%; top: 50%; width: 106%; height: 16px; margin-top: -8px; background: #FACC27; border-radius: 8px; transform-origin: 0 50%; }
+      .e2 { display: block; margin-top: 30px; font: 900 132px/1 "Montserrat", sans-serif; letter-spacing: -0.04em; color: #FACC27; }
+      .e3 { margin-top: 70px; font-family: "Montserrat", sans-serif; font-weight: 700; }
+      .wordmark { position: absolute; right: 44px; top: 70px; text-align: right; line-height: 1.3; text-shadow: 0 2px 14px rgba(0,0,0,.75); }          /* top RIGHT: Tal 2026-10-14, the logo goes top right on every video */
+      .wordmark span { display: block; font-family: "Montserrat", sans-serif; }
+      .wordmark .w1 { font-weight: 400; font-size: 17px; letter-spacing: 0.62em; color: #fff; }
+      .wordmark .w2 { font-weight: 300; font-size: 29px; letter-spacing: 0.58em; color: #fff; }
+      .wordmark .w3 { font-weight: 700; font-size: 31px; letter-spacing: 0.46em; color: #E9C98F; }
+      .footage.bandbg { filter: blur(28px) brightness(0.42); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+
+.mapcam { position: absolute; left: 0; top: 0; height: 1920px; transform-origin: 0 0; }
+.mdot { position: absolute; width: 52px; height: 52px; border-radius: 50%; background: #ff3b30; border: 5px solid #fff; box-sizing: border-box; box-shadow: 0 4px 14px rgba(0,0,0,.6); }
+.mlab { position: absolute; width: 600px; text-align: center; font: 900 96px/1 "Montserrat", Arial, sans-serif; letter-spacing: .02em; color: #fff; -webkit-text-stroke: 10px #0b0b0d; paint-order: stroke fill; }
+
+      .capwrap .cap { white-space: nowrap; }
+      .cap-tal { font-size: 46px; }
+      .capx { position: absolute; left: 90px; width: 900px; text-align: center; font: 900 72px/1.12 "Montserrat", "Inter", Arial, sans-serif; letter-spacing: -0.03em; color: #fff; text-shadow: 0 3px 0 rgba(0,0,0,.55), 0 4px 14px rgba(0,0,0,.75), 0 0 50px rgba(0,0,0,.55); text-transform: none; -webkit-text-stroke: 0; }
+      .capx.dk { color: #16130f; text-shadow: none; }
+      .capx .k { color: #FACC27; font-size: 1.16em; text-transform: uppercase; letter-spacing: -0.02em; }
+      .capx.dk .k { color: #c8102e; }
+      .e2 { font-size: 132px !important; white-space: nowrap; }
+      .e3 { font-size: 42px; line-height: 1.55; letter-spacing: .14em; color: #fff; text-align: center; }
+      .tagchip { position: absolute; left: 70px; top: 240px; font: 900 46px/1 "Montserrat", Arial, sans-serif; letter-spacing: 0.05em; color: #0b0b0d; background: #FACC27; padding: 16px 24px 14px; border-radius: 10px; box-shadow: 0 12px 34px rgba(0,0,0,.55); transform-origin: 0 50%; }
+      .bignum { position: absolute; left: 0; width: 1080px; top: 250px; text-align: center; font: 900 330px/1 "Montserrat", Arial, sans-serif; letter-spacing: -0.04em; color: #FACC27; -webkit-text-stroke: 18px #0b0b0d; paint-order: stroke fill; text-shadow: 0 16px 50px rgba(0,0,0,.6); }
+      .cinev.full { left: 0; top: 0; width: 1080px; height: 1920px; border-radius: 0; }
+      .yearsub { position: absolute; left: 0; width: 1080px; top: 1400px; text-align: center; font: 800 54px/1 'Montserrat', sans-serif; letter-spacing: .18em; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.7); }
+      video.footage.tall { inset: auto; left: 0; top: 330px; width: 1080px; height: 1216px; object-fit: cover; }
+      video.footage.band { inset: auto; left: 0; top: 560px; width: 1080px; height: 608px; object-fit: cover; }
+      video.footage.band { inset: auto; left: 0; top: 420px; width: 1080px; height: 810px; object-fit: cover; }
+      video.footage.wide { inset: auto; left: 0; top: 600px; width: 1080px; height: 608px; object-fit: cover; }
+      video.footage.bandbg { filter: blur(26px) brightness(0.62) saturate(1.15); }
+      .tw { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+      .tw.dark { color: #1b1712; text-shadow: none; }
+      .cnsuf { font: 900 96px/1 "Montserrat", Arial, sans-serif; letter-spacing: -0.02em; color: #FACC27; margin-top: 14px; }
+      .ckwrap { position: absolute; left: 80px; top: 470px; width: 920px; color: #1a1a1a; }
+      .ckrule { width: 120px; height: 8px; background: #c2412d; margin-bottom: 34px; }
+      .cktitle { font: italic 500 100px/1.05 "EB Garamond", Georgia, serif; margin-bottom: 54px; }
+      .ckrow { display: flex; align-items: center; gap: 34px; margin-bottom: 40px; background: #fff; border-radius: 34px; padding: 34px 38px; box-shadow: 0 18px 44px rgba(40,30,10,.22), 0 2px 0 rgba(0,0,0,.06); transform-origin: 50% 50%; }
+      .ckdot { flex: none; width: 108px; height: 108px; border-radius: 50%; background: #34c759; color: #fff; font: 900 66px/108px Arial, sans-serif; text-align: center; }
+      .cktxt { font: 800 70px/1.12 "Montserrat", Arial, sans-serif; letter-spacing: -0.03em; }
+      .tw .lead { font: italic 500 70px/1 "EB Garamond", Georgia, serif; }
+      .tw .big { font: 900 230px/0.98 "Montserrat", Arial, sans-serif; letter-spacing: -0.04em; margin-top: 8px; white-space: nowrap; }
+      img.cut { position: absolute; height: auto; filter: drop-shadow(0 18px 22px rgba(0,0,0,.35)); }
+      video.footage.inset { inset: auto; left: 130px; top: 600px; width: 820px; height: 615px; object-fit: cover; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+      img.footage.bandbg { inset: 0; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(30px) brightness(0.4); }
+      video.footage.bandbg { inset: 0; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(30px) brightness(0.4); transform: scale(1.2); }
+      .cinev { position: absolute; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 38%, rgba(0,0,0,.78) 100%); }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="85.98" data-width="1080" data-height="1920">
+      <img id="v0" class="clip footage" src="photos/levi_portrait.jpg" data-start="0.00" data-duration="2.60" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr0" class="clip" data-start="0.00" data-duration="2.60" data-track-index="1"><div class="credit">LEVI MARHABI &middot; FAMILY PHOTO VIA INSAF CENTER</div></div>
+      <div id="tw0" class="clip" data-start="0.00" data-duration="2.60" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl0">this man is one of the</span><span class="big" id="twb0" style="font-size:104px">LAST JEWS<br />IN YEMEN</span></div></div>
+      <img id="v1" class="clip footage" src="photos/prison_door_1.jpg" data-start="2.60" data-duration="2.41" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr1" class="clip" data-start="2.60" data-duration="2.41" data-track-index="1"><div class="credit">CAPVIDEO, CC BY-SA</div></div>
+      <div id="tw1" class="clip" data-start="2.60" data-duration="2.41" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl1">in prison for</span><span class="big" id="twb1" style="font-size:104px">TEN<br />YEARS</span></div></div>
+      <img id="v2" class="clip footage" src="photos/g_gavel.jpg" data-start="5.01" data-duration="3.25" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr2" class="clip" data-start="5.01" data-duration="3.25" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="tw2" class="clip" data-start="5.01" data-duration="3.25" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl2">a court ordered</span><span class="big" id="twb2" style="font-size:104px">HIM<br />FREED</span></div></div>
+      <img id="v3" class="clip footage" src="photos/sanaa_skyline_2.jpg" data-start="8.26" data-duration="1.27" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr3" class="clip" data-start="8.26" data-duration="1.27" data-track-index="1"><div class="credit">SANA&rsquo;A, YEMEN &middot; ROD WADDINGTON, CC BY-SA</div></div>
+      <div id="tw3" class="clip" data-start="8.26" data-duration="1.27" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl3">this is</span><span class="big" id="twb3" style="font-size:104px">THE STORY<br />OF</span></div></div>
+      <img id="v4" class="clip footage" src="photos/levi_asf.jpg" data-start="9.53" data-duration="1.92" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr4" class="clip" data-start="9.53" data-duration="1.92" data-track-index="1"><div class="credit">LEVI MARHABI &middot; AMERICAN SEPHARDI FEDERATION</div></div>
+      <div id="tw4" class="clip" data-start="9.53" data-duration="1.92" data-track-index="4"><div class="tw" style="top:1090px"><span class="lead" id="twl4"></span><span class="big" id="twb4" style="font-size:104px">LEVI<br />MARHABI</span></div></div>
+      <div id="fz4" class="clip" data-start="9.53" data-duration="0.34" data-track-index="7"><div class="solid" id="fzs4" style="background:#fff"></div></div>
+      <img id="v5" class="clip footage" src="photos/paper.jpg" data-start="11.45" data-duration="2.29" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <img id="v6" class="clip footage" src="photos/jews_maswar_1902.jpg" data-start="13.74" data-duration="1.15" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr6" class="clip" data-start="13.74" data-duration="1.15" data-track-index="1"><div class="credit">YEMEN, 1902 &middot; HERMANN BURCHARDT</div></div>
+      <div id="wf6" class="clip" data-start="13.74" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs6" style="background:#fff"></div></div>
+      <img id="v7" class="clip footage" src="photos/jews_study_sanaa.jpg" data-start="14.89" data-duration="1.14" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr7" class="clip" data-start="14.89" data-duration="1.14" data-track-index="1"><div class="credit">SANA&rsquo;A, BEFORE 1909 &middot; HERMANN BURCHARDT</div></div>
+      <video id="bg8" class="clip footage bandbg" src="src/plane.mp4" data-start="16.03" data-duration="1.31" data-media-start="0.1" data-track-index="30" muted playsinline></video>
+      <video id="v8" class="clip footage wide" src="src/plane.mp4" data-start="16.03" data-duration="1.31" data-media-start="0.1" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr8" class="clip" data-start="16.03" data-duration="1.31" data-track-index="1"><div class="credit lowc">JDC ARCHIVES, 1949</div></div>
+      <video id="bg9" class="clip footage bandbg" src="src/board.mp4" data-start="17.34" data-duration="1.15" data-media-start="0.1" data-track-index="30" muted playsinline></video>
+      <video id="v9" class="clip footage wide" src="src/board.mp4" data-start="17.34" data-duration="1.15" data-media-start="0.1" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr9" class="clip" data-start="17.34" data-duration="1.15" data-track-index="1"><div class="credit lowc">JDC ARCHIVES, 1949</div></div>
+      <img id="v10" class="clip footage" src="photos/magic_carpet_plane.jpg" data-start="18.49" data-duration="1.15" data-track-index="0" style="object-position:60% 30%;transform-origin:60% 34%" />
+      <div id="cr10" class="clip" data-start="18.49" data-duration="1.15" data-track-index="1"><div class="credit">ISRAEL, 1950 &middot; FRITZ COHEN, GPO</div></div>
+      <img id="v11" class="clip footage" src="photos/jews_sadah_1986.jpg" data-start="19.64" data-duration="1.82" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr11" class="clip" data-start="19.64" data-duration="1.82" data-track-index="1"><div class="credit">SA&rsquo;DAH, YEMEN, 1986 &middot; BERNARD GAGNON, CC BY-SA</div></div>
+      <div id="wf11" class="clip" data-start="19.64" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs11" style="background:#fff"></div></div>
+      <img id="v12" class="clip footage" src="photos/sanaa_street_1.jpg" data-start="21.46" data-duration="1.77" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr12" class="clip" data-start="21.46" data-duration="1.77" data-track-index="1"><div class="credit">SANA&rsquo;A, YEMEN &middot; ROD WADDINGTON, CC BY-SA</div></div>
+      <img id="v13" class="clip footage" src="photos/sanaa_towers_sunset.jpg" data-start="23.23" data-duration="1.76" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%" />
+      <div id="cr13" class="clip" data-start="23.23" data-duration="1.76" data-track-index="1"><div class="credit">SANA&rsquo;A, YEMEN &middot; AYAH ALAKWAA, CC BY-SA</div></div>
+      <video id="bg14" class="clip footage bandbg" src="src/kids.mp4" data-start="25.00" data-duration="2.61" data-media-start="0.1" data-track-index="30" muted playsinline></video>
+      <video id="v14" class="clip footage wide" src="src/kids.mp4" data-start="25.00" data-duration="2.61" data-media-start="0.1" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr14" class="clip" data-start="25.00" data-duration="2.61" data-track-index="1"><div class="credit lowc">AP ARCHIVE, 2016</div></div>
+      <div id="wf14" class="clip" data-start="25.00" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs14" style="background:#fff"></div></div>
+      <video id="bg15" class="clip footage bandbg" src="src/scroll.mp4" data-start="27.61" data-duration="3.13" data-media-start="0.1" data-track-index="30" muted playsinline></video>
+      <video id="v15" class="clip footage wide" src="src/scroll.mp4" data-start="27.61" data-duration="3.13" data-media-start="0.1" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr15" class="clip" data-start="27.61" data-duration="3.13" data-track-index="1"><div class="credit lowc">AP ARCHIVE, 2016</div></div>
+      <img id="v16" class="clip footage" src="photos/torah_scrolls_1.jpg" data-start="30.74" data-duration="1.83" data-track-index="0" style="object-position:60% 30%;transform-origin:60% 34%" />
+      <div id="cr16" class="clip" data-start="30.74" data-duration="1.83" data-track-index="1"><div class="credit">YEMENITE TORAH SCROLLS &middot; DAVIDBENA, CC BY-SA</div></div>
+      <video id="bg17" class="clip footage bandbg" src="src/pan.mp4" data-start="32.57" data-duration="2.62" data-media-start="2.6" data-track-index="30" muted playsinline></video>
+      <video id="v17" class="clip footage wide" src="src/pan.mp4" data-start="32.57" data-duration="2.62" data-media-start="2.6" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr17" class="clip" data-start="32.57" data-duration="2.62" data-track-index="1"><div class="credit lowc">FAMILY PHOTO VIA INSAF CENTER</div></div>
+      <div id="tg17" class="clip" data-start="32.57" data-duration="1.80" data-track-index="8"><div class="tagchip" id="tgc17">ARRESTED, MARCH 2016</div></div>
+      <img id="v18" class="clip footage" src="photos/g_cell.jpg" data-start="35.19" data-duration="2.87" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr18" class="clip" data-start="35.19" data-duration="2.87" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <img id="v19" class="clip footage" src="photos/paper.jpg" data-start="38.06" data-duration="2.94" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="tw19" class="clip" data-start="38.06" data-duration="2.94" data-track-index="4"><div class="solid" style="background:#7a1010"></div><div class="tw" style="top:640px"><span class="lead" id="twl19">in 2019 a court ordered</span><span class="big" id="twb19" style="font-size:104px">HIS<br />RELEASE</span></div></div>
+      <img id="v20" class="clip footage" src="photos/prison_window_1.jpg" data-start="41.00" data-duration="1.96" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr20" class="clip" data-start="41.00" data-duration="1.96" data-track-index="1"><div class="credit">BENO&Icirc;T PRIEUR, CC0</div></div>
+      <div id="wf20" class="clip" data-start="41.00" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs20" style="background:#fff"></div></div>
+      <img id="v21" class="clip footage" src="photos/g_suitcases.jpg" data-start="42.96" data-duration="2.58" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr21" class="clip" data-start="42.96" data-duration="2.58" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="wf21" class="clip" data-start="42.96" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs21" style="background:#fff"></div></div>
+      <img id="v22" class="clip footage" src="photos/sanaa_skyline_1.jpg" data-start="45.54" data-duration="1.72" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%" />
+      <div id="cr22" class="clip" data-start="45.54" data-duration="1.72" data-track-index="1"><div class="credit">SANA&rsquo;A, YEMEN &middot; MATT MAY, CC BY</div></div>
+      <img id="v23" class="clip footage" src="photos/paper.jpg" data-start="47.26" data-duration="2.15" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cn23" class="clip" data-start="47.26" data-duration="2.15" data-track-index="4"><div class="solid" style="background:#111111"></div><div class="tw" style="top:600px"><span class="lead" id="cnl23">left for Cairo</span><span class="big" id="cnb23" style="font-size:300px">0</span><span class="cnsuf" id="cns23">PEOPLE</span></div></div>
+      <video id="bg24" class="clip footage bandbg" src="src/mom.mp4" data-start="49.41" data-duration="2.16" data-media-start="0.1" data-track-index="30" muted playsinline></video>
+      <video id="v24" class="clip footage tall" src="src/mom.mp4" data-start="49.41" data-duration="2.16" data-media-start="0.1" data-track-index="0" muted playsinline style="object-position:68% 50%;transform-origin:50% 38%;"></video>
+      <div id="cr24" class="clip" data-start="49.41" data-duration="2.16" data-track-index="1"><div class="credit lowc">INSAF CENTER</div></div>
+      <video id="bg25" class="clip footage bandbg" src="src/b_b7_0.mp4" data-start="51.57" data-duration="5.88" data-media-start="0.0" data-track-index="30" muted playsinline></video>
+      <video id="v25" class="clip footage tall" src="src/b_b7_0.mp4" data-start="51.57" data-duration="5.88" data-media-start="0.0" data-track-index="0" muted playsinline style="object-position:68% 50%;transform-origin:50% 38%;"></video>
+      <div id="cr25" class="clip" data-start="51.57" data-duration="5.88" data-track-index="1"><div class="credit lowc">INSAF CENTER &middot; TRANSLATED FROM ARABIC</div></div>
+      <div id="wf25" class="clip" data-start="51.57" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs25" style="background:#fff"></div></div>
+      <img id="v26" class="clip footage" src="photos/paper.jpg" data-start="57.45" data-duration="3.56" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <img id="v27" class="clip footage" src="photos/cairo_skyline_1.jpg" data-start="61.01" data-duration="1.59" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr27" class="clip" data-start="61.01" data-duration="1.59" data-track-index="1"><div class="credit">CAIRO &middot; JORGE L&Aacute;SCAR, CC BY</div></div>
+      <div id="wf27" class="clip" data-start="61.01" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs27" style="background:#fff"></div></div>
+      <img id="v28" class="clip footage" src="photos/cairo_synagogue_1.jpg" data-start="62.60" data-duration="1.58" data-track-index="0" style="object-position:60% 30%;transform-origin:60% 34%" />
+      <div id="cr28" class="clip" data-start="62.60" data-duration="1.58" data-track-index="1"><div class="credit">CAIRO &middot; WARREN LEMAY, CC0</div></div>
+      <img id="v29" class="clip footage" src="photos/silversmith_bareket_1956b.jpg" data-start="64.18" data-duration="1.59" data-track-index="0" style="object-position:60% 30%;transform-origin:60% 34%" />
+      <div id="cr29" class="clip" data-start="64.18" data-duration="1.59" data-track-index="1"><div class="credit">YEMENITE SILVERSMITH, 1956 &middot; BORIS CARMI, CC BY</div></div>
+      <img id="v30" class="clip footage" src="photos/silver_amulets_2.jpg" data-start="65.77" data-duration="1.59" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr30" class="clip" data-start="65.77" data-duration="1.59" data-track-index="1"><div class="credit">YEMENITE JEWISH SILVER &middot; DAVIDBENA, CC BY-SA</div></div>
+      <img id="v31" class="clip footage" src="photos/prison_cell_2.jpg" data-start="67.36" data-duration="2.23" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr31" class="clip" data-start="67.36" data-duration="2.23" data-track-index="1"><div class="credit">DQFN13, CC BY-SA</div></div>
+      <div id="wf31" class="clip" data-start="67.36" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs31" style="background:#fff"></div></div>
+      <img id="v32" class="clip footage" src="photos/g_cell.jpg" data-start="69.59" data-duration="2.16" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr32" class="clip" data-start="69.59" data-duration="2.16" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <img id="v33" class="clip footage" src="photos/levi_asf.jpg" data-start="71.75" data-duration="2.17" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr33" class="clip" data-start="71.75" data-duration="2.17" data-track-index="1"><div class="credit">LEVI MARHABI &middot; AMERICAN SEPHARDI FEDERATION</div></div>
+      <video id="bg34" class="clip footage bandbg" src="src/b_b10_0.mp4" data-start="73.92" data-duration="5.95" data-media-start="0.0" data-track-index="30" muted playsinline></video>
+      <video id="v34" class="clip footage wide" src="src/b_b10_0.mp4" data-start="73.92" data-duration="5.95" data-media-start="0.0" data-track-index="0" muted playsinline style=""></video>
+      <div id="cr34" class="clip" data-start="73.92" data-duration="5.95" data-track-index="1"><div class="credit lowc">INSAF CENTER &middot; TRANSLATED FROM ARABIC</div></div>
+      <div id="wf34" class="clip" data-start="73.92" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs34" style="background:#fff"></div></div>
+      <img id="v35" class="clip footage" src="photos/g_chair.jpg" data-start="79.87" data-duration="1.45" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr35" class="clip" data-start="79.87" data-duration="1.45" data-track-index="1"><div class="credit">ILLUSTRATION &middot; AI IMAGE</div></div>
+      <div id="wf35" class="clip" data-start="79.87" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs35" style="background:#fff"></div></div>
+      <img id="v36" class="clip footage" src="photos/levi_portrait.jpg" data-start="81.32" data-duration="1.46" data-track-index="0" style="object-position:50% 30%;transform-origin:50% 34%" />
+      <div id="cr36" class="clip" data-start="81.32" data-duration="1.46" data-track-index="1"><div class="credit">LEVI MARHABI &middot; FAMILY PHOTO VIA INSAF CENTER</div></div>
+      <img id="v37" class="clip footage" src="photos/sanaa_skyline_1.jpg" data-start="82.78" data-duration="3.20" data-track-index="0" style="object-position:40% 30%;transform-origin:40% 34%" />
+      <div id="shade" class="clip" data-start="0" data-duration="85.98" data-track-index="2"><div class="shade"></div></div>
+      <div id="logo" class="clip" data-start="0" data-duration="85.98" data-track-index="9"><div class="wordmark"><span class="w1">THE</span><span class="w2">SOCIAL</span><span class="w3">ACCORDS</span></div></div>
+      <div id="ar0_823" class="clip" data-start="0.18" data-duration="2.02" data-track-index="6">
+        <svg class="arrow" width="1080" height="1920" viewBox="0 0 1080 1920"><defs><mask id="ar0_823m"><path id="ar0_823p" d="M880 1060 Q 1020 810, 824 703" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"/></mask></defs>
+        <g mask="url(#ar0_823m)"><path d="M880 1060 Q 1020 810, 824 703" fill="none" stroke="#FACC27" stroke-width="18" stroke-linecap="round"/></g>
+        <path id="ar0_823h" d="M866 769 L824 703 L902 703 L824 703" fill="none" stroke="#FACC27" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div id="mp5" class="clip" data-start="11.45" data-duration="2.29" data-track-index="3"><div class="mapcam" id="mp5c" style="width:1926px">
+        <img src="photos/_map5.jpg" style="width:1926px;height:1920px;filter:saturate(.75) brightness(.72) contrast(1.08)" />
+        <svg width="1926" height="1920" viewBox="0 0 1926 1920" style="position:absolute;left:0;top:0"><defs><mask id="mp5m"><path id="mp5p" d="M1252 1413 Q 935 169, 619 309" fill="none" stroke="#fff" stroke-width="40"/></mask></defs>
+        <g mask="url(#mp5m)"><path d="M1252 1413 Q 935 169, 619 309" fill="none" stroke="#ff3b30" stroke-width="18" stroke-linecap="round" stroke-dasharray="2 38"/></g></svg><div class="mdot" id="mp5d0" style="left:1226px;top:1387px"></div><div class="mlab" id="mp5l0" style="left:952px;top:1459px">YEMEN</div><div class="mdot" id="mp5d1" style="left:593px;top:283px"></div><div class="mlab" id="mp5l1" style="left:319px;top:355px">ISRAEL</div></div></div>
+      <div id="mp26" class="clip" data-start="57.45" data-duration="3.56" data-track-index="3"><div class="mapcam" id="mp26c" style="width:1920px">
+        <img src="photos/_map26.jpg" style="width:1920px;height:1920px;filter:saturate(.75) brightness(.72) contrast(1.08)" />
+        <svg width="1920" height="1920" viewBox="0 0 1920 1920" style="position:absolute;left:0;top:0"><defs><mask id="mp26m"><path id="mp26p" d="M1385 1413 Q 939 215, 494 411" fill="none" stroke="#fff" stroke-width="40"/></mask></defs>
+        <g mask="url(#mp26m)"><path d="M1385 1413 Q 939 215, 494 411" fill="none" stroke="#ff3b30" stroke-width="18" stroke-linecap="round" stroke-dasharray="2 38"/></g></svg><div class="mdot" id="mp26d0" style="left:1359px;top:1387px"></div><div class="mlab" id="mp26l0" style="left:1085px;top:1459px">YEMEN</div><div class="mdot" id="mp26d1" style="left:468px;top:385px"></div><div class="mlab" id="mp26l1" style="left:194px;top:457px">CAIRO</div></div></div>
+      <div id="open" class="clip" data-start="0.00" data-duration="2.60" data-track-index="3"><div class="glow" id="glow"></div></div>
+      <div id="end" class="clip" data-start="82.78" data-duration="3.20" data-track-index="7"><div class="dim" style="background:rgba(8,6,5,.82)"></div>
+        <div class="endwrap" id="endw"><div class="e1" id="e1">FORGOTTEN<span class="strike" id="estr"></span></div><div class="e2" id="e2">FREE LEVI.</div><div class="e3" id="e3">FOLLOW THE SOCIAL ACCORDS<br />FOR STORIES THAT UNITE PEOPLE</div></div></div>
+      <div id="c0" class="clip" data-start="14.83" data-duration="2.43" data-track-index="5"><div class="capx" style="top:1322px" id="ct0">about <span class="k">forty-nine thousand</span></div></div>
+      <div id="c1" class="clip" data-start="17.29" data-duration="0.32" data-track-index="5"><div class="capx" style="top:1322px" id="ct1">of them</div></div>
+      <div id="c2" class="clip" data-start="17.64" data-duration="0.40" data-track-index="5"><div class="capx" style="top:1322px" id="ct2">were flown</div></div>
+      <div id="c3" class="clip" data-start="18.07" data-duration="1.54" data-track-index="5"><div class="capx" style="top:1322px" id="ct3">to <span class="k">Israel.</span></div></div>
+      <div id="c4" class="clip" data-start="19.64" data-duration="0.71" data-track-index="5"><div class="capx" style="top:1322px" id="ct4">A few families</div></div>
+      <div id="c5" class="clip" data-start="20.38" data-duration="1.03" data-track-index="5"><div class="capx" style="top:1322px" id="ct5"><span class="k">stayed.</span></div></div>
+      <div id="c6" class="clip" data-start="21.44" data-duration="0.95" data-track-index="5"><div class="capx" style="top:1322px" id="ct6">Then war came,</div></div>
+      <div id="c7" class="clip" data-start="22.42" data-duration="0.69" data-track-index="5"><div class="capx" style="top:1322px" id="ct7">and the Houthis</div></div>
+      <div id="c8" class="clip" data-start="23.14" data-duration="1.84" data-track-index="5"><div class="capx" style="top:1322px" id="ct8">took <span class="k">the capital.</span></div></div>
+      <div id="c9" class="clip" data-start="25.02" data-duration="1.63" data-track-index="5"><div class="capx" style="top:1322px" id="ct9">In 2016,</div></div>
+      <div id="c10" class="clip" data-start="26.68" data-duration="0.69" data-track-index="5"><div class="capx" style="top:1322px" id="ct10"><span class="k">seventeen Jews</span></div></div>
+      <div id="c11" class="clip" data-start="27.39" data-duration="1.23" data-track-index="5"><div class="capx" style="top:1322px" id="ct11">escaped to Israel,</div></div>
+      <div id="c12" class="clip" data-start="28.66" data-duration="1.31" data-track-index="5"><div class="capx" style="top:1322px" id="ct12">carrying a <span class="k">Torah scroll</span></div></div>
+      <div id="c13" class="clip" data-start="30.00" data-duration="0.37" data-track-index="5"><div class="capx" style="top:1322px" id="ct13">that was</div></div>
+      <div id="c14" class="clip" data-start="30.40" data-duration="1.45" data-track-index="5"><div class="capx" style="top:1322px" id="ct14">centuries old.</div></div>
+      <div id="c15" class="clip" data-start="31.88" data-duration="0.93" data-track-index="5"><div class="capx" style="top:1322px" id="ct15">Days later,</div></div>
+      <div id="c16" class="clip" data-start="32.84" data-duration="1.77" data-track-index="5"><div class="capx" style="top:1322px" id="ct16">Levi was <span class="k">arrested.</span></div></div>
+      <div id="c17" class="clip" data-start="34.64" data-duration="0.51" data-track-index="5"><div class="capx" style="top:1322px" id="ct17">He was accused</div></div>
+      <div id="c18" class="clip" data-start="35.17" data-duration="0.95" data-track-index="5"><div class="capx" style="top:1322px" id="ct18">of helping the scroll</div></div>
+      <div id="c19" class="clip" data-start="36.16" data-duration="1.88" data-track-index="5"><div class="capx" style="top:1322px" id="ct19"><span class="k">leave Yemen.</span></div></div>
+      <div id="c20" class="clip" data-start="42.98" data-duration="0.95" data-track-index="5"><div class="capx" style="top:1322px" id="ct20">In 2021,</div></div>
+      <div id="c21" class="clip" data-start="43.96" data-duration="0.87" data-track-index="5"><div class="capx" style="top:1322px" id="ct21">his family was told:</div></div>
+      <div id="c22" class="clip" data-start="44.86" data-duration="0.83" data-track-index="5"><div class="capx" style="top:1322px" id="ct22">leave Yemen,</div></div>
+      <div id="c23" class="clip" data-start="45.72" data-duration="1.52" data-track-index="5"><div class="capx" style="top:1322px" id="ct23">and he <span class="k">goes free.</span></div></div>
+      <div id="c24" class="clip" data-start="49.94" data-duration="1.61" data-track-index="5"><div class="capx" style="top:1322px" id="ct24">was one of them.</div></div>
+      <div id="c25" class="clip" data-start="51.69" data-duration="0.55" data-track-index="5"><div class="capx" style="top:1322px" id="ct25">They said</div></div>
+      <div id="c26" class="clip" data-start="52.27" data-duration="0.73" data-track-index="5"><div class="capx" style="top:1322px" id="ct26">they would release</div></div>
+      <div id="c27" class="clip" data-start="53.03" data-duration="0.71" data-track-index="5"><div class="capx" style="top:1322px" id="ct27"><span class="k">our son</span></div></div>
+      <div id="c28" class="clip" data-start="53.77" data-duration="0.69" data-track-index="5"><div class="capx" style="top:1322px" id="ct28">after we left.</div></div>
+      <div id="c29" class="clip" data-start="54.49" data-duration="0.91" data-track-index="5"><div class="capx" style="top:1322px" id="ct29">We left Yemen.</div></div>
+      <div id="c30" class="clip" data-start="55.43" data-duration="0.67" data-track-index="5"><div class="capx" style="top:1322px" id="ct30">They did <span class="k">not</span></div></div>
+      <div id="c31" class="clip" data-start="56.13" data-duration="1.30" data-track-index="5"><div class="capx" style="top:1322px" id="ct31">release our son.</div></div>
+      <div id="c32" class="clip" data-start="61.25" data-duration="0.97" data-track-index="5"><div class="capx" style="top:1322px" id="ct32">helped get</div></div>
+      <div id="c33" class="clip" data-start="62.25" data-duration="1.93" data-track-index="5"><div class="capx" style="top:1322px" id="ct33">the last families <span class="k">out.</span></div></div>
+      <div id="c34" class="clip" data-start="64.21" data-duration="0.32" data-track-index="5"><div class="capx" style="top:1322px" id="ct34">Today,</div></div>
+      <div id="c35" class="clip" data-start="64.56" data-duration="0.88" data-track-index="5"><div class="capx" style="top:1322px" id="ct35">they work in Cairo</div></div>
+      <div id="c36" class="clip" data-start="65.47" data-duration="1.86" data-track-index="5"><div class="capx" style="top:1322px" id="ct36">as <span class="k">silversmiths.</span></div></div>
+      <div id="c37" class="clip" data-start="67.36" data-duration="0.43" data-track-index="5"><div class="capx" style="top:1322px" id="ct37">But Levi</div></div>
+      <div id="c38" class="clip" data-start="67.81" data-duration="0.49" data-track-index="5"><div class="capx" style="top:1322px" id="ct38">is still</div></div>
+      <div id="c39" class="clip" data-start="68.34" data-duration="0.49" data-track-index="5"><div class="capx" style="top:1322px" id="ct39">in <span class="k">a cell.</span></div></div>
+      <div id="c40" class="clip" data-start="68.86" data-duration="1.15" data-track-index="5"><div class="capx" style="top:1322px" id="ct40">He is reported</div></div>
+      <div id="c41" class="clip" data-start="70.04" data-duration="0.43" data-track-index="5"><div class="capx" style="top:1322px" id="ct41">to be in</div></div>
+      <div id="c42" class="clip" data-start="70.50" data-duration="1.03" data-track-index="5"><div class="capx" style="top:1322px" id="ct42"><span class="k">solitary confinement,</span></div></div>
+      <div id="c43" class="clip" data-start="71.56" data-duration="0.71" data-track-index="5"><div class="capx" style="top:1322px" id="ct43">and in</div></div>
+      <div id="c44" class="clip" data-start="72.30" data-duration="1.61" data-track-index="5"><div class="capx" style="top:1322px" id="ct44">poor health.</div></div>
+      <div id="c45" class="clip" data-start="74.04" data-duration="1.01" data-track-index="5"><div class="capx" style="top:1322px" id="ct45">I want them</div></div>
+      <div id="c46" class="clip" data-start="75.08" data-duration="0.32" data-track-index="5"><div class="capx" style="top:1322px" id="ct46">to release</div></div>
+      <div id="c47" class="clip" data-start="75.43" data-duration="0.86" data-track-index="5"><div class="capx" style="top:1322px" id="ct47"><span class="k">my son.</span></div></div>
+      <div id="c48" class="clip" data-start="76.32" data-duration="0.81" data-track-index="5"><div class="capx" style="top:1322px" id="ct48">There is nothing</div></div>
+      <div id="c49" class="clip" data-start="77.16" data-duration="0.93" data-track-index="5"><div class="capx" style="top:1322px" id="ct49">in my heart</div></div>
+      <div id="c50" class="clip" data-start="78.12" data-duration="1.70" data-track-index="5"><div class="capx" style="top:1322px" id="ct50">but <span class="k">my son.</span></div></div>
+      <div id="c51" class="clip" data-start="79.91" data-duration="0.53" data-track-index="5"><div class="capx" style="top:1322px" id="ct51">Share this,</div></div>
+      <div id="c52" class="clip" data-start="80.47" data-duration="0.59" data-track-index="5"><div class="capx" style="top:1322px" id="ct52">so the world</div></div>
+      <div id="c53" class="clip" data-start="81.09" data-duration="1.54" data-track-index="5"><div class="capx" style="top:1322px" id="ct53">knows <span class="k">his name.</span></div></div>
+      <div id="who_b7" class="clip" data-start="51.57" data-duration="5.63" data-track-index="6"><div class="who" style="top:1600px"><span>SAIDA YOUSEF &middot; LEVI&rsquo;S MOTHER</span></div></div>
+      <div id="who_b10" class="clip" data-start="73.92" data-duration="5.65" data-track-index="6"><div class="who" style="top:1580px"><span>SAIDA YOUSEF &middot; LEVI&rsquo;S MOTHER</span></div></div>
+      <audio id="music" data-start="0" data-duration="85.98" data-track-index="80" src="sfx/music_lo.wav"></audio>
+      <audio id="vo" data-start="0" data-duration="82.78" data-track-index="10" src="voice.wav"></audio>
+      <audio id="fx0" data-start="0.02" data-duration="0.72" data-track-index="11" src="sfx/pop.wav"></audio>
+      <audio id="fx1" data-start="0.22" data-duration="0.6" data-track-index="12" src="sfx/marker.wav"></audio>
+      <audio id="fx2" data-start="0.43" data-duration="0.17" data-track-index="13" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx3" data-start="3.03" data-duration="0.17" data-track-index="14" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx4" data-start="5.44" data-duration="0.17" data-track-index="15" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx5" data-start="8.68" data-duration="0.17" data-track-index="16" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx6" data-start="9.51" data-duration="1.0" data-track-index="17" src="sfx/boomshort.wav"></audio>
+      <audio id="fx7" data-start="9.96" data-duration="0.17" data-track-index="18" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx8" data-start="11.43" data-duration="1.2" data-track-index="19" src="sfx/impact.wav"></audio>
+      <audio id="fx9" data-start="11.70" data-duration="0.6" data-track-index="20" src="sfx/stamp.wav"></audio>
+      <audio id="fx10" data-start="12.15" data-duration="0.6" data-track-index="21" src="sfx/swish.wav"></audio>
+      <audio id="fx11" data-start="12.69" data-duration="0.6" data-track-index="22" src="sfx/stamp.wav"></audio>
+      <audio id="fx12" data-start="13.69" data-duration="0.57" data-track-index="23" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx13" data-start="16.19" data-duration="0.16" data-track-index="24" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx14" data-start="18.27" data-duration="0.16" data-track-index="25" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx15" data-start="19.59" data-duration="0.57" data-track-index="26" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx16" data-start="20.38" data-duration="0.16" data-track-index="27" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx17" data-start="23.38" data-duration="0.16" data-track-index="28" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx18" data-start="24.95" data-duration="0.57" data-track-index="29" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx19" data-start="26.68" data-duration="0.16" data-track-index="30" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx20" data-start="29.38" data-duration="0.16" data-track-index="31" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx21" data-start="32.62" data-duration="0.48" data-track-index="32" src="sfx/stamp.wav"></audio>
+      <audio id="fx22" data-start="33.40" data-duration="0.16" data-track-index="33" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx23" data-start="36.16" data-duration="0.16" data-track-index="34" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx24" data-start="38.49" data-duration="0.17" data-track-index="35" src="sfx/mg_pop.wav"></audio>
+      <audio id="fx25" data-start="40.95" data-duration="0.57" data-track-index="36" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx26" data-start="42.91" data-duration="0.57" data-track-index="37" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx27" data-start="46.22" data-duration="0.16" data-track-index="38" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx28" data-start="47.38" data-duration="1.05" data-track-index="39" src="sfx/mg_counter.wav"></audio>
+      <audio id="fx29" data-start="48.43" data-duration="0.95" data-track-index="40" src="sfx/mg_chime.wav"></audio>
+      <audio id="fx30" data-start="51.52" data-duration="0.57" data-track-index="41" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx31" data-start="53.03" data-duration="0.16" data-track-index="42" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx32" data-start="55.91" data-duration="0.16" data-track-index="43" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx33" data-start="57.70" data-duration="0.6" data-track-index="44" src="sfx/stamp.wav"></audio>
+      <audio id="fx34" data-start="58.15" data-duration="0.6" data-track-index="45" src="sfx/swish.wav"></audio>
+      <audio id="fx35" data-start="59.96" data-duration="0.6" data-track-index="46" src="sfx/stamp.wav"></audio>
+      <audio id="fx36" data-start="60.96" data-duration="0.57" data-track-index="47" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx37" data-start="63.05" data-duration="0.16" data-track-index="48" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx38" data-start="65.71" data-duration="0.16" data-track-index="49" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx39" data-start="67.31" data-duration="0.57" data-track-index="50" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx40" data-start="68.52" data-duration="0.16" data-track-index="51" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx41" data-start="70.50" data-duration="0.16" data-track-index="52" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx42" data-start="73.87" data-duration="0.57" data-track-index="53" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx43" data-start="75.28" data-duration="0.16" data-track-index="54" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx44" data-start="78.12" data-duration="0.16" data-track-index="55" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx45" data-start="79.82" data-duration="0.57" data-track-index="56" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx46" data-start="81.41" data-duration="0.16" data-track-index="57" src="sfx/mg_snap.wav"></audio>
+      <audio id="fx47" data-start="81.42" data-duration="2.48" data-track-index="58" src="sfx/shimmer.wav"></audio>
+      <audio id="fx48" data-start="82.80" data-duration="0.57" data-track-index="59" src="sfx/whoosh.wav"></audio>
+      <audio id="fx49" data-start="83.40" data-duration="0.57" data-track-index="60" src="sfx/whoosh-short.wav"></audio>
+      <audio id="fx50" data-start="83.86" data-duration="2.0" data-track-index="61" src="sfx/boom.wav"></audio>
+      <audio id="fx51" data-start="83.90" data-duration="2.0" data-track-index="62" src="sfx/pianohi.wav"></audio>
+      <audio id="fx52" data-start="83.93" data-duration="2.48" data-track-index="63" src="sfx/shimmer.wav"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#twl0", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 0.05); tl.fromTo("#twb0", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 0.45); tl.to("#twb0", {scale:1.06, duration:1.90, ease:"none"}, 0.61);
+      tl.fromTo("#twl1", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 2.65); tl.fromTo("#twb1", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 3.05); tl.to("#twb1", {scale:1.06, duration:1.71, ease:"none"}, 3.21);
+      tl.fromTo("#v1", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.41, ease:"none"}, 2.60);
+      tl.fromTo("#twl2", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 5.06); tl.fromTo("#twb2", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 5.46); tl.to("#twb2", {scale:1.06, duration:2.55, ease:"none"}, 5.62);
+      tl.fromTo("#v2", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:3.25, ease:"none"}, 5.01);
+      tl.fromTo("#twl3", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 8.31); tl.fromTo("#twb3", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 8.70); tl.to("#twb3", {scale:1.06, duration:0.57, ease:"none"}, 8.86);
+      tl.fromTo("#v3", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.27, ease:"none"}, 8.26);
+      tl.fromTo("#twl4", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 9.58); tl.fromTo("#twb4", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 9.98); tl.to("#twb4", {scale:1.06, duration:1.22, ease:"none"}, 10.14);
+      tl.fromTo("#fzs4", {opacity:1}, {opacity:0, duration:0.30, ease:"power2.out"}, 9.53);
+      tl.fromTo("#v4", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.92, ease:"none"}, 9.53);
+      tl.fromTo("#v5", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.29, ease:"none"}, 11.45);
+      tl.fromTo("#wfs6", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 13.74);
+      tl.fromTo("#v6", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 13.74);
+      tl.fromTo("#v6", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:0.89, ease:"none"}, 14.00);
+      tl.fromTo("#v7", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.14, ease:"none"}, 14.89);
+      tl.fromTo("#v8", {scale:1.0, x:0}, {scale:1.06, x:0, duration:1.31, ease:"none"}, 16.03);
+      tl.fromTo("#v9", {scale:1.0, x:0}, {scale:1.06, x:0, duration:1.15, ease:"none"}, 17.34);
+      tl.fromTo("#v10", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.15, ease:"none"}, 18.49);
+      tl.fromTo("#wfs11", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 19.64);
+      tl.fromTo("#v11", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 19.64);
+      tl.fromTo("#v11", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.56, ease:"none"}, 19.90);
+      tl.fromTo("#v12", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.77, ease:"none"}, 21.46);
+      tl.fromTo("#v13", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.76, ease:"none"}, 23.23);
+      tl.fromTo("#wfs14", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 25.00);
+      tl.fromTo("#v14", {scale:1.1}, {scale:1.0, duration:0.26, ease:"power3.out"}, 25.00);
+      tl.fromTo("#v14", {scale:1.0, x:0}, {scale:1.06, x:0, duration:2.35, ease:"none"}, 25.26);
+      tl.fromTo("#v15", {scale:1.0, x:0}, {scale:1.06, x:0, duration:3.13, ease:"none"}, 27.61);
+      tl.fromTo("#v16", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.83, ease:"none"}, 30.74);
+      tl.fromTo("#tgc17", {scale:1.9, opacity:0, rotation:-7}, {scale:1, opacity:1, rotation:-3, duration:0.12, ease:"power4.out"}, 32.63); tl.to("#tgc17", {opacity:0, duration:0.10}, 34.25);
+      tl.fromTo("#v17", {scale:1.0, x:0}, {scale:1.06, x:0, duration:2.62, ease:"none"}, 32.57);
+      tl.fromTo("#v18", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.87, ease:"none"}, 35.19);
+      tl.fromTo("#twl19", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 38.11); tl.fromTo("#twb19", {opacity:0, scale:1.9}, {opacity:1, scale:1, duration:0.16, ease:"power4.out"}, 38.51); tl.to("#twb19", {scale:1.06, duration:2.24, ease:"none"}, 38.67);
+      tl.fromTo("#v19", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.94, ease:"none"}, 38.06);
+      tl.fromTo("#wfs20", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 41.00);
+      tl.fromTo("#v20", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 41.00);
+      tl.fromTo("#v20", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.70, ease:"none"}, 41.26);
+      tl.fromTo("#wfs21", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 42.96);
+      tl.fromTo("#v21", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 42.96);
+      tl.fromTo("#v21", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.32, ease:"none"}, 43.22);
+      tl.fromTo("#v22", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.72, ease:"none"}, 45.54);
+      tl.fromTo("#cnl23", {opacity:0, y:18}, {opacity:1, y:0, duration:0.16}, 47.31); (function(){var o={v:0}, el=document.querySelector("#cnb23"); tl.to(o, {v:13, duration:1.05, ease:"power2.out", onUpdate:function(){el.textContent=Math.round(o.v);}}, 47.38);})(); tl.fromTo("#cns23", {opacity:0, y:24}, {opacity:1, y:0, duration:0.2, ease:"back.out(2)"}, 48.43); tl.fromTo("#cnb23", {scale:1}, {scale:1.1, duration:0.12, yoyo:true, repeat:1}, 48.43);
+      tl.fromTo("#v23", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.15, ease:"none"}, 47.26);
+      tl.fromTo("#v24", {scale:1.0, x:0}, {scale:1.06, x:0, duration:2.16, ease:"none"}, 49.41);
+      tl.fromTo("#wfs25", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 51.57);
+      tl.fromTo("#v25", {scale:1.1}, {scale:1.0, duration:0.26, ease:"power3.out"}, 51.57);
+      tl.fromTo("#v25", {scale:1.0, x:0}, {scale:1.06, x:0, duration:5.62, ease:"none"}, 51.83);
+      tl.fromTo("#v26", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:3.56, ease:"none"}, 57.45);
+      tl.fromTo("#wfs27", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 61.01);
+      tl.fromTo("#v27", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 61.01);
+      tl.fromTo("#v27", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.33, ease:"none"}, 61.27);
+      tl.fromTo("#v28", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.58, ease:"none"}, 62.60);
+      tl.fromTo("#v29", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.59, ease:"none"}, 64.18);
+      tl.fromTo("#v30", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.59, ease:"none"}, 65.77);
+      tl.fromTo("#wfs31", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 67.36);
+      tl.fromTo("#v31", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 67.36);
+      tl.fromTo("#v31", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.97, ease:"none"}, 67.62);
+      tl.fromTo("#v32", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:2.16, ease:"none"}, 69.59);
+      tl.fromTo("#v33", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:2.17, ease:"none"}, 71.75);
+      tl.fromTo("#wfs34", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 73.92);
+      tl.fromTo("#v34", {scale:1.1}, {scale:1.0, duration:0.26, ease:"power3.out"}, 73.92);
+      tl.fromTo("#v34", {scale:1.0, x:0}, {scale:1.06, x:0, duration:5.69, ease:"none"}, 74.18);
+      tl.fromTo("#wfs35", {opacity:0.10}, {opacity:0, duration:0.16, ease:"power2.out"}, 79.87);
+      tl.fromTo("#v35", {scale:1.16}, {scale:1.0, duration:0.26, ease:"power3.out"}, 79.87);
+      tl.fromTo("#v35", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:1.19, ease:"none"}, 80.13);
+      tl.fromTo("#v36", {scale:1.0, x:18}, {scale:1.1, x:-18, duration:1.46, ease:"none"}, 81.32);
+      tl.fromTo("#v37", {scale:1.0, x:-18}, {scale:1.1, x:18, duration:3.20, ease:"none"}, 82.78);
+      gsap.set("#ar0_823p", {strokeDasharray:1500, strokeDashoffset:1500}); tl.to("#ar0_823p", {strokeDashoffset:0, duration:0.42, ease:"power1.inOut"}, 0.23);
+      tl.fromTo("#ar0_823h", {opacity:0, scale:0.3, transformOrigin:"50% 50%"}, {opacity:1, scale:1, duration:0.14, ease:"back.out(3)"}, 0.60);
+      gsap.set("#mp5p", {strokeDasharray:1590, strokeDashoffset:1590}); tl.to("#mp5p", {strokeDashoffset:0, duration:0.59, ease:"power1.inOut"}, 12.15);
+      tl.fromTo("#mp5c", {x:-712, scale:1.0}, {x:-79, scale:1.0, duration:1.69, ease:"power1.inOut"}, 11.75);
+      tl.fromTo("#mp5d0", {scale:0}, {scale:1, duration:0.18, ease:"back.out(3)"}, 11.70); tl.fromTo("#mp5l0", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 11.78);
+      tl.fromTo("#mp5d1", {scale:0}, {scale:1, duration:0.18, ease:"back.out(3)"}, 12.69); tl.fromTo("#mp5l1", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 12.77);
+      gsap.set("#mp26p", {strokeDasharray:1675, strokeDashoffset:1675}); tl.to("#mp26p", {strokeDashoffset:0, duration:1.86, ease:"power1.inOut"}, 58.15);
+      tl.fromTo("#mp26c", {x:-840, scale:1.0}, {x:0, scale:1.0, duration:2.96, ease:"power1.inOut"}, 57.75);
+      tl.fromTo("#mp26d0", {scale:0}, {scale:1, duration:0.18, ease:"back.out(3)"}, 57.70); tl.fromTo("#mp26l0", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 57.78);
+      tl.fromTo("#mp26d1", {scale:0}, {scale:1, duration:0.18, ease:"back.out(3)"}, 59.96); tl.fromTo("#mp26l1", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 60.04);
+      tl.fromTo("#glow", {opacity:0, yPercent:30}, {opacity:1, yPercent:0, duration:0.3, ease:"power2.out"}, 0);
+      tl.fromTo("#e1", {opacity:0, scale:1.3}, {opacity:1, scale:1, duration:0.2, ease:"power3.out"}, 82.88);
+      tl.fromTo("#estr", {scaleX:0}, {scaleX:1, duration:0.32, ease:"power2.inOut"}, 83.43); tl.to("#e1", {opacity:0.45, duration:0.25}, 83.68);
+      tl.fromTo("#e2", {opacity:0, scale:0.5, y:40}, {opacity:1, scale:1, y:0, duration:0.26, ease:"back.out(2.2)"}, 83.88); tl.fromTo("#e3", {opacity:0}, {opacity:1, duration:0.3}, 84.48);
+      tl.fromTo("#endw", {scale:1}, {scale:1.07, duration:3.20, ease:"none"}, 82.78);
+      tl.fromTo("#ct0", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 14.83);
+      tl.fromTo("#ct1", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 17.29);
+      tl.fromTo("#ct2", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 17.64);
+      tl.fromTo("#ct3", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 18.07);
+      tl.fromTo("#ct4", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 19.64);
+      tl.fromTo("#ct5", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 20.38);
+      tl.fromTo("#ct6", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 21.44);
+      tl.fromTo("#ct7", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 22.42);
+      tl.fromTo("#ct8", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 23.14);
+      tl.fromTo("#ct9", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 25.02);
+      tl.fromTo("#ct10", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 26.68);
+      tl.fromTo("#ct11", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 27.39);
+      tl.fromTo("#ct12", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 28.66);
+      tl.fromTo("#ct13", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 30.00);
+      tl.fromTo("#ct14", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 30.40);
+      tl.fromTo("#ct15", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 31.88);
+      tl.fromTo("#ct16", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 32.84);
+      tl.fromTo("#ct17", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 34.64);
+      tl.fromTo("#ct18", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 35.17);
+      tl.fromTo("#ct19", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 36.16);
+      tl.fromTo("#ct20", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 42.98);
+      tl.fromTo("#ct21", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 43.96);
+      tl.fromTo("#ct22", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 44.86);
+      tl.fromTo("#ct23", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 45.72);
+      tl.fromTo("#ct24", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 49.94);
+      tl.fromTo("#ct25", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 51.69);
+      tl.fromTo("#ct26", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 52.27);
+      tl.fromTo("#ct27", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 53.03);
+      tl.fromTo("#ct28", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 53.77);
+      tl.fromTo("#ct29", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 54.49);
+      tl.fromTo("#ct30", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 55.43);
+      tl.fromTo("#ct31", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 56.13);
+      tl.fromTo("#ct32", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 61.25);
+      tl.fromTo("#ct33", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 62.25);
+      tl.fromTo("#ct34", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 64.21);
+      tl.fromTo("#ct35", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 64.56);
+      tl.fromTo("#ct36", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 65.47);
+      tl.fromTo("#ct37", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 67.36);
+      tl.fromTo("#ct38", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 67.81);
+      tl.fromTo("#ct39", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 68.34);
+      tl.fromTo("#ct40", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 68.86);
+      tl.fromTo("#ct41", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 70.04);
+      tl.fromTo("#ct42", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 70.50);
+      tl.fromTo("#ct43", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 71.56);
+      tl.fromTo("#ct44", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 72.30);
+      tl.fromTo("#ct45", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 74.04);
+      tl.fromTo("#ct46", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 75.08);
+      tl.fromTo("#ct47", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 75.43);
+      tl.fromTo("#ct48", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 76.32);
+      tl.fromTo("#ct49", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 77.16);
+      tl.fromTo("#ct50", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 78.12);
+      tl.fromTo("#ct51", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 79.91);
+      tl.fromTo("#ct52", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 80.47);
+      tl.fromTo("#ct53", {opacity:0, y:18, scale:0.82}, {opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}, 81.09);
+      tl.to({}, { duration: 0.01 }, 85.97);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

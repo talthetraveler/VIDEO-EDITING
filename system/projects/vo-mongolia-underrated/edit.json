@@ -1,0 +1,273 @@
+{
+ "name": "vo-mongolia-underrated",
+ "text": "Mongolia is one of the most underrated countries I've ever been to, especially if you go with no money. I traveled it with zero dollars, and there's one reason it beats almost any other trip: the people. When nobody would pick us up in the rain, a family saw us from the other side of the road, turned around, and drove forty minutes out of their way. Then they handed me a shot of horse milk. A camp gave us a yurt for free, for a video, and outside, the land just goes on forever. At a festival, I was the only tourist wearing the local clothes. Out west, a herder told me I was the first tourist ever to visit, and a nomad told me this life is enough for him. And in the Altai mountains, I saw maybe the most beautiful view of my life. So if you're still waiting until you have the money:",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 4,
+ "cap_size": 44,
+ "cap_y": 1250,
+ "cap_stroke": 0,
+ "hook": "MONGOLIA IS UNDERRATED",
+ "hook_key": "MONGOLIA",
+ "hook_color": "yellow",
+ "tail": 6.1,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "have the money:",
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012492.MP4",
+   "in": 22.3,
+   "dur": 5.55,
+   "pre": 0.15,
+   "post": 0.1,
+   "why": "ending in Tal's own words, on the steppe on horseback (Groq 22.46-27.9): 'You don't need money to travel the world. You just need a passion.'",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.9,
+     "text": "You don't need money"
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.3,
+     "text": "to travel the world"
+    },
+    {
+     "t0": 2.3,
+     "t1": 3.4,
+     "text": "You just need"
+    },
+    {
+     "t0": 3.4,
+     "t1": 5.5,
+     "text": "a passion"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012200.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal in silhouette against the steppe sunset"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240328171417_0014_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the car alone on the steppe track",
+   "at": "especially if you go"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012201.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a motorbike riding into the sunset on a dirt road",
+   "at": "I traveled it with"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234320_0033_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: white yurts in a green valley",
+   "at": "and there's one reason"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012725.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the festival crowd and horses",
+   "at": "the people"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012151.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "thumb out in the rain on a city road, Tal's back",
+   "at": "When nobody would pick"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012167.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the two of them waiting on the wet pavement",
+   "at": "in the rain"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012155.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the car door opening: their ride",
+   "at": "a family saw us"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234410_0034_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the valley and the road",
+   "at": "turned around"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012181.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "inside the family's car, the grandmother and the granddaughter",
+   "at": "and drove forty minutes"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012180.MP4",
+   "in": 7.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE 1: Tal laughing after the horse-milk shot (reaction, not a sentence)",
+   "at": "Then they handed me"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012193.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "inside the yurt they gave them",
+   "at": "A camp gave us"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012193.MP4",
+   "in": 16.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the yurt, his friend inside",
+   "at": "for a video"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012200.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the steppe to the horizon",
+   "at": "and outside, the land"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012724.MP4",
+   "in": 11.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the festival field",
+   "at": "At a festival"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012725.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "FACE 2: Tal in the local robe at the festival, grinning",
+   "at": "the only tourist wearing"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012503.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal on horseback on the steppe",
+   "at": "Out west, a herder"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012503.MP4",
+   "in": 35.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "riding on, clouds over the hills",
+   "at": "the first tourist ever"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012518.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a herder standing on the steppe by the yurts",
+   "at": "and a nomad told"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/drone/DJI_20240331234320_0033_D.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "drone: the yurts in the valley",
+   "at": "this life is enough"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012610.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the river valley he called the most beautiful view",
+   "at": "And in the Altai"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012611.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal at the river sign with the valley behind (back to camera)",
+   "at": "the most beautiful view"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012231.MP4",
+   "in": 15.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "festival wrestling on the grass",
+   "at": "So if you're still"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012492.MP4",
+   "in": 22.3
+  }
+ ],
+ "allow_short": true
+}

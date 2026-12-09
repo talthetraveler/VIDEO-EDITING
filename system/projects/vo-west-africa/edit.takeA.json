@@ -1,0 +1,274 @@
+{
+ "name": "vo-west-africa",
+ "script": "vo-scripts-FINAL.md #18, re-told in v5 past tense with 4 syncs (the camels, keeping Ramadan, small world, 'I give you Ramadan'). Borders: 'the other side' and every crossing word stay out; Dakhla's own clips say 'Western Sahara' and are muted. The coffee-run reunion is shortened to one line (it is the spine of vo-west-africa-two-men; post a week apart). C0236 does not decode, so the close is IMG_4433.",
+ "text": "Have you ever promised a stranger you'd come and visit his camels? I did, on a boardwalk in the Canary Islands, to a man from Mauritania. So a few days later, I landed in Dakhla, in the Sahara, in the middle of Ramadan, which I had not thought about at all. A stranger with a car took me to the best restaurant in town. That lasted about an hour. That evening, a man I'd met on the street called, because his whole family had been waiting twenty minutes for me before they'd eat. Then I hitchhiked south, and the guys who picked me up turned out to be friends with the camel man. One of them invited me home, and I started crying. Further south, I played pool with two men who couldn't hear or speak, and with our hands, we made a plan for when I came back. Then a truck driver shared his dinner with me at sunset, and wouldn't take my money. So then I rode the iron ore train, and went back for my two friends with nothing but a photo on my phone, and an hour later, my friend showed up, smiling. I came to the Sahara for a stranger's camels. I went back for two friends.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.3,
+  "similarity_boost": 0.8,
+  "style": 0.45,
+  "use_speaker_boost": true,
+  "speed": 1.05
+ },
+ "gap_max": 0.28,
+ "gap_in": 0.15,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook": "I promised a stranger I'd visit his camels",
+ "hook_key": "CAMELS",
+ "hook_color": "yellow",
+ "tail": 1.0,
+ "pops": [
+  {
+   "at": "in the Canary Islands",
+   "text": "CANARY ISLANDS",
+   "color": "yellow",
+   "dur": 1.1
+  },
+  {
+   "at": "I landed in Dakhla",
+   "text": "DAKHLA",
+   "color": "yellow",
+   "dur": 1.0
+  },
+  {
+   "at": "waiting twenty minutes",
+   "text": "20 MINUTES",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "pop_y": 900,
+ "inserts": [
+  {
+   "after": "a man from Mauritania",
+   "clip": "A:/COPY 12/Spain. Canary islands/CLIP/C0009.MP4",
+   "in": 11.3,
+   "dur": 5.45,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.2,
+     "text": "You have camels?"
+    },
+    {
+     "t0": 1.26,
+     "t1": 1.8,
+     "text": "Yeah."
+    },
+    {
+     "t0": 1.8,
+     "t1": 2.96,
+     "text": "You have a camel?"
+    },
+    {
+     "t0": 3.2,
+     "t1": 4.75,
+     "text": "Yo, this guy owns camels"
+    },
+    {
+     "t0": 4.75,
+     "t1": 5.45,
+     "text": "in Mauritania."
+    }
+   ]
+  },
+  {
+   "after": "best restaurant in town",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0080.MP4",
+   "in": 2.5,
+   "dur": 3.8,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.95,
+     "text": "but it's Ramadan, so we can't eat."
+    },
+    {
+     "t0": 1.95,
+     "t1": 3.8,
+     "text": "So I'm also going to keep Ramadan today."
+    }
+   ]
+  },
+  {
+   "after": "friends with the camel man",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2796.MP4",
+   "in": 6.0,
+   "dur": 1.95,
+   "caps": [
+    {
+     "t0": 0.04,
+     "t1": 1.95,
+     "text": "It's a small world."
+    }
+   ]
+  },
+  {
+   "after": "wouldn't take my money",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0513.MP4",
+   "in": 0.0,
+   "dur": 4.95,
+   "caps": [
+    {
+     "t0": 0.66,
+     "t1": 2.88,
+     "text": "I give you money."
+    },
+    {
+     "t0": 2.88,
+     "t1": 4.95,
+     "text": "No, I give you Ramadan."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Spain. Canary islands/CLIP/C0007.MP4",
+   "in": 1.0,
+   "why": "hook: Tal on the Las Palmas boardwalk, just met the man"
+  },
+  {
+   "at": "I did, on a boardwalk",
+   "clip": "A:/COPY 12/Spain. Canary islands/iCloud Photos/IMG_3139.MP4",
+   "in": 2.0,
+   "why": "the man's camel photo on the phone (muted)"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/Spain. Canary islands/CLIP/C0009.MP4",
+   "in": 11.3,
+   "why": "sync: this guy owns camels in Mauritania - the promise"
+  },
+  {
+   "at": "So a few days later",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_3217.MP4",
+   "in": 3.0,
+   "why": "Dakhla seafront (muted: its audio says Western Sahara)"
+  },
+  {
+   "at": "in the middle of Ramadan",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00141.JPG",
+   "in": 0,
+   "why": "men resting in their robes, Ramadan (photo; was a talking selfie)"
+  },
+  {
+   "at": "A stranger with a car",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0062.MP4",
+   "in": 5.0,
+   "why": "in the car with the stranger"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0080.MP4",
+   "in": 2.5,
+   "why": "sync: keeping Ramadan, his own words"
+  },
+  {
+   "at": "That lasted about an hour",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0087.MP4",
+   "in": 3.0,
+   "why": "the joke: Tal grinning at the restaurant food"
+  },
+  {
+   "at": "That evening, a man",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0092.MP4",
+   "in": 5.0,
+   "why": "Tal with the man he met on the street"
+  },
+  {
+   "at": "because his whole family",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0129.MP4",
+   "in": 8.0,
+   "why": "at the family's house, the food"
+  },
+  {
+   "at": "Then I hitchhiked south",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC09685.JPG",
+   "in": 0,
+   "why": "a Sahara local on the road south (photo; was a talking selfie)"
+  },
+  {
+   "at": "turned out to be friends",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2796.MP4",
+   "in": 4.05,
+   "why": "the camel man's photo on the phone, continuous into 'small world' (in from dry run)",
+   "cont": "into"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2796.MP4",
+   "in": 6.0,
+   "why": "sync: small world"
+  },
+  {
+   "at": "One of them invited me",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2800.MP4",
+   "in": 8.0,
+   "why": "Tal crying in the car (muted)"
+  },
+  {
+   "at": "Further south, I played",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2876.MP4",
+   "in": 4.0,
+   "layout": "middle",
+   "why": "the smiling man at the pool table (picture only)"
+  },
+  {
+   "at": "and with our hands",
+   "clip": "A:/COPY 12/a. Mauritania/more content/C0397.MP4",
+   "in": 40.0,
+   "why": "Tal and his friend, the plan"
+  },
+  {
+   "at": "Then a truck driver",
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0505.MP4",
+   "in": 14.0,
+   "why": "the truck at sunset"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0505.MP4",
+   "in": 18.25,
+   "why": "sound: 'I give you Ramadan' from C0513 over the continuing C0505 picture (C0513's own picture is a blur; in from dry run)",
+   "cont": "after"
+  },
+  {
+   "at": "So then I rode the iron",
+   "clip": "A:/COPY 12/a. Mauritania/Iron train GoPro/DJI_20250316104603_0564_D.mp4",
+   "in": 2.0,
+   "why": "Tal on the iron ore train"
+  },
+  {
+   "at": "and went back for my two",
+   "clip": "A:/COPY 12/a. Mauritania/pics mauritnia/DSC00316.JPG",
+   "in": 0,
+   "why": "back in town (photo; was a talking selfie)"
+  },
+  {
+   "at": "and an hour later",
+   "clip": "A:/COPY 12/a. Mauritania/SONY VIDEOS AFTER IRON ORE/C0240.MP4",
+   "in": 4.0,
+   "why": "the friend walks up, the three of them"
+  },
+  {
+   "at": "I came to the Sahara",
+   "clip": "A:/CLAUDE WORK/reels/shorts/work/insv/VID_20250313_185122_00_251/VID_20250313_185122_00_251.mp4",
+   "in": 20.1,
+   "why": "the camel market, Tal among the camels"
+  },
+  {
+   "at": "I went back for two friends",
+   "clip": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4433.MP4",
+   "in": 2.0,
+   "layout": "middle",
+   "why": "close: Tal and his friend, quiet stretch"
+  }
+ ],
+ "revoice_note": "Shots marked 'cont' must be re-derived after the re-voice: python 'A:/CLAUDE WORK/reels/shorts/work/_queue/V3-fixcont.py' <this edit.json>"
+}

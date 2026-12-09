@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("fonts/Montserrat.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond.ttf"); font-weight: 400 800; }
+      @font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.ttf"); font-weight: 400 800; font-style: italic; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic.ttf"); font-weight: 300 700; font-style: italic; }
+      @font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4.ttf"); font-weight: 200 900; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0d0b0a; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background-color: #0d0b0a;
+        background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 60px 60px; }
+      .clip { position: absolute; inset: 0; }
+      video.footage { width: 1080px; height: 1920px; object-fit: cover; }
+      img.footage { width: 1080px; height: 1920px; object-fit: cover; }   /* 2026-11-23: without this a landscape photo sat at natural size in the top-left, leaving a dark band at the bottom (LESSONS 249) */
+      video.footage.win { inset: auto; left: 40px; top: 400px; width: 1000px; height: 1040px; border-radius: 34px; box-shadow: 0 24px 70px rgba(0,0,0,.6); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+      .dim, .solid { position: absolute; inset: 0; }
+      .dim { background: rgba(8,6,5,.55); }
+      .credit { position: absolute; left: 44px; top: 178px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .14em; color: #fff; background: rgba(0,0,0,.6); padding: 8px 10px; border-radius: 5px; }
+      .credit.lowc { top: 340px; left: 56px; }
+      .leak { position: absolute; inset: -10%; opacity: 0; mix-blend-mode: screen; background: radial-gradient(60% 80% at 30% 50%, rgba(255,214,90,.95) 0%, rgba(250,150,40,.7) 38%, rgba(250,120,30,0) 72%); }
+      .capwrap { position: absolute; left: 0; top: 65%; width: 1080px; height: 0; display: flex; justify-content: center; align-items: center; }
+      .capwrap .cap { position: static; transform: none; }
+      .qw { display: inline-block; opacity: 0; }
+      .cap-tal-quote .hl-gold { text-shadow: none; }
+      .glow { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: linear-gradient(0deg, rgba(250,204,39,.82) 0%, rgba(250,150,40,.42) 38%, rgba(250,150,40,0) 100%); mix-blend-mode: screen; }
+      .arrow { position: absolute; left: 0; top: 0; filter: drop-shadow(0 3px 6px rgba(0,0,0,.5)); }
+      .big-black { top: 47%; font: 800 270px/1 "Montserrat", sans-serif; color: #0b0b0d; letter-spacing: -0.03em; }
+      .nameblocks { position: absolute; left: 0; top: 54%; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+      .nb { display: block; background: #FACC27; padding: 14px 58px 34px; transform-origin: 0 50%; }
+      .nb i { display: block; font: 600 150px/1 "Cormorant Garamond", Georgia, serif; font-style: normal; color: #0b0b0d; }
+      .yearbox { position: absolute; left: 0; top: 520px; width: 1080px; display: flex; justify-content: center; gap: 14px; }
+      .ycol { display: block; width: 190px; height: 250px; overflow: hidden; background: #0b0b0d; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+      .ystrip { display: block; }
+      .ystrip b { display: block; height: 250px; font: 800 210px/250px "Montserrat", sans-serif; color: #FACC27; text-align: center; }
+      .vf { position: absolute; left: 150px; top: 470px; width: 780px; height: 700px; }
+      .vf .c { position: absolute; width: 90px; height: 90px; border: 7px solid #fff; }
+      .vf .tl { left: 0; top: 0; border-right: 0; border-bottom: 0; } .vf .tr { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+      .vf .bl { left: 0; bottom: 0; border-right: 0; border-top: 0; } .vf .br { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+      .vfname { position: absolute; left: 0; top: 1490px; width: 1080px; text-align: center; font: italic 500 104px/1 "EB Garamond", Georgia, serif; color: #fff; }
+      .vfsub { position: absolute; left: 0; top: 1616px; width: 1080px; text-align: center; font: 700 30px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .page { position: absolute; left: 0; top: 0; width: 1080px; padding: 230px 54px 0; color: #17171a; }
+      .meta { display: flex; justify-content: space-between; font: 600 21px/1.4 "Inter", sans-serif; letter-spacing: .16em; color: #4a4a50; padding-bottom: 20px; border-bottom: 2px solid #d9d8dc; }
+      .headline { font: 500 76px/1.14 "EB Garamond", Georgia, serif; padding: 30px 0 34px; border-bottom: 2px solid #d9d8dc; margin-bottom: 36px; }
+      .greek { height: 15px; border-radius: 4px; background: #cfced3; margin-bottom: 26px; }
+      .gap { height: 22px; }
+      .pola { position: absolute; width: 600px; padding: 26px 26px 92px; background: #fff; box-shadow: 0 18px 50px rgba(0,0,0,.32); }
+      .pola img { display: block; width: 548px; height: 411px; object-fit: cover; }
+    
+      /* Recovered 2026-10-12 from the session record after ai-story-daryl-davis/v10/index.html was lost; .wordmark, .strike, .e2 and .e3 base rules were rebuilt by eye. */
+      .who { position: absolute; left: 0; width: 1080px; text-align: center; font: 800 26px/1 "Montserrat", sans-serif; letter-spacing: .2em; color: #FACC27; }
+      .who span { background: rgba(8,6,5,.78); padding: 10px 16px; border-radius: 8px; }
+      .big-black { color: #0b0b0d; text-shadow: 0 0 40px rgba(250,204,39,.6); }
+      .endwrap { position: absolute; left: 0; top: 560px; width: 1080px; text-align: center; }
+      .e1 { position: relative; display: inline-block; font: 800 150px/0.98 "Inter", sans-serif; letter-spacing: -0.06em; color: #fff; }
+      .strike { position: absolute; left: -3%; top: 50%; width: 106%; height: 16px; margin-top: -8px; background: #FACC27; border-radius: 8px; transform-origin: 0 50%; }
+      .e2 { display: block; margin-top: 30px; font: 900 132px/1 "Montserrat", sans-serif; letter-spacing: -0.04em; color: #FACC27; }
+      .e3 { margin-top: 70px; font-family: "Montserrat", sans-serif; font-weight: 700; }
+      .wordmark { position: absolute; left: 722px; top: 88px; text-align: left; line-height: 1; text-shadow: 0 2px 10px rgba(0,0,0,.55); }          /* house logo, measured on Tal's Oasis of Peace 2026-11-23 (was right-aligned 17/29/31 px) */
+      .wordmark span { display: block; font-family: "Montserrat", sans-serif; }
+      .wordmark .w1 { font-weight: 400; font-size: 22px; letter-spacing: 0.48em; color: #fff; }
+      .wordmark .w2 { font-weight: 400; font-size: 38px; letter-spacing: 0.40em; color: #fff; margin-top: 9px; }
+      .wordmark .w3 { font-weight: 700; font-size: 38px; letter-spacing: 0.39em; color: #CD9F3C; margin-top: 7px; }
+      .footage.bandbg { filter: blur(28px) brightness(0.42); }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }
+
+      .glab { position: absolute; width: 1000px; text-align: center; font: 900 74px/1 "Montserrat", Arial, sans-serif; letter-spacing: .06em; color: #fff; text-transform: uppercase; text-shadow: 0 4px 18px rgba(0,0,0,.9), 0 0 2px #000; }
+
+      @font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf"); font-weight: 400; }
+      @font-face { font-family: "Barlow Condensed"; src: url("fonts/BarlowCondensed-BlackItalic.ttf"); font-weight: 900; font-style: italic; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .shade2 { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,0) 16%, rgba(0,0,0,0) 50%, rgba(0,0,0,.35) 78%, rgba(0,0,0,.45) 100%); }
+      .washc { background: radial-gradient(120% 90% at 50% 100%, #fff4dc 0%, #f1d9a8 45%, #d98a3a 100%); mix-blend-mode: screen; }
+      .leakx { position: absolute; inset: -20%; background: radial-gradient(55% 70% at 40% 55%, #fffbe8 0%, #ffd35a 30%, #ff6a2a 62%, rgba(200,40,60,0) 85%); mix-blend-mode: screen; }
+      .capd { position: absolute; left: 40px; top: 1150px; width: 1000px; text-align: center; font: 400 80px/1.05 "Helvetica Neue", Arial, sans-serif; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.6), 0 3px 18px rgba(0,0,0,.45); }
+      .kwd { position: absolute; left: 0; width: 1080px; text-align: center; font: 400 230px/0.9 "Anton", sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 4px 14px rgba(0,0,0,.6); white-space: nowrap; }
+      .halftone { position: absolute; inset: -40%; background-image: radial-gradient(circle, rgba(0,0,0,.95) 30%, transparent 33%); background-size: 7px 7px; transform: rotate(45deg); mix-blend-mode: multiply; opacity: .13; }
+      .leakh { position: absolute; inset: -10%; mix-blend-mode: screen; background: linear-gradient(225deg, rgba(255,255,255,1) 0%, rgba(255,248,225,.95) 18%, rgba(255,196,110,.85) 32%, rgba(255,110,60,.55) 46%, rgba(220,60,160,.28) 58%, rgba(80,120,255,.12) 68%, rgba(0,0,0,0) 80%); }
+      .whipx { position: absolute; inset: 0; backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,240,200,.35) 50%, rgba(255,255,255,0)); }
+      .cw { display: inline-block; transform-origin: 50% 70%; }
+      .cw.k { color: #FACC27; }
+      .ntag { position: absolute; left: 110px; top: 1560px; background: #f4f1ea; padding: 22px 34px 20px 34px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+      .ntag .nsq { position: absolute; left: -14px; top: -14px; width: 34px; height: 34px; background: #FACC27; }
+      .ntag b { font: 800 50px/1 "Montserrat", Arial, sans-serif; color: #111; letter-spacing: -0.01em; }
+      .ntag span { font: 600 26px/1 "Inter", Arial, sans-serif; letter-spacing: .12em; color: #666; }
+      .srctag { position: absolute; left: 40px; bottom: 130px; font: 600 20px/1 "Inter", sans-serif; letter-spacing: .12em; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.9); opacity: .85; }
+      .khead { position: absolute; left: 150px; width: 880px; top: 360px; text-align: left; font: 400 74px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.01em; color: #fff; text-shadow: 4px 4px 0 #D2AE6E, 0 8px 24px rgba(0,0,0,.5); padding: 0; }
+      .khead span { display: inline-block; margin: 0 8px; }
+      .kitem { position: absolute; left: 150px; width: 930px; top: 560px; text-align: left; font: 400 128px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.005em; color: #fff; text-shadow: 6px 6px 0 #D2AE6E, 0 10px 30px rgba(0,0,0,.45); white-space: nowrap; }
+      .punch { position: absolute; left: 150px; width: 900px; top: 360px; display: flex; flex-direction: column; align-items: flex-start; }
+      .punch .pl { font: 400 118px/1.0 "Anton", "Montserrat", sans-serif; letter-spacing: 0.005em; color: #fff; text-transform: uppercase; text-shadow: 6px 6px 0 #D2AE6E, 0 10px 30px rgba(0,0,0,.45); transform-origin: 0 50%; margin-bottom: 14px; }
+      .punch .pbig { font-size: 250px; margin-top: 18px; }
+      .mring { position: absolute; width: 140px; height: 140px; border-radius: 50%; border: 8px solid #FACC27; box-shadow: 0 0 30px rgba(250,204,39,.6); }
+      .mlabel { position: absolute; left: 0; width: 1080px; top: 1010px; text-align: center; font: 900 64px/1 "Montserrat", Arial, sans-serif; letter-spacing: .3em; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.8); }
+      .headl { position: absolute; left: 0; width: 1080px; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+      .headl span { font: 900 46px/1 "Montserrat", Arial, sans-serif; letter-spacing: .01em; color: #0b0b0d; background: #fff; padding: 10px 18px 8px; text-transform: uppercase; }
+      .headl span:nth-child(2) { background: #FACC27; }
+      .polar { position: absolute; background: #f6f2ea; padding: 22px 22px 70px 22px; box-shadow: 0 24px 60px rgba(0,0,0,.6); transform-origin: 50% 60%; }
+      .polar img { display: block; }
+      .ptag { position: absolute; left: 0; right: 0; bottom: 16px; text-align: center; font: italic 900 40px/1 "Barlow Condensed", sans-serif; color: #222; letter-spacing: .04em; text-transform: uppercase; }
+      .side { position: absolute; top: 0; width: 540px; height: 1920px; overflow: hidden; }
+      .side img { position: absolute; left: 0; top: 0; width: 540px; height: 1920px; object-fit: cover; }
+      .sl { left: 0; } .sr { left: 540px; }
+      .sl img { filter: grayscale(.7) contrast(1.1) brightness(.85); }
+      .stint { position: absolute; inset: 0; }
+      .sl2 { background: linear-gradient(180deg, rgba(140,0,0,.28), rgba(0,0,0,.3)); }
+      .sr2 { background: radial-gradient(70% 50% at 50% 45%, rgba(255,220,120,.55), rgba(255,180,60,0) 70%); mix-blend-mode: screen; opacity: .25; }
+      .slab { position: absolute; left: 0; width: 540px; top: 300px; text-align: center; font: 400 92px/1.0 "Anton", "Montserrat", sans-serif; color: #fff; text-transform: uppercase; -webkit-text-stroke: 6px rgba(0,0,0,.8); paint-order: stroke fill; text-shadow: 0 6px 20px rgba(0,0,0,.6); }
+      .slab.gold { color: #FACC27; }
+      .sdiv { position: absolute; left: 536px; top: 0; width: 8px; height: 1920px; background: #FACC27; box-shadow: 0 0 30px rgba(250,204,39,.8); transform-origin: 50% 0; }
+      .flagw { position: absolute; left: 260px; width: 560px; filter: drop-shadow(0 18px 40px rgba(0,0,0,.6)); transform-origin: 50% 50%; }
+      .flagw svg { display: block; border-radius: 6px; }
+      .mlabel.big { font-size: 150px; letter-spacing: .08em; top: 980px; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="66.6" data-width="1080" data-height="1920">
+      <video id="base" class="clip full" src="cut.mp4" data-start="0" data-duration="66.600" data-media-start="0" data-track-index="0" muted playsinline style="transform-origin:50% 30%"></video>
+      <img id="ph0" class="clip full" src="img/f_open.jpg" data-start="0.000" data-duration="0.310" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht0" class="clip" data-start="0.000" data-duration="0.310" data-track-index="3"><div class="halftone"></div></div>
+      <div id="lk0" class="clip" data-start="2.060" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh0"></div></div>
+      <div id="gm1" class="clip" data-start="2.240" data-duration="3.127" data-track-index="3"><div class="solid" style="background:#040c14"></div><div id="gm1c" style="position:absolute;left:0;top:0;width:4400px;height:2871px;transform-origin:0 0"><img src="img/_geo1_base.jpg" style="position:absolute;left:0;top:0;width:4400px;height:2871px" /><img id="gm1h" src="img/_geo1_hl.png" style="position:absolute;left:0;top:0;width:4400px;height:2871px;opacity:0" /></div><div class="glab" id="gm1l0" style="left:110px;top:518px;font-size:58px">OKLAHOMA</div><div class="glab" id="gm1l1" style="left:-11px;top:852px;font-size:84px">TEXAS</div></div>
+      <img id="ph2" class="clip full" src="img/church.jpg" data-start="5.367" data-duration="4.520" data-track-index="3" style="object-position:50% 50%" />
+      <div id="ht2" class="clip" data-start="5.367" data-duration="4.520" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt2" class="clip" data-start="5.367" data-duration="4.520" data-track-index="4"><div class="srctag">OKLAHOMA &middot; NYTTEND, PUBLIC DOMAIN</div></div>
+      <div id="pd2" class="clip" data-start="5.367" data-duration="4.520" data-track-index="5"><div class="solid" style="background:rgba(0,0,0,.35)"></div><div class="punch"><div id="pw2_0" class="pl" style="opacity:0;font-size:158px">Homeless</div><div id="pw2_1" class="pl" style="opacity:0;font-size:158px">at 14,</div><div id="pw2_2" class="pl" style="opacity:0;font-size:158px">never</div><div id="pw2_3" class="pl pbig" style="opacity:0;font-size:150px">met a Jew.</div></div></div>
+      <div id="lk1" class="clip" data-start="12.557" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh1"></div></div>
+      <div id="gm3" class="clip" data-start="12.737" data-duration="4.050" data-track-index="3"><div class="solid" style="background:#040c14"></div><div id="gm3c" style="position:absolute;left:0;top:0;width:4400px;height:3538px;transform-origin:0 0"><img src="img/_geo3_base.jpg" style="position:absolute;left:0;top:0;width:4400px;height:3538px" /><img id="gm3h" src="img/_geo3_hl.png" style="position:absolute;left:0;top:0;width:4400px;height:3538px;opacity:0" /></div><div class="glab" id="gm3l0" style="left:102px;top:211px;font-size:80px">ISRAEL</div></div>
+      <div id="lk2" class="clip" data-start="23.953" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh2"></div></div>
+      <img id="ph4_0" class="clip full" src="img/rome.jpg" data-start="24.133" data-duration="2.500" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht4_0" class="clip" data-start="24.133" data-duration="2.500" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4_0" class="clip" data-start="24.133" data-duration="2.500" data-track-index="4"><div class="srctag">ARCH OF TITUS, ROME, 81 CE</div></div>
+      <img id="ph4_1" class="clip full" src="img/crusades.jpg" data-start="26.633" data-duration="0.920" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht4_1" class="clip" data-start="26.633" data-duration="0.920" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4_1" class="clip" data-start="26.633" data-duration="0.920" data-track-index="4"><div class="srctag">SIEGE OF JERUSALEM, 1099</div></div>
+      <img id="ph4_2" class="clip full" src="img/keller1614.jpg" data-start="27.553" data-duration="1.300" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht4_2" class="clip" data-start="27.553" data-duration="1.300" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4_2" class="clip" data-start="27.553" data-duration="1.300" data-track-index="4"><div class="srctag">JEWS EXPELLED FROM FRANKFURT, 1614 &middot; GEORG KELLER, PUBLIC DOMAIN</div></div>
+      <img id="ph4_3" class="clip full" src="img/pogrom.jpg" data-start="28.853" data-duration="1.500" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht4_3" class="clip" data-start="28.853" data-duration="1.500" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4_3" class="clip" data-start="28.853" data-duration="1.500" data-track-index="4"><div class="srctag">KISHINEFF MASSACRE, 1903</div></div>
+      <img id="ph4_4" class="clip full" src="img/yadvashem.jpg" data-start="30.353" data-duration="1.600" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht4_4" class="clip" data-start="30.353" data-duration="1.600" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt4_4" class="clip" data-start="30.353" data-duration="1.600" data-track-index="4"><div class="srctag">HALL OF NAMES, YAD VASHEM &middot; DAVID SHANKBONE, CC BY-SA 3.0</div></div>
+      <div id="kd4" class="clip" data-start="24.133" data-duration="7.820" data-track-index="5"><div class="solid" style="background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 45%,rgba(0,0,0,.55))"></div><div class="khead" id="kh4"><span id="kw4_0" style="opacity:0">THE</span> <span id="kw4_1" style="opacity:0">JEWISH</span> <span id="kw4_2" style="opacity:0">PEOPLE</span> <span id="kw4_3" style="opacity:0">SURVIVED</span></div><div class="kitem" id="ki4_0" style="opacity:0;font-size:190px">ROME</div><div class="kitem" id="ki4_1" style="opacity:0;font-size:129px">THE CRUSADES</div><div class="kitem" id="ki4_2" style="opacity:0;font-size:110px">THE EXPULSIONS</div><div class="kitem" id="ki4_3" style="opacity:0;font-size:140px">THE POGROMS</div><div class="kitem" id="ki4_4" style="opacity:0;font-size:119px">THE HOLOCAUST</div></div></div>
+      <img id="ph5" class="clip full" src="img/kotel.jpg" data-start="33.600" data-duration="1.667" data-track-index="3" style="object-position:50% 40%" />
+      <div id="ht5" class="clip" data-start="33.600" data-duration="1.667" data-track-index="3"><div class="halftone"></div></div>
+      <div id="pt5" class="clip" data-start="33.600" data-duration="1.667" data-track-index="4"><div class="srctag">WESTERN WALL, JERUSALEM &middot; RADOS&#321;AW BOTEV, CC BY 3.0 PL</div></div>
+      <div id="pd5" class="clip" data-start="33.600" data-duration="1.667" data-track-index="5"><div class="solid" style="background:rgba(0,0,0,.35)"></div><div class="punch"><div id="pw5_0" class="pl" style="opacity:0;font-size:125px">The Jews are</div><div id="pw5_1" class="pl" style="opacity:0;font-size:158px">not going</div><div id="pw5_2" class="pl pbig" style="opacity:0;font-size:166px">anywhere.</div></div></div>
+      <div id="lk3" class="clip" data-start="39.367" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh3"></div></div>
+      <div id="sd6" class="clip" data-start="39.547" data-duration="4.650" data-track-index="3"><div class="solid" style="background:#07070a"></div><div class="side sl" id="sl6"><img src="img/kristall.jpg" style="object-position:50% 50%" /><div class="stint sl2"></div><div class="slab" id="slt6">HATE &amp;<br>VIOLENCE</div></div><div class="side sr" id="sr6"><img src="img/menorah.jpg" style="object-position:50% 50%" /><div class="stint sr2" id="srg6"></div><div class="slab gold" id="srt6">LIGHT &amp;<br>HOPE</div></div><div class="sdiv" id="sdv6"></div></div>
+      <div id="sdt6" class="clip" data-start="39.547" data-duration="4.650" data-track-index="4"><div class="srctag">THE DAY AFTER KRISTALLNACHT, 1938, PUBLIC DOMAIN &middot; HANUKKAH MENORAH &middot; GATORFAN252525, CC BY-SA 4.0</div></div>
+      <img id="ib7" class="clip full" src="img/f_open.jpg" data-start="45.430" data-duration="2.090" data-track-index="3" style="object-position:50% 40%;filter:blur(26px) brightness(.42) saturate(.8)" />
+      <div id="iw7" class="clip" data-start="45.430" data-duration="2.090" data-track-index="4"><div class="polar" id="ip7" style="width:560px;left:238px;top:250px;opacity:0"><img src="img/mcgraw2025.jpg" style="width:560px;height:644px;object-fit:cover;object-position:50% 22%" /></div><div class="srctag">PHIL McGRAW, 2025 &middot; THE WHITE HOUSE, PUBLIC DOMAIN</div></div></div>
+      <img id="ib8" class="clip full" src="img/f_open.jpg" data-start="48.867" data-duration="2.900" data-track-index="3" style="object-position:50% 40%;filter:blur(26px) brightness(.42) saturate(.8)" />
+      <div id="iw8" class="clip" data-start="48.867" data-duration="2.900" data-track-index="4"><div class="polar" id="ip8" style="width:520px;left:258px;top:360px;opacity:0"><img src="img/boy.jpg" style="width:520px;height:546px;object-fit:cover;object-position:50% 35%" /><div class="ptag">THAT BOY</div></div></div></div>
+      <div id="lk4" class="clip" data-start="53.917" data-duration="0.40" data-track-index="18"><div class="leakh" id="lkh4"></div></div>
+      <div id="gm9" class="clip" data-start="54.097" data-duration="3.970" data-track-index="3"><div class="solid" style="background:#040c14"></div><div id="gm9c" style="position:absolute;left:0;top:0;width:4400px;height:3538px;transform-origin:0 0"><img src="img/_geo9_base.jpg" style="position:absolute;left:0;top:0;width:4400px;height:3538px" /><img id="gm9h" src="img/_geo9_hl.png" style="position:absolute;left:0;top:0;width:4400px;height:3538px;opacity:0" /></div><div class="glab" id="gm9l0" style="left:40px;top:1263px;font-size:150px">ISRAEL</div></div>
+      <img id="fl0" class="clip full" src="img/rome.jpg" data-start="16.787" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl1" class="clip full" src="img/crusades.jpg" data-start="16.920" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl2" class="clip full" src="img/keller1614.jpg" data-start="17.054" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl3" class="clip full" src="img/pogrom.jpg" data-start="17.187" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl4" class="clip full" src="img/yadvashem.jpg" data-start="17.320" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl5" class="clip full" src="img/kotel.jpg" data-start="17.454" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <img id="fl6" class="clip full" src="img/menorah.jpg" data-start="17.587" data-duration="0.133" data-track-index="6" style="object-position:50% 40%;filter:contrast(1.15) saturate(.9)" />
+      <div id="leak" class="clip" data-start="17.670" data-duration="0.45" data-track-index="8"><div class="leakx" id="lkx"></div></div>
+      <div id="shade" class="clip" data-start="0" data-duration="66.600" data-track-index="2"><div class="shade2"></div></div>
+      <div id="nt" class="clip" data-start="0.450" data-duration="2.6" data-track-index="9"><div class="ntag" id="ntg"><i class="nsq"></i><b>DR. PHIL McGRAW</b><span>THE REAL STORY</span></div></div>
+      <div id="logo" class="clip" data-start="0" data-duration="66.600" data-track-index="20"><div class="wordmark"><span class="w1">THE</span><span class="w2">SOCIAL</span><span class="w3">ACCORDS</span></div></div>
+      <div id="cp0" class="clip" data-start="0.020" data-duration="0.740" data-track-index="10"><div class="capd">I grew up as</div></div>
+      <div id="cp1" class="clip" data-start="0.780" data-duration="0.780" data-track-index="10"><div class="capd">a poor</div><div class="kwd" id="kb1" style="font-size:183px;top:1262px;opacity:0">CHRISTIAN</div></div>
+      <div id="cp2" class="clip" data-start="1.580" data-duration="1.240" data-track-index="10"><div class="capd">kid in Texas and</div></div>
+      <div id="cp3" class="clip" data-start="2.840" data-duration="1.660" data-track-index="10"><div class="capd">Oklahoma who seldom got</div></div>
+      <div id="cp4" class="clip" data-start="4.520" data-duration="0.920" data-track-index="10"><div class="capd">off the block.</div></div>
+      <div id="cp5" class="clip" data-start="10.020" data-duration="1.360" data-track-index="10"><div class="capd">never learned about</div><div class="kwd" id="kb5" style="font-size:230px;top:1262px;opacity:0">ISRAEL</div></div>
+      <div id="cp6" class="clip" data-start="11.400" data-duration="1.000" data-track-index="10"><div class="capd">probably couldn&rsquo;t have found</div></div>
+      <div id="cp7" class="clip" data-start="12.420" data-duration="0.740" data-track-index="10"><div class="capd">it on a globe</div></div>
+      <div id="cp8" class="clip" data-start="13.180" data-duration="0.740" data-track-index="10"><div class="capd">if you gave me</div></div>
+      <div id="cp9" class="clip" data-start="13.940" data-duration="0.720" data-track-index="10"><div class="capd">two weeks,</div></div>
+      <div id="cp10" class="clip" data-start="14.680" data-duration="1.140" data-track-index="10"><div class="capd">a magnifying glass,</div></div>
+      <div id="cp11" class="clip" data-start="15.840" data-duration="0.940" data-track-index="10"><div class="capd">and a flashlight.</div></div>
+      <div id="cp12" class="clip" data-start="18.020" data-duration="1.400" data-track-index="10"><div class="capd">I did eventually find</div></div>
+      <div id="cp13" class="clip" data-start="19.440" data-duration="0.440" data-track-index="10"><div class="kwd" id="kb13" style="font-size:230px;top:1170px;opacity:0">ISRAEL</div></div>
+      <div id="cp14" class="clip" data-start="19.900" data-duration="0.700" data-track-index="10"><div class="capd">on the globe</div></div>
+      <div id="cp15" class="clip" data-start="20.620" data-duration="1.740" data-track-index="10"><div class="capd">and learn about the</div></div>
+      <div id="cp16" class="clip" data-start="22.380" data-duration="1.200" data-track-index="10"><div class="capd">country and the Jewish</div></div>
+      <div id="cp17" class="clip" data-start="23.600" data-duration="0.500" data-track-index="10"><div class="capd">people.</div></div>
+      <div id="cp18" class="clip" data-start="31.700" data-duration="1.160" data-track-index="10"><div class="capd">And they survived October</div></div>
+      <div id="cp19" class="clip" data-start="32.880" data-duration="0.760" data-track-index="10"><div class="capd">7th.</div></div>
+      <div id="cp20" class="clip" data-start="35.380" data-duration="1.100" data-track-index="10"><div class="capd">The question isn&rsquo;t whether</div></div>
+      <div id="cp21" class="clip" data-start="36.500" data-duration="0.940" data-track-index="10"><div class="capd">the Jewish people will</div></div>
+      <div id="cp22" class="clip" data-start="37.460" data-duration="0.820" data-track-index="10"><div class="capd">survive this.</div></div>
+      <div id="cp23" class="clip" data-start="38.300" data-duration="0.740" data-track-index="10"><div class="capd">They will.</div></div>
+      <div id="cp24" class="clip" data-start="39.060" data-duration="1.020" data-track-index="10"><div class="capd">The question is which</div></div>
+      <div id="cp25" class="clip" data-start="40.100" data-duration="0.920" data-track-index="10"><div class="capd">side of</div><div class="kwd" id="kb25" style="font-size:230px;top:1262px;opacity:0">HISTORY</div></div>
+      <div id="cp26" class="clip" data-start="41.040" data-duration="1.040" data-track-index="10"><div class="capd">the rest of us</div></div>
+      <div id="cp27" class="clip" data-start="42.100" data-duration="1.360" data-track-index="10"><div class="capd">want to be standing</div></div>
+      <div id="cp28" class="clip" data-start="43.480" data-duration="2.020" data-track-index="10"><div class="capd">on when it&rsquo;s over.</div></div>
+      <div id="cp29" class="clip" data-start="45.520" data-duration="0.680" data-track-index="10"><div class="capd">And I would think</div></div>
+      <div id="cp30" class="clip" data-start="46.220" data-duration="1.700" data-track-index="10"><div class="capd">it&rsquo;s fairly clear where</div></div>
+      <div id="cp31" class="clip" data-start="47.940" data-duration="0.700" data-track-index="10"><div class="capd">I&rsquo;m</div><div class="kwd" id="kb31" style="font-size:206px;top:1262px;opacity:0">STANDING</div></div>
+      <div id="cp32" class="clip" data-start="48.660" data-duration="1.480" data-track-index="10"><div class="capd">because it&rsquo;s that boy</div></div>
+      <div id="cp33" class="clip" data-start="50.160" data-duration="0.780" data-track-index="10"><div class="capd">that had never met</div></div>
+      <div id="cp34" class="clip" data-start="50.960" data-duration="0.720" data-track-index="10"><div class="capd">a Jew,</div></div>
+      <div id="cp35" class="clip" data-start="51.700" data-duration="0.760" data-track-index="10"><div class="capd">that grew up in</div></div>
+      <div id="cp36" class="clip" data-start="52.480" data-duration="1.540" data-track-index="10"><div class="capd">Texas and Oklahoma and</div></div>
+      <div id="cp37" class="clip" data-start="54.040" data-duration="1.560" data-track-index="10"><div class="capd">couldn&rsquo;t find the country</div></div>
+      <div id="cp38" class="clip" data-start="55.620" data-duration="1.340" data-track-index="10"><div class="capd">too small to write</div></div>
+      <div id="cp39" class="clip" data-start="56.980" data-duration="1.040" data-track-index="10"><div class="capd">its name on.</div></div>
+      <div id="cp40" class="clip" data-start="58.340" data-duration="1.380" data-track-index="10"><div class="capd">I was busy learning</div></div>
+      <div id="cp41" class="clip" data-start="59.740" data-duration="0.860" data-track-index="10"><div class="capd">right from</div><div class="kwd" id="kb41" style="font-size:230px;top:1262px;opacity:0">WRONG</div></div>
+      <div id="cp42" class="clip" data-start="60.620" data-duration="1.100" data-track-index="10"><div class="capd">and I am far</div></div>
+      <div id="cp43" class="clip" data-start="61.740" data-duration="0.900" data-track-index="10"><div class="capd">from perfect,</div></div>
+      <div id="cp44" class="clip" data-start="62.960" data-duration="1.680" data-track-index="10"><div class="capd">but I still recognize</div></div>
+      <div id="cp45" class="clip" data-start="64.660" data-duration="1.000" data-track-index="10"><div class="capd">where I should be</div></div>
+      <div id="cp46" class="clip" data-start="65.680" data-duration="0.900" data-track-index="10"><div class="kwd" id="kb46" style="font-size:206px;top:1170px;opacity:0">STANDING</div></div>
+      <audio id="aud" data-start="0" data-duration="66.600" data-track-index="30" src="mix.wav"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ph0", {scale:1.0}, {scale:1.08, duration:0.310, ease:"none"}, 0.000);
+      tl.fromTo("#lkh0", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 2.060); tl.to("#lkh0", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 2.240);
+      tl.fromTo("#gm1c", {x:0.0, y:427.6, scale:0.26921}, {x:-1334.1, y:-697.0, scale:0.98182, duration:1.600, ease:"power3.inOut"}, 2.240);
+      tl.to("#gm1c", {scale:1.02109, x:-1409.1, y:-790.1, duration:1.527, ease:"none"}, 3.840);
+      tl.fromTo("#gm1h", {opacity:0}, {opacity:1, duration:0.22, ease:"power2.out"}, 3.680);
+      tl.fromTo("#gm1l0", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 3.800);
+      tl.fromTo("#gm1l1", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 3.940);
+      tl.fromTo("#ph2", {scale:1.0}, {scale:1.08, duration:4.520, ease:"none"}, 5.367);
+      tl.fromTo("#pw2_0", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 5.707);
+      tl.fromTo("#pw2_1", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 6.147);
+      tl.fromTo("#pw2_2", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 6.847);
+      tl.fromTo("#pw2_3", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 8.607);
+      tl.fromTo("#lkh1", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 12.557); tl.to("#lkh1", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 12.737);
+      tl.fromTo("#gm3c", {x:-77.1, y:313.0, scale:0.29805}, {x:-9844.6, y:-6875.7, scale:4.01224, duration:1.600, ease:"power3.inOut"}, 12.737);
+      tl.to("#gm3c", {scale:4.17273, x:-10260.0, y:-7221.9, duration:2.450, ease:"none"}, 14.337);
+      tl.fromTo("#gm3h", {opacity:0}, {opacity:1, duration:0.22, ease:"power2.out"}, 14.177);
+      tl.fromTo("#gm3l0", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 14.297);
+      tl.fromTo("#lkh2", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 23.953); tl.to("#lkh2", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 24.133);
+      tl.fromTo("#ph4_0", {scale:1.0}, {scale:1.06, duration:2.500, ease:"none"}, 24.133);
+      tl.fromTo("#ph4_1", {scale:1.06}, {scale:1.0, duration:0.920, ease:"none"}, 26.633);
+      tl.fromTo("#ph4_2", {scale:1.0}, {scale:1.06, duration:1.300, ease:"none"}, 27.553);
+      tl.fromTo("#ph4_3", {scale:1.06}, {scale:1.0, duration:1.500, ease:"none"}, 28.853);
+      tl.fromTo("#ph4_4", {scale:1.0}, {scale:1.06, duration:1.600, ease:"none"}, 30.353);
+      tl.fromTo("#kw4_0", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 24.120);
+      tl.fromTo("#kw4_1", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 24.360);
+      tl.fromTo("#kw4_2", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 24.740);
+      tl.fromTo("#kw4_3", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 25.140);
+      tl.fromTo("#ki4_0", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 25.773);
+      tl.set("#ki4_0", {opacity:0}, 26.633);
+      tl.fromTo("#ki4_1", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 26.633);
+      tl.set("#ki4_1", {opacity:0}, 27.553);
+      tl.fromTo("#ki4_2", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 27.553);
+      tl.set("#ki4_2", {opacity:0}, 28.853);
+      tl.fromTo("#ki4_3", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 28.853);
+      tl.set("#ki4_3", {opacity:0}, 30.353);
+      tl.fromTo("#ki4_4", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 30.353);
+      tl.fromTo("#ph5", {scale:1.0}, {scale:1.08, duration:1.667, ease:"none"}, 33.600);
+      tl.fromTo("#pw5_0", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 33.730);
+      tl.fromTo("#pw5_1", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 34.130);
+      tl.fromTo("#pw5_2", {opacity:0, filter:"blur(12px)"}, {opacity:1, filter:"blur(0px)", duration:0.12}, 34.580);
+      tl.fromTo("#lkh3", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 39.367); tl.to("#lkh3", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 39.547);
+      tl.fromTo("#sl6", {xPercent:-100}, {xPercent:0, duration:0.28, ease:"power3.out"}, 39.707);
+      tl.fromTo("#sr6", {xPercent:100}, {xPercent:0, duration:0.28, ease:"power3.out"}, 40.507);
+      tl.fromTo("#sdv6", {scaleY:0}, {scaleY:1, duration:0.3, ease:"power2.out"}, 40.727);
+      tl.fromTo("#slt6", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 39.927);
+      tl.fromTo("#srt6", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.14, ease:"power4.out"}, 40.727);
+      tl.to("#sl6", {filter:"brightness(.5) grayscale(1)", duration:0.4}, 42.907); tl.to("#srg6", {opacity:0.65, duration:0.4}, 42.907); tl.to("#sr6 img", {scale:1.08, duration:1.290, ease:"none"}, 42.907);
+      tl.fromTo("#ib7", {scale:1.18}, {scale:1.26, duration:2.090, ease:"none"}, 45.430);
+      tl.fromTo("#ip7", {opacity:0, scale:0.4, rotation:-14, y:120}, {opacity:1, scale:1, rotation:-3, y:0, duration:0.32, ease:"back.out(1.8)"}, 45.480);
+      tl.to("#ip7", {scale:1.05, rotation:-1.5, duration:1.690, ease:"none"}, 45.810);
+      tl.fromTo("#ib8", {scale:1.18}, {scale:1.26, duration:2.900, ease:"none"}, 48.867);
+      tl.fromTo("#ip8", {opacity:0, scale:0.4, rotation:-14, y:120}, {opacity:1, scale:1, rotation:-3, y:0, duration:0.32, ease:"back.out(1.8)"}, 49.667);
+      tl.to("#ip8", {scale:1.05, rotation:-1.5, duration:1.750, ease:"none"}, 49.997);
+      tl.fromTo("#lkh4", {opacity:0, xPercent:12}, {opacity:1, xPercent:0, duration:0.17, ease:"power2.in"}, 53.917); tl.to("#lkh4", {opacity:0, xPercent:-10, duration:0.2, ease:"power2.out"}, 54.097);
+      tl.fromTo("#gm9c", {x:-77.1, y:313.0, scale:0.29805}, {x:-11199.1, y:-7950.9, scale:4.53557, duration:1.600, ease:"power3.inOut"}, 54.097);
+      tl.to("#gm9c", {scale:4.71700, x:-11668.7, y:-8351.0, duration:2.370, ease:"none"}, 55.697);
+      tl.fromTo("#gm9h", {opacity:0}, {opacity:1, duration:0.22, ease:"power2.out"}, 55.537);
+      tl.fromTo("#gm9l0", {opacity:0, scale:1.7}, {opacity:1, scale:1, duration:0.16, ease:"back.out(2.2)"}, 55.657);
+      tl.fromTo("#lkx", {opacity:0, xPercent:-30}, {opacity:1, xPercent:0, duration:0.16, ease:"power2.in"}, 17.670); tl.to("#lkx", {opacity:0, xPercent:25, duration:0.26, ease:"power2.out"}, 17.840);
+      tl.fromTo("#ntg", {clipPath:"inset(0 100% 0 0)"}, {clipPath:"inset(0 0% 0 0)", duration:0.2, ease:"power2.out"}, 0.450); tl.to("#ntg", {opacity:0, duration:0.15}, 2.870);
+      tl.set("#kb1", {opacity:1}, 1.100);
+      tl.set("#kb5", {opacity:1}, 10.840);
+      tl.set("#kb13", {opacity:1}, 19.440);
+      tl.set("#kb25", {opacity:1}, 40.660);
+      tl.set("#kb31", {opacity:1}, 48.220);
+      tl.set("#kb41", {opacity:1}, 60.240);
+      tl.set("#kb46", {opacity:1}, 65.680);
+      tl.to({}, { duration: 0.01 }, 66.58999999999999);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

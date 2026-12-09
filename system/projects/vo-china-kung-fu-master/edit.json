@@ -1,0 +1,355 @@
+{
+ "name": "vo-china-kung-fu-master",
+ "text": "So I heard that apparently, if you fly to China with zero dollars, and go to the wrong train station, you'll miss your train, and sleep on the station floor. The next day, a girl you met at Decathlon buys you drinks, a noodle shop feeds you for a video, and you get on a train that's your home for the next twenty hours. You wake up near Xi'an, and try hitchhiking for the first time. One man drives you as far as he can, so you skate, until another driver takes you up the mountain. But no cars are allowed near the temple, so it's an hour and a half on foot, with no water, until a woman calls you into her kitchen, and cooks you noodles and eggs. And at the top, there's a Taoist temple that lets you stay for free, with a master called Master Shifu. And that's what happens when you travel with no plan.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_words": 3,
+ "cap_size": 44,
+ "cap_y": 1250,
+ "cap_stroke": 0,
+ "hook": "ZERO DOLLARS IN CHINA",
+ "hook_key": "ZERO",
+ "hook_color": "yellow",
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "called Master Shifu.",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730172144_0179_D.MP4",
+   "in": 2.66,
+   "dur": 6.7,
+   "pre": 0.15,
+   "post": 0.15,
+   "why": "Tal's own words, the payoff (Rule 0): 'he never, never does classes one-on-one, but he just told us he's going to do a class for us one-on-one right now' (Groq 2.74-9.26)",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.6,
+     "text": "he never, never"
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.1,
+     "text": "does classes one-on-one"
+    },
+    {
+     "t0": 3.1,
+     "t1": 3.9,
+     "text": "But he just told us"
+    },
+    {
+     "t0": 3.9,
+     "t1": 5.0,
+     "text": "he's going to do a class"
+    },
+    {
+     "t0": 5.0,
+     "t1": 5.84,
+     "text": "for us one-on-one"
+    },
+    {
+     "t0": 5.84,
+     "t1": 6.7,
+     "text": "right now"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729194411_0165_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: Tal on the cliff at the temple's viewpoint, sunset over the mountains (wide, no readable lips)"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728000336_0072_D.MP4",
+   "in": 11.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Beijing station hall, wide",
+   "at": "if you fly to China"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727221328_0065_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "running through the station (motion blur): the wrong station",
+   "at": "and go to the wrong"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728000336_0072_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "empty hall, Tal alone in the distance",
+   "at": "you'll miss your train"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728001304_0074_D.MP4",
+   "in": 12.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "corridor of people sleeping on the station floor, their backpacks",
+   "at": "and sleep on the"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the Decathlon worker with the bags she brought them",
+   "at": "The next day"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the drinks she bought on the table",
+   "at": "buys you drinks"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728135925_0091_D.MP4",
+   "in": 9.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the bowl of noodles, Gal across the table",
+   "at": "a noodle shop feeds"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728140922_0093_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the CapCut edit on Tal's phone (the video for the shop)",
+   "at": "for a video"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728145724_0096_D.MP4",
+   "in": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Gal walking the platform to the train",
+   "at": "and you get on"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728221131_0104_D.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "sleeper-train corridor, Gal eating (Tal not on screen)",
+   "at": "that's your home"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728221245_0105_D.MP4",
+   "in": 5.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "morning on the sleeper train, Tal and Gal in the corridor (wide, small faces)",
+   "at": "You wake up"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729090744_0128_D.MP4",
+   "in": 10.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal's arm out at the roadside, back to camera",
+   "at": "and try hitchhiking"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729091214_0130_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a white pickup pulling up",
+   "at": "for the first time"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729081654_0116_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the driver who took them as far as he could, smiling with Tal's bag",
+   "at": "One man drives you"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729081543_0115_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the road through his windscreen",
+   "at": "as far as he can"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729085524_0126_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "skating down the mountain road, backpacks, from behind",
+   "at": "so you skate"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729091214_0130_D.MP4",
+   "in": 17.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the next ride: the road from inside the car",
+   "at": "until another driver"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729081755_0118_D.MP4",
+   "in": 14.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the mountain road ahead",
+   "at": "up the mountain"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729104230_0149_D.MP4",
+   "in": 15.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "village stone path, no Tal",
+   "at": "But no cars are"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729115341_0152_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hiking up the forest trail, from behind",
+   "at": "so it's an hour"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729104230_0149_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "walking up with the backpacks",
+   "at": "with no water"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729093629_0142_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the woman cooking in her kitchen",
+   "at": "until a woman calls"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729095223_0145_D.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "noodles and eggs in the bowl",
+   "at": "and cooks you noodles"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729193014_0160_D.MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the stone stairs up to the temple gate",
+   "at": "And at the top"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729123012_0154_D.MP4",
+   "in": 32.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the pagoda in the temple courtyard",
+   "at": "there's a Taoist temple"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250729132748_0159_D.MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the painted courtyard",
+   "at": "that lets you stay"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730172018_0178_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the red altar room, a monk",
+   "at": "with a master called"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730172702_0180_D.MP4",
+   "in": 20.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the master in his robe, the lesson starting",
+   "at": "Master Shifu"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730172144_0179_D.MP4",
+   "in": 2.66
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730175457_0184_D.MP4",
+   "in": 30.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the one-on-one lesson, wide",
+   "at": "And that's what happens"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250730172702_0180_D.MP4",
+   "in": 120.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the lesson going on, the master watching",
+   "at": "with no plan"
+  }
+ ],
+ "allow_short": true
+}

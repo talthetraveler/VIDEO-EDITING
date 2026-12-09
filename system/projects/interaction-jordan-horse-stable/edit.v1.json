@@ -1,0 +1,99 @@
+{
+ "name": "interaction-jordan-horse-stable",
+ "format": "no-money-interaction",
+ "title_hold": 0,
+ "why_this_one": "He pitches a video for a horse ride, the owner would rather wait for his son, Tal offers the trade, and the owner turns the trade down kindly: it's not the reason of the free, you can ride without picture. Ends with Tal on the horse.",
+ "title": "pov: you offer a horse stable in Jordan a video for a ride 🇯🇴",
+ "title_lines": [
+  "pov: you offer a horse",
+  "stable in Jordan",
+  "a video for a ride"
+ ],
+ "title_options": [
+  "pov: you offer a horse stable in Jordan a video for a ride 🇯🇴",
+  "You can ride without picture 🇯🇴",
+  "It's not the reason of the free 🇯🇴"
+ ],
+ "post_caption": "It's not the reason of the free. You can ride without picture.",
+ "flag": "jordan",
+ "src": {
+  "0236": "A:/COPY 12/Jordan q/goprp VLOG/GX012236.MP4",
+  "0238": "A:/COPY 12/Jordan q/goprp VLOG/GX012238.MP4",
+  "0239": "A:/COPY 12/Jordan q/goprp VLOG/GX012239.MP4",
+  "0240": "A:/COPY 12/Jordan q/goprp VLOG/GX012240.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0236",
+   "in": 0.0,
+   "out": 19.0,
+   "zoom": 1.0,
+   "x": 0.55,
+   "y": 0.5,
+   "why": "the pitch at the stable table, then the owner's soft no: he would rather do it when his son is back. Camera points down at the table, owner mostly out of frame. Opens at the head of the file, mid-sentence. The corpus has 'It makes sense, but' before his line, Groq does not: not captioned",
+   "say": [
+    "Or go into the desert\nmaybe with you or your son",
+    "~or whatever",
+    "and make a nice video for you",
+    "Beautiful video,\nedit with music and stuff",
+    "~professionals",
+    "you put in your website",
+    "so when the tourists see it",
+    "they can see it.",
+    "It just helps you",
+    "~not bring all the tourists",
+    "just to make it more professional",
+    "I prefer to have this",
+    "when my son come",
+    "~Tomorrow is in Amman"
+   ]
+  },
+  {
+   "clip": "0238",
+   "in": 0.0,
+   "out": 14.85,
+   "zoom": 1.0,
+   "x": 0.6,
+   "y": 0.5,
+   "why": "the trade, and the owner refusing it kindly. The men at the table are in frame across from him (frames 2-12 s), faces small. Whole file",
+   "say": [
+    "~Center? Center.",
+    "Exactly.",
+    "What do you think we do,\nlike an exchange?",
+    "~You know what I mean?",
+    "Like I will make for you\nvideos and picture for free",
+    "and I ride the horse\nfor free for one hour.",
+    "Okay, no problem.",
+    "It's not the reason of the free.",
+    "You can ride without picture."
+   ]
+  },
+  {
+   "clip": "0239",
+   "in": 0.6,
+   "out": 8.6,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "in riding kit by the stable. Stops before 'we're going to the desert for around an hour': the desert ride did not happen (GX012240)",
+   "say": [
+    "Alright so,\nI guess right now",
+    "I'll be going horseback riding.",
+    "Luckily that they had\nsome pants to give me",
+    "because I didn't bring\nany pants with me."
+   ]
+  },
+  {
+   "clip": "0240",
+   "in": 0.36,
+   "out": 3.1,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.45,
+   "why": "on the horse, helmet on. Stops before 'my level is not high enough to go into the desert'",
+   "say": [
+    "Alright, so I'm on the horse\nright now."
+   ]
+  }
+ ]
+}

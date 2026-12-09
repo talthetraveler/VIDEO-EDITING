@@ -1,0 +1,163 @@
+{
+ "out": "preview.mp4",
+ "w": 540,
+ "h": 960,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DfccnO_NWpj.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Egypt/iCloud Photos/IMG_0256.MP4",
+   "ss": 8.4,
+   "dur": 3.03,
+   "x": 0.5,
+   "overlay": "hook.png",
+   "why": "hook: Tal himself hitchhiking a desert road in Egypt, smiling (interaction-egypt-smile IMG_0256)"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/sony vidoes vlog/C1097.MP4",
+   "ss": 5.25,
+   "dur": 1.1,
+   "x": 0.5,
+   "overlay": "cap_welcoming.png",
+   "why": "Egypt, Sharif"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9880.MP4",
+   "ss": 6.08,
+   "dur": 1.04,
+   "x": 0.5,
+   "overlay": "cap_welcoming.png",
+   "why": "Taiwan cook"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC06405.JPG",
+   "ss": 0,
+   "dur": 0.63,
+   "x": 0.5,
+   "overlay": "cap_welcoming.png",
+   "why": "Cuba man in a hat (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC08490.JPG",
+   "ss": 0,
+   "dur": 0.6,
+   "x": 0.5,
+   "overlay": "cap_welcoming.png",
+   "why": "Georgia woman (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0051.MP4",
+   "ss": 7.3,
+   "dur": 0.8,
+   "x": 0.45,
+   "overlay": "cap_generous.png",
+   "why": "Western Sahara man"
+  },
+  {
+   "clip": "A:/COPY 12/Egypt/iCloud Photos/IMG_0492.MP4",
+   "ss": 7.54,
+   "dur": 0.73,
+   "x": 0.5,
+   "overlay": "cap_generous.png",
+   "why": "Egypt host with Tal (interaction-egypt-borat-welcome)"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03689.JPG",
+   "ss": 0,
+   "dur": 0.74,
+   "x": 0.37,
+   "overlay": "cap_generous.png",
+   "why": "Indonesia crater man (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/a mongolia/gopro vlogf/GX012180.MP4",
+   "ss": 34.17,
+   "dur": 0.86,
+   "x": 0.5,
+   "overlay": "cap_generous.png",
+   "why": "Mongolia woman and driver"
+  },
+  {
+   "clip": "A:/COPY 12/Jordan q/Meta ray/IMG_0261.MOV",
+   "ss": 13.02,
+   "dur": 0.77,
+   "x": 0.5,
+   "overlay": "cap_hospitable.png",
+   "why": "Jordan tent host"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03227.JPG",
+   "ss": 0,
+   "dur": 0.67,
+   "x": 0.5,
+   "overlay": "cap_hospitable.png",
+   "why": "Thailand woman (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0228.MP4",
+   "ss": 37.34,
+   "dur": 0.53,
+   "x": 0.5,
+   "overlay": "cap_hospitable.png",
+   "why": "Western Sahara crew"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC03883.JPG",
+   "ss": 0,
+   "dur": 0.6,
+   "x": 0.5,
+   "overlay": "cap_hospitable.png",
+   "why": "Vietnam woman (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134109_0087_D.MP4",
+   "ss": 14.19,
+   "dur": 0.43,
+   "x": 0.42,
+   "overlay": "cap_hospitable.png",
+   "why": "China shop worker"
+  },
+  {
+   "clip": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0513.MP4",
+   "ss": 18.77,
+   "dur": 0.37,
+   "x": 0.4,
+   "overlay": "cap_kind.png",
+   "why": "Mauritania man smiling at night"
+  },
+  {
+   "clip": "A:/COPY 12/A. Best PICs/DSC00898.JPG",
+   "ss": 0,
+   "dur": 0.37,
+   "x": 0.5,
+   "overlay": "cap_kind.png",
+   "why": "Thailand vendor (photo)"
+  },
+  {
+   "clip": "A:/COPY 12/indonesia/sony clips/C1635.MP4",
+   "ss": 70.42,
+   "dur": 0.36,
+   "x": 0.5,
+   "overlay": "cap_kind.png",
+   "why": "Indonesia man laughing"
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250811182319_0071_D.MP4",
+   "ss": 63.31,
+   "dur": 0.37,
+   "x": 0.5,
+   "overlay": "cap_kind.png",
+   "why": "Pakistan street seller"
+  },
+  {
+   "clip": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251124225710_0319_D.MP4",
+   "ss": 169.81,
+   "dur": 0.37,
+   "x": 0.5,
+   "overlay": "cap_kind.png",
+   "why": "Jamaica man"
+  }
+ ]
+}

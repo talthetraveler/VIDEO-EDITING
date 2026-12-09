@@ -1,0 +1,27 @@
+{
+ "name": "interaction-philippines-food-trade",
+ "format": "no-money-interaction",
+ "layout": "fill",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Tal 2026-11-12: 'IMG 4488, that's negotiation video'. One take: he walks into a restaurant and offers a one-minute promo video in exchange for food, and the owner says yes. The yes is the payoff on screen; no food shot exists next to this clip in the folder.",
+ "title": "I offered a restaurant a free video in exchange for food",
+ "title_lines": [
+  "I offered a restaurant a free",
+  "video in exchange for food"
+ ],
+ "flag": "philippines",
+ "src": {
+  "a": "A:/COPY 12/PHILLIPINES/phone clips/IMG_4488.MP4"
+ },
+ "beats": [
+  {
+   "clip": "a",
+   "in": 0.0,
+   "out": 26.8,
+   "why": "the whole negotiation, cut after 'Perfect. Thank you.'"
+  }
+ ]
+}

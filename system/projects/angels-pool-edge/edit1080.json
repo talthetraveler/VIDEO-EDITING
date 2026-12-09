@@ -1,0 +1,35 @@
+{
+ "out": "A:/CLAUDE WORK/reels/shorts/work/final/angels-pool-edge/clean.mp4",
+ "w": 1080,
+ "h": 1920,
+ "audio": {
+  "src": "C:/Users/taldo/Downloads/videos to edit/assets/references/ig-2026-11-17/DcYogI-uYmJ.mp4",
+  "ss": 0
+ },
+ "segs": [
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "ss": 10.45,
+   "dur": 4.35,
+   "why": "selfie smiling at the lip of Victoria Falls (ref shot 1, 6.63 s selfie in the pool)"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "ss": 10.9,
+   "dur": 2.28,
+   "why": "same spot, laughing, falls behind (completes ref shot 1's 6.63 s)"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5856-1.MP4",
+   "ss": 18.2,
+   "dur": 1.1,
+   "why": "closer selfie (ref shot 2, 1.10 s)"
+  },
+  {
+   "clip": "A:/COPY 12/Africa Tour - Ethiopia, tanz, vic falls/iCloud Photos/IMG_5857.MP4",
+   "ss": 3.6,
+   "dur": 4.8,
+   "why": "camera tips over the edge: rainbow, spray, the drop (ref shot 3, 4.80 s)"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "name": "vo-cuba-lights-out",
+ "format": "no-money-voiceover T95 accidental-trip confession (ref DZxwI21uY_N)",
+ "references_used": [
+  "DZxwI21uY_N"
+ ],
+ "source": "Tal's book You Never Know p156-157; interaction-cuba-taken-home, interaction-cuba-giving 1-3 (his own clips)",
+ "text": "I accidentally landed in Cuba as the lights went out. And if I could give anyone one piece of advice, go before you're ready. So how did I land in a blackout? Not clickbait. I spent three days driving house to house, collecting donations. Medicine, water filters, solar lights. A hundred and fifty pounds. The airline let me bring fifty. Then I missed my flight. Thank you, me. So I got on the next one. Two p.m., Havana. And the lights went dark. See, when you go before you're ready, you stop planning and start saying yes. Like a stranger who put my bags on his motorbike and took me to his farm. He has a pig in his house. Like jumping into a river under a waterfall. Old cars, everywhere. And the fifty pounds that made it? Door to door. Medicine they can't get here. So go before you're ready. You never know.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.0
+ },
+ "voice_take": "E settings at speed 1.0: at 1.12 this text came out 228 wpm; the reference runs ~163",
+ "gap_max": 0.5,
+ "gap_in": 0.15,
+ "breaths": {
+  "So how did I": 0.35,
+  "See, when you go": 0.4,
+  "So go before": 0.45
+ },
+ "look": "A",
+ "allow_short": true,
+ "target_shot": 0.9,
+ "split_vid": 1.6,
+ "cap_size": 46,
+ "cap_lower": true,
+ "cap_words": 3,
+ "cap_y": 1300,
+ "pops": [
+  {
+   "at": "I accidentally",
+   "text": "I ACCIDENTALLY",
+   "color": "white",
+   "dur": 0.75,
+   "y": 980
+  },
+  {
+   "at": "landed in Cuba",
+   "text": "LANDED IN CUBA",
+   "color": "white",
+   "dur": 1.05,
+   "y": 980
+  },
+  {
+   "at": "as the lights went out",
+   "text": "AS THE LIGHTS WENT OUT",
+   "color": "white",
+   "dur": 1.4,
+   "y": 980
+  }
+ ],
+ "pop_hide_caps": true,
+ "tail": 0.8,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7811.MP4",
+   "in": 2.5,
+   "x": 0.5,
+   "nosplit": true,
+   "why": "HOOK flash word 1: I accidentally"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7875.MOV",
+   "in": 0.3,
+   "x": 0.5,
+   "nosplit": true,
+   "why": "HOOK flash word 2: landed in Cuba",
+   "at": "landed in Cuba"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 9.5,
+   "x": 0.2,
+   "nosplit": true,
+   "why": "HOOK flash word 3: as the lights went out",
+   "at": "as the lights went out"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 12.0,
+   "at": "And if I could give anyone",
+   "x": 0.55,
+   "why": "his face, smiling (render 1 x .2 at 11.0 cropped to his ear)"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0520.MP4",
+   "in": 8.3,
+   "at": "go before you're ready",
+   "x": 0.55,
+   "why": "on the road with his bags"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7874.MP4",
+   "in": 2.0,
+   "at": "So how did I land in a blackout",
+   "x": 0.5,
+   "why": "the Capitol with the lamp post (8430 dark: dropped)"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7874.MP4",
+   "in": 4.0,
+   "at": "Not clickbait",
+   "x": 0.5,
+   "why": "the Capitol with the lamp post"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 52.0,
+   "at": "I spent three days driving",
+   "x": 0.5,
+   "why": "the bag of supplies being opened"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7829.MP4",
+   "in": 19.0,
+   "at": "Medicine, water filters, solar lights",
+   "x": 0.5,
+   "why": "a solar light handed through a window"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_8304.MP4",
+   "in": 18.0,
+   "at": "A hundred and fifty pounds",
+   "x": 0.5,
+   "why": "the bags of supplies on the ground"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7811.MP4",
+   "in": 10.0,
+   "at": "The airline let me bring fifty",
+   "x": 0.5,
+   "why": "the airport baggage hall"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7811.MP4",
+   "in": 20.0,
+   "at": "Then I missed my flight",
+   "x": 0.5,
+   "why": "his face, deadpan",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0411.MP4",
+   "in": 1.0,
+   "at": "So I got on the next one",
+   "x": 0.5,
+   "why": "classic cars on a jungle road"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7875.MOV",
+   "in": 0.8,
+   "at": "Two p.m., Havana",
+   "x": 0.5,
+   "why": "the Capitolio pan"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7920.MP4",
+   "in": 0.2,
+   "at": "And the lights went dark",
+   "x": 0.5,
+   "why": "Havana at dusk (8430 dark: dropped)",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_8588.MP4",
+   "in": 1.5,
+   "at": "See, when you go",
+   "x": 0.5,
+   "why": "the blue classic car"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_8290.MP4",
+   "in": 1.0,
+   "at": "start saying yes",
+   "x": 0.5,
+   "why": "saddled horses"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0519.MP4",
+   "in": 0.0,
+   "at": "Like a stranger who put my bags",
+   "x": 0.45,
+   "why": "the man with his bags on the motorbike"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0520.MP4",
+   "in": 3.0,
+   "at": "and took me to his farm",
+   "x": 0.55,
+   "why": "heading to his house"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0521.MP4",
+   "in": 0.0,
+   "at": "He has a pig in his house",
+   "x": 0.5,
+   "why": "the pig"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0174.MP4",
+   "in": 25.0,
+   "at": "Like jumping into a river",
+   "x": 0.5,
+   "why": "the waterfall pool, people jumping"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0411.MP4",
+   "in": 5.0,
+   "at": "Old cars, everywhere",
+   "x": 0.5,
+   "why": "classic cars"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_8304.MP4",
+   "in": 15.0,
+   "at": "And the fifty pounds that made it",
+   "x": 0.5,
+   "why": "an elderly man with the supplies"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/iphone clips/IMG_7829.MP4",
+   "in": 19.8,
+   "at": "Door to door",
+   "x": 0.5,
+   "why": "her laugh at the window",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0337.MP4",
+   "in": 25.0,
+   "at": "Medicine they can't get here",
+   "x": 0.4,
+   "why": "the medicine handed over"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0339.MP4",
+   "in": 12.5,
+   "at": "So go before you're ready",
+   "x": 0.55,
+   "why": "his face, smiling"
+  },
+  {
+   "clip": "A:/COPY 12/cuba/sony clips/C0139.MP4",
+   "in": 2.0,
+   "at": "You never know",
+   "x": 0.35,
+   "why": "END: him at the waterfall pool, held (render 1 x .6 and render 2 x .2 missed him)",
+   "nosplit": true
+  }
+ ],
+ "captions_override": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   9
+  ],
+  [
+   10,
+   11,
+   12
+  ],
+  [
+   13,
+   14,
+   15
+  ],
+  [
+   16,
+   17,
+   18
+  ],
+  [
+   19,
+   20,
+   21
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   24,
+   25,
+   26
+  ],
+  [
+   27,
+   28,
+   29
+  ],
+  [
+   30,
+   31
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   34,
+   35,
+   36
+  ],
+  [
+   37,
+   38,
+   39
+  ],
+  [
+   40,
+   41
+  ],
+  [
+   42,
+   43
+  ],
+  [
+   44,
+   45,
+   46
+  ],
+  [
+   47,
+   48
+  ],
+  [
+   49,
+   50,
+   51
+  ],
+  [
+   52,
+   53
+  ],
+  [
+   54,
+   55,
+   56
+  ],
+  [
+   57,
+   58,
+   59
+  ],
+  [
+   60,
+   61,
+   62
+  ],
+  [
+   63,
+   64
+  ],
+  [
+   65,
+   66,
+   67
+  ],
+  [
+   68,
+   69,
+   70
+  ],
+  [
+   71,
+   72,
+   73
+  ],
+  [
+   74
+  ],
+  [
+   75,
+   76
+  ],
+  [
+   77
+  ],
+  [
+   78,
+   79,
+   80
+  ],
+  [
+   81,
+   82
+  ],
+  [
+   83,
+   84,
+   85
+  ],
+  [
+   86,
+   87,
+   88
+  ],
+  [
+   89,
+   90,
+   91
+  ],
+  [
+   92,
+   93,
+   94
+  ],
+  [
+   95,
+   96
+  ],
+  [
+   97,
+   98,
+   99
+  ],
+  [
+   100,
+   101,
+   102
+  ],
+  [
+   103,
+   104,
+   105
+  ],
+  [
+   106,
+   107,
+   108
+  ],
+  [
+   109,
+   110,
+   111
+  ],
+  [
+   112
+  ],
+  [
+   113,
+   114,
+   115
+  ],
+  [
+   116,
+   117,
+   118
+  ],
+  [
+   119
+  ],
+  [
+   120,
+   121,
+   122
+  ],
+  [
+   123,
+   124,
+   125
+  ],
+  [
+   126,
+   127
+  ],
+  [
+   128,
+   129
+  ],
+  [
+   130
+  ],
+  [
+   131,
+   132,
+   133
+  ],
+  [
+   134,
+   135,
+   136
+  ],
+  [
+   137
+  ],
+  [
+   138,
+   139,
+   140
+  ],
+  [
+   141,
+   142,
+   143
+  ],
+  [
+   144,
+   145
+  ],
+  [
+   146,
+   147,
+   148
+  ],
+  [
+   149,
+   150
+  ],
+  [
+   151,
+   152,
+   153
+  ]
+ ]
+}

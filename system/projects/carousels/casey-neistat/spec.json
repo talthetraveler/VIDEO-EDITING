@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/portrait-2024.jpg",
+   "pos": "50% 25%",
+   "kicker": "Speaking up",
+   "head": "He is one of YouTube's biggest stars.\n[He didn't stay silent]",
+   "body": "In Nov 2024, *Casey Neistat* stopped an interview to wave an Israeli flag at passing protesters.",
+   "credit": "Portrait, 2024 · Tessa Bury, CC BY 4.0"
+  },
+  {
+   "photo": "photos/sxsw-b.jpg",
+   "pos": "50% 25%",
+   "kicker": "October 2023",
+   "head": "He posted a vlog\n[called \"Jew\"]",
+   "body": "After October 7 he posted a video called \"Jew,\" condemning the \"barbarism\" of the Hamas-led attack. \"I've never been one to hold my tongue,\" he says.",
+   "credit": "Earlier photo, SXSW 2017 · nrkbeta, CC BY-SA 2.0"
+  },
+  {
+   "photo": "photos/sxsw-d.jpg",
+   "pos": "50% 25%",
+   "kicker": "Both at once",
+   "head": "He holds two beliefs\n[at once]",
+   "body": "He says Israel has a right to exist and defend itself, and that he wants Palestinians to have good lives. In public debate, he says, you’re not allowed both.",
+   "credit": "Earlier photo, SXSW 2017 · nrkbeta, CC BY-SA 2.0"
+  },
+  {
+   "photo": "photos/techcrunch.jpg",
+   "pos": "50% 25%",
+   "kicker": "Why it matters",
+   "head": "He knows what it's like\n[to be treated differently]",
+   "body": "“I know what it’s like to be treated differently because I’m Jewish,” he said on the Created podcast, then went back to the interview.",
+   "credit": "Earlier photo · TechCrunch, CC BY 2.0"
+  },
+  {
+   "final": true,
+   "head": "Show\nthe\n[love.]",
+   "size": 170,
+   "body": "“You gotta show the love.” — Casey Neistat, waving the flag"
+  }
+ ]
+}

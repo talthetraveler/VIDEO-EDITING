@@ -1,0 +1,38 @@
+INST_POLAROID_V6 - Premiere Pro timeline (FCP7 XML). Works in Premiere Pro 2025 / 2026, Mac or Windows.
+
+1. Download this whole folder (keep the "media" folder next to the .xml).
+2. Download the 23 original clips below from Frame.io (SOCIAL ACCORDS / SHOT IN ISRAEL / NEEDS TO BE EDITED / INST )
+   and put them INSIDE the "media" folder, with the caption PNGs.
+3. Premiere: File > Import > INST_POLAROID_V6.xml. It opens as a sequence called INST_POLAROID_V6 (1080x1920, 30 fps).
+4. Premiere will say media is offline (the paths were written on a Windows laptop). In "Link Media" click Locate,
+   open the media folder, pick the file it asks for, keep "Relink others automatically" ticked: every clip and caption links.
+
+Tracks: V1 = every shot at its exact in/out with the 9:16 crop (Motion > Scale/Position). V2 (+V3 for the end text) =
+the captions as transparent PNGs in the preview's look - move, retime or delete freely. A1/A2 = the original sound.
+INST_POLAROID_V6.srt = the same captions as text, if you want Premiere's own editable captions instead (File > Import, then drag
+onto the timeline; turn V2/V3 off). Not in the XML: denoise, loudness, music, and any slow-motion or photo pop-up effects.
+
+Originals (1675 MB):
+  video-5908_singular_display.mov  (47 MB)
+  video-5723_singular_display.mov  (15 MB)
+  video-5744_singular_display.mov  (18 MB)
+  video-6019_singular_display.mov  (281 MB)
+  video-5758_singular_display.mov  (20 MB)
+  video-5737_singular_display.mov  (17 MB)
+  video-5953_singular_display.mov  (74 MB)
+  video-5975_singular_display.mov  (113 MB)
+  video-5945_singular_display.mov  (74 MB)
+  video-5927_singular_display.mov  (62 MB)
+  video-6009_singular_display.mov  (172 MB)
+  video-5801_singular_display.mov  (31 MB)
+  video-5982_singular_display.mov  (122 MB)
+  video-5989_singular_display.mov  (127 MB)
+  video-5900_singular_display.mov  (49 MB)
+  video-5850_singular_display.mov  (34 MB)
+  video-5833_singular_display.mov  (32 MB)
+  video-5784_singular_display.mov  (22 MB)
+  video-6012_singular_display.mov  (185 MB)
+  video-5857_singular_display.mov  (42 MB)
+  video-5810_singular_display.mov  (32 MB)
+  video-5961_singular_display.mov  (80 MB)
+  video-5793_singular_display.mov  (26 MB)

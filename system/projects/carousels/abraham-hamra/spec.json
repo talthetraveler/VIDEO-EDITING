@@ -1,0 +1,43 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/hamra_headshot_buzzsprout.jpg",
+   "pos": "50% 18%",
+   "kicker": "A story of identity",
+   "head": "He is a Syrian Jew and a former refugee.\n[Now he challenges stereotypes]",
+   "body": "*Abraham Hamra* is a New York lawyer who speaks Hebrew, Arabic and English, and uses all three online.",
+   "credit": "Professional headshot · The Israel Connection podcast bio"
+  },
+  {
+   "photo": "photos/damascus_birthday_early1990s.jpg",
+   "fit": "group",
+   "kicker": "The beginning",
+   "head": "He left Syria as a young boy.\n[His family was among the last]",
+   "body": "He remembers his grandparents' home in Damascus's Jewish quarter and Shabbat walks to synagogue. In [1994] his family left for Brooklyn.",
+   "credit": "Family photo of a Damascus birthday party, early 1990s · Courtesy, via Times of Israel"
+  },
+  {
+   "photo": "photos/newyork_office_2025.jpg",
+   "pos": "50% 40%",
+   "kicker": "Today",
+   "head": "He became an immigration lawyer.\n[He helps clients get visas]",
+   "body": "Today he is a managing partner at an immigration firm on Wall Street, helping people build new lives in America.",
+   "credit": "Later photograph, February 2025 · Cathryn J. Prince, Times of Israel"
+  },
+  {
+   "photo": "photos/western_wall.jpg",
+   "pos": "50% 30%",
+   "kicker": "His voice",
+   "head": "He speaks Arabic out loud.\n[It is part of who he is]",
+   "body": "He began posting in 2021. His first Arabic video came only after [October 7, 2023]. He has said Arabic is half of his identity.",
+   "credit": "Later photograph at the Western Wall, on an Israeli Foreign Ministry trip · Courtesy, via Times of Israel"
+  },
+  {
+   "final": true,
+   "head": "He keeps\nspeaking\n[and listening.]",
+   "size": 150,
+   "body": "He says Jews from Arab lands are often overlooked, and should not stay silent.\n\nSpeaking out cost his firm about 70% of its revenue in one month, he says. He kept posting."
+  }
+ ]
+}

@@ -283,6 +283,10 @@ export async function deliver(localFilePath, destinationFolder = DELIVERY_PATH, 
     throw new DeliverError("create", `local_upload create failed for ${name}: ${e.message}`, e);
   }
   const fileId = created?.id;
+  // 2026-11-12: Frame.io signs each part against ITS media_type for the extension. For types the MIME table
+  // lacks (.insv, .insp, .avi) the old video/mp4 guess broke the signature (S3 SignatureDoesNotMatch). Use the
+  // returned media_type when there is one.
+  const signedType = created?.media_type || mediaType;
   const urls = (created?.upload_urls ?? []).map((u) => (typeof u === "string" ? { url: u, size: null } : u));
   if (!fileId) throw new DeliverError("create", `No file id returned: ${JSON.stringify(created).slice(0, 300)}`);
   if (!urls.length) throw new DeliverError("create", `No upload_urls returned for ${name}: ${JSON.stringify(created).slice(0, 300)}`);
@@ -313,7 +317,7 @@ export async function deliver(localFilePath, destinationFolder = DELIVERY_PATH, 
       const p = parts[i];
       const label = `upload part ${i + 1}/${parts.length}`;
       onProgress({ stage: label, bytes: p.size });
-      await putPart(p.url, readRange(fd, p.offset, p.size), mediaType, { label });
+      await putPart(p.url, readRange(fd, p.offset, p.size), signedType, { label });
     }
   } finally {
     closeSync(fd);

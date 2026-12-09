@@ -1,0 +1,58 @@
+{
+ "flat_md5": "2524f6a6fb462becdf1294e5999866f0",
+ "out_md5": "e24edae5db0a81b222b9c3462eb31de3",
+ "cues": [
+  [
+   "thin",
+   "n1@At",
+   "n2.end"
+  ],
+  [
+   "sub",
+   "n2@October"
+  ],
+  [
+   "level",
+   "n4",
+   -1.5
+  ],
+  [
+   "sub",
+   "n4@October"
+  ],
+  [
+   "drop",
+   "q3",
+   "n5",
+   1
+  ],
+  [
+   "level",
+   "n5",
+   -3
+  ],
+  [
+   "sub",
+   "n5@10"
+  ],
+  [
+   "level",
+   "q6",
+   -4
+  ],
+  [
+   "level",
+   "n7",
+   -2
+  ],
+  [
+   "sub",
+   "n7@Today"
+  ],
+  [
+   "cut",
+   "n7.end"
+  ]
+ ],
+ "auto": true
+}

@@ -1,0 +1,124 @@
+{
+ "slides": [
+  {
+   "cover": {
+    "img": "tal/23_shadow_regime.webp"
+   }
+  },
+  {
+   "solo": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p13.jpeg",
+    "text": "I don't feel like working out today",
+    "fy": 0.35
+   }
+  },
+  {
+   "solo": {
+    "img": "iran/10_iran_women_football_0002_CC.jpg",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”",
+    "noir": true,
+    "name": "Iran's women's football team",
+    "fx": 0.45,
+    "fy": 0.5
+   }
+  },
+  {
+   "solo": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p01.jpg",
+    "text": "I don't feel like performing tonight",
+    "fx": 0.6,
+    "fy": 0.4
+   }
+  },
+  {
+   "solo": {
+    "img": "iran/02_parastoo_ahmadi_portrait_CC0.jpg",
+    "text": "She sang without a hijab to an empty room. She was given 74 lashes.",
+    "noir": true,
+    "name": "Parastoo Ahmadi, singer",
+    "fy": 0.35
+   }
+  },
+  {
+   "solo": {
+    "img": "tal/22_mt_coachella_clean.jpg",
+    "text": "I have nothing to wear",
+    "fy": 0.4
+   }
+  },
+  {
+   "solo": {
+    "img": "iran/04_rubina_aminian_IHR.jpeg",
+    "text": "A fashion student. Shot in the back of the head at a protest in January.",
+    "noir": true,
+    "name": "Rubina Aminian, 23",
+    "fy": 0.4
+   }
+  },
+  {
+   "solo": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p06.jpg",
+    "text": "my sister keeps stealing my clothes",
+    "fy": 0.4
+   }
+  },
+  {
+   "solo": {
+    "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+    "text": "Twin sisters who protested in January. One was sentenced to death, the other to 25 years.",
+    "noir": true,
+    "name": "Taraneh & Romina Rahimi, 21",
+    "fy": 0.4
+   }
+  },
+  {
+   "solo": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p11.jpg",
+    "text": "my mom won't stop texting me",
+    "fy": 0.35
+   }
+  },
+  {
+   "solo": {
+    "img": "iran/09_zahra_clean.jpg",
+    "text": "Sentenced to death for a banner that read “Woman, Resistance, Freedom.”",
+    "noir": true,
+    "name": "Zahra Shahbaz Tabari, 67",
+    "fit": true
+   }
+  },
+  {
+   "card": {
+    "img": "iran/P3_ottawa_woman_life_freedom_2022_CCBY2.jpg",
+    "title": "In Iran,",
+    "box": "women are not allowed to:",
+    "items": [
+     "Show their hair in public",
+     "Sing solo in public",
+     "Travel abroad without their husband's permission",
+     "Marry without their father's permission",
+     "Divorce at will",
+     "Keep custody of their children past age 7",
+     "Inherit equally with men"
+    ],
+    "close": "This year, Iran executed at least 25 women. More than any country on earth.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo.png"
+   }
+  },
+  {
+   "message": {
+    "img": "tal/19_group_black.webp",
+    "fx": 0.5,
+    "fy": 0.35,
+    "lines": [
+     "To the women of Iran:",
+     "I see you. I haven’t forgotten you.",
+     "I won’t stop using my voice for you.",
+     "You are not alone."
+    ],
+    "call": "Let’s fight all forms of hatred together, and use social media to spread good.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo.png"
+   }
+  }
+ ]
+}

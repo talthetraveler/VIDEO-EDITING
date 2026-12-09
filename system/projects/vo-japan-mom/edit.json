@@ -1,0 +1,230 @@
+{
+ "name": "vo-japan-mom",
+ "hook": "I took my mom across Japan",
+ "text": "I'd been on the road for ten months, so I told my mom to come meet me in Japan, and she booked a flight. She flies twenty hours, and I walk over to her hotel. She's booked a five-star hotel, and in the lobby she tells the owner her son makes videos, so could he maybe give us the room. They very politely say no. So we do it my way. On the train I message every hotel near Fuji, and one writes back. A glass dome, with Fuji in the window. Then the bus won't make the last train, so I ask my mom if she wants to hitchhike. She gives me the look. Then she stands by the road with her suitcase, and a young couple in a little silver car takes us to Mishima. My mom has hitchhiked. In Kyoto a chicken shop pays me fifty dollars for a video, which is how I pay for trains. And in Osaka, a hotel owner's son is eating lunch next door, I show him my phone, and they open up the presidential suite. Then she flies home. And I thought I was the one showing my mom how this works. But she's the one who walked up to a hotel owner on day one, and she's the one who stood on that road. I know where I got it.",
+ "inserts": [
+  {
+   "open": true,
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5895.MP4",
+   "in": 13.28,
+   "dur": 5.82
+  },
+  {
+   "after": "and I walk over to her hotel",
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5901.MOV",
+   "in": 10.7,
+   "dur": 8.0,
+   "post": 0.1
+  }
+ ],
+ "shots": [
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5895.MP4",
+   "in": 13.28
+  },
+  {
+   "at": "I'd been on the road",
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5895.MP4",
+   "in": 0.3
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/meet.png",
+   "in": 0,
+   "at": "so I told my mom"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/booked.png",
+   "in": 0,
+   "at": "and she booked a flight"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/route20.png",
+   "in": 0,
+   "at": "She flies twenty hours"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5893.MP4",
+   "in": 5.6,
+   "at": "and I walk over"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5901.MOV",
+   "in": 10.7
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5896.MP4",
+   "in": 0.3,
+   "at": "She's booked a five-star hotel"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3538.MP4",
+   "in": 1.0,
+   "at": "and in the lobby"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3538.MP4",
+   "in": 8.0,
+   "at": "her son makes videos"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3538.MP4",
+   "in": 14.0,
+   "at": "so could he maybe"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3538.MP4",
+   "in": 26.0,
+   "at": "They very politely say no"
+  },
+  {
+   "clip": "A:/COPY 12/japan/sony videos/MAH04633.MP4",
+   "in": 3.0,
+   "at": "So we do it my way",
+   "rot": "transpose=2"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/fuji.png",
+   "in": 0,
+   "at": "On the train I message"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3493.JPEG",
+   "in": 0,
+   "at": "and one writes back"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "in": 0.5,
+   "at": "A glass dome"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3492.MOV",
+   "in": 4.5,
+   "at": "with Fuji in the window"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3467.JPEG",
+   "in": 0,
+   "at": "Then the bus won't make"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3500.JPEG",
+   "in": 0,
+   "at": "so I ask my mom"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/look.png",
+   "in": 0,
+   "at": "She gives me the look"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/road.png",
+   "in": 0,
+   "at": "Then she stands by the road"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/silvercar.png",
+   "in": 0,
+   "at": "and a young couple"
+  },
+  {
+   "at": "takes us to Mishima",
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/mishima.png",
+   "in": 0
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/hitched.png",
+   "in": 0,
+   "at": "My mom has hitchhiked"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3582.MP4",
+   "in": 1.0,
+   "at": "In Kyoto a chicken shop"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3540.MP4",
+   "in": 2.0,
+   "at": "pays me fifty dollars"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/trains.png",
+   "in": 0,
+   "at": "which is how I pay"
+  },
+  {
+   "clip": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-japan-mom/gfx/osaka.png",
+   "in": 0.0,
+   "at": "And in Osaka"
+  },
+  {
+   "at": "eating lunch",
+   "clip": "A:/COPY 12/japan/sony videos/MAH05202.MP4",
+   "rot": "transpose=1",
+   "in": 0.0
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3637.MP4",
+   "in": 0.5,
+   "at": "I show him my phone"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3637.MP4",
+   "in": 3.0,
+   "at": "and they open up"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_4217.JPEG",
+   "in": 0,
+   "at": "Then she flies home"
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_5893.MP4",
+   "in": 9.0,
+   "at": "And I thought I was the one"
+  },
+  {
+   "clip": "A:/COPY 12/japan/sony pixs/DSC05187.JPG",
+   "in": 0,
+   "at": "But she's the one who walked"
+  },
+  {
+   "at": "to a hotel owner on day one",
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3538.MP4",
+   "in": 20.0
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3500.JPEG",
+   "in": 0,
+   "at": "and she's the one who stood",
+   "zoom": 1.15
+  },
+  {
+   "clip": "A:/COPY 12/japan/iphone clips/IMG_3503.JPEG",
+   "in": 0,
+   "at": "I know where I got it",
+   "zoom": 1.05
+  }
+ ],
+ "hook_key": "MOM",
+ "hook_color": "red",
+ "breaths": {
+  "She flies twenty hours": 0.5
+ },
+ "look": "B",
+ "sfx": [
+  {
+   "at": "twenty hours",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  },
+  {
+   "at": "fifty dollars",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  }
+ ],
+ "target_wps": 3.95
+}

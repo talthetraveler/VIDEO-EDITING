@@ -1,0 +1,190 @@
+{
+ "task": "transcribe",
+ "language": "English",
+ "duration": 8.840000512,
+ "text": " And suddenly, after I think I would say about four or five minutes, there was a big blow to the back of my head.",
+ "words": [
+  {
+   "word": "And",
+   "start": 0,
+   "end": 0.18
+  },
+  {
+   "word": "suddenly,",
+   "start": 0.18,
+   "end": 1.52
+  },
+  {
+   "word": "after",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "word": "I",
+   "start": 1.6,
+   "end": 2.02
+  },
+  {
+   "word": "think",
+   "start": 2.02,
+   "end": 2.22
+  },
+  {
+   "word": "I",
+   "start": 2.22,
+   "end": 2.36
+  },
+  {
+   "word": "would",
+   "start": 2.36,
+   "end": 2.54
+  },
+  {
+   "word": "say",
+   "start": 2.54,
+   "end": 2.68
+  },
+  {
+   "word": "about",
+   "start": 2.68,
+   "end": 2.86
+  },
+  {
+   "word": "four",
+   "start": 2.86,
+   "end": 3.16
+  },
+  {
+   "word": "or",
+   "start": 3.16,
+   "end": 3.24
+  },
+  {
+   "word": "five",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "word": "minutes,",
+   "start": 3.36,
+   "end": 4.24
+  },
+  {
+   "word": "there",
+   "start": 5,
+   "end": 5.16
+  },
+  {
+   "word": "was",
+   "start": 5.16,
+   "end": 5.44
+  },
+  {
+   "word": "a",
+   "start": 5.44,
+   "end": 6.54
+  },
+  {
+   "word": "big",
+   "start": 6.54,
+   "end": 7.02
+  },
+  {
+   "word": "blow",
+   "start": 7.02,
+   "end": 7.54
+  },
+  {
+   "word": "to",
+   "start": 7.54,
+   "end": 7.7
+  },
+  {
+   "word": "the",
+   "start": 7.7,
+   "end": 7.88
+  },
+  {
+   "word": "back",
+   "start": 7.88,
+   "end": 8.08
+  },
+  {
+   "word": "of",
+   "start": 8.08,
+   "end": 8.22
+  },
+  {
+   "word": "my",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "word": "head.",
+   "start": 8.44,
+   "end": 9.32
+  }
+ ],
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 3.76,
+   "text": " And suddenly, after I think I would say about four or five minutes,",
+   "tokens": [
+    50365,
+    400,
+    5800,
+    11,
+    934,
+    286,
+    519,
+    286,
+    576,
+    584,
+    466,
+    1451,
+    420,
+    1732,
+    2077,
+    11,
+    50553
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.24620149,
+   "compression_ratio": 1.1649485,
+   "no_speech_prob": 0.0009160042
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.92,
+   "end": 8.84,
+   "text": " there was a big blow to the back of my head.",
+   "tokens": [
+    50611,
+    456,
+    390,
+    257,
+    955,
+    6327,
+    281,
+    264,
+    646,
+    295,
+    452,
+    1378,
+    13,
+    50807
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.24620149,
+   "compression_ratio": 1.1649485,
+   "no_speech_prob": 0.0009160042
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyxa9ce89sbswdd6hbesnd"
+ }
+}

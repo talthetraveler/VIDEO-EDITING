@@ -1,0 +1,260 @@
+{
+ "name": "vo-never-go-to-laos",
+ "reference": "DdTtKQKKS6L (Tony & Lin, 'why you should never go to India', reverse hook, cut every 2-3 words, tiny captions)",
+ "text": "Here's why you should never go to Laos. Because once you cross the border from Thailand, you'll ride a slow boat for two days, only to arrive in Luang Prabang, skate behind a stranger's motorbike, and a hostel gives you three nights for free. Then you'll find waterfalls that look absolutely unreal. But that's still not far enough, so you'll head north to Nong Khiaw, trade a video for a boat ride and a two-day trek, and sleep in a village on top of a mountain. Then you'll ride the Thakhek Loop on a scooter you got for a video, and stumble onto a five-star lodge in the mountains. They say yes to a video too, so you sleep in a bungalow in the jungle, for free. And the next morning, you'll do all five of their ziplines, from one cliff to the next. And as you hang over the forest, you realize you should never go to Laos. Because once you go, you won't want to leave.",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 1.25,
+ "split_over": 999,
+ "target_shot": 0.85,
+ "cap_size": 40,
+ "cap_stroke": 0,
+ "cap_words": 3,
+ "cap_y": 1010,
+ "breaths": {
+  "Because once you go": 0.35
+ },
+ "pops": [],
+ "sfx": [],
+ "inserts": [],
+ "tail": 0.7,
+ "shots": [
+  {
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 334.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "HOOK flash-forward: Tal on the zipline between the limestone spires (Thakhek, his long-form)",
+   "nosplit": true
+  },
+  {
+   "at": "Because once you cross",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 147.3,
+   "x": 0.3,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the slow boats at the Thai pier (his long-form; burned caption cropped by zoom 1.3, y 0)",
+   "nosplit": true
+  },
+  {
+   "at": "you'll ride a slow boat",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5546.MOV",
+   "in": 0.5,
+   "x": 0.57,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the long slow boat on the Mekong under green hills"
+  },
+  {
+   "at": "for two days",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5489.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "river panorama from the boat"
+  },
+  {
+   "at": "only to arrive in",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5562.MP4",
+   "in": 0.5,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "evening on the river at Luang Prabang, boats lined up at the bank (approved slow-boat v3 shot)"
+  },
+  {
+   "at": "skate behind a stranger's",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 326.6,
+   "x": 0.24,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "FACE 1: Tal grinning, skating behind a motorbike in Luang Prabang (not speaking at this frame; burned caption cropped)",
+   "nosplit": true
+  },
+  {
+   "at": "three nights for free",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/youtube - slow boat entering laos.mov",
+   "in": 341.35,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the dorm he got for three nights free, sharp stretch 341.35-343.04 (before the CapCut end card)",
+   "nosplit": true
+  },
+  {
+   "at": "Then you'll find waterfalls",
+   "clip": "A:/COPY 12/Laos/DRONE CLIPS/DJI_0812 (2).MP4",
+   "in": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Kuang Si falls from the drone, vertical (Jan 9, near Luang Prabang)"
+  },
+  {
+   "at": "absolutely unreal",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5602.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Kuang Si, the full turquoise tiers (iPhone, vertical)"
+  },
+  {
+   "at": "But that's still not",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_5597.MOV",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "a waterfall tier into a turquoise pool"
+  },
+  {
+   "at": "so you'll head north",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/YOUTUBE) Nong Khiaw Laos - village.mov",
+   "in": 430.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "Nong Khiaw: a longboat on the river from the drone (his long-form; burned caption cropped)",
+   "nosplit": true
+  },
+  {
+   "at": "trade a video for",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/YOUTUBE) Nong Khiaw Laos - village.mov",
+   "in": 500.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the boat tour he got for a video (his long-form)",
+   "nosplit": true
+  },
+  {
+   "at": "and a two-day trek",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/YOUTUBE) Nong Khiaw Laos - village.mov",
+   "in": 300.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the trek across the fields with his group",
+   "nosplit": true
+  },
+  {
+   "at": "and sleep in a village",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/YOUTUBE) Nong Khiaw Laos - village.mov",
+   "in": 230.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "the village from the drone",
+   "nosplit": true
+  },
+  {
+   "at": "on top of a mountain",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/YOUTUBE) Nong Khiaw Laos - village.mov",
+   "in": 410.0,
+   "x": 0.5,
+   "y": 0.0,
+   "zoom": 1.3,
+   "why": "village houses in the jungle from above",
+   "nosplit": true
+  },
+  {
+   "at": "Then you'll ride the Thakhek",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 5.5,
+   "x": 0.42,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal riding the blue scooter on the loop, karst behind (wide, no lip flap)",
+   "nosplit": true
+  },
+  {
+   "at": "on a scooter you got",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/84292F4C-4B56-48CB-95A1-91B9A0D96CC3.MP4",
+   "in": 8.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "POV on the blue scooter they gave him for a video (face not in frame from 8.5)"
+  },
+  {
+   "at": "stumble onto a five-star",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 59.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "his hand pointing at the lodge he stumbled on (POV, no face)",
+   "nosplit": true
+  },
+  {
+   "at": "They say yes",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_6617.MOV",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the bungalow itself (raw iPhone 4K, vertical)"
+  },
+  {
+   "at": "And the next morning",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 299.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the first zipline, wide over the forest (\"all five of their ziplines\")",
+   "nosplit": true
+  },
+  {
+   "at": "from one cliff",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 446.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal zipping toward the camera over the karst",
+   "nosplit": true
+  },
+  {
+   "at": "And as you hang",
+   "clip": "A:/COPY 12/Laos/360 videos/temp_video_1705815259008.mp4",
+   "in": 1.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the mesh net between the limestone spires (native vertical 360 export)"
+  },
+  {
+   "at": "you realize you should",
+   "clip": "A:/COPY 12/Laos/DRONE CLIPS/DJI_0804 (2).MP4",
+   "in": 4.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Kuang Si from above, the reveal held under the turn"
+  },
+  {
+   "at": "Because once you go",
+   "clip": "A:/COPY 12/Laos/LONG FORM CONTENT/thakek youtube.MP4",
+   "in": 449.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "END on Tal on the line, arms up, sharp and bright (not a dark/blurred last frame)",
+   "nosplit": true
+  }
+ ],
+ "allow_short": true
+}

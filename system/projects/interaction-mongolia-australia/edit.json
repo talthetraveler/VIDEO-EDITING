@@ -1,0 +1,92 @@
+{
+ "name": "interaction-mongolia-australia",
+ "format": "no-money-interaction",
+ "why_this_one": "A Belgian who has hitchhiked toward Australia for years, never paying for transport, juggling at stoplights for food money. His advice: take the first step and you will experience a lot of kindness. Ends on 'I have nothing literally'.",
+ "title": "he's hitchhiking to Australia and never pays for transport 🇲🇳",
+ "title_lines": [
+  "he's hitchhiking to Australia",
+  "and never pays for transport"
+ ],
+ "title_options": [
+  "pov: you meet a guy hitchhiking to Australia with no money in Mongolia 🇲🇳",
+  "you will experience a lot of kindness 🇲🇳"
+ ],
+ "post_caption": "You will experience a lot of kindness.",
+ "flag": "mongolia",
+ "title_style": "pill",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "hdr": true,
+ "src": {
+  "3317": "A:/COPY 12/a mongolia/iCloud Photos/IMG_3317.MOV"
+ },
+ "beats": [
+  {
+   "clip": "3317",
+   "in": 0.36,
+   "out": 11.95,
+   "x": 0.5,
+   "why": "hook: my name is Ward, Belgian, hitchhiking all the way to Australia, never paying for transport, tent, juggling for food",
+   "say": [
+    "My name is Ward.",
+    "I'm a Belgian guy",
+    "hitchhiking all the way",
+    "to Australia",
+    "with never paying",
+    "for transport.",
+    "Most of the nights",
+    "I sleep in a tent.",
+    "I juggle at stoplights",
+    "to get some money",
+    "to go to the supermarket",
+    "and buy food."
+   ]
+  },
+  {
+   "clip": "3317",
+   "in": 17.4,
+   "out": 22.55,
+   "x": 0.5,
+   "why": "the question: advice for people scared to travel with no money. Interviewer's prompt after it is cut",
+   "say": [
+    "What advice do you want",
+    "to give to people",
+    "who are also scared to travel",
+    "or travel with no money?"
+   ]
+  },
+  {
+   "clip": "3317",
+   "in": 25.85,
+   "out": 29.76,
+   "x": 0.5,
+   "why": "his answer: just try, take the first step",
+   "say": [
+    "Just try.",
+    "I mean, just take",
+    "the first step, go out there"
+   ]
+  },
+  {
+   "clip": "3317",
+   "in": 29.76,
+   "out": 42.5,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in on the payoff: kindness, 'I have nothing literally'",
+   "say": [
+    "and you will experience",
+    "a lot of kindness",
+    "from people",
+    "and you will realize",
+    "that you don't need",
+    "all of those things",
+    "to be able to travel.",
+    "You can just look at me,",
+    "I have nothing literally",
+    "and I'm traveling",
+    "for years now."
+   ]
+  }
+ ]
+}

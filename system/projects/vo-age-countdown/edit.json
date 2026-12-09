@@ -1,0 +1,41 @@
+{
+ "name": "vo-age-countdown",
+ "text": "I'm twenty-one now. But when I was twenty, I hitchhiked across Oman with not a single dollar. When I was nineteen, I rode an iron ore train across the Sahara. At eighteen, I lived with a tribe in the Amazon, and crossed India on twenty strangers' motorbikes. And at seventeen, I left home with a backpack and a skateboard. Still going.",
+ "shots": [
+  {
+   "id": "2c413b1e",
+   "in": 0
+  },
+  {
+   "at": "But when I was twenty",
+   "id": "858814a6",
+   "in": 3
+  },
+  {
+   "at": "When I was nineteen",
+   "id": "69d97675",
+   "in": 3
+  },
+  {
+   "at": "At eighteen",
+   "id": "655af1f3",
+   "in": 0,
+   "deint": true
+  },
+  {
+   "at": "and crossed India",
+   "id": "a8fa4a4d",
+   "in": 3
+  },
+  {
+   "at": "And at seventeen",
+   "id": "90a00645",
+   "in": 2
+  },
+  {
+   "at": "Still going",
+   "id": "886090e7",
+   "in": 10
+  }
+ ]
+}

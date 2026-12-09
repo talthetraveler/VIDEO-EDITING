@@ -1,0 +1,1005 @@
+{
+ "name": "survive-day-taiwan",
+ "format": "survive-a-day (ig-refs-2026-11-17 section L)",
+ "reference": [
+  "DccHBfIKiUv",
+  "Dc15VVpKVNy"
+ ],
+ "layout": "middle",
+ "title_lines": [
+  " "
+ ],
+ "flag": "none",
+ "title_hold": 0.001,
+ "cap_size": 46,
+ "cap_y": 1300,
+ "src": {
+  "9107": "A:/COPY 12/taiwan/iphone clips/IMG_9107.MP4",
+  "9058": "A:/COPY 12/taiwan/iphone clips/IMG_9058.MP4",
+  "9059": "A:/COPY 12/taiwan/iphone clips/IMG_9059.MP4",
+  "9060": "A:/COPY 12/taiwan/iphone clips/IMG_9060.MP4",
+  "9062": "A:/COPY 12/taiwan/iphone clips/IMG_9062.MP4",
+  "9064": "A:/COPY 12/taiwan/iphone clips/IMG_9064.MP4",
+  "9065": "A:/COPY 12/taiwan/iphone clips/IMG_9065.MP4",
+  "9068": "A:/COPY 12/taiwan/iphone clips/IMG_9068.MP4",
+  "9069": "A:/COPY 12/taiwan/iphone clips/IMG_9069.MP4",
+  "9075": "A:/COPY 12/taiwan/iphone clips/IMG_9075.MP4",
+  "9112": "A:/COPY 12/taiwan/iphone clips/IMG_9112.MP4",
+  "9141": "A:/COPY 12/taiwan/iphone clips/IMG_9141.MP4",
+  "9013": "A:/COPY 12/taiwan/iphone clips/IMG_9013.MP4",
+  "45A7": "A:/COPY 12/taiwan/45A7AAE1-507C-4368-B48A-4311C4CD8CE1.MP4",
+  "9105": "A:/COPY 12/taiwan/iphone clips/IMG_9105.MOV",
+  "9099": "A:/COPY 12/taiwan/iphone clips/IMG_9099.MOV",
+  "9095": "A:/COPY 12/taiwan/iphone clips/IMG_9095.MOV"
+ },
+ "beats": [
+  {
+   "clip": "9107",
+   "in": 0.12,
+   "out": 1.22,
+   "why": "HOOK shot 1 (him): grinning at the sushi counter, his own words in sync: 'This is insane.' Title 'can I / survive'"
+  },
+  {
+   "clip": "9107",
+   "in": 1.22,
+   "out": 2.32,
+   "why": "HOOK shot 2 (the place): the east coast of Taiwan, mountains into the sea, on his way to Hualien that day (IMG_9013, same IMG run). His line runs on: 'I cannot believe I'm eating here'",
+   "picture": {
+    "clip": "9013",
+    "in": 2.0,
+    "layout": "fill",
+    "x": 0.55
+   }
+  },
+  {
+   "clip": "9107",
+   "in": 2.32,
+   "out": 3.12,
+   "why": "HOOK shot 3 (the food being made): the chef slicing the fish at that sushi counter, no face",
+   "picture": {
+    "clip": "9105",
+    "in": 1.2,
+    "hdr": true
+   }
+  },
+  {
+   "clip": "9107",
+   "in": 3.12,
+   "out": 4.02,
+   "why": "HOOK shot 4 (the food): a nigiri on the blue plate. Line ends '...for free. Check this out.' (energy dip 4.02)",
+   "picture": {
+    "clip": "9099",
+    "in": 1.0,
+    "hdr": true
+   }
+  },
+  {
+   "clip": "45A7",
+   "in": 0.01,
+   "out": 2.22,
+   "why": "SETUP: helmet on, thumbs up on a lit Hualien street: 'Alright, so I hitchhiked, I survived,' (cut at the dip before 'I got a motorbike for free and they're paying me 100 bucks': the paid part is left out, nothing on screen claims zero money)"
+  },
+  {
+   "clip": "45A7",
+   "in": 15.48,
+   "out": 23.75,
+   "why": "SETUP 2, the plan, same take: 'Now I'm gonna go to the best restaurant in town and offer to make them a video. Let's see if I can eat for free. I don't know, but let's go!' = the reference's 'I don't know, but we're about to find out'"
+  },
+  {
+   "clip": "9058",
+   "in": 26.0,
+   "out": 34.13,
+   "why": "STOP 1, the ask, the owner close in frame (masked): 'Is this something you're interested in?' / 'I don't know, so should I pay you or what?' / 'I don't have time right now.'"
+  },
+  {
+   "clip": "9058",
+   "in": 36.55,
+   "out": 46.19,
+   "why": "the offer: 'I do it for you for free since you don't have time... one meal free and I make you the video free.' / 'Okay, no problem.'"
+  },
+  {
+   "clip": "9058",
+   "in": 50.45,
+   "out": 60.6,
+   "why": "the twist: 'No, no, actually we are fully booked tonight... maybe tomorrow night.' (the no)"
+  },
+  {
+   "clip": "9059",
+   "in": 2.21,
+   "out": 7.77,
+   "why": "his face walking out, half a win: 'So I've got a place to eat tomorrow night for free at least. And now I've got to go to a more fancy restaurant.'"
+  },
+  {
+   "clip": "9060",
+   "in": 0.95,
+   "out": 7.08,
+   "why": "STOP 2 build-up, his face on the night street: 'This is the second most famous restaurant in town. Minimum spending here is $100.' (cut before the wall shot)"
+  },
+  {
+   "clip": "9062",
+   "in": 0.01,
+   "out": 8.49,
+   "why": "the ask to the hostess (fully booked again): 'I can sit in here or sit in here... just put some food. I make one quick video.'"
+  },
+  {
+   "clip": "9064",
+   "in": 0.09,
+   "out": 2.56,
+   "why": "the wait (ref: checking her pulse): 'Alright, she's gonna go ask the chef.' Picture = that chef at his counter (the clip itself is a whip pan)",
+   "picture": {
+    "clip": "9095",
+    "in": 0.3,
+    "hdr": true
+   }
+  },
+  {
+   "clip": "9065",
+   "in": 0.0,
+   "out": 7.92,
+   "why": "THE YES: '9 o'clock I come back? Yes. He say okay? Yes. I make the video free and he give the food free.'"
+  },
+  {
+   "clip": "9068",
+   "in": 0.04,
+   "out": 4.55,
+   "why": "his reaction outside (ref 'the best reaction I've ever gotten'): 'Oh my god, I can't believe that I'm eating sushi for free at the fanciest restaurant. Oh my god.' Runs to the last frame"
+  },
+  {
+   "clip": "9069",
+   "in": 1.55,
+   "out": 8.59,
+   "why": "an hour to kill: 'I have an hour to kill before I go for sushi, so I'm going to go up to this last restaurant, maybe I can get something here for free'"
+  },
+  {
+   "clip": "9075",
+   "in": 0.23,
+   "out": 3.71,
+   "why": "third yes, his face at the table: 'So I just got a maximum spend of 800.' (Taiwan dollars; he did not end up eating there, IMG_9161)"
+  },
+  {
+   "clip": "9112",
+   "in": 0.1,
+   "out": 5.92,
+   "why": "the payoff: his grin, then the plate: 'This is the fatty tuna, bluefin tuna. Let's go.'"
+  },
+  {
+   "clip": "9141",
+   "in": 12.94,
+   "out": 18.6,
+   "why": "END on his verdict to camera, sharp: 'This is literally the best sushi I've ever had in my life and I'm eating it for free.' (in/out as in the approved sushi reel)"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "9141",
+   "t0": 12.95,
+   "t1": 13.42,
+   "text": "this is"
+  },
+  {
+   "clip": "45A7",
+   "t0": 0.01,
+   "t1": 0.99,
+   "text": "alright, so I"
+  },
+  {
+   "clip": "45A7",
+   "t0": 0.84,
+   "t1": 2.22,
+   "text": "hitchhiked, I survived"
+  },
+  {
+   "clip": "45A7",
+   "t0": 15.58,
+   "t1": 16.43,
+   "text": "now I'm gonna"
+  },
+  {
+   "clip": "45A7",
+   "t0": 16.28,
+   "t1": 16.79,
+   "text": "go to the"
+  },
+  {
+   "clip": "45A7",
+   "t0": 16.64,
+   "t1": 17.83,
+   "text": "best restaurant in"
+  },
+  {
+   "clip": "45A7",
+   "t0": 17.68,
+   "t1": 18.35,
+   "text": "town and offer"
+  },
+  {
+   "clip": "45A7",
+   "t0": 18.2,
+   "t1": 18.77,
+   "text": "to make them"
+  },
+  {
+   "clip": "45A7",
+   "t0": 18.62,
+   "t1": 19.39,
+   "text": "a video"
+  },
+  {
+   "clip": "45A7",
+   "t0": 18.84,
+   "t1": 19.95,
+   "text": "let's see if"
+  },
+  {
+   "clip": "45A7",
+   "t0": 19.8,
+   "t1": 20.43,
+   "text": "I can eat"
+  },
+  {
+   "clip": "45A7",
+   "t0": 20.28,
+   "t1": 20.93,
+   "text": "for free"
+  },
+  {
+   "clip": "45A7",
+   "t0": 20.78,
+   "t1": 22.61,
+   "text": "I don't know"
+  },
+  {
+   "clip": "45A7",
+   "t0": 22.46,
+   "t1": 23.75,
+   "text": "but let's go!"
+  },
+  {
+   "clip": "9058",
+   "t0": 26.22,
+   "t1": 26.73,
+   "text": "is this something"
+  },
+  {
+   "clip": "9058",
+   "t0": 26.58,
+   "t1": 27.77,
+   "text": "you're interested in?"
+  },
+  {
+   "clip": "9058",
+   "t0": 27.14,
+   "t1": 28.71,
+   "text": "I don't know"
+  },
+  {
+   "clip": "9058",
+   "t0": 28.56,
+   "t1": 29.71,
+   "text": "so should I"
+  },
+  {
+   "clip": "9058",
+   "t0": 29.56,
+   "t1": 30.23,
+   "text": "pay you or"
+  },
+  {
+   "clip": "9058",
+   "t0": 30.08,
+   "t1": 31.09,
+   "text": "what? I want"
+  },
+  {
+   "clip": "9058",
+   "t0": 30.94,
+   "t1": 31.47,
+   "text": "to show you"
+  },
+  {
+   "clip": "9058",
+   "t0": 31.32,
+   "t1": 32.49,
+   "text": "what I do"
+  },
+  {
+   "clip": "9058",
+   "t0": 31.88,
+   "t1": 32.71,
+   "text": "oh okay but"
+  },
+  {
+   "clip": "9058",
+   "t0": 32.56,
+   "t1": 33.31,
+   "text": "I don't have"
+  },
+  {
+   "clip": "9058",
+   "t0": 33.16,
+   "t1": 34.13,
+   "text": "time right now"
+  },
+  {
+   "clip": "9058",
+   "t0": 36.64,
+   "t1": 37.19,
+   "text": "I do it"
+  },
+  {
+   "clip": "9058",
+   "t0": 37.04,
+   "t1": 37.45,
+   "text": "for you for"
+  },
+  {
+   "clip": "9058",
+   "t0": 37.3,
+   "t1": 37.99,
+   "text": "free since you"
+  },
+  {
+   "clip": "9058",
+   "t0": 37.84,
+   "t1": 38.41,
+   "text": "don't have time"
+  },
+  {
+   "clip": "9058",
+   "t0": 38.26,
+   "t1": 38.91,
+   "text": "to think about"
+  },
+  {
+   "clip": "9058",
+   "t0": 38.76,
+   "t1": 39.85,
+   "text": "it. what I"
+  },
+  {
+   "clip": "9058",
+   "t0": 39.7,
+   "t1": 40.23,
+   "text": "need for you"
+  },
+  {
+   "clip": "9058",
+   "t0": 40.08,
+   "t1": 40.85,
+   "text": "is just to"
+  },
+  {
+   "clip": "9058",
+   "t0": 40.7,
+   "t1": 42.13,
+   "text": "provide one meal"
+  },
+  {
+   "clip": "9058",
+   "t0": 41.78,
+   "t1": 42.77,
+   "text": "one meal?"
+  },
+  {
+   "clip": "9058",
+   "t0": 42.78,
+   "t1": 43.41,
+   "text": "one meal free"
+  },
+  {
+   "clip": "9058",
+   "t0": 43.26,
+   "t1": 44.41,
+   "text": "and I make"
+  },
+  {
+   "clip": "9058",
+   "t0": 44.26,
+   "t1": 44.85,
+   "text": "you the video"
+  },
+  {
+   "clip": "9058",
+   "t0": 44.7,
+   "t1": 45.57,
+   "text": "free. okay no"
+  },
+  {
+   "clip": "9058",
+   "t0": 45.42,
+   "t1": 45.99,
+   "text": "problem. it works"
+  },
+  {
+   "clip": "9058",
+   "t0": 45.84,
+   "t1": 46.15,
+   "text": "for"
+  },
+  {
+   "clip": "9058",
+   "t0": 50.58,
+   "t1": 50.79,
+   "text": "but now you"
+  },
+  {
+   "clip": "9058",
+   "t0": 50.64,
+   "t1": 50.85,
+   "text": "want to do"
+  },
+  {
+   "clip": "9058",
+   "t0": 50.7,
+   "t1": 51.19,
+   "text": "it now or"
+  },
+  {
+   "clip": "9058",
+   "t0": 51.04,
+   "t1": 52.17,
+   "text": "later? no no"
+  },
+  {
+   "clip": "9058",
+   "t0": 52.02,
+   "t1": 53.23,
+   "text": "it works"
+  },
+  {
+   "clip": "9058",
+   "t0": 52.62,
+   "t1": 53.93,
+   "text": "no no actually"
+  },
+  {
+   "clip": "9058",
+   "t0": 53.78,
+   "t1": 54.65,
+   "text": "we are fully"
+  },
+  {
+   "clip": "9058",
+   "t0": 55.2,
+   "t1": 55.75,
+   "text": "tonight we are"
+  },
+  {
+   "clip": "9058",
+   "t0": 55.6,
+   "t1": 55.79,
+   "text": "fully booked"
+  },
+  {
+   "clip": "9058",
+   "t0": 55.32,
+   "t1": 56.45,
+   "text": "tonight you are"
+  },
+  {
+   "clip": "9058",
+   "t0": 56.3,
+   "t1": 56.71,
+   "text": "fully booked?"
+  },
+  {
+   "clip": "9058",
+   "t0": 56.08,
+   "t1": 56.77,
+   "text": "I'm fully booked"
+  },
+  {
+   "clip": "9058",
+   "t0": 56.44,
+   "t1": 57.39,
+   "text": "tonight you're fully"
+  },
+  {
+   "clip": "9058",
+   "t0": 57.24,
+   "t1": 57.85,
+   "text": "booked? yeah"
+  },
+  {
+   "clip": "9058",
+   "t0": 57.7,
+   "t1": 58.61,
+   "text": "so I don't"
+  },
+  {
+   "clip": "9058",
+   "t0": 58.46,
+   "t1": 59.53,
+   "text": "have any table"
+  },
+  {
+   "clip": "9058",
+   "t0": 58.96,
+   "t1": 60.6,
+   "text": "maybe tomorrow night"
+  },
+  {
+   "clip": "9059",
+   "t0": 2.34,
+   "t1": 3.11,
+   "text": "let's go"
+  },
+  {
+   "clip": "9059",
+   "t0": 2.96,
+   "t1": 3.29,
+   "text": "so I've got"
+  },
+  {
+   "clip": "9059",
+   "t0": 3.14,
+   "t1": 3.91,
+   "text": "a place to"
+  },
+  {
+   "clip": "9059",
+   "t0": 3.76,
+   "t1": 4.47,
+   "text": "eat tomorrow night"
+  },
+  {
+   "clip": "9059",
+   "t0": 4.04,
+   "t1": 4.99,
+   "text": "for free at"
+  },
+  {
+   "clip": "9059",
+   "t0": 4.84,
+   "t1": 5.87,
+   "text": "least. and now"
+  },
+  {
+   "clip": "9059",
+   "t0": 5.72,
+   "t1": 6.11,
+   "text": "I've got to"
+  },
+  {
+   "clip": "9059",
+   "t0": 5.96,
+   "t1": 6.43,
+   "text": "go to a"
+  },
+  {
+   "clip": "9059",
+   "t0": 6.28,
+   "t1": 7.35,
+   "text": "more fancy restaurant"
+  },
+  {
+   "clip": "9060",
+   "t0": 1,
+   "t1": 1.35,
+   "text": "all right"
+  },
+  {
+   "clip": "9060",
+   "t0": 1.2,
+   "t1": 1.79,
+   "text": "let's go"
+  },
+  {
+   "clip": "9060",
+   "t0": 1.64,
+   "t1": 2.17,
+   "text": "this is the"
+  },
+  {
+   "clip": "9060",
+   "t0": 2.02,
+   "t1": 3.77,
+   "text": "second most famous"
+  },
+  {
+   "clip": "9060",
+   "t0": 3.62,
+   "t1": 5.49,
+   "text": "restaurant in town"
+  },
+  {
+   "clip": "9060",
+   "t0": 5.34,
+   "t1": 6.19,
+   "text": "minimum spending here"
+  },
+  {
+   "clip": "9060",
+   "t0": 6.04,
+   "t1": 7.08,
+   "text": "is a hundred dollars"
+  },
+  {
+   "clip": "9062",
+   "t0": 0.01,
+   "t1": 1.71,
+   "text": "but just"
+  },
+  {
+   "clip": "9062",
+   "t0": 1.56,
+   "t1": 2.03,
+   "text": "I have no"
+  },
+  {
+   "clip": "9062",
+   "t0": 1.88,
+   "t1": 2.55,
+   "text": "problem. I can"
+  },
+  {
+   "clip": "9062",
+   "t0": 2.4,
+   "t1": 3.19,
+   "text": "sit in here"
+  },
+  {
+   "clip": "9062",
+   "t0": 3.04,
+   "t1": 3.65,
+   "text": "or sit in"
+  },
+  {
+   "clip": "9062",
+   "t0": 3.5,
+   "t1": 4.13,
+   "text": "here, you know"
+  },
+  {
+   "clip": "9062",
+   "t0": 4.42,
+   "t1": 4.93,
+   "text": "it does not"
+  },
+  {
+   "clip": "9062",
+   "t0": 4.78,
+   "t1": 5.15,
+   "text": "have to be"
+  },
+  {
+   "clip": "9062",
+   "t0": 5,
+   "t1": 6.57,
+   "text": "the whole experience"
+  },
+  {
+   "clip": "9062",
+   "t0": 6.4,
+   "t1": 7.01,
+   "text": "but just put"
+  },
+  {
+   "clip": "9062",
+   "t0": 6.86,
+   "t1": 7.53,
+   "text": "some food"
+  },
+  {
+   "clip": "9062",
+   "t0": 7.38,
+   "t1": 8.01,
+   "text": "I make one"
+  },
+  {
+   "clip": "9062",
+   "t0": 7.86,
+   "t1": 8.49,
+   "text": "quick video"
+  },
+  {
+   "clip": "9064",
+   "t0": 0.09,
+   "t1": 1.57,
+   "text": "alright, she's gonna"
+  },
+  {
+   "clip": "9064",
+   "t0": 1.42,
+   "t1": 2.17,
+   "text": "go ask the"
+  },
+  {
+   "clip": "9064",
+   "t0": 2.02,
+   "t1": 2.45,
+   "text": "chef"
+  },
+  {
+   "clip": "9065",
+   "t0": 0.0,
+   "t1": 1.03,
+   "text": "9 o'clock"
+  },
+  {
+   "clip": "9065",
+   "t0": 0.38,
+   "t1": 1.65,
+   "text": "9 o'clock I"
+  },
+  {
+   "clip": "9065",
+   "t0": 1.5,
+   "t1": 3.21,
+   "text": "come back better?"
+  },
+  {
+   "clip": "9065",
+   "t0": 2.64,
+   "t1": 3.49,
+   "text": "yes. he say"
+  },
+  {
+   "clip": "9065",
+   "t0": 3.34,
+   "t1": 4.49,
+   "text": "okay? yes"
+  },
+  {
+   "clip": "9065",
+   "t0": 3.88,
+   "t1": 4.73,
+   "text": "I make the"
+  },
+  {
+   "clip": "9065",
+   "t0": 4.58,
+   "t1": 5.37,
+   "text": "video free and"
+  },
+  {
+   "clip": "9065",
+   "t0": 5.22,
+   "t1": 5.73,
+   "text": "he give the"
+  },
+  {
+   "clip": "9065",
+   "t0": 5.58,
+   "t1": 6.61,
+   "text": "food free"
+  },
+  {
+   "clip": "9065",
+   "t0": 5.84,
+   "t1": 6.87,
+   "text": "and I come"
+  },
+  {
+   "clip": "9065",
+   "t0": 6.72,
+   "t1": 7.69,
+   "text": "back 9 o'clock"
+  },
+  {
+   "clip": "9068",
+   "t0": 0.2,
+   "t1": 0.71,
+   "text": "oh my god"
+  },
+  {
+   "clip": "9068",
+   "t0": 0.56,
+   "t1": 1.25,
+   "text": "I can't believe"
+  },
+  {
+   "clip": "9068",
+   "t0": 1.1,
+   "t1": 1.69,
+   "text": "that I'm eating"
+  },
+  {
+   "clip": "9068",
+   "t0": 1.54,
+   "t1": 2.35,
+   "text": "sushi for free"
+  },
+  {
+   "clip": "9068",
+   "t0": 2.2,
+   "t1": 2.97,
+   "text": "at the fanciest"
+  },
+  {
+   "clip": "9068",
+   "t0": 2.82,
+   "t1": 4.13,
+   "text": "restaurant. oh my"
+  },
+  {
+   "clip": "9069",
+   "t0": 1.62,
+   "t1": 3.33,
+   "text": "I have an"
+  },
+  {
+   "clip": "9069",
+   "t0": 3.18,
+   "t1": 3.89,
+   "text": "hour to kill"
+  },
+  {
+   "clip": "9069",
+   "t0": 3.74,
+   "t1": 4.45,
+   "text": "before I go"
+  },
+  {
+   "clip": "9069",
+   "t0": 4.3,
+   "t1": 5.55,
+   "text": "for sushi so"
+  },
+  {
+   "clip": "9069",
+   "t0": 5.4,
+   "t1": 5.83,
+   "text": "I'm going to"
+  },
+  {
+   "clip": "9069",
+   "t0": 5.68,
+   "t1": 6.19,
+   "text": "go up to"
+  },
+  {
+   "clip": "9069",
+   "t0": 6.04,
+   "t1": 7.21,
+   "text": "this last restaurant"
+  },
+  {
+   "clip": "9069",
+   "t0": 7.06,
+   "t1": 7.67,
+   "text": "maybe I can"
+  },
+  {
+   "clip": "9069",
+   "t0": 7.52,
+   "t1": 8.21,
+   "text": "get something here"
+  },
+  {
+   "clip": "9069",
+   "t0": 8.06,
+   "t1": 8.55,
+   "text": "for free"
+  },
+  {
+   "clip": "9075",
+   "t0": 0.76,
+   "t1": 1.45,
+   "text": "I just got"
+  },
+  {
+   "clip": "9075",
+   "t0": 1.3,
+   "t1": 2.85,
+   "text": "a maximum spend"
+  },
+  {
+   "clip": "9075",
+   "t0": 2.7,
+   "t1": 3.71,
+   "text": "of eight hundred"
+  },
+  {
+   "clip": "9112",
+   "t0": 0.16,
+   "t1": 0.73,
+   "text": "all right this"
+  },
+  {
+   "clip": "9112",
+   "t0": 0.58,
+   "t1": 1.41,
+   "text": "is the next"
+  },
+  {
+   "clip": "9112",
+   "t0": 1.26,
+   "t1": 2.15,
+   "text": "thing I'm having"
+  },
+  {
+   "clip": "9112",
+   "t0": 2,
+   "t1": 3.01,
+   "text": "this is the"
+  },
+  {
+   "clip": "9112",
+   "t0": 2.86,
+   "t1": 4.71,
+   "text": "fatty tuna bluefin"
+  },
+  {
+   "clip": "9112",
+   "t0": 4.56,
+   "t1": 5.89,
+   "text": "tuna let's go"
+  },
+  {
+   "clip": "9141",
+   "t0": 13.42,
+   "t1": 14.65,
+   "text": "literally the best"
+  },
+  {
+   "clip": "9141",
+   "t0": 14.5,
+   "t1": 15.69,
+   "text": "sushi I've ever"
+  },
+  {
+   "clip": "9141",
+   "t0": 15.54,
+   "t1": 16.39,
+   "text": "had in my"
+  },
+  {
+   "clip": "9141",
+   "t0": 16.24,
+   "t1": 17.05,
+   "text": "life and I'm"
+  },
+  {
+   "clip": "9141",
+   "t0": 16.9,
+   "t1": 18.29,
+   "text": "eating it for"
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 0.4,
+   "text": "can I",
+   "style": "hook"
+  },
+  {
+   "t0": 0.4,
+   "t1": 1.1,
+   "text": "can I\nsurvive",
+   "style": "hook"
+  },
+  {
+   "t0": 1.1,
+   "t1": 1.55,
+   "text": "a day",
+   "style": "hook"
+  },
+  {
+   "t0": 1.55,
+   "t1": 2.2,
+   "text": "a day\nin taiwan",
+   "style": "hook"
+  },
+  {
+   "t0": 2.2,
+   "t1": 2.6,
+   "text": "by trading",
+   "style": "hook"
+  },
+  {
+   "t0": 2.6,
+   "t1": 3.0,
+   "text": "by trading\nmy videos",
+   "style": "hook"
+  },
+  {
+   "t0": 3.0,
+   "t1": 3.9,
+   "text": "for food?",
+   "style": "hook"
+  }
+ ],
+ "title": "Can I survive a day in Taiwan by trading my videos for food?"
+}

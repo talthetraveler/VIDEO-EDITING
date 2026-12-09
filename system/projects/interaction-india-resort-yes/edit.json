@@ -1,0 +1,121 @@
+{
+ "name": "interaction-india-resort-yes",
+ "format": "no-money-interaction",
+ "title": "they said no on WhatsApp. I showed up anyway 🇮🇳",
+ "title_lines": [
+  "they said no on WhatsApp.",
+  "I showed up anyway"
+ ],
+ "title_options": [
+  "pov: they said no on WhatsApp, so you show up in person 🇮🇳",
+  "a $600 a night resort in India, free 🇮🇳"
+ ],
+ "post_caption": "No one replied. I went anyway.",
+ "flag": "india",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0679": "A:/COPY 12/India/phone clips/IMG_0679.MP4",
+  "0678": "A:/COPY 12/India/phone clips/IMG_0678.MP4",
+  "0672": "A:/COPY 12/India/phone clips/IMG_0672.MP4",
+  "0683": "A:/COPY 12/India/phone clips/IMG_0683.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0679",
+   "in": 1.54,
+   "out": 8.62,
+   "x": 0.5,
+   "why": "opens on his face and the claim: nicest hotel in India, free; the no on WhatsApp",
+   "say": [
+    "I'm staying at",
+    "one of the nicest",
+    "hotels in India",
+    "for free.",
+    "I'm making them a video.",
+    "~I arrived here.",
+    "They said no",
+    "on WhatsApp.",
+    "~I'm arriving and"
+   ]
+  },
+  {
+   "clip": "0679",
+   "in": 8.62,
+   "out": 12.85,
+   "x": 0.5,
+   "zoom": 1.25,
+   "why": "punch-in on the yes: staying for free and even getting paid",
+   "say": [
+    "I just convinced them.",
+    "And I'm staying here",
+    "for free",
+    "and even getting paid."
+   ]
+  },
+  {
+   "clip": "0672",
+   "in": 0.2,
+   "out": 4.9,
+   "x": 0.5,
+   "why": "the ask, earlier on the phone: his name, is this the manager",
+   "say": [
+    "Hi, how are you?",
+    "My name is Tal.",
+    "Is this the manager",
+    "by chance?"
+   ]
+  },
+  {
+   "clip": "0672",
+   "in": 10.4,
+   "out": 13.1,
+   "x": 0.5,
+   "why": "the pitch in his words, content creation and promotional work",
+   "say": [
+    "Content creation",
+    "and promotional work."
+   ]
+  },
+  {
+   "clip": "0678",
+   "in": 12.7,
+   "out": 23.5,
+   "x": 0.5,
+   "why": "no plan, no one answered, he replied right before the door",
+   "say": [
+    "How is this my life?",
+    "I don't understand.",
+    "I had no plan.",
+    "No one responded.",
+    "~And I came here and",
+    "as soon as I got here,",
+    "right before I was about",
+    "to get in,",
+    "he responded."
+   ]
+  },
+  {
+   "clip": "0683",
+   "in": 0.3,
+   "out": 8.6,
+   "x": 0.5,
+   "why": "what he got: the room, shown by staff",
+   "say": []
+  },
+  {
+   "clip": "0679",
+   "in": 15.9,
+   "out": 24.6,
+   "x": 0.5,
+   "why": "warmest second: 600 a night, free with food, his laugh",
+   "say": [
+    "$600 a night",
+    "to stay here.",
+    "Staying here for free,",
+    "with food.",
+    "Holy shit."
+   ]
+  }
+ ]
+}

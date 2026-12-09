@@ -1,0 +1,110 @@
+{
+  "name": "interaction-indonesia-eid-family",
+  "format": "no-money-interaction",
+  "title_style": "pill",
+  "pill_size": 48,
+  "title_y": 236,
+  "title_hold": 0,
+  "flag": "indonesia",
+  "why_this_one": "A family home on Eid (2024-04-10, East Java): the door greeting, the woman on the floor by the feast calling him in, 'meatballs or rice cake?', 'Alhamdulillah, how are you', and 'I'm so happy to meet your family'. FIX 2026-11-10: the old cut was misleading. C1713 ('Very far. America. No, USA') and C1682 (the old man's 'America! Wow!') were filmed the NEXT DAY (2024-04-11, 07:35 and 11:17, a shop and another house) and were cut in as if they were this family. Both are out. Every beat is now from 2024-04-10 08:00-08:36 at this one home (container creation_time checked on each file), in capture order. Added from the same visit: IMG_5438 (the woman by the floor feast: 'santai aja ... ayo sini mas', relax, come here brother) and C1630 ('mau bakso apa lontong?'). Indonesian lines translated by me: translation unverified. The old man (C1682) is a strong face for a different reel.",
+  "title": "a family of strangers in Indonesia pulled me into their home",
+  "title_lines": [
+    "a family of strangers in Indonesia",
+    "pulled me into their home"
+  ],
+  "title_options": [
+    "pov: a family you have never met invites you in for Eid in Indonesia 🇮🇩",
+    "he heard I was from America: 'Wow!'"
+  ],
+  "post_caption": "Eid at a stranger's house in Indonesia.",
+  "src": {
+    "5434": "A:/COPY 12/indonesia/phone clips/IMG_5434.MP4",
+    "5438": "A:/COPY 12/indonesia/phone clips/IMG_5438.MP4",
+    "1630": "A:/COPY 12/indonesia/sony clips/C1630.MP4",
+    "5446": "A:/COPY 12/indonesia/phone clips/IMG_5446.MP4",
+    "1635": "A:/COPY 12/indonesia/sony clips/C1635.MP4"
+  },
+  "beats": [
+    {
+      "clip": "5434",
+      "in": 0,
+      "out": 6.25,
+      "why": "hook: the woman at the door, 'Hello! ... Oh, hello bro!' (08:00)",
+      "say": [
+        "Hello!",
+        "Hello!",
+        "Your family...",
+        "Oh, hello bro!"
+      ]
+    },
+    {
+      "clip": "5438",
+      "in": 0,
+      "out": 9.0,
+      "why": "the pull-in: the woman kneeling by the floor feast calls him over, 'santai aja, santai yuk ... ayo sini mas' (08:11). Indonesian, translation unverified",
+      "say": [
+        "Relax, relax, come on",
+        "Thank you",
+        "Come on, brother",
+        "Come, anyone's welcome here",
+        "Come here, brother"
+      ],
+      "orig": "santai aja santai yuk / ayo mas / sini orang mana aja dah / ayo sini mas mas"
+    },
+    {
+      "clip": "1630",
+      "in": 0,
+      "out": 6.7,
+      "why": "she offers him food: 'mau bakso apa lontong?' (meatballs or rice cake?), 'it's okay, it's normal here' (08:12). Translation unverified",
+      "say": [
+        "Meatballs or rice cake?",
+        "It's okay,",
+        "it's normal here."
+      ],
+      "orig": "Mau bakso apa lontong? / Ya gak apa-apa / Disini udah biasa sih"
+    },
+    {
+      "clip": "5446",
+      "in": 0,
+      "out": 3.95,
+      "why": "Tal on the floor with a plate: 'Alhamdulillah. How are you?' (08:21)",
+      "say": [
+        "Alhamdulillah.",
+        "How are you? Okay?"
+      ]
+    },
+    {
+      "clip": "5446",
+      "in": 10.9,
+      "out": 14.5,
+      "why": "'Baik, baik. Come.' (good, good, come)",
+      "say": [
+        "Good, good. Good.",
+        "Come."
+      ]
+    },
+    {
+      "clip": "1635",
+      "in": 36.85,
+      "out": 41.65,
+      "why": "the farewell with the whole family in frame: 'I am so happy to meet your family. Thank you so much.' Cut before the 'Mary' line (08:35)",
+      "say": [
+        "I am so happy",
+        "to meet your family.",
+        "Thank you so much.",
+        "It's okay?"
+      ]
+    },
+    {
+      "clip": "1635",
+      "in": 68.78,
+      "out": 72.95,
+      "why": "end on the warmest second: the man laughing, 'I'm very happy now. So happy.' Cut before the bye-bye tail",
+      "say": [
+        "I'm very happy now.",
+        "So happy.",
+        "Thank you so much."
+      ]
+    }
+  ]
+}

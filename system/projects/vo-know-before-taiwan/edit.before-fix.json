@@ -1,0 +1,305 @@
+{
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "pop_y": 330,
+ "pop_ease": true,
+ "pop_hide_caps": true,
+ "name": "vo-know-before-taiwan",
+ "text": "This is everything you need to know about visiting Taiwan. Start on the east coast, which is the first thing I'd tell anyone. Then use Hualien as your base, because Taroko National Park is only about a thirty minute ride away, so rent a motorbike and go see this. To get between cities, the trains are easy, I took one for about two hours from Kaohsiung to Taitung, and in Taipei, the metro does the rest. If you can, time your trip for the Lantern Festival, and I even got on the stage. But if you come around Chinese New Year, book ahead, because I walked into hostel after hostel, and this is what I told the camera. And eat at the night markets, and don't be shy, because people there are friendly, and a stranger in a pickup truck even gave me a ride. Follow for more.",
+ "hook": "Visiting Taiwan?",
+ "hook_key": "TAIWAN",
+ "inserts": [
+  {
+   "after": "the first thing I'd tell anyone",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9014.MOV",
+   "in": 3.85,
+   "dur": 5.95,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.13,
+     "text": "Where you have the"
+    },
+    {
+     "t0": 1.33,
+     "t1": 3.13,
+     "text": "mountain just directly"
+    },
+    {
+     "t0": 3.13,
+     "t1": 4.45,
+     "text": "connected to the sea."
+    },
+    {
+     "t0": 4.59,
+     "t1": 5.57,
+     "text": "It's unreal."
+    }
+   ],
+   "why": "SYNC 1: Tal on the east coast beach: the mountain connected to the sea (Groq 3.90-9.42)"
+  },
+  {
+   "after": "go see this",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9252.MP4",
+   "in": 0.0,
+   "dur": 6.55,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 2.56,
+     "text": "We're at the Skywalk Bridge"
+    },
+    {
+     "t0": 2.9,
+     "t1": 4.3,
+     "text": "in Taroko National Park."
+    },
+    {
+     "t0": 4.3,
+     "t1": 5.46,
+     "text": "Place is insane."
+    },
+    {
+     "t0": 5.46,
+     "t1": 6.2,
+     "text": "Look at the views."
+    }
+   ],
+   "why": "SYNC 2: Tal on the Skywalk Bridge in Taroko National Park (Groq 0.00-6.20)"
+  },
+  {
+   "after": "I even got on the stage",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9327-1.MP4",
+   "in": 0.0,
+   "dur": 6.9,
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 2.14,
+     "text": "The top thing suggested"
+    },
+    {
+     "t0": 2.14,
+     "t1": 3.84,
+     "text": "you should do before you die."
+    },
+    {
+     "t0": 3.9,
+     "t1": 5.5,
+     "text": "Right now, we're here at"
+    },
+    {
+     "t0": 5.5,
+     "t1": 6.6,
+     "text": "the Lantern Festival."
+    }
+   ],
+   "why": "SYNC 3: Tal at the Lantern Festival (Groq 0.22-6.60)"
+  },
+  {
+   "after": "this is what I told the camera",
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 5.65,
+   "dur": 5.4,
+   "caps": [
+    {
+     "t0": 0.09,
+     "t1": 1.21,
+     "text": "We've arrived at five hostels."
+    },
+    {
+     "t0": 1.85,
+     "t1": 3.13,
+     "text": "Everything has been fully booked."
+    },
+    {
+     "t0": 3.15,
+     "t1": 4.21,
+     "text": "This one is available"
+    },
+    {
+     "t0": 4.21,
+     "t1": 5.09,
+     "text": "because it's the new year."
+    }
+   ],
+   "why": "SYNC 4: Tal: five hostels full, this one open because of the new year (Groq 5.74-10.74)"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8783.MP4",
+   "in": 4.0,
+   "why": "HOOK + face anchor: Tal on the train, Taiwan"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8965.MP4",
+   "in": 8.0,
+   "at": "Start on the east coast",
+   "why": "the east coast and the sea"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9014.MOV",
+   "in": 3.85,
+   "why": "SYNC 1"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9033.MOV",
+   "in": 3.0,
+   "at": "Then use Hualien",
+   "why": "Tal at the scooter shop"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9033.MOV",
+   "in": 9.0,
+   "at": "so rent a motorbike",
+   "why": "the scooter deal"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9252.MP4",
+   "in": 0.0,
+   "why": "SYNC 2"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8783.MP4",
+   "in": 12.0,
+   "at": "To get between cities",
+   "why": "on the train"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9823.MP4",
+   "in": 4.0,
+   "at": "and in Taipei",
+   "why": "Tal and a friend on the Taipei metro"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9713.MOV",
+   "in": 5.0,
+   "at": "If you can, time your trip",
+   "why": "the walk to the lantern festival at night"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9742.MP4",
+   "in": 5.0,
+   "at": "and I even got on",
+   "why": "the festival stage"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9327-1.MP4",
+   "in": 0.0,
+   "why": "SYNC 3"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 0.5,
+   "at": "But if you come around",
+   "why": "same take as SYNC 4, runs into it"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+   "in": 5.65,
+   "why": "SYNC 4"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8672.MP4",
+   "in": 3.0,
+   "at": "And eat at the night markets",
+   "why": "Tal at a Taiwanese night market"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9391-1.MP4",
+   "in": 5.0,
+   "at": "and don't be shy",
+   "why": "a table of dishes"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_8997.MP4",
+   "in": 3.0,
+   "at": "a stranger in a pickup",
+   "why": "in the pickup truck that stopped"
+  },
+  {
+   "clip": "A:/COPY 12/taiwan/iphone clips/IMG_9763.MP4",
+   "in": 3.0,
+   "at": "Follow for more",
+   "why": "close: Tal laughing at the festival"
+  }
+ ],
+ "pops": [
+  {
+   "at": "Hualien as your base",
+   "text": "HUALIEN",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "thirty minute ride",
+   "text": "30 MINUTES",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "about two hours",
+   "text": "2 HOURS",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  },
+  {
+   "at": "book ahead",
+   "text": "BOOK AHEAD",
+   "color": "yellow",
+   "dur": 1.0,
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "at": "Hualien as your base",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  },
+  {
+   "at": "thirty minute ride",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  },
+  {
+   "at": "about two hours",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0,
+   "db": -4
+  },
+  {
+   "at": "book ahead",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/whoosh.mp3",
+   "off": -0.05,
+   "db": -6
+  }
+ ],
+ "allow_short": true
+}

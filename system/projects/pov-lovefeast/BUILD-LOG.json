@@ -1,0 +1,411 @@
+{
+  "built": "2026-11-21T15:03:42.183Z",
+  "total_s": 48.16,
+  "out": "POV_LOVEFEAST_V1.mp4",
+  "layout": "vertical",
+  "title": "THEY ARE FROM NIGERIA 🇳🇬\nAND LIVE IN ISRAEL 🇮🇱",
+  "beats": [
+    [
+      "local-e867c765abaeb279",
+      7.433,
+      13.978,
+      0.5,
+      "excuse me i'm sorry to bother you i have a question where are you guys from from nigeria from nigeria",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      13.978,
+      15.844,
+      0.5,
+      "and you guys are christians yes",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      35.1,
+      40.569,
+      0.5,
+      "how many days have you been in Israel 16 years",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      50.76,
+      54.51,
+      0.5,
+      "and why is everyone dressed up today what is it",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      59.12,
+      65.229,
+      0.5,
+      "love feast yeah for the christian we we share gifts really loved ones before the christmas",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      65.229,
+      71.614,
+      0.5,
+      "it's funny because people think that in israel you cannot be christian you can only be jewish no no no it's not like that",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      71.614,
+      77.018,
+      0.5,
+      "you feel safe as a very safe this is one of the most safest place",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      76.999,
+      79.987,
+      0.5,
+      "and a woman from africa it's safe to live in israel",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      81.254,
+      84.524,
+      0.5,
+      "and you feel you get the same rights you get treated the same",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      84.93,
+      87.455,
+      0.5,
+      "they treat us the same since we are walking we are okay",
+      null,
+      {}
+    ],
+    [
+      "local-e867c765abaeb279",
+      88.783,
+      92.635,
+      0.5,
+      "We are so happy to have you here in Israel. You're welcome. You are welcome here. Always.",
+      null,
+      {}
+    ]
+  ],
+  "sig": "[\"raw-1\",null,null,false,null,null,null,\"street\",0.67,[{\"match\":\"Yala\",\"to\":\"Yalla\"},{\"match\":\"Yana\",\"to\":\"Yalla\"},{\"match\":\"Masalaam\",\"to\":\"Ma'a salama\"},{\"match\":\"share gifts\",\"to\":\"we share gifts\"},{\"match\":\"you i\",\"exact\":true,\"to\":\"you\"},{\"match\":\"have a question\",\"exact\":true,\"to\":\"I have a question\"},{\"match\":\"as a very safe\",\"exact\":true,\"to\":\"very safe\"},{\"match\":\"and a\",\"exact\":true,\"to\":null},{\"match\":\"woman from africa\",\"exact\":true,\"to\":\"a woman from Africa\"}],10,false,null,null,null,[\"Nigeria\",\"Christians\",\"16 years\",\"dressed up\",\"love feast\",\"gifts\",\"Christmas\",\"Jewish\",\"safe\",\"safest\",\"Africa\",\"same rights\",\"same\",\"happy\",\"welcome\",\"Always\"],null,74,{},4]",
+  "captions": [
+    {
+      "beat": "01",
+      "at": 0.12,
+      "to": 1.96,
+      "text": "excuse me i'm"
+    },
+    {
+      "beat": "01",
+      "at": 1.96,
+      "to": 2.81,
+      "text": "sorry to bother YOU"
+    },
+    {
+      "beat": "01",
+      "at": 2.81,
+      "to": 3.35,
+      "text": "I HAVE A QUESTION"
+    },
+    {
+      "beat": "01",
+      "at": 3.35,
+      "to": 3.67,
+      "text": "where are you"
+    },
+    {
+      "beat": "01",
+      "at": 3.67,
+      "to": 4.47,
+      "text": "guys from"
+    },
+    {
+      "beat": "01",
+      "at": 5.3,
+      "to": 6.545,
+      "text": "nigeria from nigeria"
+    },
+    {
+      "beat": "02",
+      "at": 0.11,
+      "to": 0.55,
+      "text": "and you guys"
+    },
+    {
+      "beat": "02",
+      "at": 0.55,
+      "to": 1.866,
+      "text": "are christians yes"
+    },
+    {
+      "beat": "03",
+      "at": 0,
+      "to": 0.82,
+      "text": "how"
+    },
+    {
+      "beat": "03",
+      "at": 0.82,
+      "to": 1.4,
+      "text": "many days have you"
+    },
+    {
+      "beat": "03",
+      "at": 1.4,
+      "to": 2.36,
+      "text": "been in Israel"
+    },
+    {
+      "beat": "03",
+      "at": 4.87,
+      "to": 5.469,
+      "text": "16 years"
+    },
+    {
+      "beat": "04",
+      "at": 0,
+      "to": 1.47,
+      "text": "and why"
+    },
+    {
+      "beat": "04",
+      "at": 1.47,
+      "to": 1.93,
+      "text": "is everyone"
+    },
+    {
+      "beat": "04",
+      "at": 1.93,
+      "to": 3.11,
+      "text": "dressed up today"
+    },
+    {
+      "beat": "04",
+      "at": 3.11,
+      "to": 3.75,
+      "text": "what is it"
+    },
+    {
+      "beat": "05",
+      "at": 0,
+      "to": 1.01,
+      "text": "love feast yeah"
+    },
+    {
+      "beat": "05",
+      "at": 1.01,
+      "to": 1.82,
+      "text": "for the christian"
+    },
+    {
+      "beat": "05",
+      "at": 1.82,
+      "to": 4.06,
+      "text": "WE SHARE GIFTS"
+    },
+    {
+      "beat": "05",
+      "at": 4.06,
+      "to": 4.87,
+      "text": "really loved ones"
+    },
+    {
+      "beat": "05",
+      "at": 4.87,
+      "to": 6.109,
+      "text": "before the christmas"
+    },
+    {
+      "beat": "06",
+      "at": 0.05,
+      "to": 0.77,
+      "text": "it's funny because"
+    },
+    {
+      "beat": "06",
+      "at": 0.77,
+      "to": 1.38,
+      "text": "people think"
+    },
+    {
+      "beat": "06",
+      "at": 1.38,
+      "to": 2.54,
+      "text": "that in israel"
+    },
+    {
+      "beat": "06",
+      "at": 2.54,
+      "to": 3.54,
+      "text": "you cannot be christian"
+    },
+    {
+      "beat": "06",
+      "at": 3.54,
+      "to": 4.01,
+      "text": "you can only"
+    },
+    {
+      "beat": "06",
+      "at": 4.01,
+      "to": 5.27,
+      "text": "be jewish no no"
+    },
+    {
+      "beat": "06",
+      "at": 5.27,
+      "to": 6.385,
+      "text": "it's not like that"
+    },
+    {
+      "beat": "07",
+      "at": 0.05,
+      "to": 0.73,
+      "text": "you feel safe"
+    },
+    {
+      "beat": "07",
+      "at": 0.73,
+      "to": 3.28,
+      "text": "VERY SAFE"
+    },
+    {
+      "beat": "07",
+      "at": 3.28,
+      "to": 3.96,
+      "text": "this is one"
+    },
+    {
+      "beat": "07",
+      "at": 3.96,
+      "to": 4.16,
+      "text": "of the"
+    },
+    {
+      "beat": "07",
+      "at": 4.16,
+      "to": 5.404,
+      "text": "most safest place"
+    },
+    {
+      "beat": "08",
+      "at": 0.64,
+      "to": 1.46,
+      "text": "A WOMAN FROM AFRICA"
+    },
+    {
+      "beat": "08",
+      "at": 1.46,
+      "to": 2.13,
+      "text": "it's safe to live"
+    },
+    {
+      "beat": "08",
+      "at": 2.13,
+      "to": 2.97,
+      "text": "in israel"
+    },
+    {
+      "beat": "09",
+      "at": 0.12,
+      "to": 0.38,
+      "text": "and you"
+    },
+    {
+      "beat": "09",
+      "at": 0.38,
+      "to": 0.88,
+      "text": "feel you get"
+    },
+    {
+      "beat": "09",
+      "at": 0.88,
+      "to": 2.01,
+      "text": "the same rights"
+    },
+    {
+      "beat": "09",
+      "at": 2.01,
+      "to": 2.27,
+      "text": "you get"
+    },
+    {
+      "beat": "09",
+      "at": 2.27,
+      "to": 3.27,
+      "text": "treated the same"
+    },
+    {
+      "beat": "10",
+      "at": 0,
+      "to": 0.5,
+      "text": "they treat us"
+    },
+    {
+      "beat": "10",
+      "at": 0.5,
+      "to": 1.08,
+      "text": "the same since"
+    },
+    {
+      "beat": "10",
+      "at": 1.08,
+      "to": 1.76,
+      "text": "we are walking"
+    },
+    {
+      "beat": "10",
+      "at": 1.76,
+      "to": 2.525,
+      "text": "we are okay"
+    },
+    {
+      "beat": "11",
+      "at": 0.12,
+      "to": 0.73,
+      "text": "We are so happy"
+    },
+    {
+      "beat": "11",
+      "at": 0.73,
+      "to": 1.05,
+      "text": "to have you"
+    },
+    {
+      "beat": "11",
+      "at": 1.05,
+      "to": 2.06,
+      "text": "here in Israel"
+    },
+    {
+      "beat": "11",
+      "at": 2.06,
+      "to": 2.86,
+      "text": "You're welcome"
+    },
+    {
+      "beat": "11",
+      "at": 2.86,
+      "to": 3.852,
+      "text": "You are welcome here Always"
+    }
+  ]
+}

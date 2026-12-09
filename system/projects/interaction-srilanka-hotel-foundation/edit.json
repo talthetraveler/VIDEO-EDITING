@@ -1,0 +1,205 @@
+{
+ "why_this_one": "Viral-clip pass 2026-11-11. Sri Lanka, 2025-08-26 (GoPro): Tal explains how he offered a hotel videos for two free nights and 200 euros, the owner answered with a foundation he just started and asked them to come right now, and they rode over by motorbike. Ends on 'This place is paradise'. B-roll: 0053 (a ride through palm groves the same morning; the clip is stored upside down, so rotate 180), three non-overlapping stretches. A 1.07 s dead pause (24.28 -> 25.35) is cut. The resort-arrival clip 0043 was rejected as B-roll because his body fills the frame. B-roll is about 32 percent: the same road shot three times, no better footage of the day exists without his face.",
+ "title": "pov: you offer a hotel in Sri Lanka videos for two free nights and 200 euros 🇱🇰",
+ "title_lines": [
+  "pov: you offer a hotel in Sri Lanka videos",
+  "for two free nights and 200 euros"
+ ],
+ "title_options": [
+  "pov: you offer a hotel in Sri Lanka videos for two free nights and 200 euros 🇱🇰",
+  "I asked a Sri Lankan hotel for two free nights and 200 euros 🇱🇰",
+  "the owner said come right now 🇱🇰"
+ ],
+ "post_caption": "This place is paradise.",
+ "flag": "srilanka",
+ "src": {
+  "0046": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250826082400_0046_D.MP4",
+  "0053": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250826100634_0053_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0046",
+   "in": 0.0,
+   "out": 3.95,
+   "x": 0.5,
+   "why": "HOOK on his face: reached out to a bunch of hotels offering videos. Clip starts at 0.00 and the first word is at about 0.10. Out in the 3.73-4.30 gap",
+   "say": [
+    "All right,",
+    "so basically",
+    "yesterday I reached out",
+    "to a bunch of hotels",
+    "offering to make",
+    "them videos"
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 3.95,
+   "out": 4.25,
+   "x": 0.5,
+   "why": "one hotel, his work, an offer. Face on camera. Out in the 11.35-11.84 gap | phone screen blurred (readable chat)",
+   "say": [
+    "and I reached out",
+    "to this one hotel",
+    "I showed them my work",
+    "I showed them the videos",
+    "that I make",
+    "and I showed them",
+    "an offer that I had"
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 4.25,
+   "out": 10.25,
+   "x": 0.5,
+   "why": "one hotel, his work, an offer. Face on camera. Out in the 11.35-11.84 gap | phone screen blurred (readable chat)",
+   "say": [
+    "and I reached out",
+    "to this one hotel",
+    "I showed them my work",
+    "I showed them the videos",
+    "that I make",
+    "and I showed them",
+    "an offer that I had"
+   ],
+   "blur": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 10.25,
+   "out": 11.6,
+   "x": 0.5,
+   "why": "one hotel, his work, an offer. Face on camera. Out in the 11.35-11.84 gap",
+   "say": [
+    "and I reached out",
+    "to this one hotel",
+    "I showed them my work",
+    "I showed them the videos",
+    "that I make",
+    "and I showed them",
+    "an offer that I had"
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 11.6,
+   "out": 16.57,
+   "x": 0.5,
+   "why": "THE OFFER on his face: two nights free and get paid 200 euros (his words). Out in the 16.30-16.85 gap",
+   "say": [
+    "and basically",
+    "I told them",
+    "that I want to stay here",
+    "two nights for free",
+    "and get paid",
+    "200 euros"
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 16.57,
+   "out": 21.04,
+   "x": 0.5,
+   "why": "'The owner said he has a foundation he just started to help the local community' over the palm road, B-roll 0053 (rotate 180). Out in the 20.81-21.27 gap",
+   "say": [
+    "The owner said",
+    "that he has a foundation",
+    "that he just started",
+    "to help the local community"
+   ],
+   "picture": {
+    "clip": "0053",
+    "in": 1.0,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 180
+   }
+  },
+  {
+   "clip": "0046",
+   "in": 21.04,
+   "out": 24.28,
+   "x": 0.5,
+   "why": "the owner wants pictures of the foundation, 'So he'. Out after 'he' (24.14), inside the 24.14-25.47 pause",
+   "say": [
+    "he wants us",
+    "to take pictures of that",
+    "So he"
+   ]
+  },
+  {
+   "clip": "0046",
+   "in": 25.35,
+   "out": 30.86,
+   "x": 0.5,
+   "why": "'told us to come right now, we got on our motorbikes, headed over, we made it to this sick hotel' over the ride, B-roll 0053 (rotate 180). In 0.12 before 'told' (25.47) and the dead 1.07 s is cut; out in the 29.73-30.04 gap",
+   "say": [
+    "told us",
+    "to come right now",
+    "So we've just got",
+    "on our motorbikes",
+    "We headed over here",
+    "and we made it",
+    "to this sick hotel"
+   ],
+   "picture": {
+    "clip": "0053",
+    "in": 7.0,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 180
+   }
+  },
+  {
+   "clip": "0046",
+   "in": 30.86,
+   "out": 34.9,
+   "x": 0.5,
+   "why": "'we just met the owner, we start filming for the foundation' over the palm road, B-roll 0053 (rotate 180). Out in the 34.67-35.16 gap",
+   "say": [
+    "We just met the owner",
+    "right now",
+    "and we're going",
+    "to start filming",
+    "for the foundation"
+   ],
+   "picture": {
+    "clip": "0053",
+    "in": 15.0,
+    "x": 0.5,
+    "hdr": false,
+    "rotate": 180
+   }
+  },
+  {
+   "clip": "0046",
+   "in": 34.9,
+   "out": 43.2,
+   "x": 0.5,
+   "why": "the stay tomorrow night, the pictures for them, the beach: 'This place is paradise'. Ends there, 'And just like that we arrived' is dropped. Out in the 42.88-43.53 gap",
+   "say": [
+    "and I think",
+    "we're gonna stay here",
+    "tomorrow night",
+    "hopefully if they have space",
+    "and we're gonna start",
+    "filming, making pictures",
+    "for them",
+    "That's the beach right there",
+    "This place is paradise"
+   ]
+  }
+ ],
+ "name": "interaction-srilanka-hotel-foundation",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 232,
+ "title_hold": 4.0
+}

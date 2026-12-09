@@ -1,0 +1,82 @@
+{
+ "name": "interaction-portugal-same-band",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A ride on the Portuguese highway, a laugh, and the stereo is playing the exact band they are driving to see. Cut: the 'no gun' exchange and the strip club line. Ends on 'I love you / Oh, me too'.",
+ "title": "we hitchhiked in Portugal and the driver was playing the exact band we were driving to see",
+ "title_lines": [
+  "we hitchhiked in Portugal and the driver was",
+  "playing the exact band we were going to see"
+ ],
+ "title_options": [
+  "pov: you hitchhike in Portugal and the driver is playing the exact band you're going to see",
+  "what are the odds? hitchhiking in Portugal"
+ ],
+ "post_caption": "Yo, we got a ride, let's go, let's go, let's go!",
+ "flag": "portugal",
+ "src": {
+  "0067": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010114939_0067_D.MP4",
+  "0068": "A:/COPY 12/Portugal/gopro vlog/DJI_20251010120550_0068_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0067",
+   "in": 0.0,
+   "out": 3.05,
+   "why": "hook: a ride, first word on the first frame, grinning",
+   "say": [
+    "Yo, we got a ride,",
+    "let's go, let's go,",
+    "let's go, we got a ride."
+   ]
+  },
+  {
+   "clip": "0067",
+   "in": 11.85,
+   "out": 22.75,
+   "why": "the driver says yes, Albufeira, thank yous. Stops before the 'no gun' exchange",
+   "say": [
+    "Hello, how are you?",
+    "Hello.",
+    "You go straight?",
+    "Yes, Albufeira.",
+    "Albufeira?",
+    "Okay, let's go.",
+    "~Albufeira.",
+    "Okay, okay.",
+    "Thank you.",
+    "Thank you."
+   ]
+  },
+  {
+   "clip": "0068",
+   "in": 0.0,
+   "out": 20.65,
+   "why": "the coincidence and 'number one in Portugal'. Ends on 'Oh, me too. Let's go.' Cut before the strip club line",
+   "say": [
+    "Guys, so we're hitchhiking",
+    "right now.",
+    "And the song he's playing is",
+    "Rufus Du Sol.",
+    "And that's tonight",
+    "where we're going.",
+    "What a coincidence.",
+    "So we're going to go",
+    "to the concert.",
+    "Wait, is this him?",
+    "Oh, yeah.",
+    "This is a guy",
+    "we're hitchhiking with.",
+    "Number one.",
+    "You're number one in Portugal.",
+    "I love you.",
+    "Oh, me too.",
+    "Let's go."
+   ]
+  }
+ ]
+}

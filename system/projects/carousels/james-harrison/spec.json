@@ -1,0 +1,59 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/euronews-a.jpg",
+   "pos": "50% 22%",
+   "kicker": "A story of giving",
+   "head": "He gave blood 1,173 times.\n[It helped save 2.4 million babies]",
+   "body": "*James Harrison*, an Australian, gave blood and plasma from 1954 to 2018. His plasma carried a rare antibody that protects unborn babies.",
+   "credit": "Harrison with twin boys, years before his last donation · Australian Red Cross Blood Service via Euronews"
+  },
+  {
+   "photo": "photos/npr-2015.jpg",
+   "pos": "50% 20%",
+   "kicker": "Where it began",
+   "head": "Donated blood saved his life when he was 14.\n[So he made a promise]",
+   "body": "After major chest surgery in 1951 he needed a big transfusion. Though he feared needles, he vowed to donate at [18].",
+   "credit": "Later photograph, honoured in 2003 — not from his surgery · NPR"
+  },
+  {
+   "photo": "photos/getty-card.jpg",
+   "pos": "50% 50%",
+   "kicker": "The discovery",
+   "head": "His blood held a rare antibody.\n[Doctors turned it into medicine]",
+   "body": "His plasma carried [anti-D], which prevents Rh disease in newborns. It has been in Australian anti-D doses since [1967].",
+   "credit": "A donor card listing antibody tests, 1960s · Subel Bhandari / picture alliance via Getty Images"
+  },
+  {
+   "photo": "photos/getty-1992.jpg",
+   "pos": "50% 30%",
+   "kicker": "Every few weeks",
+   "head": "He kept giving for decades.\n[His 537th was in 1992]",
+   "body": "He donated about every two to three weeks, [1,173 times] in all. Nearly all were from his right arm.",
+   "credit": "Giving his 537th donation, December 1992 · Fairfax Media Archive via Getty Images"
+  },
+  {
+   "photo": "photos/euronews-b.jpg",
+   "pos": "50% 30%",
+   "kicker": "A human detail",
+   "head": "He hated needles.\n[He never watched one go in]",
+   "body": "Even so, he kept coming back. His own daughter *Tracey* later received anti-D during pregnancy, made with plasma like his.",
+   "credit": "Harrison donating, around his final donation, 2018 · Australian Red Cross Blood Service via Euronews"
+  },
+  {
+   "photo": "photos/wusf-getty.jpg",
+   "pos": "72% 25%",
+   "kicker": "The last day",
+   "head": "On his last day, mothers brought their babies.\n[They came to say thank you]",
+   "body": "He made his final donation on [11 May 2018], at 81, the age limit. The Red Cross invited six mothers and babies who had received his plasma.",
+   "credit": "With baby Layla and her mother Beth Ismay, May 2018 · Subel Bhandari / picture alliance via Getty Images"
+  },
+  {
+   "final": true,
+   "head": "One man's arm\n[saved millions of babies.]",
+   "size": 150,
+   "body": "A boy saved by strangers' blood spent his life saving others.\n\nGiving can be that simple."
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+{
+"T": {
+"h1": [
+0.0,
+2.595,
+2.595
+],
+"h2": [
+2.595,
+5.015,
+5.015
+],
+"h3": [
+5.015,
+8.255,
+8.255
+],
+"h4": [
+8.255,
+9.532,
+9.532
+],
+"h5": [
+9.532,
+11.146,
+11.446
+],
+"n2": [
+11.446,
+19.387,
+19.637
+],
+"n3": [
+19.637,
+24.745,
+24.995
+],
+"n4": [
+24.995,
+37.813,
+38.063
+],
+"n5": [
+38.063,
+42.707,
+42.957
+],
+"n6": [
+42.957,
+51.316,
+51.566
+],
+"b7": [
+51.566,
+57.196,
+57.446
+],
+"n8": [
+57.446,
+67.105,
+67.355
+],
+"n9": [
+67.355,
+73.671,
+73.921
+],
+"b10": [
+73.921,
+79.571,
+79.871
+],
+"n11": [
+79.871,
+82.379,
+82.779
+],
+"end": [
+82.77888899999999,
+85.98,
+85.98
+]
+},
+"shots": [
+[
+0.0,
+2.6,
+"P",
+"levi_portrait.jpg",
+50,
+"glow still arrow:560,560,2.2,300 title:this_man_is_one_of_the|LAST_JEWS|IN_YEMEN",
+"h1"
+],
+[
+2.6,
+5.01,
+"P",
+"prison_door_1.jpg",
+50,
+"title:in_prison_for|TEN|YEARS",
+"h2"
+],
+[
+5.01,
+8.26,
+"P",
+"g_gavel.jpg",
+50,
+"title:a_court_ordered|HIM|FREED",
+"h3"
+],
+[
+8.26,
+9.53,
+"P",
+"sanaa_skyline_2.jpg",
+50,
+"title:this_is|THE_STORY|OF",
+"h4"
+],
+[
+9.53,
+11.45,
+"P",
+"levi_asf.jpg",
+50,
+"bigflash title:|LEVI|MARHABI",
+"h5"
+],
+[
+11.45,
+13.74,
+"X2",
+"paper.jpg",
+50,
+"map:YEMEN,44.2,15.4;ISRAEL,35.0,31.5@26,54,8,36",
+"n2"
+],
+[
+13.74,
+14.89,
+"P",
+"jews_maswar_1902.jpg",
+50,
+"whip",
+"n2"
+],
+[
+14.89,
+16.03,
+"P",
+"jews_study_sanaa.jpg",
+50,
+"",
+"n2"
+],
+[
+16.03,
+17.34,
+"plane",
+0.1,
+"wide",
+"",
+"n2"
+],
+[
+17.34,
+18.49,
+"board",
+0.1,
+"wide",
+"",
+"n2"
+],
+[
+18.49,
+19.64,
+"P",
+"magic_carpet_plane.jpg",
+60,
+"",
+"n2"
+],
+[
+19.64,
+21.46,
+"P",
+"jews_sadah_1986.jpg",
+50,
+"whip",
+"n3"
+],
+[
+21.46,
+23.23,
+"P",
+"sanaa_street_1.jpg",
+50,
+"",
+"n3"
+],
+[
+23.23,
+24.99,
+"P",
+"sanaa_towers_sunset.jpg",
+40,
+"",
+"n3"
+],
+[
+25.0,
+27.61,
+"kids",
+0.1,
+"wide",
+"whip",
+"n4"
+],
+[
+27.61,
+30.74,
+"scroll",
+0.1,
+"wide",
+"",
+"n4"
+],
+[
+30.74,
+32.57,
+"P",
+"torah_scrolls_1.jpg",
+60,
+"",
+"n4"
+],
+[
+32.57,
+35.19,
+"pan",
+2.6,
+"wide",
+"tag:ARRESTED, MARCH 2016",
+"n4"
+],
+[
+35.19,
+38.06,
+"P",
+"g_cell.jpg",
+50,
+"",
+"n4"
+],
+[
+38.06,
+41.0,
+"X2",
+"paper.jpg",
+50,
+"card:#7a1010|in_2019_a_court_ordered|HIS|RELEASE",
+"n5"
+],
+[
+41.0,
+42.96,
+"P",
+"prison_window_1.jpg",
+50,
+"whip",
+"n5"
+],
+[
+42.96,
+45.54,
+"P",
+"g_suitcases.jpg",
+50,
+"whip",
+"n6"
+],
+[
+45.54,
+47.26,
+"P",
+"sanaa_skyline_1.jpg",
+40,
+"",
+"n6"
+],
+[
+47.26,
+49.41,
+"X2",
+"paper.jpg",
+50,
+"count:#111111|left_for_Cairo|13|PEOPLE",
+"n6"
+],
+[
+49.41,
+51.57,
+"mom",
+0.1,
+"tall68",
+"",
+"n6"
+],
+[
+51.57,
+57.45,
+"V",
+"b_b7_0.mp4@0",
+"tall68",
+"whip",
+"b7"
+],
+[
+57.45,
+61.01,
+"X2",
+"paper.jpg",
+50,
+"map:YEMEN,44.2,15.4;CAIRO,31.2,30.0@24,52,8,36",
+"n8"
+],
+[
+61.01,
+62.6,
+"P",
+"cairo_skyline_1.jpg",
+50,
+"whip",
+"n8"
+],
+[
+62.6,
+64.18,
+"P",
+"cairo_synagogue_1.jpg",
+60,
+"",
+"n8"
+],
+[
+64.18,
+65.77,
+"P",
+"silversmith_bareket_1956b.jpg",
+60,
+"",
+"n8"
+],
+[
+65.77,
+67.36,
+"P",
+"silver_amulets_2.jpg",
+50,
+"",
+"n8"
+],
+[
+67.36,
+69.59,
+"P",
+"prison_cell_2.jpg",
+50,
+"whip",
+"n9"
+],
+[
+69.59,
+71.75,
+"P",
+"g_cell.jpg",
+50,
+"",
+"n9"
+],
+[
+71.75,
+73.92,
+"P",
+"levi_asf.jpg",
+50,
+"",
+"n9"
+],
+[
+73.92,
+79.87,
+"V",
+"b_b10_0.mp4@0",
+"wide",
+"whip",
+"b10"
+],
+[
+79.87,
+81.32,
+"P",
+"g_chair.jpg",
+50,
+"whip",
+"n11"
+],
+[
+81.32,
+82.78,
+"P",
+"levi_portrait.jpg",
+50,
+"shim",
+"n11"
+],
+[
+82.78,
+85.98,
+"P",
+"sanaa_skyline_1.jpg",
+40,
+"",
+"end"
+]
+],
+"caps": [
+[
+14.826,
+"about <span class=\"k\">forty-nine thousand</span>",
+"n2",
+16.186
+],
+[
+17.286,
+"of them",
+"n2",
+null
+],
+[
+17.636000000000003,
+"were flown",
+"n2",
+null
+],
+[
+18.066,
+"to <span class=\"k\">Israel.</span>",
+"n2",
+18.266
+],
+[
+19.637,
+"A few families",
+"n3",
+null
+],
+[
+20.377,
+"<span class=\"k\">stayed.</span>",
+"n3",
+20.377
+],
+[
+21.437,
+"Then war came,",
+"n3",
+null
+],
+[
+22.417,
+"and the Houthis",
+"n3",
+null
+],
+[
+23.137,
+"took <span class=\"k\">the capital.</span>",
+"n3",
+23.377000000000002
+],
+[
+25.015,
+"In 2016,",
+"n4",
+null
+],
+[
+26.675,
+"<span class=\"k\">seventeen Jews</span>",
+"n4",
+26.675
+],
+[
+27.395,
+"escaped to Israel,",
+"n4",
+null
+],
+[
+28.655,
+"carrying a <span class=\"k\">Torah scroll</span>",
+"n4",
+29.375
+],
+[
+29.995,
+"that was",
+"n4",
+null
+],
+[
+30.395000000000003,
+"centuries old.",
+"n4",
+null
+],
+[
+31.875,
+"Days later,",
+"n4",
+null
+],
+[
+32.835,
+"Levi was <span class=\"k\">arrested.</span>",
+"n4",
+33.395
+],
+[
+34.635000000000005,
+"He was accused",
+"n4",
+null
+],
+[
+35.175,
+"of helping the scroll",
+"n4",
+null
+],
+[
+36.155,
+"<span class=\"k\">leave Yemen.</span>",
+"n4",
+36.155
+],
+[
+42.977000000000004,
+"In 2021,",
+"n6",
+null
+],
+[
+43.957,
+"his family was told:",
+"n6",
+null
+],
+[
+44.857,
+"leave Yemen,",
+"n6",
+null
+],
+[
+45.717,
+"and he <span class=\"k\">goes free.</span>",
+"n6",
+46.217
+],
+[
+49.937,
+"was one of them.",
+"n6",
+null
+],
+[
+51.686,
+"They said",
+"b7",
+null
+],
+[
+52.266000000000005,
+"they would release",
+"b7",
+null
+],
+[
+53.026,
+"<span class=\"k\">our son</span>",
+"b7",
+53.026
+],
+[
+53.766000000000005,
+"after we left.",
+"b7",
+null
+],
+[
+54.486000000000004,
+"We left Yemen.",
+"b7",
+null
+],
+[
+55.426,
+"They did <span class=\"k\">not</span>",
+"b7",
+55.906000000000006
+],
+[
+56.126000000000005,
+"release our son.",
+"b7",
+null
+],
+[
+61.245999999999995,
+"helped get",
+"n8",
+null
+],
+[
+62.245999999999995,
+"the last families <span class=\"k\">out.</span>",
+"n8",
+63.046
+],
+[
+64.206,
+"Today,",
+"n8",
+null
+],
+[
+64.556,
+"they work in Cairo",
+"n8",
+null
+],
+[
+65.466,
+"as <span class=\"k\">silversmiths.</span>",
+"n8",
+65.706
+],
+[
+67.355,
+"But Levi",
+"n9",
+null
+],
+[
+67.815,
+"is still",
+"n9",
+null
+],
+[
+68.33500000000001,
+"in <span class=\"k\">a cell.</span>",
+"n9",
+68.515
+],
+[
+68.855,
+"He is reported",
+"n9",
+null
+],
+[
+70.03500000000001,
+"to be in",
+"n9",
+null
+],
+[
+70.495,
+"<span class=\"k\">solitary confinement,</span>",
+"n9",
+70.495
+],
+[
+71.555,
+"and in",
+"n9",
+null
+],
+[
+72.295,
+"poor health.",
+"n9",
+null
+],
+[
+74.04100000000001,
+"I want them",
+"b10",
+null
+],
+[
+75.081,
+"to release",
+"b10",
+null
+],
+[
+75.431,
+"<span class=\"k\">my son.</span>",
+"b10",
+75.281
+],
+[
+76.32100000000001,
+"There is nothing",
+"b10",
+null
+],
+[
+77.161,
+"in my heart",
+"b10",
+null
+],
+[
+78.12100000000001,
+"but <span class=\"k\">my son.</span>",
+"b10",
+78.12100000000001
+],
+[
+79.911,
+"Share this,",
+"n11",
+null
+],
+[
+80.47099999999999,
+"so the world",
+"n11",
+null
+],
+[
+81.091,
+"knows <span class=\"k\">his name.</span>",
+"n11",
+81.411
+]
+],
+"DUR": 85.98
+}

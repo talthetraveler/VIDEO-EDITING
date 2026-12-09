@@ -1,0 +1,160 @@
+{
+ "name": "interaction-morocco-bill",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A refusal played as a game. A man insists on paying, they settle it with rock paper scissors, Tal loses, and he still isn't allowed to pay.",
+ "title": "pov: a stranger in Morocco fights you to pay the bill 🇲🇦",
+ "title_lines": [
+  "pov: a stranger in Morocco",
+  "fights you to pay the bill"
+ ],
+ "title_options": [
+  "pov: a stranger in Morocco fights you to pay the bill 🇲🇦",
+  "Why don't you let me pay? 🇲🇦",
+  "in Morocco we are like this 🇲🇦"
+ ],
+ "post_caption": "But I am stranger.",
+ "flag": "morocco",
+ "src": {
+  "2868": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2868.MP4",
+  "2869": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2869.MP4",
+  "2870": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0406 clips and after/C2870.MP4"
+ },
+ "beats": [
+  {
+   "clip": "2868",
+   "in": 0.0,
+   "out": 10.15,
+   "why": "the argument. The camera sat on the table beside his sleeve, so this is cropped to the room behind it. The words carry it | MIDDLE (Tal 2026-11-02: \"you can't see the person talking, so it doesn't need to be vertical\"): the fill crop showed a blurred room",
+   "say": [
+    "How do you pay for me?",
+    "Because you are a visitor\nfrom Morocco",
+    "But I am a stranger",
+    "No, no, not a stranger",
+    "Why not a stranger?",
+    "You don't know me",
+    "Five minutes ago we met"
+   ]
+  },
+  {
+   "clip": "2868",
+   "in": 11.54,
+   "out": 16.1,
+   "why": "his answer, spoken slowly | MIDDLE (Tal 2026-11-02: \"you can't see the person talking, so it doesn't need to be vertical\"): the fill crop showed a blurred room"
+  },
+  {
+   "clip": "2869",
+   "in": 9.24,
+   "out": 15.95,
+   "why": "both faces at last. First round: Tal's scissors"
+  },
+  {
+   "clip": "2869",
+   "in": 18.0,
+   "out": 20.95,
+   "why": "a round he loses: scissors to rock"
+  },
+  {
+   "clip": "2869",
+   "in": 23.98,
+   "out": 27.55,
+   "why": "scissors to rock again"
+  },
+  {
+   "clip": "2869",
+   "in": 29.92,
+   "out": 33.8,
+   "why": "last round: rock to paper, 3-1 to the local, both laughing. Stops before Tal stands up in shorts"
+  },
+  {
+   "clip": "2870",
+   "in": 0.0,
+   "out": 9.6,
+   "why": "the payoff: he lost and he still can't pay"
+  }
+ ],
+ "extra": [
+  {
+   "clip": "2868",
+   "t0": 11.56,
+   "t1": 13.75,
+   "text": "But in Morocco"
+  },
+  {
+   "clip": "2868",
+   "t0": 13.8,
+   "t1": 16.0,
+   "text": "we are like this"
+  },
+  {
+   "clip": "2869",
+   "t0": 9.36,
+   "t1": 10.5,
+   "text": "First to three"
+  },
+  {
+   "clip": "2869",
+   "t0": 13.9,
+   "t1": 15.3,
+   "text": "Rock, paper, scissors, shoot"
+  },
+  {
+   "clip": "2869",
+   "t0": 18.1,
+   "t1": 20.6,
+   "text": "Rock, paper, scissors, shoot"
+  },
+  {
+   "clip": "2869",
+   "t0": 24.06,
+   "t1": 26.95,
+   "text": "Rock, paper, scissors, shoot"
+  },
+  {
+   "clip": "2869",
+   "t0": 30.03,
+   "t1": 31.1,
+   "text": "Rock, paper, scissors, shoot"
+  },
+  {
+   "clip": "2869",
+   "t0": 31.45,
+   "t1": 32.6,
+   "text": "3-1"
+  },
+  {
+   "clip": "2870",
+   "t0": 0.05,
+   "t1": 2.2,
+   "text": "But I lose the\nrock, paper, scissors, shoot"
+  },
+  {
+   "clip": "2870",
+   "t0": 3.2,
+   "t1": 4.05,
+   "text": "Why don't you let me?"
+  },
+  {
+   "clip": "2870",
+   "t0": 4.1,
+   "t1": 5.75,
+   "text": "Majnun! (crazy)\nhe don't let me pay"
+  },
+  {
+   "clip": "2870",
+   "t0": 6.86,
+   "t1": 7.7,
+   "text": "Really?"
+  },
+  {
+   "clip": "2870",
+   "t0": 8.5,
+   "t1": 9.3,
+   "text": "You're crazy"
+  }
+ ]
+}

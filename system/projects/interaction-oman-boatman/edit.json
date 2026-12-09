@@ -1,0 +1,111 @@
+{
+ "name": "interaction-oman-boatman",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A haggle with a kicker: the boatman wanted $150, he leaves with $10, and a boat-load of customers shows up for the man who helped him. His closing line is the moral.",
+ "title": "pov: the boatman wanted $150 to take you across, you leave with $10 🇴🇲",
+ "title_lines": [
+  "pov: the boatman wanted $150 to take you",
+  "across, you leave with $10"
+ ],
+ "title_options": [
+  "he wanted $150, I paid $10 🇴🇲",
+  "pov: the boatman wanted $150 to take you across, you leave with $10 🇴🇲",
+  "Negotiated down to only paying ten dollars 🇴🇲",
+  "pov: you are a tourist in Oman 🇴🇲"
+ ],
+ "post_caption": "Negotiated down to only paying ten dollars.",
+ "flag": "oman",
+ "src": {
+  "0600": "A:/COPY 12/oman/gopro vlog/DJI_20250817174737_0600_D.MP4",
+  "0602": "A:/COPY 12/oman/gopro vlog/DJI_20250817175507_0602_D.MP4",
+  "0605": "A:/COPY 12/oman/gopro vlog/DJI_20250817182115_0605_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0600",
+   "in": 0.0,
+   "out": 9.7,
+   "why": "the hook on the pier: negotiating a ride, he wants a lot of money. Stops long before the name exchange",
+   "say": [
+    "I'm trying to negotiate",
+    "a ride with this guy",
+    "He wants to take from me",
+    "a lot of money",
+    "but I'm trying to",
+    "He's anyways going,",
+    "so just give me a ride",
+    "I'll help him out with fuel",
+    "Why not?"
+   ]
+  },
+  {
+   "clip": "0602",
+   "in": 0.55,
+   "out": 9.5,
+   "why": "mid-crossing, someone screams for the boat to come back and a second customer climbs in",
+   "say": [
+    "Literally as we were leaving",
+    "one guy just started screaming",
+    "and saying",
+    "come, come, come back",
+    "So we picked up",
+    "another customer",
+    "He's from Pakistan"
+   ]
+  },
+  {
+   "clip": "0602",
+   "in": 20.9,
+   "out": 31.4,
+   "why": "the number: $10 against $150, a crazy negotiation",
+   "say": [
+    "You go in front.",
+    "Go. Go in the front.",
+    "Basically the guy",
+    "he agreed that I only",
+    "pay $10",
+    "He initially wanted",
+    "to take $150",
+    "a crazy negotiation"
+   ]
+  },
+  {
+   "clip": "0602",
+   "in": 46.3,
+   "out": 50.7,
+   "why": "heading back to the mainland, his line",
+   "say": [
+    "Let's go",
+    "Heading to the mainland",
+    "everything happens",
+    "for a reason"
+   ]
+  },
+  {
+   "clip": "0605",
+   "in": 1.5,
+   "out": 17.3,
+   "why": "the kicker and the moral, ends on 'things will come back'",
+   "say": [
+    "We just made it back",
+    "into the mainland",
+    "and literally like so lucky",
+    "for this guy",
+    "because I think because he took me",
+    "and helped me out",
+    "and gave me a better price",
+    "there'd be all these customers",
+    "just showed up",
+    "to go back to the island",
+    "So that's how life works",
+    "When you help someone out",
+    "you know, things will come back"
+   ]
+  }
+ ]
+}

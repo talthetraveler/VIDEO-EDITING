@@ -1,0 +1,363 @@
+{
+ "name": "vo-top-3-weirdest-sleeps",
+ "text": "These are the three weirdest places I slept while skateboarding across the world. Number three, a train station floor in China. We missed our train in Beijing, we had no plan, so we just lay down right there. The police woke us up a couple times, and in the morning we booked a twenty hour train to Xi'an. Number two, an abandoned house in Oman. I'm hitchhiking at night, this guy picks me up, says he knows where I can sleep, and he brings me here. And number one, a bench in the Philippines. I hitchhiked ten hours to the very bottom of the country, trying to get to the islands of Balabac, Wi-Fi from a coin box, and a stranger in a pickup takes me to a village wedding, then says, sleep there, it's safe. This was the bench. The next morning, a tour guide had one spot left on his boat, and he let me on for a video. Which one would you sleep in?",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 1.45,
+ "split_over": 2.4,
+ "cap_words": 3,
+ "cap_size": 46,
+ "cap_y": 1190,
+ "cap_stroke": 0,
+ "hook": "3 WEIRDEST PLACES I SLEPT",
+ "hook_key": "WEIRDEST",
+ "hook_color": "yellow",
+ "tail": 0.6,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "Number three",
+   "text": "#3 CHINA",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "Number two",
+   "text": "#2 OMAN",
+   "color": "yellow",
+   "dur": 1.1,
+   "y": 430
+  },
+  {
+   "at": "number one",
+   "text": "#1 PHILIPPINES",
+   "color": "yellow",
+   "dur": 1.2,
+   "y": 430
+  }
+ ],
+ "sfx": [
+  {
+   "at": "to the very bottom",
+   "file": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/weird-sleeps-balabac-map.sfx.wav",
+   "off": -0.06,
+   "db": -4,
+   "len": 3.4
+  }
+ ],
+ "inserts": [
+  {
+   "after": "lay down right there.",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728014227_0075_D.MP4",
+   "in": 0.3,
+   "dur": 5.7,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "China, his own words on the station floor (Groq 0.45-5.6): 'So we found our bed for tonight. Looks like we're gonna be sleeping on this floor.'",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 1.6,
+     "text": "So we found"
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.6,
+     "text": "our bed for tonight"
+    },
+    {
+     "t0": 3.64,
+     "t1": 4.36,
+     "text": "Looks like we're gonna be"
+    },
+    {
+     "t0": 4.36,
+     "t1": 5.6,
+     "text": "sleeping on this floor"
+    }
+   ]
+  },
+  {
+   "after": "he brings me here.",
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5481.MP4",
+   "in": 10.45,
+   "dur": 5.5,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "Oman, the morning after, his words (Groq 10.56-15.88): 'I slept here, and I'm eating some breakfast that he brought me from a five-star hotel that he works at.'",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 0.87,
+     "text": "I slept here"
+    },
+    {
+     "t0": 0.87,
+     "t1": 1.71,
+     "text": "and I'm eating"
+    },
+    {
+     "t0": 1.71,
+     "t1": 2.39,
+     "text": "some breakfast"
+    },
+    {
+     "t0": 2.39,
+     "t1": 3.21,
+     "text": "that he brought me"
+    },
+    {
+     "t0": 3.21,
+     "t1": 4.23,
+     "text": "from a five-star hotel"
+    },
+    {
+     "t0": 4.23,
+     "t1": 5.45,
+     "text": "that he works at"
+    }
+   ]
+  },
+  {
+   "after": "sleep there, it's safe.",
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/83E03178-1B35-4D9B-A428-37AEC61B2422.MP4",
+   "in": 29.85,
+   "dur": 6.77,
+   "pre": 0.12,
+   "post": 0.12,
+   "why": "Philippines, that night, his words (Groq 29.98-36.62): 'So I'm sleeping on a bench tonight in the police, uh, office because that's the only safe place to sleep around here.'",
+   "caps": [
+    {
+     "t0": 0.12,
+     "t1": 0.59,
+     "text": "So I'm sleeping"
+    },
+    {
+     "t0": 0.59,
+     "t1": 1.41,
+     "text": "on a bench tonight"
+    },
+    {
+     "t0": 1.41,
+     "t1": 3.71,
+     "text": "in the police office"
+    },
+    {
+     "t0": 3.71,
+     "t1": 4.85,
+     "text": "because that's"
+    },
+    {
+     "t0": 4.85,
+     "t1": 5.53,
+     "text": "the only safe place"
+    },
+    {
+     "t0": 5.53,
+     "t1": 6.75,
+     "text": "to sleep around here"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728014227_0075_D.MP4",
+   "in": 18.3,
+   "why": "hook, face: Tal lying on his bags on the Beijing station floor, after 'good night' (not talking)",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/a pakistan/sony videos/C0037.MP4",
+   "in": 9.0,
+   "why": "skating under the Passu cones, Pakistan (C0037 used today at 5.0; this is 9.0)",
+   "at": "while skateboarding"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728000336_0072_D.MP4",
+   "in": 14.3,
+   "why": "#3: the huge empty station hall at night, Beijing (kung-fu reel used this clip at 8 and 11)",
+   "at": "Number three"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727223655_0067_D.MP4",
+   "in": 5.5,
+   "why": "his phone translation at the ticket office, asking for any train",
+   "at": "We missed our train"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728001304_0074_D.MP4",
+   "in": 0.4,
+   "why": "Tal from behind, bags and people along the station wall",
+   "at": "we had no plan"
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727230122_0069_D.MP4",
+   "in": 41.0,
+   "why": "his friends sitting on the station floor",
+   "at": "so we just lay",
+   "x": 0.4,
+   "nosplit": true
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728014227_0075_D.MP4",
+   "in": 0.3
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728001304_0074_D.MP4",
+   "in": 13.6,
+   "why": "the hall at night, people sleeping on the floor at the side",
+   "at": "The police woke us",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727230122_0069_D.MP4",
+   "in": 38.6,
+   "why": "Tal lying on the station floor (mouth closed), friends beside him",
+   "at": "a couple times",
+   "x": 0.45,
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728151324_0098_D.MP4",
+   "in": 5.0,
+   "why": "inside the slow train the next afternoon",
+   "at": "booked a twenty hour",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5484.MP4",
+   "in": 0.6,
+   "why": "#2: the abandoned house from outside, next morning",
+   "at": "Number two",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5480.MP4",
+   "in": 2.3,
+   "why": "inside: the room with the mattress on the floor",
+   "at": "an abandoned house in"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816013607_0481_D.MP4",
+   "in": 2.0,
+   "why": "the stranger driving him at night",
+   "at": "I'm hitchhiking at night",
+   "x": 0.45
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816013700_0482_D.MP4",
+   "in": 4.0,
+   "why": "the car pulling up to the houses at night",
+   "at": "this guy picks me up"
+  },
+  {
+   "clip": "A:/COPY 12/oman/gopro vlog/DJI_20250816013700_0482_D.MP4",
+   "in": 90.0,
+   "why": "the man unlocking the carved door for him",
+   "at": "says he knows where"
+  },
+  {
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5480.MP4",
+   "in": 0.3,
+   "why": "the empty abandoned rooms, rubble on the floor",
+   "at": "and he brings me here"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/oman/iCloud Photos/IMG_5481.MP4",
+   "in": 10.45
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1090.JPEG",
+   "in": 0,
+   "why": "#1 face: Tal grinning in the back of a truck, hitchhiking that day (photo)",
+   "at": "And number one"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1092.MP4",
+   "in": 2.5,
+   "why": "a hitchhiked tricycle ride that day, Palawan",
+   "at": "I hitchhiked ten hours"
+  },
+  {
+   "clip": "A:/CLAUDE WORK/reels/shorts/gfx-kit/map-route/out/weird-sleeps-balabac-map.mp4",
+   "in": 0.0,
+   "why": "GRAPHIC: map-route Puerto Princesa -> Balabac, the bottom of the Philippines; spans to the end of 'islands of Balabac'",
+   "at": "to the very bottom",
+   "gfx": true,
+   "nosplit": true,
+   "nocaps": true
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/83E03178-1B35-4D9B-A428-37AEC61B2422.MP4",
+   "in": 19.4,
+   "why": "the lit coin Wi-Fi box he films that night",
+   "at": "Wi-Fi from a coin"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1091.JPEG",
+   "in": 0,
+   "why": "Tal in the back of a pickup (photo, same hitchhike day, daytime)",
+   "at": "and a stranger in a pickup"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1115.JPEG",
+   "in": 0,
+   "why": "the village wedding that night (photo)",
+   "at": "to a village wedding"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1116.JPEG",
+   "in": 0,
+   "why": "face: Tal grinning at the wedding at night (photo)",
+   "at": "then says"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/83E03178-1B35-4D9B-A428-37AEC61B2422.MP4",
+   "in": 29.85
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1124.JPEG",
+   "in": 0,
+   "why": "PAYOFF: the real bench, his bags in front of it (his photo that night; its live-photo video is black)",
+   "at": "This was the bench"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1131.JPEG",
+   "in": 0,
+   "why": "face: Tal grinning outside the same building in the morning sun (photo)",
+   "at": "The next morning"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1136.JPEG",
+   "in": 0,
+   "why": "the pier, boats being loaded (photo)",
+   "at": "one spot left"
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/phone clips/IMG_1138.MOV",
+   "in": 0.0,
+   "why": "on the boat over turquoise water (live photo)",
+   "at": "and he let me on",
+   "nosplit": true
+  },
+  {
+   "clip": "A:/COPY 12/PHILLIPINES/drone/DJI_0176.MP4",
+   "in": 6.5,
+   "why": "end: drone over the clear reef, Balabac (not used in vo-balabac-bluest-water)",
+   "at": "Which one would you"
+  }
+ ],
+ "allow_short": true
+}

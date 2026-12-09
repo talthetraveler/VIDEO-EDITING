@@ -1,0 +1,286 @@
+{
+ "name": "vo-srilanka-underrated",
+ "reference": "C6PEdnMJwlE",
+ "text": "This might be the most underrated country in the world, and I traveled it with no money. This is Sri Lanka. Strangers squeezed us into their car, all the way to Galle, and there, we walked into a little restaurant and offered them a video. Then a scooter shop gave us a scooter for five days, for a few more videos. You can walk up to fishermen on the beach, and ask to go out to sea with them. Then a villa by the beach hired me to take pictures. On the way to Colombo, we stopped to watch the stilt fishermen, and in Colombo, we asked one more hotel. And this is why Sri Lanka is underrated. Would you go?",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 9.0,
+ "gap_in": 9.0,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 48,
+ "cap_stroke": 4,
+ "cap_words": 3,
+ "cap_upper": true,
+ "hook": "The most underrated country in the world?",
+ "hook_key": "UNDERRATED",
+ "hook_color": "yellow",
+ "hook_y": 330,
+ "tail": 0.7,
+ "breaths": {},
+ "pops": [],
+ "sfx": [],
+ "inserts": [
+  {
+   "after": "This is Sri Lanka",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823035302_0834_D.MP4",
+   "in": 0.1,
+   "dur": 6.15,
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.45,
+     "text": "All right, so we just landed."
+    },
+    {
+     "t0": 1.45,
+     "t1": 3.05,
+     "text": "We literally have no plan"
+    },
+    {
+     "t0": 3.05,
+     "t1": 3.95,
+     "text": "where we're going to sleep,"
+    },
+    {
+     "t0": 3.95,
+     "t1": 4.75,
+     "text": "and we have no money with us,"
+    },
+    {
+     "t0": 4.75,
+     "t1": 6.1,
+     "text": "so we're going to start hitchhiking out of the airport."
+    }
+   ]
+  },
+  {
+   "after": "offered them a video",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823103049_0861_D.MP4",
+   "in": 1.6,
+   "dur": 3.4,
+   "caps": [
+    {
+     "t0": 0.02,
+     "t1": 1.1,
+     "text": "So they agreed."
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.25,
+     "text": "We got free food."
+    },
+    {
+     "t0": 2.25,
+     "t1": 3.38,
+     "text": "They're paying me $20"
+    }
+   ]
+  },
+  {
+   "after": "hired me to take pictures",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829120733_0275_D.MP4",
+   "in": 0.0,
+   "dur": 4.65,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.46,
+     "text": "Just got paid 200 euros"
+    },
+    {
+     "t0": 1.46,
+     "t1": 3.1,
+     "text": "to stay at this amazing villa,"
+    },
+    {
+     "t0": 3.1,
+     "t1": 4.6,
+     "text": "create some pictures for them."
+    }
+   ]
+  },
+  {
+   "after": "we asked one more hotel",
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250830131027_0321_D.MP4",
+   "in": 0.1,
+   "dur": 4.8,
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.3,
+     "text": "Alright, we just closed the deal right now."
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.6,
+     "text": "We're getting paid $50"
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.75,
+     "text": "and we get three nights stay for free."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240423004215_0170_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "hook: aerial of a palm beach, the title asks the question"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240423003014_0149_D.MP4",
+   "in": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: a surfer on turquoise water",
+   "at": "and I traveled it"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240423003344_0155_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: waves on the rocks",
+   "at": "This is Sri Lanka"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823035302_0834_D.MP4",
+   "in": 0.1,
+   "why": "SYNC: just landed, no plan, no money, hitchhiking out of the airport"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240423230317_0179_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: the road through the palms",
+   "at": "Strangers squeezed us"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240424015411_0183_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the thatched restaurant (drone folder, 2024 trip; same name Sebu as the Galle stop: not confirmed)",
+   "at": "and there, we walked"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823103049_0861_D.MP4",
+   "in": 1.6,
+   "why": "SYNC: they agreed, free food, $20"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250823165124_0060_D.MP4",
+   "in": 1.5,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the scooter outside the shop",
+   "at": "Then a scooter shop"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827170900_0157_D.MP4",
+   "in": 3.5,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "Tal shaking a fisherman's hand on the beach",
+   "at": "You can walk up"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827171418_0164_D.MP4",
+   "in": 3.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "pushing the boat into the surf",
+   "at": "and ask to go out"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250827160657_0154_D.MP4",
+   "in": 0.3,
+   "x": 0.6,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "the villa's pool from the balcony",
+   "at": "Then a villa by"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250829120733_0275_D.MP4",
+   "in": 0.0,
+   "why": "SYNC: paid 200 euros to stay at the villa and take pictures"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20250829043953_0251_D.MP4",
+   "in": 3.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: stilt fishermen silhouettes at sunrise",
+   "at": "On the way to Colombo"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/sony vids/C0447.MP4",
+   "in": 2.0,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "stilt fishermen up close",
+   "at": "we stopped to watch"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20250829044049_0253_D.MP4",
+   "in": 6.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "stilt fishermen, wide",
+   "at": "and in Colombo"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250830131027_0321_D.MP4",
+   "in": 0.1,
+   "why": "SYNC: $50 and three nights for free in Colombo"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240424045258_0205_D.MP4",
+   "in": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "aerial: a surfer on a breaking wave",
+   "at": "And this is why"
+  },
+  {
+   "clip": "A:/COPY 12/sri lanka/drone/DJI_20240423004215_0170_D.MP4",
+   "in": 6.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1.0,
+   "why": "end: the palm beach aerial, bright",
+   "at": "Would you go"
+  }
+ ],
+ "allow_short": true,
+ "hook_dur": 3.3
+}

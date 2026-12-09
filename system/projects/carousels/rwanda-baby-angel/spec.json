@@ -1,0 +1,51 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/ynet_assa_travel.jpg",
+   "pos": "50% 35%",
+   "kicker": "Save a Child's Heart",
+   "head": "This Jewish doctor flew 2,500 miles\n[to help save a stranger's life]",
+   "body": "A baby only 11 days old was fighting for his life in Rwanda. *Dr. Sagi Assa* left Tel Aviv after midnight and landed in Kigali by [10 a.m.]",
+   "credit": "Dr. Sagi Assa en route to Kigali · Courtesy of SACH, via Ynet"
+  },
+  {
+   "photo": "photos/ynet_angel.jpg",
+   "pos": "40% 45%",
+   "kicker": "The patient",
+   "head": "Angel was born\n[with a blocked heart valve]",
+   "body": "Baby *Angel* weighed [2.6 kilograms] and had a blocked pulmonary valve. He was passed through four hospitals before reaching King Faisal Hospital in Kigali.",
+   "credit": "Baby Angel · Courtesy of SACH, via Ynet"
+  },
+  {
+   "photo": "photos/sach_echo.jpg",
+   "pos": "50% 30%",
+   "kicker": "Years in the making",
+   "head": "A Rwandan doctor\n[trained in Israel]",
+   "body": "Rwandan cardiologist *Dr. Gerard Misago* had spent three years in an Israeli fellowship with Save a Child's Heart. He called Assa for backup on the riskiest case.",
+   "credit": "Doctors at a 2024 SACH mission in Rwanda — not the day of this surgery · SACH"
+  },
+  {
+   "photo": "photos/ynet_assa_team.jpg",
+   "pos": "50% 45%",
+   "kicker": "The procedure",
+   "head": "They opened the valve\n[with a thin catheter]",
+   "body": "Through a catheter, the team widened the narrowed valve. Within hours Angel was [off the ventilator] and back with his mother.",
+   "credit": "Dr. Assa with the Rwandan cardiac team · Courtesy of SACH, via Ynet"
+  },
+  {
+   "photo": "photos/sach_mucumbitsi.jpg",
+   "pos": "50% 35%",
+   "kicker": "What it means",
+   "head": "Rwanda's own doctors\n[led the procedure]",
+   "body": "Assa said: \"A mentor's job is to make you independent, not to keep you reliant.\" SACH has treated more than [8,500 children] from 75 countries since 1995.",
+   "credit": "Prof. Joseph Mucumbitsi and SACH's Simon Fisher, Kigali, 2024 · SACH"
+  },
+  {
+   "final": true,
+   "head": "Teach one doctor.\n[Save many.]",
+   "size": 170,
+   "body": "Angel's heart was fixed by a Rwandan team that Israel helped train.\n\nCare grows when it is shared."
+  }
+ ]
+}

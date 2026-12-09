@@ -1,0 +1,255 @@
+{
+ "name": "vo-this-is-tal-strangers",
+ "reference": "Df0hhgTH1my (section M of formats/ig-refs-2026-11-17.md), Gregory J Williams structure",
+ "text": "This is Tal, and nothing makes him happier than meeting strangers and traveling around the world. In Greece, he put his thumb out on a beach road, and a van full of Italian grandparents stopped. Nobody spoke the same language, so they did this. In China, a shop worker he'd met minutes earlier came back with bags of drinks for him. He asked her why. At a train station, he asked a police officer to say hi to his friends in America. And in Pakistan, the man who picked him up found out he was twenty, and made a decision. Which is how Tal got a dad in Pakistan.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.16
+ },
+ "gap_max": 0.6,
+ "gap_in": 0.6,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1440,
+ "cap_size": 50,
+ "cap_stroke": 4,
+ "allow_short": true,
+ "tail": 1.2,
+ "inserts": [
+  {
+   "after": "so they did this",
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 54.3,
+   "dur": 7.2,
+   "why": "the held moment (ref holds reactions 5-6 s): 'ciao bello' back and forth turns into Bella Ciao in the van, Rhodes 2025-09-22",
+   "caps": [
+    {
+     "t0": 0.08,
+     "t1": 1.06,
+     "text": "Ciao bello!"
+    },
+    {
+     "t0": 3.68,
+     "t1": 4.5,
+     "text": "Ciao bello!"
+    },
+    {
+     "t0": 4.74,
+     "t1": 5.55,
+     "text": "Bella ciao,"
+    },
+    {
+     "t0": 5.56,
+     "t1": 7.0,
+     "text": "ciao, ciao!"
+    }
+   ]
+  },
+  {
+   "after": "He asked her why",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": 17.45,
+   "dur": 3.5,
+   "why": "her answer in her own words (Rule 0), Decathlon, China 2025-07-28",
+   "caps": [
+    {
+     "t0": 0.11,
+     "t1": 1.75,
+     "text": "Why did you buy all this for us?"
+    },
+    {
+     "t0": 1.77,
+     "t1": 3.45,
+     "text": "I just wanted to share with you"
+    }
+   ]
+  },
+  {
+   "after": "friends in America",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727220111_0064_D.MP4",
+   "in": 15.36,
+   "dur": 6.7,
+   "why": "the officer's message, China train station 2025-07-27. Times from Groq large (the old al.json words sit ~2 s earlier; check)",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 1.4,
+     "text": "Good journey to you"
+    },
+    {
+     "t0": 2.62,
+     "t1": 3.8,
+     "text": "I love you"
+    },
+    {
+     "t0": 3.8,
+     "t1": 5.0,
+     "text": "I love you too"
+    },
+    {
+     "t0": 5.0,
+     "t1": 6.62,
+     "text": "You love me? I love you"
+    }
+   ]
+  },
+  {
+   "after": "made a decision",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4",
+   "in": 23.3,
+   "dur": 4.9,
+   "why": "the decision in the driver's own words, Pakistan 2025-08-06",
+   "caps": [
+    {
+     "t0": 0.16,
+     "t1": 1.58,
+     "text": "You Pakistan papa?"
+    },
+    {
+     "t0": 1.74,
+     "t1": 3.42,
+     "text": "Me. Pakistan father."
+    },
+    {
+     "t0": 3.44,
+     "t1": 4.85,
+     "text": "Yeah, you my Pakistan father?"
+    }
+   ]
+  }
+ ],
+ "pops": [
+  {
+   "at": "This is Tal",
+   "png": "C:/Users/taldo/Downloads/videos to edit/system/projects/vo-this-is-tal-strangers/gfx/label_tal.png",
+   "until": "meeting strangers",
+   "text": "TAL label"
+  }
+ ],
+ "sfx": [
+  {
+   "at": "This is Tal",
+   "kind": "pop",
+   "off": 0.25,
+   "db": -2
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 49.4,
+   "x": 0.6,
+   "why": "OPEN: Tal grinning in the Italian grandparents' van (Rhodes), TAL label + red arrow (ref: name label at 2.7 s). Laughing, not mid-sentence"
+  },
+  {
+   "at": "meeting strangers",
+   "clip": "A:/COPY 12/indonesia/phone clips/IMG_5438.MP4",
+   "in": 4.6,
+   "why": "a stranger's welcome: the woman by her Eid feast calling him in (East Java)"
+  },
+  {
+   "at": "around the world",
+   "clip": "A:/COPY 12/Laos/IPHONE CLIPS/IMG_6061.MOV",
+   "in": 0.2,
+   "why": "traveling: Tal at a viewpoint over the river and karst mountains, Laos"
+  },
+  {
+   "at": "In Greece",
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 6.6,
+   "x": 0.5,
+   "why": "his thumb out on the road, from behind"
+  },
+  {
+   "at": "a van full",
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 11.2,
+   "x": 0.5,
+   "why": "the road by the old tower before the van; silent"
+  },
+  {
+   "at": "Nobody spoke",
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": "RUNIN:0",
+   "x": 0.6,
+   "why": "in the van, grinning, running straight into the singing"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/RHODES GREECE/GOPRO VLOG/DJI_20250922125235_0003_D.MP4",
+   "in": 54.3,
+   "x": 0.6
+  },
+  {
+   "at": "In China a",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": 8.0,
+   "x": 0.5,
+   "why": "the Decathlon worker at his table with the bags"
+  },
+  {
+   "at": "came back with",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": "RUNIN:1",
+   "x": 0.5,
+   "why": "the drinks, running into her answer"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250728134232_0088_D.MP4",
+   "in": 17.45,
+   "x": 0.5
+  },
+  {
+   "at": "At a train",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727220111_0064_D.MP4",
+   "in": 11.6,
+   "x": 0.5,
+   "why": "the officer waving hello, Tal beside him"
+  },
+  {
+   "at": "to say hi",
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727220111_0064_D.MP4",
+   "in": "RUNIN:2",
+   "x": 0.5,
+   "why": "runs into the officer's message"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/china/gopro vlog/DJI_20250727220111_0064_D.MP4",
+   "in": 15.36,
+   "x": 0.5
+  },
+  {
+   "at": "And in Pakistan",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4",
+   "in": 9.2,
+   "x": 0.55,
+   "why": "Tal laughing with the driver who picked them up"
+  },
+  {
+   "at": "found out he",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4",
+   "in": "RUNIN:3",
+   "x": 0.55,
+   "why": "runs into 'You Pakistan papa?'"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4",
+   "in": 23.3,
+   "x": 0.55
+  },
+  {
+   "at": "Which is how",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250806175315_0475_D.MP4",
+   "in": 28.4,
+   "x": 0.55,
+   "why": "END: the two of them smiling, his new Pakistani dad at the wheel"
+  }
+ ]
+}

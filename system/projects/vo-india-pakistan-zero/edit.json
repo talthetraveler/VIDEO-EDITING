@@ -1,0 +1,361 @@
+{
+ "name": "vo-india-pakistan-zero",
+ "text": "I went to India and Pakistan with a zero dollar budget, and in both of them, the same thing kept happening. So in India, a houseboat owner gave me the number of his friend in Ooty, and when I called him, he said, come stay at my place. So then his driver, Vishal, picked me up, and at the top of the hill, the gates opened, Uttam walked out, Then in Pakistan, my friend Ryan got there first, and a man named Qureshi waved him over. So then I showed up, and we drank chai until two in the morning, but when I asked where we were sleeping, the answer was, it's a surprise. So we got on two motorbikes and rode into the dark. And when we woke up the next morning, there was a big pot of chicken and rice waiting for us. Two countries known as enemies, and in both, a stranger took me home and fed me like family. And honestly? Same goes for India.",
+ "look": "B",
+ "voice_settings": {
+  "stability": 0.22,
+  "similarity_boost": 0.8,
+  "style": 0.6,
+  "use_speaker_boost": true,
+  "speed": 1.12
+ },
+ "gap_max": 0.42,
+ "gap_in": 0.24,
+ "split_vid": 999,
+ "split_over": 999,
+ "cap_y": 1344,
+ "cap_size": 54,
+ "cap_stroke": 4,
+ "breaths": {},
+ "pops": [
+  {
+   "at": "zero dollar budget",
+   "text": "$0 BUDGET",
+   "color": "yellow",
+   "dur": 1.2
+  },
+  {
+   "at": "So in India",
+   "text": "#1 INDIA",
+   "color": "yellow",
+   "dur": 1.5
+  },
+  {
+   "at": "Then in Pakistan",
+   "text": "#2 PAKISTAN",
+   "color": "yellow",
+   "dur": 1.5
+  },
+  {
+   "at": "two in the morning",
+   "text": "2 AM",
+   "color": "yellow",
+   "dur": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "at": "zero dollar budget",
+   "file": "A:/CLAUDE WORK/reels/shorts/sfx/ding.mp3",
+   "off": 0.0
+  },
+  {
+   "at": "So in India",
+   "kind": "whoosh",
+   "off": -0.35,
+   "db": -2
+  },
+  {
+   "at": "So in India",
+   "kind": "thud",
+   "off": 0.0,
+   "db": -6
+  },
+  {
+   "at": "Then in Pakistan",
+   "kind": "whoosh",
+   "off": -0.35,
+   "db": -2
+  },
+  {
+   "at": "Then in Pakistan",
+   "kind": "thud",
+   "off": 0.0,
+   "db": -6
+  }
+ ],
+ "pop_y": 520,
+ "inserts": [
+  {
+   "after": "come stay at my place",
+   "clip": "A:/COPY 12/India/phone clips/IMG_0989.MP4",
+   "in": 19.25,
+   "dur": 5.63,
+   "why": "SYNC the ask and the insist: Tal's own on-the-day telling, 'maybe I can stop for tea / I'll send my driver'",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 0.7,
+     "text": "And I said,"
+    },
+    {
+     "t0": 0.7,
+     "t1": 2.3,
+     "text": "maybe I can stop for tea"
+    },
+    {
+     "t0": 2.3,
+     "t1": 2.85,
+     "text": "But he said, no,"
+    },
+    {
+     "t0": 2.85,
+     "t1": 3.7,
+     "text": "I insist"
+    },
+    {
+     "t0": 4.6,
+     "t1": 5.6,
+     "text": "I'll send my driver"
+    }
+   ]
+  },
+  {
+   "after": "Uttam walked out",
+   "clip": "A:/COPY 12/India/phone clips/filtered-AA109ED4-EEEC-49A7-B021-75C65CC31761.mp4",
+   "in": 5.17,
+   "dur": 2.7,
+   "why": "SYNC the payoff of India, his own words on the day (Rule 0)",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.5,
+     "text": "I have my own chef,"
+    },
+    {
+     "t0": 1.5,
+     "t1": 2.7,
+     "text": "my own driver"
+    }
+   ]
+  },
+  {
+   "after": "rode into the dark",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803050931_0148_D.MP4",
+   "in": 0.0,
+   "dur": 3.45,
+   "why": "SYNC the turn of Pakistan: a stranger's home two hours after meeting",
+   "caps": [
+    {
+     "t0": 0.0,
+     "t1": 1.1,
+     "text": "We met you two hours ago"
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.3,
+     "text": "and you just bring us"
+    },
+    {
+     "t0": 2.3,
+     "t1": 3.45,
+     "text": "to your home"
+    }
+   ]
+  },
+  {
+   "after": "waiting for us",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 16.2,
+   "dur": 3.8,
+   "why": "SYNC the host says the fact himself: his mother cooked it for them",
+   "caps": [
+    {
+     "t0": 0.05,
+     "t1": 1.3,
+     "text": "I especially asked my mother"
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.4,
+     "text": "to make it for you guys"
+    },
+    {
+     "t0": 3.35,
+     "t1": 3.8,
+     "text": "Thank you"
+    }
+   ]
+  },
+  {
+   "after": "fed me like family",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803184055_0153_D.MP4",
+   "in": 3.42,
+   "dur": 4.03,
+   "why": "SYNC the close to camera on the goodbye: 'never gonna forget Pakistan because of you'",
+   "caps": [
+    {
+     "t0": 0.1,
+     "t1": 0.6,
+     "text": "I love you"
+    },
+    {
+     "t0": 0.6,
+     "t1": 1.1,
+     "text": "Pleasure, buddy"
+    },
+    {
+     "t0": 2.15,
+     "t1": 3.0,
+     "text": "I'm never gonna forget"
+    },
+    {
+     "t0": 3.0,
+     "t1": 4.0,
+     "text": "Pakistan because of you"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "clip": "A:/COPY 12/India/phone clips/IMG_0989.MP4",
+   "in": 0.05,
+   "why": "hook face: Tal in India, the place he's about to describe"
+  },
+  {
+   "at": "and in both of them",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803185320_0161_D.MP4",
+   "in": 1.0,
+   "why": "Tal in Pakistan, second half of the hook"
+  },
+  {
+   "at": "So in India",
+   "clip": "A:/COPY 12/India/sony clips/C0233.MP4",
+   "in": 1.0,
+   "why": "the houseboat the owner ran"
+  },
+  {
+   "at": "the number of his friend",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0528.MP4",
+   "in": 1.0,
+   "why": "drone: Ooty, the hill town under the peak"
+  },
+  {
+   "at": "and when I called him",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 1.5,
+   "zoom": 1.3,
+   "y": 0.0,
+   "x": 0.42,
+   "why": "Tal holding up the friend's photo on his phone"
+  },
+  {
+   "insert": 0,
+   "clip": "A:/COPY 12/India/phone clips/IMG_0989.MP4",
+   "in": 19.25
+  },
+  {
+   "at": "So then his driver",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 29.5,
+   "zoom": 1.3,
+   "y": 0.0,
+   "why": "in the car with the driver who picked him up"
+  },
+  {
+   "at": "and at the top of the hill",
+   "clip": "A:/COPY 12/India/drone videos/DJI_0529.MP4",
+   "in": 0.3,
+   "why": "drone onto Uttam's estate on the hilltop"
+  },
+  {
+   "at": "the gates opened",
+   "clip": "A:/COPY 12/India/long form content/YOUTUBE VIDEO EDITED/youtube -- meeting uttam.mov",
+   "in": 149.3,
+   "zoom": 1.25,
+   "y": 0.0,
+   "why": "inside the gates: the garden courtyard of Uttam's home (burned captions cropped off)"
+  },
+  {
+   "insert": 1,
+   "clip": "A:/COPY 12/India/phone clips/filtered-AA109ED4-EEEC-49A7-B021-75C65CC31761.mp4",
+   "in": 5.17
+  },
+  {
+   "at": "Then in Pakistan",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803033053_0136_D.MP4",
+   "in": 3.0,
+   "why": "Tal and Ryan, the friend who got there first"
+  },
+  {
+   "at": "and a man named Qureshi",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803033053_0136_D.MP4",
+   "in": 40.0,
+   "why": "the Pakistani friends Ryan met that night"
+  },
+  {
+   "at": "So then I showed up",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803015149_0135_D.MP4",
+   "in": 51.0,
+   "why": "Tal arrives and shakes hands round the carpet"
+  },
+  {
+   "at": "we drank chai until two",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803005719_0130_D.MP4",
+   "in": 8.0,
+   "why": "bright Gilgit eatery that night, chai and food"
+  },
+  {
+   "at": "but when I asked where",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803033053_0136_D.MP4",
+   "in": 25.0,
+   "why": "late night with Ryan and the Pakistani friends"
+  },
+  {
+   "at": "the answer was",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803015149_0135_D.MP4",
+   "in": 40.0,
+   "why": "Tal looking up into the night, no idea where he is going"
+  },
+  {
+   "at": "So we got on two motorbikes",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803043609_0141_D.MP4",
+   "in": 4.0,
+   "why": "on the motorbike into the dark"
+  },
+  {
+   "insert": 2,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803050931_0148_D.MP4",
+   "in": 0.0
+  },
+  {
+   "at": "And when we woke up",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 11.87,
+   "why": "the morning in the stranger's home, the pot on the floor; one continuous take that runs straight into the host's line (in-point set so it meets the sync frame-exact)"
+  },
+  {
+   "insert": 3,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803171308_0150_D.MP4",
+   "in": 16.2
+  },
+  {
+   "at": "Two countries known as enemies",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803185301_0160_D.MP4",
+   "in": 3.0,
+   "why": "Tal riding on with locals, the verdict line"
+  },
+  {
+   "at": "a stranger took me home",
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803174158_0152_D.MP4",
+   "in": 42.0,
+   "why": "the breakfast circle on the floor"
+  },
+  {
+   "insert": 4,
+   "clip": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250803184055_0153_D.MP4",
+   "in": 3.42
+  },
+  {
+   "at": "And honestly",
+   "clip": "A:/COPY 12/India/phone clips/filtered-AA109ED4-EEEC-49A7-B021-75C65CC31761.mp4",
+   "in": 0.3,
+   "why": "close on a person (coordinator fix): Tal beaming to camera outside Uttam's home in Ooty, 'same goes for India'"
+  }
+ ],
+ "voice_take": "F (coordinator, provisional 2026-11-11): eleven_multilingual_v2, stability 0.22, similarity 0.80, style 0.60, speed 1.12, natural pauses (gap 9.0)",
+ "strategy": "two chapters (#1 India, #2 Pakistan), each: setup VO -> live sync turn -> resolution; Tal's face at hook, ~60% (waking up) and close; 'two countries known as enemies' is the only line about the two countries (Tal)",
+ "notes": "Long-form 'meeting uttam.mov' has burned yellow captions at 0.78-0.88 H: every shot from it uses zoom 1.25-1.3 with y=0 so they fall outside the crop. Mom/dad visit line dropped for length (it's in vo-india-recap).",
+ "pop_hide_caps": true
+}

@@ -1,0 +1,753 @@
+{
+ "name": "survive-week-taiwan",
+ "format": "survive-a-day (ig-refs-2026-11-17 section L)",
+ "reference": [
+  "DccHBfIKiUv",
+  "Dc15VVpKVNy"
+ ],
+ "layout": "middle",
+ "title_lines": [
+  " "
+ ],
+ "flag": "none",
+ "title_hold": 0.001,
+ "cap_size": 46,
+ "cap_y": 1300,
+ "src": {
+  "8891": "A:/COPY 12/taiwan/iphone clips/IMG_8891.MP4",
+  "9847": "A:/COPY 12/taiwan/iphone clips/IMG_9847.MP4",
+  "8951": "A:/COPY 12/taiwan/iphone clips/IMG_8951.MP4",
+  "8690": "A:/COPY 12/taiwan/iphone clips/IMG_8690.MP4",
+  "8681": "A:/COPY 12/taiwan/iphone clips/IMG_8681.MP4",
+  "8815": "A:/COPY 12/taiwan/iphone clips/IMG_8815.MP4",
+  "8812": "A:/COPY 12/taiwan/iphone clips/IMG_8812.MP4",
+  "8831": "A:/COPY 12/taiwan/iphone clips/IMG_8831.MP4",
+  "8890": "A:/COPY 12/taiwan/iphone clips/IMG_8890.MP4",
+  "9306": "A:/COPY 12/taiwan/iphone clips/IMG_9306.MP4",
+  "9363": "A:/COPY 12/taiwan/iphone clips/IMG_9363.MP4",
+  "9518": "A:/COPY 12/taiwan/iphone clips/IMG_9518.MP4",
+  "9520": "A:/COPY 12/taiwan/iphone clips/IMG_9520.MP4",
+  "9845": "A:/COPY 12/taiwan/iphone clips/IMG_9845.MP4"
+ },
+ "beats": [
+  {
+   "clip": "8891",
+   "in": 0.21,
+   "out": 1.45,
+   "why": "HOOK shot 1 (him): grinning, pointing at the tent he got for a video, his own words in sync: 'What's up guys? So I'm in Taiwan'. Title 'can I / survive'"
+  },
+  {
+   "clip": "8891",
+   "in": 1.45,
+   "out": 2.65,
+   "why": "HOOK shot 2 (the place): mountains over the farm stay where the week ends (IMG_9847 @21, no face). Line runs on: 'right now. I'm staying in this'",
+   "picture": {
+    "clip": "9847",
+    "in": 20.6
+   }
+  },
+  {
+   "clip": "8891",
+   "in": 2.65,
+   "out": 3.8,
+   "why": "HOOK shot 3 (the food): his free dinner on the table at the tent (IMG_8951). Line: 'tent for free'",
+   "picture": {
+    "clip": "8951",
+    "in": 4.0
+   }
+  },
+  {
+   "clip": "8891",
+   "in": 3.8,
+   "out": 5.84,
+   "why": "his face again, in sync: 'by making them a promotional video.' (dip 5.81)"
+  },
+  {
+   "clip": "8690",
+   "in": 0.07,
+   "out": 8.62,
+   "why": "SETBACK, night, with a friend: 'Alright, so I didn't find a place to stay for free. I just arrived at this hostel. We've arrived at five hostels. Everything has been fully booked.'"
+  },
+  {
+   "clip": "8681",
+   "in": 27.86,
+   "out": 34.12,
+   "why": "the turn, his face on the night street: 'Oh my god, one more woman just said that I can live at her house right now. I don't know where to sleep, so I might go sleep with a local.'"
+  },
+  {
+   "clip": "8815",
+   "in": 0.08,
+   "out": 4.48,
+   "why": "next stop, to camera with friends at a cafe: 'Alright, first stop for today is breakfast. Let's see if I can get it for free.'"
+  },
+  {
+   "clip": "8812",
+   "in": 32.68,
+   "out": 36.7,
+   "why": "the ask (his phone hangs on his chest, so the picture is the table that came out, IMG_8831 5.0-9.0, no face): 'And in exchange, I won't pay for the food. I'll make you the video, and then after we can speak more.'",
+   "picture": {
+    "clip": "8831",
+    "in": 5.0
+   }
+  },
+  {
+   "clip": "8831",
+   "in": 0.62,
+   "out": 4.87,
+   "why": "the yes, at the table with his friend: 'Let's go, got all this food for free by making them a promotional video.'"
+  },
+  {
+   "clip": "8890",
+   "in": 0.3,
+   "out": 7.26,
+   "why": "inside the tent: 'Oh my God, let's go. Staying in this tent for free with the food. Now check this out. This is the seaside view.'"
+  },
+  {
+   "clip": "8951",
+   "in": 0.07,
+   "out": 3.5,
+   "why": "his free dinner at the tent: 'Let's go, having my free dinner right now.' (the plates)"
+  },
+  {
+   "clip": "9306",
+   "in": 0.09,
+   "out": 2.51,
+   "why": "the go-kart track, him and a friend grinning: 'Let's go, just got go-karting for free.'"
+  },
+  {
+   "clip": "9363",
+   "in": 0.02,
+   "out": 3.91,
+   "why": "a restaurant: 'Bro, I cannot believe this. They just brought out all this food for free for me.' (cut long before 'for free and getting paid' at 18.2)"
+  },
+  {
+   "clip": "9518",
+   "in": 1.16,
+   "out": 8.01,
+   "why": "Jiufen, the deal with the hostel man (on screen, Tal's voice): 'So I'll make a video showing Jiufen Street, showing the nightlife area. Stay one night free, and tomorrow I'll give you the video.'"
+  },
+  {
+   "clip": "9520",
+   "in": 0.73,
+   "out": 3.18,
+   "why": "the bunk: 'Let's go. Got a place to stay for free tonight.' (out after 'tonight', before the camera swings)"
+  },
+  {
+   "clip": "9845",
+   "in": 0.4,
+   "out": 6.45,
+   "why": "the last deal, on the phone in the mountains: 'Okay, perfect. So I will make the video. He will provide me the free room, and you can make the food for me.'"
+  },
+  {
+   "clip": "9847",
+   "in": 8.37,
+   "out": 19.9,
+   "why": "END, walking out to the view: 'This is unreal. I cannot believe we just arrived here without a plan from hitchhiking with some random guy. And we got a free place to stay. We got free dinner tonight and free breakfast tomorrow. Let's go.'"
+  }
+ ],
+ "captions": [
+  {
+   "clip": "9847",
+   "t0": 8.37,
+   "t1": 8.74,
+   "text": "this"
+  },
+  {
+   "clip": "8891",
+   "t0": 3.98,
+   "t1": 4.65,
+   "text": "making them a"
+  },
+  {
+   "clip": "8891",
+   "t0": 4.5,
+   "t1": 5.19,
+   "text": "promotional"
+  },
+  {
+   "clip": "8690",
+   "t0": 0.07,
+   "t1": 2.07,
+   "text": "alright, so I"
+  },
+  {
+   "clip": "8690",
+   "t0": 1.92,
+   "t1": 2.55,
+   "text": "didn't find a"
+  },
+  {
+   "clip": "8690",
+   "t0": 2.4,
+   "t1": 3.01,
+   "text": "place to stay"
+  },
+  {
+   "clip": "8690",
+   "t0": 2.86,
+   "t1": 3.83,
+   "text": "for free"
+  },
+  {
+   "clip": "8690",
+   "t0": 3.98,
+   "t1": 5.03,
+   "text": "I just arrived"
+  },
+  {
+   "clip": "8690",
+   "t0": 4.88,
+   "t1": 5.97,
+   "text": "at this hostel"
+  },
+  {
+   "clip": "8690",
+   "t0": 5.74,
+   "t1": 6.43,
+   "text": "we've arrived at"
+  },
+  {
+   "clip": "8690",
+   "t0": 6.28,
+   "t1": 7.01,
+   "text": "five hostels"
+  },
+  {
+   "clip": "8690",
+   "t0": 7.5,
+   "t1": 8.17,
+   "text": "everything has been"
+  },
+  {
+   "clip": "8690",
+   "t0": 8.02,
+   "t1": 8.47,
+   "text": "fully"
+  },
+  {
+   "clip": "8681",
+   "t0": 27.98,
+   "t1": 28.63,
+   "text": "oh my god"
+  },
+  {
+   "clip": "8681",
+   "t0": 28.48,
+   "t1": 29.17,
+   "text": "one more woman"
+  },
+  {
+   "clip": "8681",
+   "t0": 29.02,
+   "t1": 29.67,
+   "text": "just said that"
+  },
+  {
+   "clip": "8681",
+   "t0": 29.52,
+   "t1": 30.23,
+   "text": "I can live"
+  },
+  {
+   "clip": "8681",
+   "t0": 30.08,
+   "t1": 30.73,
+   "text": "at her house"
+  },
+  {
+   "clip": "8681",
+   "t0": 30.58,
+   "t1": 31.59,
+   "text": "right now"
+  },
+  {
+   "clip": "8681",
+   "t0": 31.42,
+   "t1": 31.89,
+   "text": "I don't know"
+  },
+  {
+   "clip": "8681",
+   "t0": 31.74,
+   "t1": 32.43,
+   "text": "where to sleep"
+  },
+  {
+   "clip": "8681",
+   "t0": 32.28,
+   "t1": 33.23,
+   "text": "so I might"
+  },
+  {
+   "clip": "8681",
+   "t0": 33.08,
+   "t1": 33.71,
+   "text": "go sleep with"
+  },
+  {
+   "clip": "8681",
+   "t0": 33.56,
+   "t1": 34.12,
+   "text": "a local"
+  },
+  {
+   "clip": "8815",
+   "t0": 0.3,
+   "t1": 1.31,
+   "text": "alright, first stop"
+  },
+  {
+   "clip": "8815",
+   "t0": 1.16,
+   "t1": 1.95,
+   "text": "for today is"
+  },
+  {
+   "clip": "8815",
+   "t0": 1.8,
+   "t1": 3.61,
+   "text": "breakfast. let's see"
+  },
+  {
+   "clip": "8815",
+   "t0": 3.46,
+   "t1": 3.93,
+   "text": "if I can"
+  },
+  {
+   "clip": "8815",
+   "t0": 3.78,
+   "t1": 4.37,
+   "text": "get it for"
+  },
+  {
+   "clip": "8812",
+   "t0": 32.86,
+   "t1": 33.63,
+   "text": "and in exchange"
+  },
+  {
+   "clip": "8812",
+   "t0": 33.48,
+   "t1": 34.19,
+   "text": "I won't pay"
+  },
+  {
+   "clip": "8812",
+   "t0": 34.04,
+   "t1": 35.21,
+   "text": "for the food"
+  },
+  {
+   "clip": "8812",
+   "t0": 34.68,
+   "t1": 35.21,
+   "text": "I'll make you"
+  },
+  {
+   "clip": "8812",
+   "t0": 35.06,
+   "t1": 35.71,
+   "text": "the video and"
+  },
+  {
+   "clip": "8812",
+   "t0": 35.56,
+   "t1": 36.27,
+   "text": "then after we"
+  },
+  {
+   "clip": "8812",
+   "t0": 36.12,
+   "t1": 36.7,
+   "text": "can speak more"
+  },
+  {
+   "clip": "8831",
+   "t0": 0.78,
+   "t1": 1.55,
+   "text": "let's go"
+  },
+  {
+   "clip": "8831",
+   "t0": 1.4,
+   "t1": 2.35,
+   "text": "got all this"
+  },
+  {
+   "clip": "8831",
+   "t0": 2.2,
+   "t1": 2.85,
+   "text": "food for free"
+  },
+  {
+   "clip": "8831",
+   "t0": 2.7,
+   "t1": 3.55,
+   "text": "by making them"
+  },
+  {
+   "clip": "8831",
+   "t0": 3.4,
+   "t1": 4.15,
+   "text": "a promotional"
+  },
+  {
+   "clip": "8890",
+   "t0": 0.44,
+   "t1": 1.45,
+   "text": "oh my god"
+  },
+  {
+   "clip": "8890",
+   "t0": 1.3,
+   "t1": 2.59,
+   "text": "let's go"
+  },
+  {
+   "clip": "8890",
+   "t0": 1.46,
+   "t1": 2.79,
+   "text": "staying in this"
+  },
+  {
+   "clip": "8890",
+   "t0": 2.64,
+   "t1": 3.51,
+   "text": "tent for free"
+  },
+  {
+   "clip": "8890",
+   "t0": 3.36,
+   "t1": 4.63,
+   "text": "with the food"
+  },
+  {
+   "clip": "8890",
+   "t0": 4.3,
+   "t1": 5.03,
+   "text": "now check this"
+  },
+  {
+   "clip": "8890",
+   "t0": 4.88,
+   "t1": 5.81,
+   "text": "out. this is"
+  },
+  {
+   "clip": "8890",
+   "t0": 5.66,
+   "t1": 7.26,
+   "text": "the seaside view"
+  },
+  {
+   "clip": "8951",
+   "t0": 0.64,
+   "t1": 1.55,
+   "text": "let's go having"
+  },
+  {
+   "clip": "8951",
+   "t0": 1.4,
+   "t1": 2.71,
+   "text": "my free dinner"
+  },
+  {
+   "clip": "8951",
+   "t0": 2.56,
+   "t1": 3.5,
+   "text": "right now"
+  },
+  {
+   "clip": "9306",
+   "t0": 0.09,
+   "t1": 0.59,
+   "text": "let's go"
+  },
+  {
+   "clip": "9306",
+   "t0": 0.44,
+   "t1": 1.67,
+   "text": "just got go-karting"
+  },
+  {
+   "clip": "9306",
+   "t0": 1.52,
+   "t1": 2.35,
+   "text": "for free"
+  },
+  {
+   "clip": "9363",
+   "t0": 0.02,
+   "t1": 0.69,
+   "text": "bro, I cannot"
+  },
+  {
+   "clip": "9363",
+   "t0": 0.54,
+   "t1": 1.83,
+   "text": "believe this"
+  },
+  {
+   "clip": "9363",
+   "t0": 0.96,
+   "t1": 1.91,
+   "text": "they just brought"
+  },
+  {
+   "clip": "9363",
+   "t0": 1.76,
+   "t1": 2.57,
+   "text": "out all this"
+  },
+  {
+   "clip": "9363",
+   "t0": 2.42,
+   "t1": 3.31,
+   "text": "food for free"
+  },
+  {
+   "clip": "9363",
+   "t0": 3.16,
+   "t1": 3.91,
+   "text": "for me"
+  },
+  {
+   "clip": "9518",
+   "t0": 1.28,
+   "t1": 1.71,
+   "text": "I'll make a"
+  },
+  {
+   "clip": "9518",
+   "t0": 1.56,
+   "t1": 2.67,
+   "text": "video showing jiufen"
+  },
+  {
+   "clip": "9518",
+   "t0": 2.52,
+   "t1": 4.07,
+   "text": "street, showing the"
+  },
+  {
+   "clip": "9518",
+   "t0": 3.92,
+   "t1": 4.71,
+   "text": "nightlife area"
+  },
+  {
+   "clip": "9518",
+   "t0": 5.48,
+   "t1": 6.47,
+   "text": "stay one night"
+  },
+  {
+   "clip": "9518",
+   "t0": 6.32,
+   "t1": 7.33,
+   "text": "free, and tomorrow"
+  },
+  {
+   "clip": "9518",
+   "t0": 7.18,
+   "t1": 7.61,
+   "text": "I'll give you"
+  },
+  {
+   "clip": "9520",
+   "t0": 0.9,
+   "t1": 1.79,
+   "text": "let's go"
+  },
+  {
+   "clip": "9520",
+   "t0": 1.52,
+   "t1": 2.13,
+   "text": "got a place"
+  },
+  {
+   "clip": "9520",
+   "t0": 1.98,
+   "t1": 2.55,
+   "text": "to stay for"
+  },
+  {
+   "clip": "9520",
+   "t0": 2.4,
+   "t1": 3.18,
+   "text": "free tonight"
+  },
+  {
+   "clip": "9845",
+   "t0": 0.46,
+   "t1": 1.29,
+   "text": "okay, perfect"
+  },
+  {
+   "clip": "9845",
+   "t0": 1.14,
+   "t1": 1.67,
+   "text": "so I will"
+  },
+  {
+   "clip": "9845",
+   "t0": 1.52,
+   "t1": 3.07,
+   "text": "make the video"
+  },
+  {
+   "clip": "9845",
+   "t0": 2.92,
+   "t1": 3.43,
+   "text": "he will provide"
+  },
+  {
+   "clip": "9845",
+   "t0": 3.28,
+   "t1": 3.95,
+   "text": "me the free"
+  },
+  {
+   "clip": "9845",
+   "t0": 3.8,
+   "t1": 4.59,
+   "text": "room and you"
+  },
+  {
+   "clip": "9845",
+   "t0": 4.44,
+   "t1": 5.43,
+   "text": "will, you can"
+  },
+  {
+   "clip": "9845",
+   "t0": 5.28,
+   "t1": 5.99,
+   "text": "make the food"
+  },
+  {
+   "clip": "9845",
+   "t0": 5.84,
+   "t1": 6.15,
+   "text": "for"
+  },
+  {
+   "clip": "9847",
+   "t0": 8.56,
+   "t1": 10.05,
+   "text": "is unreal"
+  },
+  {
+   "clip": "9847",
+   "t0": 9.7,
+   "t1": 10.97,
+   "text": "I cannot believe"
+  },
+  {
+   "clip": "9847",
+   "t0": 10.82,
+   "t1": 11.69,
+   "text": "we just arrived"
+  },
+  {
+   "clip": "9847",
+   "t0": 11.54,
+   "t1": 12.35,
+   "text": "here without a"
+  },
+  {
+   "clip": "9847",
+   "t0": 12.2,
+   "t1": 13.21,
+   "text": "plan from hitchhiking"
+  },
+  {
+   "clip": "9847",
+   "t0": 13.06,
+   "t1": 13.81,
+   "text": "with some random"
+  },
+  {
+   "clip": "9847",
+   "t0": 13.66,
+   "t1": 15.31,
+   "text": "guy. and we"
+  },
+  {
+   "clip": "9847",
+   "t0": 15.16,
+   "t1": 15.75,
+   "text": "got a free"
+  },
+  {
+   "clip": "9847",
+   "t0": 15.6,
+   "t1": 16.81,
+   "text": "place to stay"
+  },
+  {
+   "clip": "9847",
+   "t0": 15.9,
+   "t1": 16.69,
+   "text": "we got free"
+  },
+  {
+   "clip": "9847",
+   "t0": 16.54,
+   "t1": 17.49,
+   "text": "dinner tonight and"
+  },
+  {
+   "clip": "9847",
+   "t0": 17.34,
+   "t1": 19.25,
+   "text": "free breakfast tomorrow"
+  },
+  {
+   "clip": "9847",
+   "t0": 18.12,
+   "t1": 19.9,
+   "text": "let's go"
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "text": "can I",
+   "style": "hook"
+  },
+  {
+   "t0": 0.5,
+   "t1": 1.24,
+   "text": "can I\nsurvive",
+   "style": "hook"
+  },
+  {
+   "t0": 1.24,
+   "t1": 1.75,
+   "text": "a week",
+   "style": "hook"
+  },
+  {
+   "t0": 1.75,
+   "t1": 2.44,
+   "text": "a week\nin taiwan",
+   "style": "hook"
+  },
+  {
+   "t0": 2.44,
+   "t1": 2.95,
+   "text": "with no",
+   "style": "hook"
+  },
+  {
+   "t0": 2.95,
+   "t1": 3.59,
+   "text": "with no\nmoney?",
+   "style": "hook"
+  }
+ ],
+ "title": "Can I survive a week in Taiwan with no money?"
+}

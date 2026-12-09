@@ -1,0 +1,158 @@
+{
+ "duration": 95.3333333333333,
+ "shots": [
+  {
+   "id": "intro",
+   "src": "C:/Users/taldo/Downloads/EZEL/copy_D0AA1AF4-A5D9-4935-B36D-ED03BB890725.mov",
+   "in": 0.8,
+   "out": 48.22,
+   "asrc": "C:/Users/taldo/Downloads/videos to edit/system/projects/ezel-v2/alex/dfn/out/intro.wav",
+   "ain": 0.03,
+   "_lufs": -21.4,
+   "_gainDb": 4.4,
+   "t0": 0.0,
+   "t1": 47.4333,
+   "frames": 1423
+  },
+  {
+   "id": "dream",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0188.mov",
+   "in": 2.92,
+   "out": 19.85,
+   "asrc": "C:/Users/taldo/Downloads/videos to edit/system/projects/ezel-v2/alex/dfn/out/dream.wav",
+   "ain": 0.03,
+   "_lufs": -23.4,
+   "_gainDb": 6.4,
+   "t0": 47.4333,
+   "t1": 64.3667,
+   "frames": 508
+  },
+  {
+   "id": "cut1",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0191.mov",
+   "in": 1.2,
+   "out": 3.7,
+   "mute": true,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 64.3667,
+   "t1": 66.8667,
+   "frames": 75
+  },
+  {
+   "id": "cut2",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0196.mov",
+   "in": 2.8,
+   "out": 5.4,
+   "mute": true,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 66.8667,
+   "t1": 69.4667,
+   "frames": 78
+  },
+  {
+   "id": "cut3",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0199.mov",
+   "in": 6.4,
+   "out": 9.0,
+   "mute": true,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "t0": 69.4667,
+   "t1": 72.0667,
+   "frames": 78
+  },
+  {
+   "id": "cut4",
+   "src": "C:/Users/taldo/Downloads/EZEL/copy_D0AA1AF4-A5D9-4935-B36D-ED03BB890725.mov",
+   "in": 89.0,
+   "out": 91.78,
+   "mute": true,
+   "t0": 72.0667,
+   "t1": 74.8333,
+   "frames": 83
+  },
+  {
+   "id": "reveal",
+   "src": "C:/Users/taldo/Downloads/EZEL/copy_D0AA1AF4-A5D9-4935-B36D-ED03BB890725.mov",
+   "in": 91.78,
+   "out": 100.8,
+   "fadeIn": 0.08,
+   "asrc": "C:/Users/taldo/Downloads/videos to edit/system/projects/ezel-v2/alex/dfn/out/reveal.wav",
+   "ain": 0.03,
+   "_lufs": -21.9,
+   "_gainDb": 4.9,
+   "t0": 74.8333,
+   "t1": 83.8667,
+   "frames": 271
+  },
+  {
+   "id": "smile",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0203.mov",
+   "in": 1.0,
+   "out": 7.1,
+   "asrc": "C:/Users/taldo/Downloads/videos to edit/system/projects/ezel-v2/alex/dfn/out/smile.wav",
+   "ain": 0.03,
+   "_lufs": -22.4,
+   "_gainDb": 5.4,
+   "t0": 83.8667,
+   "t1": 89.9667,
+   "frames": 183
+  },
+  {
+   "id": "before",
+   "src": "C:/Users/taldo/Downloads/EZEL/copy_D0AA1AF4-A5D9-4935-B36D-ED03BB890725.mov",
+   "in": 1.9,
+   "out": 3.7,
+   "mute": true,
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "focus": [
+    0.62,
+    0.32
+   ],
+   "t0": 89.9667,
+   "t1": 91.7667,
+   "frames": 54
+  },
+  {
+   "id": "after",
+   "src": "C:/Users/taldo/Downloads/EZEL/IMG_0204.mov",
+   "in": 0.15,
+   "out": 3.7,
+   "mute": true,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "t0": 91.7667,
+   "t1": 95.3333,
+   "frames": 107
+  }
+ ]
+}

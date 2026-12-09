@@ -1,0 +1,29 @@
+{
+ "name": "talk-skardu-landing",
+ "format": "no-money-interaction",
+ "reference": "DO00zKpDoOA (G4 selfie talk + cutaways)",
+ "title": "landing in Skardu with no hotel booked",
+ "title_lines": ["landing in Skardu", "with no hotel booked"],
+ "title_style": "pill",
+ "title_y": 288,
+ "title_hold": 6.0,
+ "flag": "none",
+ "post_caption": "Landing in Skardu, Pakistan.",
+ "src": {
+  "s38": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802141601_0038_D.MP4",
+  "s39": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802141824_0039_D.MP4",
+  "s42": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802142009_0042_D.MP4",
+  "s44": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802143838_0044_D.MP4",
+  "s46": "A:/COPY 12/a pakistan/gopro 1 vlog/DJI_20250802144122_0046_D.MP4"
+ },
+ "fix": {"great content": "create content"},
+ "beats": [
+  {"clip": "s38", "in": 0.0, "out": 5.5, "x": 0.27, "why": "HOOK: most beautiful flight, look where I'm landing"},
+  {"clip": "s39", "in": 6.72, "out": 12.95, "x": 0.32, "why": "instead of booking a hotel I reach out to businesses"},
+  {"clip": "s39", "in": 13.0, "out": 18.32, "x": 0.32, "zoom": 1.2, "why": "every tour agency and hotel in northern Pakistan (punch-in)"},
+  {"clip": "s39", "in": 18.4, "out": 22.1, "x": 0.32, "why": "one person responded: pick me up from the airport"},
+  {"clip": "s42", "in": 4.88, "out": 12.7, "x": 0.5, "why": "flying between mountains (his own window view)"},
+  {"clip": "s44", "in": 2.28, "out": 8.95, "x": 0.42, "why": "payoff: landed, Welcome to Skardu, plane and mountains"},
+  {"clip": "s46", "in": 12.48, "out": 16.25, "why": "skateboard POV on the tarmac, traveling with no plan"}
+ ]
+}

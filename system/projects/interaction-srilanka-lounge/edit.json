@@ -1,0 +1,133 @@
+{
+ "title": "flight suspended in Sri Lanka, so I slept in an airport lounge in Abu Dhabi 🇱🇰",
+ "title_lines": [
+  "flight suspended, stuck at the airport,",
+  "then I slept in a lounge in Abu Dhabi"
+ ],
+ "title_options": [
+  "pov: your flight gets suspended and you have no money 🇱🇰",
+  "stuck at the Sri Lanka airport all day, no money 🇱🇰"
+ ],
+ "post_caption": "Not supposed to be here.",
+ "flag": "srilanka",
+ "title_y": 232,
+ "title_hold": 4.0,
+ "src": {
+  "0025": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250902132042_0025_D.MP4",
+  "0028": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250902161418_0028_D.MP4",
+  "0029": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250902162350_0029_D.MP4",
+  "0036": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250903032747_0036_D.MP4",
+  "0038": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250903040011_0038_D.MP4",
+  "0039": "A:/COPY 12/sri lanka/gopro vlog/DJI_20250903040658_0039_D.MP4"
+ },
+ "why_this_one": "suspended flight, no wifi, booked, 3 am Abu Dhabi, the lounge. The destination line in 0025/0028/0035 and the lounge-membership explanation in 0037 are cut. No ID or card on screen (0028 shows a table with passports at about 10 s: not used).",
+ "beats": [
+  {
+   "clip": "0025",
+   "in": 0.0,
+   "out": 3.4,
+   "x": 0.5,
+   "why": "hook: face first frame, flight suspended",
+   "say": [
+    "I just arrived",
+    "in the airport",
+    "and I tried to get in",
+    "Flight suspended"
+   ]
+  },
+  {
+   "clip": "0025",
+   "in": 6.95,
+   "out": 9.8,
+   "x": 0.5,
+   "why": "the low point; the line about the destination in between is cut",
+   "say": [
+    "Now I'm stuck",
+    "at the airport",
+    "and I got no idea",
+    "what to do with my life"
+   ]
+  },
+  {
+   "clip": "0028",
+   "in": 0.0,
+   "out": 9.5,
+   "x": 0.5,
+   "why": "two hours, no wifi, the airport day",
+   "say": [
+    "I've been out here",
+    "for like two hours",
+    "trying to book a flight",
+    "There is no Wi-Fi",
+    "in the airport here",
+    "in Sri Lanka",
+    "I mean, I'm dying out here",
+    "trying to book this flight",
+    "forever"
+   ]
+  },
+  {
+   "clip": "0029",
+   "in": 0.0,
+   "out": 10.2,
+   "x": 0.45,
+   "why": "booked after a day; relief",
+   "say": [
+    "I literally just booked",
+    "the flight to Dubai",
+    "leaving in three hours",
+    "Been at the airport",
+    "for like all day",
+    "trying to find a flight",
+    "The internet was so bad",
+    "Finally got something",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0036",
+   "in": 0.0,
+   "out": 9.45,
+   "x": 0.45,
+   "why": "3 am arrival, the plan: sleep in the lounge",
+   "say": [
+    "I just landed right now",
+    "Abu Dhabi Airport",
+    "It's 3 in the morning",
+    "I'm gonna go find",
+    "the lounge to sleep at",
+    "I'm gonna fly",
+    "the next day at 2 PM"
+   ]
+  },
+  {
+   "clip": "0038",
+   "in": 0.0,
+   "out": 6.4,
+   "x": 0.45,
+   "y": 0.5,
+   "why": "payoff: he is in the lounge",
+   "say": [
+    "Actually, no way",
+    "I made it into the lounge",
+    "I'm not supposed",
+    "to be here right now",
+    "Let's go"
+   ]
+  },
+  {
+   "clip": "0039",
+   "in": 0.0,
+   "out": 3.15,
+   "x": 0.5,
+   "why": "end on the bed",
+   "say": [
+    "Alright guys, goodnight",
+    "This will be my bed",
+    "for tonight"
+   ]
+  }
+ ],
+ "name": "interaction-srilanka-lounge",
+ "format": "no-money-interaction"
+}

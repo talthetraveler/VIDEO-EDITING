@@ -1,0 +1,86 @@
+{
+ "name": "interaction-hosp-wsahara-home",
+ "format": "no-money-interaction",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "Ramadan in Dakhla, zero dollars, and strangers say: my home is your home. Ends on his own line, 'In my country, my home, your home.'",
+ "title": "I'm a stranger in the Sahara and everyone says: my home is your home",
+ "title_lines": [
+  "I'm a stranger in the Sahara and",
+  "everyone says: my home is your home"
+ ],
+ "title_options": [
+  "pov: you are a stranger in the Sahara during Ramadan and you get invited to dinner",
+  "'If I don't know you, you still invite me inside your home'"
+ ],
+ "post_caption": "My home is your home. This is the culture here.",
+ "flag": "none",
+ "src": {
+  "C0051": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0051.MP4",
+  "C0053": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0053.MP4",
+  "C0040": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0040.MP4",
+  "C0052": "A:/COPY 12/a. Mauritania/sahara. mauritnia. vids 1/M4ROOT/CLIP/C0052.MP4"
+ },
+ "beats": [
+  {
+   "clip": "C0051",
+   "in": 5.3,
+   "out": 10.5,
+   "x": 0.45,
+   "why": "hook: a man in a hi-vis vest, laughing: my home is your home, my country is your country",
+   "say": [
+    "Welcome, brother.",
+    "My home is your home.",
+    "My country is your country.",
+    "Marhaba."
+   ]
+  },
+  {
+   "clip": "C0040",
+   "in": 26.45,
+   "out": 34.2,
+   "x": 0.35,
+   "why": "a stranger five minutes ago, now brothers",
+   "say": [
+    "You were just a stranger",
+    "five minutes ago,",
+    "and now we are friends.",
+    "No, we are always friends.",
+    "We are always brothers.",
+    "You know why?",
+    "Because we are blood."
+   ]
+  },
+  {
+   "clip": "C0053",
+   "in": 24.75,
+   "out": 34.15,
+   "layout": "middle",
+   "why": "'If I don't know you, you still invite me inside your home for a meal.' Whole frame kept: his face is cut by the camera height so a crop would lose him",
+   "say": [
+    "If I don't know you,",
+    "you still invite me",
+    "inside your home",
+    "for a meal whenever.",
+    "Thank you so much.",
+    "It's making me",
+    "so happy.",
+    "Really, you can see."
+   ]
+  },
+  {
+   "clip": "C0052",
+   "in": 45.0,
+   "out": 49.9,
+   "layout": "middle",
+   "why": "ends on 'In my country, my home, your home'",
+   "say": [
+    "I'm so happy.",
+    "In my country,",
+    "my home, your home."
+   ]
+  }
+ ]
+}

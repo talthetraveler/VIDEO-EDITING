@@ -1,0 +1,17 @@
+VILMA_FRUIT_V2 - Premiere Pro timeline (FCP7 XML). Works in Premiere Pro 2025 / 2026, Mac or Windows.
+
+1. Download this whole folder (keep the "media" folder next to the .xml).
+2. Download the 2 original clips below from Frame.io (SOCIAL ACCORDS / SHOT IN AMERICA. MONTANA  / NEEDS TO BE EDITED / HUG VIDEO)
+   and put them INSIDE the "media" folder, with the caption PNGs.
+3. Premiere: File > Import > VILMA_FRUIT_V2.xml. It opens as a sequence called VILMA_FRUIT_V2 (1080x1920, 30 fps).
+4. Premiere will say media is offline (the paths were written on a Windows laptop). In "Link Media" click Locate,
+   open the media folder, pick the file it asks for, keep "Relink others automatically" ticked: every clip and caption links.
+
+Tracks: V1 = every shot at its exact in/out with the 9:16 crop (Motion > Scale/Position). V2 (+V3 for the end text) =
+the captions as transparent PNGs in the preview's look - move, retime or delete freely. A1/A2 = the original sound.
+VILMA_FRUIT_V2.srt = the same captions as text, if you want Premiere's own editable captions instead (File > Import, then drag
+onto the timeline; turn V2/V3 off). Not in the XML: denoise, loudness, music, and any slow-motion or photo pop-up effects.
+
+Originals (1577 MB):
+  IMG_6568.mov  (936 MB)
+  IMG_6569.mov  (641 MB)

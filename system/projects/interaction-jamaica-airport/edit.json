@@ -1,0 +1,202 @@
+{
+ "name": "interaction-jamaica-airport",
+ "format": "no-money-interaction",
+ "layout": "middle",
+ "title_style": "pill",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "why_this_one": "A bet with a built-in payoff: the barbers laughed that no one would drive him to the airport, a couple stops, and he tells them so in the back seat at sunset.",
+ "title": "They said nobody would take me to the airport 🇯🇲",
+ "title_lines": [
+  "They said nobody would",
+  "take me to the airport"
+ ],
+ "title_options": [
+  "They said nobody would take me to the airport 🇯🇲",
+  "No one's gonna take you to the airport 🇯🇲",
+  "And here you guys are. 🇯🇲"
+ ],
+ "post_caption": "And here you guys are.",
+ "flag": "jamaica",
+ "src": {
+  "0371": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125213613_0371_D.MP4",
+  "0372": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125213703_0372_D.MP4",
+  "0373": "A:/COPY 12/JAMAICA/GOPRO VLOG/DJI_20251125213821_0373_D.MP4"
+ },
+ "beats": [
+  {
+   "clip": "0371",
+   "in": 0.0,
+   "out": 4.3,
+   "why": "the optional lead-in: the job, in his words",
+   "say": [
+    "Alright guys, now we gotta\nhitchhike to the airport",
+    "Let's see who's\nstopping for me"
+   ]
+  },
+  {
+   "clip": "0372",
+   "in": 0.0,
+   "out": 10.4,
+   "why": "a car stops, the ask at the window. Stops before the swear at 18 s",
+   "say": [
+    "Yeah, can I go with you?",
+    "You got space?",
+    "No space?",
+    "No, just sit down",
+    "No, I don't wanna make you",
+    "guys take out all the stuff",
+    "don't worry",
+    "It's okay"
+   ]
+  },
+  {
+   "clip": "0372",
+   "in": 22.4,
+   "out": 25.1,
+   "why": "in",
+   "say": [
+    "We good?",
+    "You good? We inside?",
+    "Okay, yeah, good"
+   ]
+  },
+  {
+   "clip": "0372",
+   "in": 30.8,
+   "out": 33.95,
+   "why": "warmth. Stops before the talk about the hurricane",
+   "say": [
+    "Jamaica is the best",
+    "Really?",
+    "I love it here"
+   ]
+  },
+  {
+   "clip": "0373",
+   "in": 32.7,
+   "out": 36.2,
+   "why": "he can't believe his luck"
+  },
+  {
+   "clip": "0373",
+   "in": 37.05,
+   "out": 50.2,
+   "why": "the payoff, one take, the sunset in the window"
+  },
+  {
+   "clip": "0373",
+   "in": 56.55,
+   "out": 66.6,
+   "why": "the goodbye, the car drives off. Stops before he talks to camera",
+   "denoise": 0,
+   "denoise_note": "raw for this beat: \"Okay, yeah man. God bless you\" was heard on its own before and not after, even at high-pass only (2026-11-02)",
+   "highpass": 0
+  }
+ ],
+ "extra": [
+  {
+   "clip": "0373",
+   "t0": 32.8,
+   "t1": 33.65,
+   "text": "So I'm so lucky"
+  },
+  {
+   "clip": "0373",
+   "t0": 33.7,
+   "t1": 34.75,
+   "text": "you guys picked me up\nand go to the airport"
+  },
+  {
+   "clip": "0373",
+   "t0": 35.4,
+   "t1": 36.0,
+   "text": "Let's go"
+  },
+  {
+   "clip": "0373",
+   "t0": 37.15,
+   "t1": 39.4,
+   "text": "Everything works out\nyou know, in life"
+  },
+  {
+   "clip": "0373",
+   "t0": 40.0,
+   "t1": 41.25,
+   "text": "You just got to stay hopeful"
+  },
+  {
+   "clip": "0373",
+   "t0": 42.05,
+   "t1": 43.55,
+   "text": "At the barbershop\nthey were laughing at me"
+  },
+  {
+   "clip": "0373",
+   "t0": 43.6,
+   "t1": 44.8,
+   "text": "They said, you're not\ngoing to make your flight"
+  },
+  {
+   "clip": "0373",
+   "t0": 44.9,
+   "t1": 45.95,
+   "text": "I said, I'll get a hitchhike"
+  },
+  {
+   "clip": "0373",
+   "t0": 46.0,
+   "t1": 47.4,
+   "text": "They said, no one's going\nto take you to the airport"
+  },
+  {
+   "clip": "0373",
+   "t0": 48.65,
+   "t1": 49.8,
+   "text": "And here you guys are"
+  },
+  {
+   "clip": "0373",
+   "t0": 56.68,
+   "t1": 57.6,
+   "text": "All right, respect"
+  },
+  {
+   "clip": "0373",
+   "t0": 57.8,
+   "t1": 58.5,
+   "text": "Okay, yeah, man"
+  },
+  {
+   "clip": "0373",
+   "t0": 58.7,
+   "t1": 59.3,
+   "text": "God bless you"
+  },
+  {
+   "clip": "0373",
+   "t0": 59.35,
+   "t1": 60.1,
+   "text": "God bless you, too"
+  },
+  {
+   "clip": "0373",
+   "t0": 60.2,
+   "t1": 60.8,
+   "text": "Stay strong"
+  },
+  {
+   "clip": "0373",
+   "t0": 64.7,
+   "t1": 65.45,
+   "text": "Thank you"
+  },
+  {
+   "clip": "0373",
+   "t0": 65.6,
+   "t1": 66.3,
+   "text": "Bye, sister"
+  }
+ ]
+}

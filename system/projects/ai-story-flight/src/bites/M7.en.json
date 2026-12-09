@@ -1,0 +1,37 @@
+{
+ "task": "translate",
+ "language": "English",
+ "duration": 4.699999744,
+ "text": " I don't think I can do anything about it.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 4.7,
+   "text": " I don't think I can do anything about it.",
+   "tokens": [
+    50365,
+    286,
+    500,
+    380,
+    519,
+    286,
+    393,
+    360,
+    1340,
+    466,
+    309,
+    13,
+    50600
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.98307216,
+   "compression_ratio": 0.9130435,
+   "no_speech_prob": 0.12133789
+  }
+ ],
+ "x_groq": {
+  "id": "req_01m4dyy2q7egm8qze1y3gtr5mf"
+ }
+}

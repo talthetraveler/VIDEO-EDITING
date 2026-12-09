@@ -1,0 +1,138 @@
+{
+ "name": "interaction-sahara-night",
+ "format": "no-money-interaction",
+ "why_this_one": "The exact stuck-at-night-in-the-dark moment Tal named: no money, no bed, his friends turn back and he carries on alone.",
+ "layout": "middle",
+ "title_style": "pill",
+ "title": "pov: it's 10:30pm in the Sahara and you have nowhere to sleep 🇲🇦",
+ "title_lines": [
+  "pov: it's 10:30pm in the Sahara",
+  "and you have nowhere to sleep"
+ ],
+ "title_options": [
+  "pov: it's 10:30pm in the Sahara and you have nowhere to sleep 🇲🇦",
+  "this is what real traveling looks like 🇲🇦",
+  "pov: you are alone in the Sahara at night 🇲🇦"
+ ],
+ "post_caption": "This is tough, but this is what real traveling looks like.",
+ "flag": "morocco",
+ "pill_size": 48,
+ "title_y": 236,
+ "title_hold": 0,
+ "src": {
+  "4431": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4431.MP4",
+  "4430": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4430.MP4",
+  "4433": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4433.MP4",
+  "4440": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4440.MP4",
+  "4443": "A:/COPY 12/a. Mauritania/iCloud Photos/IMG_4443.MP4"
+ },
+ "beats": [
+  {
+   "clip": "4431",
+   "in": 0.85,
+   "out": 18.15,
+   "nocap": true,
+   "why": "opens on a clean sentence inside the low point. The file's first words are clipped, so they go"
+  },
+  {
+   "clip": "4430",
+   "in": 5.32,
+   "out": 7.75,
+   "why": "walking, nothing around him"
+  },
+  {
+   "clip": "4430",
+   "in": 8.9,
+   "out": 10.7,
+   "why": "the dark stretch before this line is gone"
+  },
+  {
+   "clip": "4433",
+   "in": 6.6,
+   "out": 14.95,
+   "why": "the turn: arm around his friend, they are going home and he is not. Six seconds before he speaks are gone",
+   "nocap": true
+  },
+  {
+   "clip": "4440",
+   "in": 3.75,
+   "out": 11.2,
+   "rotate": 90,
+   "why": "alone now. Raw clip is sideways, rotated. Starts after the place-name line"
+  },
+  {
+   "clip": "4443",
+   "in": 2.2,
+   "out": 4.7,
+   "why": "the payoff, a car stopped"
+  }
+ ],
+ "fix": {
+  "I decided that": "We decided that",
+  "Alright, we": "All right, we"
+ },
+ "extra": [
+  {
+   "clip": "4431",
+   "t0": 0.1,
+   "t1": 1.5,
+   "text": "Where we're gonna sleep"
+  },
+  {
+   "clip": "4431",
+   "t0": 1.5,
+   "t1": 2.9,
+   "text": "It's 10:30 PM"
+  },
+  {
+   "clip": "4431",
+   "t0": 2.9,
+   "t1": 4.0,
+   "text": "We have no money"
+  },
+  {
+   "clip": "4431",
+   "t0": 4.0,
+   "t1": 5.5,
+   "text": "We're traveling with no plan"
+  },
+  {
+   "clip": "4431",
+   "t0": 5.5,
+   "t1": 8.3,
+   "text": "traveling with two locals that\ncannot speak or cannot hear"
+  },
+  {
+   "clip": "4431",
+   "t0": 8.3,
+   "t1": 10.0,
+   "text": "We're in the\nmiddle of the desert"
+  },
+  {
+   "clip": "4431",
+   "t0": 10.0,
+   "t1": 12.3,
+   "text": "Hopefully we find somewhere"
+  },
+  {
+   "clip": "4431",
+   "t0": 12.3,
+   "t1": 13.6,
+   "text": "We haven't eaten"
+  },
+  {
+   "clip": "4431",
+   "t0": 13.8,
+   "t1": 15.0,
+   "text": "This is tough"
+  },
+  {
+   "clip": "4431",
+   "t0": 15.0,
+   "t1": 17.7,
+   "text": "but this is what real\ntraveling looks like"
+  }
+ ],
+ "highpass": 0,
+ "denoise_note": "first clean-speech build came out with the floor 2.5 dB louder between words (AAC overshoot pulled the limiter to -5.6 dBTP); retried without the high-pass (2026-11-02)"
+}
