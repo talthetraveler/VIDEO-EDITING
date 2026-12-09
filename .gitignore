@@ -263,3 +263,6 @@ skills/toolbox/motion-graphics-starter-kit/practice-screenshots/
 system/bin/realesrgan/*.jpg
 skills/toolbox/collage-broll-explainers/examples/*.gif
 *.pdf
+
+# the one model kept in git on purpose (Tal 2026-12-09): plain file, not LFS, under 100 MB
+!models/faster-whisper-tiny/model.bin
