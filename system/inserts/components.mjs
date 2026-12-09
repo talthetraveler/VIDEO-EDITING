@@ -77,10 +77,10 @@ export const COMPONENTS = {
     return {
       dur: 2.8, hit: 0, nocap: true,
       sfx: [{ id: "sfx-mg-mg_counter", t: 0.04 }, { id: "sfx-mg-mg_chime", t: (D) => Math.min(1.1, D * 0.38) }],
-      css: `.scrim{position:absolute;inset:0;background:radial-gradient(ellipse 640px 470px at 540px ${Y}px,rgba(0,0,0,.66),rgba(0,0,0,.28) 62%,rgba(0,0,0,0) 100%)}
+      css: `.scrim{position:absolute;inset:0;background:radial-gradient(ellipse 780px 600px at 540px ${Y}px,rgba(0,0,0,.72),rgba(0,0,0,.5) 55%,rgba(0,0,0,0) 100%)}
         .stack{position:absolute;left:110px;width:860px;top:${Y - 330}px;height:660px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
         .lead{font:italic 600 54px/1.1 Inter;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.8);margin-bottom:6px}
-        .num{font:400 280px/0.95 Anton;color:${GOLD};white-space:nowrap;display:inline-block;text-shadow:0 10px 34px rgba(0,0,0,.6);font-variant-numeric:tabular-nums}
+        .num{font:400 280px/0.95 Anton;color:${GOLD};white-space:nowrap;display:inline-block;text-align:center;text-shadow:0 10px 34px rgba(0,0,0,.6);font-variant-numeric:tabular-nums}
         .lab{font:800 60px/1.08 Montserrat;color:#fff;text-transform:uppercase;letter-spacing:.02em;max-width:860px;text-shadow:0 4px 18px rgba(0,0,0,.85);margin-top:14px}`,
       html: `<div class="scrim" id="scrim"></div><div class="stack">${p.lead ? `<div class="lead" id="lead">${esc(p.lead)}</div>` : ""}
         <div class="num" id="num"></div>${p.label ? `<div class="lab" id="lab">${esc(p.label)}</div>` : ""}</div>`,
@@ -106,7 +106,7 @@ export const COMPONENTS = {
       sfx: [{ id: "sfx-mg-mg_counter", t: 0.1 }, { id: "sfx-mg-mg_chime", t: (D) => 0.1 + Math.min(1.2, D * 0.45) }],
       css: `.card{position:absolute;left:140px;width:800px;top:${Y - 165}px;height:330px;box-sizing:border-box;border-radius:38px;background:rgba(11,15,20,.84);border:3px solid rgba(250,204,39,.75);box-shadow:0 18px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center}
         .lab{font:800 42px/1.1 Montserrat;color:${GOLD};text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;display:inline-block}
-        .num{font:400 196px/1 Anton;color:#fff;white-space:nowrap;display:inline-block;margin-top:6px}`,
+        .num{font:400 196px/1 Anton;color:#fff;white-space:nowrap;display:inline-block;text-align:center;margin-top:6px}`,
       html: `<div class="card" id="card">${p.label ? `<div class="lab" id="lab">${esc(p.label)}</div>` : ""}<div class="num" id="num"></div></div>`,
       js: `const NUM=document.getElementById("num"), FINAL=${J((p.prefix || "") + fmt(val, dec) + (p.suffix || ""))};
         NUM.textContent=FINAL; fit(NUM,720); NUM.style.minWidth=NUM.offsetWidth+"px"; const lab=document.getElementById("lab"); if(lab) fit(lab,720);
@@ -121,8 +121,8 @@ export const COMPONENTS = {
   // ------------------------------------------------------------------ WAFFLE: "8 in 10" / "78.7%" as dots
   waffle(p) {
     const total = p.total ?? 100, v = num(p.value), n = Math.floor(v + 1e-9), frac = +(v - n).toFixed(3);
-    const cols = total === 100 ? 10 : 5, rowsN = Math.ceil(total / cols), dot = total === 100 ? 64 : 150, gap = total === 100 ? 20 : 36;
-    const W = cols * dot + (cols - 1) * gap, H = rowsN * dot + (rowsN - 1) * gap, top = total === 100 ? 540 : 640;
+    const cols = total === 100 ? 10 : 5, rowsN = Math.ceil(total / cols), dot = total === 100 ? 58 : 150, gap = total === 100 ? 18 : 36;
+    const W = cols * dot + (cols - 1) * gap, H = rowsN * dot + (rowsN - 1) * gap, top = total === 100 ? 570 : 640;
     const shown = p.display ?? (total === 100 ? `${p.value}%` : `${p.value} IN ${total}`);
     let dots = "";
     for (let i = 0; i < total; i++) {
@@ -134,14 +134,14 @@ export const COMPONENTS = {
       dur: 3.2, hit: 0, nocap: true,
       sfx: [{ id: "sfx-mg-mg_fill", t: 0.32 }],
       css: `.bg{position:absolute;inset:0;background:rgba(6,9,14,.82)}
-        .pct{position:absolute;left:70px;width:940px;top:${top - 270}px;height:250px;display:flex;align-items:flex-end;justify-content:center}
+        .pct{position:absolute;left:100px;width:880px;top:${top - 250}px;height:230px;display:flex;align-items:flex-end;justify-content:center}
         .pct span{font:400 210px/1 Anton;color:${GOLD};white-space:nowrap;display:inline-block}
         .grid{position:absolute;left:${(1080 - W) / 2}px;top:${top}px;width:${W}px;height:${H}px}
         .d{position:absolute;width:${dot}px;height:${dot}px;border-radius:50%;background:rgba(255,255,255,.2)}
         .f{position:absolute;inset:0;border-radius:50%;background:${GOLD};opacity:0}
-        .lab{position:absolute;left:90px;width:900px;top:${top + H + 46}px;text-align:center;font:800 56px/1.12 Montserrat;color:#fff;text-transform:uppercase}`,
+        .lab{position:absolute;left:100px;width:880px;top:${top + H + 40}px;text-align:center;font:800 56px/1.12 Montserrat;color:#fff;text-transform:uppercase}`,
       html: `<div class="bg" id="bg"></div><div class="pct"><span id="pct">${esc(shown)}</span></div><div class="grid" id="grid">${dots}</div>${p.label ? `<div class="lab" id="lab">${esc(p.label)}</div>` : ""}`,
-      js: `fit(document.getElementById("pct"),940); const lab=document.getElementById("lab"); if(lab) fit(lab,900,${1560 - (top + H + 46)});
+      js: `fit(document.getElementById("pct"),880); const lab=document.getElementById("lab"); if(lab) fit(lab,880,${1500 - (top + H + 40)});
         tl.fromTo("#bg",{opacity:0},{opacity:1,duration:0.22},0);
         tl.fromTo(".d",{scale:0},{scale:1,duration:0.22,ease:"back.out(2)",stagger:{each:${(0.3 / total).toFixed(4)}}},0.04);
         const F=document.querySelectorAll(".f.on"), FILL=Math.min(1.2,D*0.36);
@@ -192,7 +192,7 @@ export const COMPONENTS = {
     return {
       dur: 2.4, hit: 0, nocap: true,
       sfx: lines.map((_, i) => ({ id: "sfx-rami-stamp", t: +(0.12 + i * 0.22).toFixed(2) })),
-      css: `.scrim{position:absolute;inset:0;background:radial-gradient(ellipse 680px 520px at 540px ${Y}px,rgba(0,0,0,.6),rgba(0,0,0,.25) 65%,rgba(0,0,0,0) 100%)}
+      css: `.scrim{position:absolute;inset:0;background:radial-gradient(ellipse 800px 640px at 540px ${Y}px,rgba(0,0,0,.7),rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 100%)}
         .stage{position:absolute;left:100px;width:880px;top:${Y - 380}px;height:760px;display:flex;flex-direction:column;align-items:center;justify-content:center}
         .w{font:400 230px/0.94 Anton;text-transform:uppercase;white-space:nowrap;display:block;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.65)}
         .w.g{color:${GOLD}}`,
@@ -209,7 +209,7 @@ export const COMPONENTS = {
 
   // ------------------------------------------------------------------ LOWER THIRD: name + role (+ flag)
   "lower-third"(p, ctx) {
-    const Y = ctx.layout === "top" ? 360 : ctx.anchorY, f = p.flag ? flagAsset(p.flag) : null, X = f ? 196 : 70;
+    const Y = ctx.layout === "top" ? 360 : ctx.layout === "bottom" ? 1370 : ctx.anchorY, f = p.flag ? flagAsset(p.flag) : null, X = f ? 196 : 70;
     return {
       dur: 3.2, hit: 0, nocap: false, assets: f ? [f] : [],
       sfx: [{ id: "sfx-rami-whoosh-short", t: 0.02 }],
@@ -259,13 +259,14 @@ export const COMPONENTS = {
       dur: 3.6, hit: 0, nocap: true, blurBehind: true,
       sfx: [{ id: "sfx-ghost-cc0-paper-flip", t: 0.0 }],
       css: `.card{position:absolute;left:90px;width:900px;top:${Y - 360}px;box-sizing:border-box;padding:96px 64px 58px;background:#fff;border-radius:34px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
-        .qm{position:absolute;left:46px;top:-74px;font:400 230px/1 Anton;color:${GOLD}}
+        .qm{position:absolute;left:52px;top:-58px;width:116px;height:116px;border-radius:50%;background:${INK};box-shadow:0 8px 24px rgba(0,0,0,.35);overflow:hidden}
+        .qm span{position:absolute;left:0;right:0;top:6px;text-align:center;font:400 170px/1 Anton;color:${GOLD}}
         .q{font:700 56px/1.24 Inter;color:${INK};max-height:560px;overflow:hidden}
         .q .w{display:inline-block;margin-right:.24em}
         .q .h{background:linear-gradient(${GOLD},${GOLD}) no-repeat 0 88%;background-size:0% 40%}
         .who{margin-top:34px;display:flex;align-items:center;font:800 38px/1.1 Montserrat;color:${INK};text-transform:uppercase;letter-spacing:.04em}
         .who i{display:inline-block;width:64px;height:9px;border-radius:5px;background:${GOLD};margin-right:20px}`,
-      html: `<div class="card" id="card"><div class="qm">&ldquo;</div><div class="q" id="q">${words.map((w) => `<span class="w${hi.has(clean(w)) ? " h" : ""}">${esc(w)}</span>`).join("")}</div>${p.who ? `<div class="who" id="who"><i></i>${esc(p.who)}</div>` : ""}</div>`,
+      html: `<div class="card" id="card"><div class="qm"><span>&ldquo;</span></div><div class="q" id="q">${words.map((w) => `<span class="w${hi.has(clean(w)) ? " h" : ""}">${esc(w)}</span>`).join("")}</div>${p.who ? `<div class="who" id="who"><i></i>${esc(p.who)}</div>` : ""}</div>`,
       js: `fit(document.getElementById("q"),772,560);
         tl.fromTo("#card",{opacity:0,y:70,rotation:-2},{opacity:1,y:0,rotation:0,duration:0.45,ease:"power3.out"},0);
         tl.fromTo(".q .w",{opacity:0,y:12},{opacity:1,y:0,duration:0.22,ease:"power2.out",stagger:{each:Math.min(0.05,1.0/${Math.max(1, words.length)})}},0.18);
@@ -314,7 +315,7 @@ export const COMPONENTS = {
       css: `.fr{position:absolute;left:${left}px;top:${top}px;width:${w}px;padding:18px 18px ${p.caption ? 86 : 18}px;background:#fff;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
         .ph{width:${w}px;height:${h}px;overflow:hidden;background:#222}
         .ph img{width:100%;height:100%;object-fit:cover;display:block}
-        .cap{position:absolute;left:18px;right:18px;bottom:22px;font:700 40px/1.1 Inter;color:${INK};text-align:center;white-space:nowrap;overflow:hidden}
+        .cap{position:absolute;left:18px;right:18px;bottom:18px;font:700 52px/1.1 Inter;color:${INK};text-align:center;white-space:nowrap;overflow:hidden}
         .cr{position:absolute;left:${left}px;width:${w + 36}px;top:${top + h + (p.caption ? 104 : 36) + 14}px;text-align:right;font:500 ${pip ? 24 : 28}px/1.2 Inter;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.95),0 0 2px #000}`,
       html: `<div class="fr" id="fr"><div class="ph"><img id="img" src="${a.name}"/></div>${p.caption ? `<div class="cap" id="cap">${esc(p.caption)}</div>` : ""}</div>${p.credit ? `<div class="cr" id="cr">${esc(p.credit)}</div>` : ""}`,
       js: `const cp=document.getElementById("cap"); if(cp) fit(cp,${w - 20});
@@ -367,7 +368,7 @@ export const COMPONENTS = {
         ${ll ? `tl.to("#cls",{opacity:0,y:-24,duration:0.26,ease:"power2.in"},2.0);
         tl.to("#hl",{attr:{fill:"rgba(250,204,39,.16)"},duration:0.6,ease:"power1.inOut"},2.1);
         tl.fromTo("#pin",{opacity:0,y:-160,scale:0.6},{opacity:1,y:0,scale:1,duration:0.42,ease:"bounce.out"},3.0);
-        tl.fromTo("#ring",{opacity:0.9,scale:0.2},{opacity:0,scale:2.2,duration:0.7,ease:"power2.out"},3.34);
+        tl.fromTo("#ring",{opacity:0.9,scale:0.2},{opacity:0,scale:2.2,duration:0.7,ease:"power2.out",immediateRender:false},3.34);
         tl.fromTo("#cts",{opacity:0,scale:0.7,y:20},{opacity:1,scale:1,y:0,duration:0.32,ease:"back.out(2)"},3.12);` : ""}`,
     };
   },

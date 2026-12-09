@@ -156,7 +156,16 @@ async function hfRender(b, ins, dir, out, fmt, meta, opts) {
   const part = join(dir, `out.part.${fmt}`);
   const t0 = Date.now();
   const args = [HFBIN, "render", dir, "-o", part, "--format", fmt, "--fps", "30", "--workers", "1", "--quality", opts.quality || "looks", "--quiet", "--strict"];
-  const r = spawnSync(process.execPath, args, { env, encoding: "utf8", timeout: 15 * 60 * 1000, windowsHide: true });
+  // 2026-12-09: on this laptop's Intel iGPU the drawElement capture can stall ("PRINFRA-488", a 2.6 s counter took 630 s
+  // and then failed its probe while other jobs loaded the CPU). One retry with software GPU (SwiftShader) capture.
+  let r = spawnSync(process.execPath, args, { env, encoding: "utf8", timeout: 12 * 60 * 1000, windowsHide: true });
+  if (r.status !== 0 || !existsSync(part)) {
+    writeFileSync(join(dir, "render-error-1.log"), `${r.stdout}
+${r.stderr}
+${r.error || ""}`);
+    rmSync(part, { force: true });
+    r = spawnSync(process.execPath, [...args, "--no-browser-gpu"], { env, encoding: "utf8", timeout: 12 * 60 * 1000, windowsHide: true });
+  }
   const renderSec = +((Date.now() - t0) / 1000).toFixed(1);
   if (r.status !== 0 || !existsSync(part) || statSync(part).size < 1000) {
     writeFileSync(join(dir, "render-error.log"), `${r.stdout}\n${r.stderr}\n${r.error || ""}`);

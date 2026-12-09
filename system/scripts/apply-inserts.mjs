@@ -134,8 +134,41 @@ if (has("--dry")) {                        // timing only: nothing is rendered
   for (const p of plan) console.log(`  [${p.i}] ${p.ins.kind.padEnd(16)} word ${p.word.toFixed(2)} s -> starts ${p.start.toFixed(2)} s  <- ${p.how}`);
   process.exit(0);
 }
+// FACE-AWARE PLACEMENT (2026-12-09 proof: the default flag-pop sat on the shop owner's face). scripts/face-eyes.py
+// (CenterFace, the detector effect.mjs trusts) measures the face over the insert's window; a flag goes BESIDE it, a
+// headline / big number moves above or below it when there is room. Explicit props.x/props.y or ins.anchorY win.
+function face(at, len) {
+  const r = sh("python", [join(ROOT, "scripts/face-eyes.py"), film, at.toFixed(2), (at + len).toFixed(2), "5"]);
+  try { const j = JSON.parse(r.stdout.trim().split(/\r?\n/).pop()); return j.found >= 2 ? j : null; } catch { return null; }
+}
+function placeAroundFace(p) {
+  const ins = p.ins, k = ins.kind, pr = ins.props || {};
+  if (ins.avoidFace === false || (ins.layout || "overlay") !== "overlay") return ins;
+  if (k === "flag-pop" && pr.x == null && pr.y == null) {
+    const f = face(p.start, ins.dur ?? 1.8); if (!f) return ins;
+    const L = f.cx - f.w / 2, R = 1 - (f.cx + f.w / 2);
+    let x = 0.5, y = Math.min(0.55, Math.max(0.28, (f.top + f.bot) / 2));
+    if (Math.max(L, R) >= 0.37) x = R >= L ? Math.min(0.72, f.cx + f.w / 2 + 0.21) : Math.max(0.28, f.cx - f.w / 2 - 0.21);
+    else y = Math.min(0.58, f.bot + 0.1);
+    console.log(`  [${p.i}] flag-pop beside the face (face x ${f.cx.toFixed(2)} y ${f.top.toFixed(2)}-${f.bot.toFixed(2)}) -> x ${x.toFixed(2)} y ${y.toFixed(2)}`);
+    return { ...ins, props: { ...pr, x: +x.toFixed(3), y: +y.toFixed(3) } };
+  }
+  if ((k === "kinetic-headline" || k === "big-number") && ins.anchorY == null) {
+    const f = face(p.start, ins.dur ?? 2.6); if (!f) return ins;
+    const half = k === "big-number" ? 300 : 360, top = f.top * 1920, bot = f.bot * 1920, Y = 820;
+    if (Y + half < top || Y - half > bot) return ins;                         // already clear of the face
+    const below = bot + half + 30, above = top - half - 30;
+    const anchorY = below <= 1180 ? below : above >= 300 ? above : null;     // stay out of the caption band / top UI
+    if (anchorY == null) { console.log(`  [${p.i}] ${k}: the face fills the frame (${f.top.toFixed(2)}-${f.bot.toFixed(2)}) - stays centred over its dim`); return ins; }
+    console.log(`  [${p.i}] ${k} moved off the face -> anchorY ${Math.round(anchorY)}`);
+    return { ...ins, anchorY: Math.round(anchorY) };
+  }
+  return ins;
+}
+
 const done = [];
 for (const p of plan) {
+  p.ins = placeAroundFace(p);
   const t0 = Date.now();
   const r = await renderInsert(p.ins, { quality: opt("--quality"), force: has("--force"), under: { film, at: p.start } });
   const end = Math.min(FILM_DUR, p.start + r.dur);
@@ -178,7 +211,8 @@ for (const d of done) {
   fc.push(`[${n}:v]trim=duration=${(d.end - d.start).toFixed(3)},setpts=PTS-STARTPTS+${S}/TB${alpha}[ins${n}]`);
   fc.push(`${cur}[ins${n}]overlay=0:0:eof_action=pass:enable='between(t,${S},${E})'[v${n}]`); cur = `[v${n}]`;
   for (const s of d.r.sfx || []) {
-    const at = d.start + s.t - (s.attack_ms || 0) / 1000;
+    // a hit or whoosh is shifted so its PEAK lands on the cue; a long build-up (a tick run, a riser: attack > 0.35 s) starts on it
+    const at = d.start + s.t - ((s.attack_ms || 0) <= 350 ? (s.attack_ms || 0) / 1000 : 0);
     if (at >= FILM_DUR - 0.05) continue;
     const g = Math.max(-30, Math.min(6, VOICE - 7 - sfxPeakRms(s.path) + (d.ins.sfxDb ?? 0)));
     inputs.push("-i", s.path); const m = k++;
@@ -191,7 +225,7 @@ for (const d of done) {
 fc.push(`${cur}format=yuv420p[vout]`);
 if (audio.length > 1) fc.push(`${audio.join("")}amix=inputs=${audio.length}:duration=first:dropout_transition=0:normalize=0[aout]`);
 const args = ["-v", "error", "-y", ...inputs, "-filter_complex", fc.join(";"), "-map", "[vout]", "-map", audio.length > 1 ? "[aout]" : "0:a?",
-  "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+  "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
   "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", outFile];
 const t0 = Date.now();
 run(FF, args);

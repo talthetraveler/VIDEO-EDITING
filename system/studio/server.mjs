@@ -10,6 +10,9 @@
 //     `claude -p`, routing.json, budgets, policy-hook.mjs)
 //   - Costs and Settings pages; optional access token so it can later sit behind Tailscale Serve (phone only)
 //   Backups of the v1 files: server.mjs.bak-2026-12-09, public/index.html.bak-2026-12-09.
+//   2026-12-09i (Tal: "submit footage directly, paste iCloud or Google Drive links, or simply tell you which Frame.io
+//   folder to use"): footage from any source - intake.mjs + frameio-intake.mjs; /api/intake/check, /api/intake/folders,
+//   brief.json "source". Backups: *.bak-2026-12-09i.
 //
 //   node system/studio/server.mjs        -> http://localhost:4400   (or double-click "OPEN TAL STUDIO.cmd")
 //

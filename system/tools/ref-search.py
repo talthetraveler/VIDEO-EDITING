@@ -40,6 +40,7 @@ MSYN = {"whoosh": ["whoosh", "swoosh", "whip", "swish"], "swoosh": ["swoosh", "w
         "dip": ["dip", "duck"], "silence": ["silence", "stop (hard)"], "hook": ["hook"], "cta": ["cta", "call to action"],
         "lower-third": ["lower-third", "lower third", "name tag"], "screen": ["screen recording", "screen"],
         "emoji": ["emoji", "sticker"], "reaction": ["reaction", "react"], "transition": ["transition", "cut", "whip", "flash", "glitch"]}
+SFX_WORDS = {"whoosh", "swoosh", "pop", "riser", "impact", "ding", "typing", "camera", "hit", "boom"}
 MSTOP = set("a an the of on in at to with and or for by is it this that from as".split())
 REF_FIELDS = ("id", "account_or_subfolder", "style", "formats", "creator", "folder")
 
@@ -115,7 +116,8 @@ def search_moments(lib, terms, n):
                 continue
             if not mom_terms and not kinds:
                 continue
-            hits.append((2.0 * ms + 1.0 * rs + (1.0 if kinds else 0), r, kind, t, label))
+            boost = 1.5 if (kind == "sfx" and any(t2 in SFX_WORDS for t2 in mom_terms)) else 0.0
+            hits.append((2.0 * ms + 1.0 * rs + (1.0 if kinds else 0) + boost, r, kind, t, label))
     hits.sort(key=lambda x: (-x[0], x[1]["id"], x[3]))
     return hits[:n], ref_terms, mom_terms + [f"kind={k}" for k in sorted(kinds)]
 

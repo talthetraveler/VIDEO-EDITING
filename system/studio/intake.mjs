@@ -247,7 +247,24 @@ export function initIntake({ store, postThread, recordCost }) {
   // ---------------- Google Drive (rclone, Tal's own login)
   const rcBase = () => ["--config", RCLONE_CONF];
   const rcQuiet = (l) => /shared Google Drive client_id|rclone\.org\/drive\/#making/i.test(l);
-  const QUOTA = /downloadQuotaExceeded|quota.{0,20}exceeded|too many users have viewed or downloaded|rateLimitExceeded|userRateLimitExceeded/i;
+  // Two different Google refusals (measured 2026-12-09 on the first test: the second one, not the first):
+  //   QUOTA = THIS FILE's download quota (too many downloads of it in 24 h) - nothing to do but wait or re-host it.
+  //   RATE  = requests per MINUTE for the Google app rclone signs in with. This laptop's rclone uses rclone's SHARED
+  //           client_id (all rclone users worldwide, and being retired in 2026), so it trips often. It clears in a
+  //           minute or two: wait and retry by itself; a client_id of Tal's own would end it (rclone.org/drive).
+  const QUOTA = /downloadQuotaExceeded|too many users have viewed or downloaded|download quota/i;
+  const RATE = /rateLimitExceeded|RATE_LIMIT_EXCEEDED|userRateLimitExceeded|Queries per minute|Requests per minute/i;
+  const RATE_MSG = "Google Drive is rate-limiting the Google app that rclone signs in with (rclone's shared one, used by everyone, which Google is retiring in 2026) - not your file. The Studio waited and retried; press Resume in a few minutes. For good: make your own Google client id for rclone (rclone.org/drive/#making-your-own-client-id).";
+  async function rcRun(job, ctx, args, onLine, opts, label) {
+    const waits = [30, 60, 120, 240];
+    for (let t = 0; ; t++) {
+      const r = await runLines(job, ctx, RCLONE, args, onLine, opts);
+      cancelled(job);
+      if (r.code === 0 || QUOTA.test(r.out) || !RATE.test(r.out) || t >= waits.length) return r;
+      ctx.log(`Google Drive rate limit (requests per minute) - waiting ${waits[t]} s, then retrying`);
+      for (let s = waits[t]; s > 0; s--) { if (job._cancel) throw new Error("cancelled"); job.step = `${label} - Google is rate-limiting, retrying in ${s} s`; if (s % 5 === 0) ctx.save(); await new Promise((r2) => setTimeout(r2, 1000)); }
+    }
+  }
   async function drive(job, ctx, slug, src, st) {
     if (!existsSync(RCLONE) || !existsSync(RCLONE_CONF)) throw new Error("Google Drive: rclone is not set up on this laptop (system/bin/rclone)");
     st.drive ||= { done: {} };
@@ -256,8 +273,7 @@ export function initIntake({ store, postThread, recordCost }) {
       prog(job, ctx, 2, "footage: Google Drive - reading the link");
       let listed = null;
       if (src.driveKind !== "file") {
-        const r = await runLines(job, ctx, RCLONE, ["lsjson", "gdrive:", ...rcBase(), "--drive-root-folder-id", src.id, "-R", "--max-depth", "3", "--files-only"], null, { timeoutMin: 5, quiet: () => true });
-        cancelled(job);
+        const r = await rcRun(job, ctx, ["lsjson", "gdrive:", ...rcBase(), "--drive-root-folder-id", src.id, "-R", "--max-depth", "3", "--files-only"], null, { timeoutMin: 5, quiet: () => true }, "footage: Google Drive - reading the link");
         if (r.code === 0) { try { listed = JSON.parse(r.out.slice(r.out.indexOf("["), r.out.lastIndexOf("]") + 1)); } catch {} }
         else if (src.driveKind === "folder") throw new Error("Google Drive: " + driveWhy(r.out, "the folder"));
       }
@@ -269,8 +285,7 @@ export function initIntake({ store, postThread, recordCost }) {
         if (skipped) postThread(slug, { role: "studio", text: `Google Drive folder: ${vids.length} video(s) to pull, ${skipped} other file(s) (photos, documents) left alone.`, jobId: job.id });
       } else {
         // a single file: --dry-run names it without downloading ("NOTICE: <name>: Skipped copy as --dry-run is set (size 3.477Mi)")
-        const r = await runLines(job, ctx, RCLONE, ["backend", "copyid", "gdrive:", src.id, P(slug, "intake", "probe") + "/", ...rcBase(), "--dry-run", "-v"], null, { timeoutMin: 3, quiet: rcQuiet });
-        cancelled(job);
+        const r = await rcRun(job, ctx, ["backend", "copyid", "gdrive:", src.id, P(slug, "intake", "probe") + "/", ...rcBase(), "--dry-run", "-v"], null, { timeoutMin: 3, quiet: rcQuiet }, "footage: Google Drive - reading the link");
         const m = r.out.match(/NOTICE: (.+?): Skipped copy as --dry-run is set \(size ([\d.]+)(\w*)\)/);
         if (!m) throw new Error("Google Drive: " + driveWhy(r.out, "the file"));
         const mult = { "": 1, Ki: 1024, Mi: 1048576, Gi: 1073741824 }[m[3]] ?? 1;
@@ -290,10 +305,9 @@ export function initIntake({ store, postThread, recordCost }) {
       const dl = P(slug, "intake", "dl", it.id.replace(/[^\w-]/g, ""));
       rmSync(dl, { recursive: true, force: true }); mkdirSync(dl, { recursive: true });     // a half file is restarted (Drive has no resume)
       const t0 = Date.now();
-      const r = await runLines(job, ctx, RCLONE, ["backend", "copyid", "gdrive:", it.id, dl + "/", ...rcBase(), "--stats", "1s", "--stats-one-line", "-v", "--retries", "2", "--low-level-retries", "5"], (l) => {
+      const r = await rcRun(job, ctx, ["backend", "copyid", "gdrive:", it.id, dl + "/", ...rcBase(), "--stats", "1s", "--stats-one-line", "-v", "--retries", "2", "--low-level-retries", "5"], (l) => {
         const m = l.match(/,\s*(\d{1,3})%/); if (m) prog(job, ctx, ((doneBytes + (it.size || 0) * (+m[1] / 100)) / total) * 100, label);
-      }, { timeoutMin: 180, quiet: (l) => rcQuiet(l) || /Transferred:|ETA/.test(l) });
-      cancelled(job);
+      }, { timeoutMin: 180, quiet: (l) => rcQuiet(l) || /Transferred:|ETA/.test(l) }, label);
       const got = readdirSync(dl).filter((f) => !f.startsWith("."));
       if (r.code !== 0 || got.length !== 1) {
         rmSync(dl, { recursive: true, force: true });
@@ -302,6 +316,10 @@ export function initIntake({ store, postThread, recordCost }) {
           const msg = `Google Drive refused "${basename(it.name)}": its download quota is used up (Google allows only so many downloads of a file per day). ${n} of ${items.length} clip(s) are in so far and are kept. Press Resume later (Google resets it within 24 hours), or ask the owner to upload the clips to Frame.io.`;
           postThread(slug, { role: "studio", text: msg, jobId: job.id });
           throw new Error("Google Drive: download quota exceeded - " + `${n}/${items.length} pulled; Resume later`);
+        }
+        if (RATE.test(r.out)) {
+          postThread(slug, { role: "studio", text: `${RATE_MSG} ${n} of ${items.length} clip(s) are in so far and are kept.`, jobId: job.id });
+          throw new Error(`Google Drive: rate-limited (rclone's shared Google app) - ${n}/${items.length} pulled; Resume in a few minutes`);
         }
         throw new Error(`Google Drive: "${basename(it.name)}" did not download - ${driveWhy(r.out, "the file")}`);
       }
@@ -323,7 +341,8 @@ export function initIntake({ store, postThread, recordCost }) {
   }
   function driveWhy(out, what) {
     const s = String(out);
-    if (QUOTA.test(s)) return "Google says the download quota is exceeded - try again later";
+    if (QUOTA.test(s)) return "Google says this file's download quota is used up - try again within 24 hours";
+    if (RATE.test(s)) return "Google is rate-limiting rclone's shared Google app (not your file) - Resume in a few minutes";
     if (/notFound|File not found|directory not found|404/i.test(s)) return `${what} was not found with your Google login - is it shared with you?`;
     if (/couldn't fetch token|invalid_grant|unauthorized|401/i.test(s)) return "rclone's Google login has expired (run: system/bin/rclone/rclone.exe config reconnect gdrive:)";
     const last = s.split(/\r?\n/).filter((l) => l.trim() && !rcQuiet(l)).pop() || "no output";

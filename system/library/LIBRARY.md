@@ -1,19 +1,19 @@
 # CREATIVE ASSET LIBRARY
 
-Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python library/search.py "<query>" [--kind K] [--format F] [-n 10]`. See RETRIEVAL.md.
+Built 2026-12-10 by `python library/build.py`. 2838 entries. Search: `python library/search.py "<query>" [--kind K] [--format F] [-n 10]`. See RETRIEVAL.md.
 
 | kind | count |
 |---|---|
 | sfx | 124 |
 | music | 377 |
 | caption | 26 |
-| motion | 793 |
+| motion | 804 |
 | map | 23 |
 | transition | 71 |
 | hook | 65 |
 | brand | 32 |
 | format | 50 |
-| feedback | 1265 |
+| feedback | 1266 |
 
 ## Sound licence breakdown (sfx)
 
@@ -408,7 +408,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `caption-ghost-meme` **Ghost Editor style: meme** - Meme energy: outline captions, reaction memes/emoji in the slot next to the head, chips and big cards in the band, punchy reaction sounds. | accent #FFD166 font
 - `caption-ghost-pop` **Ghost Editor style: pop** - Pop magazine: giant condensed display words BEHIND the speaker (cut-out matte), uppercase captions with a hot colour box on keywords, bold colour-block scenes, 
 
-## MOTION (793)
+## MOTION (804)
 
 ### herk cards (landscape) (406)
 - `herk-vox-explainer.t1.section.circle` vox-explainer.t1.section.circle
@@ -494,7 +494,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `hf-carousel-path-4` Path Carousel 4
 - ... 143 more (use search.py)
 
-### own tools (9)
+### own tools (20)
 - `motion-effect-glass` Liquid-glass graph + counter (Effect of the Day)
 - `motion-effect-screen` LCD screen push, word by word
 - `motion-effect-shoulder` Over-the-shoulder zoom with two cards (before/after)
@@ -504,6 +504,17 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `motion-aikit-engine` ai-story-kit engine: cards, wcards, counters, pop-ins, LOOKs
 - `motion-cutout-popin-hook` cut-out pop-in hook ('THIS / MUSLIM MAN')
 - `motion-polaroid-snap` polaroid snap (flash + shutter + photo pop-up)
+- `motion-insert-map-flyto` INSERT map-flyto - map fly-to: country -> city, gold country, flag + name, pin + gold city name
+- `motion-insert-big-number` INSERT big-number - big number: counts up on the word, gold Anton, label under
+- `motion-insert-counter` INSERT counter - counter card: compact dark card in the top half, ticks up
+- `motion-insert-waffle` INSERT waffle - waffle chart: 78.7% as 10x10 dots / 8 in 10 as 2x5
+- `motion-insert-timeline` INSERT timeline - vertical timeline: years down a gold line
+- `motion-insert-kinetic-headline` INSERT kinetic-headline - kinetic headline: 2-3 key words slam in, Anton, gold emphasis
+- `motion-insert-lower-third` INSERT lower-third - lower third: name + gold rule + role (+ flag)
+- `motion-insert-flag-pop` INSERT flag-pop - flag pop: the country's flag sticker on the word that names it
+- `motion-insert-quote-card` INSERT quote-card - quote card: white card, gold quote mark, highlighted words, over blurred footage
+- `motion-insert-receipt-card` INSERT receipt-card - receipt card: the source block over blurred A-roll
+- `motion-insert-photo-pop` INSERT photo-pop - photo pop: a real photo in a white frame with its credit
 
 ## MAP (23)
 
@@ -746,7 +757,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `format-podcast-rulebook` **FORMAT: podcast-rulebook - AI Podcast Editing — Master Rulebook** (approved) - where they differ (that file holds the measured house pass and the engine notes). Two house rules still apply on top of it:
 - `format-portraits-of-strangers` **FORMAT: portraits-of-strangers - PORTRAITS OF STRANGERS ("POV: you photograph people across the world", the ask-a** (approved) - Tal, 2026-11-12: photograph-a-stranger interactions with the finished picture at the end; Tal pointing the camera at someone as the intro; cinematic slow faces 
 - `format-pov-kindness` **FORMAT: pov-kindness - FORMAT — POV Kindness** (approved) - Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
-- `format-pov-meta-glasses` **FORMAT: pov-meta-glasses - FORMAT — POV STREET (greetings & questions)** (approved) - One stranger with a full conversation is `pov-walk-up.md` (its recipe is the POV default); helping one person is
+- `format-pov-meta-glasses` **FORMAT: pov-meta-glasses - FORMAT — POV STREET (greetings & questions)** (approved) - No script; order by `../COMPILATION-ORDER.md`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture t
 - `format-pov-walk-up` **FORMAT: pov-walk-up - FORMAT — POV walk-up interview** (approved) - Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
 - `format-quote-then-rich-burst` **FORMAT: quote-then-rich-burst - QUOTE THEN ONE-WORD PAYOFF BURST ("The true version of rich")** (approved) - Source: `C-AevfTo_Ma` (@joshukzz, caption "The true version of rich", 3.6M likes, 4.2K comments). MEASURED 2026-11-09 (Tal: "or a video like this"). Files in `a
 - `format-social-accords` **FORMAT: social-accords - FORMAT — Social Accords / fast talking-head** (approved) - **This is a FORMAT, not a person.** Tal: *"the montana edit is just an example
@@ -761,7 +772,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `format-voiceover-broll` **FORMAT: voiceover-broll - FORMAT — VOICEOVER + B-ROLL (his voice drives, the picture illustrates)** (approved) - Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
 - `format-years-in-seconds-recap` **FORMAT: years-in-seconds-recap - YEARS IN SECONDS ("7 Years in Dubai in 40 seconds" life-recap)** (approved) - Reference: Instagram reel `DPHe1svk772`, Rashid Lumunye, "7 Years in Dubai in 40 seconds", 19M views (his own caption). Tal, 2026-11-09: "make this, 2 years tra
 
-## FEEDBACK (1265)
+## FEEDBACK (1266)
 
 ### approved finals (titles+dates) (810)
 - `final-flowers-for-strangers-v2-mp4-2026-09-21` APPROVED FINAL: FLOWERS FOR STRANGERS V2.mp4
@@ -791,7 +802,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `final-pov-i-asked-a-stranger-to-pay-for-my-train-v-2026-09-30` APPROVED FINAL: POV - I ASKED A STRANGER TO PAY FOR MY TRAIN - V1.mp4
 - ... 785 more (use search.py)
 
-### lessons (LESSONS.md headings) (335)
+### lessons (LESSONS.md headings) (336)
 - `lesson-L11` LESSON 1: THE DEFECTS, IN ORDER, AND WHAT CAUSED EACH
 - `lesson-L32` LESSON 2: THE RULES THAT CAME OUT OF IT
 - `lesson-L53` LESSON 3: THE ORDER THAT WORKED (story videos)
@@ -817,7 +828,7 @@ Built 2026-12-09 by `python library/build.py`. 2826 entries. Search: `python lib
 - `lesson-L406` LESSON 23: THE PHONE-BOOTH FOOTAGE IS SIDEWAYS, AND IT IS NOT A COMPILATION  [S]
 - `lesson-L432` LESSON 24: AN HQ SPAN ONLY COVERS THE EDIT THAT FETCHED IT
 - `lesson-L443` LESSON 25: THE DELIVERY SET IS WHATEVER SITS AT 1080x1920
-- ... 310 more (use search.py)
+- ... 311 more (use search.py)
 
 ### core / top lessons (120)
 - `core-1` CORE RULE 1: Air after every line: 0.12 s before the first word, ~0.45 s after the last. — L34

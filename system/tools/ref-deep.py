@@ -9,6 +9,14 @@ animation, voiceover, script structure, transition and creative decision."
     python tools/ref-deep.py --queue                                everything, job refs first, resumable, quota-aware
     python tools/ref-deep.py --render <analysis-dir>                re-merge DEEP.json/DEEP.md (after a claude-sheets answer)
     python tools/ref-deep.py --status
+    python tools/ref-deep.py <targets> --retransition                re-run only the transition rules (cheap)
+    python tools/ref-deep.py <targets> --request                     (re)write deep-request.md for a claude-sheets answer
+    python tools/ref-deep.py --queue --wait-others                   background: starts when no other job runs
+
+Memory: ONE heavy job at a time (Demucs + Whisper ~1.5 GB each); three at once failed with mkl_malloc on 2026-12-09.
+Accuracy (2026-12-09, see the run's report): transition rules agree with frame-checked labels on 174/202 cuts (86%);
+Gemini 'seen' ~90-100% per row with labelled keyframes; flash-lite captions drift (re-read them), SFX confirmations by
+Gemini tend to echo the instrument's label: treat sfx 'type' as a candidate unless a human listened.
 
 Layers (each cached, each resumable; a killed run loses at most the video it was on):
   1. local.json        ref-analyze.py local layer (shots, motion, transcript, loudness, beats).        [measured]
@@ -42,6 +50,8 @@ _spec.loader.exec_module(ra)
 ROOT, REFS = ra.ROOT, ra.REFS
 DEEP_LOCAL_VERSION = 1
 DEEP_VERSION = 1
+TRANS_RULES = "v3 2026-12-09 (snap +-4 frames; relative blur + max motion for whips; flash-whip; warm transient leaks; strict jump cut)"
+PROMPT_VERSION = 2   # 2 = one labelled keyframe per shot + no identity guessing; answers below this are redone by --queue
 LOG = os.path.join(REFS, "_deep-progress.log")
 COSTS = os.path.join(REFS, "_analysis-costs.jsonl")
 ts = ra.ts
@@ -49,6 +59,7 @@ ts = ra.ts
 # ----------------------------------------------------------------------------- external sources
 EXT = {}          # normcase abs video -> ref folder name
 EXT_PUBLIC = {}   # normcase abs video -> bool
+EXT_PATH = {}     # normcase abs video -> the path as given (case kept)
 _orig_ref_of, _orig_out_dir_for = ra.ref_of, ra.out_dir_for
 
 
@@ -76,6 +87,7 @@ def register_external(ref, video, public, write=True):
         raise SystemExit(f"missing source video: {video}")
     EXT[_k(video)] = ref
     EXT_PUBLIC[_k(video)] = bool(public)
+    EXT_PATH[_k(video)] = video
     if write:
         d = os.path.join(REFS, ref, "analysis")
         os.makedirs(d, exist_ok=True)
@@ -164,6 +176,11 @@ def classify_transition(F, f, prev_row, row):
     n = len(F["luma"])
     if f <= 2 or f >= n - 2:
         return "start", {}
+    # snap to the real cut frame: the biggest frame difference within +-4 frames of the detector's frame. On VFR .mov
+    # files the detector's frame numbers drift 1-2 frames from ffmpeg's sequential decode by the end (tab-01/tab-04,
+    # measured 2026-12-09); without the snap f-1 and f were both inside one shot and every cut read as a 'jump cut'.
+    lo3, hi3 = max(2, f - 4), min(n - 3, f + 4)
+    f = lo3 + int(np.argmax(F["diff"][lo3:hi3 + 1]))
     lo, hi = max(1, f - 6), min(n - 1, f + 6)
     d = F["diff"]
     base_idx = list(range(max(1, f - 16), max(1, f - 7))) + list(range(min(n - 1, f + 8), min(n - 1, f + 17)))
@@ -178,7 +195,22 @@ def classify_transition(F, f, prev_row, row):
     wl = L[max(0, f - 4):min(n, f + 5)]
     ev = {"diff_peak": round(peak, 1), "sharpness": round(sharp, 2), "base": round(base, 1),
           "luma_min": round(float(wl.min()), 0), "luma_max": round(float(wl.max()), 0)}
+    B = F["blur"]
+    bmed = float(np.median(B[max(0, f - 40):min(n, f + 40)])) + 1e-6
+    # blur relative to the SAME shot a little further from the cut (a dark or plain frame is 'blurry' all the time),
+    # and only counts when the blurred frames also MOVE (frame difference well above the baseline)
+    pre_ref = float(np.median(B[max(0, f - 24):max(1, f - 8)])) + 1e-6
+    post_ref = float(np.median(B[min(n - 1, f + 8):min(n, f + 24)])) + 1e-6
+    pk_pre = max(range(max(1, f - 5), f), key=lambda k: -B[k]) if f > 1 else f
+    pk_post = min(range(f + 1, min(n, f + 6)), key=lambda k: B[k]) if f + 1 < n else f
+    pre_r, post_r = float(B[pk_pre]) / pre_ref, float(B[pk_post]) / post_ref
+    ev["blur_pre"], ev["blur_post"] = round(pre_r, 2), round(post_r, 2)
+    mv_pre = float(np.max(d[max(1, f - 3):f])) if f > 1 else 0.0          # a 2-frame whip moves in only 2 frames:
+    mv_post = float(np.max(d[f + 1:min(n, f + 4)])) if f + 1 < n else 0.0    # max, not mean (tab-03, 2026-12-09)
+    blurry = (pre_r < 0.4 and mv_pre > max(2.5 * base, 6)) or (post_r < 0.4 and mv_post > max(2.5 * base, 6))
     if wl.max() - max(pre_l, post_l) > 40 or (wl.max() > 225 and max(pre_l, post_l) < 200):
+        if blurry and int((L[max(0, f - 6):min(n, f + 9)] > 215).sum()) <= 2:
+            return "whip with a bright frame (flash-whip)", ev
         W_ = F["warm"]
         burn = int((L[max(0, f - 6):min(n, f + 9)] > 215).sum())
         warm_up = float(W_[max(0, f - 6):min(n, f + 9)].max()) - float(np.median(W_[max(0, f - 16):max(1, f - 8)]))
@@ -187,13 +219,10 @@ def classify_transition(F, f, prev_row, row):
     if wl.min() < 20 and pre_l > 40 and post_l > 40:
         return "dip-to-black", ev
     big = [k for k in range(max(1, f - 4), min(n, f + 5)) if d[k] > max(3 * base, 12)]
-    B = F["blur"]
-    bmed = float(np.median(B[max(0, f - 40):min(n, f + 40)])) + 1e-6
-    pre_b, post_b = float(B[max(0, f - 6):f].min()), float(B[f:min(n, f + 6)].min())
-    ev["blur_pre"], ev["blur_post"] = round(pre_b / bmed, 2), round(post_b / bmed, 2)
-    if min(pre_b, post_b) < 0.35 * bmed:
-        side = "out of the previous shot" if pre_b < post_b else "into the new shot"
-        return f"whip / motion-blur pan ({side})", ev
+    if pre_r < 0.4 and mv_pre > max(2.5 * base, 6):
+        return "whip / motion-blur pan (out of the previous shot)", ev
+    if post_r < 0.4 and mv_post > max(2.5 * base, 6):
+        return "whip-in? (motion-blurred entry)", ev
     if len(big) >= 3 and sharp < 3.5:
         # alternating jumps = flicker/glitch; a monotonic run = dissolve or whip
         signs = np.sign(np.diff(L[big[0] - 1:big[-1] + 1]))
@@ -202,7 +231,9 @@ def classify_transition(F, f, prev_row, row):
             return "glitch/flicker", ev
     W = F["warm"]
     wpre = float(np.median(W[max(0, f - 14):max(1, f - 6)]))
-    if float(W[max(0, f - 5):min(n, f + 6)].max()) - wpre > 25 and float(wl.max()) - pre_l > 15:
+    wpost = float(np.median(W[min(n - 1, f + 10):min(n, f + 22)]))
+    wpk = float(W[max(0, f - 5):min(n, f + 6)].max())
+    if wpk - wpre > 25 and wpk - wpost > 15 and float(wl.max()) - max(pre_l, post_l) > 10:   # warm AND transient
         return "light-leak?", ev
     if (prev_row and prev_row["motion"]["label"] == "whip") or row["motion"]["label"] == "whip":
         return "whip (optical-flow label)", ev
@@ -210,7 +241,9 @@ def classify_transition(F, f, prev_row, row):
         return "dissolve", ev
     c = _corr(F["thumb"][f - 1], F["thumb"][f])
     ev["framing_corr"] = round(c, 2)
-    if c > 0.8:
+    dl = abs(float(L[f]) - float(L[f - 1]))
+    ds = abs(float(F["sat"][f]) - float(F["sat"][f - 1]))
+    if c > 0.8 and dl < 10 and ds < 12:          # same framing AND same exposure/colour = same setup
         return "jump cut (same framing)", ev
     return "hard cut", ev
 
@@ -471,6 +504,34 @@ def audio_deep(video, R):
                         "peak_dbfs": round(float(seg.max()), 1), "vs_voice_db": round(float(seg.max()) - vmed_rms, 1),
                         "centroid_hz": int(np.median(cent[k0:k1])), "flatness": round(float(np.median(flatm[k0:k1])), 3),
                         "decay_s": None, "ramp_db": round(rise, 1), "ramp_monotone": round(mono, 2), "on_cut": True, "on_beat": False})
+    # band-limited rises AT CUTS: soft-attack whooshes and sub hits under a loud music bed rarely fire a broadband onset
+    # (NVIDIA ref: 0 onsets, but the >3 kHz band rose +12 dB at reveal cuts; measured by hand on 2026-12-05)
+    from scipy.signal import butter, sosfilt
+    hp = sosfilt(butter(4, 3000, "highpass", fs=22050, output="sos"), m22)
+    lp = sosfilt(butter(4, 150, "lowpass", fs=22050, output="sos"), m22)
+    Eh, El = rms(hp.astype(np.float32)), rms(lp.astype(np.float32))
+    fr = lambda t: int(t * 22050 / HOP)
+    for c in cuts + [e["t"] for e in ev if e["kind"] == "drop"]:
+        a0, a1 = fr(c - 0.35), fr(c + 0.25)
+        if a0 < 0 or a1 >= len(Eh) - 1 or any(abs(x["t"] - c) <= 0.3 for x in sfx):
+            continue
+        refi = list(range(max(0, fr(c - 2.0)), max(0, fr(c - 0.6)))) + list(range(min(len(Eh) - 1, fr(c + 0.6)), min(len(Eh) - 1, fr(c + 2.0))))
+        if len(refi) < 10:
+            continue
+        kh = a0 + int(np.argmax(Eh[a0:a1]))
+        rise_h = float(Eh[kh] - np.median(Eh[refi]))
+        rise_l = float(El[a0:a1].max() - np.median(El[refi]))
+        if rise_h < 9 and rise_l < 10:
+            continue
+        ramp = float(Eh[kh] - Eh[max(0, kh - fr(0.5))])
+        typ = ("impact (sub hit at cut)" if rise_l >= 10 and rise_h < 9 else
+               "riser? (high-band ramp into cut)" if ramp >= 9 and kh - a0 > fr(0.2) else "whoosh? (high-band rise at cut)")
+        sfx.append({"t": round(kh * HOP / 22050, 2), "type": typ, "jump_db": round(max(rise_h, rise_l), 1),
+                    "high_band_rise_db": round(rise_h, 1), "low_band_rise_db": round(rise_l, 1),
+                    "peak_dbfs": round(float(Em[kh]), 1), "vs_voice_db": round(float(Em[kh]) - vmed_rms, 1),
+                    "centroid_hz": int(cent[kh]), "flatness": round(float(flatm[kh]), 3), "decay_s": None, "ramp_db": round(ramp, 1),
+                    "ramp_monotone": None, "on_cut": any(abs(kh * HOP / 22050 - x) <= 0.12 for x in cuts), "on_beat": False,
+                    "detector": "band rise at cut (>3 kHz +9 dB or <150 Hz +10 dB vs the 2 s around)"})
     sfx.sort(key=lambda s: s["t"])
     wd = words
 
@@ -651,10 +712,37 @@ def deep_local(video, force=False):
         mix[s.get("transition", "?")] = mix.get(s.get("transition", "?"), 0) + 1
     D = {"version": DEEP_LOCAL_VERSION, "sha1": R.get("sha1"), "video": R["video"], "created": datetime.datetime.now().isoformat(timespec="seconds"),
          "status": "ok" if not errors else "partial", "errors": errors, "shots": shots, "transition_mix": mix,
+         "transition_rules": TRANS_RULES,
          "audio": {k: v for k, v in (A or {}).items() if k != "words_v"}, "words_v": (A or {}).get("words_v", []),
          "seconds": round(time.time() - t0, 1)}
     ra.jdump(D, dj)
     return {"status": D["status"], "secs": D["seconds"], "errors": errors}
+
+
+def retransition(video):
+    """Re-run only the transition rules (64 px decode, no audio, ~10-30 s) and re-merge. For rule changes."""
+    outdir = out_dir_for(video)
+    dj = os.path.join(outdir, "deep-local.json")
+    if not os.path.exists(dj):
+        return "no deep-local"
+    R = json.load(open(os.path.join(outdir, "local.json"), encoding="utf-8"))
+    D = json.load(open(dj, encoding="utf-8"))
+    fps = R["probe"]["fps"] or 30.0
+    F = frame_features(video, fps)
+    rows = R["shot_list"]
+    mix = {}
+    for k, sh in enumerate(D["shots"]):
+        if k == 0:
+            continue
+        f = int(round(sh["t_in"] * fps))
+        lab, evd = classify_transition(F, min(f, len(F["luma"]) - 3), rows[k - 1], rows[k])
+        sh["transition"], sh["transition_evidence"] = lab, evd
+        mix[lab] = mix.get(lab, 0) + 1
+    D["transition_mix"] = mix
+    D["transition_rules"] = TRANS_RULES
+    ra.jdump(D, dj)
+    merge(outdir)
+    return mix
 
 
 # ----------------------------------------------------------------------------- semantic fill (per measured cut)
@@ -713,9 +801,12 @@ EVERY shot index i listed (same i, same order). Do not merge, split or skip shot
 (a flash, a zoom or a whip fired the detector), still return its row and say so in transition_in (e.g. "not a cut: zoom
 continues"). All times are SECONDS from the start (numbers, not mm:ss), inside 0..DURATION.
 
-CONTACT SHEETS are attached after the video: each thumbnail is the MIDDLE frame of measured shot #i, with "#i start
-duration" burned in. Anchor every row to ITS thumbnail (short shots are easy to shift by one: check the number). "seen"
-describes the shot at its midpoint (mid time is given in the shot list).
+After the video come the MIDDLE FRAMES of the measured shots, each labelled "SHOT #i (t_in-t_out s)" (or, for very long
+lists, contact sheets with "#i start duration" burned in). Row i MUST describe ITS labelled frame: a 0.1-0.3 s shot is
+often a white flash or light-leak frame, so say exactly that and do not borrow the next shot's picture. "seen"
+describes the shot at its midpoint.
+NEVER guess who a person is. Name someone only if the name is spoken or written on screen; otherwise "host",
+"guest", "woman in red", etc.
 
 Per row:
 - shot_type: ECU/CU/MCU/MS/WS/EWS/insert/screen (screen recording)/graphic (full-frame design)/split/archival.
@@ -822,6 +913,7 @@ GEMINI_DEEP_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash"
                       "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
 RATES = {"lite": (0.10, 0.30, 0.40), "flash": (0.75, 0.75, 3.75)}   # est. paid $/1M (in, audio in, out); free tier = $0
 _exh, _busy, _dead = {}, {}, set()
+REDO_OLD = [False]   # --queue sets it: older-prompt answers are redone (the old answer is kept until the new one lands)
 
 
 def next_pt_midnight():
@@ -838,7 +930,12 @@ def gemini_deep(video, force=False):
     outdir = out_dir_for(video)
     jp = os.path.join(outdir, "deep.gemini.json")
     if os.path.exists(jp) and not force:
-        return "cached"
+        try:
+            old_v = json.load(open(jp, encoding="utf-8")).get("prompt_version", 1)
+        except Exception:
+            old_v = 0
+        if old_v >= PROMPT_VERSION or not REDO_OLD[0]:
+            return "cached"
     if not is_public(video):
         return "private"
     R = json.load(open(os.path.join(outdir, "local.json"), encoding="utf-8"))
@@ -880,10 +977,18 @@ def gemini_deep(video, force=False):
                     part = types.Part(file_data=types.FileData(file_uri=f.uri, mime_type="video/mp4"),
                                       video_metadata=types.VideoMetadata(fps=fps_s))
                     sheet_parts = []
-                    for sp_ in (R.get("visual") or {}).get("sheets", [])[:8]:
-                        spath = os.path.join(outdir, sp_)
-                        if os.path.exists(spath):
-                            sheet_parts.append(types.Part.from_bytes(data=open(spath, "rb").read(), mime_type="image/jpeg"))
+                    kf = [(sh_, os.path.join(outdir, r_.get("keyframe") or "")) for sh_, r_ in zip(D["shots"], R.get("shot_list", []))]
+                    if len(kf) <= 160 and all(os.path.exists(p_) for _, p_ in kf):
+                        # one labelled keyframe per measured shot: anchors each row to ITS shot (sheets alone let short
+                        # flash frames shift the descriptions by one, seen on the Fabian ref 2026-12-09)
+                        for sh_, p_ in kf:
+                            sheet_parts.append(types.Part.from_text(text=f"SHOT #{sh_['i']} ({sh_['t_in']:.2f}-{sh_['t_out']:.2f} s), middle frame:"))
+                            sheet_parts.append(types.Part.from_bytes(data=open(p_, "rb").read(), mime_type="image/jpeg"))
+                    else:
+                        for sp_ in (R.get("visual") or {}).get("sheets", [])[:8]:
+                            spath = os.path.join(outdir, sp_)
+                            if os.path.exists(spath):
+                                sheet_parts.append(types.Part.from_bytes(data=open(spath, "rb").read(), mime_type="image/jpeg"))
                     cfg = types.GenerateContentConfig(response_mime_type="application/json", response_json_schema=DEEP_SCHEMA,
                                                       temperature=0.2, media_resolution=res, max_output_tokens=60000)
                     t0 = time.time()
@@ -918,6 +1023,8 @@ def gemini_deep(video, force=False):
                             log(f"ACCEPTED-WITH-GAPS {model} {R['video']}: {errs[:2]}")
                         else:
                             raise ValueError("invalid twice: " + "; ".join(errs[:3]))
+                    S["_candidates_t"] = [x["t"] for x in (D.get("audio") or {}).get("sfx", [])[:120]]
+                    S["prompt_version"] = PROMPT_VERSION
                     S.update({"provider": "gemini", "model": model, "created": datetime.datetime.now().isoformat(timespec="seconds"),
                               "fps_sampled": fps_s, "media_resolution": "medium", "prompt_tokens": pt, "output_tokens": ot,
                               "est_paid_usd": round(est, 5)})
@@ -1031,19 +1138,31 @@ def merge(outdir):
             "src": {"semantic": tag if c else "measured only"}})
     # SFX ledger: measured candidates + semantic typing
     sl = []
-    led = {x.get("candidate"): x for x in (sem or {}).get("sfx_ledger", []) if isinstance(x.get("candidate"), int) and x["candidate"] >= 0}
+    # candidates are matched by TIME (the list the provider saw is stored with its answer), so re-measuring is safe
+    seen_t = (sem or {}).get("_candidates_t")
+    led_t = []
+    for x in (sem or {}).get("sfx_ledger", []):
+        k = x.get("candidate")
+        if isinstance(k, int) and k >= 0:
+            led_t.append((seen_t[k] if seen_t and k < len(seen_t) else (A.get("sfx", [])[k]["t"] if k < len(A.get("sfx", [])) else x.get("t")), x))
+    news = [x for x in (sem or {}).get("sfx_ledger", []) if not (isinstance(x.get("candidate"), int) and x["candidate"] >= 0)]
+    used_new = set()
     for k, s in enumerate(A.get("sfx", [])):
-        x = led.get(k)
+        x = next((y for tt_, y in led_t if tt_ is not None and abs(tt_ - s["t"]) <= 0.06), None)
+        if x is None:     # a "new" (heard / noted) effect within 0.3 s of a measured candidate IS that candidate
+            j = next((j for j, y in enumerate(news) if j not in used_new and isinstance(y.get("t"), (int, float)) and abs(y["t"] - s["t"]) <= 0.3), None)
+            if j is not None:
+                used_new.add(j); x = news[j]
         sl.append({"t": s["t"], "type_measured": s["type"], "type": (x or {}).get("type") or s["type"] + "?",
                    "vs_voice_db": s["vs_voice_db"], "jump_db": s["jump_db"], "centroid_hz": s["centroid_hz"],
                    "decay_s": s.get("decay_s"), "on_cut": s["on_cut"], "near_cut_s": s.get("near_cut_s"), "word": s.get("word"),
                    "punctuates": (x or {}).get("punctuates"), "src": tag if x else "measured heuristic"})
-    for x in (sem or {}).get("sfx_ledger", []):
-        if x.get("candidate", -1) < 0:
+    for j, x in enumerate(news):
+        if j not in used_new:
             sl.append({"t": x["t"], "type_measured": None, "type": x["type"], "vs_voice_db": None, "punctuates": x.get("punctuates"),
                        "on_cut": any(abs(x["t"] - r["t_in"]) <= 0.12 for r in rows[1:]), "src": f"{tag} (heard; instruments missed it)"})
     sl.sort(key=lambda z: z["t"])
-    real_sfx = [z for z in sl if z["type"] not in ("not-an-sfx",) and not str(z["type"]).startswith("diegetic")]
+    real_sfx = [z for z in sl if z["type"] not in ("not-an-sfx",) and not str(z["type"]).startswith(("diegetic", "music-loop", "music-hit", "music"))]
     anims = []
     for a in (sem or {}).get("animations", []):
         a = dict(a)
@@ -1185,7 +1304,11 @@ def ensure_local(v):
             ok = False
     if not ok:
         r = ra.analyse_local(v, False)
-        log(f"local {r.get('status')} {r.get('secs')}s {ra.rel(v)}")
+        log(f"local {r.get('status')} {r.get('secs')}s {ra.rel(v)} {r.get('errors') or ''}")
+        if r.get("status") == "partial":      # usually out of memory (mkl_malloc) while another job ran: one retry
+            import gc; gc.collect(); time.sleep(30)
+            r = ra.analyse_local(v, False)
+            log(f"local retry {r.get('status')} {ra.rel(v)} {r.get('errors') or ''}")
         return r.get("status") in ("ok", "cached", "duplicate", "partial")
     return True
 
@@ -1243,11 +1366,26 @@ def all_videos(first=QUEUE_FIRST):
     return list(dict.fromkeys(vids + rest))
 
 
-def queue(min_gap=12.0):
+def others_running():
+    """Other ref-deep.py / ref-analyze.py jobs (not this process): two Demucs+Whisper jobs at once fit in 16 GB,
+    three do not (mkl_malloc failures, 2026-12-09)."""
+    try:
+        out = subprocess.run(["powershell", "-NoProfile", "-c",
+                              "Get-CimInstance Win32_Process -Filter \"Name='python.exe'\" | ? { $_.CommandLine -match 'ref-(deep|analyze)[.]py' -and $_.CommandLine -notmatch '--report' } | % { $_.ProcessId }"],
+                             capture_output=True, text=True, timeout=60).stdout.split()
+        return [int(x) for x in out if x.isdigit() and int(x) != os.getpid()]
+    except Exception:
+        return []
+
+
+def queue(min_gap=12.0, wait_others=False):
+    while wait_others and others_running():
+        time.sleep(60)
     """Resumable: every layer is cached on disk. Gemini only while quota lasts; the local layers keep going
     meanwhile, and a second pass picks up the semantic fills once quota is back (sleeps until PT midnight)."""
     ra._init(False, 4, False, True)
     ra.WAIT_DISK = True
+    REDO_OLD[0] = True
     vids = all_videos()
     log(f"QUEUE START {len(vids)} videos")
     last = 0.0
@@ -1258,8 +1396,21 @@ def queue(min_gap=12.0):
             if fails.get(v, 0) >= 2:
                 continue
             od = out_dir_for(v)
-            if os.path.exists(os.path.join(od, "DEEP.json")) and (os.path.exists(os.path.join(od, "deep.gemini.json"))
-                                                                  or os.path.exists(os.path.join(od, "deep.claude-sheets.json"))):
+            dlj = os.path.join(od, "deep-local.json")
+            if os.path.exists(dlj):
+                try:
+                    if json.load(open(dlj, encoding="utf-8")).get("transition_rules") != TRANS_RULES:
+                        log(f"retransition {ra.rel(v)}: {retransition(v)}")
+                except Exception as e:
+                    log(f"retransition failed {ra.rel(v)}: {e!s:.120}")
+            gj = os.path.join(od, "deep.gemini.json")
+            fresh = False
+            if os.path.exists(gj):
+                try:
+                    fresh = json.load(open(gj, encoding="utf-8")).get("prompt_version", 1) >= PROMPT_VERSION
+                except Exception:
+                    fresh = False
+            if os.path.exists(os.path.join(od, "DEEP.json")) and (fresh or os.path.exists(os.path.join(od, "deep.claude-sheets.json"))):
                 continue
             while ra.free_gb() < ra.MIN_FREE_GB:
                 log(f"PAUSE disk {ra.free_gb():.1f} GB"); time.sleep(300)
@@ -1325,8 +1476,11 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--render", action="append", default=[])
     ap.add_argument("--queue", action="store_true")
+    ap.add_argument("--wait-others", action="store_true", help="--queue: start only when no other ref-deep/ref-analyze job runs")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--min-gap", type=float, default=12.0)
+    ap.add_argument("--retransition", action="store_true", help="re-run only the transition rules on the targets")
+    ap.add_argument("--request", action="store_true", help="(re)write deep-request.md for a claude-sheets answer")
     a = ap.parse_args()
     ra.low_priority()
     load_externals()
@@ -1334,11 +1488,11 @@ def main():
         status(); return
     if a.render:
         for d in a.render:
-            d = os.path.join(ROOT, d) if not os.path.isabs(d) else d
+            d = os.path.abspath(d) if os.path.isdir(d) else os.path.join(ROOT, d)
             merge(d); print("rendered", ra.rel(os.path.join(d, "DEEP.md")))
         return
     if a.queue:
-        queue(a.min_gap); return
+        queue(a.min_gap, a.wait_others); return
     vids = []
     for e in a.external:
         ref, path = e.split("=", 1)
@@ -1347,9 +1501,17 @@ def main():
     for t in a.target:
         p = os.path.join(REFS, t) if not os.path.exists(t) else t
         if os.path.isdir(p) and not ra.videos_under(p):
-            vids += [x for x in EXT if EXT[x] == os.path.basename(os.path.normpath(p))]
+            vids += [EXT_PATH[x] for x in EXT if EXT[x] == os.path.basename(os.path.normpath(p))]
         else:
             vids += ra.videos_under(p)
+    if a.request:
+        for v in dict.fromkeys(vids):
+            print(ra.rel(claude_request(v)))
+        return
+    if a.retransition:
+        for v in dict.fromkeys(vids):
+            print(ra.rel(v), retransition(v))
+        return
     ra._init(a.force, 4, False, True)
     for v in dict.fromkeys(vids):
         t0 = time.time()

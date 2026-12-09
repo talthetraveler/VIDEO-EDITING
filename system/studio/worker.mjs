@@ -242,7 +242,7 @@ export function initWorker({ store, ROOT, SYS, PROJ, HERE, DATA = HERE, renderOn
   async function localStep(job, ctx, name, isDone, fn) {
     const s = stepRec(job, name);
     if (isDone && isDone()) { if (s.status !== "done") { s.status = "done"; s.note = s.note || "output already there"; } ctx.saveNow(); return; }
-    s.status = "running"; s.startedAt = Date.now(); job.step = name; ctx.saveNow();
+    s.status = "running"; s.startedAt = Date.now(); delete s.error; job.step = name; ctx.saveNow();   // a resumed step drops its old error
     try { const note = await fn(); s.status = "done"; if (note) s.note = String(note).slice(0, 300); }
     catch (e) { s.status = "failed"; s.error = String(e.message || e); throw e; }
     finally { s.endedAt = Date.now(); ctx.saveNow(); }
@@ -486,18 +486,22 @@ Then write ${out} :
         }
       } else if (!existsSync(P(slug, "src"))) return "no footage - skipped";
       const args = fio ? ["tools/footage-index.py", fio.folder, "--slug", slug, "--list", fio.list] : ["tools/footage-index.py", `projects/${slug}/src`, "--slug", slug];
-      let cached = 0;
+      let cached = 0, transcribed = 0;
       const { code, out } = await ctx.heavy(() => { intake.prog(job, ctx, 0, "index: transcribing"); return intake.runLines(job, ctx, "python", args, (l) => {
         if (/\] phase all/.test(l)) intake.prog(job, ctx, 50, "index: shots, words and moments");
         const m = l.match(/\] \[(asr )?(\d+)\/(\d+)\]/); if (!m) return;
-        if (/asr cached/.test(l)) cached++;
+        // phase "all" says "asr cached" for every clip, including the ones phase "asr" transcribed a minute ago:
+        // only the difference was really reused from an earlier run
+        if (m[1]) transcribed++; else if (/asr cached/.test(l)) cached++;
         const f = +m[2] / Math.max(1, +m[3]);
         intake.prog(job, ctx, m[1] ? 50 * f : 50 + 50 * f, m[1] ? `index: transcribing ${m[2]}/${m[3]}` : `index: ${m[2]}/${m[3]} clips`);
       }); });
       job.subProgress = null; ctx.save();
+      if (job._cancel) throw new Error("cancelled");              // a cancelled index must stop the job, not skip to the plan
       recordCost({ slug, jobId: job.id, step: "index", provider: "local", kind: "index", usd: 0, sec: Math.round((Date.now() - t0) / 1000) });
       const done = (String(out).match(/DONE \d+\/\d+ ok[^\r\n]*/) || [""])[0];
-      return code === 0 ? `index built${cached ? ` (${cached} clip(s) straight from the per-clip cache)` : ""}${done ? " - " + done.slice(0, 140) : ""}` : `footage-index exited ${code} - continuing without it`;
+      const reused = Math.max(0, cached - transcribed);
+      return code === 0 ? `index built${reused ? ` (${reused} clip(s) reused from the per-clip cache, ${transcribed} transcribed now)` : ""}${done ? " - " + done.slice(0, 140) : ""}` : `footage-index exited ${code} - continuing without it`;
     });
     // 4. mode
     let mode = (brief.mode || "auto").toLowerCase();
