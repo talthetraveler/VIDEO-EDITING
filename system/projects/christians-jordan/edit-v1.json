@@ -1,0 +1,331 @@
+{
+ "_brief": "Christians at the Jordan - Allen University team baptised at Yardenit. Review V1, NAS-explainer format. Built 2026-12-09 by the story-editor agent. Host = the woman to camera (not Tal); Tal asks the interview questions. No Druze-village, Jerusalem or basketball-game footage exists in the 96 clips, so those script lines are not used.",
+ "format": "nas-explainer",
+ "layout": "vertical",
+ "grade": false,
+ "autoFrame": false,
+ "captionStyle": "tal",
+ "captionFix": {
+  "anti-Semitism": "antisemitism",
+  "Anti-Semitism": "antisemitism"
+ },
+ "out": "CHRISTIANS_JORDAN_V1_RAW.mp4",
+ "beats": [
+  [
+   "f425b55b-5ada-41d8-8427-bc55c2247426",
+   0.96,
+   6.42,
+   0.5,
+   "HOOK (IMG_0875): host to camera with the whole team standing in white in the Jordan behind her - the most surprising picture of the shoot and the whole premise in one line",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "1839842d-a81c-4c48-8686-eb0f0297f7f1",
+   20.55,
+   23.66,
+   0.5,
+   "PAYOFF 1b (IMG_0867): the dunk itself, camera already zoomed in - under and up with the water streaming; no words, the sound of the river carries it",
+   null,
+   {
+    "exact": true,
+    "nocue": true,
+    "nocap": true
+   }
+  ],
+  [
+   "8da2401f-1212-49ee-97ed-440f4907b8a5",
+   0.96,
+   3.5,
+   0.5,
+   "REACTION (IMG_0864): 'How was it?' / 'It was good.' - the half-second smile after the dunk; out before the camera swings away at 3.5",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "1a08d016-65fe-4254-8ab8-9879e9621c1a",
+   0.5,
+   2.65,
+   0.5,
+   "BACKSTORY open (VO IMG_0909 0.60-2.75, host reading off her phone): 'These students came from Allen University' - a baptism in the river (IMG_0870); lower third ALLEN UNIVERSITY / South Carolina lands on 'Allen'",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 0.6
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "1576e566-b4a3-4e11-b295-9b80d0dfe9cd",
+   0.3,
+   3.5,
+   0.5,
+   "BACKSTORY (VO 2.75-5.95): 'in South Carolina, a black college founded in 1870' - the whole team praying in a circle in the river (IMG_0874); FOUNDED 1870 slams on '1870'",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 2.75
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "a67edca6-53c2-4839-bdb8-1432a19cd9dc",
+   0.1,
+   3.15,
+   0.5,
+   "BACKSTORY (VO 5.95-9.00): 'Just five years after slavery ended in America' - the 1870 slam lands on the cut; the team praying in robes underneath",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 5.95
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "d4805500-ade3-4a21-949e-7daac890b342",
+   0.2,
+   1.96,
+   0.5,
+   "BACKSTORY (VO 9.00-10.76): 'Back then, black Americans' - a player wading out to the pastor (IMG_0865)",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 9.0
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "787b1fb0-6d4b-4cff-a198-dd135ae3b452",
+   0.2,
+   1.84,
+   0.5,
+   "BACKSTORY (VO 10.76-12.40): 'were denied an equal education,' - players climbing out at the steps (IMG_0879). (0873 dropped: same posed group as 0874, seen 3x)",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 10.76
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "a72b5794-8882-45f2-9e54-9d783f9e6d12",
+   0.2,
+   2.0,
+   0.5,
+   "BACKSTORY close (VO 12.40-14.20): 'so they built their own college' - the players praying in robes, close (IMG_0868; 0895 was swapped out: same man and place as beat 15, and the crop hid ALLEN UNIVERSITY)",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 12.4
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "4db72d33-39d3-424e-b0b2-50172ef03384",
+   4.0,
+   8.26,
+   0.5,
+   "BRIDGE (VO 21.49-25.75): 'and now these students played their first game outside America' - POV fist-bumps as they walk out of the river; 'against a professional team right here' cut so the host's line lands next",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "5c7c6ed1-b881-4229-a5ae-d720842c67d4",
+     "at": 21.49
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "f8742381-8c4e-413e-9a26-6f8c6b01a1b0",
+   0.57,
+   2.35,
+   0.5,
+   "BRIDGE payoff (IMG_0911, take 2/3 - arms wide, clean): 'Right here in Israel!'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "4db72d33-39d3-424e-b0b2-50172ef03384",
+   26.83,
+   28.5,
+   0.5,
+   "PROOF (IMG_0878): a player in the water says it himself - 'it's our first time playing internationally' - pays off 'first game outside America'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "fabd858e-a1fc-4d31-b686-3e38f1140730",
+   0.52,
+   3.05,
+   0.5,
+   "TURN (IMG_0915, take 2/2 - cleaner than 0914): 'But they didn't just come here to play basketball.'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "46b21bac-a79a-4b5b-9b44-b4064c6f9877",
+   8.42,
+   15.95,
+   0.5,
+   "TURN proof (IMG_0896): the reason in their own mouth - 'to fight racism and antisemitism, to show that we're all rooted together in love and peace' (INSTEAD of the host's 0921 line: a fact about a person is said by that person)",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+   49.4,
+   56.55,
+   0.5,
+   "MYTH (IMG_0887): Tal's question, one unit with the answer that follows - 'they think it's not safe for Christians... what was it like being out here?'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "85f5dfe9-051c-49e6-8fd6-3e9aad25110a",
+   0.2,
+   1.5,
+   0.5,
+   "ANSWER part 1 (audio IMG_0887 68.29-69.59) 'Even my parents,' - cutaway to two robed people embracing (IMG_0853): his own shot is an Israeli flag filling the frame, then trees; 0870 was the same hug as beat 7",
+   null,
+   {
+    "exact": true,
+    "audio": {
+     "id": "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+     "at": 68.29
+    },
+    "nocap": true
+   }
+  ],
+  [
+   "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+   70.55,
+   73.45,
+   0.5,
+   "ANSWER part 2 (IMG_0887): 'they were scared for me to come down here.' - the 1.3 s pause after 'parents' removed",
+   null,
+   {
+    "exact": true,
+    "nocap": true
+   }
+  ],
+  [
+   "c6d11359-0fdd-40a1-abb0-663bd16b6318",
+   0.3,
+   1.93,
+   0.5,
+   "ANSWER payoff a (audio IMG_0887 80.72-82.35): 'I called my mom last night.' - cutaway to a player from behind, looking at the river (IMG_0861): his own shot has an Israeli flag beside him until 81.8 s (the 1.3x pull-out did not keep it out)",
+   null,
+   {
+    "nocap": true,
+    "exact": true,
+    "audio": {
+     "id": "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+     "at": 80.72
+    }
+   }
+  ],
+  [
+   "4c4f4c4e-0206-4bc5-9637-32a5b7f7a695",
+   82.35,
+   91.7,
+   0.5,
+   "ANSWER payoff b (IMG_0887): 'I told her how amazing and beautiful everything is, to learn about the history, to see how the history went, and to understand it all.' - on his face, flag gone; runs to the first real sentence end (selfreview: 'is' and 'history,' were both mid-sentence)",
+   null,
+   {
+    "nocap": true,
+    "exact": true
+   }
+  ],
+  [
+   "7578b700-2a26-42a8-a8aa-81a0b9c4a29a",
+   0.26,
+   4.45,
+   0.5,
+   "THESIS (IMG_0938, take 3/3 - cleanest of 0933/0935/0938): 'Because sometimes the best way to fight hate is simply by meeting each other.'",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "2e45bc03-2596-4ba7-b6a8-5fa92df8f3cb",
+   26.9,
+   37.45,
+   0.5,
+   "ENDING (IMG_0889, one continuous take): 'Hate is going viral. We got to make kindness go viral, man.' over Tal grinning -> Tal puts his arm round Nakwan, both laughing (30.7-31.9) -> 'What's your name?' / 'My name's Tal.' / 'Nice to meet you.' -> camera turns to Nakwan's face. The thesis ('the best way to fight hate is simply by meeting each other') happening on screen; ends on 'Yes, sir.', nobody speaks after",
+   null,
+   {
+    "exact": true,
+    "nocap": true
+   }
+  ]
+ ],
+ "inserts": [
+  {
+   "at": {
+    "beat": 4,
+    "word": "Allen"
+   },
+   "lead": 0.1,
+   "kind": "lower-third",
+   "props": {
+    "name": "Allen University",
+    "role": "South Carolina, USA"
+   },
+   "why": "names the place on the word (nas TOP LESSON 5) without a full-screen card. Replaces map-flyto: for the USA the component's bbox spans the antimeridian (Aleutians), so the fly opens on a tiny world in black - blackdetect measured 0.77 s black, a hard QA fail"
+  },
+  {
+   "at": {
+    "beat": 5,
+    "word": "1870"
+   },
+   "lead": 0.0,
+   "kind": "kinetic-headline",
+   "props": {
+    "text": "FOUNDED 1870",
+    "gold": [
+     "1870"
+    ]
+   },
+   "why": "the number gets its own beat (recipe 3); a year, so not big-number (that formats it 1,870)"
+  }
+ ],
+ "_autoFrame": "false: every source is already 9:16 portrait; the face crop (1.55x) cut the team in the river out of the hook",
+ "capSize": 52,
+ "capY": 0.633,
+ "_captionStyle": "tal (Arial Bold, sentence case, thin dark outline), NOT the recipe's 'nvidia': measured on the V1 render, 33 of 74 captions (45%) sat on white-ish background (mean luma >165 in the caption band, median 156) - the white robes. nvidia has a faint shadow only (dark 0.45, no outline): white on white. y kept at the recipe's 0.633 (also clears the lower third). NOTE: captionStyle/capSize/capY are in build-edit's cfgSig - changing them invalidates --reuse.",
+ "_cut_for_length": "V1 dropped, for a V2: the pastor's formula 'In the name of the Father, the Son, and the Holy Spirit' (IMG_0867 10.99-14.40) and 'Like home, you know. / I felt safe in that water.' (IMG_0887 40.45-42.05 + 43.58-45.85 over IMG_0862)"
+}
