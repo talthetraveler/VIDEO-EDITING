@@ -601,7 +601,8 @@ def render_comp(s, out):
                             L["_br"], L["_bkey"] = r, key
                         c.putalpha(ImageChops.multiply(c.split()[3], L["_br"]))
                 ent = L.get("enter", "cut")
-                ee = _ease(f, 6)
+                q_ = min(1.0, f / 10)                # V4: smoothstep over 10 frames (V3's 6-frame cubic jumped most of the way on frame 1)
+                ee = q_ * q_ * (3 - 2 * q_)
                 if ent == "slide-l":
                     x -= int(760 * (1 - ee))
                 elif ent == "slide-r":

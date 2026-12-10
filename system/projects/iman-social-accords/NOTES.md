@@ -168,3 +168,46 @@ Specs: `broll.json` = V3 (V2 kept as `broll-v2.json`), `edit.json` = V3 (V2 kept
 qa-gate PASS (0 hard): -14.6 LUFS, -1.8 dBTP, 0 black frames, logo found (0.948), no duplicates. min-shot: every shot
 >= 1.2 s except the 1 s outro. selfreview: no boundary problems. caption sync (soft): 78 captions, 81 % on-words, 4 over
 silence. Frame sheets looked at: `_review/IMAN_V3_frames_0.jpg`, `_review/IMAN_V3_frames_1.jpg` (2 fps, whole film).
+
+---
+# V4 — Tal's notes on V3 (2026-12-10)
+
+Deliverables (V1-V3 kept): `IMAN_V4_REVIEW.mp4`, `IMAN_V4_REVIEW_chat.mp4`, `.qa.json/.qa.jpg`; frame sheets in
+`_review/IMAN_V4_frames_*.jpg`. Specs: V3 kept as `broll-v3.json`, `edit-v3.json`, `tools/*-v3.py`; matte windows V3 times kept
+as `A:/.../matte/windows-v3.json`.
+
+## Glitches found and their causes (measured on the rendered files, then fixed at the cause)
+| # | where (V3) | what Tal heard / saw | cause | fix |
+|---|---|---|---|---|
+| 1 | 2.6 s, "whipped 74 times" | "the word cut out" | the beat-1 out-point came from a WhisperX word end that had COLLAPSED ("74 times." squeezed into 0.5 s); the source has 530 ms more speech (2.81-3.71) in the "pause" the edit removed. Re-transcription of the render heard "whipped seventy-" | `tools/boundaries.py` measures every removed gap for speech energy; beat 1 now ends at 3.88 |
+| 2 | 46 s, "280 years of prison" | "two hundred 80 years" | same: 1040 ms of speech (50.02-51.43) cut; render heard "two hundred and some". The counter-tick SFX of the big number also ran over it | beat 13 ends at 51.66; no tick SFX on big numbers; 280 YEARS held over the whole phrase |
+| 3 | whole film | lip-sync and joins | build-edit encodes every beat's audio to AAC separately and concatenates: the voice drifted +21 ms -> -168 ms against the picture across the film (cross-correlation vs the source), a hard drop-out at 9.19 and clicks at joins | `tools/aroll.py`: the A-roll in ONE ffmpeg graph from the source, frame-exact trims, 8 ms fades only at real cuts; drift now +5 ms constant at every beat checked |
+| 4 | 12.7 and 14.55 s, RFE/RL article | "on prescriptions, there's a glitch" | each page started with a 6-frame scale drop-in, and the second part of the SAME article cut in with its own drop-in: a jump; plus the drift above | pages start still; the two parts of the article are joined by a vertical whip (reads as a scroll) |
+| 5 | 9.2 s (V3 QA) and 11.05 | small | beat-4 tail clipped 70 ms of "12." | beat 4 ends at 11.40 |
+| 6 | 65.8 s | small | beat 18 started 30 ms into "Singing" | starts at 65.62 |
+| 7 | 16.3 s etc. | "No one's ..." | cut-out entrances slid in over 6 frames with a cubic ease: most of the move happened on frame 1 (a jerk), and slide-ins left 2-4 frames of empty backdrop at 71.2, 82.6, 92.9 | cut-outs now cut in (c07 rises in on purpose, smoothstep over 10 frames) |
+| - | 17.3, 69.9 s etc. | (qa-gate soft "clicks") | measured: the same transients are in the SOURCE at the same words ("prescriptions", "sick") - consonants / mic, not edits | left as recorded |
+
+Word check on the V4 A-roll (Groq on the render vs the source words): all 292 words heard, including "seventy-four
+times" and "two hundred and eighty years of prison". selfreview still flags beats 1 and 13 ("silence after the last
+word") because it reads the same collapsed WhisperX word ends: the energy measurement and the re-transcription both show
+speech there. Not a defect; the instrument is wrong on these two (LESSONS 53).
+
+## Tal's notes -> what changed
+1. Glitches: the table above; swept the whole film (every removed gap, every join's sync, a 15 fps strip across every
+   cut, every qa-gate click attributed).
+2. "I'm a Christian from Iran. Just put a cross ... we don't even need a background": his real footage, no cut-out, no
+   backdrop; a simple gold cross pops in beside his head; the serif title stays.
+3. "We don't need the shot there of all the people leaving": the walking cut-outs are gone; "After being tortured, he
+   found out his life was in danger, so he had to" is on his face; "escape Iran with his family" = the paper map and the
+   dashed route only.
+4. "We don't need the name withheld": tag removed; the face stays pixelated + blurred, AI ILLUSTRATION label kept.
+5. "Because the regime goes [after anyone] - show his face": the Evin card is gone, his face carries the line.
+6. "Two hundred 80 years": glitch 2 above.
+7. "That face looks weird in a little circle": no circles anywhere. On "It's not just Iran" he rises in as a cut-out at
+   the bottom of the paper world map; the three circle portraits on "use our voice" are taped square prints.
+8. "In the Nigeria ... show an article": two real AP articles as taped prints on paper, key line in gold:
+   "Survivors of Nigeria's Plateau attacks say soldiers failed to help as gunmen killed dozens" (9 Dec 2026, the photo of a
+   wounded victim left out) and "Gunmen abduct over 150 worshippers from 3 churches in Nigeria" (19 Jan 2026). The Reuters
+   link (13 Nov 2026) is blocked to headless browsers ("Access is temporarily restricted") - not used.
+Also: flag pops carry no name label (no text at the top while captions run); film is 94.3 s (+3.4 s of restored speech).

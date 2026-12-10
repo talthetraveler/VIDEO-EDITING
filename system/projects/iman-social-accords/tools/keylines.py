@@ -15,6 +15,10 @@ KL = [(2.75, 0, 2, "HER CRIME?", False),
       (60.60, 2, 4, "SHOULDN'T BE A CRIME.", False),
       (62.38, 3, 5, "SHOULD NOT BE A CRIME.", False),
       (89.59, 3, 2, "FOR GOOD.", True)]
+import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+if os.environ.get("KL_REMAP"):            # V4: the KL times above are V3 film times
+    from remap import remap as _R
+    KL = [(_R(t0), ns, nb, big, gold) for t0, ns, nb, big, gold in KL]
 excl, out = set(), []
 for t0, ns, nb, big, gold in KL:
     i = min(range(len(fw)), key=lambda k: abs(fw[k]["t"] - t0))

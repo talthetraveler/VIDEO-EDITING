@@ -8,14 +8,14 @@
  "capWords": 3,
  "capY": 0.68,
  "captionFix": {},
- "out": "IMAN_V3_BROLL_RAW.mp4",
+ "out": "IMAN_V4_BROLL_RAW.mp4",
  "beats": [
   [
    "local-eb9dbf333715d631",
    0.18,
-   2.8,
+   3.88,
    0.5,
-   "HOOK: 'In Iran, a woman was just whipped 74 times.' - his strongest line is already the first line; tight frame for intensity",
+   "HOOK: 'In Iran, a woman was just whipped 74 times.' - his strongest line is already the first line; tight frame for intensity [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -70,9 +70,9 @@
   [
    "local-eb9dbf333715d631",
    7.62,
-   11.05,
+   11.4,
    0.5,
-   "'In Afghanistan, girls are banned from school at age 12.' - second country, second injustice",
+   "'In Afghanistan, girls are banned from school at age 12.' - second country, second injustice [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -89,9 +89,9 @@
   [
    "local-eb9dbf333715d631",
    11.5,
-   14.98,
+   15.0,
    0.5,
-   "'And now, women's names are being stripped away from them.'",
+   "'And now, women's names are being stripped away from them.' [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -184,9 +184,9 @@
   [
    "local-eb9dbf333715d631",
    29.82,
-   34.62,
+   34.63,
    0.5,
-   "'After being tortured, he found out his life was in danger, so he had to escape Iran with his family.'",
+   "'After being tortured, he found out his life was in danger, so he had to escape Iran with his family.' [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -202,10 +202,10 @@
   ],
   [
    "local-eb9dbf333715d631",
-   34.64,
+   34.63,
    41.5,
    0.5,
-   "'I can't even show his face or say his name, because the regime goes after anyone who speaks out against them and their families.'",
+   "'I can't even show his face or say his name, because the regime goes after anyone who speaks out against them and their families.' [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -241,9 +241,9 @@
   [
    "local-eb9dbf333715d631",
    45.08,
-   49.95,
+   51.66,
    0.5,
-   "'Last year, 250 Christians in Iran were sentenced to a collective 280 years of prison.' (number graphics: Article18 2026 report)",
+   "'Last year, 250 Christians in Iran were sentenced to a collective 280 years of prison.' (number graphics: Article18 2026 report) [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -335,10 +335,10 @@
   ],
   [
    "local-eb9dbf333715d631",
-   65.82,
+   65.62,
    67.24,
    0.5,
-   "THESIS 1 'Singing shouldn't be a crime.' - callback to the hook",
+   "THESIS 1 'Singing shouldn't be a crime.' - callback to the hook [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -431,9 +431,9 @@
   [
    "local-eb9dbf333715d631",
    84.44,
-   94.52,
+   94.54,
    0.5,
-   "'I joined the Social Accords and they're holding a competition for this. They want us to use our voice for positivity because right now there are a lot of loud, evil voices.'",
+   "'I joined the Social Accords and they're holding a competition for this. They want us to use our voice for positivity because right now there are a lot of loud, evil voices.' [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -449,10 +449,10 @@
   ],
   [
    "local-eb9dbf333715d631",
-   94.56,
+   94.54,
    96.7,
    0.5,
-   "'Social media shapes what we believe.'",
+   "'Social media shapes what we believe.' [V4 boundary fix: measured speech in the removed gap]",
    null,
    {
     "exact": true,
@@ -486,7 +486,7 @@
    }
   ]
  ],
- "arollOut": "IMAN_V1_RAW.mp4",
+ "arollOut": "IMAN_V4_RAW.mp4",
  "_pipeline": "build-edit (out=arollOut: set 'out' back to IMAN_V1_RAW.mp4 before re-running build-edit) -> tools/render-seg.py broll.json -> tools/broll-comp.py broll.json (writes IMAN_V1_BROLL_RAW.mp4) -> apply-inserts.mjs -> phrase-captions.py -> stamp-logo.py",
  "inserts": [
   {
@@ -495,14 +495,15 @@
     "word": "whipped"
    },
    "kind": "big-number",
-   "dur": 1.15,
+   "dur": 2.1,
    "props": {
     "value": 74,
     "label": "lashes"
    },
    "anchorY": 1290,
    "avoidFace": false,
-   "why": "the hook's number lands on 'whipped' with the whip crack (BBC/NYT/CNN 23-24 Nov 2026: 74 lashes)"
+   "why": "the hook's number lands on 'whipped' with the whip crack (BBC/NYT/CNN 23-24 Nov 2026: 74 lashes) - held over the whole 'seventy-four times' (V4: the words are no longer clipped)",
+   "sfx": false
   },
   {
    "at": {
@@ -554,13 +555,14 @@
     "word": "collective"
    },
    "kind": "big-number",
-   "dur": 1.3,
+   "dur": 2.6,
    "props": {
     "value": 280,
     "suffix": " YEARS",
     "label": "prison sentences, 2025"
    },
-   "why": "'a collective 280 years of prison' - Article18 2026: combined sentences 280 years"
+   "why": "'a collective 280 years of prison' - Article18 2026: combined sentences 280 years - held over 'two hundred and eighty years of prison' (V4)",
+   "sfx": false
   },
   {
    "at": {
@@ -571,7 +573,8 @@
    "props": {
     "country": "Nigeria",
     "x": 0.5,
-    "y": 0.36
+    "y": 0.26,
+    "label": false
    },
    "why": "a country named gets its flag"
   },
@@ -585,19 +588,21 @@
     "country": "Myanmar",
     "x": 0.5,
     "y": 0.3,
-    "size": 260
+    "size": 260,
+    "label": false
    },
    "why": "flag on the word",
    "dur": 1.1
   },
   {
-   "at": 54.72,
+   "at": 57.853,
    "kind": "flag-pop",
    "props": {
     "country": "Sudan",
     "x": 0.5,
     "y": 0.3,
-    "size": 260
+    "size": 260,
+    "label": false
    },
    "why": "flag on the word",
    "lead": 0.0

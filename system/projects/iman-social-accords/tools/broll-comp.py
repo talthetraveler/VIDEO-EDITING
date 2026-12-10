@@ -134,6 +134,18 @@ for tc in spec.get("paperwipes", []):
     fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{max(0, tc - 0.22):.3f}/TB[pw{k}]")
     fc.append(f"{cur}[pw{k}]overlay=0:0:eof_action=pass:format=auto[v{k}]"); cur = f"[v{k}]"; k += 1
 
+# ---- V4: stickers (Tal on V3: "just put a cross") - a PNG that pops in beside him on his real footage
+for j, st in enumerate(spec.get("stickers", [])):
+    im = Image.open(st["src"]).convert("RGBA")
+    kk = st["w"] / im.width
+    fp = os.path.join(SEG, f"_sticker{j}.png")
+    im.resize((int(im.width * kk), int(im.height * kk)), Image.LANCZOS).save(fp)
+    inputs += ["-loop", "1", "-t", f"{st['t1'] - st['t'] + 0.5:.2f}", "-i", fp]
+    fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d=0.12:alpha=1,setpts=PTS-STARTPTS+{st['t']:.3f}/TB[st{k}]")
+    fc.append(f"{cur}[st{k}]overlay=x={st['x']}-w/2:y='{st['y']}-h/2+60*max(0,1-(t-{st['t']:.3f})/0.15)':enable='between(t,{st['t']:.3f},{st['t1']:.3f})'[v{k}]")
+    cur = f"[v{k}]"; k += 1
+    ledger.setdefault("stickers", []).append(st)
+
 leak = os.path.join(SEG, "_leak.mov")
 make_leak(leak)
 for tc in spec.get("leaks", []):
