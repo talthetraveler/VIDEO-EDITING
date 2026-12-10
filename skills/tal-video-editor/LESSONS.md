@@ -5534,3 +5534,20 @@ with an ETA measured from the real work (beat lines and growing files, never a t
 watcher that turns a round's new notes into one revision. DELIVERY.md "Studio review loop" has the rules.
 **Rule:** whatever Tal can see in the video - words, the cut, the order - he can change himself from the phone, and the
 change shows up as a new review without a second step.
+
+### 2026-12-10 - A Frame.io link Tal hands over as a REFERENCE: watch the smallest proxy, never download the original
+Tal sent two f.io share links as references (his "chirstian americans v4" and Montana's "Human Right v3"), and both
+ORIGINALS were downloaded (172 MB and 346 MB) by clicking Download -> Original in Chrome. Tal: *"You should download it
+probably in the lowest res preview, whatever it is."* The share's Download menu lists proxies (MP4 H.264 360x640 is
+about 17-25 MB). Shares from his other workspace are NOT reachable through our Frame.io API (404 on the file id),
+so Chrome is the route. Drive links are fast because `system/bin/rclone/rclone.exe backend copyid gdrive: <id> <dir>/`
+pulls straight from the Drive API.
+**Rule:** a reference = Download -> the smallest Proxy, saved straight into `assets/references/<name>/`. Fetch the
+original only for footage that is going into a cut.
+
+### 2026-12-10 - Christians V1 "wasn't good": his own v4 is the target, NAS Daily style
+V1 measured 14.9 cuts/min, median shot 2.9 s, a face talking 52% of the time, no music, 2 graphics. Tal handed over his
+v4 (`assets/references/christians-v4-tal/`) - *"way more exciting, everything. It's like my NAS daily style"* - and
+asked for V2 in NAS Daily style, better than v4, with Montana's 3 notes applied (logo at the start and the end; hold on
+the people longer at the open). **Rule:** a story cut with a host defaults to NAS energy (about 22 cuts/min, a music
+bed, a graphic on every number) unless he asks for slow.
