@@ -8,7 +8,7 @@
  "capWords": 3,
  "capY": 0.68,
  "captionFix": {},
- "out": "IMAN_V2_BROLL_RAW.mp4",
+ "out": "IMAN_V3_BROLL_RAW.mp4",
  "beats": [
   [
    "local-eb9dbf333715d631",
@@ -503,32 +503,6 @@
    "anchorY": 1290,
    "avoidFace": false,
    "why": "the hook's number lands on 'whipped' with the whip crack (BBC/NYT/CNN 23-24 Nov 2026: 74 lashes)"
-  },
-  {
-   "at": {
-    "beat": 4,
-    "word": "Afghanistan"
-   },
-   "kind": "map-flyto",
-   "dur": 2.2,
-   "props": {
-    "country": "Afghanistan"
-   },
-   "why": "a place gets a map with its name (nas TOP LESSON 5)"
-  },
-  {
-   "at": {
-    "beat": 8,
-    "word": "I'm"
-   },
-   "kind": "lower-third",
-   "dur": 2.5,
-   "props": {
-    "name": "Iman",
-    "role": "Christian from Iran"
-   },
-   "why": "who is telling us this (name from the file name Iman.socialaccords.mp4 - unverified spelling)",
-   "nocap": true
   },
   {
    "at": {

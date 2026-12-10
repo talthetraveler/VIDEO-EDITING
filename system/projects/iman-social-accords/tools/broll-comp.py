@@ -87,6 +87,53 @@ for s in spec["segs"]:
     ledger["segments"].append({"id": s["id"], "t": t0, "t1": t1, "used": True, "src": s.get("src") or s.get("ai"), "why": s.get("why", "")})
     k += 1
 
+# ---- V3: colour grade (Tal 2026-12-10: "NAS-daily look": S-curve contrast, saturation ~1.2, slightly warm), on the
+# pictures only: key lines, titles and captions are laid on after it so the type stays pure white / gold.
+if spec.get("grade"):
+    fc.append(f"{cur}{spec['grade']}[vgr]"); cur = "[vgr]"
+# ---- V3: whip pans on punch-ins - a real directional blur on the composited frames around the cut
+for n_, wv in enumerate(spec.get("whips", [])):
+    fc.append(f"{cur}dblur=angle={wv.get('angle', 0)}:radius={wv.get('radius', 70)}:enable='between(t,{wv['t'] - 0.08:.3f},{wv['t'] + 0.07:.3f})'[wh{n_}]")
+    cur = f"[wh{n_}]"
+# ---- V3: white flash (2-3 frames up, ~8 down) on chapter turns (Alliance reel)
+for n_, tc in enumerate(spec.get("flashes", [])):
+    inputs += ["-f", "lavfi", "-t", "0.45", "-i", "color=c=white:s=1080x1920:r=30"]
+    fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d=0.08:alpha=1,fade=t=out:st=0.1:d=0.3:alpha=1,setpts=PTS-STARTPTS+{max(0, tc - 0.08):.3f}/TB[fl{k}]")
+    fc.append(f"{cur}[fl{k}]overlay=0:0:eof_action=pass:format=auto[v{k}]"); cur = f"[v{k}]"; k += 1
+# ---- V3: paper wipe - a torn parchment sheet sweeps across and hides the cut
+def make_paperwipe(f, n=14):
+    if os.path.exists(f):
+        return
+    tmp = f + "_frames"; os.makedirs(tmp, exist_ok=True)
+    import random
+    rnd = random.Random(4)
+    paper = Image.open("A:/CLAUDE WORK/studio-data/iman-broll/bg/parchment.png").convert("RGB").resize((1500, 1920))
+    m = Image.new("L", (1500, 1920), 0)
+    pts = [(60 + rnd.randint(-40, 40), y) for y in range(0, 1921, 40)] + [(1440 + rnd.randint(-40, 40), y) for y in range(1920, -1, -40)]
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    sheet = paper.convert("RGBA"); sheet.putalpha(m)
+    shadow = Image.new("RGBA", (1560, 1920), (0, 0, 0, 0)); shadow.paste((0, 0, 0, 110), (30, 0), m.filter(ImageFilter.GaussianBlur(18)))
+    for i in range(n):
+        a = i / (n - 1)
+        a = a * a * (3 - 2 * a)
+        x = int(-1560 + a * (1080 + 1560))
+        fr = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+        fr.alpha_composite(shadow, (x, 0)) if 0 <= x + 1560 and x < 1080 else None
+        tmpc = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+        tmpc.paste(sheet, (x, 0), sheet)
+        fr.alpha_composite(tmpc)
+        fr.save(os.path.join(tmp, f"{i:03d}.png"))
+    r = sh([FFX, "-v", "error", "-y", "-framerate", "30", "-i", os.path.join(tmp, "%03d.png"), "-c:v", "png", "-pix_fmt", "rgba", f])
+    if r.returncode:
+        raise SystemExit(r.stderr[-800:])
+wipe = os.path.join(SEG, "_paperwipe.mov")
+if spec.get("paperwipes"):
+    make_paperwipe(wipe)
+for tc in spec.get("paperwipes", []):
+    inputs += ["-i", wipe]
+    fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{max(0, tc - 0.22):.3f}/TB[pw{k}]")
+    fc.append(f"{cur}[pw{k}]overlay=0:0:eof_action=pass:format=auto[v{k}]"); cur = f"[v{k}]"; k += 1
+
 leak = os.path.join(SEG, "_leak.mov")
 make_leak(leak)
 for tc in spec.get("leaks", []):
@@ -135,6 +182,49 @@ for j, kl in enumerate(spec.get("keylines", [])):
     fc.append(f"{cur}[{k}:v]overlay=x=(W-w)/2:y={y2}:enable='between(t,{kl['bt']:.3f},{kl['t1']:.3f})'[v{k}]")
     cur = f"[v{k}]"; k += 1
     ledger.setdefault("keylines", []).append(kl)
+# ---- V3: serif chapter titles at the TOP (Alliance: italic serif line + bold sans line, gold key words). The caption
+# band is kept empty while a title shows (Tal: never a top text AND a bottom caption): the windows go to titles.json and
+# the chain adds them to inserts.resolved.json as nocap windows before phrase-captions runs.
+fti = ImageFont.truetype("C:/Windows/Fonts/georgiai.ttf", 70)
+ftb = ImageFont.truetype(FD + "Montserrat.ttf", 104)
+try:
+    ftb.set_variation_by_name("ExtraBold")
+except Exception:
+    pass
+def title_png(small, big, gold, path):
+    gold = {g.lower() for g in gold}
+    words = big.split()
+    while sum(ftb.getlength(w + " ") for w in words) > 960 and ftb.size > 60:
+        globals()["ftb"] = ImageFont.truetype(FD + "Montserrat.ttf", ftb.size - 6)
+        try: ftb.set_variation_by_name("ExtraBold")
+        except Exception: pass
+    wb = int(sum(ftb.getlength(w + " ") for w in words)); ws = int(fti.getlength(small)) if small else 0
+    Wd, Hd = max(wb, ws) + 80, 260
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    shd = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d2 = ImageDraw.Draw(shd)
+    d = ImageDraw.Draw(im)
+    y_small, y_big = 10, 92 if small else 40
+    for dd, off, col in ((d2, 6, (0, 0, 0, 170)), (d, 0, None)):
+        if small:
+            dd.text(((Wd - ws) / 2 + off, y_small + off), small, font=fti, fill=col or (255, 255, 255, 255))
+        x = (Wd - wb) / 2
+        for w in words:
+            c = col or ((250, 204, 39, 255) if w.strip(".,!?").lower() in gold else (255, 255, 255, 255))
+            dd.text((x + off, y_big + off), w, font=ftb, fill=c, stroke_width=0 if col else 2, stroke_fill=(0, 0, 0, 200))
+            x += ftb.getlength(w + " ")
+    shd = shd.filter(ImageFilter.GaussianBlur(10))
+    out_ = Image.alpha_composite(shd, im); out_.save(path)
+    return Wd, Hd
+for j, ti in enumerate(spec.get("titles", [])):
+    fpng = os.path.join(SEG, f"_title{j}.png")
+    wt, ht = title_png(ti.get("small", ""), ti["big"], ti.get("gold", []), fpng)
+    inputs += ["-loop", "1", "-t", f"{ti['t1'] - ti['t'] + 0.5:.2f}", "-i", fpng]
+    # slides down 40 px and fades in over 0.2 s
+    fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d=0.18:alpha=1,setpts=PTS-STARTPTS+{ti['t']:.3f}/TB[ti{k}]")
+    fc.append(f"{cur}[ti{k}]overlay=x=(W-w)/2:y='{ti.get('y', 300)}-40*max(0,1-(t-{ti['t']:.3f})/0.2)':enable='between(t,{ti['t']:.3f},{ti['t1']:.3f})'[v{k}]")
+    cur = f"[v{k}]"; k += 1
+    ledger.setdefault("titles", []).append({**ti})
+json.dump(spec.get("titles", []), open(os.path.join(P, "titles.json"), "w"), indent=1)
 fc.append(f"{cur}format=yuv420p[vout]")
 
 # ---------------------------------------------------------------- audio: voice + SFX + ducked music

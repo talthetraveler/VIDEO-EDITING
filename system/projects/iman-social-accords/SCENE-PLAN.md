@@ -4,34 +4,40 @@ Film times. Words = what he says inside the window (WhisperX-aligned). B-roll an
 
 | film | on screen | source | words | why |
 |---|---|---|---|---|
-|   0.00-  1.52 | B-roll c01-hook (comp) | AI  | In Iran, a woman was just | HOOK 'In Iran,' - Iman cut out on the violet gradient, a print of the Azadi Tower behind his shoulder (Alliance opening device) |
+|   0.00-  1.52 | B-roll c01-hook (comp) | AI  | In Iran, a woman was just | HOOK 'In Iran, a woman was just' - Iman cut out on the right third, an Azadi Tower print taped behind his shoulder; serif title at the top |
+|   0.10-  1.50 | TITLE (top, captions off) | titles.json | In Iran, a woman was just |  |
 |   1.52-  3.52 | B-roll s01-card-parastoo (card) | bbc_parastoo.png | whipped 74 times. Her crime? | 'whipped 74 times' - the woman herself, Parastoo Ahmadi (BBC photo of her concert), as a tilted print; the 74 lands under it (AI lash room dropped: credits); 'Her crime?' lands on her print |
 |   1.53-  2.68 | INSERT big-number (overlay, nocap) | {"value": 74, "label": "lashes"} | whipped 74 times. | the hook's number lands on 'whipped' with the whip crack (BBC/NYT/CNN 23-24 Nov 2026: 74 lashes) |
-|   3.52-  6.02 | B-roll s02-concert (video) | oYcaDHEnhbU_40.mp4 | Singing without covering her hair. In | 'Singing without covering her hair' - her own concert video (Karvansara Concert, Dec 2024): the performance she was flogged for (Tal's link 1) |
-|   5.97-  8.17 | INSERT map-flyto (full, nocap) | {"country": "Afghanistan"} | Afghanistan, girls are banned from school | a place gets a map with its name (nas TOP LESSON 5) |
-|   8.04-  9.20 | B-roll s04-schoolyard (video) | schoolyard.mp4 | at age 12. | 'banned from school at age 12' - Afghan schoolgirls in white headscarves in a schoolyard |
+|   3.52-  4.80 | B-roll s02-concert (video) | oYcaDHEnhbU_40.mp4 | Singing without covering | 'Singing without covering her hair' - her own concert video (Karvansara Concert, Dec 2024): the performance she was flogged for (Tal's link 1) |
+|   4.80-  6.02 | B-roll s02b-concert (video) | oYcaDHEnhbU_40.mp4 | her hair. In | 'covering her hair.' - the concert, the wide stage (a second angle; whips into the Afghanistan collage) |
+|   6.02-  9.20 | B-roll cA-afghan (comp) | AI  | Afghanistan, girls are banned from school at age 12. | 'In Afghanistan, girls are banned from school at age 12.' - paper collage: Afghanistan on the map, the schoolgirls (FRANCE 24) as a taped video print, a yellow AGE 12 stamp on '12' |
+|   6.05-  6.88 | TITLE (top, captions off) | titles.json | Afghanistan, |  |
 |   9.20- 11.10 | B-roll s05-rferl-head (page) | rferl_bibi.png | And now, women's names | 'women's names are being stripped away' - RFE/RL #MyNameIsNotBibi report (3 Dec 2026) |
 |  11.10- 12.70 | B-roll s06-kstreet (video) | k_street.mp4 | are being stripped away from them. | 'stripped away from them' - women in full cover walking away down a Kabul street |
 |  12.70- 14.55 | B-roll s07-rferl-hosp (page) | rferl_bibi.png | Hospitals have been ordered to stop using | 'Hospitals have been ordered to stop using them' - the same report's sentence on Balkh hospitals (it also records the Taliban denial) |
 |  14.55- 16.30 | B-roll s08-rferl-presc (page) | rferl_bibi.png | them, even on prescriptions. | 'even on prescriptions' - the report's line that doctors use 'bibi' instead of women's names on prescriptions |
-|  16.30- 19.17 | B-roll c03-noone (comp) | AI  | And almost no one is talking about this. | 'And almost no one is talking about this.' - cut-out on newsprint made of the stories' own headlines, faded |
-|  19.17- 21.45 | B-roll c04-christian (comp) | AI  | I'm a Christian from Iran, and my own | 'I'm a Christian from Iran' - cut-out with a Tehran church print behind his shoulder |
-|  19.26- 21.76 | INSERT lower-third (bottom, nocap) | {"name": "Iman", "role": "Christian from Iran"} | I'm a Christian from Iran, and my own uncle | who is telling us this (name from the file name Iman.socialaccords.mp4 - unverified spelling) |
+|  16.30- 17.70 | B-roll c03a-noone (comp) | AI  | And almost no | 'And almost no one' - big chest-up on newsprint, slides in |
+|  17.70- 19.17 | B-roll c03b-noone (comp) | AI  | one is talking about this. | 'is talking about this.' - whip to a smaller pose, right third, the faded headlines around him |
+|  19.17- 21.45 | B-roll c04-christian (comp) | AI  | I'm a Christian from Iran, and my own | 'I'm a Christian from Iran' - left third, a taped Tehran church print behind his shoulder; serif title carries the identity (lower third dropped) |
+|  19.20- 20.85 | TITLE (top, captions off) | titles.json | I'm a Christian from Iran, |  |
 |  21.45- 24.25 | B-roll s09-uncle (ai) | AI ai02-uncle-cell | uncle was lashed 50 times by his | 'my own uncle was lashed 50 times' - AI (Tal-approved): his back in a cell, implied, nothing graphic |
 |  22.72- 24.12 | INSERT kinetic-headline (overlay, nocap) | {"text": "50 LASHES", "gold": ["50"]} | 50 times by | his uncle's number, said by him (not independently verifiable) |
 |  24.25- 26.55 | B-roll s10-protest (video) | tehran_protest1.webm | government for peacefully protesting. | 'for peacefully protesting' - real street protest in Tehran, Sept 2022 (illustrative: not his uncle's protest) |
-|  26.55- 27.85 | B-roll c05-tortured (comp) | AI  | After being tortured, he found | 'After being tortured,' - cut-out on the night gradient, nothing shown |
+|  26.55- 27.85 | B-roll c05-tortured (comp) | AI  | After being tortured, he found | 'After being tortured,' - small, alone on the night gradient |
 |  27.85- 31.40 | B-roll c05b-escape (comp) | AI  | out that his life was in danger, so he had to escape Iran with his family. | 'his life was in danger, so he had to escape Iran with his family' - a paper-collage scene: Iran on the map, the dashed route out, real people walking with their suitcases cut out of the FRANCE 24 border footage (no footage exists of his family) |
 |  31.40- 34.05 | B-roll s13-noface (ai) | AI ai05-no-face | I can't even show his face or say his name, | 'I can't even show his face or say his name' - a stand-in family snapshot (AI) with the face pixelated and NAME WITHHELD (Dr Jonna V6 device) |
 |  34.05- 35.40 | B-roll s14-evin (card) | evin.jpg | because the regime goes after | 'the regime goes after' - Evin prison, where Iran holds political prisoners and Christians |
-|  35.40- 38.21 | B-roll s15-protest2 (video) | tehran_protest2.webm | anyone who speaks out against them and their families. | 'anyone who speaks out against them and their families' - protesters in Tehran, 2022 |
-|  38.21- 41.34 | B-roll c06-regime (comp) | AI  | I know that this regime won't stop at protesters and women. | 'this regime won't stop at protesters and women' - cut-out with a print of the 2022 Tehran protests behind him |
+|  35.40- 36.75 | B-roll s15-protest2 (video) | tehran_protest2.webm | anyone who speaks out against | 'anyone who speaks out against them and their families' - protesters in Tehran, 2022 |
+|  36.75- 38.21 | B-roll s15b-protest (video) | tehran_protest1.webm | them and their families. | 'and their families.' - the 2022 Tehran protest, a later part of the clip |
+|  38.21- 39.70 | B-roll c06a-regime (comp) | AI  | I know that this regime won't | 'I know that this regime' - left third, a taped protest print right |
+|  39.70- 41.34 | B-roll c06b-regime (comp) | AI  | stop at protesters and women. | 'won't stop at protesters and women.' - whip/punch to big chest-up |
 |  41.30- 43.92 | INSERT custom (full, nocap) | bar chart (custom HyperFrames) | Last year, 250 Christians in Iran | a graph of the real numbers: 139 -> 254 Christians arrested (Article18 2026 report) |
 |  43.90- 46.07 | B-roll s17-evin2 (image) | evin.jpg | were sentenced to a collective 280 years of prison. | '280 years of prison' - the 280 YEARS number lands over a different part of the Evin photo (a picture appears once: zoomed elsewhere) |
 |  44.84- 46.15 | INSERT big-number (overlay, nocap) | {"value": 280, "suffix": " YEARS", "label": "prison sentences, 2025"} | a collective 280 years of prison. | 'a collective 280 years of prison' - Article18 2026: combined sentences 280 years |
 |  46.07- 47.45 | B-roll s18-a18 (page) | a18_report.png | Some of them for just | 'Some of them' - the Article18 report on Christians in Iran (the source of the 280 years) |
 |  47.45- 49.11 | B-roll s18b-bible (video) | IuRB7_1ctgQ.mp4 | giving someone a Bible. | 'for just giving someone a Bible' - hands turning the pages of a Bible (CBN News, 'Something Unexpected Is Happening to Christianity Inside Iran', Tal's link 3) |
 |  49.11- 50.40 | B-roll c07-notjust (comp) | AI  | And it's not just Iran. | 'And it's not just Iran.' - a paper world map with the four countries of the next lines in red; Iman speaking inside a circle portrait under it (Alliance circle device) |
+|  49.20- 50.40 | TITLE (top, captions off) | titles.json | And it's not just Iran. |  |
 |  50.40- 51.95 | B-roll c19-vigil (comp) | AI  | In Nigeria, Christians are being | 'In Nigeria, Christians' - the Nigerian church vigil as a framed video window on the night gradient (Alliance device) |
 |  50.50- 52.30 | INSERT flag-pop (overlay) | {"country": "Nigeria", "x": 0.5, "y": 0.36} | Nigeria, Christians are being slaughtered | a country named gets its flag |
 |  51.95- 53.40 | B-roll s20-church (card) | i6HPekduvw8.mp4 | slaughtered for their faith. | 'being slaughtered for their faith' - a church in Kaduna State after the January 2026 attack: overturned chairs, nobody left (Reuters, Tal's link 4). Aftermath only - played inside a framed print on paper |
@@ -39,25 +45,28 @@ Film times. Words = what he says inside the window (WhisperX-aligned). B-roll an
 |  53.58- 54.68 | INSERT flag-pop (overlay) | {"country": "Myanmar", "x": 0.5, "y": 0.3, "size": 260} | Myanmar and Sudan, | flag on the word |
 |  54.70- 56.87 | B-roll s22-sudan-walk (video) | sudan_chad.webm | they're being driven out of their villages. | 'and Sudan, they're being driven out of their villages' - a crowded camp of Sudanese refugees in eastern Chad (VOA, 2023), one continuous shot |
 |  54.72- 56.52 | INSERT flag-pop (overlay) | {"country": "Sudan", "x": 0.5, "y": 0.3, "size": 260} | they're being driven out of their villages. | flag on the word |
-|  56.87- 59.05 | B-roll c08-silent (comp) | AI  | And the world is silent. | 'And the world is silent.' - cut-out alone on the night gradient; the music has stopped |
+|  56.87- 59.05 | B-roll c08-silent (comp) | AI  | And the world is silent. | 'And the world is silent.' - alone on the night gradient, a slow push from small to big |
 |  59.05- 60.45 | B-roll s24-sing (video) | oYcaDHEnhbU_40.mp4 | Singing shouldn't be a crime. | THESIS 1 'Singing' - callback: her concert again, the wide stage shot (a different picture from the hook's close-up) |
 |  60.45- 62.30 | B-roll s25-faith (video) | nigeria_vigil.webm | Your faith shouldn't be a crime. | THESIS 2 'Your faith shouldn't be a crime.' - people worshipping (the vigil, a later part) |
 |  62.30- 63.95 | B-roll s26-name (video) | burqa_stand.mp4 | Your own name | THESIS 3 'Your own name' - an Afghan woman in a burqa: no face, no name |
-|  63.95- 65.58 | B-roll c09-crime (comp) | AI  | should not be a crime. | THESIS 3 'should not be a crime.' - cut-out on magenta (echoes 'Her crime?') |
+|  63.95- 65.58 | B-roll c09-crime (comp) | AI  | should not be a crime. | THESIS 3 'should not be a crime.' - left third on magenta |
 |  65.58- 67.90 | B-roll s21b-hate (video) | EGQybfQUL-Y_typing.mp4 | I'm so sick of the hate spreading in our world. | 'the hate spreading in our world' - hands typing on a laptop in the dark (CBC report on online hate) |
-|  67.90- 70.52 | B-roll c10-challenge (comp) | AI  | And if you are too, I have a challenge for you. | 'And if you are too, I have a challenge for you.' - cut-out on violet under THE CHALLENGE |
+|  67.90- 69.30 | B-roll c10a-challenge (comp) | AI  | And if you are too, | 'And if you are too,' - right third, slides in |
+|  69.30- 70.52 | B-roll c10b-challenge (comp) | AI  | I have a challenge for you. | 'I have a challenge for you.' - whip/punch to big under THE CHALLENGE |
 |  69.53- 70.93 | INSERT kinetic-headline (overlay, nocap) | {"text": "THE CHALLENGE", "gold": ["CHALLENGE"]} | a challenge for you. I want | the turn of the film: from the problem to what we do |
 |  70.52- 72.10 | B-roll s27-handshake (video) | POV_MALAWI_RAW.mp4 | I want you to make a video | 'make a video that reminds us of our humanity' - Tal's own Social Accords reel: his hand meeting a Muslim man from Malawi |
 |  72.10- 73.95 | B-roll s28-nakwan (video) | 2e45bc03-2596-4ba7-b6a8-5fa92df8f3cb.mp4 | that reminds us of our humanity. | 'reminds us of our humanity' - Tal (Jewish) and a Christian basketball player at the Jordan, side by side |
 |  73.95- 75.60 | B-roll s29-walk (video) | POV_MALAWI_RAW.mp4 | Go stand up for someone | 'Go stand up for someone with a different faith' - Tal and the Muslim man walking arm in arm |
 |  75.60- 77.26 | B-roll s30-embrace (video) | 85f5dfe9-051c-49e6-8fd6-3e9aad25110a.mp4 | with a different faith than your own. | 'than your own' - an embrace at the Jordan (Christians at the Jordan shoot) |
-|  77.26- 79.30 | B-roll s31-sa-join (page) | socialaccords.png | I joined the Social Accords and they're holding a | 'I joined the Social Accords' - their real site, 'Join the creator network' |
-|  79.30- 83.00 | B-roll c11-voice (comp) | AI  | competition for this. They want us to use our voice for positivity | 'a competition ... use our voice for positivity' - circle portraits of voices from Tal's films and Parastoo (who sang) pop in around him (Alliance circle device) |
+|  77.26- 79.30 | B-roll cSA-scrapbook (comp) | AI  | I joined the Social Accords and they're holding a | 'I joined the Social Accords and they're holding a competition' - a scrapbook page: the Social Accords mark and two taped prints from Tal's own films; serif title at the top |
+|  77.30- 79.00 | TITLE (top, captions off) | titles.json | I joined the Social Accords and they're holding |  |
+|  79.30- 81.10 | B-roll c11a-voice (comp) | AI  | competition for this. They want | 'a competition for this. They want us' - left third, three circle portraits pop in on the right (voices from Tal's films + Parastoo) |
+|  81.10- 83.00 | B-roll c11b-voice (comp) | AI  | us to use our voice for positivity | 'to use our voice for positivity' - punch to big under USE OUR VOICE |
 |  81.49- 82.99 | INSERT kinetic-headline (overlay, nocap) | {"text": "USE OUR VOICE", "gold": ["VOICE"]} | use our voice for positivity | his words, in big: breaks a 6 s hold on his face |
 |  83.00- 85.25 | B-roll s32-hate2 (video) | EGQybfQUL-Y_typing.mp4 | because right now there are a lot of | 'right now there are a lot of' - a figure at a laptop in the dark, into the glitch on 'loud, evil voices' |
 |  85.25- 87.33 | B-roll s33-glitch (glitch) | IMAN_V1_RAW.mp4 | loud, evil voices. | 'loud, evil voices' - his own face breaks up for two seconds: the noise he is talking about |
 |  87.33- 89.47 | B-roll s34-sa-slogan (page) | socialaccords.png | Social media shapes what we believe. | 'Social media shapes what we believe' - it is literally the Social Accords' own headline |
-|  89.47- 90.93 | B-roll c12-good (comp) | AI  | Let's use it for good. | END 'Let's use it for good.' - on his face, cut out on magenta, FOR GOOD in gold |
+|  89.47- 90.93 | B-roll c12-good (comp) | AI  | Let's use it for good. | END 'Let's use it for good.' - right third on magenta, FOR GOOD in gold |
 |  90.93- 91.19 | A-ROLL Iman to camera (jump cut 1.0x / 1.15x) |  |  |  |
 
 ## A-roll beats (edit.json)

@@ -1,0 +1,151 @@
+{
+ "slug": "nazareth-did-you-know",
+ "format": "nas-explainer",
+ "voice": {
+  "char_budget": 3000
+ },
+ "rows": [
+  {
+   "id": "v01",
+   "speaker": "tal",
+   "line": "Welcome to Nazareth, Israel. The city where Jesus grew up.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v02",
+   "speaker": "tal",
+   "line": "According to Christian tradition, right here, the angel Gabriel told Mary she would give birth to Jesus. And today, one of the biggest churches in the Middle East stands over that spot.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v03",
+   "speaker": "tal",
+   "line": "Jesus was Jewish. Christians believe he is the Son of God. And Muslims believe he is one of the greatest prophets. They call him Isa.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v04",
+   "speaker": "tal",
+   "line": "And Mary? She's the only woman mentioned by name in the Quran. There's even a whole chapter named after her.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v05",
+   "speaker": "tal",
+   "line": "Today, about 70% of the people here are Muslim, and 30% are Christian. Same streets. Same markets. Same city.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v06",
+   "speaker": "tal",
+   "line": "And it's not just Nazareth. All around Israel, you can find this.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v07",
+   "speaker": "tal",
+   "line": "All over Israel, the lights are going up. In Haifa, Jewish and Arab neighbors throw one festival for all their holidays. And in Jerusalem, the city gives out free Christmas trees to its Christian families.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v08",
+   "speaker": "tal",
+   "line": "But the biggest party is right here. This year, Nazareth lit a Christmas tree 35 meters tall... right in the middle of Hanukkah.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v09",
+   "speaker": "tal",
+   "line": "On Christmas Eve, a parade marches through the streets... and the whole city lights up. Tens of thousands of Israelis come to celebrate.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "v10",
+   "speaker": "tal",
+   "line": "Christians. Muslims. Jews. In the city where Jesus grew up, everyone is invited to Christmas.",
+   "hear": {
+    "source": "tal_voice"
+   }
+  },
+  {
+   "id": "a01",
+   "speaker": "tal",
+   "line": "Did you know that in one of the holiest cities in the world for Christians, most of the people living there are Muslims?",
+   "hear": {
+    "source": "C0474 (2nd half)"
+   }
+  },
+  {
+   "id": "a02",
+   "speaker": "paul",
+   "line": "I am a Christian. My neighbors, they are Muslim. We are sitting together. I have friends Muslim, Jewish, Christian. We're living in peace. Really, peace.",
+   "hear": {
+    "source": "C0345 0:30-1:00"
+   }
+  },
+  {
+   "id": "a03",
+   "speaker": "tal",
+   "line": "And now Christmas is coming up, so something incredible is happening.",
+   "hear": {
+    "source": "C0476 (middle)"
+   }
+  },
+  {
+   "id": "a04",
+   "speaker": "tal",
+   "line": "Social media will never show you this side of Israel.",
+   "hear": {
+    "source": "C0478"
+   }
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Nazareth ~70% Muslim / 30% Christian",
+   "status": "commonly cited (CBS ~69/31); not re-checked this turn"
+  },
+  {
+   "claim": "Basilica of the Annunciation = one of the biggest churches in the Middle East",
+   "status": "widely stated; ok as 'one of'"
+  },
+  {
+   "claim": "Mary = only woman named in the Quran; Surah Maryam",
+   "status": "true"
+  },
+  {
+   "claim": "Jerusalem gives free Christmas trees to Christian families (2026)",
+   "status": "annual for ~25 years (JPost/JNS); latest coverage Dec 2024 and APT video Dec 2025; 2026 not confirmed yet"
+  },
+  {
+   "claim": "Nazareth tree 35 m, lit during Hanukkah 2026",
+   "status": "35 m per Jerusalem Post travel piece (2026 season, date not on page); tree lit, LSNTV video 2026-12-03"
+  },
+  {
+   "claim": "Christmas Eve fireworks in Nazareth 2026",
+   "status": "UNVERIFIED for 2026 (only a 2012 video) -> line changed to 'the whole city lights up' per Tal's script note"
+  },
+  {
+   "claim": "Tens of thousands of Israelis at the parade",
+   "status": "UNVERIFIED (one link says 80,000)"
+  }
+ ]
+}

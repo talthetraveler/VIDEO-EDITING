@@ -123,3 +123,48 @@ Device by device:
 | transitions | 4 white flashes into warm leaks, 1 upward wipe | 4 warm leaks | no white-flash punch, no wipe |
 | pace | 34.7 / min, 1.2 s | 29.0 / min, 1.87 s | slower: the hard 1.2 s gate + longer cut-out holds |
 | bed | loud (2.9 dB under voice) | ~8 dB under | quieter by choice (Tal's "well below dialogue") |
+
+---
+# V3 — "I need to fix up the Iman video": V2 taken the full way into the Alliance look (2026-12-10)
+
+Deliverables (V1 and V2 kept untouched): `IMAN_V3_REVIEW.mp4`, `IMAN_V3_REVIEW_chat.mp4`, `.qa.json` / `.qa.jpg`.
+Specs: `broll.json` = V3 (V2 kept as `broll-v2.json`), `edit.json` = V3 (V2 kept as `edit-v2.json`). Tools changed:
+`render-seg.py` (V2 copy kept as `render-seg-v2.py`), `broll-comp.py` (V2 copy `broll-comp-v2.py`).
+
+## What changed from V2
+- **Poses vary** (never the same centred chest-up twice in a row): right third, left third, small and alone, big
+  chest-up punch, circle; he slides or pops in. Placement by eye line (`facey`), with the cut at his chest faded.
+  Long talking stretches are split into two poses with a whip between them (17.70, 39.70, 69.30, 81.10).
+- **Prints get torn edges, masking tape and paper grain** (`_paperize`), everywhere a photo or video is framed.
+- **4 collage scenes** (V2 had 2): Afghanistan (map + taped schoolyard video print + a yellow AGE 12 stamp on "12",
+  replaces the map fly-to + full-bleed schoolyard), the escape route, the red world map with Iman in a circle, and a
+  Social Accords scrapbook page (the mark + two taped prints from Tal's films; replaces the website page).
+- **Transitions:** white flash into a warm leak at 4 chapter turns (16.30, 41.30, 59.05, 70.52), a torn-paper wipe at 3
+  (6.02, 49.11, 77.26), real directional-blur whips on 7 cuts; each with its SFX (flash pop / paper flip / short whoosh)
+  at the house level, voice LUFS - 7 dB minus the cue's loudest 50 ms.
+- **Serif chapter titles at the top** (Georgia italic small line + Montserrat ExtraBold line, gold #FACC27 key words):
+  "In Iran, / a woman was just", "In / Afghanistan,", "I'm a / Christian from Iran", "And it's not just / Iran.",
+  "I joined / the Social Accords". Each is the words he says at that moment; the captions are OFF while a title shows
+  (Tal's rule: never top + bottom text). The IMAN lower third is gone (the title carries the identity).
+- **Colour grade** (Tal today: NAS-daily look): S-curve `curves=0/0 .25/.21 .5/.5 .75/.81 1/1`, saturation 1.2, slightly
+  warm (`colorbalance rm +.035 bm -.035, rh +.02 bh -.02`), on the pictures only (type, captions, logo laid on after).
+- **Music under every second:** the first bed now fades out over 1.4 s into the second, which starts at 58.30; the boom
+  on "silent" stays.
+- Kept: the uncle's AI face pixelated + blurred with NAME WITHHELD and an AI ILLUSTRATION label, logo top right, 1 s gold
+  outro, -14 LUFS, every fact caveat above.
+
+## Still weaker than the Alliance reel
+1. **The cut-outs are video of a seated talking head.** Alliance cuts out still photos in varied, full-body poses with
+   props; Iman is always chest-up holding a microphone, and his chest fades out (his frame ends there).
+2. **Collages are simpler** - flat maps, prints, one stamp, walking figures. No illustrated props (Alliance's sun, graves,
+   armchair, floating book) and no cut-out objects.
+3. **Gradients have ink blooms and grain but no watercolour leaves.**
+4. **Pace:** 33.0 cuts/min, median 1.63 s (Alliance 34.7 / 1.20 s; V2 was 29.0 / 1.87 s) - the hard 1.2 s gate keeps the
+   median up.
+5. **The bed** sits ~8 dB under the voice (Tal: "well below dialogue"); Alliance's is 2.9 dB under.
+6. **The SA mark on the scrapbook page** has white "THE SOCIAL" letters that are faint on parchment.
+
+## V3 QA (rendered file)
+qa-gate PASS (0 hard): -14.6 LUFS, -1.8 dBTP, 0 black frames, logo found (0.948), no duplicates. min-shot: every shot
+>= 1.2 s except the 1 s outro. selfreview: no boundary problems. caption sync (soft): 78 captions, 81 % on-words, 4 over
+silence. Frame sheets looked at: `_review/IMAN_V3_frames_0.jpg`, `_review/IMAN_V3_frames_1.jpg` (2 fps, whole film).

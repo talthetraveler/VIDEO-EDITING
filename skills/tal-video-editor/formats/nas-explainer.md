@@ -19,6 +19,7 @@ Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here
 13. After a one-word caption build, compare the cue count with the word count. — L4601
 14. A host-led story cut runs at HIS NAS pace: ~21 cuts/min, median shot ~2.4 s, a music bed under every second, a big key word on every headline noun/number (Christians v4, 2026-12-10). V1 at 15/min with no bed was rejected. — LESSONS 2026-12-10
 15. Hold the hook's strongest picture >= 3 s before the first cutaway (Montana on v4: "see them a bit more before you move away so fast"). — LESSONS 2026-12-10
+16. A text claim shows the text ("named in the Quran" = the verse on screen, name in gold); B-roll never opens on a sign/poster; captions pop word by word; SFX on every B-roll cut and list beat; NAS cuts DO get a grade; an interview gets punch-ins every sentence. — LESSONS 2026-12-10 Nazareth
 
 
 

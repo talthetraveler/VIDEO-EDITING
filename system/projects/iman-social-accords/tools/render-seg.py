@@ -101,7 +101,7 @@ def render_page(s, out):
                 d.rectangle([x0, y0, x0 + (r["w"] + 12) * a, y0 + r["h"] + 6], fill=yellow)
         fr = ImageChops.multiply(fr, hl)
         # the drop-in: 1.10 -> 1.0 over 6 frames (ease-out), then the slow push z0 -> z1
-        if f < 6:
+        if f < 6 and s.get("dropin", True):
             zz = 1.10 - 0.10 * (1 - (1 - f / 6) ** 3)
         else:
             zz = z0 + (z1 - z0) * (f - 6) / max(1, n - 7)
@@ -181,6 +181,8 @@ def _card_image(s):
     mask = Image.new("L", card.size, 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=14, fill=255)
     card.putalpha(mask)
+    if s.get("torn") or s.get("tape"):
+        card = _paperize(card, s.get("seed", 5), s.get("torn", False), s.get("tape", False))
     return card
 
 
@@ -356,7 +358,52 @@ def _ease(f, n):
     return 1 - (1 - a) ** 3
 
 
-def _print(im, circle=False, border=16):
+def _paperize(card, seed=3, torn=True, tape=True):
+    """V3 finish (Alliance reel): a ragged torn edge, paper grain on the white border, and 1-2 strips of masking tape."""
+    import random
+    from PIL import ImageFilter
+    rnd = random.Random(seed)
+    w, h = card.size
+    if torn:
+        m = Image.new("L", (w, h), 0)
+        pts = []
+        step = 9
+        for x in range(0, w + step, step):
+            pts.append((min(x, w), rnd.randint(0, 7)))
+        for y in range(0, h + step, step):
+            pts.append((w - rnd.randint(0, 7), min(y, h)))
+        for x in range(w, -step, -step):
+            pts.append((max(x, 0), h - rnd.randint(0, 7)))
+        for y in range(h, -step, -step):
+            pts.append((rnd.randint(0, 7), max(y, 0)))
+        ImageDraw.Draw(m).polygon(pts, fill=255)
+        card.putalpha(ImageChops.multiply(card.split()[3], m))
+    g = Image.effect_noise((w, h), 28).convert("L").point(lambda v: 236 + (v - 128) // 12)
+    border = Image.merge("RGB", (g, g, g.point(lambda v: v - 8)))
+    inner = card.convert("RGB")
+    # grain only where the card is near-white (the border), the photo stays clean
+    wm = inner.convert("L").point(lambda v: 255 if v > 238 else 0).filter(ImageFilter.GaussianBlur(1))
+    inner = Image.composite(border, inner, wm)
+    out = inner.convert("RGBA")
+    out.putalpha(card.split()[3])
+    if tape:
+        for k in range(rnd.choice((1, 2))):
+            tw, th = int(w * 0.32), 52
+            t = Image.new("RGBA", (tw, th), (236, 226, 196, 175))
+            td = ImageDraw.Draw(t)
+            for x in range(0, tw, 6):
+                td.line([(x, 0), (x, 3 + rnd.randint(0, 3))], fill=(0, 0, 0, 0))
+                td.line([(x, th - 1), (x, th - 4 - rnd.randint(0, 3))], fill=(0, 0, 0, 0))
+            t = t.rotate(rnd.choice((-1, 1)) * rnd.uniform(28, 40), expand=True, resample=Image.BICUBIC)
+            cx = int(w * (0.08 if k == 0 else 0.92))
+            big = Image.new("RGBA", (w + t.width, h + t.height), (0, 0, 0, 0))
+            big.alpha_composite(out, (t.width // 2, t.height // 2))
+            big.alpha_composite(t, (cx, 0))
+            out = big
+    return out
+
+
+def _print(im, circle=False, border=16, torn=False, tape=False, seed=3):
     """A photo as a print (white border, rounded, shadow) or a circle portrait (white ring)."""
     im = im.convert("RGB")
     if circle:
@@ -374,6 +421,8 @@ def _print(im, circle=False, border=16):
     m = Image.new("L", card.size, 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=12, fill=255)
     card.putalpha(m)
+    if torn or tape:
+        card = _paperize(card, seed, torn, tape)
     return _shadowed(card)
 
 
@@ -455,13 +504,24 @@ def render_comp(s, out):
         elif t == "photo" and L.get("video"):
             vw, vh = probe(L["src"])
             readers[i] = RGBAReader(L["src"], L.get("ss", 0), n + 2, alpha=False)
+        elif t == "png":
+            im = Image.open(L["src"]).convert("RGBA")
+            k = L["w"] / im.width
+            statics[i] = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+        elif t == "stamp":
+            f = _font("SourceSerif4.ttf", L.get("size", 64), "Bold")
+            tw = int(f.getlength(L["text"])) + 60
+            st_ = Image.new("RGBA", (tw, int(L.get("size", 64) * 1.55)), (0, 0, 0, 0))
+            ImageDraw.Draw(st_).rectangle([0, 0, st_.width - 1, st_.height - 1], fill=tuple(L.get("fill", (250, 204, 39, 255))))
+            ImageDraw.Draw(st_).text((30, int(L.get("size", 64) * 0.18)), L["text"], font=f, fill=(18, 14, 10, 255))
+            statics[i] = _shadowed(st_)
         elif t == "photo":
             im = Image.open(L["src"]).convert("RGB")
             if L.get("crop"):
                 im = im.crop(tuple(int(v) for v in L["crop"]))
             k = L["w"] / im.width
             im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
-            statics[i] = _print(im, L.get("circle", False))
+            statics[i] = _print(im, L.get("circle", False), torn=L.get("torn", False), tape=L.get("tape", False), seed=i + 3)
     p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", out],
                          stdin=subprocess.PIPE)
@@ -526,6 +586,32 @@ def render_comp(s, out):
                     c.putalpha(ImageChops.multiply(c.split()[3], L["_ramp"]))
                 x = int(L.get("cx", 540) - c.width / 2)
                 y = int(L.get("bottom", 1920) - c.height)
+                if "facey" in L:                     # place him by his eye line (eyes ~0.37 of the frame), fade the cut at his chest
+                    y = int(L["facey"] - 0.37 * c.height)
+                    if y + c.height > H - 2:
+                        pass
+                    else:
+                        key = ("_bramp", c.size)
+                        if L.get("_bkey") != key:
+                            r = Image.new("L", c.size, 255)
+                            rd = ImageDraw.Draw(r)
+                            fh = L.get("fadeb", 260)
+                            for yy in range(fh):
+                                rd.line([(0, c.height - 1 - yy), (c.width, c.height - 1 - yy)], fill=int(255 * (yy / fh) ** 1.5))
+                            L["_br"], L["_bkey"] = r, key
+                        c.putalpha(ImageChops.multiply(c.split()[3], L["_br"]))
+                ent = L.get("enter", "cut")
+                ee = _ease(f, 6)
+                if ent == "slide-l":
+                    x -= int(760 * (1 - ee))
+                elif ent == "slide-r":
+                    x += int(760 * (1 - ee))
+                elif ent == "rise":
+                    y += int(420 * (1 - ee))
+                elif ent == "pop" and ee < 1:
+                    q = 0.75 + 0.25 * ee
+                    c = c.resize((max(2, int(c.width * q)), max(2, int(c.height * q))), Image.BILINEAR)
+                    x += int(c.width * (1 - q) / (2 * q)); y += int(c.height * (1 - q) / q)
                 fr.alpha_composite(c, (x, y))
             elif t == "figure":
                 im = readers[i].next()
@@ -541,14 +627,15 @@ def render_comp(s, out):
                 x = int(L["x0"] + (L["x1"] - L["x0"]) * a - c.width / 2)
                 y = int(L["y"] - c.height)
                 fr.alpha_composite(c, (x, y))
-            elif t == "photo":
+            elif t in ("photo", "png", "stamp"):
                 if L.get("video"):
                     raw = readers[i].next()
                     im = raw.copy()
                     if L.get("crop"):
                         im = im.crop(tuple(int(v) for v in L["crop"]))
                     k = L["w"] / im.width
-                    card = _print(im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR), L.get("circle", False))
+                    card = _print(im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR), L.get("circle", False),
+                                  torn=L.get("torn", False), tape=L.get("tape", False), seed=i + 3)
                 else:
                     card = statics[i]
                 ent = L.get("enter", "drop")

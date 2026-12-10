@@ -21,6 +21,9 @@ for s in b["segs"]:
     rows.append((s["t"], s["t1"], f"B-roll {s['id']} ({s['kind']}{'' if have else ', NOT IN THIS RENDER - AI pending'})",
                  os.path.basename(src) if "/" in src or "\\" in src else src, s.get("why", "")))
 for w in wins:
+    if w["i"] >= len(e["inserts"]):      # V3 serif chapter titles (titles.json), not inserts
+        rows.append((w["at"], w["to"], "TITLE (top, captions off)", "titles.json", ""))
+        continue
     ins = e["inserts"][w["i"]]
     rows.append((w["at"], w["to"], f"INSERT {w['kind']} ({w['layout']}{', nocap' if w['nocap'] else ''})",
                  json.dumps(ins.get("props", {}), ensure_ascii=False)[:90] if w["kind"] != "custom" else "bar chart (custom HyperFrames)", ins.get("why", "")))

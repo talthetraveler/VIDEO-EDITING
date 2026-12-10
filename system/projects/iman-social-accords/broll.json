@@ -1,10 +1,10 @@
 {
  "segDir": "A:/CLAUDE WORK/studio-data/iman-broll/segs",
  "film": "IMAN_V1_RAW.mp4",
- "out": "IMAN_V2_BROLL_RAW.mp4",
+ "out": "IMAN_V3_BROLL_RAW.mp4",
  "leaks": [
   16.3,
-  41.2,
+  41.3,
   59.05,
   70.52
  ],
@@ -22,14 +22,33 @@
    "why": "the BBC page drops in"
   },
   {
+   "t": 4.8,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 6.02,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
+  },
+  {
    "t": 8.04,
    "id": "sfx-ghost-whoosh-2",
    "db": -5
   },
   {
+   "t": 8.7,
+   "id": "sfx-rami-stamp",
+   "db": -1,
+   "why": "AGE 12 stamp"
+  },
+  {
    "t": 9.2,
-   "id": "sfx-ghost-cc0-paper-flip",
-   "db": -4
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
   },
   {
    "t": 12.7,
@@ -43,9 +62,15 @@
   },
   {
    "t": 16.3,
-   "id": "sfx-ghost-cinematic-film-flash",
-   "db": -3,
-   "why": "light leak back to his face"
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 17.7,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
   },
   {
    "t": 21.45,
@@ -64,9 +89,28 @@
    "db": -6
   },
   {
-   "t": 41.2,
-   "id": "sfx-ghost-cinematic-film-flash",
-   "db": -3
+   "t": 36.75,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 39.7,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 41.3,
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 49.11,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
   },
   {
    "t": 50.4,
@@ -87,18 +131,33 @@
   },
   {
    "t": 59.05,
-   "id": "sfx-ghost-cinematic-film-flash",
-   "db": -3
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 69.3,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
   },
   {
    "t": 70.52,
-   "id": "sfx-ghost-cinematic-film-flash",
-   "db": -3
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
   },
   {
    "t": 77.26,
-   "id": "sfx-ghost-click-1",
-   "db": -4
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
+  },
+  {
+   "t": 81.1,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
   },
   {
    "t": 85.25,
@@ -116,17 +175,17 @@
    "file": "A:/CLAUDE WORK/reels/shorts/music/drive-sound-design/Background Music/Jordy/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
    "from": 20.0,
    "at": 0.0,
-   "to": 58.07,
+   "to": 59.4,
    "fadeIn": 0.05,
-   "fadeOut": 0.06,
+   "fadeOut": 1.4,
    "name": "Trent Reznor & Atticus Ross - Hand Covers Bruise (The Social Network OST)"
   },
   {
    "file": "A:/CLAUDE WORK/reels/shorts/music/drive-sound-design/Background Music/Jordy/Max Richter - On the Nature of Daylight 4.mp3",
    "from": 283.0,
-   "at": 59.05,
+   "at": 58.3,
    "to": 90.93,
-   "fadeIn": 0.5,
+   "fadeIn": 0.8,
    "fadeOut": 1.8,
    "name": "Max Richter - On the Nature of Daylight"
   }
@@ -144,20 +203,24 @@
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/azadi.jpg",
-     "w": 440,
+     "w": 420,
      "cx": 250,
-     "cy": 520,
+     "cy": 760,
      "tilt": -7,
-     "enter": "drop"
+     "enter": "drop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true
     },
     {
      "type": "iman",
-     "scale": 0.84,
-     "cx": 540,
-     "bottom": 1960
+     "scale": 0.82,
+     "cx": 640,
+     "enter": "slide-r",
+     "facey": 820
     }
    ],
-   "why": "HOOK 'In Iran,' - Iman cut out on the violet gradient, a print of the Azadi Tower behind his shoulder (Alliance opening device)"
+   "why": "HOOK 'In Iran, a woman was just' - Iman cut out on the right third, an Azadi Tower print taped behind his shoulder; serif title at the top"
   },
   {
    "id": "s01-card-parastoo",
@@ -179,13 +242,15 @@
     1.04
    ],
    "why": "'whipped 74 times' - the woman herself, Parastoo Ahmadi (BBC photo of her concert), as a tilted print; the 74 lands under it (AI lash room dropped: credits); 'Her crime?' lands on her print",
-   "dur": 2.0
+   "dur": 2.0,
+   "torn": true,
+   "tape": true
   },
   {
    "id": "s02-concert",
    "t": 3.52,
-   "t1": 6.02,
-   "dur": 2.5,
+   "t1": 4.8,
+   "dur": 1.28,
    "kind": "video",
    "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
    "ss": 12.0,
@@ -198,19 +263,85 @@
    "why": "'Singing without covering her hair' - her own concert video (Karvansara Concert, Dec 2024): the performance she was flogged for (Tal's link 1)"
   },
   {
-   "id": "s04-schoolyard",
-   "t": 8.04,
-   "t1": 9.2,
+   "id": "s02b-concert",
+   "t": 4.8,
+   "t1": 6.02,
+   "dur": 1.22,
    "kind": "video",
-   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/schoolyard.mp4",
-   "ss": 0.3,
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
+   "ss": 1.0,
+   "x": 0.5,
    "z": [
     1.0,
     1.06
    ],
-   "credit": "FRANCE 24",
-   "why": "'banned from school at age 12' - Afghan schoolgirls in white headscarves in a schoolyard",
-   "dur": 1.16
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024",
+   "why": "'covering her hair.' - the concert, the wide stage (a second angle; whips into the Afghanistan collage)"
+  },
+  {
+   "id": "cA-afghan",
+   "t": 6.02,
+   "t1": 9.2,
+   "dur": 3.18,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      58.0,
+      76.0,
+      28.0,
+      40.0
+     ],
+     "box": [
+      30,
+      430,
+      1020,
+      600
+     ],
+     "fill": {
+      "Afghanistan": [
+       176,
+       128,
+       58,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/schoolyard.mp4",
+     "w": 340,
+     "cx": 760,
+     "cy": 900,
+     "tilt": 4,
+     "enter": "drop",
+     "at": 0.5,
+     "torn": true,
+     "tape": true,
+     "video": true,
+     "ss": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "AGE 12",
+     "size": 70,
+     "cx": 300,
+     "cy": 1060,
+     "at": 2.62,
+     "enter": "pop",
+     "tilt": -8
+    }
+   ],
+   "why": "'In Afghanistan, girls are banned from school at age 12.' - paper collage: Afghanistan on the map, the schoolgirls (FRANCE 24) as a taped video print, a yellow AGE 12 stamp on '12'",
+   "credit": "FRANCE 24"
   },
   {
    "id": "s05-rferl-head",
@@ -238,7 +369,8 @@
     1.05
    ],
    "why": "'women's names are being stripped away' - RFE/RL #MyNameIsNotBibi report (3 Dec 2026)",
-   "dur": 1.9
+   "dur": 1.9,
+   "dropin": false
   },
   {
    "id": "s06-kstreet",
@@ -310,21 +442,40 @@
    "dur": 1.75
   },
   {
-   "id": "c03-noone",
+   "id": "c03a-noone",
    "t": 16.3,
-   "t1": 19.17,
-   "dur": 2.87,
+   "t1": 17.7,
+   "dur": 1.4,
    "kind": "comp",
    "bg": "newsprint",
    "layers": [
     {
      "type": "iman",
-     "scale": 0.9,
+     "scale": 0.95,
      "cx": 540,
-     "bottom": 2030
+     "enter": "slide-l",
+     "bottom": 2040
     }
    ],
-   "why": "'And almost no one is talking about this.' - cut-out on newsprint made of the stories' own headlines, faded"
+   "why": "'And almost no one' - big chest-up on newsprint, slides in"
+  },
+  {
+   "id": "c03b-noone",
+   "t": 17.7,
+   "t1": 19.17,
+   "dur": 1.47,
+   "kind": "comp",
+   "bg": "newsprint",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.7,
+     "cx": 720,
+     "enter": "cut",
+     "facey": 700
+    }
+   ],
+   "why": "'is talking about this.' - whip to a smaller pose, right third, the faded headlines around him"
   },
   {
    "id": "c04-christian",
@@ -337,26 +488,30 @@
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_church.jpg",
+     "w": 420,
+     "cx": 800,
+     "cy": 760,
+     "tilt": 6,
+     "enter": "drop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true,
      "crop": [
       0,
       1800,
       3840,
       4680
-     ],
-     "w": 440,
-     "cx": 830,
-     "cy": 520,
-     "tilt": 6,
-     "enter": "drop"
+     ]
     },
     {
      "type": "iman",
-     "scale": 0.84,
-     "cx": 540,
-     "bottom": 1960
+     "scale": 0.8,
+     "cx": 400,
+     "enter": "pop",
+     "facey": 800
     }
    ],
-   "why": "'I'm a Christian from Iran' - cut-out with a Tehran church print behind his shoulder"
+   "why": "'I'm a Christian from Iran' - left third, a taped Tehran church print behind his shoulder; serif title carries the identity (lower third dropped)"
   },
   {
    "id": "s09-uncle",
@@ -397,12 +552,13 @@
    "layers": [
     {
      "type": "iman",
-     "scale": 0.9,
+     "scale": 0.62,
      "cx": 540,
-     "bottom": 2030
+     "enter": "pop",
+     "facey": 720
     }
    ],
-   "why": "'After being tortured,' - cut-out on the night gradient, nothing shown"
+   "why": "'After being tortured,' - small, alone on the night gradient"
   },
   {
    "id": "c05b-escape",
@@ -509,7 +665,9 @@
    "why": "'I can't even show his face or say his name' - a stand-in family snapshot (AI) with the face pixelated and NAME WITHHELD (Dr Jonna V6 device)",
    "dur": 2.65,
    "credit": "AI ILLUSTRATION - NOT A REAL PHOTO",
-   "bg": "paper"
+   "bg": "paper",
+   "torn": true,
+   "tape": true
   },
   {
    "id": "s14-evin",
@@ -523,12 +681,14 @@
    "credit": "EVIN PRISON, TEHRAN / CC BY-SA 2.0",
    "why": "'the regime goes after' - Evin prison, where Iran holds political prisoners and Christians",
    "dur": 1.35,
-   "bg": "paper"
+   "bg": "paper",
+   "torn": true,
+   "tape": true
   },
   {
    "id": "s15-protest2",
    "t": 35.4,
-   "t1": 38.21,
+   "t1": 36.75,
    "kind": "video",
    "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest2.webm",
    "ss": 22.0,
@@ -538,39 +698,77 @@
    ],
    "credit": "FARS NEWS / CC BY 4.0",
    "why": "'anyone who speaks out against them and their families' - protesters in Tehran, 2022",
-   "dur": 2.81
+   "dur": 1.35
   },
   {
-   "id": "c06-regime",
+   "id": "s15b-protest",
+   "t": 36.75,
+   "t1": 38.21,
+   "dur": 1.46,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1.webm",
+   "ss": 14.0,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0",
+   "why": "'and their families.' - the 2022 Tehran protest, a later part of the clip"
+  },
+  {
+   "id": "c06a-regime",
    "t": 38.21,
-   "t1": 41.34,
-   "dur": 3.13,
+   "t1": 39.7,
+   "dur": 1.49,
    "kind": "comp",
    "bg": "violet",
    "layers": [
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1_f12.jpg",
+     "w": 420,
+     "cx": 820,
+     "cy": 740,
+     "tilt": 5,
+     "enter": "drop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true,
      "crop": [
       0,
       180,
       608,
       636
-     ],
-     "w": 440,
-     "cx": 250,
-     "cy": 520,
-     "tilt": -5,
-     "enter": "drop"
+     ]
     },
     {
      "type": "iman",
-     "scale": 0.84,
+     "scale": 0.8,
+     "cx": 380,
+     "enter": "slide-l",
+     "facey": 820
+    }
+   ],
+   "why": "'I know that this regime' - left third, a taped protest print right"
+  },
+  {
+   "id": "c06b-regime",
+   "t": 39.7,
+   "t1": 41.34,
+   "dur": 1.64,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
      "cx": 540,
+     "enter": "pop",
      "bottom": 1960
     }
    ],
-   "why": "'this regime won't stop at protesters and women' - cut-out with a print of the 2022 Tehran protests behind him"
+   "why": "'won't stop at protesters and women.' - whip/punch to big chest-up"
   },
   {
    "id": "s17-evin2",
@@ -649,9 +847,9 @@
      ],
      "box": [
       30,
-      250,
+      560,
       1020,
-      560
+      430
      ],
      "fill": {
       "Iran": [
@@ -697,9 +895,9 @@
       840,
       1000
      ],
-     "w": 460,
+     "w": 420,
      "cx": 540,
-     "cy": 1000,
+     "cy": 1150,
      "circle": true,
      "enter": "pop"
     }
@@ -753,7 +951,9 @@
    "bg": "paper",
    "w": 900,
    "tilt": -2,
-   "cy": 820
+   "cy": 820,
+   "torn": true,
+   "tape": true
   },
   {
    "id": "s21-myanmar",
@@ -767,7 +967,9 @@
    "credit": "CSW / SHIGA PYEN U, OCT 2026",
    "why": "'In Myanmar' - Htingnan Kachin Baptist Church in Banmaw burning, October 2026 (photo via CSW, Tal's link 5)",
    "dur": 1.3,
-   "bg": "paper"
+   "bg": "paper",
+   "torn": true,
+   "tape": true
   },
   {
    "id": "s22-sudan-walk",
@@ -795,12 +997,17 @@
    "layers": [
     {
      "type": "iman",
-     "scale": 0.9,
+     "scale": 0.95,
      "cx": 540,
-     "bottom": 2030
+     "enter": "cut",
+     "facey": 760
     }
    ],
-   "why": "'And the world is silent.' - cut-out alone on the night gradient; the music has stopped"
+   "why": "'And the world is silent.' - alone on the night gradient, a slow push from small to big",
+   "z": [
+    0.7,
+    1.0
+   ]
   },
   {
    "id": "s24-sing",
@@ -858,12 +1065,13 @@
    "layers": [
     {
      "type": "iman",
-     "scale": 0.84,
-     "cx": 540,
-     "bottom": 1960
+     "scale": 0.78,
+     "cx": 400,
+     "enter": "pop",
+     "facey": 800
     }
    ],
-   "why": "THESIS 3 'should not be a crime.' - cut-out on magenta (echoes 'Her crime?')"
+   "why": "THESIS 3 'should not be a crime.' - left third on magenta"
   },
   {
    "id": "s21b-hate",
@@ -882,21 +1090,40 @@
    "dur": 2.32
   },
   {
-   "id": "c10-challenge",
+   "id": "c10a-challenge",
    "t": 67.9,
-   "t1": 70.52,
-   "dur": 2.62,
+   "t1": 69.3,
+   "dur": 1.4,
    "kind": "comp",
    "bg": "violet",
    "layers": [
     {
      "type": "iman",
-     "scale": 0.9,
-     "cx": 540,
-     "bottom": 2030
+     "scale": 0.78,
+     "cx": 690,
+     "enter": "slide-r",
+     "facey": 800
     }
    ],
-   "why": "'And if you are too, I have a challenge for you.' - cut-out on violet under THE CHALLENGE"
+   "why": "'And if you are too,' - right third, slides in"
+  },
+  {
+   "id": "c10b-challenge",
+   "t": 69.3,
+   "t1": 70.52,
+   "dur": 1.22,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
+     "cx": 540,
+     "enter": "pop",
+     "bottom": 1960
+    }
+   ],
+   "why": "'I have a challenge for you.' - whip/punch to big under THE CHALLENGE"
   },
   {
    "id": "s27-handshake",
@@ -955,94 +1182,153 @@
    "dur": 1.66
   },
   {
-   "id": "s31-sa-join",
+   "id": "cSA-scrapbook",
    "t": 77.26,
    "t1": 79.3,
-   "kind": "page",
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/socialaccords.png",
-   "rects": [
+   "dur": 2.04,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
     {
-     "x": 220.90625,
-     "y": 2245.6875,
-     "w": 621.625,
-     "h": 62
+     "type": "png",
+     "src": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+     "w": 440,
+     "cx": 540,
+     "cy": 790,
+     "enter": "pop",
+     "tilt": 0
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/handshake.jpg",
+     "w": 300,
+     "cx": 240,
+     "cy": 1190,
+     "tilt": -8,
+     "enter": "drop",
+     "at": 0.25,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      0,
+      300,
+      1080,
+      1500
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/embrace.jpg",
+     "w": 300,
+     "cx": 840,
+     "cy": 1200,
+     "tilt": 7,
+     "enter": "drop",
+     "at": 0.45,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      0,
+      500,
+      1216,
+      1900
+     ]
     }
    ],
-   "z": [
-    1.0,
-    1.05
-   ],
-   "why": "'I joined the Social Accords' - their real site, 'Join the creator network'",
-   "dur": 2.04,
-   "cropW": 1080
+   "why": "'I joined the Social Accords and they're holding a competition' - a scrapbook page: the Social Accords mark and two taped prints from Tal's own films; serif title at the top"
   },
   {
-   "id": "c11-voice",
+   "id": "c11a-voice",
    "t": 79.3,
-   "t1": 83.0,
-   "dur": 3.7,
+   "t1": 81.1,
+   "dur": 1.8,
    "kind": "comp",
    "bg": "violet",
    "layers": [
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/malawi_26.jpg",
+     "w": 230,
+     "cx": 880,
+     "cy": 420,
+     "tilt": 0,
+     "enter": "pop",
+     "at": 0.0,
+     "torn": false,
+     "tape": false,
      "crop": [
       420,
       370,
       980,
       930
      ],
-     "w": 250,
-     "cx": 170,
-     "cy": 420,
-     "circle": true,
-     "enter": "pop",
-     "at": 0.0,
-     "tilt": 0
+     "circle": true
     },
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/parastoo_c.jpg",
+     "w": 230,
+     "cx": 900,
+     "cy": 760,
+     "tilt": 0,
+     "enter": "pop",
+     "at": 0.25,
+     "torn": false,
+     "tape": false,
      "crop": [
       390,
       0,
       810,
       420
      ],
-     "w": 250,
-     "cx": 910,
-     "cy": 420,
-     "circle": true,
-     "enter": "pop",
-     "at": 0.25,
-     "tilt": 0
+     "circle": true
     },
     {
      "type": "photo",
      "src": "A:/CLAUDE WORK/studio-data/iman-broll/nakwan_7.jpg",
+     "w": 230,
+     "cx": 880,
+     "cy": 1100,
+     "tilt": 0,
+     "enter": "pop",
+     "at": 0.5,
+     "torn": false,
+     "tape": false,
      "crop": [
       130,
       420,
       1080,
       1370
      ],
-     "w": 250,
-     "cx": 160,
-     "cy": 790,
-     "circle": true,
-     "enter": "pop",
-     "at": 0.5,
-     "tilt": 0
+     "circle": true
     },
     {
      "type": "iman",
-     "scale": 0.84,
+     "scale": 0.74,
+     "cx": 380,
+     "enter": "slide-l",
+     "facey": 820
+    }
+   ],
+   "why": "'a competition for this. They want us' - left third, three circle portraits pop in on the right (voices from Tal's films + Parastoo)"
+  },
+  {
+   "id": "c11b-voice",
+   "t": 81.1,
+   "t1": 83.0,
+   "dur": 1.9,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
      "cx": 540,
+     "enter": "pop",
      "bottom": 1960
     }
    ],
-   "why": "'a competition ... use our voice for positivity' - circle portraits of voices from Tal's films and Parastoo (who sang) pop in around him (Alliance circle device)"
+   "why": "'to use our voice for positivity' - punch to big under USE OUR VOICE"
   },
   {
    "id": "s32-hate2",
@@ -1115,12 +1401,13 @@
    "layers": [
     {
      "type": "iman",
-     "scale": 0.9,
-     "cx": 540,
-     "bottom": 2030
+     "scale": 0.82,
+     "cx": 660,
+     "enter": "slide-r",
+     "facey": 780
     }
    ],
-   "why": "END 'Let's use it for good.' - on his face, cut out on magenta, FOR GOOD in gold"
+   "why": "END 'Let's use it for good.' - right third on magenta, FOR GOOD in gold"
   }
  ],
  "keylines": [
@@ -1204,6 +1491,89 @@
    "big": "FOR GOOD.",
    "gold": true,
    "words": "Let's use it for good."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.21 0.5/0.5 0.75/0.81 1/1',eq=saturation=1.2,colorbalance=rm=0.035:bm=-0.035:rh=0.02:bh=-0.02",
+ "flashes": [
+  16.3,
+  41.3,
+  59.05,
+  70.52
+ ],
+ "paperwipes": [
+  6.02,
+  49.11,
+  77.26
+ ],
+ "whips": [
+  {
+   "t": 4.8
+  },
+  {
+   "t": 9.2
+  },
+  {
+   "t": 17.7
+  },
+  {
+   "t": 36.75
+  },
+  {
+   "t": 39.7
+  },
+  {
+   "t": 69.3
+  },
+  {
+   "t": 81.1
+  }
+ ],
+ "titles": [
+  {
+   "t": 0.1,
+   "t1": 1.5,
+   "small": "In Iran,",
+   "big": "a woman was just",
+   "gold": [
+    "woman"
+   ]
+  },
+  {
+   "t": 6.05,
+   "t1": 6.88,
+   "small": "In",
+   "big": "Afghanistan,",
+   "gold": [
+    "Afghanistan,"
+   ]
+  },
+  {
+   "t": 19.2,
+   "t1": 20.85,
+   "small": "I'm a",
+   "big": "Christian from Iran",
+   "gold": [
+    "Christian"
+   ]
+  },
+  {
+   "t": 49.2,
+   "t1": 50.4,
+   "small": "And it's not just",
+   "big": "Iran.",
+   "gold": [
+    "Iran."
+   ]
+  },
+  {
+   "t": 77.3,
+   "t1": 79.0,
+   "small": "I joined",
+   "big": "the Social Accords",
+   "gold": [
+    "Social",
+    "Accords"
+   ]
   }
  ]
 }
