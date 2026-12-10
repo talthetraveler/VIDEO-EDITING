@@ -1,0 +1,285 @@
+{
+ "slides": [
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "fx": 0.5,
+    "fy": 0.4,
+    "text": "I hate how my voice sounds on recordings."
+   },
+   "bottom": {
+    "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Parastoo Ahmadi",
+    "text": "She played a concert for an empty room without wearing the compulsory hijab and posted it online. The Islamic Republic brutally abused her and four members of her concert team. 74 lashes each."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p28_protest.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "text": "Ugh, my feet still hurt from the march."
+   },
+   "bottom": {
+    "img": "iran2/dl/diana_stuff.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Diana Bahador, “Baby Rider”",
+    "text": "She was 19 when the Islamic Republic's security forces killed her during protests in January."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "fx": 0.5,
+    "fy": 0.28,
+    "text": "He still hasn't texted me back."
+   },
+   "bottom": {
+    "img": "iran2/dl/sogand_iranwire.jpg",
+    "fx": 0.78,
+    "fy": 0.35,
+    "name": "Sogand Sayadi, 16",
+    "text": "When her school found out she was seeing someone, staff called her father, who disapproved. She told them he would kill her if they let him take her home. Her father killed her, and he attended her funeral."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p29_passport.jpg",
+    "fx": 0.35,
+    "fy": 0.5,
+    "text": "I hate my passport picture."
+   },
+   "bottom": {
+    "img": "iran2/dl/w_niloufar.jpg",
+    "fx": 0.5,
+    "fy": 0.38,
+    "name": "Niloufar Ardalan, team captain",
+    "text": "In Iran, Niloufar needed her husband's permission to get a passport. Her husband wouldn't sign for her, so she missed the Asian championship."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p24_train2_tight.jpg",
+    "fx": 0.6,
+    "fy": 0.42,
+    "text": "Ugh, I hate long train rides."
+   },
+   "bottom": {
+    "img": "iran2/dl/a5.jpg",
+    "fx": 0.45,
+    "fy": 0.35,
+    "name": "Armita Geravand, 16",
+    "text": "She boarded Tehran's metro without a hijab and was carried off the train unconscious. She died four weeks later."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p32_soccer.jpg",
+    "fx": 0.5,
+    "fy": 0.32,
+    "text": "I never remember the words to the national anthem."
+   },
+   "bottom": {
+    "img": "iran2/dl/iran_women_team_tal.webp",
+    "fx": 0.5,
+    "fy": 0.3,
+    "name": "Iran's women's football team",
+    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”"
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p31_podium.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "text": "I spoke at a rally, then went out for brunch."
+   },
+   "bottom": {
+    "img": "iran2/dl/v2.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "name": "Vida Movahed",
+    "text": "She stood on a utility box in Tehran and silently waved her white headscarf on a stick. She was arrested, and later sentenced to a year in prison."
+   }
+  },
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p30_bw_hair.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "My hair looks so bad today."
+   },
+   "bottom": {
+    "img": "iran2/dl/nasrin.jpg",
+    "fx": 0.5,
+    "fy": 0.25,
+    "name": "Nasrin Sotoudeh",
+    "text": "A lawyer who defended women arrested for removing their hijab. The Islamic Republic sentenced her to 38 years in prison and 148 lashes.",
+    "credit": "Photo: Hosseinronaghi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "faces": {
+    "title": "Remember their names.",
+    "cols": 6,
+    "tiles": [
+     {
+      "img": "iran2/dl/diana_stuff.jpg",
+      "name": "Diana Bahador, 19",
+      "fx": 0.5,
+      "fy": 0.3
+     },
+     {
+      "img": "iran/02_parastoo_ahmadi_cropped_CC0.jpg",
+      "name": "Parastoo Ahmadi",
+      "fx": 0.5,
+      "fy": 0.3
+     },
+     {
+      "img": "iran2/dl/sogand_iranwire.jpg",
+      "name": "Sogand Sayadi, 16",
+      "fx": 0.78,
+      "fy": 0.35
+     },
+     {
+      "img": "iran2/dl/w_niloufar.jpg",
+      "name": "Niloufar Ardalan",
+      "fx": 0.5,
+      "fy": 0.3
+     },
+     {
+      "img": "iran2/dl/a5.jpg",
+      "name": "Armita Geravand, 16",
+      "fx": 0.45,
+      "fy": 0.35
+     },
+     {
+      "img": "iran2/dl/e2.jpg",
+      "name": "Sahar Khodayari",
+      "fx": 0.3,
+      "fy": 0.45
+     },
+     {
+      "img": "iran2/dl/v2.jpg",
+      "name": "Vida Movahed",
+      "fx": 0.5,
+      "fy": 0.4
+     },
+     {
+      "img": "iran2/dl/nasrin.jpg",
+      "name": "Nasrin Sotoudeh",
+      "fx": 0.5,
+      "fy": 0.25
+     },
+     {
+      "img": "tal/15_mahsa_clean.jpg",
+      "name": "Mahsa Amini, 22",
+      "fx": 0.55,
+      "fy": 0.5
+     },
+     {
+      "img": "iran/04_rubina_aminian_IHR.jpeg",
+      "name": "Rubina Aminian, 23",
+      "fy": 0.25
+     },
+     {
+      "img": "iran/05_rahimi_twins_CHRI_3-4.png",
+      "name": "The Rahimi twins",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/03_marzieh_nayeri_IHR.jpg",
+      "name": "Marzieh Nayeri",
+      "fy": 0.4
+     },
+     {
+      "img": "iran/09_zahra_clean.jpg",
+      "name": "Zahra Shahbaz Tabari, 67",
+      "fy": 0.2
+     },
+     {
+      "img": "iran/07_narges_mohammadi_cropped_VOA_PD.jpg",
+      "name": "Narges Mohammadi",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K1_nika_shakarami_16_FAIRUSE.png",
+      "name": "Nika Shakarami, 16",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K2_sarina_esmailzadeh_16_FAIRUSE.jpg",
+      "name": "Sarina Esmailzadeh, 16",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K3_hadis_najafi_FAIRUSE.png",
+      "name": "Hadis Najafi",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/K4_minoo_majidi_62_FAIRUSE.jpg",
+      "name": "Minoo Majidi, 62",
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F1_hana_face.jpg",
+      "name": "Hana Rakan, 16",
+      "fx": 0.5,
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F2_aylar_face.jpg",
+      "name": "Aylar Zaherpour, 12",
+      "fx": 0.5,
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F3_fatemeh_face.jpg",
+      "name": "Fatemeh Soltani, 18",
+      "fx": 0.5,
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F4_kani_abdollahi_17_hengaw.jpg",
+      "name": "Kani Abdollahi, 17",
+      "fx": 0.8,
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F5_zeinab_hosseinkhani_19_hengaw.jpg",
+      "name": "Zeinab Hosseinkhani, 19",
+      "fx": 0.5,
+      "fy": 0.35
+     },
+     {
+      "img": "iran/F6_mobina_zeynivand_17_hengaw.jpg",
+      "name": "Mobina Zeynivand, 17",
+      "fx": 0.92,
+      "fy": 0.35
+     }
+    ],
+    "end": "And so many more."
+   }
+  },
+  {
+   "message": {
+    "img": "tal/19_group_black.webp",
+    "fx": 0.5,
+    "fy": 0.35,
+    "lines": [
+     "To the women of Iran:",
+     "I see you. I haven’t forgotten you.",
+     "I won’t stop using my voice for you.",
+     "You are not alone."
+    ],
+    "call": "Say their names. Share their stories. Don't let the world look away.",
+    "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+    "logofit": true
+   }
+  }
+ ]
+}

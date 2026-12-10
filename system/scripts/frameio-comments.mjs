@@ -4,6 +4,8 @@
 //   node scripts/frameio-comments.mjs                 # every delivered cut
 //   node scripts/frameio-comments.mjs --since 2h      # only what is new
 //   node scripts/frameio-comments.mjs --file <id>
+//   node scripts/frameio-comments.mjs --folder <folder-id>   # any folder, e.g. a carousel
+//   node scripts/frameio-comments.mjs --path "SHOT IN ISRAEL/FINAL VIDEOS/FOR MONTANA TO REVIEW"
 //
 // Tal, 2026-09-21: *"put them on Frame.io, that way I can add comments ...
 // you can see the timestamp ... and then you can study — that's a skill."*
@@ -38,7 +40,12 @@ const ts = (s) => {
 };
 
 const client = makeClient();
-const dest = await resolveFolder(client, DELIVERY_PATH);
+// --folder <id> reads any folder (a carousel under FOR MONTANA TO REVIEW, say);
+// --path "A/B/C" resolves one by name. Default: the delivery folder.
+const folderArg = flag("--folder"), pathArg = flag("--path");
+const dest = folderArg
+  ? { accountId: arr(await client.accounts.index())[0].id, folderId: folderArg, trail: [`folder ${folderArg}`] }
+  : await resolveFolder(client, pathArg ?? DELIVERY_PATH);
 
 // The local delivery log tells us which slug produced which file, so a comment
 // can be traced back to the edit.json that needs changing.
@@ -57,7 +64,7 @@ console.log(`\nCOMMENTS on ${dest.trail.join(" / ")}  —  ${files.length} file(
 let total = 0;
 for (const f of files) {
   let cs = [];
-  try { cs = arr(await client.comments.list(dest.accountId, f.id, { page: 1, page_size: 50 })); }
+  try { cs = arr(await client.comments.index(dest.accountId, f.id, { page_size: 50, include: "owner" })); }
   catch (e) { console.log(`  ! ${f.name}: could not read comments (${e.message.slice(0, 120)})`); continue; }
 
   const fresh = cs.filter((c) => !sinceMs || new Date(c.inserted_at ?? c.created_at ?? 0).getTime() >= sinceMs);

@@ -5584,3 +5584,25 @@ paper-collage maps with a dashed route and cut-out figures, white flashes into l
 **Rules learned building it:** matte a ZOOM-FREE rebuild of the A-roll (a 1.15x jump-cut frame cuts the hair at the top
 edge, and a cut-out shows that line); when the cut-out is smaller than the frame, fade the frame's side edges (his
 shoulders run off the source frame and leave straight cuts); keep his chin above the caption band (shift <= ~200 px).
+
+## 2026-12-10 — Iran Women 2 carousel (Montana): her Frame.io notes, slide by slide
+Spec `system/projects/carousel-iran-women/iran4.json` (iran3 kept), renders `iran4out/`. Every split slide pairs one of
+HER trivial complaints (top) with one Iranian woman's story (bottom). Her notes, generalised:
+1. **The top line and the bottom story must share ONE concrete thing** (hair↔hijab, passport↔passport, anthem↔anthem,
+   protest↔protest). "If this is about my hair, then her story should include her hair" (Diana had no hair in her story)
+   and "this prompt doesn't make sense at all" (soccer vs. the anthem). Move a line to the story it fits (hair -> the
+   hijab lawyer, slide 8) rather than force it.
+2. **Her photo must match the mood of the line.** "I shouldn't be so happy in the photo" on "He still hasn't texted me
+   back": a complaint gets a photo where she is not smiling. A singing story gets a photo of her singing.
+3. **Fill the top half with her.** "Zoom in more ... takes up more of the screen": no `fit` letterbox on her photo when a
+   cover crop keeps her face; accept some softness over a small picture.
+4. **Lead with the injustice, cut the hedge.** She rewrote Niloufar to open "In Iran, Niloufar needs her husband's
+   permission to get a passport" and struck "Rights groups say hijab enforcers attacked her". The law or the act goes
+   first; attribution clauses that soften it come out unless the fact needs them.
+5. **Her own wording for a story wins** when she dictates it (Parastoo: "played a concert for an empty room ... brutally
+   abused her"), checked against RESEARCH.md before it goes on the slide.
+6. **The closing call-to-action must be specific** ("Can write something better in yellow box"): a generic "fight all
+   forms of hatred" became "Say their names. Share their stories. Don't let the world look away."
+**Finding the notes:** they were on the 10 PNGs in `FOR MONTANA TO REVIEW / CAROUSEL / IRAN WOMEN 2 - MONTANA`, written
+by Montana Tucker. `frameio-comments.mjs` could not read them (its default folder no longer resolves, and it called
+`client.comments.list`, which the SDK does not have: it is `comments.index`). Use `--folder <id>` now.
