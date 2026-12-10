@@ -892,3 +892,43 @@ $0 -> $850 million eased on twos, one warm filmic grade over all sources (p99 17
 thinned backstory, riser 47 s, drop 50-58 s, return 59.0 s, ~12 sub/impact hits (person intros, dates, "wall", end), dead stop.
 Ranked gap list with built/missing per item: NOTES.md section 6. Files `assets/references/ig-DgGWaDZRkwD-2026-12-05/`
 (no video: 19 MB, kept at `A:/CLAUDE WORK/explainer-refs/DgGWaDZRkwD/ref.mp4`). Format: `formats/ai-explainer.md`.
+
+## christians-v4-tal — "chirstian americans v4" (Tal's own edit, private and unposted; Frame.io share from another workspace) — MEASURED 2026-12-10 — **TARGET for the Christians video**
+Tal, on rejecting our V1: *"You see how it's way more exciting, everything. It's like my NAS daily style."* Local
+analysis only (no Gemini, no upload): every frame at 2 fps + 30 fps through each transition, full-res caption frames,
+local WhisperX words, mid/side + beat + tonality music test against a no-music control. 93.9 s (90.9 + 3 s black), **34
+shots = 21.1 cuts/min, median 2.37 s**, 271 words at 173 wpm, speech on 94.5 %, stereo music bed ~117 BPM ~15-17 dB under,
+-18.5 LUFS / +0.4 dBTP. Condensed white caps 2-3 words + a big yellow/white key word line (8x), leaks/flashes/whip (8),
+globe + archive + web photos for the history. 15 shots from Tal's 96 clips, 13 from footage not in his Frame.io, 6
+stock/archive/web. Weak points: the team leaves the screen at 1.9 s, no logo, 3 s black ending, a flag on screen.
+Files `assets/references/christians-v4-tal/` (STUDY.md; video gitignored). Format: `formats/nas-explainer.md` (2026-12-10 box).
+
+
+## montana-human-right-v3 — "Human Right v3" (Montana Tucker, Social Accords; Tal's Frame.io, private and unposted) — MEASURED 2026-12-10 — **SFX/VFX/energy reference**
+Tal 2026-12-10: the bar for the Iman edit, for energy only ("ONLY a reference for SFX/VFX/energy"). Local analysis only (no
+Gemini, no Groq, nothing uploaded): 135 frames at 1 fps + 10-15 fps strips through 2 transitions and a document entrance,
+`scdet` cuts, CenterFace screen-time split at 4 fps, faster-whisper base.en words locally, ebur128. 135.4 s, 1080x1920 30 fps,
+-13.3 LUFS. **77 cuts = 34.1 cuts/min, median shot 1.20 s** (41 % < 1 s); **A-roll <= 43 % · B-roll 32 % · full-bleed web
+pages 25 %**; ~170 wpm; continuous bed (0 % frames < -60 dBFS; control 11.9 %). Devices: warm light-leak bloom on section
+turns, receipts as white pages that drop in with a yellow-marked sentence and a slow push, alternate A-roll set-ups, a news
+clip on every noun, a feed screen-recording; no maps / counters / graphs / logo / end card. Captions white bold sentence
+case 1-3 words, soft shadow, y ~0.66. SFX NOT measured (detector failed its control). Files
+`assets/references/montana-human-right-v3/` (STUDY.md; video gitignored). Format: `formats/voiceover-broll.md` (2026-12-10 box).
+
+## tal-x-dr-jonna-v6 — "Tal x Dr Jonna V6" (Tal's own Social Accords edit; private, unposted; 360x640 proxy) — MEASURED 2026-12-10 — **THE LEVEL for talking-to-camera + B-roll**
+Tal 2026-12-10: "This is the level of editing we should be doing." His Frame.io notes at 1:09: "Act of" (headline typo
+"ONE ACTIVE KINDNESS") and "No need text in top and bottom". Local analysis only: 80 frames at 1 fps, `scdet` cuts,
+CenterFace screen time, faster-whisper words, ebur128. 79.5 s (incl. ~2.7 s gold SA outro), **44 cuts = 33.2 cuts/min,
+median 1.50 s**, face on screen <= 32 %, 214 words at 169 wpm, continuous bed. Devices: speaker CUT-OUT in front of the
+picture named (photo collage, hacker screen, her own waving flag on "I'm Ethiopian"), a print behind her head, tilted
+white-border photo prints on blurred backdrops, two-tier captions (small white sentence case + big Anton caps key words,
+gold for names), yellow box date stamp, gold serif counter, small flag emoji under country names, logo card, memorial card,
+one light leak, one zoom-blur, SA wordmark top right. Shot-by-shot table: `assets/references/tal-x-dr-jonna-v6/STUDY.md`
+(gitignored folder: force-add). Format: `formats/voiceover-broll.md` (2026-12-10 box).
+
+## ig-DgvEPcqhCms — "Levels of editing" (@alliancelgbtqvoices, rabbi profile; public reel) — LOOKED AT 2026-12-10 (quick study, not measured) — **FINISH reference**
+Tal 2026-12-10: sets the finish; Dr Jonna V6 stays the structure model. 83.1 s, 720x1280, 84 frames looked at (1 fps). Cut-out
+people on a purple gradient or parchment; paper-collage scenes (flat sun, cut-out figures, props); a map with a cut-out
+person and a dotted arrow; article screenshots with yellow highlighter under big caps lines; a video framed on the
+gradient; circle portraits; a poster card on paper; one light leak; italic serif + bold sans mixed type. Notes:
+`assets/references/ig-DgvEPcqhCms/STUDY.md`. Format: `formats/voiceover-broll.md` (2026-12-10 box).

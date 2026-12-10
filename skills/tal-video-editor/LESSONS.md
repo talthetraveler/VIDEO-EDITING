@@ -5551,3 +5551,13 @@ v4 (`assets/references/christians-v4-tal/`) - *"way more exciting, everything. I
 asked for V2 in NAS Daily style, better than v4, with Montana's 3 notes applied (logo at the start and the end; hold on
 the people longer at the open). **Rule:** a story cut with a host defaults to NAS energy (about 22 cuts/min, a music
 bed, a graphic on every number) unless he asks for slow.
+
+### 2026-12-10 - Christians v4 measured (addendum to the entry above)
+v4 (`assets/references/christians-v4-tal/STUDY.md`): **21.1 cuts/min, median shot 2.37 s** (= NAS Daily's 22/min, 2.4 s),
+271 words at 173 wpm, speech 94.5 % of the runtime, a stereo music bed ~15-17 dB under the voice, 8 big key words
+(CHRISTIAN, BAPTIZED, 2000, AMERICA, ISRAEL...), condensed white caps 2-3 words, 8 transitions (leaks, flashes, a whip).
+V1 against it: 14.9 cuts/min, 2.90 s median, no music, 0 key words, 0 transitions. What v4 still gets wrong and V2 must
+not copy: the team leaves the screen at 1.9 s (Montana), no logo and 3 s of black at the end (Montana x2), an Israeli
+flag filling the frame, 6 stock/archive/web shots of unknown licence, -18.5 LUFS with a +0.4 dBTP true peak.
+**Rule:** when he hands over his own cut as the target, measure it with the instruments used on ours (min-shot,
+WhisperX words, mid/side music test with a no-music control) and diff them line by line before rebuilding.

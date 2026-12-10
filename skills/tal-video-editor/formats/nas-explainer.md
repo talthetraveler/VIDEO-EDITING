@@ -17,6 +17,8 @@ Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here
 11. SFX stay 5-9 dB under the voice. — L5230
 12. His yellow is his gold #FACC27; never invent a shade. — L5234
 13. After a one-word caption build, compare the cue count with the word count. — L4601
+14. A host-led story cut runs at HIS NAS pace: ~21 cuts/min, median shot ~2.4 s, a music bed under every second, a big key word on every headline noun/number (Christians v4, 2026-12-10). V1 at 15/min with no bed was rejected. — LESSONS 2026-12-10
+15. Hold the hook's strongest picture >= 3 s before the first cutaway (Montana on v4: "see them a bit more before you move away so fast"). — LESSONS 2026-12-10
 
 
 
@@ -92,6 +94,31 @@ yet** (box lists, and `IMPLEMENTATION-AUDIT.md` for what is really in the code):
 look, text behind the subject. Gates: selfreview, caption-sync, min-shot, then look at the frames.
 
 ---
+
+> ## 2026-12-10 — 5th reference: Tal's own "chirstian americans v4" (host + team interviews) — MEASURED. NEWEST: wins where it disagrees
+>
+> Private, unposted (local analysis only). Full study, every shot with its source, and a V1-vs-v4 table:
+> `assets/references/christians-v4-tal/STUDY.md`. Tal: *"way more exciting, everything. It's like my NAS daily style."*
+>
+> | | v4 (this) | NVIDIA / Birhan (boxes below) |
+> |---|---|---|
+> | length · pace | 93.9 s (90.9 + 3 s black) · **34 shots, 21.1 cuts/min, median 2.37 s**, 8.5 words/cut | 19/min, 2.1 s · 34/min, 1.67 s |
+> | words | 271 at **173 wpm**, speech on 94.5 % of the runtime | 164 / 150 wpm |
+> | captions | **condensed bold WHITE CAPS** (Oswald-like), soft drop shadow, no outline, **2-3 words**, built word by word, y ~0.66-0.69 | `nvidia`: small Arial sentence case, y 0.633 |
+> | key words | **a big line of its own, ~2.5x the caption**, yellow (CHRISTIAN, BAPTIZED, 2000, ISRAEL) or white (AMERICA, PROFESSIONAL TEAM): 8 in 91 s | Anton title words |
+> | B-roll | history over photos/archive/aerial/website; a globe + plane on "came to Israel" | same idea |
+> | transitions | light-leak burns x3, white/pink flashes x3, whip x1, hard cut under a held title | leaks x7, whips x5 |
+> | music | one stereo bed ~117 BPM, ~15-17 dB under the voice, continuous | bed under every second |
+> | end | host's thesis, then **3 s of black, no logo** (Montana: needs the logo) | CTA + 1 s outro |
+> | loudness | -18.5 LUFS, **+0.4 dBTP** (clips; do not copy) | -14 / -1 |
+>
+> **Where this overrides the recipe:** for a host-led story with interviews, the running caption is v4's condensed white
+> caps (2-3 words) rather than `nvidia`'s small sentence case; on white/bright footage add a dark outline (V1 measured 45 %
+> of captions on white robes). The key word is a big line on its own. **Where v4 is weaker than the recipe and is NOT the
+> target:** no logo/outro (house rule: logo + 1 s outro), the strongest picture dropped at 1.9 s, stock/web shots of unknown
+> licence, a flag on screen, clipping master. Build: `captionStyle "karaoke"` + `capFont "anton"` + `capColor` white +
+> `karaokeOutline` for the caption; `pops` `titleword` (gold #FACC27, `shadow "drop"`) for the key words; `trans`
+> leak/flash/whip; `kinetic-headline` / `timeline` / `lower-third` inserts for numbers and names.
 
 > ## 2026-12-05 (later) — 4th reference: Birhan "All Jews Are White" (SA, Tal: *"cool nas daily video"*) — MEASURED
 >

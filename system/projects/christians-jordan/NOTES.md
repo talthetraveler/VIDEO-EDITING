@@ -152,3 +152,121 @@ Where V1 is weaker, measured:
 7. footage-index calls phone-read takes "talking, mostly continuous speech"; a gaze-down / reading flag would have saved time.
 8. `plans/EXAMPLE-christians-in-israel.plan.json` is about a different shoot (Nazareth officer, Nigerian family) despite the name.
 9. No `plan.json` was written for this project (SCENE-PLAN.md + the `why` on every beat in edit-v1.json carry the plan).
+
+
+---
+
+# V2 (2026-12-10) — NAS Daily style, rebuilt against Tal's v4 and finished to the Dr Jonna v6 level
+
+Why: Tal, V1 "wasn't good"; his v4 is the structural target ("way more exciting ... my NAS daily style"), Montana's 3
+notes on v4 apply, and his "Tal X Dr Jonna v6" ("This is the level of editing we should be doing") sets the finish.
+Study: `assets/references/christians-v4-tal/STUDY.md`. Spec: `edit-v2.json` (= `edit.json`). Plan: `SCENE-PLAN-V2.md`.
+
+## Source facts found while rebuilding (the parent should tell Tal)
+- **10 of the 96 source clips have been DELETED from Frame.io since 2026-12-09** (IMG_0846, 0860, 0889, 0896, 0908, 0910,
+  0921, 0923, 0924, 0929; not moved: a fresh read-only inventory of all 71,811 files has no file of those names).
+  0889 (Nakwan) and 0896 (the coach) survive only as the 4K spans fetched for this project
+  (`_frameio/cache/hq/`, 24.9-39.5 s and 6.4-18.0 s). 0908, 0924, 0929 survive only as 360p proxies.
+- **13 of v4's 34 shots are not in Tal's Frame.io at all** (the yellow-jersey shore, the game, the gym, the scarf-coach
+  interview, the rooftop player, the seafront player, the tour, the dinner, two re-recorded host VO lines). They live in
+  the v4 editor's workspace. 6 more are stock/archive/web of unknown licence. V2 uses neither.
+
+## What V2 takes from v4, from NAS, and from Jonna (and why)
+| choice | taken from | why |
+|---|---|---|
+| hook = 0875 on the team, CHRISTIAN title in gold at the top | v4 + Montana #1 | v4's line; held 5.5 s (v4 1.9 s) |
+| punch-in jump cuts on the host and the coach | v4 | NAS energy without new footage |
+| 2,000 YEARS LATER over the dunk | v4 (2000 ago) + NAS (number in the hook) | 0908's spoken "2,000 years ago" is deleted from Frame.io |
+| the full 0909 history VO incl. "fought against segregation" | v4 | V1 had dropped it |
+| floating photo card over a blurred backdrop for "Allen University" | Jonna | a still of the team from our own footage, not a web photo |
+| 1865 -> 1870 timeline | NAS (number graphic on the word) | replaces v4's web photos and archive film |
+| OUTSIDE AMERICA + US flag pop -> whip -> RIGHT HERE IN ISRAEL | v4 + Jonna (flag under the place) | no Israeli flag: this video's brief keeps it covered |
+| "against a professional team" NOT said | house rule | no game footage exists for us |
+| small outlined sentence-case captions + big headline words that REPLACE the caption | Jonna + Tal ("No need text in top and bottom") | outline: 45 % of V1 captions sat on white robes |
+| NEARLY A LIE., GO VIRAL (gold) headline words | Jonna ("Let's make kindness GO VIRAL") | same words in Nakwan's mouth |
+| music bed under every second + a 0.45 s drop before "Right here in Israel!" | NAS + v4 | v4's track unidentifiable (see below) |
+| leaks at chapters, a whip, a flash, a hit on the dunk | v4 | a white "flash" into the dunk scored as a 1-frame shot (hard fail), so it is a leak |
+| ends on Tal and Nakwan meeting, logo top-right throughout, 1 s gold outro | house rule + Montana #2/#3 + Jonna | v4 ended on 3 s of black |
+
+## Music
+v4's bed: measured, not identified. The chroma matcher over Tal's 269 local tracks FAILED its control (a planted
+track did not rank in the top 12; every score 0.958-0.969), so its v4 ranking was discarded (LESSONS 53).
+V2 uses **Empire of the Sun - "Walking on a Dream" (Instrumental)** from Tal's Sound Design library (Storytelling) and
+his viral-100 list, which he used on the Paolyn reel: the steadiest instrumental near v4's ~117 BPM (129 BPM, dynamics ratio
+2.0). **Commercial song, licence not cleared: Instagram may mute it. Flag for Tal.**
+
+## Pipeline bugs found in V2 (not fixed in shared code; worked around)
+1. `phrase-captions.py`: an animated pop is a looped still read for `-t film+1` and the overlay has no `shortest`, so any film
+   with an animated pop comes out 1 s long with a frozen last frame. Workaround: `scratchpad/cj/trimcap.ps1` cuts the
+   captioned film back to `cues.json` `total` (x264 crf 14) before stamp-logo.
+2. `build-edit.mjs` `"trans": "flash"` can score as a 1-frame shot (scene > 0.3) and fail qa-gate's hard flash-cut check
+   (it did on the dunk; it did not on the thesis). Use `leak` where the next picture is bright.
+3. `inserts/components.mjs` `map-flyto` opens black for the USA (antimeridian bbox) - from V1, still open.
+
+## V2 deliverables
+- `CHRISTIANS_JORDAN_V2_REVIEW.mp4`: 1080x1920, 30 fps, h264 yuv420p tv/bt709 + AAC 48 k, **80.53 s** (79.53 s film + 1 s gold
+  SA outro), 143 MB, every beat cut from the 4K originals (fetch-hq; 0889/0896 from spans fetched before their deletion).
+- `.qa.json` pass true, sha256 matches. `CHRISTIANS_JORDAN_V2_REVIEW_chat.mp4` 720x1280, 25 MB, decodes clean.
+- `edit-v2.json` (= `edit.json`), `SCENE-PLAN-V2.md`, `phrases.json`, `cues.json`, `card_team.png` (the photo-card still).
+
+## V2 QA (on the rendered file)
+| gate | result |
+|---|---|
+| selfreview | "No boundary problems. Safe to send." 0 captions flagged. (push.audio cutaway beats not boundary-checked; their windows sit at word gaps) |
+| min-shot | 23 cuts; only "SHORT" = the 1.0 s outro |
+| caption-sync | 51 captions, coverage 1.00, **76 % on-words**, 2 over <50 % speech ("How was it?" 38 %, "It was good." 41 %: Tal's quiet off-camera question + a 0.3 s answer, now under a music bed), open-err 0.07 s, adrift 0. Not flagged |
+| qa-gate | **PASS, 0 hard.** -14.2 LUFS, -1.4 dBTP, 0 black, 0 freezes (after the trim fix), 0 flash cuts (after flash -> leak), 0 silence gaps, 0 duplicate shots, logo 0.841. Soft: audio_clicks at 15.4, 19.2, 49.8 s and later (inside the takes / insert SFX; not heard) |
+Fixed on the way, each seen on frames: hook punch-in cut the host in half (x 0.33 -> 0.42); "To get baptized" caption
+doubled the CHRISTIAN title (pops now replace the caption); AMERICA title + US flag ran past the whip onto the host; the
+flag sat on a player's face; NEARLY A LIE. ran into the next shot; the last caption sat over near-silence (dropped).
+
+## V2 vs v4 — same instruments, measured on both files
+| | v4 | V2 | V1 |
+|---|---|---|---|
+| length | 93.9 s (90.9 film + 3.0 black) | 80.5 s (79.5 film + 1.0 outro) | 80.7 s |
+| cuts/min, automatic (ffmpeg scene>0.3, merged <0.25 s) | **19.1** (29 cuts) | **16.6** (22) | 14.3 (19) |
+| cuts/min incl. cuts confirmed on frames / planned joins | 21.1 (33) | 19.6 (26 joins; 3 punch-in jump cuts the detector misses) | 14.9 |
+| median shot (automatic) | 2.72 s | 2.87 s | 2.98 s |
+| longest shot | 9.43 s | 8.90 s (the meeting) | 10.53 s |
+| words, wpm (local WhisperX on the render) | 271, 173 | 230, 171 | 238, 179 |
+| speech coverage (VAD) | 94.5 % | 90.0 % | - |
+| music (side-channel test) | bed, beat 0.40, flatness 0.0001 | bed, beat 0.53, flatness 0.0 (sits ~2.7 dB hotter vs the voice) | none (0.16, 0.25) |
+| loudness, footage-index instrument | -18.5 LUFS, **+0.4 dBTP (clips)** | -17.2 LUFS, -1.5 dBTP | |
+| loudness, qa-gate (house standard -14 / -1) | not run (private reference) | -14.2 / -1.4 | -14.2 / -1.1 |
+| big headline words | 8 | 6 (CHRISTIAN, BAPTIZED, AMERICA, ISRAEL, NEARLY A LIE., GO VIRAL) + 2,000 YEARS LATER | 0 |
+| graphics | globe, 3 photo boards, archive x2, aerial, website, 3-panel collage | photo card on blur, 1865/1870 timeline, 2,000 slam, US flag pop | lower third, 1870 |
+| transitions | 8 | 6 (5 leaks/whip/flash + a hit) | 0 |
+| team on screen at the open | 1.9 s | **5.5 s** (Montana #1) | 5.5 s |
+| logo / outro | none / 3 s black | **top right all through + 1 s gold outro** (Montana #2, #3) | yes |
+| Israeli flag | shown 67.5 s | **covered** | covered |
+| third-party stock/web | 6 shots | **0** | 0 |
+| ending | host's line, black | **Tal and Nakwan meet: "kindness GO VIRAL", the hug, the names** | same |
+
+### Where V2 beats v4 (and how)
+1. Montana #1: the team in the river holds 5.5 s with a punch-in, vs 1.9 s.
+2. Montana #2 + #3: SA logo top right from frame 0, gold outro instead of 3 s of black.
+3. Ends on a human moment that proves the thesis (Tal and Nakwan meeting, hugging, swapping names) instead of a scripted line.
+4. A reaction beat ("How was it?" / "It was good." + the smile) that v4 does not have.
+5. No Israeli flag on screen (v4 shows one filling the frame); no stock/archive/web material of unknown licence (v4: 6 shots).
+6. Master inside the house standard (-14.2 LUFS / -1.4 dBTP); v4 clips at +0.4 dBTP.
+7. Captions readable on the white robes (outline), and never a top title with a bottom caption on the same frame.
+8. "it felt like home / I felt safe in that water" on pictures of the river and a baptism, not on his off-face shot.
+
+### Where V2 still falls short of v4 (measured, honest)
+1. **Pace:** 16.6 vs 19.1 cuts/min on the same detector; median shot 2.87 vs 2.72 s. V2 has 22 % fewer automatic cuts.
+2. **Less material:** 230 vs 271 words, 79.5 vs 90.9 s of film. v4's best extra beats (the rooftop player on racism, "I
+   expected a war zone", "You don't know if you don't go", the game, the tour, the dinner) are not in Tal's Frame.io.
+3. **The history has no real archive:** v4 shows the college (photos, website) and 1900s America; V2 shows the team plus a
+   timeline and a photo card of the team. "Played their first game ... against a professional team" is cut because no
+   game footage exists for us.
+4. **Fewer graphic devices** than Jonna v6 / the rabbi reel: no cut-out people, no article/receipt cards, no org logo card,
+   no yellow date stamp (the timeline carries the dates).
+5. Music: v4's track not identified; V2 uses "Walking on a Dream" (not licence-cleared) and the bed sits ~2.7 dB hotter
+   relative to the voice than v4's (by the side-channel level; judged acceptable, not ear-checked).
+6. Two short quiet captions ("How was it?", "It was good.") sit over low measured speech.
+
+### Next (V3) if Tal wants it
+- The v4 editor's extra footage (rooftop player, seafront player, scarf coach, game, tour, dinner) uploaded to Frame.io.
+- Real Allen University photos with credit lines (Wikimedia/press kit) for framed archive cards, with his OK on rights.
+- The team cut out over a Jordan River backdrop for the backstory (`hyperframes remove-background`), per the rabbi reel.
+- Restore 0908 / 0924 originals if they still exist somewhere (only 360p proxies remain locally).
