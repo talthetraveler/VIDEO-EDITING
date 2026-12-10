@@ -5659,3 +5659,6 @@ sense -> slide 6 is now hair + sports: *"My hair looks so bad when I'm playing s
 hijab, answered *"You're allowed to show your hair while playing sports? In Iran, women must cover their hair to
 compete. For decades, they were banned from even watching men's matches in stadiums."* **Rule:** the bottom can answer
 the top line directly, as a question back to her, when the parallel is that close.
+**Adding a version to a stack that already exists:** upload into the folder with `deliver()`, then
+`client.files.move(acct, newFileId, { data: { parent_id: <version_stack_id> } })`. The moved file becomes the head.
+`versionStacks.show(..., { include: "head_version" })` is a 422; plain `show()` already returns `head_version`.
