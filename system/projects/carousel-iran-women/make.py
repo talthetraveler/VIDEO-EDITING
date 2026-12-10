@@ -360,7 +360,7 @@ def message(m, out):
         y = text_c(d, ls, big, y, (255, 255, 255), 66) + 8
     y += 44
     call = bold(F + "Montserrat.ttf", 40)
-    cl = wrap(d, m["call"], call, 900)
+    cl = [l for part in m["call"].split("\n") for l in wrap(d, part, call, 900)]  # "\n" in the spec = forced line break
     bh = len(cl) * 54 + 36
     d.rectangle((60, y, W - 60, y + bh), fill=GOLD)
     text_c(d, cl, call, y + 18, (0, 0, 0), 54, shadow=False)

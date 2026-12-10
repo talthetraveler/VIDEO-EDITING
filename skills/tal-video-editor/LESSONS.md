@@ -5622,3 +5622,34 @@ the story (YouTube `oYcaDHEnhbU`, "Karvansara Concert"). Pull single frames with
 whole video, pick the one where she is visibly singing (t=1020 s), and credit the still on the slide.
 **Rule:** a note that names a photo is a note to change the photo. Do it, credit the source, and report what was used.
 Never return it as an open question.
+
+## 2026-12-10 - Nazareth "Did you know?" (NAS style, TAL VOICE VO over his takes + linked B-roll)
+**Tal's notes while it was being built:** (1) *"In tradition, it doesn't need to be a poster, a picture of a sign"* -
+a B-roll span from a walk-through video opened on the basilica's rules board. **Rule:** scrub every downloaded span's
+FIRST frames before using it; a sign, a menu, a lower-third or burned-in subtitles is never the picture for a word.
+(2) *"When you say named in the Quran, you need to find the verse ... and highlight it"* - **a claim about a text shows
+the text**: the verse itself (Quran 3:42, Arabic + English) on a card with the named word in gold #FACC27, then the
+chapter card (Surah Maryam, ch. 19). Arabic: render the card in Chrome headless (PIL here has no raqm, so it cannot
+shape Arabic). (3) *"the captions need to pop up"*, *"same streets, same markets ... with SFX, VFX"* - captions built
+word by word with a scale pop on each new line; a swish on every B-roll cut in a VO run, pop on every title word,
+impact on number reveals, whip/flash on each beat of a list ("same X / same Y / same Z"), riser into a chapter,
+music out for 0.4 s and back in hard on the first VO line. (4) *"add color grade ... like nas daily"* - for NAS cuts
+he WANTS a grade (S-curve, sat 1.22, slightly warm, soft vignette); the "no grade" house rule is for street/POV cuts.
+(5) *"when I interview [the] Christian guy zoom in"* - an interview inside a NAS cut gets punch-ins every sentence
+(wide -> 1.6x on the speaker -> 1.3x -> 1.9x on the payoff line) with a whip, plus his payoff word as a gold title.
+**Machine facts paid for:** Sony footage in this shoot is S-Log3/S-Gamut3.Cine (XML sidecar) - convert with
+`projects/nazareth-did-you-know/lut/slog3cine-709.cube` (built from Sony's curve + matrix), never show it flat.
+YouTube links come video-only here (no format 18): previews `-f 134`, spans `bv*[height<=1080]` + `--download-sections`.
+Many linked videos have their OWN internal cuts - run scene detection on the span and keep every shot clear of them,
+or min-shot flags 0.2-0.4 s micro-shots. Two 360 VR videos (equirectangular) are useless as B-roll. **One ffmpeg graph
+with several `-loop 1` image inputs + subtitles + loudnorm silently dropped 3 s of audio** (the "Welcome to Nazareth"
+line vanished; caught only by re-transcribing the render) - encode video and audio in separate passes and mux.
+**Second round from Tal, same day:** (1) "I hate how my voice sounds on recordings" "sounds weird". The top line is a
+light, everyday gripe in her voice, never a confession: now *"Ugh, my voice doesn't sound good today."* over the
+ORIGINAL stage photo he gave (`p27_stage`), with Parastoo singing below. (2) Slide 10 box in his words: "Share their
+names. Share their stories. / Social media shapes what we believe. / Let's use it for good." `make.py` now takes "\n"
+in a `call` to force line breaks (the auto-wrap split "Share their / stories."). (3) **"Replace on Frame.io" =
+VERSION-STACK, never delete:** upload the new file under the same name, then
+`client.versionStacks.create(acct, folder, { data: { file_ids: [oldId, newId] } })`. The new file becomes the head; the
+old one stays under it with the reviewer's comments (verified: the comment on the old 1.png survived). Done for
+slides 1-6, 8, 10 + REVIEW.jpg in IRAN WOMEN 2 - MONTANA.

@@ -2,10 +2,10 @@
  "slides": [
   {
    "top": {
-    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
-    "fx": 0.5,
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p27_stage.jpg",
+    "fx": 0.52,
     "fy": 0.4,
-    "text": "I hate how my voice sounds on recordings."
+    "text": "Ugh, my voice doesn't sound good today."
    },
    "bottom": {
     "img": "iran2/dl/parastoo_singing_t1020.jpg",
@@ -277,7 +277,7 @@
      "I won’t stop using my voice for you.",
      "You are not alone."
     ],
-    "call": "Say their names. Share their stories. Don't let the world look away.",
+    "call": "Share their names. Share their stories.\nSocial media shapes what we believe.\nLet’s use it for good.",
     "logo": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
     "logofit": true
    }
