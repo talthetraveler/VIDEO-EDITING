@@ -5561,3 +5561,17 @@ not copy: the team leaves the screen at 1.9 s (Montana), no logo and 3 s of blac
 flag filling the frame, 6 stock/archive/web shots of unknown licence, -18.5 LUFS with a +0.4 dBTP true peak.
 **Rule:** when he hands over his own cut as the target, measure it with the instruments used on ours (min-shot,
 WhisperX words, mid/side music test with a no-music control) and diff them line by line before rebuilding.
+
+## 2026-12-10 — Iman (Social Accords): Tal's notes relayed during the build
+1. **"No need text in top and bottom"** (his Frame.io note on his own Dr Jonna V6 at 1:09, given as the level to hit):
+   never a headline / number at the top AND a caption at the bottom on the same frame. On Iman the top `counter`
+   (3,490 killed in Nigeria) was removed for it; top big-numbers are `nocap`.
+2. **"Act of"** (same note): a kinetic headline read "ONE ACTIVE KINDNESS" for "one act of kindness". Read every big
+   headline word as English before render (LESSONS-CORE 5 applies to designed type too).
+3. **An AI stand-in for a person who "can't show his face" gets the face BLURRED, unmistakably** (Tal: "You should blur
+   his face, you know, the AI picture"): whole head pixelated + blurred, checked on a still, a "NAME WITHHELD" stamp and an
+   "AI ILLUSTRATION - NOT A REAL PHOTO" label. Never presented as the real relative.
+4. **B-roll gaps: real footage from anywhere online, YouTube included** (Tal: "find like B-rolls online or YouTube ...
+   anywhere"); a few seconds each, low quality that still holds at 1080x1920, every URL + channel in SOURCES.md, nothing
+   showing actual violence. His own link list (B-ROLL-LINKS.md) is the FIRST source when he sends one; check each link.
+**Rule:** these hold for every talking-to-camera + B-roll cut (formats/voiceover-broll.md TOP LESSONS 14-16).

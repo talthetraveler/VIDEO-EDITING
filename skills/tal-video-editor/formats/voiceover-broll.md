@@ -17,6 +17,9 @@ Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here
 11. In a cut-out or host style, background pictures say the story's point, never the institution's building; kindness pictures pop in FRONT. — L5206-5209
 12. No mid-sentence zoom jumps: one framing per scene, a 12 ms fade on every voice join. — L5210-5211
 13. SFX 5-9 dB under the voice. — L5230
+14. Never a top text AND a bottom caption on one frame ("No need text in top and bottom", Dr Jonna V6 note). — LESSONS 2026-12-10 Iman
+15. An AI stand-in for someone who "can't show his face": whole head blurred + NAME WITHHELD + "AI ILLUSTRATION" label. — LESSONS 2026-12-10 Iman
+16. Gaps get real online footage (YouTube allowed, Tal's link list first), seconds only, every URL logged, no violence. — LESSONS 2026-12-10 Iman
 
 
 
@@ -72,6 +75,32 @@ Script method (when there is a script) and the plan table: `../SCRIPT-TO-SCREEN.
 10. **End on his face with the thesis line.** On a Social Accords post: the brand line ("...the headlines will not show
     you"), then the 1 s gold SA outro. Keep her gore register out: structure only (claim -> receipt -> their words ->
     answer -> identity -> thesis). Third-party clips only when Tal supplies them.
+
+> **2026-12-10: "Tal x Dr Jonna V6" (TAL'S OWN edit, private) = THE LEVEL for this format.** Tal: *"This is the level of
+> editing we should be doing."* Outranks Human Right (below) on structure. Measured (`assets/references/tal-x-dr-jonna-v6/STUDY.md`):
+> 79.5 s, **33.2 cuts/min, median shot 1.50 s, face on screen <= 32 %**, 169 wpm, continuous bed. The speaker is a CUT-OUT
+> in front of the picture the words name (photos, her own flag on "I'm Ethiopian"), or a print sits behind her head;
+> photos are **tilted white-border prints** sliding onto a blurred backdrop; captions in **two tiers** (small white
+> sentence case, then the key words in **big Anton caps**, gold for a name / the payoff); a **yellow box date stamp**;
+> small flag emoji under a country; one logo card, one memorial card; one leak, one zoom-blur; SA wordmark top right,
+> gold outro. **His notes on it: "Act of" (a typo in a headline) and "No need text in top and bottom" -> never a top
+> headline and a bottom caption on the same frame.**
+>
+> **2026-12-10: "Levels of editing" (ig-DgvEPcqhCms, public) = the FINISH reference** (`assets/references/ig-DgvEPcqhCms/STUDY.md`):
+> cut-out people on gradient / parchment, paper-collage scenes, framed photo AND video cards on paper, highlighter on
+> screenshots, circle portraits, italic serif + bold sans, one light leak. Iman used paper prints, a framed video, mixed type.
+>
+> **2026-12-10: "Human Right v3" (Montana, Social Accords, private) = the SFX / VFX / ENERGY reference** (Tal: use it for
+> energy only, not structure). Measured locally (`assets/references/montana-human-right-v3/STUDY.md`): 135.4 s, **34.1
+> cuts/min, median shot 1.20 s**, screen time **A-roll <= 43 % / B-roll 32 % / full-bleed web pages 25 %**, a continuous
+> bed (0 % silent frames), captions white sentence case 1-3 words at **y ~0.66**. Devices: a warm **light-leak bloom
+> (~0.5 s) on section turns** into B-roll; receipts as **full-bleed white pages that drop in (scale, ~6 frames), a yellow
+> marker on the key sentence, slow push, out through white**; alternate A-roll set-ups; a clip on every noun. Her SFX
+> could NOT be measured (the transient detector failed its no-SFX control). First build on it: Iman (2026-12-10),
+> `system/projects/iman-social-accords/` - `tools/render-seg.py` (page / image / video / glitch segments with the marker
+> sweep measured from the live page) + `tools/broll-comp.py` (B-roll track over ONE continuous A-roll audio, leaks,
+> SFX at voice -7 dB, a ducked music bed): the "B-roll track laid over one continuous A-roll audio", "receipt page with a
+> highlight" and "SFX placed on cuts" listed as NOT BUILT below now exist there, project-local, not yet in build-edit.
 
 **Pipeline:** `build-edit.mjs` has `push.audio` (one beat's picture over another beat's sound), `push.nocap`, jump-cut
 zooms, the 16:9 band over blur and `"hit"` on a cut. The receipt card over blurred A-roll and stepped punch-ins with a

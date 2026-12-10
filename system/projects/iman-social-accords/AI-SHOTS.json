@@ -1,0 +1,81 @@
+{
+ "_about": "AI B-roll for the Iman (Social Accords) reel, approved by Tal 2026-12-10 for moments real footage cannot show. Times are SOURCE seconds in Iman.socialaccords.mp4 (WhisperX-aligned word onsets); the film times shift after tightening and are resolved at build. Every prompt: realistic, cinematic documentary, vertical 9:16, no text or logos in frame, nothing gory - the violence is implied (the room, the light, the hands, the aftermath), never shown. Deliver to system/projects/iman-social-accords/ai/<id>.jpg or <id>.mp4. Placeholders are used until they land.",
+ "aspect": "9:16",
+ "shots": [
+  {
+   "id": "ai02-uncle-cell",
+   "at_word": "\"my own uncle was lashed 50 times by his government\" (23.85-27.56)",
+   "kind": "image",
+   "duration_s": 3.0,
+   "why": "Tal's own example: the emotional core of the video, his family's story; implied, never graphic",
+   "prompt": "Vertical 9:16 cinematic documentary shot. A middle-aged Iranian man seen only from behind, sitting on a metal stool in a dim prison cell, shirtless, shoulders hunched, his wrists tied with rope in front of him, harsh light from a small high window throwing his long shadow across a stained concrete wall. His back is in shadow and shows no wounds. Very slow handheld drift. Desaturated, cold, 35mm grain, realistic, no face visible, no blood, no text.",
+   "priority": 1,
+   "note": "credits: ~2 images available (coordinator 2026-12-10) - generate as a STILL; the cut pushes in slowly on it"
+  },
+  {
+   "id": "ai05-no-face",
+   "at_word": "\"I can't even show his face or say his name,\" (34.76-37.33)",
+   "kind": "image",
+   "duration_s": 2.6,
+   "why": "the cut PIXELATES this portrait's face and lays a 'NAME WITHHELD' tag on it (the Dr Jonna V6 pixelated-face device): literally what he says. Never presented as his real uncle: it is a stand-in",
+   "prompt": "Vertical 9:16 photograph in the style of an old family snapshot from the 2000s, slightly faded colour and soft film grain: a middle-aged Iranian man with short greying hair and a neat moustache, white shirt, standing in a modest Tehran living room with a patterned Persian rug and a framed picture on the wall behind him, facing the camera, head and shoulders and upper body visible, natural window light. Realistic, documentary, no text, no logos.",
+   "priority": 2,
+   "note": "credits: ~2 images available - generate as a STILL"
+  },
+  {
+   "id": "ai04-escape-family",
+   "at_word": "\"so he had to escape Iran with his family.\" (32.67-34.52)",
+   "kind": "video",
+   "duration_s": 2.5,
+   "why": "pays off 'escape' with the journey, not a portrait (moved to priority 3: the cut now covers 'escape Iran' with a map of Iran)",
+   "prompt": "Vertical 9:16 cinematic documentary shot at blue dawn. A family of four seen from behind walking up a rocky mountain path near a border, the father carrying a sleeping child on his shoulders, the mother holding a teenage girl's hand, each with one worn bag, mist filling the valley below, snow on distant peaks. Slow tracking shot following them. Realistic, cold blue light, film grain, no faces visible, no text.",
+   "priority": 3
+  },
+  {
+   "id": "ai01-lash-room",
+   "at_word": "\"whipped 74 times.\" (1.77-2.53)",
+   "kind": "video",
+   "duration_s": 2.5,
+   "why": "the hook's second beat: the number lands over the room where it happened; a real flogging is never filmed",
+   "prompt": "Vertical 9:16 cinematic documentary shot. A bare concrete room in an Iranian prison, a single bare bulb hanging over a worn wooden bench, a coiled black leather lash resting on the bench, a woman's dark headscarf lying crumpled on the floor beside it, dust floating in a hard beam of light from a high barred window. Slow push-in toward the lash. Cold teal shadows, warm bulb light, 35mm film grain, shallow depth of field, realistic, no people, no blood, no text.",
+   "priority": 4
+  },
+  {
+   "id": "ai07-bible-hands",
+   "at_word": "\"for just giving someone a Bible.\" (52.63-54.44)",
+   "kind": "video",
+   "duration_s": 2.2,
+   "why": "the smallest act, shown at hand level: what people are imprisoned for",
+   "prompt": "Vertical 9:16 cinematic close-up. Two pairs of hands under a small wooden table in a dim apartment, one hand quietly passing a small dark leather-bound Bible with no readable lettering to the other, warm lamp light, a teacup on the table above, nervous careful movement. Shallow depth of field, realistic documentary look, film grain, no faces, no text.",
+   "priority": 5
+  },
+  {
+   "id": "ai06-door-night",
+   "at_word": "\"the regime goes after anyone who speaks out against them and their families.\" (37.69-41.24)",
+   "kind": "video",
+   "duration_s": 2.6,
+   "why": "'and their families': the knock at the family's door, implied threat",
+   "prompt": "Vertical 9:16 cinematic documentary shot at night. The narrow stairwell landing of an old Tehran apartment building, a wooden front door half open, harsh white flashlight beams from unseen men in the stairwell sweeping across the door, an elderly woman's hand gripping the door frame from inside, warm lamp light behind her. Tense, slow push-in. Realistic, film grain, no faces, no weapons visible, no text.",
+   "priority": 6
+  },
+  {
+   "id": "ai03-night-danger",
+   "at_word": "\"he found out that his life was in danger\" (31.00-32.63)",
+   "kind": "image",
+   "duration_s": 1.8,
+   "why": "the turn from punishment to flight: fear at home, at night",
+   "prompt": "Vertical 9:16 cinematic still. Night inside a modest Tehran apartment, curtains drawn, a man in his fifties sitting on the edge of a bed with his head in his hands, lit only by the cold glow of a mobile phone lying on the blanket beside him, a packed travel bag on the floor. Face turned down and hidden. Realistic documentary photography, deep shadows, muted colours, film grain, no text.",
+   "priority": 7
+  },
+  {
+   "id": "ai08-burned-church",
+   "at_word": "\"In Nigeria, Christians are being slaughtered for their faith.\" (56.15-59.02)",
+   "kind": "video",
+   "duration_s": 2.8,
+   "why": "the aftermath, never the killing: an attacked village church",
+   "prompt": "Vertical 9:16 cinematic documentary shot. Early morning light falling through the broken corrugated roof of a burned village church in rural northern Nigeria, charred wooden benches, a simple wooden cross still standing at the front, ash and smoke haze drifting in the light, a few hymn books scorched on the floor. Slow dolly forward down the aisle. Realistic, muted, film grain, no people, no bodies, no blood, no text.",
+   "priority": 8
+  }
+ ],
+ "_credits": "2026-12-10: OpenArt has 18 credits (~2 images, no video) until Tal tops up. Priority 1-2 first (stills). 3+ only if credits arrive; the cut covers those windows with real footage / graphics meanwhile."
+}
