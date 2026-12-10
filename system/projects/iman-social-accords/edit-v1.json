@@ -1,0 +1,680 @@
+{
+ "_brief": "Iman (Social Accords) - one continuous talking-to-camera take, tightened into 25 jump-cut A-roll beats (1.0x / 1.15x alternating). B-roll, AI shots, motion inserts, SFX, music and captions are laid on afterwards (broll.json + inserts). Built 2026-12-10 by the story-editor agent.",
+ "format": "voiceover-broll",
+ "layout": "vertical",
+ "grade": false,
+ "autoFrame": false,
+ "captionStyle": "nissim",
+ "capWords": 3,
+ "capY": 0.68,
+ "captionFix": {},
+ "out": "IMAN_V1_BROLL_RAW.mp4",
+ "beats": [
+  [
+   "local-eb9dbf333715d631",
+   0.18,
+   2.8,
+   0.5,
+   "HOOK: 'In Iran, a woman was just whipped 74 times.' - his strongest line is already the first line; tight frame for intensity",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   3.9,
+   4.8,
+   0.5,
+   "PIVOT 'Her crime?' - the question, on his face (1.49 s pause cut to ~0.5)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   5.02,
+   7.25,
+   0.5,
+   "'Singing without covering her hair.' - the answer; the BBC receipt lands here",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   7.62,
+   11.05,
+   0.5,
+   "'In Afghanistan, girls are banned from school at age 12.' - second country, second injustice",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   11.5,
+   14.98,
+   0.5,
+   "'And now, women's names are being stripped away from them.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   15.0,
+   18.62,
+   0.5,
+   "'Hospitals have been ordered to stop using them, even on prescriptions.' (jump cut, contiguous)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   18.96,
+   21.85,
+   0.5,
+   "'And almost no one is talking about this.' - the turn: why he is speaking",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   22.02,
+   23.66,
+   0.5,
+   "IDENTITY 'I'm a Christian from Iran,' - who is telling us this",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   23.66,
+   29.4,
+   0.5,
+   "'and my own uncle was lashed 50 times by his government for peacefully protesting.' - the personal stake",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   29.82,
+   34.62,
+   0.5,
+   "'After being tortured, he found out his life was in danger, so he had to escape Iran with his family.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   34.64,
+   41.5,
+   0.5,
+   "'I can't even show his face or say his name, because the regime goes after anyone who speaks out against them and their families.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   41.96,
+   44.95,
+   0.5,
+   "'I know that this regime won't stop at protesters and women.' - widening",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   45.08,
+   49.95,
+   0.5,
+   "'Last year, 250 Christians in Iran were sentenced to a collective 280 years of prison.' (number graphics: Article18 2026 report)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   51.66,
+   54.7,
+   0.5,
+   "'Some of them for just giving someone a Bible.' (2.1 s pause cut)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   54.84,
+   59.1,
+   0.5,
+   "'And it's not just Iran. In Nigeria, Christians are being slaughtered for their faith.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   59.1,
+   62.6,
+   0.5,
+   "'In Myanmar and Sudan, they're being driven out of their villages.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   63.12,
+   65.3,
+   0.5,
+   "'And the world is silent.' - the low point; music drops out, his face held",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.18,
+     1.18
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   65.82,
+   67.24,
+   0.5,
+   "THESIS 1 'Singing shouldn't be a crime.' - callback to the hook",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   67.24,
+   69.04,
+   0.5,
+   "THESIS 2 'Your faith shouldn't be a crime.' - callback to the Christians",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.08,
+     1.08
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   69.04,
+   72.35,
+   0.5,
+   "THESIS 3 'Your own name should not be a crime.' - callback to Afghanistan",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.16,
+     1.16
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   72.46,
+   77.4,
+   0.5,
+   "'I'm so sick of the hate spreading in our world. And if you are too, I have a challenge for you.' - the turn to hope",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   77.56,
+   84.3,
+   0.5,
+   "'I want you to make a video that reminds us of our humanity. Go stand up for someone with a different faith than your own.' - the call",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   84.44,
+   94.52,
+   0.5,
+   "'I joined the Social Accords and they're holding a competition for this. They want us to use our voice for positivity because right now there are a lot of loud, evil voices.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   94.56,
+   96.7,
+   0.5,
+   "'Social media shapes what we believe.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.15,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ],
+  [
+   "local-eb9dbf333715d631",
+   96.8,
+   98.28,
+   0.5,
+   "END on his face with the thesis line: 'Let's use it for good.'",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.36
+   }
+  ]
+ ],
+ "arollOut": "IMAN_V1_RAW.mp4",
+ "_pipeline": "build-edit (out=arollOut: set 'out' back to IMAN_V1_RAW.mp4 before re-running build-edit) -> tools/render-seg.py broll.json -> tools/broll-comp.py broll.json (writes IMAN_V1_BROLL_RAW.mp4) -> apply-inserts.mjs -> phrase-captions.py -> stamp-logo.py",
+ "inserts": [
+  {
+   "at": {
+    "beat": 1,
+    "word": "whipped"
+   },
+   "kind": "big-number",
+   "dur": 1.15,
+   "props": {
+    "value": 74,
+    "label": "lashes"
+   },
+   "anchorY": 1290,
+   "avoidFace": false,
+   "why": "the hook's number lands on 'whipped' with the whip crack (BBC/NYT/CNN 23-24 Nov 2026: 74 lashes)"
+  },
+  {
+   "at": {
+    "beat": 4,
+    "word": "Afghanistan"
+   },
+   "kind": "map-flyto",
+   "dur": 2.2,
+   "props": {
+    "country": "Afghanistan"
+   },
+   "why": "a place gets a map with its name (nas TOP LESSON 5)"
+  },
+  {
+   "at": {
+    "beat": 8,
+    "word": "I'm"
+   },
+   "kind": "lower-third",
+   "dur": 2.5,
+   "props": {
+    "name": "Iman",
+    "role": "Christian from Iran"
+   },
+   "why": "who is telling us this (name from the file name Iman.socialaccords.mp4 - unverified spelling)",
+   "nocap": true
+  },
+  {
+   "at": {
+    "beat": 9,
+    "word": "50"
+   },
+   "kind": "kinetic-headline",
+   "dur": 1.4,
+   "props": {
+    "text": "50 LASHES",
+    "gold": [
+     "50"
+    ]
+   },
+   "anchorY": 1290,
+   "avoidFace": false,
+   "why": "his uncle's number, said by him (not independently verifiable)"
+  },
+  {
+   "at": {
+    "beat": 10,
+    "word": "escape"
+   },
+   "kind": "map-flyto",
+   "dur": 2.2,
+   "props": {
+    "country": "Iran",
+    "flag": false
+   },
+   "why": "'escape Iran with his family' - the country gets its map (no flag: the Islamic Republic flag would read as political here)"
+  },
+  {
+   "at": {
+    "beat": 13,
+    "word": "Last"
+   },
+   "kind": "custom",
+   "lead": 0.05,
+   "props": {
+    "dur": 2.62,
+    "nocap": true,
+    "css": ".bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1100px at 540px 900px,#151b24,#06080c)}\n.t{position:absolute;left:80px;width:920px;top:300px;text-align:center;font:800 58px/1.1 Montserrat;color:#fff;text-transform:uppercase;letter-spacing:.02em}\n.t b{color:#FACC27;font-weight:800}\n.col{position:absolute;bottom:640px;width:280px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}\n.n{font:400 150px/1 Anton;color:#fff;margin-bottom:14px;font-variant-numeric:tabular-nums}\n.bar{width:280px;height:0;border-radius:22px 22px 0 0}\n.y{position:absolute;top:1296px;width:280px;text-align:center;font:800 56px/1 Montserrat;color:rgba(255,255,255,.85)}\n.base{position:absolute;left:120px;width:840px;top:1278px;height:6px;background:rgba(255,255,255,.5);border-radius:3px}\n.tag{position:absolute;left:150px;top:640px;font:800 44px/1 Montserrat;color:#0b0f14;background:#FACC27;padding:14px 22px;border-radius:14px;white-space:nowrap}\n.src{position:absolute;left:90px;width:900px;top:1410px;text-align:center;font:500 34px/1.3 Inter;color:rgba(255,255,255,.62)}",
+    "html": "<div class=\"bg\"></div><div class=\"wrap\" id=\"wrap\"><div class=\"t\" id=\"t\">Christians <b>arrested</b> in Iran</div>\n<div class=\"col\" style=\"left:190px\"><div class=\"n\" id=\"n1\">0</div><div class=\"bar\" id=\"b1\" style=\"background:rgba(255,255,255,.55)\"></div></div>\n<div class=\"col\" style=\"left:610px\"><div class=\"n\" id=\"n2\" style=\"color:#FACC27\">0</div><div class=\"bar\" id=\"b2\" style=\"background:#FACC27\"></div></div>\n<div class=\"base\"></div><div class=\"y\" style=\"left:190px\">2024</div><div class=\"y\" style=\"left:610px\">2025</div>\n<div class=\"tag\" id=\"tag\">NEARLY DOUBLED</div>\n<div class=\"src\" id=\"src\">Source: Article18 / Open Doors / CSW / Middle East Concern,<br>annual report, Feb 2026</div></div>",
+    "js": "tl.fromTo(\".bg\",{opacity:0},{opacity:1,duration:0.18},0);\ntl.fromTo(\"#t\",{opacity:0,y:30},{opacity:1,y:0,duration:0.3,ease:\"power3.out\"},0.04);\ntl.fromTo(\"#b1\",{height:0},{height:330,duration:0.55,ease:\"power3.out\"},0.2);\ntl.fromTo(\"#b2\",{height:0},{height:603,duration:0.75,ease:\"power3.out\"},0.42);\nconst R1=rows(0,139,0.55,0,\"\",\"\"), R2=rows(0,254,0.75,0,\"\",\"\");\nR1.forEach((r,i)=>tl.set(\"#n1\",{textContent:r},0.2+0.55*i/(R1.length-1)));\nR2.forEach((r,i)=>tl.set(\"#n2\",{textContent:r},0.42+0.75*i/(R2.length-1)));\ntl.fromTo(\"#tag\",{opacity:0,scale:0.6,rotation:-8},{opacity:1,scale:1,rotation:-5,duration:0.3,ease:\"back.out(2)\"},1.2);\ntl.fromTo(\"#src\",{opacity:0},{opacity:1,duration:0.3},0.5);\ntl.to(\"#wrap\",{opacity:0,y:-30,duration:0.25,ease:\"power2.in\"},OUT);tl.to(\".bg\",{opacity:0,duration:0.25},OUT);"
+   },
+   "layout": "full",
+   "sfx": [
+    {
+     "id": "sfx-mg-mg_fill",
+     "t": 0.3
+    },
+    {
+     "id": "sfx-mg-mg_chime",
+     "t": 1.2
+    }
+   ],
+   "why": "a graph of the real numbers: 139 -> 254 Christians arrested (Article18 2026 report)"
+  },
+  {
+   "at": {
+    "beat": 13,
+    "word": "collective"
+   },
+   "kind": "big-number",
+   "dur": 1.3,
+   "props": {
+    "value": 280,
+    "suffix": " YEARS",
+    "label": "prison sentences, 2025"
+   },
+   "why": "'a collective 280 years of prison' - Article18 2026: combined sentences 280 years"
+  },
+  {
+   "at": {
+    "beat": 15,
+    "word": "Nigeria"
+   },
+   "kind": "flag-pop",
+   "props": {
+    "country": "Nigeria",
+    "x": 0.5,
+    "y": 0.36
+   },
+   "why": "a country named gets its flag"
+  },
+  {
+   "at": {
+    "beat": 16,
+    "word": "Myanmar"
+   },
+   "kind": "flag-pop",
+   "props": {
+    "country": "Myanmar",
+    "x": 0.5,
+    "y": 0.28,
+    "size": 260
+   },
+   "why": "flag on the word"
+  },
+  {
+   "at": {
+    "beat": 16,
+    "word": "Sudan,"
+   },
+   "kind": "flag-pop",
+   "props": {
+    "country": "Sudan",
+    "x": 0.5,
+    "y": 0.52,
+    "size": 260
+   },
+   "why": "flag on the word"
+  },
+  {
+   "at": {
+    "beat": 21,
+    "word": "challenge"
+   },
+   "kind": "kinetic-headline",
+   "dur": 1.4,
+   "props": {
+    "text": "THE CHALLENGE",
+    "gold": [
+     "CHALLENGE"
+    ]
+   },
+   "anchorY": 1290,
+   "avoidFace": false,
+   "why": "the turn of the film: from the problem to what we do"
+  },
+  {
+   "at": {
+    "beat": 23,
+    "word": "use"
+   },
+   "kind": "kinetic-headline",
+   "dur": 1.5,
+   "props": {
+    "text": "USE OUR VOICE",
+    "gold": [
+     "VOICE"
+    ]
+   },
+   "anchorY": 1290,
+   "avoidFace": false,
+   "why": "his words, in big: breaks a 6 s hold on his face"
+  }
+ ]
+}

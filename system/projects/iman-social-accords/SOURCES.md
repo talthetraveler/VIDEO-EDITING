@@ -89,3 +89,15 @@ OpenArt is at 0 credits; priorities 3-8 in AI-SHOTS.json are covered by real foo
 | music 1 (film 0-58.1 s) | Trent Reznor & Atticus Ross "Hand Covers Bruise" (The Social Network OST), from 20.0 s | Tal's Drive Sound Design / Background Music / Jordy. **Commercial score, licence not established**: Instagram may mute it |
 | music 2 (59.05 s-end) | Max Richter "On the Nature of Daylight", from 283.0 s | same folder, same caveat |
 | SFX | whip crack, paper flip, deep boom (CC0); whooshes, click, film flash, cine hit, heartbeat, rumble riser, glitch (Mixkit Free); insert cues (own synth) | system/library/library.json |
+
+## V2 additions (2026-12-10, "Alliance level" rebuild)
+| seg | file | source | licence / note |
+|---|---|---|---|
+| s21-myanmar | mm_csw.jpg | CSW press release "Military destroys churches in Chin and Kachin States" (Oct 2026) https://www.csw.org.uk/press/military-destroys-churches-in-chin-and-kachin-states/ — image file name credits "Shiga Pyen U": Htingnan Kachin Baptist Church, Banmaw, on fire, October 2026 (also reported by BNI https://www.bnionline.net/en/news/myanmar-junta-torches-church-and-homes-bhamo-kachin-state-clashes-intensify and Burma Research Institute, 14 Oct 2026) | **press photo, not cleared**; credit on screen "CSW / SHIGA PYEN U, OCT 2026". Replaces the 2015 Myitkyina camp photo |
+| (checked, not used) | mm_ct.jpg | Christianity Today 2 Feb 2024 "Report: Myanmar's Military Is Destroying Churches in Chin State" | a destroyed church interior; not used (one shot only on "In Myanmar") |
+| c05b-escape | matte/border_people.mov | people cut out (hyperframes remove-background) of the FRANCE 24 Meghri-crossing clip (iNyaL63Ii5g, 0.8-3.2 s) | news footage, not cleared; used as cut-out figures on a paper map (no footage of his family exists) |
+| c05b, c07 | maps | Natural Earth countries (public domain), drawn flat in render-seg.py | — |
+| c07 | matte/flat.mp4 | Iman's own take, zoom-free, inside a circle portrait | own footage |
+| c11 | malawi_26.jpg, nakwan_7.jpg, parastoo_c.jpg | stills from Tal's POV_MALAWI_RAW (26 s), the Christians-at-the-Jordan IMG_0889 (7 s), and Parastoo Ahmadi's concert (YouTube oYcaDHEnhbU) | own footage x2; Parastoo's concert not cleared |
+| all c* | matte/windows_matte.mov | Iman cut out of his own take with `npx hyperframes remove-background` (CPU, ~1 fps), 12 windows, 25.3 s | own footage |
+| backdrops | bg/violet, magenta, night, parchment, newsprint .png | drawn in code (tools/backdrops.py); newsprint prints the BBC / RFE / Article18 / EWTN / VOA screenshots faintly into the paper | — |

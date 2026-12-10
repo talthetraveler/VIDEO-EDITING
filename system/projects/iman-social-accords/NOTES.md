@@ -70,3 +70,56 @@ lines, 8 prints/splits, 6 highlighted pages).
 - The Afghanistan map shows the Afghan (Republic) tricolour from the map engine; Iran's map has no flag on purpose.
 - `counter` (3,490 killed in Nigeria) was removed after Tal's "no text top and bottom" note; that number is not on screen.
 - Captions over the white web pages and the paper prints sit on a soft dark band (never white on white).
+
+---
+# V2 — "Bro use the alliance level edit on Iman" (2026-12-10)
+
+Deliverables (V1 kept untouched): `IMAN_V2_REVIEW.mp4` (1080x1920, 30 fps, 92.0 s incl. 1 s outro, logo top right),
+`IMAN_V2_REVIEW_chat.mp4` (720x1280, 13.1 MB), `.qa.json` / `.qa.jpg`. Specs: `broll.json` (V2; V1 kept as `broll-v1.json`),
+`edit.json` (V2 out + inserts; V1 kept as `edit-v1.json`). Intermediates `IMAN_V2_BROLL_RAW / _INS_RAW / _CAP.mp4`.
+
+## What changed
+- **True cut-outs:** `npx hyperframes remove-background` (CPU, ~1-1.5 fps) on a ZOOM-FREE rebuild of the A-roll
+  (`tools/flatfilm.py`; the 1.15x jump-cut frames cut his hair at the top edge). 12 windows, 25.3 s, matte on A:
+  (`matte/windows_matte.mov`). Hair edges checked on full-size stills: clean. Side edges of his frame are faded (his
+  shoulders run off the source frame). Dark-room A-roll left in the film: only the 2 s glitch on "loud, evil voices".
+- **Backdrops** (`tools/backdrops.py`): violet, magenta, night gradients; parchment with torn strips and stains; newsprint
+  printed with the stories' real headlines, faded.
+- **New kind `comp`** in `render-seg.py`: backdrop + prints / circle portraits / framed videos placed around and BEHIND the
+  cut-out + collage maps (Natural Earth) + dashed animated routes + cut-out figures.
+- **Paper collage** for the uncle's escape (no footage exists): Iran on a paper map, a dashed route out, real people with
+  suitcases cut out of the FRANCE 24 Meghri-crossing clip walking across it. Replaces V1's border clip + Iran map fly-to.
+- **World map + circle portrait** on "And it's not just Iran": the four countries of the next lines in red, Iman speaking
+  inside a circle.
+- **Circle portraits** around him on "use our voice" (the Malawi man, Parastoo, Tal + Nakwan).
+- **Framed video windows**: the Nigeria vigil on the night gradient, the Kaduna church on paper.
+- **Myanmar:** Tal's CSW link: Htingnan Kachin Baptist Church, Banmaw, burning (Oct 2026); the 2015 camp photo is gone.
+- **Flags:** Myanmar on its own beat (53.6-54.7), Sudan on its own beat (54.7-56.5), each centred at y 0.30.
+
+## QA (rendered file)
+qa-gate PASS (0 hard): -14.6 LUFS, -1.9 dBTP, 0 black frames, logo found (score 0.978), no duplicate shots. min-shot: every
+shot >= 1.2 s except the 1 s outro. selfreview: no boundary problems. caption sync: 83 captions, 82 % on-words, 3 over
+silence (soft, same 3 as V1), open error 0.06 s.
+
+## V2 vs the Alliance reel (same instruments)
+| | Iman V2 | Alliance | Dr Jonna V6 | Iman V1 |
+|---|---|---|---|---|
+| cuts/min | 29.0 | 34.7 | 33.2 | 31.0 |
+| median shot | 1.87 s | 1.20 s | 1.50 s | 1.80 s |
+| face > 25 % width | 32 % (now cut-outs, not the dark room) | 18 % | 32 % | 34 % |
+| dark-room A-roll | ~2 s (glitch only) | — | — | ~18 s |
+
+Device by device:
+| device | Alliance | Iman V2 | still weaker |
+|---|---|---|---|
+| cut-out subject on gradient / paper | yes, still photos | yes, LIVE talking cut-out, 12 windows | always the same chest-up centred framing; soft faded shoulders; no poses or props |
+| gradients | violet / magenta with watercolour leaves | violet / magenta / night with ink blooms + grain | no leaf / watercolour texture |
+| parchment | torn edges, tape, stains | torn strips, stains, newsprint variant | no tape, prints have no torn edges |
+| paper-collage scenes | 3 (flag maps + walking man, sun + graves, armchair + props) | 2 (escape map + route + walkers; red world map) | fewer, simpler, no illustrated props |
+| prints / framed videos / poster | many | 7 prints, 2 framed videos | — |
+| circle portraits | 1 (slides in) | 4 (one live) | ours pop in, no slide |
+| highlighted article screenshots | 1 | 6 | — |
+| mixed type | italic serif + bold sans TITLES at the top | Georgia bold italic + Anton KEY LINES in the caption band | no top titles (Tal: never top + bottom text) |
+| transitions | 4 white flashes into warm leaks, 1 upward wipe | 4 warm leaks | no white-flash punch, no wipe |
+| pace | 34.7 / min, 1.2 s | 29.0 / min, 1.87 s | slower: the hard 1.2 s gate + longer cut-out holds |
+| bed | loud (2.9 dB under voice) | ~8 dB under | quieter by choice (Tal's "well below dialogue") |

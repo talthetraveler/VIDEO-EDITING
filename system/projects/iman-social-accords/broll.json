@@ -1,7 +1,7 @@
 {
  "segDir": "A:/CLAUDE WORK/studio-data/iman-broll/segs",
  "film": "IMAN_V1_RAW.mp4",
- "out": "IMAN_V1_BROLL_RAW.mp4",
+ "out": "IMAN_V2_BROLL_RAW.mp4",
  "leaks": [
   16.3,
   41.2,
@@ -134,23 +134,35 @@
  "musicUnder": 17,
  "segs": [
   {
-   "id": "sp0-iran",
+   "id": "c01-hook",
    "t": 0.0,
    "t1": 1.52,
-   "kind": "split",
-   "film": "IMAN_V1_RAW.mp4",
-   "ss": 0.0,
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/azadi.jpg",
-   "w": 700,
-   "tilt": -3,
-   "cy": 380,
-   "why": "HOOK 'In Iran,' - Iman in front of a print of the Azadi Tower, Tehran: the place on the first word (Dr Jonna V6 opens the same way)",
-   "dur": 1.52
+   "dur": 1.52,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/azadi.jpg",
+     "w": 440,
+     "cx": 250,
+     "cy": 520,
+     "tilt": -7,
+     "enter": "drop"
+    },
+    {
+     "type": "iman",
+     "scale": 0.84,
+     "cx": 540,
+     "bottom": 1960
+    }
+   ],
+   "why": "HOOK 'In Iran,' - Iman cut out on the violet gradient, a print of the Azadi Tower behind his shoulder (Alliance opening device)"
   },
   {
    "id": "s01-card-parastoo",
    "t": 1.52,
-   "t1": 2.76,
+   "t1": 3.52,
    "kind": "card",
    "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/bbc_parastoo.png",
    "crop": [
@@ -166,14 +178,14 @@
     1.0,
     1.04
    ],
-   "why": "'whipped 74 times' - the woman herself, Parastoo Ahmadi (BBC photo of her concert), as a tilted print; the 74 lands under it (AI lash room dropped: credits)",
-   "dur": 1.24
+   "why": "'whipped 74 times' - the woman herself, Parastoo Ahmadi (BBC photo of her concert), as a tilted print; the 74 lands under it (AI lash room dropped: credits); 'Her crime?' lands on her print",
+   "dur": 2.0
   },
   {
    "id": "s02-concert",
    "t": 3.52,
-   "t1": 5.8,
-   "dur": 2.28,
+   "t1": 6.02,
+   "dur": 2.5,
    "kind": "video",
    "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
    "ss": 12.0,
@@ -298,24 +310,53 @@
    "dur": 1.75
   },
   {
-   "id": "sp1-christian",
+   "id": "c03-noone",
+   "t": 16.3,
+   "t1": 19.17,
+   "dur": 2.87,
+   "kind": "comp",
+   "bg": "newsprint",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.9,
+     "cx": 540,
+     "bottom": 2030
+    }
+   ],
+   "why": "'And almost no one is talking about this.' - cut-out on newsprint made of the stories' own headlines, faded"
+  },
+  {
+   "id": "c04-christian",
    "t": 19.17,
    "t1": 21.45,
-   "kind": "split",
-   "film": "IMAN_V1_RAW.mp4",
-   "ss": 19.17,
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_church.jpg",
-   "w": 680,
-   "tilt": 3,
-   "cy": 380,
-   "why": "'I'm a Christian from Iran' - Iman in front of a church in Tehran (the Dr Jonna V6 speaker-in-front-of-the-photo device)",
    "dur": 2.28,
-   "crop": [
-    0,
-    1800,
-    3840,
-    4680
-   ]
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_church.jpg",
+     "crop": [
+      0,
+      1800,
+      3840,
+      4680
+     ],
+     "w": 440,
+     "cx": 830,
+     "cy": 520,
+     "tilt": 6,
+     "enter": "drop"
+    },
+    {
+     "type": "iman",
+     "scale": 0.84,
+     "cx": 540,
+     "bottom": 1960
+    }
+   ],
+   "why": "'I'm a Christian from Iran' - cut-out with a Tehran church print behind his shoulder"
   },
   {
    "id": "s09-uncle",
@@ -347,20 +388,102 @@
    "dur": 2.3
   },
   {
-   "id": "s11-border",
-   "t": 27.75,
-   "t1": 29.8,
-   "kind": "video",
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/iNyaL63Ii5g_border.mp4",
-   "ss": 1.0,
-   "x": 0.5,
-   "z": [
-    1.0,
-    1.06
+   "id": "c05-tortured",
+   "t": 26.55,
+   "t1": 27.85,
+   "dur": 1.3,
+   "kind": "comp",
+   "bg": "night",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.9,
+     "cx": 540,
+     "bottom": 2030
+    }
    ],
-   "credit": "FRANCE 24",
-   "why": "'his life was in danger, so he had to' - Iranians crossing into Turkey with their suitcases (FRANCE 24)",
-   "dur": 2.05
+   "why": "'After being tortured,' - cut-out on the night gradient, nothing shown"
+  },
+  {
+   "id": "c05b-escape",
+   "t": 27.85,
+   "t1": 31.4,
+   "dur": 3.55,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      34.0,
+      64.0,
+      24.0,
+      44.0
+     ],
+     "box": [
+      40,
+      330,
+      1000,
+      760
+     ],
+     "fill": {
+      "Iran": [
+       196,
+       128,
+       52,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "arrow",
+     "pts": [
+      [
+       620,
+       645
+      ],
+      [
+       517,
+       550
+      ],
+      [
+       407,
+       520
+      ],
+      [
+       340,
+       505
+      ]
+     ],
+     "at": 0.3,
+     "draw": 1.6,
+     "color": [
+      50,
+      30,
+      18,
+      255
+     ],
+     "width": 9
+    },
+    {
+     "type": "figure",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/matte/border_people.mov",
+     "ss": 0.0,
+     "h": 520,
+     "x0": 760,
+     "x1": 420,
+     "y": 1230,
+     "at": 0.0,
+     "flip": true
+    }
+   ],
+   "why": "'his life was in danger, so he had to escape Iran with his family' - a paper-collage scene: Iran on the map, the dashed route out, real people walking with their suitcases cut out of the FRANCE 24 border footage (no footage exists of his family)"
   },
   {
    "id": "s13-noface",
@@ -418,24 +541,36 @@
    "dur": 2.81
   },
   {
-   "id": "sp2-regime",
+   "id": "c06-regime",
    "t": 38.21,
-   "t1": 41.2,
-   "kind": "split",
-   "film": "IMAN_V1_RAW.mp4",
-   "ss": 38.21,
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1_f12.jpg",
-   "w": 680,
-   "tilt": -3,
-   "cy": 380,
-   "why": "'this regime won't stop at protesters and women' - Iman in front of a frame of the 2022 Tehran protests (women unveiled)",
-   "dur": 2.99,
-   "crop": [
-    0,
-    180,
-    608,
-    636
-   ]
+   "t1": 41.34,
+   "dur": 3.13,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1_f12.jpg",
+     "crop": [
+      0,
+      180,
+      608,
+      636
+     ],
+     "w": 440,
+     "cx": 250,
+     "cy": 520,
+     "tilt": -5,
+     "enter": "drop"
+    },
+    {
+     "type": "iman",
+     "scale": 0.84,
+     "cx": 540,
+     "bottom": 1960
+    }
+   ],
+   "why": "'this regime won't stop at protesters and women' - cut-out with a print of the 2022 Tehran protests behind him"
   },
   {
    "id": "s17-evin2",
@@ -497,19 +632,108 @@
    "why": "'for just giving someone a Bible' - hands turning the pages of a Bible (CBN News, 'Something Unexpected Is Happening to Christianity Inside Iran', Tal's link 3)"
   },
   {
-   "id": "s19-vigil",
+   "id": "c07-notjust",
+   "t": 49.11,
+   "t1": 50.4,
+   "dur": 1.29,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      -20.0,
+      140.0,
+      -12.0,
+      58.0
+     ],
+     "box": [
+      30,
+      250,
+      1020,
+      560
+     ],
+     "fill": {
+      "Iran": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Nigeria": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Myanmar": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Sudan": [
+       176,
+       40,
+       32,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/matte/flat.mp4",
+     "video": true,
+     "ss": 49.11,
+     "crop": [
+      240,
+      400,
+      840,
+      1000
+     ],
+     "w": 460,
+     "cx": 540,
+     "cy": 1000,
+     "circle": true,
+     "enter": "pop"
+    }
+   ],
+   "why": "'And it's not just Iran.' - a paper world map with the four countries of the next lines in red; Iman speaking inside a circle portrait under it (Alliance circle device)"
+  },
+  {
+   "id": "c19-vigil",
    "t": 50.4,
    "t1": 51.95,
-   "kind": "video",
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/nigeria_vigil.webm",
-   "ss": 8.0,
-   "z": [
-    1.0,
-    1.06
+   "dur": 1.55,
+   "kind": "comp",
+   "bg": "night",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/nigeria_vigil.webm",
+     "video": true,
+     "ss": 8.0,
+     "crop": [
+      0,
+      120,
+      608,
+      930
+     ],
+     "w": 760,
+     "cx": 540,
+     "cy": 820,
+     "tilt": -2,
+     "enter": "drop"
+    }
    ],
-   "credit": "CHURCH VIGIL, NIGERIA / CC BY-SA 4.0",
-   "why": "'In Nigeria, Christians' - a real Nigerian church vigil (the faith, before the violence)",
-   "dur": 1.55
+   "why": "'In Nigeria, Christians' - the Nigerian church vigil as a framed video window on the night gradient (Alliance device)",
+   "credit": "CHURCH VIGIL, NIGERIA / CC BY-SA 4.0"
   },
   {
    "id": "s20-church",
@@ -532,16 +756,16 @@
    "cy": 820
   },
   {
-   "id": "s21-idp",
+   "id": "s21-myanmar",
    "t": 53.4,
    "t1": 54.7,
    "kind": "card",
-   "src": "A:/CLAUDE WORK/studio-data/iman-broll/idp_camp.jpg",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/mm_csw.jpg",
    "w": 900,
    "tilt": -3,
    "cy": 900,
-   "credit": "IDP CAMP, MYITKYINA, MYANMAR / CC BY-SA 3.0",
-   "why": "'In Myanmar' - a camp for displaced people in Myitkyina, Kachin State",
+   "credit": "CSW / SHIGA PYEN U, OCT 2026",
+   "why": "'In Myanmar' - Htingnan Kachin Baptist Church in Banmaw burning, October 2026 (photo via CSW, Tal's link 5)",
    "dur": 1.3,
    "bg": "paper"
   },
@@ -560,6 +784,23 @@
    "credit": "VOA / PUBLIC DOMAIN",
    "why": "'and Sudan, they're being driven out of their villages' - a crowded camp of Sudanese refugees in eastern Chad (VOA, 2023), one continuous shot",
    "dur": 2.17
+  },
+  {
+   "id": "c08-silent",
+   "t": 56.87,
+   "t1": 59.05,
+   "dur": 2.18,
+   "kind": "comp",
+   "bg": "night",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.9,
+     "cx": 540,
+     "bottom": 2030
+    }
+   ],
+   "why": "'And the world is silent.' - cut-out alone on the night gradient; the music has stopped"
   },
   {
    "id": "s24-sing",
@@ -608,6 +849,23 @@
    "dur": 1.65
   },
   {
+   "id": "c09-crime",
+   "t": 63.95,
+   "t1": 65.58,
+   "dur": 1.63,
+   "kind": "comp",
+   "bg": "magenta",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.84,
+     "cx": 540,
+     "bottom": 1960
+    }
+   ],
+   "why": "THESIS 3 'should not be a crime.' - cut-out on magenta (echoes 'Her crime?')"
+  },
+  {
    "id": "s21b-hate",
    "t": 65.58,
    "t1": 67.9,
@@ -622,6 +880,23 @@
    "credit": "CBC NEWS",
    "why": "'the hate spreading in our world' - hands typing on a laptop in the dark (CBC report on online hate)",
    "dur": 2.32
+  },
+  {
+   "id": "c10-challenge",
+   "t": 67.9,
+   "t1": 70.52,
+   "dur": 2.62,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.9,
+     "cx": 540,
+     "bottom": 2030
+    }
+   ],
+   "why": "'And if you are too, I have a challenge for you.' - cut-out on violet under THE CHALLENGE"
   },
   {
    "id": "s27-handshake",
@@ -702,6 +977,74 @@
    "cropW": 1080
   },
   {
+   "id": "c11-voice",
+   "t": 79.3,
+   "t1": 83.0,
+   "dur": 3.7,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/malawi_26.jpg",
+     "crop": [
+      420,
+      370,
+      980,
+      930
+     ],
+     "w": 250,
+     "cx": 170,
+     "cy": 420,
+     "circle": true,
+     "enter": "pop",
+     "at": 0.0,
+     "tilt": 0
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/parastoo_c.jpg",
+     "crop": [
+      390,
+      0,
+      810,
+      420
+     ],
+     "w": 250,
+     "cx": 910,
+     "cy": 420,
+     "circle": true,
+     "enter": "pop",
+     "at": 0.25,
+     "tilt": 0
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/nakwan_7.jpg",
+     "crop": [
+      130,
+      420,
+      1080,
+      1370
+     ],
+     "w": 250,
+     "cx": 160,
+     "cy": 790,
+     "circle": true,
+     "enter": "pop",
+     "at": 0.5,
+     "tilt": 0
+    },
+    {
+     "type": "iman",
+     "scale": 0.84,
+     "cx": 540,
+     "bottom": 1960
+    }
+   ],
+   "why": "'a competition ... use our voice for positivity' - circle portraits of voices from Tal's films and Parastoo (who sang) pop in around him (Alliance circle device)"
+  },
+  {
    "id": "s32-hate2",
    "t": 83.0,
    "t1": 85.25,
@@ -761,6 +1104,23 @@
    "why": "'Social media shapes what we believe' - it is literally the Social Accords' own headline",
    "dur": 2.14,
    "cropW": 1080
+  },
+  {
+   "id": "c12-good",
+   "t": 89.47,
+   "t1": 90.93,
+   "dur": 1.46,
+   "kind": "comp",
+   "bg": "magenta",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.9,
+     "cx": 540,
+     "bottom": 2030
+    }
+   ],
+   "why": "END 'Let's use it for good.' - on his face, cut out on magenta, FOR GOOD in gold"
   }
  ],
  "keylines": [

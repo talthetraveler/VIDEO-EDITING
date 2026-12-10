@@ -8,7 +8,7 @@
  "capWords": 3,
  "capY": 0.68,
  "captionFix": {},
- "out": "IMAN_V1_BROLL_RAW.mp4",
+ "out": "IMAN_V2_BROLL_RAW.mp4",
  "beats": [
   [
    "local-eb9dbf333715d631",
@@ -549,19 +549,6 @@
   },
   {
    "at": {
-    "beat": 10,
-    "word": "escape"
-   },
-   "kind": "map-flyto",
-   "dur": 2.2,
-   "props": {
-    "country": "Iran",
-    "flag": false
-   },
-   "why": "'escape Iran with his family' - the country gets its map (no flag: the Islamic Republic flag would read as political here)"
-  },
-  {
-   "at": {
     "beat": 13,
     "word": "Last"
    },
@@ -623,24 +610,23 @@
    "props": {
     "country": "Myanmar",
     "x": 0.5,
-    "y": 0.28,
+    "y": 0.3,
     "size": 260
    },
-   "why": "flag on the word"
+   "why": "flag on the word",
+   "dur": 1.1
   },
   {
-   "at": {
-    "beat": 16,
-    "word": "Sudan,"
-   },
+   "at": 54.72,
    "kind": "flag-pop",
    "props": {
     "country": "Sudan",
     "x": 0.5,
-    "y": 0.52,
+    "y": 0.3,
     "size": 260
    },
-   "why": "flag on the word"
+   "why": "flag on the word",
+   "lead": 0.0
   },
   {
    "at": {

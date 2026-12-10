@@ -5575,3 +5575,12 @@ WhisperX words, mid/side music test with a no-music control) and diff them line 
    anywhere"); a few seconds each, low quality that still holds at 1080x1920, every URL + channel in SOURCES.md, nothing
    showing actual violence. His own link list (B-ROLL-LINKS.md) is the FIRST source when he sends one; check each link.
 **Rule:** these hold for every talking-to-camera + B-roll cut (formats/voiceover-broll.md TOP LESSONS 14-16).
+
+## 2026-12-10 — Iman V2: "Bro use the alliance level edit on Iman" (Tal, on V1)
+V1's feathered "split" (his whole frame scaled into the lower part) was not a cut-out and did not reach the level. The bar
+is the Alliance reel (ig-DgvEPcqhCms): the speaker TRULY cut out (`npx hyperframes remove-background`, CPU ~1-1.5 fps,
+clean on his curly hair) on drawn gradients / parchment / newsprint, prints and circles around and behind him,
+paper-collage maps with a dashed route and cut-out figures, white flashes into leaks on chapter turns.
+**Rules learned building it:** matte a ZOOM-FREE rebuild of the A-roll (a 1.15x jump-cut frame cuts the hair at the top
+edge, and a cut-out shows that line); when the cut-out is smaller than the frame, fade the frame's side edges (his
+shoulders run off the source frame and leave straight cuts); keep his chin above the caption band (shift <= ~200 px).

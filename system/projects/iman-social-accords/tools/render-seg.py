@@ -329,8 +329,253 @@ def render_split(s, out):
     p.wait()
 
 
+BGDIR = "A:/CLAUDE WORK/studio-data/iman-broll/bg/"
+MATTE = "A:/CLAUDE WORK/studio-data/iman-broll/matte/"
+
+
+class RGBAReader:
+    """Frames from a video (rgba for ProRes 4444 mattes, rgb otherwise), one at a time."""
+    def __init__(self, src, ss, n, size=None, alpha=True):
+        w, h = probe(src)
+        self.w, self.h = (size or (w, h))
+        self.bpp = 4 if alpha else 3
+        vf = "fps=30" + (f",scale={self.w}:{self.h}" if size else "")
+        self.p = subprocess.Popen([FF, "-v", "error", "-ss", f"{ss:.3f}", "-i", src, "-frames:v", str(n), "-vf", vf, "-f", "rawvideo",
+                                   "-pix_fmt", "rgba" if alpha else "rgb24", "-"], stdout=subprocess.PIPE)
+        self.last = None
+
+    def next(self):
+        raw = self.p.stdout.read(self.w * self.h * self.bpp)
+        if len(raw) == self.w * self.h * self.bpp:
+            self.last = Image.frombytes("RGBA" if self.bpp == 4 else "RGB", (self.w, self.h), raw)
+        return self.last
+
+
+def _ease(f, n):
+    a = max(0.0, min(1.0, f / max(1, n)))
+    return 1 - (1 - a) ** 3
+
+
+def _print(im, circle=False, border=16):
+    """A photo as a print (white border, rounded, shadow) or a circle portrait (white ring)."""
+    im = im.convert("RGB")
+    if circle:
+        s = min(im.width, im.height)
+        im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width - s) // 2 + s, (im.height - s) // 2 + s))
+        ring = Image.new("RGBA", (s + 2 * border, s + 2 * border), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ring)
+        d.ellipse([0, 0, ring.width - 1, ring.height - 1], fill=(255, 255, 255, 255))
+        m = Image.new("L", (s, s), 0)
+        ImageDraw.Draw(m).ellipse([0, 0, s - 1, s - 1], fill=255)
+        ring.paste(im, (border, border), m)
+        return _shadowed(ring)
+    card = Image.new("RGBA", (im.width + 2 * border, im.height + 2 * border), (255, 255, 255, 255))
+    card.paste(im, (border, border))
+    m = Image.new("L", card.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=12, fill=255)
+    card.putalpha(m)
+    return _shadowed(card)
+
+
+_GEO = None
+
+
+def _country_poly(name):
+    global _GEO
+    if _GEO is None:
+        _GEO = json.load(open("C:/Users/taldo/Downloads/videos to edit/system/tools/maps/geo/countries.geojson", encoding="utf-8"))
+    for f in _GEO["features"]:
+        pr = f["properties"]
+        if name.lower() in [str(pr.get(k, "")).lower() for k in ("NAME", "name", "ADMIN", "NAME_EN", "admin")]:
+            g = f["geometry"]
+            polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+            return [p[0] for p in polys]
+    raise SystemExit("no country " + name)
+
+
+def _all_polys():
+    _country_poly("Iran")
+    out = []
+    for f in _GEO["features"]:
+        g = f["geometry"]
+        if not g:
+            continue
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        out += [p[0] for p in polys]
+    return out
+
+
+def _draw_map(L, fr):
+    """A flat paper-collage map: the named countries filled, the others as faint outlines (equirectangular, cropped)."""
+    lon0, lon1, lat0, lat1 = L["bbox"]
+    x0, y0, w, h = L["box"]
+    def P(lon, lat):
+        return (x0 + (lon - lon0) / (lon1 - lon0) * w, y0 + (lat1 - lat) / (lat1 - lat0) * h)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for poly in _all_polys():
+        pts = [P(a, b) for a, b in poly]
+        if all(p[0] < x0 - 200 or p[0] > x0 + w + 200 for p in pts):
+            continue
+        d.polygon(pts, fill=tuple(L.get("land", (205, 190, 160, 255))), outline=(150, 132, 104, 255))
+    for name, col in L.get("fill", {}).items():
+        for poly in _country_poly(name):
+            d.polygon([P(a, b) for a, b in poly], fill=tuple(col), outline=(90, 60, 30, 255))
+    m = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(m).rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=10, fill=255)
+    lay.putalpha(ImageChops.multiply(lay.split()[3], m))
+    fr.alpha_composite(lay)
+    return P
+
+
+def render_comp(s, out):
+    """kind "comp": the "Levels of editing" finish - a drawn backdrop, prints / circles / framed videos placed around and
+    BEHIND him, Iman as a true cut-out (hyperframes remove-background matte of the zoom-free A-roll), collage maps,
+    dashed arrows and cut-out figures. Layers are drawn in order; each enters on its own time."""
+    n = int(round(s["dur"] * FPS))
+    bgname = s.get("bg", "violet")
+    bg = Image.open(bgname if os.path.exists(bgname) else BGDIR + bgname + ".png").convert("RGB")
+    if s.get("capband", bgname in ("parchment", "newsprint")):
+        band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(band)
+        for yy in range(1140, 1560):
+            a = min(1.0, (yy - 1140) / 150) if yy < 1410 else max(0.0, 1 - (yy - 1410) / 150)
+            bd.line([(0, yy), (W, yy)], fill=(20, 14, 8, int(150 * a)))
+        bg = Image.alpha_composite(bg.convert("RGBA"), band).convert("RGB")
+    wins = json.load(open(MATTE + "windows.json"))
+    readers, statics = {}, {}
+    for i, L in enumerate(s["layers"]):
+        t = L["type"]
+        if t == "iman":
+            w = next(w for w in wins if w["film0"] - 0.02 <= s["t"] <= w["film1"])   # a few frames past the window end hold its last frame
+            ss = w["offset_frames"] / 30 + (s["t"] - w["film0"])
+            readers[i] = RGBAReader(MATTE + "windows_matte.mov", ss, n + 2)
+        elif t == "figure":
+            readers[i] = RGBAReader(L["src"], L.get("ss", 0), n + 2)
+        elif t == "photo" and L.get("video"):
+            vw, vh = probe(L["src"])
+            readers[i] = RGBAReader(L["src"], L.get("ss", 0), n + 2, alpha=False)
+        elif t == "photo":
+            im = Image.open(L["src"]).convert("RGB")
+            if L.get("crop"):
+                im = im.crop(tuple(int(v) for v in L["crop"]))
+            k = L["w"] / im.width
+            im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+            statics[i] = _print(im, L.get("circle", False))
+    p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", out],
+                         stdin=subprocess.PIPE)
+    z0, z1 = s.get("z", [1.0, 1.03])
+    for f in range(n):
+        fr = bg.copy().convert("RGBA")
+        for i, L in enumerate(s["layers"]):
+            t = L["type"]
+            st = int(round(L.get("at", 0) * FPS))
+            if f < st:
+                if t in readers:
+                    readers[i].next() if t != "iman" else None
+                continue
+            e = _ease(f - st, L.get("in", 7))
+            if t == "map":
+                P = _draw_map(L, fr)
+                L["_P"] = P
+            elif t == "arrow":
+                pts = L["pts"]
+                prog = _ease(f - st, int(L.get("draw", 1.2) * FPS))
+                segs = list(zip(pts[:-1], pts[1:]))
+                tot = sum(((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5 for a, b in segs)
+                left = tot * prog
+                d = ImageDraw.Draw(fr)
+                last = pts[0]
+                for a, b in segs:
+                    sl = ((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5
+                    if left <= 0:
+                        break
+                    u = min(1.0, left / sl)
+                    steps = int(sl * u / 26)
+                    for k in range(steps):
+                        q0 = k / max(1, sl / 26)
+                        q1 = min(u, (k + 0.55) / max(1, sl / 26))
+                        d.line([(a[0] + (b[0] - a[0]) * q0, a[1] + (b[1] - a[1]) * q0), (a[0] + (b[0] - a[0]) * q1, a[1] + (b[1] - a[1]) * q1)],
+                               fill=tuple(L.get("color", (40, 28, 18, 255))), width=L.get("width", 9))
+                    last = (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u)
+                    left -= sl
+                if prog >= 0.98:
+                    a, b = pts[-2], pts[-1]
+                    import math
+                    ang = math.atan2(b[1] - a[1], b[0] - a[0])
+                    hl = 34
+                    d.polygon([b, (b[0] - hl * math.cos(ang - 0.45), b[1] - hl * math.sin(ang - 0.45)),
+                               (b[0] - hl * math.cos(ang + 0.45), b[1] - hl * math.sin(ang + 0.45))], fill=tuple(L.get("color", (40, 28, 18, 255))))
+            elif t == "iman":
+                im = readers[i].next()
+                if im is None:
+                    continue
+                sc = L.get("scale", 0.9) * (z0 + (z1 - z0) * f / max(1, n - 1))
+                c = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+                if c.width < W + 4:          # his shoulders run off the source frame: fade the frame's side edges so no straight cut shows
+                    if "_ramp" not in L or L["_ramp"].size != c.size:
+                        r = Image.new("L", c.size, 255)
+                        rd = ImageDraw.Draw(r)
+                        fw = L.get("fade", 110)
+                        for xx in range(fw):
+                            a = int(255 * (xx / fw) ** 1.6)
+                            rd.line([(xx, 0), (xx, c.height)], fill=a)
+                            rd.line([(c.width - 1 - xx, 0), (c.width - 1 - xx, c.height)], fill=a)
+                        L["_ramp"] = r
+                    c.putalpha(ImageChops.multiply(c.split()[3], L["_ramp"]))
+                x = int(L.get("cx", 540) - c.width / 2)
+                y = int(L.get("bottom", 1920) - c.height)
+                fr.alpha_composite(c, (x, y))
+            elif t == "figure":
+                im = readers[i].next()
+                if im is None:
+                    continue
+                if L.get("crop"):
+                    im = im.crop(tuple(L["crop"]))
+                k = L["h"] / im.height
+                c = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+                if L.get("flip"):
+                    c = c.transpose(Image.FLIP_LEFT_RIGHT)
+                a = (f - st) / max(1, n - st - 1)
+                x = int(L["x0"] + (L["x1"] - L["x0"]) * a - c.width / 2)
+                y = int(L["y"] - c.height)
+                fr.alpha_composite(c, (x, y))
+            elif t == "photo":
+                if L.get("video"):
+                    raw = readers[i].next()
+                    im = raw.copy()
+                    if L.get("crop"):
+                        im = im.crop(tuple(int(v) for v in L["crop"]))
+                    k = L["w"] / im.width
+                    card = _print(im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR), L.get("circle", False))
+                else:
+                    card = statics[i]
+                ent = L.get("enter", "drop")
+                sc = (1.12 - 0.12 * e) if ent == "drop" else (0.2 + 0.8 * e if ent == "pop" else 1.0)
+                sc *= 1 + L.get("grow", 0.03) * (f - st) / max(1, n)
+                rot = L.get("tilt", 0) * (1.6 - 0.6 * e)
+                c = card.resize((max(2, int(card.width * sc)), max(2, int(card.height * sc))), Image.BILINEAR)
+                if rot:
+                    c = c.rotate(rot, resample=Image.BICUBIC, expand=True)
+                if e < 1:
+                    a = c.split()[3].point(lambda v: int(v * min(1.0, e * 1.6)))
+                    c.putalpha(a)
+                dx = {"slide-l": -700 * (1 - e), "slide-r": 700 * (1 - e)}.get(ent, 0)
+                dy = 60 * (1 - e) if ent == "drop" else 0
+                fr.alpha_composite(c, (int(L["cx"] - c.width / 2 + dx), int(L["cy"] - c.height / 2 + dy)))
+        if s.get("credit"):
+            ImageDraw.Draw(fr).text((46, 236), s["credit"], font=_font("Montserrat.ttf", 28, "Bold"), fill=(255, 255, 255, 255),
+                                    stroke_width=2, stroke_fill=(0, 0, 0, 255))
+        p.stdin.write(fr.convert("RGB").tobytes())
+    p.stdin.close()
+    p.wait()
+
+
 def render(s, out):
     k = s["kind"]
+    if k == "comp":
+        return render_comp(s, out)
     if k == "glitch":
         return render_glitch(s, out)
     if k == "card":
@@ -379,7 +624,7 @@ if __name__ == "__main__":
                 print(f"  .. {s['id']}: AI shot {s['ai']} not delivered yet - his face stays on screen")
                 continue
             s = r
-        if s["kind"] != "glitch" and not os.path.exists(s.get("src", "")):
+        if s["kind"] not in ("glitch", "comp") and not os.path.exists(s.get("src", "")):
             print(f"  !! {s['id']}: missing source {s.get('src')} - skipped")
             continue
         key = hashlib.sha1(json.dumps({k: v for k, v in s.items() if k not in ("why", "t", "sfx")}, sort_keys=True).encode()).hexdigest()[:12]
