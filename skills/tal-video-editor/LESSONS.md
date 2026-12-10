@@ -5606,3 +5606,19 @@ HER trivial complaints (top) with one Iranian woman's story (bottom). Her notes,
 **Finding the notes:** they were on the 10 PNGs in `FOR MONTANA TO REVIEW / CAROUSEL / IRAN WOMEN 2 - MONTANA`, written
 by Montana Tucker. `frameio-comments.mjs` could not read them (its default folder no longer resolves, and it called
 `client.comments.list`, which the SDK does not have: it is `comments.index`). Use `--folder <id>` now.
+
+## 2026-12-10 — Iman V3: "I need to fix up the Iman video" + a NAS-daily colour grade, "the most engaging"
+V2 was the Alliance look on ~25 s; V3 is the whole film: poses that change on every cut-out window (never the same
+centred chest-up twice), torn + taped prints with paper grain, 4 collage scenes, white flash + torn-paper wipe on chapter
+turns, real directional-blur whips on punch-ins (each with its SFX), serif chapter titles at the top with gold key words
+and the caption band empty while they show, and a grade (S-curve, saturation 1.2, slightly warm) on the pictures only.
+**Rules learned building it:** a title at the top carries the spoken words of that moment, so switching captions off
+loses nothing; a page's drop-in zoom right after a cut reads as a 1-frame flash to min-shot (hide it with a whip or
+start the page without the drop-in); keep the music bed continuous (cross-fade instead of a hard stop).
+**Correction from Tal, same day ("You didn't change the photo of Parastoo. I asked you to change the photo"):** I applied
+the other notes and left Parastoo's portrait with a question about rights. Wrong: when the reviewer asks for a specific
+picture, get it in the same pass. The source was obvious and fast: her own channel's upload of the very concert in
+the story (YouTube `oYcaDHEnhbU`, "Karvansara Concert"). Pull single frames with `yt-dlp -g` + `ffmpeg -ss`, never the
+whole video, pick the one where she is visibly singing (t=1020 s), and credit the still on the slide.
+**Rule:** a note that names a photo is a note to change the photo. Do it, credit the source, and report what was used.
+Never return it as an open question.
