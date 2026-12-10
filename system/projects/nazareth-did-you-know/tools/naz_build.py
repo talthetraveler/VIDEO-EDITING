@@ -214,6 +214,10 @@ def build_voice():
                         seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
                     parts.append(seg)
             x = np.concatenate(parts)
+        # every piece fades in/out (Tal 2026-12-10 "glitches"): an unfaded join is a click / hard drop-out
+        ef = int(0.012 * SR)
+        if len(x) > 4 * ef:
+            x = x.copy(); x[:ef] *= np.linspace(0, 1, ef); x[-ef:] *= np.linspace(1, 0, ef)
         # level: speech RMS to -20 dBFS
         x = x * (10 ** ((-20 - speech_rms_db(x)) / 20))
         pieces.append(dict(id=pid, kind=kind, clip=clip, a=a, t0=t, t1=t + len(x) / SR,
@@ -413,6 +417,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     open(f"{WORK}/subs.ass", "w", encoding="utf8").write(hdr + "\n".join(ev) + "\n")
 
 
+def movavg(x, k):
+    c = np.concatenate([[0.0], np.cumsum(x, dtype=np.float64)])
+    h = k // 2
+    i = np.clip(np.arange(len(x)) + h + 1, 0, len(x)); j = np.clip(np.arange(len(x)) - (k - h) + 1, 0, len(x))
+    return ((c[i] - c[j]) / k).astype(np.float32)
+
+
 def mix_audio(voice, pieces, shots, titles, total, overlays=()):
     n = int(total * SR)
     v = np.zeros(n, np.float32); v[:min(n, len(voice))] = voice[:n]
@@ -422,10 +433,10 @@ def mix_audio(voice, pieces, shots, titles, total, overlays=()):
     m = m[:n] * (10 ** ((-20 - speech_rms_db(m[:n])) / 20))
     env = np.abs(v)
     win = int(0.25 * SR)
-    env = np.convolve(env, np.ones(win) / win, mode="same")
+    env = movavg(env, win)
     speaking = np.clip((20 * np.log10(env + 1e-9) + 50) / 12, 0, 1)
     # smooth attack/release
-    k = int(0.3 * SR); speaking = np.convolve(speaking, np.ones(k) / k, mode="same")
+    k = int(0.3 * SR); speaking = movavg(speaking, k)
     gain_db = -17 + (-1 * speaking) * 0 - speaking * 3   # -17 dB gaps, -20 dB under speech
     m = m * (10 ** (gain_db / 20))
     fx = np.zeros(n, np.float32)
@@ -454,6 +465,8 @@ def mix_audio(voice, pieces, shots, titles, total, overlays=()):
     env_m[: i0] = 10 ** (-5 / 20); env_m[i0:i1] = 0.0
     m = m * env_m
     mix = v + m + fx
+    for nm, arr in (("voice", v), ("music", m), ("sfx", fx)):   # stems, for click hunting
+        np.stack([arr, arr], 1).astype(np.float32).tofile(f"{WORK}/stem_{nm}.f32")
     st = np.stack([mix, mix], 1).astype(np.float32)
     st.tofile(f"{WORK}/mix.f32")
 

@@ -5662,3 +5662,35 @@ the top line directly, as a question back to her, when the parallel is that clos
 **Adding a version to a stack that already exists:** upload into the folder with `deliver()`, then
 `client.files.move(acct, newFileId, { data: { parent_id: <version_stack_id> } })`. The moved file becomes the head.
 `versionStacks.show(..., { include: "head_version" })` is a 422; plain `show()` already returns `head_version`.
+
+## 2026-12-10 - Iman V3 notes from Tal ("these videos have glitches")
+He found three glitches by watching that every gate passed: a word cut out before "Her crime?", a glitch on
+"hospitals ... prescriptions", one on "no one is talking about this". **Rule: the gates are not the check.** Before
+sending, re-transcribe the RENDER and compare word by word at every jump cut, look at 10 fps strips across every cut,
+and treat every qa-gate `audio_clicks` time as a spot to inspect, not a soft warning.
+Style notes, same video: a religion line ("I'm a Christian from Iran") = his real footage + a simple cross icon, no
+cut-out on a coloured backdrop; no crowd of walking cut-out figures for "he had to escape"; no NAME WITHHELD label
+(blur + AI ILLUSTRATION is enough); "the regime goes after anyone" goes back on HIS face; **never a face in a small
+circle** - pop the cut-out in at the bottom of the frame instead; a claim about events (Nigeria's Christians) shows the
+real news articles (headline, outlet, date, key line in gold).
+
+## 2026-12-10 — Iman V4: "these videos have glitches" (Tal on V3) - the causes, measured
+1. **Clipped words at two cuts** ("whipped 74 times" -> "whipped seventy-", "280 years of prison" -> "two hundred and
+   some"). Cause: the out-points came from WhisperX word ends that had COLLAPSED at a sentence end (the 3-4 last words
+   squeezed into 0.06-0.5 s); 530 ms and 1040 ms of real speech sat in the "pause" the edit removed. **Rule: before
+   building, measure every removed gap for speech in the SOURCE AUDIO (voice-band energy > floor + 14 dB,
+   `projects/iman-social-accords/tools/boundaries.py`), never trust a word end at a sentence end.** Control: it found
+   exactly the two clipped words the re-transcription of the render had missed, and nothing in the 14 clean gaps.
+2. **Voice drifting ahead of the picture** (+21 ms at the start, -168 ms by the end, by cross-correlation against the
+   source) and clicks / a hard drop-out at joins. Cause: build-edit encodes each beat's audio to AAC on its own and
+   joins them with the concat demuxer; every join adds or loses a few ms. **For a one-take talking film build the
+   A-roll in ONE ffmpeg graph from the source (`tools/aroll.py`): frame-exact video trims + same-length audio trims,
+   8 ms fades only at real cuts, contiguous beats taken as one piece; measured drift +5 ms constant.**
+3. **A page drop-in (scale 1.10 -> 1.0 in 6 frames) right after a cut** reads as a jump / 1-frame flash, worst when the
+   same article cuts to another part of itself. Start pages still; hide the cut with a vertical whip.
+4. **SFX on top of the words they illustrate masked them**: the counter ticks of a big number ran over "seventy-four
+   times" and "280 years". Big numbers carry no tick SFX; the whip crack sits 4 dB lower.
+5. Cut-out entrances eased over 6 frames with a cubic moved most of the way on frame 1 (a jerk): smoothstep over 10.
+Also from his notes: no circle portraits ("that face looks weird in a little circle"), no NAME WITHHELD tag, his real
+footage + a simple cross on "I'm a Christian from Iran", his face on "because the regime goes after", no crowd of
+walkers on the escape line, real news articles on the Nigeria line.
