@@ -5653,3 +5653,9 @@ VERSION-STACK, never delete:** upload the new file under the same name, then
 `client.versionStacks.create(acct, folder, { data: { file_ids: [oldId, newId] } })`. The new file becomes the head; the
 old one stays under it with the reviewer's comments (verified: the comment on the old 1.png survived). Done for
 slides 1-6, 8, 10 + REVIEW.jpg in IRAN WOMEN 2 - MONTANA.
+**Third round from Tal:** the top line is a SHRUG, not a complaint about effort. "Ugh, my feet still hurt from the
+march" -> *"I don't feel like protesting today."* "I never remember the words to the national anthem" didn't make
+sense -> slide 6 is now hair + sports: *"My hair looks so bad when I'm playing sports."* over the women's team in
+hijab, answered *"You're allowed to show your hair while playing sports? In Iran, women must cover their hair to
+compete. For decades, they were banned from even watching men's matches in stadiums."* **Rule:** the bottom can answer
+the top line directly, as a question back to her, when the parallel is that close.

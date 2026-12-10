@@ -21,7 +21,7 @@
     "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p28_protest.jpg",
     "fx": 0.5,
     "fy": 0.35,
-    "text": "Ugh, my feet still hurt from the march."
+    "text": "I don't feel like protesting today."
    },
    "bottom": {
     "img": "iran2/dl/diana_stuff.jpg",
@@ -81,14 +81,14 @@
     "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p32_soccer.jpg",
     "fx": 0.5,
     "fy": 0.32,
-    "text": "I never remember the words to the national anthem."
+    "text": "My hair looks so bad when I'm playing sports."
    },
    "bottom": {
     "img": "iran2/dl/iran_women_team_tal.webp",
     "fx": 0.5,
     "fy": 0.3,
     "name": "Iran's women's football team",
-    "text": "They stayed silent during the national anthem. State TV called them “wartime traitors.”"
+    "text": "You're allowed to show your hair while playing sports? In Iran, women must cover their hair to compete. For decades, they were banned from even watching men's matches in stadiums."
    }
   },
   {
