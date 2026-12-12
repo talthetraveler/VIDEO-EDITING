@@ -19,6 +19,7 @@ Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here
 13. Final encode `loudnorm=I=-14:TP=-1.5:LRA=11`, `-ar 48000`; `NO_GLOW = True`. — L5366
 14. When he says "glitches" without a time, ask for one second in one video; jump cuts and moving captions were his "glitches". — L5451, L5454-5461
 15. Check the drives (`Get-PSDrive`) before blaming a render hang; render with TEMP on C:. — L5383-5387
+16. A news explainer about an attack: never name or show the attacker; an eyewitness bite that answers hate with kindness goes where the story turns (TMJ4 Elliot, `assets/references/ig-Dg1BZDEB6FF`). — 2026-12-12 Milwaukee
 
 
 

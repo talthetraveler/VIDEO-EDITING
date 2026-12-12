@@ -932,3 +932,5 @@ people on a purple gradient or parchment; paper-collage scenes (flat sun, cut-ou
 person and a dotted arrow; article screenshots with yellow highlighter under big caps lines; a video framed on the
 gradient; circle portraits; a poster card on paper; one light leak; italic serif + bold sans mixed type. Notes:
 `assets/references/ig-DgvEPcqhCms/STUDY.md`. Format: `formats/voiceover-broll.md` (2026-12-10 box).
+
+- **ig-Dg1BZDEB6FF** - TMJ4 / Ben Jordan, Milwaukee mosque shooting, worshipper Elliot interview (124 s, news). MEASURED 2026-12-12: mid-frame burned captions, split two-shot layout, one eyewitness carries it. Used as an on-camera bite SOURCE in ai-story-milwaukee-mosque. `assets/references/ig-Dg1BZDEB6FF/STUDY.md`
