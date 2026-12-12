@@ -139,6 +139,15 @@ Gaps still to build: section 4 + 4b BUILD ORDER below, and `IMPLEMENTATION-AUDIT
 
 ## 1. THE FOUR LOOKS (pick one per video, never mix)
 
+> **LOOK I - EDITORIAL ORIGIN STORY (Traded: Miami `DgLkQB4CWyP`, deep study 2026-12-12, `assets/references/ig-DgLkQB4CWyP/STUDY.md`).**
+> Charcoal panels + cream dusty paper + ONE accent colour (theirs lime #9ED36A; ours SA gold). Caption = small bold white sans,
+> 2-4 words, built word by word (grey -> white), the key word in SERIF ITALIC accent colour. Designed props instead of stock:
+> period newspaper with the subject's photo, a postcard carrying the anchor number (postmark lands when the number returns),
+> a CRT/slide photo frame with a typewriter label. Stacked 2-3 panel split-screens, a numbered tile grid for a count, torn-paper
+> then-vs-now wipe, accent count-up on money. Ends on a pinned-photo detective board with string. Script: name + "his story
+> starts long before X" -> year -> "Back then..." -> anchor number -> idea as a question -> proof -> "And here's the incredible
+> part" (the anchor number returns) -> thesis. 157 wpm, 24 hard cuts/min with constant motion inside shots, -14 LUFS.
+
 > **LOOK H - HOLOGRAM INVENTORY (Tal 2026-12-12, "Nice style we can do like this"; Graded by Reality `DfplEP4FMGU`, full study
 > in `assets/references/ig-DfplEP4FMGU/STUDY.md`).** Near-black navy, ONE cyan wireframe hologram object per line with ONE gold
 > hotspot, slow push + soft dissolves (no hard cuts), chapter time-stamp header (gold time + white word, dotted rule), tiny caps
