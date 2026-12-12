@@ -89,6 +89,10 @@ editorial world with ONE gold accent. Every phrase has its picture, and a human 
 - Rules: every second carries a picture; every noun gets its picture ON its word; every number gets its card [TAL].
 - Never a picket sign, a Palestinian flag graphic, or an attacker's name or face [TAL].
 
+## 5b. FRAME
+**Every shot is FULL-FRAME 9:16** (Tal 2026-12-13: "they weren't vertical"). Never the 16:9 letterbox strip on black, never
+`S_ = "strip"`. Crop landscape sources to 9:16 on the subject (x per shot); if a crop can't hold it, use a card or a cut-out.
+
 ## 6. PACE AND MOTION
 - **Cuts:** 30-40 cuts/min (one picture per 4-5 words) [E][3].
 - **Motion:** inside each shot something moves every 0.7-1 s (a push-in, a word, a panel sliding in, a stamp landing) [T][G].

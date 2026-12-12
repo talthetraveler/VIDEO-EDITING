@@ -5694,3 +5694,10 @@ real news articles (headline, outlet, date, key line in gold).
 Also from his notes: no circle portraits ("that face looks weird in a little circle"), no NAME WITHHELD tag, his real
 footage + a simple cross on "I'm a Christian from Iran", his face on "because the regime goes after", no crowd of
 walkers on the escape line, real news articles on the Nigeria line.
+
+## 2026-12-13 - "they weren't like my references - they weren't vertical" (Milwaukee, David Alston, Couscous V1)
+The three AI explainers were built in the kit's `LOOK = "deploy"` with `S_ = "strip"`: every landscape source sat in a thin
+16:9 band on black, so most of the frame was empty and nothing read as a vertical reel. His references (THIRD, Traded: Miami,
+Graded by Reality) are FULL-FRAME 9:16 on every shot. **Rule: an AI explainer is full-frame vertical; never the letterbox strip
+mode, never `S_ = "strip"`.** Crop landscape sources to 9:16 on the subject (set x per shot so the face stays in), and use a
+designed card or a cut-out instead of a strip when a crop can't hold the picture. V2s of all three re-rendered full-frame.
