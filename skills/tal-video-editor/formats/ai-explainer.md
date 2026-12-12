@@ -1,5 +1,10 @@
 # FORMAT — AI EXPLAINER (a voiced explainer of a deal, a mechanism or a piece of history, built from real proof + designed graphics)
 
+> **ONE STYLE NOW (Tal 2026-12-12: "I shouldn't have like 20 styles").** Every AI explainer and AI story is built in
+> `sa-story-style.md`, THE SOCIAL ACCORDS STORY STYLE. The looks and references in this file are its evidence: read them
+> for the measurements, never pick one as the look. A new reference is folded into `sa-story-style.md` as one line.
+
+
 ## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
 
 Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.

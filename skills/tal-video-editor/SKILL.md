@@ -263,6 +263,7 @@ when the job needs it, not to find out what the rules are:
 | `APPROVED-JAMAICA-V14.md` | the first cut he approved |
 | `COMPILATION-ORDER.md` | who appears, in what order |
 | `ROUTING.md`, `DELIVERY.md` | format classification, Frame.io upload |
+| `formats/sa-story-style.md` | **THE ONE STYLE for every AI explainer / AI story** (all references merged, 2026-12-12) - the looks in ai-explainer.md / ai-story-reel.md are its evidence only |
 | `QUICK-FIXES.md` | Tal's plain-words notes -> the exact fix, the last-take rule, filming tips (from the guide he shared 2026-12-12) |
 | `REPOS.md` | every GitHub repo Tal has handed over: installed or not, what it can and cannot do, measured |
 | `TAL-EDITING-BIBLE.md`, `CLAUDE.md` §1/§7 | non-negotiables, machine truths |

@@ -167,3 +167,7 @@ node system/scripts/study-reference.mjs "<file or downloaded ref>"
 Measures cuts at 0.20, builds a contact sheet, pulls a transcript.
 **A reference is not "studied" until the contact sheet has been LOOKED AT.**
 Instagram downloads need no login: `./bin/yt-dlp.exe -o "projects/_refs/%(id)s.%(ext)s" <url>`
+
+
+## 2026-12-12 - AI explainer / AI story = ONE style
+Any AI explainer or AI story (no footage of Tal's) -> `formats/sa-story-style.md`. Never choose a look A-I; those are evidence.

@@ -1,5 +1,10 @@
 # FORMAT — AI STORY REEL (a narrated true story, built from found pictures, no camera)
 
+> **ONE STYLE NOW (Tal 2026-12-12: "I shouldn't have like 20 styles").** Every AI explainer and AI story is built in
+> `sa-story-style.md`, THE SOCIAL ACCORDS STORY STYLE. The looks and references in this file are its evidence: read them
+> for the measurements, never pick one as the look. A new reference is folded into `sa-story-style.md` as one line.
+
+
 
 > ## 2026-12-12 - THIRD (@thirdnetwork) life-journey look - MEASURED (Tal: "study this style so we can do exactly this")
 > Reel DAENifEoBai (Salam Dakak, Bait Maryam, 83 s, 26K likes); full study `assets/references/ig-DAENifEoBai/STUDY.md`.
