@@ -1,5 +1,16 @@
 # FORMAT — AI STORY REEL (a narrated true story, built from found pictures, no camera)
 
+
+> ## 2026-12-12 - THIRD (@thirdnetwork) life-journey look - MEASURED (Tal: "study this style so we can do exactly this")
+> Reel DAENifEoBai (Salam Dakak, Bait Maryam, 83 s, 26K likes); full study `assets/references/ig-DAENifEoBai/STUDY.md`.
+> **Recipe:** hook = identity + late-life payoff ("...kept her dreams on hold for decades ... Michelin at 59") -> "Meet NAME,
+> founder of X" -> origins in one line each -> the journey anchored on YEARS ("In 1999 ... In 2004 ... In 2017") -> one small
+> human detail -> the idea -> the opening, named for someone -> struggle -> award. ~190 wpm, 35 cuts/min, median 1.26 s.
+> **Signature picture:** the subject as a REAL-PHOTO CUT-OUT standing full-length in front of each place plate (her city, the
+> award stage, the school, the skyline) - the same cut-out walking through her life; every move = a globe with the country lit
+> + flag; archive photos in white frames on dark teal; brand/dish cards on teal; bold white caps 2-3 words at y 0.68 on her body.
+> Build: kit person story + `_pop/make_pop.sh` / `npx hyperframes remove-background` on real photos, `geo:` + `flag:`, teal cards.
+
 ## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
 
 Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.
