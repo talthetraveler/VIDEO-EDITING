@@ -139,6 +139,14 @@ Gaps still to build: section 4 + 4b BUILD ORDER below, and `IMPLEMENTATION-AUDIT
 
 ## 1. THE FOUR LOOKS (pick one per video, never mix)
 
+> **LOOK H - HOLOGRAM INVENTORY (Tal 2026-12-12, "Nice style we can do like this"; Graded by Reality `DfplEP4FMGU`, full study
+> in `assets/references/ig-DfplEP4FMGU/STUDY.md`).** Near-black navy, ONE cyan wireframe hologram object per line with ONE gold
+> hotspot, slow push + soft dissolves (no hard cuts), chapter time-stamp header (gold time + white word, dotted rule), tiny caps
+> label -> big name grey->gold ON its word -> tiny caps detail; lists as a lit dashboard; stats as huge numbers over a hologram
+> globe. Hook = the opponent's slogan + a calm "Fine. Here's where you start."; ironic closer. Objects: AI stills in one fixed
+> prompt (needs an approved image budget) or `/lemo-opuscar` `hologram-hud` drawn in code.
+
+
 | look | from | caption | cards / graphics | texture | best for |
 |---|---|---|---|---|---|
 | **A. Number-card news** | Deploy `DgaoGGrx6Z1` | two-tier word build, mid-frame (y 47%): small mixed-case words over a big CAPS key word (1.8x), each word blur-fades in over 3 frames; dates and durations in white serif italic; black box #1A1514 behind it on busy shots | full-frame orange number cards (blur-in 3 f, hold 1 s, sub-drop under), cream question/quote cards, real article pages, orange name chip | none, hard cuts | business/tech news with 2-4 big numbers |

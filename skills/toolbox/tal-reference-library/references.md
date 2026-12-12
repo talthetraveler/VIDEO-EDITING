@@ -934,3 +934,4 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 `assets/references/ig-DgvEPcqhCms/STUDY.md`. Format: `formats/voiceover-broll.md` (2026-12-10 box).
 
 - **ig-Dg1BZDEB6FF** - TMJ4 / Ben Jordan, Milwaukee mosque shooting, worshipper Elliot interview (124 s, news). MEASURED 2026-12-12: mid-frame burned captions, split two-shot layout, one eyewitness carries it. Used as an on-camera bite SOURCE in ai-story-milwaukee-mosque. `assets/references/ig-Dg1BZDEB6FF/STUDY.md`
+- **ig-DfplEP4FMGU** - Graded by Reality, "Want to boycott the Jews? Here's where you start" (65.7 s). MEASURED 2026-12-12: day-in-a-life chapters, one cyan hologram object per line with a gold hotspot, name grey->gold on its word, Hebrew subtitle, soft dissolves, 0.2% / 1 IN 5 globe close. Tal: "Nice style we can do like this". `assets/references/ig-DfplEP4FMGU/STUDY.md` -> ai-explainer.md LOOK H
