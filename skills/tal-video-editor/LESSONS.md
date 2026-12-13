@@ -5750,3 +5750,9 @@ On V1, red boxes and stacked captions climbed into his chin and mouth on talking
 - On a talking-to-camera cut, V1 was 48% B-roll and Tal wanted much more. Aim for **about 65-70% B-roll**, and keep his face for the emotional lines only (hook, "I stand with you", "breaks my heart", the close).
 - **"Muslim brothers and sisters" is PEOPLE, not a building.** V1 put a Quran and a mosque on it. He wants a fast flurry of Muslim people (0.25-0.35 s each, a tick on each), from his own footage first.
 - **"my social media platform" = his own Instagram**, shown as a phone mockup with his @talthetraveler grid and past reels flying out (the Iman V5 profile device). Never stock hands typing.
+
+## 2026-12-13 - "use all my past references ... more SFX, VFX, zoom-ins, everything" (JSWM V2)
+V1 was built from one reference (the Iman/Juan cut). Tal wants every edit to draw on ALL the references he has handed over.
+**Rule:** before building any cut, read the formats that match it (for a talking head: talking-head, talking-to-camera-effects, social-accords, sa-story-style, the burst formats, erez-fast-cut) plus the measured reference catalogue. Write a "devices taken" list (device -> reference -> where it's used) into the project NOTES.md.
+- Photo bursts **pop in and swipe out** (scale pop + a sideways whip with blur + a whoosh), never plain cuts.
+- His default density is high: SFX on every pop, swipe, zoom and flash; snap zooms on the emphatic words; whips into B-roll.
