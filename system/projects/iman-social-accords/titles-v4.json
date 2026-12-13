@@ -1,0 +1,48 @@
+[
+ {
+  "t": 0.1,
+  "t1": 1.5,
+  "small": "In Iran,",
+  "big": "a woman was just",
+  "gold": [
+   "woman"
+  ]
+ },
+ {
+  "t": 7.117,
+  "t1": 7.947,
+  "small": "In",
+  "big": "Afghanistan,",
+  "gold": [
+   "Afghanistan,"
+  ]
+ },
+ {
+  "t": 20.633,
+  "t1": 22.283,
+  "small": "I'm a",
+  "big": "Christian from Iran",
+  "gold": [
+   "Christian"
+  ]
+ },
+ {
+  "t": 52.333,
+  "t1": 53.533,
+  "small": "And it's not just",
+  "big": "Iran.",
+  "gold": [
+   "Iran."
+  ]
+ },
+ {
+  "t": 80.633,
+  "t1": 82.333,
+  "small": "I joined",
+  "big": "the Social Accords",
+  "gold": [
+   "Social",
+   "Accords"
+  ]
+ }
+]

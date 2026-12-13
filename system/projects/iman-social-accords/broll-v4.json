@@ -1,0 +1,1500 @@
+{
+ "segDir": "A:/CLAUDE WORK/studio-data/iman-broll/segs",
+ "film": "IMAN_V4_RAW.mp4",
+ "out": "IMAN_V4_BROLL_RAW.mp4",
+ "leaks": [
+  17.733,
+  42.733,
+  62.183,
+  73.853
+ ],
+ "sfx": [
+  {
+   "t": 1.55,
+   "id": "sfx-ghost-cc0-whip-crack",
+   "db": -4,
+   "why": "the cut on 'whipped'"
+  },
+  {
+   "t": 4.587,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": -3,
+   "why": "the BBC page drops in"
+  },
+  {
+   "t": 5.867,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 7.087,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
+  },
+  {
+   "t": 9.107,
+   "id": "sfx-ghost-whoosh-2",
+   "db": -5
+  },
+  {
+   "t": 9.767,
+   "id": "sfx-rami-stamp",
+   "db": -1,
+   "why": "AGE 12 stamp"
+  },
+  {
+   "t": 10.6,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 14.133,
+   "id": "sfx-ghost-click-1",
+   "db": -4
+  },
+  {
+   "t": 15.983,
+   "id": "sfx-ghost-click-1",
+   "db": -5
+  },
+  {
+   "t": 15.983,
+   "id": "sfx-rami-whoosh-short",
+   "db": -1,
+   "why": "vertical whip between the two parts of the RFE/RL article"
+  },
+  {
+   "t": 17.733,
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 19.133,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 22.883,
+   "id": "sfx-ghost-cinematic-cine-hit",
+   "db": -2,
+   "why": "the uncle"
+  },
+  {
+   "t": 29.133,
+   "id": "sfx-ghost-cinematic-heartbeat",
+   "db": -6
+  },
+  {
+   "t": 31.233,
+   "id": "sfx-ghost-whoosh-1",
+   "db": -6
+  },
+  {
+   "t": 38.193,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 41.133,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 42.733,
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 52.243,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
+  },
+  {
+   "t": 53.533,
+   "id": "sfx-ghost-whoosh-2",
+   "db": -5
+  },
+  {
+   "t": 59.083,
+   "id": "sfx-ghost-cinematic-rumble-riser",
+   "db": -4,
+   "why": "builds into the silence"
+  },
+  {
+   "t": 61.433,
+   "id": "sfx-ghost-cc0-deep-boom",
+   "db": 0,
+   "why": "'silent' - the music has just cut out"
+  },
+  {
+   "t": 62.183,
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 72.633,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 73.853,
+   "id": "sfx-rami-flashpop",
+   "db": -1,
+   "why": "white flash"
+  },
+  {
+   "t": 80.593,
+   "id": "sfx-ghost-cc0-paper-flip",
+   "db": 0,
+   "why": "paper wipe"
+  },
+  {
+   "t": 84.433,
+   "id": "sfx-rami-whoosh-short",
+   "db": 0,
+   "why": "whip"
+  },
+  {
+   "t": 88.583,
+   "id": "sfx-ghost-tech-glitch-1",
+   "db": -3
+  },
+  {
+   "t": 90.697,
+   "id": "sfx-ghost-click-1",
+   "db": -4
+  }
+ ],
+ "music": [
+  {
+   "file": "A:/CLAUDE WORK/reels/shorts/music/drive-sound-design/Background Music/Jordy/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   "from": 20.0,
+   "at": 0.0,
+   "to": 62.733,
+   "fadeIn": 0.05,
+   "fadeOut": 1.4,
+   "name": "Trent Reznor & Atticus Ross - Hand Covers Bruise (The Social Network OST)"
+  },
+  {
+   "file": "A:/CLAUDE WORK/reels/shorts/music/drive-sound-design/Background Music/Jordy/Max Richter - On the Nature of Daylight 4.mp3",
+   "from": 283.0,
+   "at": 61.433,
+   "to": 94.33,
+   "fadeIn": 0.8,
+   "fadeOut": 1.8,
+   "name": "Max Richter - On the Nature of Daylight"
+  }
+ ],
+ "musicUnder": 17,
+ "segs": [
+  {
+   "id": "c01-hook",
+   "t": 0.0,
+   "t1": 1.52,
+   "dur": 1.52,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/azadi.jpg",
+     "w": 420,
+     "cx": 250,
+     "cy": 760,
+     "tilt": -7,
+     "enter": "drop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true
+    },
+    {
+     "type": "iman",
+     "scale": 0.82,
+     "cx": 640,
+     "enter": "cut",
+     "facey": 820
+    }
+   ],
+   "why": "HOOK 'In Iran, a woman was just' - Iman cut out on the right third, an Azadi Tower print taped behind his shoulder; serif title at the top"
+  },
+  {
+   "id": "s01-card-parastoo",
+   "t": 1.52,
+   "t1": 4.587,
+   "kind": "card",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/bbc_parastoo.png",
+   "crop": [
+    0,
+    646,
+    1080,
+    1250
+   ],
+   "w": 1000,
+   "tilt": -4,
+   "cy": 760,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "why": "'whipped 74 times' - the woman herself, Parastoo Ahmadi (BBC photo of her concert), as a tilted print; the 74 lands under it (AI lash room dropped: credits); 'Her crime?' lands on her print",
+   "dur": 3.067,
+   "torn": true,
+   "tape": true
+  },
+  {
+   "id": "s02-concert",
+   "t": 4.587,
+   "t1": 5.867,
+   "dur": 1.28,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
+   "ss": 12.0,
+   "x": 0.42,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024",
+   "why": "'Singing without covering her hair' - her own concert video (Karvansara Concert, Dec 2024): the performance she was flogged for (Tal's link 1)"
+  },
+  {
+   "id": "s02b-concert",
+   "t": 5.867,
+   "t1": 7.087,
+   "dur": 1.22,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
+   "ss": 1.0,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024",
+   "why": "'covering her hair.' - the concert, the wide stage (a second angle; whips into the Afghanistan collage)"
+  },
+  {
+   "id": "cA-afghan",
+   "t": 7.087,
+   "t1": 10.6,
+   "dur": 3.513,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      58.0,
+      76.0,
+      28.0,
+      40.0
+     ],
+     "box": [
+      30,
+      430,
+      1020,
+      600
+     ],
+     "fill": {
+      "Afghanistan": [
+       176,
+       128,
+       58,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/schoolyard.mp4",
+     "w": 340,
+     "cx": 760,
+     "cy": 900,
+     "tilt": 4,
+     "enter": "drop",
+     "at": 0.5,
+     "torn": true,
+     "tape": true,
+     "video": true,
+     "ss": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "AGE 12",
+     "size": 70,
+     "cx": 300,
+     "cy": 1060,
+     "at": 2.62,
+     "enter": "pop",
+     "tilt": -8
+    }
+   ],
+   "why": "'In Afghanistan, girls are banned from school at age 12.' - paper collage: Afghanistan on the map, the schoolgirls (FRANCE 24) as a taped video print, a yellow AGE 12 stamp on '12'",
+   "credit": "FRANCE 24"
+  },
+  {
+   "id": "s05-rferl-head",
+   "t": 10.6,
+   "t1": 12.5,
+   "kind": "page",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/rferl_bibi.png",
+   "rects": [
+    {
+     "x": 395.5,
+     "y": 292.40625,
+     "w": 601.8125,
+     "h": 54
+    },
+    {
+     "x": 24,
+     "y": 360.4375,
+     "w": 158.65625,
+     "h": 54
+    }
+   ],
+   "top": 120,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "why": "'women's names are being stripped away' - RFE/RL #MyNameIsNotBibi report (3 Dec 2026)",
+   "dur": 1.9,
+   "dropin": false
+  },
+  {
+   "id": "s06-kstreet",
+   "t": 12.5,
+   "t1": 14.133,
+   "kind": "video",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/k_street.mp4",
+   "ss": 0.6,
+   "z": [
+    1.02,
+    1.1
+   ],
+   "credit": "FRANCE 24",
+   "why": "'stripped away from them' - women in full cover walking away down a Kabul street",
+   "dur": 1.633
+  },
+  {
+   "id": "s07-rferl-hosp",
+   "t": 14.133,
+   "t1": 15.983,
+   "kind": "page",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/rferl_bibi.png",
+   "rects": [
+    {
+     "x": 859.0625,
+     "y": 2652.28125,
+     "w": 158.09375,
+     "h": 38
+    },
+    {
+     "x": 24,
+     "y": 2702.65625,
+     "w": 407.65625,
+     "h": 38
+    }
+   ],
+   "z": [
+    1.0,
+    1.05
+   ],
+   "why": "'Hospitals have been ordered to stop using them' - the same report's sentence on Balkh hospitals (it also records the Taliban denial)",
+   "dur": 1.85,
+   "dropin": false
+  },
+  {
+   "id": "s08-rferl-presc",
+   "t": 15.983,
+   "t1": 17.733,
+   "kind": "page",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/rferl_bibi.png",
+   "rects": [
+    {
+     "x": 959.65625,
+     "y": 6672.96875,
+     "w": 38.9375,
+     "h": 38
+    },
+    {
+     "x": 24,
+     "y": 6723.34375,
+     "w": 549.84375,
+     "h": 38
+    }
+   ],
+   "z": [
+    1.02,
+    1.07
+   ],
+   "why": "'even on prescriptions' - the report's line that doctors use 'bibi' instead of women's names on prescriptions",
+   "dur": 1.75,
+   "dropin": false
+  },
+  {
+   "id": "c03a-noone",
+   "t": 17.733,
+   "t1": 19.133,
+   "dur": 1.4,
+   "kind": "comp",
+   "bg": "newsprint",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.95,
+     "cx": 540,
+     "enter": "cut",
+     "bottom": 2040
+    }
+   ],
+   "why": "'And almost no one' - big chest-up on newsprint, slides in"
+  },
+  {
+   "id": "c03b-noone",
+   "t": 19.133,
+   "t1": 20.603,
+   "dur": 1.47,
+   "kind": "comp",
+   "bg": "newsprint",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.7,
+     "cx": 720,
+     "enter": "cut",
+     "facey": 700
+    }
+   ],
+   "why": "'is talking about this.' - whip to a smaller pose, right third, the faded headlines around him"
+  },
+  {
+   "id": "s09-uncle",
+   "t": 22.883,
+   "t1": 25.683,
+   "kind": "ai",
+   "ai": "ai02-uncle-cell",
+   "z": [
+    1.0,
+    1.08
+   ],
+   "why": "'my own uncle was lashed 50 times' - AI (Tal-approved): his back in a cell, implied, nothing graphic",
+   "dur": 2.8,
+   "credit": "AI ILLUSTRATION"
+  },
+  {
+   "id": "s10-protest",
+   "t": 25.683,
+   "t1": 27.983,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1.webm",
+   "ss": 4.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0",
+   "why": "'for peacefully protesting' - real street protest in Tehran, Sept 2022 (illustrative: not his uncle's protest)",
+   "dur": 2.3
+  },
+  {
+   "id": "c05b-escape",
+   "t": 31.233,
+   "t1": 32.843,
+   "dur": 1.61,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      34.0,
+      64.0,
+      24.0,
+      44.0
+     ],
+     "box": [
+      40,
+      330,
+      1000,
+      760
+     ],
+     "fill": {
+      "Iran": [
+       196,
+       128,
+       52,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "arrow",
+     "pts": [
+      [
+       620,
+       645
+      ],
+      [
+       517,
+       550
+      ],
+      [
+       407,
+       520
+      ],
+      [
+       340,
+       505
+      ]
+     ],
+     "at": 0.15,
+     "draw": 1.0,
+     "color": [
+      50,
+      30,
+      18,
+      255
+     ],
+     "width": 9
+    }
+   ],
+   "why": "'escape Iran with his family' - Iran on a paper map and the dashed route out (Tal V3 note: no crowd of people leaving)"
+  },
+  {
+   "id": "s13-noface",
+   "t": 32.843,
+   "t1": 35.493,
+   "kind": "ai",
+   "ai": "ai05-no-face",
+   "aiKind": "card",
+   "w": 620,
+   "tilt": -3,
+   "cy": 1010,
+   "pixelate": [
+    0.18,
+    0.2,
+    0.68,
+    0.58
+   ],
+   "z": [
+    1.0,
+    1.04
+   ],
+   "why": "'I can't even show his face or say his name' - an AI stand-in snapshot, the whole head pixelated and blurred, labelled AI ILLUSTRATION (NAME WITHHELD tag removed, Tal V3 note)",
+   "dur": 2.65,
+   "credit": "AI ILLUSTRATION - NOT A REAL PHOTO",
+   "bg": "paper",
+   "torn": true,
+   "tape": true
+  },
+  {
+   "id": "s15-protest2",
+   "t": 36.843,
+   "t1": 38.193,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest2.webm",
+   "ss": 22.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0",
+   "why": "'anyone who speaks out against them and their families' - protesters in Tehran, 2022",
+   "dur": 1.35
+  },
+  {
+   "id": "s15b-protest",
+   "t": 38.193,
+   "t1": 39.643,
+   "dur": 1.45,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1.webm",
+   "ss": 14.0,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0",
+   "why": "'and their families.' - the 2022 Tehran protest, a later part of the clip"
+  },
+  {
+   "id": "c06a-regime",
+   "t": 39.643,
+   "t1": 41.133,
+   "dur": 1.49,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/tehran_protest1_f12.jpg",
+     "w": 420,
+     "cx": 820,
+     "cy": 740,
+     "tilt": 5,
+     "enter": "drop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      0,
+      180,
+      608,
+      636
+     ]
+    },
+    {
+     "type": "iman",
+     "scale": 0.8,
+     "cx": 380,
+     "enter": "cut",
+     "facey": 820
+    }
+   ],
+   "why": "'I know that this regime' - left third, a taped protest print right"
+  },
+  {
+   "id": "c06b-regime",
+   "t": 41.133,
+   "t1": 42.773,
+   "dur": 1.64,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
+     "cx": 540,
+     "enter": "cut",
+     "bottom": 1960
+    }
+   ],
+   "why": "'won't stop at protesters and women.' - whip/punch to big chest-up"
+  },
+  {
+   "id": "s17-evin2",
+   "t": 45.333,
+   "t1": 49.203,
+   "kind": "image",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/evin.jpg",
+   "x": 0.3,
+   "y": 0.55,
+   "z": [
+    1.6,
+    1.75
+   ],
+   "credit": "EVIN PRISON / CC BY-SA 2.0",
+   "why": "'280 years of prison' - the 280 YEARS number lands over a different part of the Evin photo (a picture appears once: zoomed elsewhere)",
+   "dur": 3.87
+  },
+  {
+   "id": "s18-a18",
+   "t": 49.203,
+   "t1": 50.583,
+   "kind": "page",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/a18_report.png",
+   "rects": [
+    {
+     "x": 451.34375,
+     "y": 1380.46875,
+     "w": 514.09375,
+     "h": 70
+    },
+    {
+     "x": 104,
+     "y": 1440.3125,
+     "w": 500.28125,
+     "h": 70
+    }
+   ],
+   "z": [
+    1.0,
+    1.05
+   ],
+   "why": "'Some of them' - the Article18 report on Christians in Iran (the source of the 280 years)",
+   "dur": 1.38,
+   "dropin": false
+  },
+  {
+   "id": "s18b-bible",
+   "t": 50.583,
+   "t1": 52.243,
+   "dur": 1.66,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/IuRB7_1ctgQ.mp4",
+   "ss": 37.35,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CBN NEWS",
+   "why": "'for just giving someone a Bible' - hands turning the pages of a Bible (CBN News, 'Something Unexpected Is Happening to Christianity Inside Iran', Tal's link 3)"
+  },
+  {
+   "id": "c07-notjust",
+   "t": 52.243,
+   "t1": 53.533,
+   "dur": 1.29,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "map",
+     "bbox": [
+      -20.0,
+      140.0,
+      -12.0,
+      58.0
+     ],
+     "box": [
+      30,
+      560,
+      1020,
+      430
+     ],
+     "fill": {
+      "Iran": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Nigeria": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Myanmar": [
+       176,
+       40,
+       32,
+       255
+      ],
+      "Sudan": [
+       176,
+       40,
+       32,
+       255
+      ]
+     },
+     "land": [
+      214,
+      199,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "iman",
+     "scale": 0.62,
+     "cx": 540,
+     "facey": 1360,
+     "enter": "rise",
+     "fadeb": 200
+    }
+   ],
+   "why": "'And it's not just Iran.' - the four countries in red on a paper map, Iman popping up at the bottom of the frame"
+  },
+  {
+   "id": "sNG-ap1",
+   "t": 53.533,
+   "t1": 55.083,
+   "kind": "card",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/ap_nigeria1_card.png",
+   "w": 940,
+   "cy": 820,
+   "tilt": 3,
+   "bg": "paper",
+   "torn": true,
+   "tape": true,
+   "credit": "AP NEWS, 9 DEC 2026",
+   "why": "'In Nigeria, Christians' - AP: 'Survivors of Nigeria's Plateau attacks say soldiers failed to help as gunmen killed dozens' (9 Dec 2026), 'gunmen killed dozens' underlined gold",
+   "dur": 1.55
+  },
+  {
+   "id": "s20-church",
+   "t": 55.083,
+   "t1": 56.533,
+   "dur": 1.45,
+   "kind": "card",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/ap_nigeria2_card.png",
+   "ss": 10.05,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "AP NEWS, 19 JAN 2026",
+   "why": "'being slaughtered for their faith' - AP: 'Gunmen abduct over 150 worshippers from 3 churches in Nigeria' (19 Jan 2026), the first line marked gold",
+   "bg": "paper",
+   "w": 900,
+   "tilt": -2,
+   "cy": 860,
+   "torn": true,
+   "tape": true
+  },
+  {
+   "id": "s21-myanmar",
+   "t": 56.533,
+   "t1": 57.833,
+   "kind": "card",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/mm_csw.jpg",
+   "w": 900,
+   "tilt": -3,
+   "cy": 900,
+   "credit": "CSW / SHIGA PYEN U, OCT 2026",
+   "why": "'In Myanmar' - Htingnan Kachin Baptist Church in Banmaw burning, October 2026 (photo via CSW, Tal's link 5)",
+   "dur": 1.3,
+   "bg": "paper",
+   "torn": true,
+   "tape": true
+  },
+  {
+   "id": "s22-sudan-walk",
+   "t": 57.833,
+   "t1": 60.003,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/sudan_chad.webm",
+   "ss": 36.0,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "credit": "VOA / PUBLIC DOMAIN",
+   "why": "'and Sudan, they're being driven out of their villages' - a crowded camp of Sudanese refugees in eastern Chad (VOA, 2023), one continuous shot",
+   "dur": 2.17
+  },
+  {
+   "id": "c08-silent",
+   "t": 60.003,
+   "t1": 62.183,
+   "dur": 2.18,
+   "kind": "comp",
+   "bg": "night",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.95,
+     "cx": 540,
+     "enter": "cut",
+     "facey": 760
+    }
+   ],
+   "why": "'And the world is silent.' - alone on the night gradient, a slow push from small to big",
+   "z": [
+    0.7,
+    1.0
+   ]
+  },
+  {
+   "id": "s24-sing",
+   "t": 62.183,
+   "t1": 63.783,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/oYcaDHEnhbU_40.mp4",
+   "z": [
+    1.25,
+    1.35
+   ],
+   "why": "THESIS 1 'Singing' - callback: her concert again, the wide stage shot (a different picture from the hook's close-up)",
+   "dur": 1.6,
+   "ss": 24.0,
+   "x": 0.5,
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024"
+  },
+  {
+   "id": "s25-faith",
+   "t": 63.783,
+   "t1": 65.633,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/nigeria_vigil.webm",
+   "ss": 30.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CHURCH VIGIL, NIGERIA / CC BY-SA 4.0",
+   "why": "THESIS 2 'Your faith shouldn't be a crime.' - people worshipping (the vigil, a later part)",
+   "dur": 1.85
+  },
+  {
+   "id": "s26-name",
+   "t": 65.633,
+   "t1": 67.283,
+   "kind": "video",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/burqa_stand.mp4",
+   "ss": 0.3,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "AFP",
+   "why": "THESIS 3 'Your own name' - an Afghan woman in a burqa: no face, no name",
+   "dur": 1.65
+  },
+  {
+   "id": "c09-crime",
+   "t": 67.283,
+   "t1": 68.913,
+   "dur": 1.63,
+   "kind": "comp",
+   "bg": "magenta",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.78,
+     "cx": 400,
+     "enter": "cut",
+     "facey": 800
+    }
+   ],
+   "why": "THESIS 3 'should not be a crime.' - left third on magenta"
+  },
+  {
+   "id": "s21b-hate",
+   "t": 68.913,
+   "t1": 71.233,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/EGQybfQUL-Y_typing.mp4",
+   "ss": 1.5,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "credit": "CBC NEWS",
+   "why": "'the hate spreading in our world' - hands typing on a laptop in the dark (CBC report on online hate)",
+   "dur": 2.32
+  },
+  {
+   "id": "c10a-challenge",
+   "t": 71.233,
+   "t1": 72.633,
+   "dur": 1.4,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.78,
+     "cx": 690,
+     "enter": "cut",
+     "facey": 800
+    }
+   ],
+   "why": "'And if you are too,' - right third, slides in"
+  },
+  {
+   "id": "c10b-challenge",
+   "t": 72.633,
+   "t1": 73.853,
+   "dur": 1.22,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
+     "cx": 540,
+     "enter": "cut",
+     "bottom": 1960
+    }
+   ],
+   "why": "'I have a challenge for you.' - whip/punch to big under THE CHALLENGE"
+  },
+  {
+   "id": "s27-handshake",
+   "t": 73.853,
+   "t1": 75.433,
+   "kind": "video",
+   "src": "A:/videos-to-edit-offload/system/projects/pov-muslim-2112/POV_MALAWI_RAW.mp4",
+   "ss": 3.2,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "why": "'make a video that reminds us of our humanity' - Tal's own Social Accords reel: his hand meeting a Muslim man from Malawi",
+   "dur": 1.58
+  },
+  {
+   "id": "s28-nakwan",
+   "t": 75.433,
+   "t1": 77.283,
+   "kind": "video",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/_frameio/cache/hq/2e45bc03-2596-4ba7-b6a8-5fa92df8f3cb.mp4",
+   "ss": 6.0,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "why": "'reminds us of our humanity' - Tal (Jewish) and a Christian basketball player at the Jordan, side by side",
+   "dur": 1.85
+  },
+  {
+   "id": "s29-walk",
+   "t": 77.283,
+   "t1": 78.933,
+   "kind": "video",
+   "src": "A:/videos-to-edit-offload/system/projects/pov-muslim-2112/POV_MALAWI_RAW.mp4",
+   "ss": 65.0,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "why": "'Go stand up for someone with a different faith' - Tal and the Muslim man walking arm in arm",
+   "dur": 1.65
+  },
+  {
+   "id": "s30-embrace",
+   "t": 78.933,
+   "t1": 80.593,
+   "kind": "video",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/_frameio/cache/hq/85f5dfe9-051c-49e6-8fd6-3e9aad25110a.mp4",
+   "ss": 0.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "why": "'than your own' - an embrace at the Jordan (Christians at the Jordan shoot)",
+   "dur": 1.66
+  },
+  {
+   "id": "cSA-scrapbook",
+   "t": 80.593,
+   "t1": 82.633,
+   "dur": 2.04,
+   "kind": "comp",
+   "bg": "parchment",
+   "layers": [
+    {
+     "type": "png",
+     "src": "C:/Users/taldo/Downloads/videos to edit/assets/brand/social-accords-logo-full-gold.png",
+     "w": 440,
+     "cx": 540,
+     "cy": 790,
+     "enter": "pop",
+     "tilt": 0
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/handshake.jpg",
+     "w": 300,
+     "cx": 240,
+     "cy": 1190,
+     "tilt": -8,
+     "enter": "drop",
+     "at": 0.25,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      0,
+      300,
+      1080,
+      1500
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/embrace.jpg",
+     "w": 300,
+     "cx": 840,
+     "cy": 1200,
+     "tilt": 7,
+     "enter": "drop",
+     "at": 0.45,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      0,
+      500,
+      1216,
+      1900
+     ]
+    }
+   ],
+   "why": "'I joined the Social Accords and they're holding a competition' - a scrapbook page: the Social Accords mark and two taped prints from Tal's own films; serif title at the top"
+  },
+  {
+   "id": "c11a-voice",
+   "t": 82.633,
+   "t1": 84.433,
+   "dur": 1.8,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/malawi_26.jpg",
+     "w": 250,
+     "cx": 880,
+     "cy": 420,
+     "tilt": -5,
+     "enter": "pop",
+     "at": 0.0,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      420,
+      370,
+      980,
+      930
+     ],
+     "circle": false
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/parastoo_c.jpg",
+     "w": 250,
+     "cx": 900,
+     "cy": 760,
+     "tilt": 4,
+     "enter": "pop",
+     "at": 0.25,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      390,
+      0,
+      810,
+      420
+     ],
+     "circle": false
+    },
+    {
+     "type": "photo",
+     "src": "A:/CLAUDE WORK/studio-data/iman-broll/nakwan_7.jpg",
+     "w": 250,
+     "cx": 880,
+     "cy": 1100,
+     "tilt": 4,
+     "enter": "pop",
+     "at": 0.5,
+     "torn": true,
+     "tape": true,
+     "crop": [
+      130,
+      420,
+      1080,
+      1370
+     ],
+     "circle": false
+    },
+    {
+     "type": "iman",
+     "scale": 0.74,
+     "cx": 380,
+     "enter": "cut",
+     "facey": 820
+    }
+   ],
+   "why": "'a competition for this. They want us' - left third, three taped prints pop in on the right (voices from Tal's films + Parastoo)"
+  },
+  {
+   "id": "c11b-voice",
+   "t": 84.433,
+   "t1": 86.333,
+   "dur": 1.9,
+   "kind": "comp",
+   "bg": "violet",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 1.0,
+     "cx": 540,
+     "enter": "cut",
+     "bottom": 1960
+    }
+   ],
+   "why": "'to use our voice for positivity' - punch to big under USE OUR VOICE"
+  },
+  {
+   "id": "s32-hate2",
+   "t": 86.333,
+   "t1": 88.583,
+   "kind": "video",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/yt/EGQybfQUL-Y_typing.mp4",
+   "ss": 5.1,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CBC NEWS",
+   "why": "'right now there are a lot of' - a figure at a laptop in the dark, into the glitch on 'loud, evil voices'",
+   "dur": 2.25
+  },
+  {
+   "id": "s33-glitch",
+   "t": 88.583,
+   "t1": 90.697,
+   "kind": "glitch",
+   "src": "IMAN_V4_RAW.mp4",
+   "ss": 88.583,
+   "why": "'loud, evil voices' - his own face breaks up for two seconds: the noise he is talking about",
+   "dur": 2.114
+  },
+  {
+   "id": "s34-sa-slogan",
+   "t": 90.697,
+   "t1": 92.87,
+   "kind": "page",
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/shots/socialaccords.png",
+   "rects": [
+    {
+     "x": 203.71875,
+     "y": 215.75,
+     "w": 672.53125,
+     "h": 124
+    },
+    {
+     "x": 121.21875,
+     "y": 329.75,
+     "w": 837.53125,
+     "h": 124
+    },
+    {
+     "x": 196.59375,
+     "y": 443.75,
+     "w": 373.03125,
+     "h": 124
+    }
+   ],
+   "top": 0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "why": "'Social media shapes what we believe' - it is literally the Social Accords' own headline",
+   "dur": 2.173,
+   "cropW": 1080,
+   "dropin": false
+  },
+  {
+   "id": "c12-good",
+   "t": 92.87,
+   "t1": 94.33,
+   "dur": 1.46,
+   "kind": "comp",
+   "bg": "magenta",
+   "layers": [
+    {
+     "type": "iman",
+     "scale": 0.82,
+     "cx": 660,
+     "enter": "cut",
+     "facey": 780
+    }
+   ],
+   "why": "END 'Let's use it for good.' - right third on magenta, FOR GOOD in gold"
+  }
+ ],
+ "keylines": [
+  {
+   "t": 3.78,
+   "bt": 3.78,
+   "t1": 4.69,
+   "small": "",
+   "big": "HER CRIME?",
+   "gold": false,
+   "words": "Her crime?"
+  },
+  {
+   "t": 17.81,
+   "bt": 18.68,
+   "t1": 20.72,
+   "small": "And almost",
+   "big": "NO ONE IS TALKING ABOUT THIS.",
+   "gold": false,
+   "words": "And almost no one is talking about this."
+  },
+  {
+   "t": 26.44,
+   "bt": 26.44,
+   "t1": 28.09,
+   "small": "",
+   "big": "PEACEFULLY PROTESTING.",
+   "gold": false,
+   "words": "peacefully protesting."
+  },
+  {
+   "t": 50.16,
+   "bt": 51.49,
+   "t1": 52.36,
+   "small": "for just giving someone",
+   "big": "A BIBLE.",
+   "gold": true,
+   "words": "for just giving someone a Bible."
+  },
+  {
+   "t": 60.11,
+   "bt": 61.17,
+   "t1": 62.19,
+   "small": "And the world",
+   "big": "IS SILENT.",
+   "gold": false,
+   "words": "And the world is silent."
+  },
+  {
+   "t": 62.48,
+   "bt": 62.89,
+   "t1": 63.9,
+   "small": "Singing",
+   "big": "SHOULDN'T BE A CRIME.",
+   "gold": false,
+   "words": "Singing shouldn't be a crime."
+  },
+  {
+   "t": 63.89,
+   "bt": 64.85,
+   "t1": 65.68,
+   "small": "Your faith",
+   "big": "SHOULDN'T BE A CRIME.",
+   "gold": false,
+   "words": "Your faith shouldn't be a crime."
+  },
+  {
+   "t": 65.67,
+   "bt": 67.53,
+   "t1": 69.02,
+   "small": "Your own name",
+   "big": "SHOULD NOT BE A CRIME.",
+   "gold": false,
+   "words": "Your own name should not be a crime."
+  },
+  {
+   "t": 92.95,
+   "bt": 93.58,
+   "t1": 94.49,
+   "small": "Let's use it",
+   "big": "FOR GOOD.",
+   "gold": true,
+   "words": "Let's use it for good."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.21 0.5/0.5 0.75/0.81 1/1',eq=saturation=1.2,colorbalance=rm=0.035:bm=-0.035:rh=0.02:bh=-0.02",
+ "flashes": [
+  17.733,
+  42.733,
+  62.183,
+  73.853
+ ],
+ "paperwipes": [
+  7.087,
+  52.243,
+  80.593
+ ],
+ "whips": [
+  {
+   "t": 5.867
+  },
+  {
+   "t": 10.6
+  },
+  {
+   "t": 15.983,
+   "angle": 90
+  },
+  {
+   "t": 19.133
+  },
+  {
+   "t": 38.193
+  },
+  {
+   "t": 41.133
+  },
+  {
+   "t": 72.633
+  },
+  {
+   "t": 84.433
+  }
+ ],
+ "titles": [
+  {
+   "t": 0.1,
+   "t1": 1.5,
+   "small": "In Iran,",
+   "big": "a woman was just",
+   "gold": [
+    "woman"
+   ]
+  },
+  {
+   "t": 7.117,
+   "t1": 7.947,
+   "small": "In",
+   "big": "Afghanistan,",
+   "gold": [
+    "Afghanistan,"
+   ]
+  },
+  {
+   "t": 20.633,
+   "t1": 22.283,
+   "small": "I'm a",
+   "big": "Christian from Iran",
+   "gold": [
+    "Christian"
+   ]
+  },
+  {
+   "t": 52.333,
+   "t1": 53.533,
+   "small": "And it's not just",
+   "big": "Iran.",
+   "gold": [
+    "Iran."
+   ]
+  },
+  {
+   "t": 80.633,
+   "t1": 82.333,
+   "small": "I joined",
+   "big": "the Social Accords",
+   "gold": [
+    "Social",
+    "Accords"
+   ]
+  }
+ ],
+ "stickers": [
+  {
+   "src": "A:/CLAUDE WORK/studio-data/iman-broll/cross.png",
+   "t": 20.703,
+   "t1": 22.833,
+   "x": 800,
+   "y": 560,
+   "w": 200,
+   "why": "'I'm a Christian from Iran' - a simple gold cross beside him (Tal V3 note)"
+  }
+ ]
+}

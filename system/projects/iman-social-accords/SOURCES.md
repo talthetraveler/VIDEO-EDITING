@@ -101,3 +101,33 @@ OpenArt is at 0 credits; priorities 3-8 in AI-SHOTS.json are covered by real foo
 | c11 | malawi_26.jpg, nakwan_7.jpg, parastoo_c.jpg | stills from Tal's POV_MALAWI_RAW (26 s), the Christians-at-the-Jordan IMG_0889 (7 s), and Parastoo Ahmadi's concert (YouTube oYcaDHEnhbU) | own footage x2; Parastoo's concert not cleared |
 | all c* | matte/windows_matte.mov | Iman cut out of his own take with `npx hyperframes remove-background` (CPU, ~1 fps), 12 windows, 25.3 s | own footage |
 | backdrops | bg/violet, magenta, night, parchment, newsprint .png | drawn in code (tools/backdrops.py); newsprint prints the BBC / RFE / Article18 / EWTN / VOA screenshots faintly into the paper | — |
+
+## V5 additions (2026-12-13, Juan's cut adopted). The A: drive was OFFLINE, so every asset was re-fetched to the session
+scratch folder (`.../scratchpad/iman/v5media/`, not in git) or read where it already lived on C:.
+| seg | file | source | licence / note |
+|---|---|---|---|
+| f-flag0, f-flagir2, s15, s24 | flag_iran_lion.png | https://commons.wikimedia.org/wiki/File:State_flag_of_Iran_(1964%E2%80%931980).svg (lion-and-sun, Tal: "Iran flag w lion") | Public domain |
+| f-flagafg | flag_afg.png | Commons "Flag of Afghanistan (2013-2021).svg" (the republic's flag, not the Taliban's) | Public domain |
+| s24, f-flagmm, f-flagsd | flag_nigeria / flag_myanmar / flag_sudan .png | Commons | Public domain |
+| s01, s03, s28 | yt/p1230.mp4 (20:24-20:38), p810.mp4 (13:25-13:38) | https://www.youtube.com/watch?v=oYcaDHEnhbU (Parastoo Ahmadi's own concert) - the close-ups Tal asked for ("better shot of her") | **her copyright, not cleared** |
+| s02 | typeset headline | Al Jazeera 23 Nov 2026 "Iran flogs singer Parastoo Ahmadi for performing without headscarf" - the page itself was unreachable from this machine (certificate error); headline verified on Google News | quote of a headline |
+| s06 | web/unicef.png | https://www.unicef.org/press-releases/more-26-million-girls-afghanistan-have-been-denied-secondary-education-2021 (14 Aug 2026) | page screenshot |
+| s09, s10 | web/rfe.png | RFE/RL 3 Dec 2026 #MyNameIsNotBibi (as V1-V4) - the headline, the "instructed hospitals and clinics" line and the "on medical prescriptions" line | page screenshot |
+| s25 | web/ap1.png, ap2.png | AP 9 Dec 2026 + 19 Jan 2026 (as V4; the wounded-victim photo stays cropped out) over yt/reu.mp4 (Reuters i6HPekduvw8, 0:12.6, the emptied church) | screenshots + **news, not cleared** |
+| s26 | web/mm_ct.jpg | Christianity Today 2 Feb 2024 "Report: Myanmar's Military Is Destroying Churches in Chin State" (og:image) - replaces the CSW still, too soft at 9:16 | **press photo, not cleared**, photographer not named on the og image |
+| s28 | typeset headline | Reuters 28 Nov 2026 "Iran's flogging of singer was warning from anxious hardliners, insiders say" - reuters.com blocks headless capture ("Access is temporarily restricted"); headline verified on Google News (Reuters, Yahoo, Courier Mail) | quote of a headline |
+| s05, s08, s19, s30, s30b | schoolyard / k_street / protest / burqa_stand / k_bus .mp4 | already on C: in ai-story-women-afghanistan-iran/v1/src (FRANCE 24 Dailymotion x89ay73, x94ovyg, x8k5rqg-archive; AFP x9gf670) | **news, not cleared** |
+| s13, s14, s17, s18 | commons/protest1.webm, protest2.webm | Fars News, CC BY 4.0 (as V1-V4) | CC BY 4.0 |
+| s22 | commons/evin.jpg | Commons, Ehsan Iran | CC BY-SA 2.0 |
+| s23 | yt/cbn.mp4 (0:30-0:46) | CBN News IuRB7_1ctgQ | **news, not cleared** |
+| s27 | commons/sudan.webm | VOA, Henry Wilkins | Public domain |
+| s29 | commons/vigil.webm | Anumodu favour Amarachi | CC BY-SA 4.0 |
+| s31, s39 | yt/cbc.mp4 (0:00-0:12) | CBC News EGQybfQUL-Y | **news, not cleared** |
+| s33-s36, grid tile | POV_GRATEFUL_RAW.mp4, CHRISTIANS_JORDAN_V2_RAW.mp4 | Tal's own films on C: (system/projects/pov-grateful, christians-jordan) | own footage |
+| s37, s38 | web/ig.png | logged-out capture of https://www.instagram.com/thesocialaccords/ (13 Dec 2026): the profile header + 8 of the 9 grid posts (the 8th, a death notice, swapped for Tal's Jordan shot) | Social Accords' own posts |
+| s41, f-url | web/sa.png | https://www.thesocialaccords.org/ hero, in a drawn browser frame with the address highlighted | SA's own site |
+| s20 | drawn | anonymous head-and-shoulders silhouettes, pixelated - no real person stands in for the 254 | made here |
+| s21 | graph data | Article18 annual reports: arrests 134 (2022), 166 (2023), 139 (2024), 254 (2025); prison years 43 (2023), 263 (2024), 280 (2025) - articleeighteen.com/news/23529, MinistryWatch 20 Feb 2024, Christian Daily 22 Jan 2025 | facts, see caveat in NOTES |
+| s24 | matte (v5media/matte) | Iman cut out of IMAN_V4_RAW 52.10-54.50 with u2net_human_seg (the hyperframes model, run with onnxruntime: tools/matte-v5.py) | own footage |
+| music | ai-story-milwaukee-mosque/v2/sfx/music.wav (Hand Covers Bruise), ai-story-damascus-torah/v1/sfx/music.wav (Eternal Sunshine theme) | levelled copies of Tal's Drive tracks already on C: | **commercial scores, licence not established** (as V4) |
+| SFX | sfx-rami-* (ai-story-rami-bassam/v4/sfx, generated in-house), sfx-mg-mg_pop (own synth) | system/library/library.json | in-house |

@@ -1,0 +1,92 @@
+{
+ "source": "IMAN_V5_BROLL_RAW.mp4",
+ "sourceSize": 117528599,
+ "output": "IMAN_V5_BROLL_RAW.mp4",
+ "windows": [
+  {
+   "i": 900,
+   "kind": "v5",
+   "at": 0,
+   "to": 1.2,
+   "nocap": true
+  },
+  {
+   "i": 901,
+   "kind": "v5",
+   "at": 1.4,
+   "to": 3.5,
+   "nocap": true
+  },
+  {
+   "i": 902,
+   "kind": "v5",
+   "at": 3.5,
+   "to": 4.7,
+   "nocap": true
+  },
+  {
+   "i": 903,
+   "kind": "v5",
+   "at": 9.44,
+   "to": 10.66,
+   "nocap": true
+  },
+  {
+   "i": 904,
+   "kind": "v5",
+   "at": 13.15,
+   "to": 14.37,
+   "nocap": true
+  },
+  {
+   "i": 905,
+   "kind": "v5",
+   "at": 15.67,
+   "to": 17.73,
+   "nocap": true
+  },
+  {
+   "i": 906,
+   "kind": "v5",
+   "at": 18.3,
+   "to": 20.63,
+   "nocap": true
+  },
+  {
+   "i": 907,
+   "kind": "v5",
+   "at": 23.42,
+   "to": 25.95,
+   "nocap": true
+  },
+  {
+   "i": 908,
+   "kind": "v5",
+   "at": 42.72,
+   "to": 46.72,
+   "nocap": true
+  },
+  {
+   "i": 909,
+   "kind": "v5",
+   "at": 46.7,
+   "to": 49.34,
+   "nocap": true
+  },
+  {
+   "i": 910,
+   "kind": "v5",
+   "at": 61.24,
+   "to": 62.2,
+   "nocap": true
+  },
+  {
+   "i": 911,
+   "kind": "v5",
+   "at": 90.42,
+   "to": 92.87,
+   "nocap": true
+  }
+ ],
+ "_note": "V5: written by chain_v5 from v5.json nocap (red boxes, white pages, IN IRAN); no HyperFrames inserts"
+}

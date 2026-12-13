@@ -1,0 +1,485 @@
+{
+  "built": "2026-12-10T00:56:12.638Z",
+  "total_s": 90.96,
+  "out": "IMAN_V1_RAW.mp4",
+  "layout": "vertical",
+  "beats": [
+    [
+      "local-eb9dbf333715d631",
+      0.18,
+      2.8,
+      0.5,
+      "HOOK: 'In Iran, a woman was just whipped 74 times.' - his strongest line is already the first line; tight frame for intensity",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      3.9,
+      4.8,
+      0.5,
+      "PIVOT 'Her crime?' - the question, on his face (1.49 s pause cut to ~0.5)",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      5.02,
+      7.25,
+      0.5,
+      "'Singing without covering her hair.' - the answer; the BBC receipt lands here",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      7.62,
+      11.05,
+      0.5,
+      "'In Afghanistan, girls are banned from school at age 12.' - second country, second injustice",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      11.5,
+      14.98,
+      0.5,
+      "'And now, women's names are being stripped away from them.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      15,
+      18.62,
+      0.5,
+      "'Hospitals have been ordered to stop using them, even on prescriptions.' (jump cut, contiguous)",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      18.96,
+      21.85,
+      0.5,
+      "'And almost no one is talking about this.' - the turn: why he is speaking",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      22.02,
+      23.66,
+      0.5,
+      "IDENTITY 'I'm a Christian from Iran,' - who is telling us this",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      23.66,
+      29.4,
+      0.5,
+      "'and my own uncle was lashed 50 times by his government for peacefully protesting.' - the personal stake",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      29.82,
+      34.62,
+      0.5,
+      "'After being tortured, he found out his life was in danger, so he had to escape Iran with his family.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      34.64,
+      41.5,
+      0.5,
+      "'I can't even show his face or say his name, because the regime goes after anyone who speaks out against them and their families.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      41.96,
+      44.95,
+      0.5,
+      "'I know that this regime won't stop at protesters and women.' - widening",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      45.08,
+      49.95,
+      0.5,
+      "'Last year, 250 Christians in Iran were sentenced to a collective 280 years of prison.' (number graphics: Article18 2026 report)",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      51.66,
+      54.7,
+      0.5,
+      "'Some of them for just giving someone a Bible.' (2.1 s pause cut)",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      54.84,
+      59.1,
+      0.5,
+      "'And it's not just Iran. In Nigeria, Christians are being slaughtered for their faith.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      59.1,
+      62.6,
+      0.5,
+      "'In Myanmar and Sudan, they're being driven out of their villages.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      63.12,
+      65.3,
+      0.5,
+      "'And the world is silent.' - the low point; music drops out, his face held",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.18,
+          1.18
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      65.82,
+      67.24,
+      0.5,
+      "THESIS 1 'Singing shouldn't be a crime.' - callback to the hook",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      67.24,
+      69.04,
+      0.5,
+      "THESIS 2 'Your faith shouldn't be a crime.' - callback to the Christians",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.08,
+          1.08
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      69.04,
+      72.35,
+      0.5,
+      "THESIS 3 'Your own name should not be a crime.' - callback to Afghanistan",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.16,
+          1.16
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      72.46,
+      77.4,
+      0.5,
+      "'I'm so sick of the hate spreading in our world. And if you are too, I have a challenge for you.' - the turn to hope",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      77.56,
+      84.3,
+      0.5,
+      "'I want you to make a video that reminds us of our humanity. Go stand up for someone with a different faith than your own.' - the call",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      84.44,
+      94.52,
+      0.5,
+      "'I joined the Social Accords and they're holding a competition for this. They want us to use our voice for positivity because right now there are a lot of loud, evil voices.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      94.56,
+      96.7,
+      0.5,
+      "'Social media shapes what we believe.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1.15,
+          1.15
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ],
+    [
+      "local-eb9dbf333715d631",
+      96.8,
+      98.28,
+      0.5,
+      "END on his face with the thesis line: 'Let's use it for good.'",
+      null,
+      {
+        "exact": true,
+        "nocap": true,
+        "manual": true,
+        "z": [
+          1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.36
+      }
+    ]
+  ],
+  "sig": "[\"dn-2\",null,null,null,\"vertical\",false,false,null,null,\"nissim\",0.655,{},null,null,null,null,null,null,null,null,{},null]",
+  "captions": []
+}

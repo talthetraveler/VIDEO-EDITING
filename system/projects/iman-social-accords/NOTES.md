@@ -211,3 +211,54 @@ speech there. Not a defect; the instrument is wrong on these two (LESSONS 53).
    wounded victim left out) and "Gunmen abduct over 150 worshippers from 3 churches in Nigeria" (19 Jan 2026). The Reuters
    link (13 Nov 2026) is blocked to headless browsers ("Access is temporarily restricted") - not used.
 Also: flag pops carry no name label (no text at the top while captions run); film is 94.3 s (+3.4 s of restored speech).
+
+## V5 (2026-12-13) - Juan's cut as the bar ("how can we make ours better than his")
+Files: `IMAN_V5_REVIEW.mp4` + `_chat.mp4`; plan `v5.json` (written by `tools/v5make.py`, every beat has a `why`);
+renderer `tools/v5seg.py` (segments + RGBA overlays), compositor `tools/v5comp.py` (broll-comp + overlays), captions
+`tools/v5captions.py`. V4 specs kept as `edit-v4.json`, `broll-v4.json`, `phrases-v4.json`, `titles-v4.json`,
+`tools/render-seg-v4.py`, `broll-comp-v4.py`, `aroll-v4.py`. The A-roll is V4's one-pass `IMAN_V4_RAW.mp4`, unchanged (no word
+clipped, sync +5 ms).
+
+**The A: drive was offline all session.** Source, V1-V4 B-roll, matte, music folder and the Frame.io transcript cache all
+live there. Rebuilt from C: + the web: B-roll re-fetched (yt-dlp sections, Commons originals, web captures) into the session
+scratch folder; the matte for the world map re-made with u2net_human_seg (`tools/matte-v5.py`); music from levelled copies
+already on C:; the transcript for phrase-captions rebuilt from filmwords + the Groq pass (`tools/v5captions.py`) and read
+through a copy of phrase-captions pointed at a scratch cache (the system script was not touched). selfreview.mjs could not
+run (it reads `_frameio/cache/discover-index.json` on A:).
+
+What changed (Juan + Tal's notes to Juan):
+- Iman on his REAL footage for every on-camera line; no cut-out backdrops. V4 designs kept: the escape map (now a dark news
+  map, Iran red, a route drawing out with a moving dot, lion flag on "Iran"), the world map with Iman rising at the bottom
+  (true cut-out, no circle), the blurred AI print on paper (taped).
+- Red-box titles on the word: WHIPPED / 74 TIMES, NO ONE IS TALKING / ABOUT THIS., LASHES / 50 TIMES, 250 CHRISTIANS /
+  IN IRAN (Juan's "AND IRAN" corrected to what Iman says), 280 YEARS / OF PRISON, SILENT. Gold now only in the SA outro (and
+  the yellow cross Tal asked for on V3).
+- Flags on country words: lion-and-sun on "In Iran" (with IN IRAN big), "from Iran", the escape map and the world map;
+  Afghanistan (2013-21 republic flag), Nigeria, Myanmar, Sudan.
+- B-roll on nearly every line; articles on white with a yellow highlighter sweep (Al Jazeera, UNICEF 2.6 M girls, RFE/RL
+  names + hospitals + prescriptions, Reuters card over Parastoo); V4's two AP Nigeria cards (torn/taped) over Reuters'
+  emptied church; a destroyed church for Myanmar; Sudanese walking out (VOA).
+- Numbers short and fast, then a big graph: 250 CHRISTIANS over a row of anonymous blurred faces (drawn), the Article18
+  graph (arrests 134/166/139/254, prison years 43/263/280), 280 YEARS on Evin.
+- Emphasis on "no one is talking about this": punch-in, the music cuts out on "and almost", a boom on "no one", red words.
+- SFX on "And now?" (punch-in + hit). Better Parastoo shots (close-ups from her concert). A Bible on "a Bible". Afghan women
+  on "your own name". Tal's own films on "humanity" / "different faith". Ending: the real @thesocialaccords profile over
+  him, a grid of real SA posts flying in, the website with its address highlighted, the address pill on "Let's use it for
+  good", 1 s gold outro.
+- Music: Hand Covers Bruise drops out for the emphasis, returns on "I'm a Christian", stops dead on "silent", and the
+  Eternal Sunshine theme carries the thesis and the call.
+
+Fact caveats added: Iman says "250 Christians ... were sentenced to a collective 280 years". Article18's 2026 report: 254
+were ARRESTED in 2025; 280 years is the combined sentence of those SENTENCED (96 vs 73 - the report's own sentence is garbled
+about which year had which). The graph says "arrested" and "years of prison", which is what the data is.
+
+V5 gates (on the rendered file, 2026-12-13 17:37 build):
+- qa-gate: PASS, 0 hard (flash_cuts ok on 47 cuts, -14.5 LUFS, -1.9 dBTP, logo 0.918, 0 black, no duplicates).
+  Soft: caption_sync 91 captions / 89 % on words / 3 over silence; audio_clicks 17.31 46.7 47.5 49.7 69.89 87.4 are all in
+  the untouched A-roll too (audioscan on IMAN_V4_RAW: 17.3 46.69 47.5 49.69 69.88 87.39 = his consonants), 65.17 is new
+  (in the piano bed, not the voice); legacy title heuristic.
+- min-shot: only the 1 s gold outro. First build FAILED flash_cuts (19 short shots): see LESSONS 2026-12-13 V5.
+- Words: Groq on the render heard 292 of 292; the 8 "not matched" rows are matcher timing slips (each word is present
+  within 0.5 s). "After" (28.1) was dropped by the whole-file pass on the first build and confirmed present on a snippet.
+- 15 fps strips at all 47 cuts looked at (scratch v5cuts/cuts_0-3.jpg); frame sheets `_review/IMAN_V5_frames_0/1.jpg`.
+- Pace 29.6 cuts/min detected (Juan ~35), median shot 1.63 s.

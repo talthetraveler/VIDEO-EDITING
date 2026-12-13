@@ -1,0 +1,1595 @@
+{
+ "film": "IMAN_V4_RAW.mp4",
+ "out": "IMAN_V5_BROLL_RAW.mp4",
+ "segDir": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/segs",
+ "grade": "curves=all='0/0 0.25/0.21 0.5/0.5 0.75/0.81 1/1',eq=saturation=1.2,colorbalance=rm=0.035:bm=-0.035:rh=0.02:bh=-0.02",
+ "segs": [
+  {
+   "id": "s01-parastoo",
+   "t": 1.2,
+   "t1": 3.5,
+   "kind": "video",
+   "why": "'a woman was just whipped 74 times' - Tal: 'better shot of her' -> the close-up of Parastoo singing, face lit",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/p1230.mp4",
+   "ss": 9.3,
+   "x": 0.66,
+   "y": 0.45,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024"
+  },
+  {
+   "id": "s02-aj",
+   "t": 3.5,
+   "t1": 4.7,
+   "kind": "stack",
+   "why": "'Her crime?' - the receipt: Al Jazeera's headline on a white page, highlighter on it (Juan's article look)",
+   "base": {
+    "color": [
+     250,
+     250,
+     248
+    ]
+   },
+   "layers": [
+    {
+     "type": "article",
+     "outlet": "Al Jazeera  |  23 Nov 2026",
+     "head": "Iran flogs singer Parastoo Ahmadi for performing without headscarf",
+     "hl": [
+      "iran flogs singer parastoo ahmadi"
+     ],
+     "cx": 540,
+     "cy": 900,
+     "shadow": false,
+     "hlAt": 0.1,
+     "hlDur": 0.22,
+     "hsize": 92,
+     "w": 980
+    }
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "s03-sing",
+   "t": 4.7,
+   "t1": 6.94,
+   "kind": "video",
+   "why": "'Singing without covering her hair' - her own concert, hair down, medium close",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/p810.mp4",
+   "ss": 6.5,
+   "x": 0.56,
+   "y": 0.42,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024"
+  },
+  {
+   "id": "s05-school",
+   "t": 8.16,
+   "t1": 9.44,
+   "kind": "video",
+   "why": "'girls are banned from school' - Afghan schoolgirls in a schoolyard (FRANCE 24)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/schoolyard.mp4",
+   "ss": 0.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FRANCE 24, 2022"
+  },
+  {
+   "id": "s06-unicef",
+   "t": 9.44,
+   "t1": 10.66,
+   "kind": "stack",
+   "why": "'at age 12' - UNICEF's own headline (2.6 million girls denied secondary school), real page, highlighted",
+   "base": {
+    "color": [
+     250,
+     250,
+     248
+    ]
+   },
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/unicef.png",
+     "crop": [
+      60,
+      90,
+      1060,
+      420
+     ],
+     "w": 1040,
+     "hl": [
+      "2.6 million",
+      "secondary education"
+     ],
+     "cx": 540,
+     "cy": 880,
+     "shadow": false,
+     "hlAt": 0.15,
+     "hlDur": 0.28
+    }
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "s07-andnow",
+   "t": 10.66,
+   "t1": 11.9,
+   "kind": "punch",
+   "why": "'And now' - Tal: 'SFX on And now?' - a punch-in on him with a hit",
+   "ss": 10.66,
+   "z": [
+    1.24,
+    1.28
+   ],
+   "y": 0.4
+  },
+  {
+   "id": "s08-names",
+   "t": 11.9,
+   "t1": 13.15,
+   "kind": "video",
+   "why": "'women's names are being stripped away' - women in full cover on a Kabul street (FRANCE 24)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/k_street.mp4",
+   "ss": 0.6,
+   "z": [
+    1.02,
+    1.1
+   ],
+   "credit": "FRANCE 24, 2024"
+  },
+  {
+   "id": "s09-rfe",
+   "t": 13.15,
+   "t1": 14.37,
+   "kind": "stack",
+   "why": "'from them' - RFE/RL's real headline: Afghan women asserting the right to their own names",
+   "base": {
+    "color": [
+     250,
+     250,
+     248
+    ]
+   },
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/rfe.png",
+     "crop": [
+      0,
+      150,
+      1080,
+      440
+     ],
+     "w": 1060,
+     "hl": [
+      "Assert Right To Their Own Names"
+     ],
+     "cx": 540,
+     "cy": 880,
+     "shadow": false,
+     "hlAt": 0.12,
+     "hlDur": 0.25
+    }
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "s10-presc",
+   "t": 15.67,
+   "t1": 17.73,
+   "kind": "stack",
+   "why": "'even on prescriptions' - the report's two lines (hospitals told to use 'bibi'; prescriptions), Tal: 'B-roll when he is reading'",
+   "base": {
+    "color": [
+     250,
+     250,
+     248
+    ]
+   },
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/rfe.png",
+     "crop": [
+      0,
+      2585,
+      1080,
+      2752
+     ],
+     "w": 1060,
+     "hl": [
+      "instructed hospitals and clinics"
+     ],
+     "cx": 540,
+     "cy": 690,
+     "shadow": false,
+     "hlAt": 0.12,
+     "hlDur": 0.25
+    },
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/rfe.png",
+     "crop": [
+      0,
+      6560,
+      1080,
+      6780
+     ],
+     "w": 1060,
+     "hl": [
+      "on medical prescriptions for some time"
+     ],
+     "cx": 540,
+     "cy": 1080,
+     "shadow": false,
+     "at": 0.85,
+     "hlAt": 0.12,
+     "hlDur": 0.25
+    }
+   ],
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "s11-noone",
+   "t": 17.73,
+   "t1": 20.63,
+   "kind": "punch",
+   "why": "'no one is talking about this' - hard punch-in, the music drops out, a boom, the words in red",
+   "ss": 17.73,
+   "z": [
+    1.3,
+    1.4
+   ],
+   "y": 0.38
+  },
+  {
+   "id": "s12-uncle",
+   "t": 22.27,
+   "t1": 25.95,
+   "kind": "image",
+   "why": "'my own uncle was lashed 50 times' - the AI stand-in (Tal-approved): a man from behind in a cell, labelled",
+   "src": "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\iman-social-accords/ai/ai02-uncle-cell.jpg",
+   "z": [
+    1.0,
+    1.08
+   ],
+   "credit": "AI ILLUSTRATION"
+  },
+  {
+   "id": "s13-protest",
+   "t": 25.95,
+   "t1": 28.0,
+   "kind": "video",
+   "why": "'for peacefully protesting' - a real street protest in Tehran, 2022",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/protest1.webm",
+   "ss": 4.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0"
+  },
+  {
+   "id": "s14-danger",
+   "t": 29.48,
+   "t1": 30.8,
+   "kind": "video",
+   "why": "'that his life was in danger' - Tal: more B-roll where he lingers - tear gas over a Tehran street",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/protest2.webm",
+   "ss": 0.5,
+   "x": 0.45,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0"
+  },
+  {
+   "id": "s15-escape",
+   "t": 30.8,
+   "t1": 32.8,
+   "kind": "escape",
+   "why": "'so he had to escape Iran with his family' - kept from V4 (Tal: 'animation on the escape'): Iran in red, a route drawing out",
+   "bbox": [
+    37.0,
+    65.0,
+    18.0,
+    46.0
+   ],
+   "box": [
+    0,
+    260,
+    1080,
+    1090
+   ],
+   "route": [
+    [
+     51.4,
+     35.7
+    ],
+    [
+     48.3,
+     38.2
+    ],
+    [
+     45.0,
+     39.4
+    ],
+    [
+     41.5,
+     40.6
+    ]
+   ],
+   "flag": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_iran_lion.png",
+   "flagPos": [
+    55.5,
+    30.5
+   ],
+   "flagAt": 0.76,
+   "at": 0.15,
+   "draw": 1.4
+  },
+  {
+   "id": "s16-noface",
+   "t": 32.8,
+   "t1": 35.4,
+   "kind": "card",
+   "why": "'I can't even show his face or say his name' - the blurred AI stand-in print, labelled (kept; NAME WITHHELD stays out)",
+   "src": "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\iman-social-accords/ai/ai05-no-face.jpg",
+   "w": 620,
+   "tilt": -3,
+   "cy": 1010,
+   "pixelate": [
+    0.18,
+    0.2,
+    0.68,
+    0.58
+   ],
+   "z": [
+    1.0,
+    1.04
+   ],
+   "credit": "AI ILLUSTRATION - NOT A REAL PHOTO",
+   "bg": "paper",
+   "torn": true,
+   "tape": true
+  },
+  {
+   "id": "s17-protest2",
+   "t": 36.66,
+   "t1": 38.06,
+   "kind": "video",
+   "why": "'after anyone who speaks out' - the 2022 Tehran protest",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/protest2.webm",
+   "ss": 22.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0"
+  },
+  {
+   "id": "s18-protest1",
+   "t": 38.06,
+   "t1": 39.67,
+   "kind": "video",
+   "why": "'against them and their families' - the same protest, a later part",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/protest1.webm",
+   "ss": 14.0,
+   "x": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FARS NEWS / CC BY 4.0"
+  },
+  {
+   "id": "s19-protest3",
+   "t": 41.32,
+   "t1": 42.72,
+   "kind": "video",
+   "why": "'at protesters and women' - the September 2022 protests (FRANCE 24)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/protest.mp4",
+   "ss": 0.75,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FRANCE 24, SEPT 2022"
+  },
+  {
+   "id": "s20-faces",
+   "t": 42.72,
+   "t1": 45.22,
+   "kind": "stack",
+   "why": "'250 Christians in Iran' - a row of faces with no faces (drawn, anonymous: nobody misidentified)",
+   "base": {
+    "color": [
+     250,
+     250,
+     248
+    ]
+   },
+   "layers": [
+    {
+     "type": "faces",
+     "n": 4,
+     "fw": 240,
+     "fh": 330,
+     "cx": 540,
+     "cy": 1080,
+     "shadow": true,
+     "enter": "rise",
+     "in": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s21-graph",
+   "t": 45.22,
+   "t1": 46.72,
+   "kind": "graph",
+   "why": "'were sentenced to a collective' - the big graph Tal asked for: arrests and prison years, Article18",
+   "kicker": "CHRISTIANS IN IRAN",
+   "title": "RISING FAST",
+   "sub": "Article18 annual reports, 2022-2025",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "ymax": 300,
+   "series": [
+    {
+     "name": "Arrested",
+     "color": [
+      227,
+      30,
+      36
+     ],
+     "pts": [
+      [
+       2022,
+       134
+      ],
+      [
+       2023,
+       166
+      ],
+      [
+       2024,
+       139
+      ],
+      [
+       2025,
+       254
+      ]
+     ],
+     "dy": 150
+    },
+    {
+     "name": "Years of prison",
+     "color": [
+      30,
+      30,
+      30
+     ],
+     "pts": [
+      [
+       2023,
+       43
+      ],
+      [
+       2024,
+       263
+      ],
+      [
+       2025,
+       280
+      ]
+     ],
+     "dy": -6
+    }
+   ],
+   "source": "Source: Article18 / Open Doors / CSW / MEC, annual reports 2024-2026",
+   "at": 0.05,
+   "draw": 0.7
+  },
+  {
+   "id": "s22-evin",
+   "t": 46.72,
+   "t1": 49.34,
+   "kind": "image",
+   "why": "'280 years of prison' - Evin prison's gate, a slow push; the number big on the word",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/evin.jpg",
+   "x": 0.3,
+   "y": 0.55,
+   "z": [
+    1.6,
+    1.78
+   ],
+   "credit": "EVIN PRISON, TEHRAN / CC BY-SA 2.0"
+  },
+  {
+   "id": "s23-bible",
+   "t": 50.57,
+   "t1": 52.27,
+   "kind": "video",
+   "why": "'giving someone a Bible' - Tal: 'a Bible' - hands turning a Bible's pages (CBN)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/cbn.mp4",
+   "ss": 8.3,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CBN NEWS"
+  },
+  {
+   "id": "s24-world",
+   "t": 52.27,
+   "t1": 54.4,
+   "kind": "worldmap",
+   "why": "'And it's not just Iran. In Nigeria,' - kept from V4: the countries light up, flags on the words, Iman rises in front (no circle)",
+   "bbox": [
+    -20.0,
+    112.0,
+    -8.0,
+    52.0
+   ],
+   "box": [
+    0,
+    330,
+    1080,
+    560
+   ],
+   "matte": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/matte",
+   "matteOffset": 0.17,
+   "scale": 0.62,
+   "facey": 1400,
+   "countries": {
+    "Iran": {
+     "at": 0.61,
+     "pin": [
+      53.0,
+      32.0
+     ],
+     "flag": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_iran_lion.png"
+    },
+    "Nigeria": {
+     "at": 1.37,
+     "pin": [
+      8.0,
+      9.0
+     ],
+     "flag": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_nigeria.png"
+    }
+   }
+  },
+  {
+   "id": "s25-nigeria",
+   "t": 54.4,
+   "t1": 56.07,
+   "kind": "stack",
+   "why": "'Christians are being slaughtered for their faith' - V4's two AP cards (real headlines) over the church the gunmen emptied (Reuters)",
+   "base": {
+    "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/reu.mp4",
+    "ss": 10.1,
+    "z": [
+     1.0,
+     1.05
+    ],
+    "dim": 0.8
+   },
+   "credit": "REUTERS / AP",
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/ap1.png",
+     "crop": [
+      0,
+      0,
+      1080,
+      290
+     ],
+     "w": 900,
+     "hl": [
+      "gunmen killed dozens"
+     ],
+     "underline": true,
+     "card": true,
+     "pad": 14,
+     "torn": true,
+     "tape": true,
+     "seed": 4,
+     "cx": 540,
+     "cy": 700,
+     "tilt": -2,
+     "at": 0.0,
+     "until": 0.95,
+     "hlAt": 0.15,
+     "hlDur": 0.25
+    },
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/ap2.png",
+     "crop": [
+      0,
+      0,
+      1080,
+      420
+     ],
+     "w": 900,
+     "hl": [
+      "Gunmen abduct over 150",
+      "worshippers"
+     ],
+     "underline": true,
+     "card": true,
+     "pad": 14,
+     "torn": true,
+     "tape": true,
+     "seed": 9,
+     "cx": 540,
+     "cy": 720,
+     "tilt": 2,
+     "at": 0.95,
+     "hlAt": 0.12,
+     "hlDur": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s26-myanmar",
+   "t": 56.07,
+   "t1": 57.4,
+   "kind": "image",
+   "why": "'In Myanmar' - a church destroyed by the military in Chin State (Christianity Today); the CSW burning-church still was too soft at 9:16",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/mm_ct.jpg",
+   "x": 0.42,
+   "y": 0.5,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "credit": "CHRISTIANITY TODAY, FEB 2024"
+  },
+  {
+   "id": "s27-sudan",
+   "t": 57.4,
+   "t1": 60.03,
+   "kind": "video",
+   "why": "'and Sudan, they're being driven out of their villages' - Sudanese walking out with what they carry (VOA)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/sudan.webm",
+   "ss": 30.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "credit": "VOA / PUBLIC DOMAIN"
+  },
+  {
+   "id": "s28-sing",
+   "t": 62.2,
+   "t1": 63.84,
+   "kind": "stack",
+   "why": "'Singing shouldn't be a crime' - back to her, and Reuters' line: her flogging was a warning (Juan's Reuters card)",
+   "base": {
+    "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/p810.mp4",
+    "ss": 10.0,
+    "x": 0.6,
+    "z": [
+     1.04,
+     1.1
+    ],
+    "dim": 0.72
+   },
+   "credit": "PARASTOO AHMADI / YOUTUBE, DEC 2024",
+   "layers": [
+    {
+     "type": "article",
+     "outlet": "Reuters  |  28 Nov 2026",
+     "head": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+     "hl": [
+      "warning from anxious hardliners"
+     ],
+     "card": true,
+     "w": 800,
+     "hsize": 58,
+     "cx": 540,
+     "cy": 640,
+     "enter": "pop",
+     "hlAt": 0.25,
+     "hlDur": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s29-faith",
+   "t": 63.84,
+   "t1": 65.52,
+   "kind": "video",
+   "why": "'Your faith shouldn't be a crime' - Nigerians at a church vigil",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/vigil.webm",
+   "ss": 30.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CHURCH VIGIL, NIGERIA / CC BY-SA 4.0"
+  },
+  {
+   "id": "s30-name",
+   "t": 65.52,
+   "t1": 66.96,
+   "kind": "video",
+   "why": "'Your own name' - Tal: 'Afghan women B-roll' - a woman in a burqa (AFP)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/burqa_stand.mp4",
+   "ss": 0.3,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "AFP, 2025"
+  },
+  {
+   "id": "s30b-name",
+   "t": 66.96,
+   "t1": 68.93,
+   "kind": "video",
+   "why": "'should not be a crime' - women in burqas crossing a Kabul street (FRANCE 24)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-women-afghanistan-iran/v1/src/k_bus.mp4",
+   "ss": 0.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "FRANCE 24, 2024"
+  },
+  {
+   "id": "s31-hate",
+   "t": 70.14,
+   "t1": 71.4,
+   "kind": "video",
+   "why": "'the hate spreading in our world' - hands typing (CBC)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/cbc.mp4",
+   "ss": 2.0,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "credit": "CBC NEWS"
+  },
+  {
+   "id": "s32-challenge",
+   "t": 71.4,
+   "t1": 73.62,
+   "kind": "punch",
+   "why": "'And if you are too, I have a challenge for you' - one push in that tightens onto the challenge",
+   "ss": 71.4,
+   "z": [
+    1.04,
+    1.3
+   ],
+   "y": 0.4
+  },
+  {
+   "id": "s33-grateful",
+   "t": 73.62,
+   "t1": 75.56,
+   "kind": "video",
+   "why": "'make a video that reminds us' - Tal's own street video: strangers laughing with him",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/pov-grateful/POV_GRATEFUL_RAW.mp4",
+   "ss": 44.0,
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "s34-jordan",
+   "t": 75.56,
+   "t1": 77.54,
+   "kind": "video",
+   "why": "'of our humanity' - Tal's video at the Jordan, Christians in white robes",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/christians-jordan/CHRISTIANS_JORDAN_V2_RAW.mp4",
+   "ss": 13.4,
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "s35-jordan2",
+   "t": 77.54,
+   "t1": 79.18,
+   "kind": "video",
+   "why": "'Go stand up for someone' - Tal (Jewish) with a Christian at the Jordan",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/christians-jordan/CHRISTIANS_JORDAN_V2_RAW.mp4",
+   "ss": 19.62,
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "s36-jordan3",
+   "t": 79.18,
+   "t1": 80.54,
+   "kind": "video",
+   "why": "'with a different faith than your own' - Tal's hand out to a man in the water",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/christians-jordan/CHRISTIANS_JORDAN_V2_RAW.mp4",
+   "ss": 23.2,
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "s37-ig",
+   "t": 80.54,
+   "t1": 82.56,
+   "kind": "stack",
+   "why": "'I joined the Social Accords' - Juan's ending: the real @thesocialaccords profile over him",
+   "base": {
+    "film": "IMAN_V4_RAW.mp4",
+    "ss": 80.54,
+    "dim": 0.55
+   },
+   "layers": [
+    {
+     "type": "png",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/ig_card.png",
+     "w": 960,
+     "cx": 540,
+     "cy": 720,
+     "enter": "pop",
+     "card": true,
+     "pad": 10,
+     "radius": 26
+    }
+   ]
+  },
+  {
+   "id": "s38-grid",
+   "t": 82.56,
+   "t1": 84.72,
+   "kind": "stack",
+   "why": "'a competition for this' - a grid of real Social Accords videos flying in (Juan's collage, from the live profile)",
+   "base": {
+    "color": [
+     16,
+     16,
+     20
+    ]
+   },
+   "layers": [
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile0.png",
+     "w": 330,
+     "cx": 190,
+     "cy": 470,
+     "at": 0.0,
+     "enter": "fly",
+     "tilt": -3
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile1.png",
+     "w": 330,
+     "cx": 540,
+     "cy": 470,
+     "at": 0.07,
+     "enter": "fly",
+     "tilt": 2
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile2.png",
+     "w": 330,
+     "cx": 890,
+     "cy": 470,
+     "at": 0.14,
+     "enter": "fly",
+     "tilt": -1
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile3.png",
+     "w": 330,
+     "cx": 190,
+     "cy": 940,
+     "at": 0.21000000000000002,
+     "enter": "fly",
+     "tilt": 3
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile4.png",
+     "w": 330,
+     "cx": 540,
+     "cy": 940,
+     "at": 0.28,
+     "enter": "fly",
+     "tilt": -2
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile5.png",
+     "w": 330,
+     "cx": 890,
+     "cy": 940,
+     "at": 0.35000000000000003,
+     "enter": "fly",
+     "tilt": 1
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile6.png",
+     "w": 330,
+     "cx": 190,
+     "cy": 1410,
+     "at": 0.42000000000000004,
+     "enter": "fly",
+     "tilt": 2
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/christians-jordan/CHRISTIANS_JORDAN_V2_RAW.mp4",
+     "ss": 14.0,
+     "crop": [
+      0,
+      300,
+      1080,
+      1740
+     ],
+     "w": 330,
+     "cx": 540,
+     "cy": 1410,
+     "at": 0.49000000000000005,
+     "enter": "fly",
+     "tilt": -3,
+     "in": 0.3
+    },
+    {
+     "type": "tile",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/tile8.png",
+     "w": 330,
+     "cx": 890,
+     "cy": 1410,
+     "at": 0.56,
+     "enter": "fly",
+     "tilt": 1
+    }
+   ]
+  },
+  {
+   "id": "s39-voices",
+   "t": 86.16,
+   "t1": 87.64,
+   "kind": "video",
+   "why": "'because right now there are' - a figure at a laptop in the dark (CBC)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/cbc.mp4",
+   "ss": 5.1,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "credit": "CBC NEWS"
+  },
+  {
+   "id": "s40-glitch",
+   "t": 89.14,
+   "t1": 90.42,
+   "kind": "glitch",
+   "why": "'evil voices' - his own face breaks up (kept, short)",
+   "src": "IMAN_V4_RAW.mp4",
+   "ss": 89.14
+  },
+  {
+   "id": "s41-site",
+   "t": 90.42,
+   "t1": 92.87,
+   "kind": "stack",
+   "why": "'Social media shapes what we believe' - Tal: use our website for the CTA and highlight it: the real site, its address marked",
+   "base": {
+    "color": [
+     236,
+     236,
+     236
+    ]
+   },
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/browser.png",
+     "crop": [
+      0,
+      0,
+      1080,
+      1300
+     ],
+     "w": 1000,
+     "hl": [
+      "thesocialaccords.org"
+     ],
+     "cx": 540,
+     "cy": 900,
+     "shadow": true,
+     "hlAt": 0.25,
+     "hlDur": 0.4
+    }
+   ]
+  }
+ ],
+ "fx": [
+  {
+   "id": "f-iniran",
+   "kind": "bigtext",
+   "text": "IN IRAN",
+   "size": 124,
+   "t": 0.04,
+   "t1": 1.2,
+   "x": 540,
+   "y": 1150,
+   "pop": 0.22,
+   "why": "Juan's open + Tal to Juan: 'IRAN in big'"
+  },
+  {
+   "id": "f-flag0",
+   "kind": "flag",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_iran_lion.png",
+   "t": 0.22,
+   "t1": 1.2,
+   "x": 540,
+   "y": 1335,
+   "w": 250,
+   "why": "Tal to Juan: 'Iran flag with lion' - the lion-and-sun, never the Islamic Republic flag"
+  },
+  {
+   "id": "f-whip",
+   "kind": "redbox",
+   "t": 1.4,
+   "t1": 3.5,
+   "x": 540,
+   "y": 860,
+   "lines": [
+    {
+     "text": "WHIPPED",
+     "at": 1.44,
+     "size": 66
+    },
+    {
+     "text": "74 TIMES",
+     "at": 1.76,
+     "size": 106
+    }
+   ],
+   "why": "Tal: '74 not showing' - the number big ON the word, Juan's red box"
+  },
+  {
+   "id": "f-flagafg",
+   "kind": "flag",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_afg.png",
+   "t": 7.04,
+   "t1": 8.16,
+   "x": 540,
+   "y": 1160,
+   "w": 210,
+   "why": "'In Afghanistan' - the flag on the country word (the 2013-2021 republic flag, not the Taliban's)"
+  },
+  {
+   "id": "f-noone",
+   "kind": "redbox",
+   "t": 18.3,
+   "t1": 20.63,
+   "x": 540,
+   "y": 1190,
+   "lines": [
+    {
+     "text": "NO ONE IS TALKING",
+     "at": 18.32,
+     "size": 76
+    },
+    {
+     "text": "ABOUT THIS.",
+     "at": 19.8,
+     "size": 76
+    }
+   ],
+   "why": "the emphasis Tal asked for, in red"
+  },
+  {
+   "id": "f-cross",
+   "kind": "png",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/cross.png",
+   "w": 150,
+   "t": 20.98,
+   "t1": 22.3,
+   "x": 850,
+   "y": 560,
+   "why": "Tal on V3: 'I'm a Christian from Iran - just put a cross, yellow, no background' - on his real footage"
+  },
+  {
+   "id": "f-flagir2",
+   "kind": "flag",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_iran_lion.png",
+   "t": 21.7,
+   "t1": 22.3,
+   "x": 225,
+   "y": 560,
+   "w": 190,
+   "why": "'from Iran' - the lion-and-sun on the word"
+  },
+  {
+   "id": "f-lash",
+   "kind": "redbox",
+   "t": 23.42,
+   "t1": 25.95,
+   "x": 540,
+   "y": 860,
+   "lines": [
+    {
+     "text": "LASHES",
+     "at": 23.46,
+     "size": 66
+    },
+    {
+     "text": "50 TIMES",
+     "at": 23.84,
+     "size": 106
+    }
+   ],
+   "why": "Juan's red box, on the words"
+  },
+  {
+   "id": "f-250",
+   "kind": "redbox",
+   "t": 43.46,
+   "t1": 45.22,
+   "x": 540,
+   "y": 600,
+   "lines": [
+    {
+     "text": "250 CHRISTIANS",
+     "at": 43.5,
+     "size": 84
+    },
+    {
+     "text": "IN IRAN",
+     "at": 44.9,
+     "size": 84
+    }
+   ],
+   "why": "Juan's red box (his read 'AND IRAN'; Iman says 'in Iran')"
+  },
+  {
+   "id": "f-280",
+   "kind": "redbox",
+   "t": 46.7,
+   "t1": 49.34,
+   "x": 540,
+   "y": 820,
+   "lines": [
+    {
+     "text": "280 YEARS",
+     "at": 46.72,
+     "size": 112
+    },
+    {
+     "text": "OF PRISON",
+     "at": 48.3,
+     "size": 72
+    }
+   ],
+   "why": "Juan's red box, the number on the word"
+  },
+  {
+   "id": "f-flagmm",
+   "kind": "flag",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_myanmar.png",
+   "t": 56.72,
+   "t1": 57.4,
+   "x": 540,
+   "y": 640,
+   "w": 230,
+   "why": "'Myanmar' - the flag on the word"
+  },
+  {
+   "id": "f-flagsd",
+   "kind": "flag",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_sudan.png",
+   "t": 57.4,
+   "t1": 58.7,
+   "x": 540,
+   "y": 640,
+   "w": 230,
+   "why": "'Sudan' - the flag on the word"
+  },
+  {
+   "id": "f-silent",
+   "kind": "redbox",
+   "t": 61.24,
+   "t1": 62.2,
+   "x": 540,
+   "y": 1240,
+   "lines": [
+    {
+     "text": "SILENT.",
+     "at": 61.26,
+     "size": 132
+    }
+   ],
+   "why": "Juan's 'SILENT.' - and the music stops with it"
+  },
+  {
+   "id": "f-url",
+   "kind": "png",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/prep/url_pill.png",
+   "w": 620,
+   "t": 92.95,
+   "t1": 94.333,
+   "x": 540,
+   "y": 1090,
+   "why": "the CTA on his last line: the address, highlighted"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.04,
+   "id": "sfx-rami-pop",
+   "db": -4,
+   "why": "IN IRAN lands"
+  },
+  {
+   "t": 0.22,
+   "id": "sfx-mg-mg_pop",
+   "db": -2,
+   "why": "flag pops"
+  },
+  {
+   "t": 1.18,
+   "id": "sfx-rami-whoosh-short",
+   "db": -3,
+   "why": "cut to her"
+  },
+  {
+   "t": 1.44,
+   "id": "sfx-rami-impact",
+   "db": -4,
+   "why": "WHIPPED"
+  },
+  {
+   "t": 1.76,
+   "id": "sfx-rami-boomshort",
+   "db": 0,
+   "why": "74 TIMES"
+  },
+  {
+   "t": 3.5,
+   "id": "sfx-rami-paper",
+   "db": -3,
+   "why": "page"
+  },
+  {
+   "t": 7.04,
+   "id": "sfx-mg-mg_pop",
+   "db": -2,
+   "why": "flag"
+  },
+  {
+   "t": 9.44,
+   "id": "sfx-rami-paper",
+   "db": -3,
+   "why": "page"
+  },
+  {
+   "t": 10.62,
+   "id": "sfx-rami-whoosh-short",
+   "db": -2,
+   "why": "punch"
+  },
+  {
+   "t": 10.8,
+   "id": "sfx-rami-boomshort",
+   "db": 1,
+   "why": "And now"
+  },
+  {
+   "t": 13.15,
+   "id": "sfx-rami-paper",
+   "db": -4,
+   "why": "page"
+  },
+  {
+   "t": 15.67,
+   "id": "sfx-rami-paper",
+   "db": -4,
+   "why": "page"
+  },
+  {
+   "t": 18.32,
+   "id": "sfx-rami-boom",
+   "db": 2,
+   "why": "the music stops on 'no one'"
+  },
+  {
+   "t": 20.98,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "cross"
+  },
+  {
+   "t": 21.7,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "flag"
+  },
+  {
+   "t": 23.46,
+   "id": "sfx-rami-impact",
+   "db": -4,
+   "why": "LASHES"
+  },
+  {
+   "t": 23.84,
+   "id": "sfx-rami-boomshort",
+   "db": 0,
+   "why": "50 TIMES"
+  },
+  {
+   "t": 30.8,
+   "id": "sfx-rami-whoosh",
+   "db": -4,
+   "why": "the map"
+  },
+  {
+   "t": 31.56,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "flag on 'Iran'"
+  },
+  {
+   "t": 32.8,
+   "id": "sfx-rami-paper",
+   "db": -3,
+   "why": "print"
+  },
+  {
+   "t": 43.5,
+   "id": "sfx-rami-impact",
+   "db": -5,
+   "why": "250"
+  },
+  {
+   "t": 44.9,
+   "id": "sfx-mg-mg_pop",
+   "db": -4,
+   "why": "IN IRAN"
+  },
+  {
+   "t": 45.22,
+   "id": "sfx-rami-whoosh-short",
+   "db": -4,
+   "why": "graph"
+  },
+  {
+   "t": 46.72,
+   "id": "sfx-rami-boom",
+   "db": 1,
+   "why": "280"
+  },
+  {
+   "t": 48.3,
+   "id": "sfx-rami-impact",
+   "db": -5,
+   "why": "OF PRISON"
+  },
+  {
+   "t": 52.27,
+   "id": "sfx-rami-flashpop",
+   "db": -3,
+   "why": "turn"
+  },
+  {
+   "t": 52.88,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "Iran"
+  },
+  {
+   "t": 53.64,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "Nigeria"
+  },
+  {
+   "t": 54.4,
+   "id": "sfx-rami-paper",
+   "db": -3,
+   "why": "AP card"
+  },
+  {
+   "t": 55.35,
+   "id": "sfx-rami-paper",
+   "db": -3,
+   "why": "AP card"
+  },
+  {
+   "t": 56.72,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "Myanmar"
+  },
+  {
+   "t": 57.4,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "Sudan"
+  },
+  {
+   "t": 61.26,
+   "id": "sfx-rami-boomshort",
+   "db": 0,
+   "why": "SILENT."
+  },
+  {
+   "t": 62.3,
+   "id": "sfx-rami-paper",
+   "db": -4,
+   "why": "card"
+  },
+  {
+   "t": 72.5,
+   "id": "sfx-rami-whoosh-short",
+   "db": -6,
+   "why": "the challenge"
+  },
+  {
+   "t": 80.54,
+   "id": "sfx-rami-flashpop",
+   "db": -3,
+   "why": "turn"
+  },
+  {
+   "t": 82.56,
+   "id": "sfx-rami-whoosh",
+   "db": -4,
+   "why": "grid"
+  },
+  {
+   "t": 89.14,
+   "id": "sfx-rami-glitch",
+   "db": -3,
+   "why": "glitch"
+  },
+  {
+   "t": 90.42,
+   "id": "sfx-rami-click",
+   "db": -3,
+   "why": "site"
+  },
+  {
+   "t": 92.95,
+   "id": "sfx-mg-mg_pop",
+   "db": -4,
+   "why": "url"
+  }
+ ],
+ "nocap": [
+  [
+   0,
+   1.2
+  ],
+  [
+   1.4,
+   3.5
+  ],
+  [
+   3.5,
+   4.7
+  ],
+  [
+   9.44,
+   10.66
+  ],
+  [
+   13.15,
+   14.37
+  ],
+  [
+   15.67,
+   17.73
+  ],
+  [
+   18.3,
+   20.63
+  ],
+  [
+   23.42,
+   25.95
+  ],
+  [
+   42.72,
+   46.72
+  ],
+  [
+   46.7,
+   49.34
+  ],
+  [
+   61.24,
+   62.2
+  ],
+  [
+   90.42,
+   92.87
+  ]
+ ],
+ "flashes": [
+  20.63,
+  52.27,
+  80.54
+ ],
+ "leaks": [
+  42.72,
+  73.62
+ ],
+ "whips": [
+  {
+   "t": 10.66
+  }
+ ],
+ "musicUnder": 17,
+ "music": [
+  {
+   "file": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/sfx/music.wav",
+   "from": 20.0,
+   "at": 0.0,
+   "to": 18.1,
+   "fadeIn": 0.05,
+   "fadeOut": 0.35,
+   "name": "Trent Reznor & Atticus Ross - Hand Covers Bruise (The Social Network OST) - levelled bed copied from ai-story-milwaukee-mosque (A: offline)"
+  },
+  {
+   "file": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/sfx/music.wav",
+   "from": 38.0,
+   "at": 20.6,
+   "to": 61.4,
+   "fadeIn": 0.05,
+   "fadeOut": 0.2,
+   "name": "Hand Covers Bruise, second part (back on 'I'm a Christian from Iran')"
+  },
+  {
+   "file": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-damascus-torah/v1/sfx/music.wav",
+   "from": 0.0,
+   "at": 62.25,
+   "to": 94.333,
+   "fadeIn": 0.6,
+   "fadeOut": 1.4,
+   "name": "Theme from Eternal Sunshine of the Spotless Mind (score) - levelled bed copied from ai-story-damascus-torah (A: offline)"
+  }
+ ]
+}

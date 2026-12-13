@@ -5710,3 +5710,14 @@ real news B-roll on nearly every line, highlighted articles on white, a numbers 
 @thesocialaccords profile + a collage of SA videos on "I joined the Social Accords". Tal's notes to Juan double as rules for
 any talking-head explainer: the number must be BIG on its word; emphasise "no one is talking about this"; SFX on a turn
 ("And now?"); B-roll whenever the speaker reads or lingers; a Bible on "a Bible"; the website on the CTA, highlighted.
+
+## 2026-12-13 - Iman V5 build: three traps that made the QA gate fail (flash_cuts) before it passed
+1. **An A-roll window can hide a jump cut.** Laying B-roll over a jump-cut A-roll leaves "A" windows between B-roll shots;
+   when an A-roll beat join falls inside one, it splits into two shots and one of them can be 0.1-0.6 s (V5: 17.40-17.73,
+   20.55-20.63, 27.70-28.00, 59.76-60.03, 62.20-62.40, 68.60-68.93). Plan B-roll edges ON the beat joins or a clean 1.3 s away.
+2. **Downloaded B-roll and his own finished films carry their own cuts.** A 2 s window across one = a 0.5 s micro-shot
+   (k_street at 0.43, CHRISTIANS_JORDAN every 2-3 s, Reuters at 13.35, protest.mp4 at 0.70). Run scene detection on every
+   source range before choosing the in-point.
+3. **Aim for 1.3 s, not 1.2.** The gate's detector lands one frame late; a planned 1.20 s shot measures 1.20 and fails.
+Also: a PIL layer faded with `putalpha` on frame 0 mutated the layer itself, so every article page rendered blank - always
+fade a copy. And the A: drive being offline is a real state: rebuild from C: + the web, don't stop (V5 NOTES list how).
