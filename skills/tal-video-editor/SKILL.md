@@ -148,6 +148,8 @@ emphasis happens only when a caption passes `"emphasis": true` or an explicit
 > passes it through. It is in use on INST. Measured off his frame:
 > `assets/references/caption-classic-what-makes-you-happy/`.
 
+> **NOTHING EVER COVERS A FACE (Tal 2026-12-13: "make sure the captions are not covering me ... always").** Captions, red boxes, titles, stickers: below the chin with a margin, on every video. Measure the face per shot and prove it with a face-box contact sheet before sending (LESSONS 2026-12-13).
+
 > **"Clear of faces, hands, and platform controls" is NOT automated.** Nothing
 > measures where the subject's face is before placing a caption. If a face sits
 > low in frame, set `capY` and confirm on a still.
