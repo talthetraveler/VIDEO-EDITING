@@ -127,7 +127,7 @@ caps.forEach((c, i) => {
   const fp = m.file.split(String.fromCharCode(92)).join("/").replace(/^([A-Za-z]):/, "$1\\:");
   parts.push(`movie='${fp}'[cm${i}]`);
   parts.push(`${prev}[cm${i}]overlay=x=(W-w)/2:y=${y}-h/2:eval=init:` +
-    `enable='between(t\\,${c.a}\\,${c.b})'[vc${i}]`);
+    `enable='gte(t\\,${c.a})*lt(t\\,${c.b})'[vc${i}]`);
   prev = `[vc${i}]`;
 });
 const fc = parts.join(";") + `;${prev}null[v]`;
