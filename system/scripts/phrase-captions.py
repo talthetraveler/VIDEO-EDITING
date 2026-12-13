@@ -512,9 +512,9 @@ for k, c in enumerate(cues, 1):
         yc = y + c["h"] / 2
         lines.append(f"[{k}:v]scale=w='iw*{sc}':h='ih*{sc}':eval=frame[s{k}]")
         xo = "(W-w)/2" if c.get("x") is None else f"{c['x'] + c['w'] / 2}-w/2"     # "x": a pop's left edge in px (2026-12-05)
-        lines.append(f"{prev}[s{k}]overlay=x='{xo}':y='{yc}-h/2':enable='between(t,{c['at']},{c['to']})'[v{k}]")
+        lines.append(f"{prev}[s{k}]overlay=x='{xo}':y='{yc}-h/2':enable='gte(t,{c['at']})*lt(t,{c['to']})'[v{k}]")
     else:
-        lines.append(f"{prev}[{k}:v]overlay={'(W-w)/2' if c.get('x') is None else c['x']}:{y}:enable='between(t,{c['at']},{c['to']})'[v{k}]")
+        lines.append(f"{prev}[{k}:v]overlay={'(W-w)/2' if c.get('x') is None else c['x']}:{y}:enable='gte(t,{c['at']})*lt(t,{c['to']})'[v{k}]")
     prev = f"[v{k}]"
 lines.append(f"{prev}scale=540:960[vo]" if PREVIEW else f"{prev}null[vo]")
 

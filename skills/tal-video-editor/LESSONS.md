@@ -5733,3 +5733,6 @@ Six variants were compared side by side on three frames (`projects/jew-stands-wi
 
 ## 2026-12-13 - "u should have worked on other things in the meantime"
 While a background editor rendered JSWM V1 (about 1.5 h), I waited and posted status replies instead of moving the open list forward. **Rule:** when a render or agent is running, keep working on the next open item at the same time (another fix, a commit, a pending explainer). Waiting is never the plan. Report the render when it lands; don't hold the session on it.
+
+## 2026-12-13 - one-frame double caption at every caption change (found on JSWM V1)
+`phrase-captions.py` and `caption-only.mjs` switched captions on with `enable='between(t,at,to)'`. `between` is inclusive at both ends, so when one caption's `to` equals the next one's `at`, the frame on that exact time shows BOTH. Control test (two back-to-back overlays at 30 fps): frame 30 had both with `between`, none with `gte(t,at)*lt(t,to)`. Both scripts now use the half-open form. Every phrase-captioned render before this date has a one-frame double caption at cue boundaries that land exactly on a frame (Iman V5 included). It's barely visible at 30 fps, but it's there.
