@@ -5745,3 +5745,8 @@ While a background editor rendered JSWM V1 (about 1.5 h), I waited and posted st
 ## 2026-12-13 - "make sure the captions are not covering me ... always" (JSWM V1)
 On V1, red boxes and stacked captions climbed into his chin and mouth on talking-to-camera shots and punch-ins. THE STANDARD already said "clear of faces", but nothing measured it, so it wasn't enforced.
 **Rule, on EVERY video from now on:** nothing covers a face, ever. That means captions, red boxes, titles, stickers and clippings. Measure the face per shot (several frames; punch-ins change the scale), keep lower text below the chin with a margin of at least 40 px at 1080 wide, and keep top titles above the hair. If a stack won't fit, shrink it or sequence it; never push it up. Prove it before sending with a contact sheet of every talking shot with the face box drawn and the text in place.
+
+## 2026-12-13 - "most important is to have a lot of B-roll" (JSWM V1 -> V2, talking head)
+- On a talking-to-camera cut, V1 was 48% B-roll and Tal wanted much more. Aim for **about 65-70% B-roll**, and keep his face for the emotional lines only (hook, "I stand with you", "breaks my heart", the close).
+- **"Muslim brothers and sisters" is PEOPLE, not a building.** V1 put a Quran and a mosque on it. He wants a fast flurry of Muslim people (0.25-0.35 s each, a tick on each), from his own footage first.
+- **"my social media platform" = his own Instagram**, shown as a phone mockup with his @talthetraveler grid and past reels flying out (the Iman V5 profile device). Never stock hands typing.
