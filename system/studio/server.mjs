@@ -144,7 +144,9 @@ function listProjects(all) {
   const out = [];
   for (const slug of readdirSync(PROJ)) {
     const dir = join(PROJ, slug);
-    if (slug.startsWith("_") || !statSync(dir).isDirectory()) continue;
+    let isDir = false;
+    try { isDir = statSync(dir).isDirectory(); } catch { continue; }   // a junction to an offline drive (A:) throws ENOENT; skip it, never fail the whole list
+    if (slug.startsWith("_") || !isDir) continue;
     const isNew = state.newProjects[slug], hasBrief = existsSync(join(dir, "brief.json"));
     if (!existsSync(join(dir, "edit.json")) && !isNew && !hasBrief) continue;
     let vs = [];
