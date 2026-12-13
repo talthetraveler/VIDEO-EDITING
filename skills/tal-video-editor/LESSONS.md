@@ -5736,3 +5736,8 @@ While a background editor rendered JSWM V1 (about 1.5 h), I waited and posted st
 
 ## 2026-12-13 - one-frame double caption at every caption change (found on JSWM V1)
 `phrase-captions.py` and `caption-only.mjs` switched captions on with `enable='between(t,at,to)'`. `between` is inclusive at both ends, so when one caption's `to` equals the next one's `at`, the frame on that exact time shows BOTH. Control test (two back-to-back overlays at 30 fps): frame 30 had both with `between`, none with `gte(t,at)*lt(t,to)`. Both scripts now use the half-open form. Every phrase-captioned render before this date has a one-frame double caption at cue boundaries that land exactly on a frame (Iman V5 included). It's barely visible at 30 fps, but it's there.
+
+## 2026-12-13 - JSWM V1 notes: "put the pic of him, pop in with sound effect ... most viral" + "when I say mosque was attacked use better b roll"
+- **The attacker's face is no longer an absolute no.** Tal asked for the Milwaukee gunman's photo (a Telegraph post) on "a 19-year-old wearing a swastika". It pops in with a flash and a hit, and a red circle goes on the swastika patch. Kept: no name, the outlet's headline cropped off (it added a claim the video doesn't make), credited. `formats/sa-story-style.md` 5 now says this.
+- **"A mosque was attacked" needs the attack, not a sign.** V1 used a dark night shot of the center's sign with broken lettering. The line names an event, so the picture is the event: police at the building, the response, tape (see [[broll-must-explain-the-line]]).
+- **His "viral" means:** a hook title on top for the first 3 s, a pop on every red box, whooshes into B-roll, sub-drops under the hard facts, a riser into the turn, and silence under the close.

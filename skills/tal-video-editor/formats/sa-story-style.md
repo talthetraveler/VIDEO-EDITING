@@ -87,7 +87,9 @@ editorial world with ONE gold accent. Every phrase has its picture, and a human 
 4. AI stills only for the past or an analogy: realistic, hands and backs only, never a fake face of a real person [TAL].
    No AI collage.
 - Rules: every second carries a picture; every noun gets its picture ON its word; every number gets its card [TAL].
-- Never a picket sign, a Palestinian flag graphic, or an attacker's name or face [TAL].
+- Never a picket sign, a Palestinian flag graphic, or an attacker's NAME [TAL]. The attacker's FACE only when Tal asks for it
+  (2026-12-13, JSWM: *"put the pic of him, pop in with sound effect"*): the photo as a news outlet published it, credited,
+  its headline cropped off (no claim the video doesn't make), still no name.
 
 ## 5b. FRAME
 **Every shot is FULL-FRAME 9:16** (Tal 2026-12-13: "they weren't vertical"). Never the 16:9 letterbox strip on black, never
