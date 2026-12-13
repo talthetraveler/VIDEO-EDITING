@@ -5721,3 +5721,9 @@ any talking-head explainer: the number must be BIG on its word; emphasise "no on
 3. **Aim for 1.3 s, not 1.2.** The gate's detector lands one frame late; a planned 1.20 s shot measures 1.20 and fails.
 Also: a PIL layer faded with `putalpha` on frame 0 mutated the layer itself, so every article page rendered blank - always
 fade a copy. And the A: drive being offline is a real state: rebuild from C: + the web, don't stop (V5 NOTES list how).
+
+## 2026-12-13 - "Shit it's HDR ... fix it": the Apple-match LUT turned a face magenta (jew-stands-with-muslims)
+A handed-over iPhone clip was HLG HDR (Dolby Vision 8.4, bt2020, 10-bit). The "proven" Studio chain (hable npl=100 + `assets-luts/iphone-hlg-hable-to-apple.cube`) made his skin and lips **magenta-red** on this warm indoor clip. The LUT was fitted (match-apple-sdr.py) to other clips' colours and does not generalise. Plain hable npl=100 blew out the white walls.
+Six variants were compared side by side on three frames (`projects/jew-stands-with-muslims/tm.jpg`). The natural one:
+`zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:rin=tv:t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=mobius:param=0.3:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p`
+(203 nits is HLG's reference white.) **Rule:** never trust a fitted colour LUT on a new clip. Before any build, tile 3 frames of the candidate tonemaps and look at skin and the brightest wall. Tonemap once into an SDR mezzanine and cut from that.
