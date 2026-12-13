@@ -5701,3 +5701,12 @@ The three AI explainers were built in the kit's `LOOK = "deploy"` with `S_ = "st
 Graded by Reality) are FULL-FRAME 9:16 on every shot. **Rule: an AI explainer is full-frame vertical; never the letterbox strip
 mode, never `S_ = "strip"`.** Crop landscape sources to 9:16 on the subject (set x per shot so the face stays in), and use a
 designed card or a cut-out instead of a strip when a crop can't hold the picture. V2s of all three re-rendered full-frame.
+
+## 2026-12-13 - Iman: another editor's cut (Juan v3) as the bar, and Tal's 27 notes to him
+Tal sent editor Juan's Iman cut to beat (`assets/references/iman-editor-juan-v3/STUDY.md`). What it does that our V4 didn't:
+the speaker stays on his REAL footage (cut-out backdrops on every talking line read as busy), red-box impact titles on the
+numbers (WHIPPED 74 TIMES / 280 YEARS OF PRISON / SILENT.), a flag on every country (Iran = the lion-and-sun flag, Tal's ask),
+real news B-roll on nearly every line, highlighted articles on white, a numbers graph, and an ending that shows the
+@thesocialaccords profile + a collage of SA videos on "I joined the Social Accords". Tal's notes to Juan double as rules for
+any talking-head explainer: the number must be BIG on its word; emphasise "no one is talking about this"; SFX on a turn
+("And now?"); B-roll whenever the speaker reads or lingers; a Bible on "a Bible"; the website on the CTA, highlighted.
