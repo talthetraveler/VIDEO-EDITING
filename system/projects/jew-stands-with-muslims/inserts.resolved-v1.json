@@ -1,0 +1,64 @@
+{
+ "source": "JSWM_V1_BROLL_RAW.mp4",
+ "sourceSize": 120071090,
+ "output": "JSWM_V1_BROLL_RAW.mp4",
+ "windows": [
+  {
+   "i": 900,
+   "kind": "v1",
+   "at": 0.0,
+   "to": 1.86,
+   "nocap": true
+  },
+  {
+   "i": 901,
+   "kind": "v1",
+   "at": 4.1,
+   "to": 6.967,
+   "nocap": true
+  },
+  {
+   "i": 902,
+   "kind": "v1",
+   "at": 9.18,
+   "to": 12.15,
+   "nocap": true
+  },
+  {
+   "i": 903,
+   "kind": "v1",
+   "at": 12.4,
+   "to": 14.45,
+   "nocap": true
+  },
+  {
+   "i": 904,
+   "kind": "v1",
+   "at": 24.28,
+   "to": 27.26,
+   "nocap": true
+  },
+  {
+   "i": 905,
+   "kind": "v1",
+   "at": 54.16,
+   "to": 55.533,
+   "nocap": true
+  },
+  {
+   "i": 906,
+   "kind": "v1",
+   "at": 56.28,
+   "to": 58.48,
+   "nocap": true
+  },
+  {
+   "i": 907,
+   "kind": "v1",
+   "at": 68.38,
+   "to": 69.5,
+   "nocap": true
+  }
+ ],
+ "_note": "JSWM V1: written by tools/chain.sh from v1.json nocap (hook text, red boxes)"
+}

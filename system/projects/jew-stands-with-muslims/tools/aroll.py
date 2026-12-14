@@ -61,7 +61,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpout, "-map", "0:v", "-ma
                 f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", out], check=True)
 os.remove(tmpout)
 # 5) beat stubs with the exact durations (apply-inserts / phrase-captions read beat offsets from them)
-bd = os.path.join(P, "beats_v1"); os.makedirs(bd, exist_ok=True)
+bd = os.path.join(P, "beats_" + os.path.splitext(cfg["arollOut"])[0].split("_")[-2].lower()); os.makedirs(bd, exist_ok=True)
 for n, fr in enumerate(frames, 1):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=black:s=16x16:r={FPS}", "-frames:v", str(fr),
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", os.path.join(bd, f"{n:02d}.mp4")], check=True)

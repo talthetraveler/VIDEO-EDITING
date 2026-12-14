@@ -120,3 +120,97 @@ the whole close is his voice in the room. If Tal prefers ending on "not alone": 
 - The hug and kids shots come from Tal's own films. The speaker of this video is not Tal and is not named.
 - selfreview.mjs and caption-sync.py against the A: cache were not run (A: offline). The word check above replaces them.
 - Kept for a fast revision (~600 MB): JSWM_SDR_MEZZ.mov, JSWM_V1_RAW.mp4, JSWM_V1_BROLL_RAW.mp4. Segments + news sections stay in the session scratch folder.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# V2 (2026-12-13) - Tal's notes on V1
+
+Files: `JSWM_V2_REVIEW.mp4` (+ `.qa.json`), `JSWM_V2_REVIEW_chat.mp4`. The plan is `v2.json`, written by `tools/v2make.py`; every
+segment, sticker, clipping and SFX carries a `why`. Renderer: `tools/v2seg.py` (it imports Iman V5's `v5seg.py`). Assets:
+`tools/v2assets.py`. Chain: `tools/chain2.sh`. Gates: `tools/qa2.sh` + `tools/facesheet.py`. V1 is untouched; its specs
+are kept as `edit-v1.json`, `phrases-v1.json`, `cues-v1.json`, `inserts.resolved-v1.json` and `v1.json`.
+
+## What changed (Tal's words -> what was built)
+- **NO Social Accords branding** ("No need Social Accords logo or ending"): no logo, no gold outro. The film ends on "Assalamu
+  alaikum" plus a 0.9 s natural tail. qa-gate ran without `--expect-logo`.
+- **"Nothing covers my face":** his face was measured every 0.2 s (CenterFace, `tools/faces.py` -> `_review/faces_*.json`).
+  - In V1 the 1.12x beats were framed at y 0.40, which pushed his chin down to y ~1390, so the captions at 0.68 sat on his chin.
+  - The V2 A-roll (`JSWM_V2_RAW.mp4`) frames those beats at y 0.55, so his chin now reaches at most y ~1220 on every A-roll and snap window.
+  - Captions moved to 0.73 (y 1402).
+  - Red boxes on his face shots start at y >= 1338.
+  - The hook title sits above his hair (bottom <= 327, crown ~350).
+  - The symbols sit beside his head.
+  - Proof sheet: `_review/JSWM_V2_facebox_sheet.jpg`.
+- **"Put the pic of him" (the gunman):**
+  - The Telegraph selfie: headline cropped off, masthead letters inpainted out, the right-edge bar cropped, lanczos x2 + light sharpen. **No name anywhere.**
+  - On screen: a white print on a blurred, darkened copy of itself, a 2-frame white flash, a pop, and a sub-drop + snap.
+  - On "swastika" the camera moves onto the patch and a red circle draws round it. Then the emblem pops as a ~1 s sticker beside it (drawn in code), never full screen.
+- **"A mosque was attacked": better B-roll.**
+  - Tal's AP photo (daylight, police SUV, worshippers in the lot) was **not found**. Web search turned up AP/Getty credits (Jeffrey Phelps, Andy Manis) but not that frame.
+  - Also: `src_v2/mosque_daylight.png` was a copy of the gunman selfie, so it was never used.
+  - Used instead: the daylight FOX6 drone frame of the same building, with the whole MILWAUKEE ISLAMIC DAWAH CENTER sign readable and police in the lot, as a print with a slow push.
+- **David Alston:** Tal's wider family photo, by the MILWAUKEE ISLAMIC sign. Shown as a print with the shutter SFX and a push. Credit: DAVID ALSTON · FAMILY PHOTO.
+- **Star of David + crescent:** Tal's blue Star of David (white keyed out) and a green #008000 star-and-crescent drawn to his spec. Both have a white outline, shadow and glow, the same size, mirrored beside his head, and pop on their words.
+- **Articles (proof device):** real screenshots as torn clippings that slide in, with a gold #FACC27 highlighter on the spoken words:
+  - NPR "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say" (11 Dec 2026), on "a mosque was attacked".
+  - PBS NewsHour/AP "British leader says 'vile' synagogue assailant 'attacked Jews because they are Jews'" (2 Oct 2025), on "Jews are constantly being attacked".
+  - Iman's two AP Nigeria cards, restyled.
+  - No David article: none naming him could be captured in time. That is for V3.
+- **His platform:**
+  - A phone with his real @talthetraveler profile. The logged-in UI (Edit profile / View archive / note bubble) is covered.
+  - The grid scrolls, then his "What makes you happy?" reel (the Muslim man of "A Muslim man's message to the haters") flies out as his real footage.
+  - The "Meeting a Japanese Christian" reel was tried first and dropped there, because its burned captions doubled ours.
+- **The Muslim flurry:** Tal's 3 photos, the Muslim man from his own film (2 frames), and Eid on Wikimedia Commons (2). Each pops in as a print and swipes out sideways, directions alternating. 7 cards, 0.34 s each, a pop and a whoosh on each. This is a deliberate flurry under the min-shot rule.
+  - The collage and the group-with-official photo were dropped (Tal).
+  - **The Side Quester travel footage (Pakistan, Jordan) was deliberately NOT used:** `sidequester-kit/PRIVATE-RULES.md` keeps that persona apart from Israel content.
+- **His POV meetings:** a 3-card burst before the hug: "Meeting a Japanese Christian" (handshake; group hug), cropped above its burned captions and its own SA watermark, and "Christians at the Jordan". Plus "Christians at the Jordan" on "because no one should be attacked".
+- **More B-roll:** 46.2 s of 71.2 (65 %, V1 48 %). His face stays on the hook, "We are living in a world where / dehumanization", "breaks my heart", "I stand with you / unacceptable / same enemy: extremism", and the close.
+- **Graphics upgrade:**
+  - Red boxes: the box wipes in over 5 frames, then the text snaps in with an overshoot. Each box has a shadow and its own 1-1.5° tilt. Key words are bigger (MURDERED, EXTREMISM, NOT ALONE).
+  - Maps: charcoal with a grid and a vignette, a camera move into the country, the US glowing, pins that drop with a gold pulse ring, labels typed on.
+  - Credits: one dark pill in the same place every time.
+  - Grain + vignette on news footage only.
+
+## Devices taken from his references (device -> reference -> where in V2)
+| device | reference | where |
+|---|---|---|
+| 4-frame snap zoom on the key word, slow drift between, cut on the next word | `formats/erez-fast-cut.md` (Erez flow) | "Muslim" 2.84, "Jew" 4.65, "dehumanization" 25.92, "heart" 39.80, "unacceptable" 54.24, "extremism" 57.56, "not alone" 68.44 |
+| red box on the word, the number big | Juan's Iman cut (LESSONS 2026-12-13), Iman V5 | the hook, 19-YEAR-OLD, 21-YEAR-OLD / MURDERED, DISAGREEMENT..., UNACCEPTABLE., SAME ENEMY: EXTREMISM, YOU'RE NOT ALONE |
+| proof: a torn clipping + gold highlighter on the spoken words | `formats/sa-story-style.md` 4.7 | NPR at 7.0, AP x2 at 29.6, PBS at 34.0 |
+| places: a map that flies in, the country lit, a flag sticker on the word | `sa-story-style.md` 4.4, Iman V5 flags | US 27.26, Nigeria flag 29.68, world pins 32.34 |
+| a sticker beside the head on its noun, never on it | `talking-to-camera-effects.md` (Juliet Simone stacked intro) | crescent 2.84, Star of David 4.68, emblem 11.45 |
+| photo burst, fast pops on one idea | `quote-then-rich-burst.md`, `name-line-then-places-burst.md` | Muslim flurry 48.63, POV burst 60.05 |
+| the creator's own profile as the CTA picture | Iman V5 SA profile ending (Tal's notes to Juan) | @talthetraveler phone 44.63 |
+| transitions: light leak at chapter changes, a white flash on the one reveal, whips on moves | `sa-story-style.md` 4.11 | leaks 6.97 / 27.26 / 44.63 / 58.72; flash 8.70 (+32.34 into the world); whips at 9 B-roll entries |
+| a sub-drop under the big number/reveal; a camera shake on hits | `sa-story-style.md` 4.5, `voiceover-broll.md` | gunman 8.70, MURDERED 13.94; shakes on I STAND WITH YOU, MURDERED, DEHUMANIZATION, UNACCEPTABLE, EXTREMISM |
+| no text at the top and bottom at once | Tal's Dr Jonna note (LESSONS 2026-12-10) | captions off while the hook title is up (0-2.84) |
+| `system/scripts/effect.mjs` (glass graph, LCD, over-the-shoulder) | - | not used: no line here is a number or a screen, and Tal said add nothing new |
+
+## V2 QA (rendered file `JSWM_V2_REVIEW.mp4`, sha256 b133e832eee4f85571b8b9efca4d2faa0c567a5b4436e71df256f93d9fd4bfa9)
+- **qa-gate: PASS**, 0 hard failures.
+  - flash_cuts ok on 25 cuts; -14.5 LUFS; -1.9 dBTP; 0 black; no clicks/drop-outs; no duplicate shots. The logo check is a waived soft check (no SA logo on this video, by Tal's note: "found: false").
+  - Soft warnings: caption_sync (76 % on words, 3 captions held 0.3-0.5 s into the breath after a word) and the legacy title heuristic.
+  - The first V2 builds FAILED flash_cuts: the gunman reveal's white flash scored as a 0.03 s shot.
+    - First fix: moving the flash into the shot as a bloom (0.6 -> 0.1). It still scored 0.37 on the second frame.
+    - Final: a softer bloom (0.3 -> 0.02) passes.
+- **min-shot:** no shot under 1.2 s. The flurries are cards popping/swiping on one background, so they aren't scored as cuts. They are deliberate (0.34 s and 0.52 s cards).
+- **blackcheck:** clean.
+- **Words:** Groq on the render heard 209 of 210 reference words exactly. The one difference is "alaykum" heard as "alaikum" (the same word, spelled differently).
+- **Faces:** `_review/JSWM_V2_facebox_sheet.jpg` - 38 frames from the render with the CenterFace box drawn in green and chin + 40 px in yellow. All text (captions, every red box, the hook title, both symbols) sits below the yellow line or beside/above the head; checked by eye.
+- **Checked by eye:**
+  - 15 fps strips across 34 cuts (`_review/JSWM_V2_cuts_0-2.jpg`).
+  - Stills of every graphic (`_review/JSWM_V2_graphics_stills.jpg`, `_review/JSWM_V2_graphics_segs.jpg`).
+  - 1 fps sheets (`_review/JSWM_V2_frames_0/1.jpg`).
+- **Fixed along the way:**
+  - The phone screen ran past the end of the profile column (black).
+  - Burned captions in his Japanese-Christian reel doubled ours: the fly-out was switched to the "What makes you happy?" reel, and the cards were cropped above the captions.
+  - The reel's own SA watermark was cropped off.
+  - The Muslim man was shown four times: one shot was swapped for "Christians at the Jordan".
+
+## V2 caveats / for V3
+- Tal's AP daylight mosque photo was not found; the FOX6 drone frame of the same building stands in. If Tal can send the file, it drops straight into `s01-mosque`.
+- No David Alston article clipping: none naming him could be captured (search results named no guard). For V3.
+- Rights: every news shot, both article screenshots and the Telegraph photo are uncleared. Tal's three flurry photos have no recorded origin (they look like stock: check the licence before posting). The music is a commercial score with no established licence.
+- The gunman's photo and the drawn swastika emblem appear on Tal's instruction, with no name, and the emblem only as a ~1 s sticker. **Platforms may flag hate symbols even in a condemnation context.**
+- The Side Quester footage was kept out on purpose (PRIVATE-RULES).
+- The coordinator also asked for camera shakes on hits, a glow on the symbols, grain on news only, and an SFX layer. All are in. Every SFX is from the in-house library or own-synth; the Mixkit/CC0 library files are on the offline A: drive.

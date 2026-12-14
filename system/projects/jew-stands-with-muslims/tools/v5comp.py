@@ -97,8 +97,11 @@ for n_, wv in enumerate(spec.get("whips", [])):
     cur = f"[wh{n_}]"
 # ---- V3: white flash (2-3 frames up, ~8 down) on chapter turns (Alliance reel)
 for n_, tc in enumerate(spec.get("flashes", [])):
-    inputs += ["-f", "lavfi", "-t", "0.45", "-i", "color=c=white:s=1080x1920:r=30"]
-    fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d=0.08:alpha=1,fade=t=out:st=0.1:d=0.3:alpha=1,setpts=PTS-STARTPTS+{max(0, tc - 0.08):.3f}/TB[fl{k}]")
+    # JSWM V2: a flash may be {"t", "up", "down"} (the gunman reveal is a 2-3 frame white flash: up 1 frame, down 2)
+    up, down = (tc.get("up", 0.08), tc.get("down", 0.3)) if isinstance(tc, dict) else (0.08, 0.3)
+    tc = tc["t"] if isinstance(tc, dict) else tc
+    inputs += ["-f", "lavfi", "-t", f"{up + down + 0.05:.3f}", "-i", "color=c=white:s=1080x1920:r=30"]
+    fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d={up}:alpha=1,fade=t=out:st={up + 0.001:.3f}:d={down}:alpha=1,setpts=PTS-STARTPTS+{max(0, tc - up):.3f}/TB[fl{k}]")
     fc.append(f"{cur}[fl{k}]overlay=0:0:eof_action=pass:format=auto[v{k}]"); cur = f"[v{k}]"; k += 1
 # ---- V3: paper wipe - a torn parchment sheet sweeps across and hides the cut
 def make_paperwipe(f, n=14):
@@ -142,7 +145,8 @@ for j, o in enumerate(spec.get("fx", [])):
     w_, h_ = json.loads(open(f + ".spec").read().split("|")[1])
     inputs += ["-i", f]
     fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{o['t']:.3f}/TB[fx{k}]")
-    fc.append(f"{cur}[fx{k}]overlay=x={int(o['x'] - w_ / 2)}:y={int(o['y'] - h_ / 2)}:eof_action=pass:format=auto:enable='between(t,{o['t']:.3f},{o['t1']:.3f})'[v{k}]")
+    xo = int(o["left"]) if "left" in o else int(o['x'] - w_ / 2)        # JSWM V2: credit pills are placed by their left edge
+    fc.append(f"{cur}[fx{k}]overlay=x={xo}:y={int(o['y'] - h_ / 2)}:eof_action=pass:format=auto:enable='between(t,{o['t']:.3f},{o['t1']:.3f})'[v{k}]")
     cur = f"[v{k}]"; k += 1
     ledger.setdefault("fx", []).append({"id": o["id"], "t": o["t"], "t1": o["t1"], "why": o.get("why", "")})
 leak = os.path.join(SEG, "_leak.mov")
@@ -161,7 +165,7 @@ fc.append(f"{cur}format=yuv420p[vout]")
 fc.append("[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[voice][key]")
 amix = ["[voice]"]
 for j, c in enumerate(spec.get("sfx", [])):
-    p, atk, lic = sfx_file(c["id"])
+    p, atk, lic = (c["file"], 0, "own synth (tools/v2assets.py)") if c.get("file") else sfx_file(c["id"])   # JSWM V2: own-synth files
     at = c["t"] - (atk / 1000 if atk <= 350 else 0)
     g = max(-30, min(6, VOICE - 7 - peak_rms(p) + c.get("db", 0)))
     inputs += ["-i", p]

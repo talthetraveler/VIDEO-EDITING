@@ -5,7 +5,7 @@
  "grade": false,
  "captionStyle": "nissim",
  "capWords": 3,
- "capY": 0.68,
+ "capY": 0.73,
  "captionFix": {
   "assalamu alaikum": "Assalamu alaikum",
   "as-salamu alaykum": "Assalamu alaikum",
@@ -19,8 +19,8 @@
  "inserts": [
   "v1 nocap windows"
  ],
- "out": "JSWM_V1_BROLL_RAW.mp4",
- "arollOut": "JSWM_V1_RAW.mp4",
+ "out": "JSWM_V2_BROLL_RAW.mp4",
+ "arollOut": "JSWM_V2_RAW.mp4",
  "beats": [
   [
    "local-jswm-img2872",
@@ -38,7 +38,7 @@
      1.0
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -57,7 +57,7 @@
      1.12
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -76,7 +76,7 @@
      1.0
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -95,7 +95,7 @@
      1.12
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -114,7 +114,7 @@
      1.0
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -133,7 +133,7 @@
      1.12
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -152,7 +152,7 @@
      1.0
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -171,7 +171,7 @@
      1.12
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -190,7 +190,7 @@
      1.0
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ],
   [
@@ -209,8 +209,9 @@
      1.12
     ],
     "x": 0.5,
-    "y": 0.4
+    "y": 0.55
    }
   ]
- ]
+ ],
+ "_v2": "V2: zoomed beats framed at y 0.55 (V1 0.40 pushed his chin to y~1390 - captions at 0.68 touched his face); captions at 0.73, below the chin (faces_*.json)"
 }
