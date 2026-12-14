@@ -5765,3 +5765,7 @@ V1 was built from one reference (the Iman/Juan cut). Tal wants every edit to dra
 
 ## 2026-12-14 - "the title card should be like this" (JSWM V3 -> V4)
 The red-box caps hook title was wrong for him. He wants plain white sentence case with a soft shadow, no box, about half the frame wide, above the head (his reference: `assets/references/title-plain-white-beach-idea/`). Default for talking-head titles from now on (`formats/talking-head.md`).
+
+## 2026-12-15 - "make it highest quality": what that build is (JSWM V4 FINAL)
+The review chain lost quality in two places: 4-5 lossy H.264 generations, and punch-ins scaled UP from a 1080 mezzanine of a 4K source. The master fixes both: A-roll and zooms are cropped from the 4K source in one decode through the same look chain, then scaled down with lanczos; every intermediate is lossless (x264 qp0 + PCM); one final encode (x264 slow crf 14, peak capped at 25 Mbps, AAC 320k). The faces are visibly sharper. Proof it's the same cut: equal frame count, Groq word check, 1 fps SSIM against the review (mean 0.96).
+**qa-gate's flash_cuts fails on the sharper master at planned flashes, whips and zooms** (the scene score crosses 0.3 where the soft review stayed under). Compare those frames side by side with the approved review: if they're identical, it's the detector, not a defect.
