@@ -5756,3 +5756,9 @@ V1 was built from one reference (the Iman/Juan cut). Tal wants every edit to dra
 **Rule:** before building any cut, read the formats that match it (for a talking head: talking-head, talking-to-camera-effects, social-accords, sa-story-style, the burst formats, erez-fast-cut) plus the measured reference catalogue. Write a "devices taken" list (device -> reference -> where it's used) into the project NOTES.md.
 - Photo bursts **pop in and swipe out** (scale pop + a sideways whip with blur + a whoosh), never plain cuts.
 - His default density is high: SFX on every pop, swipe, zoom and flash; snap zooms on the emphatic words; whips into B-roll.
+
+## 2026-12-14 - JSWM V2 notes: the close stays on his face; the title names who it's for
+- **The emotional close is A-roll only.** "I'm sorry with what's currently happening ... you're not alone ... Assalamu alaikum" plays on his face; V2's police-tape B-roll there was cut. "A better future for our kids and fighting" stays on his face too: the beach kids and the POV card burst read as filler. Only the hug on "humanity together" stayed.
+- **Captions run from frame 1, even under a top title.** V2 dropped the opening captions to keep "no text top and bottom", and he wanted the greeting captioned.
+- **The title names the audience precisely:** not "A JEW'S MESSAGE TO MUSLIMS" but "a message from a Jew to the Muslim community that was attacked in America".
+- **No "WIKIMEDIA COMMONS" on screen;** CC credits go in the post caption.
