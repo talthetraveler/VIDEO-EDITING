@@ -5762,3 +5762,6 @@ V1 was built from one reference (the Iman/Juan cut). Tal wants every edit to dra
 - **Captions run from frame 1, even under a top title.** V2 dropped the opening captions to keep "no text top and bottom", and he wanted the greeting captioned.
 - **The title names the audience precisely:** not "A JEW'S MESSAGE TO MUSLIMS" but "a message from a Jew to the Muslim community that was attacked in America".
 - **No "WIKIMEDIA COMMONS" on screen;** CC credits go in the post caption.
+
+## 2026-12-14 - "the title card should be like this" (JSWM V3 -> V4)
+The red-box caps hook title was wrong for him. He wants plain white sentence case with a soft shadow, no box, about half the frame wide, above the head (his reference: `assets/references/title-plain-white-beach-idea/`). Default for talking-head titles from now on (`formats/talking-head.md`).

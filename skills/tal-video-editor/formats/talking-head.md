@@ -39,3 +39,7 @@ If the brief is a fast, cutaway-heavy talking-head piece (script or VO, kinetic
 type, news stacks), that is a **different format** — use `social-accords`. It
 runs ~41 cuts/min against this format's moderate pace. Choosing wrong between
 these two has produced a rejected edit before. **[S]**
+
+
+## Title card (Tal 2026-12-14, measured from his reference)
+The top title on a talking head is **plain white sentence-case text with a soft shadow: no red box, no pill, no caps**, 2-3 centred lines, each about 50-55% of the frame width (about 50-56 px at 1080), above the speaker's hair, with a soft fade-in. Reference: `assets/references/title-plain-white-beach-idea/`. This supersedes the red-box hook title used on JSWM V1-V3. It matches his earlier note that "send this to someone" titles are plain white with no box.
