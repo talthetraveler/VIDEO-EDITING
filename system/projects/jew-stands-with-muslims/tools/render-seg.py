@@ -80,7 +80,7 @@ def render_page(s, out):
     t0, per = s.get("hlAt", 0.25), s.get("hlDur", 0.32)
     yellow = (255, 226, 70)
     p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out],
+                          "-i", "-", "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]), "-pix_fmt", "yuv420p", out],
                          stdin=subprocess.PIPE)
     for f in range(n):
         t = f / FPS
@@ -133,7 +133,7 @@ def render_glitch(s, out):
           "crop=iw-60:ih-60:x='30+24*sin(n*1.9)':y='30+18*cos(n*2.7)',scale=1080:1920[g];"
           "[a][g]overlay=enable='lt(mod(n,7),4)',eq=contrast=1.08:saturation=0.85")
     run([FF, "-v", "error", "-y", "-ss", str(s["ss"]), "-t", f"{s['dur'] + 0.1:.3f}", "-i", film, "-filter_complex", vf,
-         "-frames:v", str(int(round(s["dur"] * FPS))), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
+         "-frames:v", str(int(round(s["dur"] * FPS))), "-an", "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]),
          "-pix_fmt", "yuv420p", "-color_range", "tv", out])
 
 
@@ -261,7 +261,7 @@ def render_card(s, out):
         ImageDraw.Draw(bg).text((46, 236), s["credit"], font=f, fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
     z0, z1 = s.get("z", [1.0, 1.05])
     p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out],
+                          "-i", "-", "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]), "-pix_fmt", "yuv420p", out],
                          stdin=subprocess.PIPE)
     for f in range(n):
         e = min(1.0, f / 7)
@@ -309,7 +309,7 @@ def render_split(s, out):
     rd = subprocess.Popen([FF, "-v", "error", "-ss", str(s["ss"]), "-t", f"{s['dur'] + 0.1:.3f}", "-i", film, "-vf", "fps=30",
                            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out],
+                          "-i", "-", "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]), "-pix_fmt", "yuv420p", out],
                          stdin=subprocess.PIPE)
     for f in range(n):
         raw = rd.stdout.read(W * H * 3)
@@ -523,7 +523,7 @@ def render_comp(s, out):
             im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
             statics[i] = _print(im, L.get("circle", False), torn=L.get("torn", False), tape=L.get("tape", False), seed=i + 3)
     p = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", out],
+                          "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]), "-pix_fmt", "yuv420p", "-color_range", "tv", out],
                          stdin=subprocess.PIPE)
     z0, z1 = s.get("z", [1.0, 1.03])
     for f in range(n):
@@ -692,7 +692,7 @@ def render(s, out):
     else:
         args = [FF, "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 0.2:.3f}", "-i", s["src"],
                 "-vf", "format=rgb24," + vf, "-frames:v", str(frames)]
-    run(args + ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", out])
+    run(args + ["-an", "-c:v", "libx264", *(["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]), "-pix_fmt", "yuv420p", "-color_range", "tv", out])
 
 
 if __name__ == "__main__":

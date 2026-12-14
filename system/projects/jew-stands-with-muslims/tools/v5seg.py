@@ -51,7 +51,8 @@ def writer(out, alpha=False, size=(W, H)):
         args = ["-c:v", "qtrle", "-pix_fmt", "argb", out]
         pf = "rgba"
     else:
-        args = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", out]
+        q = ["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]   # FINAL master: lossless
+        args = ["-c:v", "libx264", *q, "-pix_fmt", "yuv420p", "-color_range", "tv", out]
         pf = "rgb24"
     return subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", pf, "-s", f"{size[0]}x{size[1]}", "-r", str(FPS),
                              "-i", "-", *args], stdin=subprocess.PIPE)

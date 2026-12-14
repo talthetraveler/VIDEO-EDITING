@@ -258,3 +258,44 @@ Tal: "the title card should be like this" (`src_v2/title_reference.png`, a beach
   - Words: 209/210 (the 1 = "alaykum" heard as "alaikum").
   - Face sheet `_review/JSWM_V4_facebox_sheet.jpg` (41 frames): the title sits above his hair, captions below his chin. Checked by eye.
   - Strips: `_review/JSWM_V4_cuts_0-2.jpg`.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# V4 FINAL master (2026-12-15) - "make it highest quality"; the same cut, no creative change
+Files: `JSWM_V4_FINAL.mp4` (+ `.qa.json`) and `JSWM_V4_FINAL_chat.mp4` (720x1280, 15.9 MB).
+- The final file: 1080x1920, 30 fps CFR, H.264 High, yuv420p tv/bt709, 20.5 Mbps video + AAC 320k, 184.7 MB, 71.200 s.
+
+## How
+- **A-roll** (`tools/aroll_final.py`):
+  - Built from the 4K HLG source in ONE decode through the same look chain (`tools/look.txt`, look B), cropped at 4K and scaled DOWN to 1080 with lanczos. Lossless (x264 qp 0) + PCM.
+  - Per-beat input seeks drifted ±1 frame against V4, so the A-roll uses one continuous decode plus measured per-beat corrections (`_review/aroll_final_offsets.json`).
+  - Verified frame-for-frame against V4's A-roll by a full decode: all 10 beats at offset 0.
+  - Look: face and wall mean RGB within 1 level of V4 at 1.5 / 30 / 66 s.
+  - Disk: no 4K intermediate was written (a lossless 4K mezzanine would be ~5 GB).
+- **The 8 snap zooms** (`render_snap4k` in `tools/v2seg.py`): each frame is cut from the 4K source (base framing + snap + shake composed into one crop) and scaled down with lanczos.
+  - The frame selection is the A-roll's (one decode, same trims). The seek-based versions landed 1 frame off on 2 snaps.
+  - All 8 were checked against V4's snaps: offset 0, MSE 2-16 on 68x120 greys, i.e. the same frames, sharper.
+  - A shake near the frame edge now shifts the 4K window inside the picture instead of leaving a black sliver.
+- **News:** the three 720p clips (FOX6 `fx_people` / `f7_line`, NBC 26 `nb_pray`) have no better version: YouTube's best for ipu2hywXIt8, 7sEUnyYCfDk and CWYlsxrIhQE is 1280x720. They are kept as they were. Every other news clip was already 1080p.
+- **Everything lossless until ONE encode:**
+  - Segments: x264 qp 0 (`JSWM_LOSSLESS=1`). Composite: lossless + PCM (`v4final.json`, `"lossless": true`).
+  - The caption pass is the single video encode: x264 slow, crf 14, High, capped at 25 Mbps peak (crf 14 alone gave 343 MB / 38 Mbps), then AAC 320k + the true-peak limiter.
+- **Graphics, cards, clippings and captions:** rendered natively at 1080, the same code as V4.
+
+## Proof
+- **Same cut:**
+  - Duration 71.200 s and 2136 frames, both equal to V4.
+  - Words: 209/210 (the 1 = "alaykum" heard as "alaikum").
+  - SSIM at 1 fps vs V4: mean 0.963, min 0.901, no second under 0.85. PSNR mean 41.3 dB.
+- **Gain:** side-by-side crops `_review/JSWM_V4_FINAL_vs_V4_snapzoom_25.95.png`, `..._snapzoom_68.9.png`, `..._news_bondi_43.0.png`.
+- **Gates:** blackcheck clean; loudness -14.4 LUFS / -2.0 dBTP; face sheet `_review/JSWM_V4FINAL_facebox_sheet.jpg`; strips `_review/JSWM_V4FINAL_cuts_0-2.jpg`.
+- **qa-gate FAIL, flash_cuts.** min-shot now reads 8 "micro-shots", all inside the EXISTING transitions, each the same in V4 and FINAL frame by frame (`_review/JSWM_V4_FINAL_flashcheck.jpg`):
+  - the gunman bloom (8.70)
+  - the camera move onto the patch (11.27-11.37)
+  - the white flash into the world map (32.27-32.57)
+  - the whip into the Milwaukee community shot (37.17)
+  - the EXTREMISM snap (57.67)
+  - The detector's scene score crosses 0.3 there now because the frames are sharper and higher-contrast; V4's softer frames stayed under.
+  - **Not hidden and not "fixed" by changing the cut.** To make the gate pass, those five transitions would need a small softening (a 1-2 frame motion blur), which is a visual change - Tal's call.
+- **One frame differs** in the 32.34 flash: FINAL is fully white on 2 frames where V4 had 1 white + 1 at ~70 % over the Nigeria shot. The cause was not found in the time; same flash, same timing.
+- **Kept for a fast re-encode:** `JSWM_V4F_BROLL_RAW.mov` (1.6 GB, the lossless composite). Deleted: the lossless A-roll, the lossless caption pass and the WAVs.

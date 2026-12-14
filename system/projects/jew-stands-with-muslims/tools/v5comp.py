@@ -197,10 +197,12 @@ fc.append(f"{''.join(amix)}amix=inputs={len(amix)}:normalize=0:dropout_transitio
 script = os.path.join(P, "_review", "broll.ffscript")
 os.makedirs(os.path.dirname(script), exist_ok=True)
 open(script, "w", encoding="utf-8").write(";\n".join(fc))
+LL = spec.get("lossless")             # JSWM FINAL master: lossless picture (x264 qp 0) + PCM sound; one lossy encode at the very end
+venc = ["-c:v", "libx264", "-preset", "ultrafast", "-qp", "0"] if LL else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "15"]
+aenc = ["-c:a", "pcm_s16le", "-ar", "48000"] if LL else ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart"]
 cmd = [FFX, "-v", "error", "-y", *inputs, "-/filter_complex", script, "-map", "[vout]", "-map", "[aout]", "-t", f"{FILM_DUR:.3f}",
-       "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709",
-       "-color_primaries", "bt709", "-color_trc", "bt709", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-       "-movflags", "+faststart", out]
+       *venc, "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709",
+       "-color_primaries", "bt709", "-color_trc", "bt709", "-r", "30", *aenc, out]
 r = subprocess.run(cmd, capture_output=True, text=True, cwd=P)
 if r.returncode:
     raise SystemExit(r.stderr[-2000:])

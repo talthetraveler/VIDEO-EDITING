@@ -179,6 +179,65 @@ def render_snap(s, out):
     p.stdin.close(); p.wait()
 
 
+def render_snap4k(s, out, spec):
+    """FINAL master: the same snap zoom as render_snap, but every frame is cut from the 2160x3840 SOURCE through the look chain
+    (base beat framing + snap zoom + shake composed into ONE crop) and scaled DOWN to 1080x1920 with lanczos."""
+    cfg = json.load(open(os.path.join(P, "edit.json"), encoding="utf-8"))
+    beats = cfg["beats"]; t, starts = 0.0, []
+    for b in beats:
+        starts.append(t); t += round((b[2] - b[1]) * 30) / 30
+    n_ = max(i for i in range(len(beats)) if starts[i] <= s["t"] + 1e-6)
+    b = beats[n_]; push = b[6]; zb = push["z"][0]; byf = push.get("y", 0.36)
+    if zb > 1.001:
+        bw, bh = int(2160 / zb) // 2 * 2, int(3840 / zb) // 2 * 2
+        bx = (2160 - bw) // 2; by = int(max(0, min(3840 - bh, 3840 * byf - bh / 2))) // 2 * 2
+    else:
+        bw, bh, bx, by = 2160, 3840, 0, 0
+    sx, sy = bw / W, bh / H
+    src_t = b[1] + (s["t"] - starts[n_])
+    n = int(round(s["dur"] * FPS))
+    look = open(os.path.join(P, "tools", "look.txt")).read().strip()
+    # the SAME source frames the A-roll uses: absolute timestamps (-copyts) on the source's 30 fps grid, then the frame the
+    # A-roll's trim picked (first frame at or after the beat's in-point) plus this segment's offset into the beat
+    OFF = {int(k): v for k, v in json.load(open(os.path.join(P, "_review", "aroll_final_offsets.json"))).items()}
+    # the SAME frame selection as tools/aroll_final.py (verified frame-for-frame against V4): one decode from the start of
+    # the source on its 30 fps grid, trimmed at the beat's in-point (+ the measured beat offset) + this segment's offset.
+    # (Input seeks landed 1 frame off on 2 of 8 snaps, and a timestamp trim after a seek returned wrong frames.)
+    T = b[1] + OFF.get(n_, 0) / 30
+    m = round(s["t"] * 30) - round(starts[n_] * 30)
+    pr = subprocess.Popen(["ffmpeg", "-v", "error", "-i", os.path.join(P, "IMG_2872.MOV"), "-map", "0:v:0",
+                           "-vf", f"fps=30,trim=start={T:.4f},setpts=PTS-STARTPTS,trim=start_frame={m},setpts=PTS-STARTPTS," + look + ",format=rgb24",
+                           "-frames:v", str(n + 1), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    keys = s["keys"]; fy = s.get("y", 0.36)
+    p = writer(out)
+    last = None
+    for f in range(n):
+        raw = pr.stdout.read(2160 * 3840 * 3)
+        if len(raw) == 2160 * 3840 * 3:
+            last = Image.frombytes("RGB", (2160, 3840), raw)
+        t = f / FPS
+        z = s.get("z0", 1.0)
+        for kt, kz, kd in keys:
+            if t >= kt:
+                z = z + (kz - z) * smooth((t - kt) / max(kd, 1e-3))
+        z *= 1 + s.get("drift", 0.03) * f / max(1, n - 1)
+        dx, dy = shake_off(t, s.get("shake"), 10)
+        cw, ch = W / z, H / z
+        x0 = (W - cw) / 2 - dx / z; y0 = max(0, min(H - ch, H * fy - ch / 2)) - dy / z
+        box = [bx + x0 * sx, by + y0 * sy, bx + (x0 + cw) * sx, by + (y0 + ch) * sy]
+        # a shake near the frame edge would reach past the 4K picture: shift the window back inside (the 1080 version
+        # filled that sliver with black for a frame or two)
+        for i0, lim in ((0, 2160), (1, 3840)):
+            if box[i0] < 0:
+                box[i0 + 2] -= box[i0]; box[i0] = 0.0
+            if box[i0 + 2] > lim:
+                box[i0] -= box[i0 + 2] - lim; box[i0 + 2] = float(lim)
+        img = last.resize((W, H), Image.LANCZOS, box=box)
+        p.stdin.write(img.tobytes())
+    pr.stdout.close(); pr.wait()
+    p.stdin.close(); p.wait()
+
+
 # ------------------------------------------------------------------ flurry (pop in, swipe out)
 def _load(it):
     if it.get("ss") is not None:
@@ -510,8 +569,9 @@ def render_fx2(fx, out):
 
 def grain(out):
     tmp = out + ".g.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "noise=alls=7:allf=t,vignette=angle=PI/5", "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "16", "-pix_fmt", "yuv420p", "-color_range", "tv", tmp], check=True)
+    q = ["-preset", "ultrafast", "-qp", "0"] if os.environ.get("JSWM_LOSSLESS") else ["-preset", "veryfast", "-crf", "16"]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "noise=alls=7:allf=t:all_seed=7,vignette=angle=PI/5", "-c:v", "libx264", *q,
+                    "-pix_fmt", "yuv420p", "-color_range", "tv", tmp], check=True)
     os.replace(tmp, out)
 
 
@@ -531,8 +591,10 @@ if __name__ == "__main__":
         k = s["kind"]
         if k == "photocard":
             render_photocard(s, out)
+        elif k == "snap" and spec.get("snap4k"):
+            render_snap4k(s, out, spec)
         elif k == "snap":
-            render_snap(s, dict(s, film=spec["film"]) and out) if False else render_snap(dict(s, film=spec["film"]), out)
+            render_snap(dict(s, film=spec["film"]), out)
         elif k == "flurry":
             render_flurry(s, out)
         elif k == "phone":

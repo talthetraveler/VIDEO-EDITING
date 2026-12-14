@@ -519,8 +519,13 @@ for k, c in enumerate(cues, 1):
 lines.append(f"{prev}scale=540:960[vo]" if PREVIEW else f"{prev}null[vo]")
 
 base = re.sub(r"_RAW$", "", os.path.splitext(cfg["out"])[0])
-out = f"{P}/{base}_{'preview' if PREVIEW else 'CAP'}.mp4"
+out = f"{P}/{base}_{'preview' if PREVIEW else 'CAP'}" + (".mov" if os.environ.get("JSWM_FINAL") else ".mp4")
 enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "26"] if PREVIEW else       ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-color_range", "tv", "-colorspace", "bt709"]
+if os.environ.get("JSWM_FINAL"):     # JSWM FINAL master: THE one lossy video encode (input is lossless); sound stays PCM until the last step
+    # crf 14 alone came out at 343 MB / 38 Mbps (the film grain on the news shots is expensive): capped at 25 Mbps peak so the
+    # master stays under ~250 MB for Frame.io / Instagram; crf 14 still governs everything under the cap
+    enc = ["-c:v", "libx264", "-preset", "slow", "-crf", "14", "-maxrate", "25M", "-bufsize", "50M", "-profile:v", "high", "-color_range", "tv", "-colorspace", "bt709",
+           "-color_primaries", "bt709", "-color_trc", "bt709", "-r", "30"]
 cmd = ["ffmpeg", "-v", "error", "-y", "-i", film]
 for c in cues:
     # a path relative to the project: an 80 s karaoke cut has ~300 caption inputs, and absolute paths took the
@@ -547,14 +552,14 @@ if sfx:     # the pop sounds are mixed under the voice; the gain + limiter run a
                   f"amix=inputs={len(sfx) + 1}:normalize=0:dropout_transition=0:duration=first,"
                   "alimiter=limit=0.84:attack=3:release=60:level=false[ao]")
     lines += alines
-    amap = ["-map", "[ao]", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
+    amap = ["-map", "[ao]", *(["-c:a", "pcm_s16le", "-ar", "48000"] if os.environ.get("JSWM_FINAL") else ["-c:a", "aac", "-b:a", "192k", "-ar", "48000"])]
     print(f"  {len(sfx)} pop sounds mixed under the voice")
 else:
-    amap = ["-map", "0:a"] + (["-af", f"volume={gain}dB,alimiter=limit=0.84:attack=3:release=60:level=false", "-c:a", "aac",
-                               "-b:a", "192k", "-ar", "48000"] if abs(gain) > 0.4 else ["-c:a", "copy"])
+    _ac = ["-c:a", "pcm_s16le", "-ar", "48000"] if os.environ.get("JSWM_FINAL") else ["-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
+    amap = ["-map", "0:a"] + (["-af", f"volume={gain}dB,alimiter=limit=0.84:attack=3:release=60:level=false", *_ac] if abs(gain) > 0.4 else ["-c:a", "copy"])
 script = P + "/_review/overlay.ffscript"
 open(script, "w", encoding="utf-8").write(";\n".join(lines))
-cmd += ["-/filter_complex", script, "-map", "[vo]", *amap, *enc, "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
+cmd += ["-/filter_complex", script, "-map", "[vo]", *amap, *enc, "-pix_fmt", "yuv420p", *([] if os.environ.get("JSWM_FINAL") else ["-movflags", "+faststart"]), out]
 r = subprocess.run(cmd, capture_output=True, text=True, cwd=P)
 if r.returncode:
     sys.exit(r.stderr[-1500:])
