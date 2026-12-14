@@ -1,0 +1,217 @@
+{
+ "_brief": "Jew stands with Muslims (Social Accords) - one selfie take at home (IMG_2872, iPhone HLG), tightened into 10 jump-cut beats; Iman V5 toolchain.",
+ "format": "voiceover-broll",
+ "layout": "vertical",
+ "grade": false,
+ "captionStyle": "nissim",
+ "capWords": 3,
+ "capY": 0.73,
+ "captionFix": {
+  "assalamu alaikum": "Assalamu alaikum",
+  "as-salamu alaykum": "Assalamu alaikum",
+  "america": "America",
+  "nigeria": "Nigeria",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "christians": "Christians",
+  "19-year-old": "19-year-old"
+ },
+ "inserts": [
+  "v1 nocap windows"
+ ],
+ "out": "JSWM_V2_BROLL_RAW.mp4",
+ "arollOut": "JSWM_V2_RAW.mp4",
+ "beats": [
+  [
+   "local-jswm-img2872",
+   0.0,
+   6.97,
+   0.5,
+   "HOOK: 'Assalamu alaikum and shalom. This video is to my Muslim brothers and sisters from a Jew to remind you that I stand with you.' (0.21 s breath kept: one thought)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   7.2,
+   17.15,
+   0.5,
+   "'Recently, a mosque was attacked by a 19-year-old wearing a swastika, and a 21-year-old was murdered while trying to protect his own community.' (0.65 s pause before removed)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.12,
+     1.12
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   18.68,
+   24.84,
+   0.5,
+   "'I don't understand that this is the world we're currently living in, where people are being attacked because of their religion.' (1.9 s pause before removed)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   30.28,
+   44.45,
+   0.5,
+   "'We are living in a world where disagreement has become dehumanization ... Nigeria ... around the world Jews ... because of their religion' - FALSE START 28.12-30.16 ('we are living in a world where this') dropped: his last complete take",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.12,
+     1.12
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   46.9,
+   54.29,
+   0.5,
+   "'And seeing this happening to the Muslim community breaks my heart because no one should be attacked or hated because of their religion.' - REPEAT 45.24-46.86 ('and seeing this happening') dropped, last take kept",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   54.74,
+   58.74,
+   0.5,
+   "'So I'm using my social media platform to speak against all forms of hatred.' (out 0.16 s before the 'And' of a false start at 58.90)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.12,
+     1.12
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   62.86,
+   69.75,
+   0.5,
+   "'And I want to remind my Muslim brothers and sisters that I stand with you. And this hatred is unacceptable.' - TWO FALSE STARTS dropped: 58.90-60.18 'and to remind my bro-' and 60.48-61.37 'and to remind my' (Groq on each span), plus the 1.6 s pause",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   72.96,
+   81.15,
+   0.5,
+   "'We should have the same enemy, which is extremism. And we should be fighting for a better future for our kids. And fighting for humanity together.' - FALSE START 71.66-72.62 ('We should be fighting.') dropped",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.12,
+     1.12
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   83.44,
+   89.2,
+   0.5,
+   "'I'm sorry with what's currently happening and I needed to make this video to remind you that you're not alone.' (the salaam he said before it at 81.7 is moved after it)",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.0,
+     1.0
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  [
+   "local-jswm-img2872",
+   81.56,
+   83.25,
+   0.5,
+   "ENDING: 'Assalamu alaikum.' moved to the very end - said as a sign-off (falling, after a pause), it bookends the opening greeting and lets 'you're not alone' land first",
+   null,
+   {
+    "exact": true,
+    "nocap": true,
+    "manual": true,
+    "z": [
+     1.12,
+     1.12
+    ],
+    "x": 0.5,
+    "y": 0.55
+   }
+  ]
+ ],
+ "_v2": "V2: zoomed beats framed at y 0.55 (V1 0.40 pushed his chin to y~1390 - captions at 0.68 touched his face); captions at 0.73, below the chin (faces_*.json)"
+}

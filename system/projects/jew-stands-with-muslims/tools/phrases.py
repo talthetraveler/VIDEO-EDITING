@@ -7,6 +7,7 @@
 import json, os
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = [  # film start, film end, text
+    (0.00, 0.70, "Assalamu alaikum"), (0.70, 1.84, "and shalom."),      # V3, Tal: captions from frame 1, under the title
     (1.86, 2.30, "This video"), (2.30, 2.84, "is to my"), (2.84, 3.54, "Muslim brothers"), (3.54, 4.10, "and sisters"),
     (7.14, 8.10, "Recently, a mosque"), (8.10, 8.66, "was attacked"), (8.66, 9.18, "by a"),
     (14.45, 15.08, "while trying"), (15.08, 15.82, "to protect"), (15.82, 16.88, "his own community."),

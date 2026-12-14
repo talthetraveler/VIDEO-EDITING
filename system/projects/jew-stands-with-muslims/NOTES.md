@@ -214,3 +214,27 @@ are kept as `edit-v1.json`, `phrases-v1.json`, `cues-v1.json`, `inserts.resolved
 - The gunman's photo and the drawn swastika emblem appear on Tal's instruction, with no name, and the emblem only as a ~1 s sticker. **Platforms may flag hate symbols even in a condemnation context.**
 - The Side Quester footage was kept out on purpose (PRIVATE-RULES).
 - The coordinator also asked for camera shakes on hits, a glow on the symbols, grain on news only, and an SFX layer. All are in. Every SFX is from the in-house library or own-synth; the Mixkit/CC0 library files are on the offline A: drive.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# V3 (2026-12-14) = V2 + Tal's 5 notes on V2, nothing else
+Files: `JSWM_V3_REVIEW.mp4` (+ `.qa.json`), `JSWM_V3_REVIEW_chat.mp4`, plan `v3.json` (`tools/v3make.py`), chain `tools/chain3.sh`,
+gates `tools/qa3.sh` + `tools/facesheet.py`. V2's files and specs are kept (`edit-v2.json`, `phrases-v2.json`, `cues-v2.json`,
+`inserts.resolved-v2.json`, `v2.json`). Every V2 segment was reused; only the hook title and two credit pills were re-rendered.
+1. Flurry credit: "@TALTHETRAVELER" only. The Commons authors (FroyR, CC BY-SA 4.0; Khoshhat, CC BY 4.0) go in the post caption; they stay in SOURCES.md.
+2. 58.72-61.60 "and we should be fighting for a better future for our kids and fighting": the beach kids and the POV card burst are gone. His face (A-roll) runs from the EXTREMISM snap to the hug. The hug on "for humanity together" (61.60-63.73) stays. The whoosh/pops/leak/whip that belonged to the removed B-roll are gone too.
+3. 63.73-end: the FOX6 police tape is gone. His face carries the whole close ("I'm sorry ... you're not alone ... Assalamu alaikum"), with the same slow push and snap on "not alone".
+4. Captions from frame 1: "Assalamu alaikum" (0.00) / "and shalom." (0.70), at the normal caption line below his chin, while the title is up (Tal overrides "no text top and bottom" for this video).
+5. Title: "A MESSAGE FROM A JEW / TO THE MUSLIM COMMUNITY / ATTACKED IN AMERICA" (Tal's words), three lines, type 60/54/60 so the box is 894 px (inside 980), centred y 180 and above his hair. Held 0.04-2.84 s like V2: from 2.84 the "Muslim" snap zoom enlarges his head into that space.
+B-roll now 40.6 s of 71.2 (57 %).
+Found while building V3: in V2's final build the `"leaks"` key had been swallowed by a comment on the `"flashes"` line of
+`v2make.py`, so **V2's final render had no light leaks** (whips, flashes and everything else were in). V3 restores them at
+6.97, 27.26 and 44.63; the 58.72 leak went with the removed B-roll.
+
+## V3 QA (rendered file `JSWM_V3_REVIEW.mp4`, sha256 6a9b8493ccf0998bbcf3190a46db4b67e495c8f9884723c094b3a4c0f6540184)
+- qa-gate: **PASS**, 0 hard failures (20 cuts, no flash cuts, -14.5 LUFS, -1.9 dBTP, 0 black, no clicks, no duplicate shots). The logo check is waived (no logo). Soft warnings: caption_sync (75 % on words, 3 captions held into the breath after a word) and the legacy title heuristic.
+- min-shot: no shot under 1.2 s. The A-roll now runs continuously over 58.72-61.60 (2.88 s) and 63.73-66.40 (2.67 s).
+- blackcheck: clean.
+- Words: Groq on the render heard 209 of 210 words exactly. The one difference is "alaykum" heard as "alaikum".
+- Face-box sheet `_review/JSWM_V3_facebox_sheet.jpg` (42 frames): the title sits above his hair, captions and every box sit below chin + 40 px, and the symbols are beside his head. Checked by eye.
+- Strips across 33 cuts (`_review/JSWM_V3_cuts_0-2.jpg`), checked by eye. The snap zooms still land on their words (times unchanged).

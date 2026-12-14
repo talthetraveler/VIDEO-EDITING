@@ -30,4 +30,4 @@ cols = 8; rows = (len(tiles) + cols - 1) // cols
 o = Image.new("RGB", (270 * cols, 480 * rows))
 for i, t in enumerate(tiles):
     o.paste(t, ((i % cols) * 270, (i // cols) * 480))
-out = os.path.join(P, "_review", "JSWM_V2_facebox_sheet.jpg"); o.save(out, quality=88); print(len(tiles), "frames ->", out)
+out = os.path.join(P, "_review", f"JSWM_{os.path.splitext(os.path.basename(sys.argv[2]))[0].upper()}_facebox_sheet.jpg"); o.save(out, quality=88); print(len(tiles), "frames ->", out)

@@ -1,64 +1,57 @@
 {
- "source": "JSWM_V2_BROLL_RAW.mp4",
- "sourceSize": 236988338,
- "output": "JSWM_V2_BROLL_RAW.mp4",
+ "source": "JSWM_V3_BROLL_RAW.mp4",
+ "sourceSize": 231162709,
+ "output": "JSWM_V3_BROLL_RAW.mp4",
  "windows": [
   {
    "i": 900,
-   "kind": "v2",
-   "at": 0.0,
-   "to": 2.84,
-   "nocap": true
-  },
-  {
-   "i": 901,
    "kind": "v2",
    "at": 4.66,
    "to": 6.967,
    "nocap": true
   },
   {
-   "i": 902,
+   "i": 901,
    "kind": "v2",
    "at": 9.18,
    "to": 12.4,
    "nocap": true
   },
   {
-   "i": 903,
+   "i": 902,
    "kind": "v2",
    "at": 12.4,
    "to": 14.45,
    "nocap": true
   },
   {
-   "i": 904,
+   "i": 903,
    "kind": "v2",
    "at": 24.28,
    "to": 27.26,
    "nocap": true
   },
   {
-   "i": 905,
+   "i": 904,
    "kind": "v2",
    "at": 54.16,
    "to": 55.533,
    "nocap": true
   },
   {
-   "i": 906,
+   "i": 905,
    "kind": "v2",
    "at": 56.28,
    "to": 58.48,
    "nocap": true
   },
   {
-   "i": 907,
+   "i": 906,
    "kind": "v2",
    "at": 68.38,
    "to": 69.5,
    "nocap": true
   }
  ],
- "_note": "JSWM V2: written by tools/chain2.sh from v2.json nocap"
+ "_note": "JSWM V3: written by tools/chain3.sh from v3.json nocap"
 }
