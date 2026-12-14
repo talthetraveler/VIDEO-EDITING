@@ -1,7 +1,7 @@
 {
- "source": "JSWM_V3_BROLL_RAW.mp4",
- "sourceSize": 231162709,
- "output": "JSWM_V3_BROLL_RAW.mp4",
+ "source": "JSWM_V4_BROLL_RAW.mp4",
+ "sourceSize": 231371425,
+ "output": "JSWM_V4_BROLL_RAW.mp4",
  "windows": [
   {
    "i": 900,
@@ -53,5 +53,5 @@
    "nocap": true
   }
  ],
- "_note": "JSWM V3: written by tools/chain3.sh from v3.json nocap"
+ "_note": "JSWM V4: written by tools/chain4.sh from v4.json nocap"
 }

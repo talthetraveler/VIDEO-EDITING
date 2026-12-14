@@ -238,3 +238,23 @@ Found while building V3: in V2's final build the `"leaks"` key had been swallowe
 - Words: Groq on the render heard 209 of 210 words exactly. The one difference is "alaykum" heard as "alaikum".
 - Face-box sheet `_review/JSWM_V3_facebox_sheet.jpg` (42 frames): the title sits above his hair, captions and every box sit below chin + 40 px, and the symbols are beside his head. Checked by eye.
 - Strips across 33 cuts (`_review/JSWM_V3_cuts_0-2.jpg`), checked by eye. The snap zooms still land on their words (times unchanged).
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# V4 (2026-12-14) = V3 with ONE change: the title card's style
+Tal: "the title card should be like this" (`src_v2/title_reference.png`, a beach reel with "Beach video idea / for your next beach trip").
+- The title: "A message from a Jew / to the Muslim community / attacked in America".
+  - Plain white sentence case straight on the picture, with a soft dark shadow; no box, no outline.
+  - Montserrat SemiBold 54 px, 1.15 line height, centred. The longest line is 726 px (67 % of the width).
+  - The block sits at y ~120-325, above his hair (crown ~y 350).
+  - A 6-frame fade-in; the three title SFX are removed.
+  - Rendered by the new `plaintitle` fx kind in `tools/v2seg.py`.
+- Everything else is V3: every segment reused, captions from frame 1 below his chin, same timing (0.04-2.84 s).
+- Plan: `v4.json` (`tools/v4make.py`). Chain: `tools/chain4.sh`. Gates: `tools/qa4.sh`. V3's specs are kept (`edit-v3.json`, `phrases-v3.json`, `cues-v3.json`, `inserts.resolved-v3.json`).
+- Title stills: `_review/JSWM_V4_title_still.png` (from the render) and `_review/JSWM_V4_title_still_prerender.png`.
+- V4 QA (on the render, sha256 f95ae97b8e52c46efc3117608dc5874e6b1dd410fdbc1636ac38773a4f0ff0e1):
+  - qa-gate PASS (0 hard; -14.5 LUFS, -1.8 dBTP; logo check waived).
+  - min-shot: no shot under 1.2 s. blackcheck: clean.
+  - Words: 209/210 (the 1 = "alaykum" heard as "alaikum").
+  - Face sheet `_review/JSWM_V4_facebox_sheet.jpg` (41 frames): the title sits above his hair, captions below his chin. Checked by eye.
+  - Strips: `_review/JSWM_V4_cuts_0-2.jpg`.

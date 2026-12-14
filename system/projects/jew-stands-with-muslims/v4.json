@@ -1,0 +1,1669 @@
+{
+ "film": "JSWM_V2_RAW.mp4",
+ "out": "JSWM_V4_BROLL_RAW.mp4",
+ "segDir": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/segs2",
+ "segs": [
+  {
+   "id": "p08-muslim",
+   "t": 2.84,
+   "t1": 4.55,
+   "kind": "snap",
+   "why": "'to my MUSLIM brothers and sisters' - Erez flow: a 4-frame snap zoom on 'Muslim', then a drift",
+   "ss": 2.84,
+   "keys": [
+    [
+     0.0,
+     1.16,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.02
+  },
+  {
+   "id": "p01-jew",
+   "t": 4.55,
+   "t1": 6.967,
+   "kind": "snap",
+   "why": "'from a JEW to remind you that I stand with you' - snap zoom on 'Jew', a hit on 'I stand with you'",
+   "ss": 4.55,
+   "keys": [
+    [
+     0.1,
+     1.22,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.03,
+   "shake": [
+    1.15
+   ]
+  },
+  {
+   "id": "s01-mosque",
+   "t": 6.967,
+   "t1": 8.7,
+   "kind": "photocard",
+   "why": "'Recently, a mosque was attacked' - FOX6's daylight drone frame of the MILWAUKEE ISLAMIC DAWAH CENTER, the whole sign readable, police in the lot (Tal's AP photo could not be found - see NOTES)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/mosque.png",
+   "w": 1000,
+   "cy": 1060,
+   "tilt": -1.5,
+   "push": 0.06,
+   "dim": 0.4
+  },
+  {
+   "id": "s02-gunman",
+   "t": 8.7,
+   "t1": 12.4,
+   "kind": "photocard",
+   "why": "'by a 19-year-old wearing a swastika' - Tal overrides 'never the attacker's face': the Telegraph selfie, headline cropped off, masthead removed, NO name; white flash, pop, push; on 'swastika' the camera moves onto the patch and a red circle draws round it",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/gunman.png",
+   "w": 860,
+   "cy": 820,
+   "tilt": 2.0,
+   "push": 0.05,
+   "dim": 0.32,
+   "zoomTo": {
+    "at": 2.45,
+    "dur": 0.35,
+    "z": 1.75,
+    "xy": [
+     514,
+     560
+    ],
+    "target": [
+     540,
+     860
+    ]
+   },
+   "circle": {
+    "at": 2.58,
+    "dur": 0.3,
+    "xy": [
+     514,
+     560
+    ],
+    "r": 70
+   },
+   "shake": [
+    0.0
+   ],
+   "bloom": [
+    0.3,
+    0.2,
+    0.12,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "id": "s03-david",
+   "t": 12.4,
+   "t1": 14.45,
+   "kind": "photocard",
+   "why": "'and a 21-year-old was murdered' - Tal's wider family photo of David Alston by the MILWAUKEE ISLAMIC sign (ties him to the center), white print, shutter, push",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/david.png",
+   "w": 940,
+   "cy": 900,
+   "tilt": -2.0,
+   "push": 0.06,
+   "dim": 0.35,
+   "shake": [
+    1.54
+   ]
+  },
+  {
+   "id": "s04-hug",
+   "t": 14.45,
+   "t1": 16.9,
+   "kind": "video",
+   "why": "'while trying to protect his own community' - women of the community embracing at the tape (FOX6), grain",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/src/fx_hug.mp4",
+   "ss": 2.6,
+   "x": 0.5,
+   "y": 0.42,
+   "z": [
+    1.12,
+    1.18
+   ],
+   "grain": true
+  },
+  {
+   "id": "s05-cars",
+   "t": 16.9,
+   "t1": 18.48,
+   "kind": "video",
+   "why": "'I don't understand that this is' - police cars on Teutonia Ave outside the center (FOX6)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/src/f7_cars.mp4",
+   "ss": 2.0,
+   "x": 0.5,
+   "y": 0.5,
+   "z": [
+    1.1,
+    1.16
+   ],
+   "grain": true
+  },
+  {
+   "id": "s06-line",
+   "t": 18.48,
+   "t1": 20.1,
+   "kind": "video",
+   "why": "'the world we're currently living in' - officers at the police line (FOX6)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/src/f7_line.mp4",
+   "ss": 1.0,
+   "x": 0.55,
+   "y": 0.5,
+   "z": [
+    1.08,
+    1.14
+   ],
+   "grain": true
+  },
+  {
+   "id": "s07-pray",
+   "t": 20.1,
+   "t1": 23.067,
+   "kind": "video",
+   "why": "'where people are being attacked because of their religion' - men at prayer in a Wisconsin mosque (NBC 26, Oshkosh, labelled)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/src/nb_pray.mp4",
+   "ss": 0.5,
+   "x": 0.5,
+   "y": 0.5,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "grain": true
+  },
+  {
+   "id": "p02-dehum",
+   "t": 24.4,
+   "t1": 27.26,
+   "kind": "snap",
+   "why": "'disagreement has become DEHUMANIZATION' - slow push, then a snap on the key word",
+   "ss": 24.4,
+   "keys": [
+    [
+     0.0,
+     1.06,
+     0.4
+    ],
+    [
+     1.52,
+     1.2,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.02,
+   "shake": [
+    1.54
+   ]
+  },
+  {
+   "id": "s08-usa",
+   "t": 27.26,
+   "t1": 29.1,
+   "kind": "pins2",
+   "why": "'and it's not only happening in America' - the camera flies from the Americas into the US, which glows red; a pin drops on MILWAUKEE, the flag pops",
+   "bbox0": [
+    -150.0,
+    -40.0,
+    5.0,
+    62.0
+   ],
+   "bbox1": [
+    -127.0,
+    -64.0,
+    22.0,
+    54.6
+   ],
+   "box": [
+    0,
+    560,
+    1080,
+    560
+   ],
+   "lit": "United States of America",
+   "litAt": 0.15,
+   "pins": [
+    {
+     "ll": [
+      -87.91,
+      43.04
+     ],
+     "at": 0.55,
+     "label": "MILWAUKEE",
+     "off": [
+      0,
+      -62
+     ]
+    }
+   ],
+   "flags": {
+    "us": {
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/prep/flag_usa.png",
+     "w": 230,
+     "xy": [
+      540,
+      440
+     ],
+     "at": 0.25
+    }
+   },
+   "move": 1.2
+  },
+  {
+   "id": "s09-nigeria",
+   "t": 29.1,
+   "t1": 32.34,
+   "kind": "stack",
+   "why": "'In Nigeria, Christians are being murdered' - two AP headlines as torn clippings that slide in over the church gunmen emptied (Reuters), gold highlighter on the spoken idea",
+   "base": {
+    "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/yt/reu.mp4",
+    "ss": 10.06,
+    "z": [
+     1.0,
+     1.06
+    ],
+    "dim": 0.75
+   },
+   "layers": [
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/ap1.png",
+     "crop": [
+      0,
+      0,
+      1080,
+      290
+     ],
+     "w": 900,
+     "hl": [
+      "gunmen killed dozens"
+     ],
+     "card": true,
+     "pad": 16,
+     "torn": true,
+     "seed": 4,
+     "cx": 540,
+     "cy": 760,
+     "tilt": -2,
+     "at": 0.55,
+     "until": 1.85,
+     "hlAt": 0.25,
+     "hlDur": 0.3,
+     "enter": "rise"
+    },
+    {
+     "type": "shot",
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/web/ap2.png",
+     "crop": [
+      0,
+      0,
+      1080,
+      420
+     ],
+     "w": 900,
+     "hl": [
+      "Gunmen abduct over 150",
+      "worshippers"
+     ],
+     "card": true,
+     "pad": 16,
+     "torn": true,
+     "seed": 9,
+     "cx": 540,
+     "cy": 780,
+     "tilt": 2,
+     "at": 1.85,
+     "hlAt": 0.2,
+     "hlDur": 0.3,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "id": "s10-world",
+   "t": 32.34,
+   "t1": 33.9,
+   "kind": "pins2",
+   "why": "'And around the world,' - the camera pulls back to the whole world; pins drop where Jews were attacked (Boulder, Manchester, Sydney), labels typed on",
+   "bbox0": [
+    -100.0,
+    40.0,
+    -10.0,
+    60.0
+   ],
+   "bbox1": [
+    -170.0,
+    180.0,
+    -58.0,
+    82.0
+   ],
+   "box": [
+    0,
+    620,
+    1080,
+    480
+   ],
+   "pins": [
+    {
+     "ll": [
+      -105.27,
+      40.01
+     ],
+     "at": 0.25,
+     "label": "BOULDER",
+     "off": [
+      -10,
+      -56
+     ]
+    },
+    {
+     "ll": [
+      -2.24,
+      53.48
+     ],
+     "at": 0.5,
+     "label": "MANCHESTER",
+     "off": [
+      0,
+      -56
+     ]
+    },
+    {
+     "ll": [
+      151.27,
+      -33.89
+     ],
+     "at": 0.75,
+     "label": "SYDNEY",
+     "off": [
+      -50,
+      54
+     ]
+    }
+   ],
+   "labelSize": 32,
+   "move": 0.9
+  },
+  {
+   "id": "s11-bondi",
+   "t": 33.9,
+   "t1": 35.6,
+   "kind": "video",
+   "why": "'Jews are constantly being attacked' - the Bondi vigil, Sydney: rabbis and families (7NEWS, lower third cropped out)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/dl/bondi.mp4",
+   "ss": 8.2,
+   "x": 0.5,
+   "y": 0.36,
+   "z": [
+    1.25,
+    1.3
+   ],
+   "grain": true
+  },
+  {
+   "id": "s12-boulder",
+   "t": 35.6,
+   "t1": 37.233,
+   "kind": "video",
+   "why": "'because of their religion' - a woman at the flowers left after the Boulder attack (CBS Colorado)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/dl/boulder_fl.mp4",
+   "ss": 8.2,
+   "x": 0.5,
+   "y": 0.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "grain": true
+  },
+  {
+   "id": "s13-people",
+   "t": 37.233,
+   "t1": 39.1,
+   "kind": "video",
+   "why": "'And seeing this happening to the Muslim community' - Milwaukee's Muslim community gathered near the center (FOX6)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-milwaukee-mosque/v2/src/fx_people.mp4",
+   "ss": 0.6,
+   "x": 0.45,
+   "y": 0.42,
+   "z": [
+    1.12,
+    1.16
+   ],
+   "grain": true
+  },
+  {
+   "id": "p03-heart",
+   "t": 39.1,
+   "t1": 40.45,
+   "kind": "snap",
+   "why": "'breaks my HEART' - snap zoom on 'heart'; the music drops out",
+   "ss": 39.1,
+   "keys": [
+    [
+     0.7,
+     1.22,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.02
+  },
+  {
+   "id": "s14-mm",
+   "t": 40.45,
+   "t1": 42.2,
+   "kind": "video",
+   "why": "'because no one should be attacked' - Christians in white robes at the Jordan (Tal's own film 'Christians at the Jordan'); the Muslim man is kept for the phone, the flurry and the hug, not shown four times",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/christians-jordan/CHRISTIANS_JORDAN_V2_RAW.mp4",
+   "ss": 13.4,
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "s15-vigil",
+   "t": 42.2,
+   "t1": 44.633,
+   "kind": "video",
+   "why": "'or hated because of their religion' - young people singing at the Bondi vigil (7NEWS)",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/dl/bondi.mp4",
+   "ss": 19.6,
+   "x": 0.45,
+   "y": 0.36,
+   "z": [
+    1.22,
+    1.28
+   ],
+   "grain": true
+  },
+  {
+   "id": "s16-ig",
+   "t": 44.633,
+   "t1": 48.633,
+   "kind": "phone",
+   "why": "'So I'm using my social media platform to speak against all forms of hatred' - his @talthetraveler profile in a phone, the grid scrolls, his reel 'What makes you happy?' (the Muslim man of 'A Muslim man's message to the haters') flies out of the grid as his real footage; the Japanese-Christian reel was dropped here because its burned captions doubled ours",
+   "header": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/ig_header.png",
+   "grids": [
+    "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\jew-stands-with-muslims/src_v2/ig_grid_1.png",
+    "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\jew-stands-with-muslims/src_v2/ig_grid_2.png"
+   ],
+   "scroll": [
+    0.35,
+    1.7,
+    215
+   ],
+   "fly": {
+    "at": 1.8,
+    "rect": [
+     384,
+     978,
+     128,
+     170
+    ],
+    "clip": {
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/muslim-message/MUSLIM_MESSAGE_V2_RAW.mp4",
+     "ss": 44.0,
+     "x": 0.5,
+     "y": 0.5,
+     "z": [
+      1.0,
+      1.05
+     ]
+    }
+   }
+  },
+  {
+   "id": "s17-flurry",
+   "t": 48.633,
+   "t1": 51.0,
+   "kind": "flurry",
+   "why": "'And I want to remind my Muslim brothers and sisters' - Tal: 'a bunch of pictures so they go by fast': his three photos, the Muslim man from his own film, Eid on Commons - each POPS in and SWIPES out (deliberate flurry, 0.34 s each)",
+   "items": [
+    {
+     "src": "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\jew-stands-with-muslims/src_v2/muslim_man_keffiyeh.png"
+    },
+    {
+     "src": "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\jew-stands-with-muslims/src_v2/muslim_woman_hijab.webp",
+     "w": 700
+    },
+    {
+     "src": "C:\\Users\\taldo\\Downloads\\videos to edit\\system\\projects\\jew-stands-with-muslims/src_v2/muslim_women_group.webp",
+     "w": 900
+    },
+    {
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/muslim-message/MUSLIM_MESSAGE_V2_RAW.mp4",
+     "ss": 57.0,
+     "crop": [
+      0,
+      300,
+      1080,
+      1500
+     ]
+    },
+    {
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/commons/Eid_Al_Fitr.jpg",
+     "crop": [
+      0,
+      0,
+      1400,
+      933
+     ],
+     "w": 900
+    },
+    {
+     "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/muslim-message/MUSLIM_MESSAGE_V2_RAW.mp4",
+     "ss": 84.0,
+     "crop": [
+      0,
+      300,
+      1080,
+      1500
+     ]
+    },
+    {
+     "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/commons/Eid_al-Fitr_1445_04.jpg",
+     "w": 900
+    }
+   ],
+   "cy": 900
+  },
+  {
+   "id": "p04-stand",
+   "t": 51.0,
+   "t1": 52.74,
+   "kind": "snap",
+   "why": "'that I stand with you' - a slow push on the promise",
+   "ss": 51.0,
+   "keys": [
+    [
+     0.0,
+     1.1,
+     1.6
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.0
+  },
+  {
+   "id": "p05-unacc",
+   "t": 54.06,
+   "t1": 55.533,
+   "kind": "snap",
+   "why": "'UNACCEPTABLE' - snap zoom + boom + shake",
+   "ss": 54.06,
+   "keys": [
+    [
+     0.18,
+     1.24,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.02,
+   "shake": [
+    0.2
+   ]
+  },
+  {
+   "id": "p06-extrem",
+   "t": 57.4,
+   "t1": 58.72,
+   "kind": "snap",
+   "why": "'which is EXTREMISM' - snap zoom + hit + shake",
+   "ss": 57.4,
+   "keys": [
+    [
+     0.16,
+     1.22,
+     0.133
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.02,
+   "shake": [
+    0.2
+   ]
+  },
+  {
+   "id": "s20-hug",
+   "t": 61.6,
+   "t1": 63.733,
+   "kind": "video",
+   "why": "'together' - Tal (a Jew) hugging the Muslim man on the Tel Aviv promenade (his own film)",
+   "src": "C:/Users/taldo/Downloads/videos to edit/system/projects/muslim-message/MUSLIM_MESSAGE_V2_RAW.mp4",
+   "ss": 8.4,
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "id": "p07-alone",
+   "t": 66.4,
+   "t1": 69.5,
+   "kind": "snap",
+   "why": "'and I needed to make this video to remind you that you're NOT ALONE' - a slow push, a gentle snap on 'not alone'",
+   "ss": 66.4,
+   "keys": [
+    [
+     0.0,
+     1.08,
+     2.0
+    ],
+    [
+     2.04,
+     1.2,
+     0.2
+    ]
+   ],
+   "y": 0.55,
+   "drift": 0.0
+  }
+ ],
+ "fx": [
+  {
+   "id": "f-hook",
+   "kind": "plaintitle",
+   "t": 0.04,
+   "t1": 2.84,
+   "x": 540,
+   "y": 222,
+   "size": 54,
+   "weight": "SemiBold",
+   "fade": 6,
+   "lines": [
+    "A message from a Jew",
+    "to the Muslim community",
+    "attacked in America"
+   ],
+   "why": "V4, Tal: 'the title card should be like this' (beach reference): plain white sentence case, soft shadow, no box, ~54 px, centred, 1.15 line height, above his hair (crown ~y 350); soft fade-in, no SFX"
+  },
+  {
+   "id": "f-crescent",
+   "kind": "sticker",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/crescent.png",
+   "t": 2.84,
+   "t1": 3.54,
+   "x": 150,
+   "y": 1250,
+   "w": 170,
+   "glow": [
+    255,
+    255,
+    255
+   ],
+   "border": false,
+   "why": "Tal: 'to Muslims ... add Muslim' - his green star-and-crescent, beside his head on the word, held until the caption changes"
+  },
+  {
+   "id": "f-star",
+   "kind": "sticker",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/star_david.png",
+   "t": 4.68,
+   "t1": 6.967,
+   "x": 930,
+   "y": 1250,
+   "w": 150,
+   "glow": [
+    255,
+    255,
+    255
+   ],
+   "border": false,
+   "why": "Tal: 'from a Jew, add Jewish star' - his blue Star of David, mirrored to the crescent, beside his head"
+  },
+  {
+   "id": "f-jew",
+   "kind": "redbox2",
+   "t": 4.66,
+   "t1": 6.967,
+   "x": 540,
+   "y": 1505,
+   "tilt": 1.0,
+   "lines": [
+    {
+     "text": "FROM A JEW",
+     "at": 4.68,
+     "size": 74
+    },
+    {
+     "text": "I STAND WITH YOU",
+     "at": 5.7,
+     "size": 84
+    }
+   ],
+   "why": "the hook line lands hard; below his chin (chin <= y 1300 here)"
+  },
+  {
+   "id": "c01",
+   "kind": "pill",
+   "t": 6.967,
+   "t1": 8.7,
+   "left": 40,
+   "y": 150,
+   "text": "MILWAUKEE · FOX6 NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "k-npr",
+   "kind": "clip",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/clip_npr.png",
+   "t": 7.0,
+   "t1": 8.7,
+   "x": 540,
+   "y": 420,
+   "w": 880,
+   "hl": [
+    "mosque was targeted"
+   ],
+   "hlAt": 0.62,
+   "hlDur": 0.3,
+   "tilt": -1.5,
+   "why": "proof: NPR's real headline, gold highlighter on 'mosque was targeted' as he says 'mosque ... attacked'"
+  },
+  {
+   "id": "c02",
+   "kind": "pill",
+   "t": 8.7,
+   "t1": 12.4,
+   "left": 40,
+   "y": 150,
+   "text": "THE TELEGRAPH",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-19",
+   "kind": "redbox2",
+   "t": 9.2,
+   "t1": 12.4,
+   "x": 540,
+   "y": 1590,
+   "tilt": -1.0,
+   "lines": [
+    {
+     "text": "19-YEAR-OLD",
+     "at": 9.22,
+     "size": 104
+    },
+    {
+     "text": "WEARING A SWASTIKA",
+     "at": 10.6,
+     "size": 70
+    }
+   ],
+   "why": "the facts big ON the words; below the card's face"
+  },
+  {
+   "id": "f-swas",
+   "kind": "sticker",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/swastika.png",
+   "t": 11.45,
+   "t1": 12.4,
+   "x": 850,
+   "y": 860,
+   "w": 210,
+   "glow": null,
+   "border": true,
+   "why": "Tal: 'he was wearing a swastika, put a pic' - the emblem as a small sticker beside the circled patch, ~1 s, never full screen"
+  },
+  {
+   "id": "c03",
+   "kind": "pill",
+   "t": 12.4,
+   "t1": 14.45,
+   "left": 40,
+   "y": 150,
+   "text": "DAVID ALSTON · FAMILY PHOTO",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-21",
+   "kind": "redbox2",
+   "t": 12.42,
+   "t1": 14.45,
+   "x": 540,
+   "y": 1590,
+   "tilt": 1.5,
+   "lines": [
+    {
+     "text": "21-YEAR-OLD",
+     "at": 12.44,
+     "size": 96
+    },
+    {
+     "text": "MURDERED",
+     "at": 13.94,
+     "size": 124
+    }
+   ],
+   "why": "the number and the KEY word bigger; below his chin on the print"
+  },
+  {
+   "id": "c04",
+   "kind": "pill",
+   "t": 14.45,
+   "t1": 16.9,
+   "left": 40,
+   "y": 150,
+   "text": "MILWAUKEE · FOX6 NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c05",
+   "kind": "pill",
+   "t": 16.9,
+   "t1": 20.1,
+   "left": 40,
+   "y": 150,
+   "text": "MILWAUKEE · FOX6 NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c06",
+   "kind": "pill",
+   "t": 20.1,
+   "t1": 23.067,
+   "left": 40,
+   "y": 150,
+   "text": "OSHKOSH, WIS. · NBC 26",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-dehum",
+   "kind": "redbox2",
+   "t": 24.3,
+   "t1": 27.26,
+   "x": 540,
+   "y": 1530,
+   "tilt": -1.0,
+   "lines": [
+    {
+     "text": "DISAGREEMENT",
+     "at": 24.36,
+     "size": 82
+    },
+    {
+     "text": "HAS BECOME",
+     "at": 25.52,
+     "size": 52
+    },
+    {
+     "text": "DEHUMANIZATION",
+     "at": 25.94,
+     "size": 88
+    }
+   ],
+   "why": "his sentence word by word, key word biggest; measured to fit under his chin"
+  },
+  {
+   "id": "c07",
+   "kind": "pill",
+   "t": 29.1,
+   "t1": 32.34,
+   "left": 40,
+   "y": 150,
+   "text": "REUTERS / AP",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-ng",
+   "kind": "sticker",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/iman/v5media/commons/flag_nigeria.png",
+   "t": 29.68,
+   "t1": 30.65,
+   "x": 540,
+   "y": 470,
+   "w": 250,
+   "glow": null,
+   "border": true,
+   "why": "'Nigeria' - the flag sticker on the word"
+  },
+  {
+   "id": "c08",
+   "kind": "pill",
+   "t": 33.9,
+   "t1": 35.6,
+   "left": 40,
+   "y": 150,
+   "text": "BONDI VIGIL, SYDNEY · 7NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "k-pbs",
+   "kind": "clip",
+   "src": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/clip_pbs.png",
+   "t": 34.0,
+   "t1": 37.2,
+   "x": 540,
+   "y": 330,
+   "w": 840,
+   "hl": [
+    "attacked Jews because they are Jews"
+   ],
+   "hlAt": 0.8,
+   "hlDur": 0.7,
+   "tilt": -1.5,
+   "why": "proof: PBS NewsHour/AP's real headline on the Manchester synagogue attack, gold highlighter as he says 'attacked because of their religion'"
+  },
+  {
+   "id": "c09",
+   "kind": "pill",
+   "t": 35.6,
+   "t1": 37.233,
+   "left": 40,
+   "y": 150,
+   "text": "BOULDER, COLO. · CBS COLORADO",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c10",
+   "kind": "pill",
+   "t": 37.233,
+   "t1": 39.1,
+   "left": 40,
+   "y": 150,
+   "text": "MILWAUKEE · FOX6 NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c11",
+   "kind": "pill",
+   "t": 40.45,
+   "t1": 42.2,
+   "left": 40,
+   "y": 150,
+   "text": "@TALTHETRAVELER",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c12",
+   "kind": "pill",
+   "t": 42.2,
+   "t1": 44.633,
+   "left": 40,
+   "y": 150,
+   "text": "BONDI VIGIL, SYDNEY · 7NEWS",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c13",
+   "kind": "pill",
+   "t": 44.633,
+   "t1": 48.633,
+   "left": 40,
+   "y": 150,
+   "text": "@TALTHETRAVELER",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "c14",
+   "kind": "pill",
+   "t": 48.633,
+   "t1": 51.0,
+   "left": 40,
+   "y": 150,
+   "text": "@TALTHETRAVELER",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-unacc",
+   "kind": "redbox2",
+   "t": 54.16,
+   "t1": 55.533,
+   "x": 540,
+   "y": 1470,
+   "tilt": -1.5,
+   "lines": [
+    {
+     "text": "UNACCEPTABLE.",
+     "at": 54.26,
+     "size": 100
+    }
+   ],
+   "why": "the emphatic word, red box below his chin"
+  },
+  {
+   "id": "f-enemy",
+   "kind": "redbox2",
+   "t": 56.3,
+   "t1": 58.48,
+   "x": 540,
+   "y": 1510,
+   "tilt": 1.0,
+   "lines": [
+    {
+     "text": "SAME ENEMY:",
+     "at": 56.36,
+     "size": 66
+    },
+    {
+     "text": "EXTREMISM",
+     "at": 57.6,
+     "size": 120
+    }
+   ],
+   "why": "the thesis; EXTREMISM bigger; below his chin"
+  },
+  {
+   "id": "c15",
+   "kind": "pill",
+   "t": 61.6,
+   "t1": 63.733,
+   "left": 40,
+   "y": 150,
+   "text": "@TALTHETRAVELER",
+   "why": "credit: one position / size / style for every credit"
+  },
+  {
+   "id": "f-alone",
+   "kind": "redbox2",
+   "t": 68.4,
+   "t1": 69.5,
+   "x": 540,
+   "y": 1500,
+   "tilt": -1.0,
+   "lines": [
+    {
+     "text": "YOU'RE",
+     "at": 68.44,
+     "size": 60
+    },
+    {
+     "text": "NOT ALONE",
+     "at": 68.62,
+     "size": 116
+    }
+   ],
+   "why": "the last line; NOT ALONE bigger; below his chin (no SFX: the close is his voice only)"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.82,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "snap zoom"
+  },
+  {
+   "t": 2.86,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "crescent pops"
+  },
+  {
+   "t": 4.63,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "snap zoom on Jew"
+  },
+  {
+   "t": 4.68,
+   "id": "sfx-rami-click",
+   "db": -2,
+   "why": "box"
+  },
+  {
+   "t": 4.7,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "star pops"
+  },
+  {
+   "t": 5.7,
+   "id": "sfx-rami-impact",
+   "db": -4,
+   "why": "I STAND WITH YOU (hit + shake)"
+  },
+  {
+   "t": 6.95,
+   "id": "sfx-rami-whoosh-short",
+   "db": -5,
+   "why": "whoosh into Milwaukee"
+  },
+  {
+   "t": 7.02,
+   "id": "sfx-rami-paper",
+   "db": -5,
+   "why": "clipping slides in"
+  },
+  {
+   "t": 7.62,
+   "id": "sfx-rami-click",
+   "db": -8,
+   "why": "highlighter"
+  },
+  {
+   "t": 8.7,
+   "id": "x",
+   "db": 0,
+   "why": "sub-drop under the gunman reveal",
+   "file": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/sub_drop.wav"
+  },
+  {
+   "t": 8.7,
+   "id": "sfx-mg-mg_snap",
+   "db": -2,
+   "why": "snap on the pop (+ white flash, shake)"
+  },
+  {
+   "t": 9.22,
+   "id": "sfx-rami-click",
+   "db": -2,
+   "why": "19-YEAR-OLD"
+  },
+  {
+   "t": 10.6,
+   "id": "sfx-rami-click",
+   "db": -3,
+   "why": "WEARING A SWASTIKA"
+  },
+  {
+   "t": 11.15,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "camera moves onto the patch"
+  },
+  {
+   "t": 11.28,
+   "id": "sfx-mg-mg_pop",
+   "db": -4,
+   "why": "circle draws"
+  },
+  {
+   "t": 11.45,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "emblem sticker"
+  },
+  {
+   "t": 12.4,
+   "id": "sfx-rami-flashpop",
+   "db": -3,
+   "why": "camera shutter on the family photo"
+  },
+  {
+   "t": 12.44,
+   "id": "sfx-rami-click",
+   "db": -2,
+   "why": "21-YEAR-OLD"
+  },
+  {
+   "t": 13.94,
+   "id": "x",
+   "db": 0,
+   "why": "sub-drop under MURDERED",
+   "file": "C:/Users/taldo/AppData/Local/Temp/claude/1b32f1a5c62b844e/d805ccf2-05d2-4875-8beb-cf55318cf9c8/scratchpad/jswm/media/v2/sub_drop.wav"
+  },
+  {
+   "t": 13.94,
+   "id": "sfx-rami-impact",
+   "db": -5,
+   "why": "MURDERED (hit + shake)"
+  },
+  {
+   "t": 14.43,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "whoosh"
+  },
+  {
+   "t": 16.88,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "whoosh"
+  },
+  {
+   "t": 24.36,
+   "id": "sfx-rami-click",
+   "db": -2,
+   "why": "DISAGREEMENT"
+  },
+  {
+   "t": 25.52,
+   "id": "sfx-mg-mg_pop",
+   "db": -5,
+   "why": "HAS BECOME"
+  },
+  {
+   "t": 25.92,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "snap zoom"
+  },
+  {
+   "t": 25.94,
+   "id": "sfx-rami-impact",
+   "db": -5,
+   "why": "DEHUMANIZATION (hit + shake)"
+  },
+  {
+   "t": 27.24,
+   "id": "sfx-rami-whoosh",
+   "db": -5,
+   "why": "into the map"
+  },
+  {
+   "t": 27.51,
+   "id": "sfx-mg-mg_pop",
+   "db": -4,
+   "why": "flag"
+  },
+  {
+   "t": 27.81,
+   "id": "sfx-mg-mg_pop",
+   "db": -4,
+   "why": "pin drops"
+  },
+  {
+   "t": 29.08,
+   "id": "sfx-rami-whoosh-short",
+   "db": -6,
+   "why": "whoosh"
+  },
+  {
+   "t": 29.65,
+   "id": "sfx-rami-paper",
+   "db": -5,
+   "why": "clipping"
+  },
+  {
+   "t": 29.68,
+   "id": "sfx-mg-mg_pop",
+   "db": -3,
+   "why": "flag"
+  },
+  {
+   "t": 29.92,
+   "id": "sfx-rami-click",
+   "db": -8,
+   "why": "highlighter"
+  },
+  {
+   "t": 30.95,
+   "id": "sfx-rami-paper",
+   "db": -5,
+   "why": "clipping"
+  },
+  {
+   "t": 31.17,
+   "id": "sfx-rami-click",
+   "db": -8,
+   "why": "highlighter"
+  },
+  {
+   "t": 32.34,
+   "id": "sfx-rami-flashpop",
+   "db": -5,
+   "why": "chapter flash"
+  },
+  {
+   "t": 32.59,
+   "id": "sfx-mg-mg_pop",
+   "db": -5,
+   "why": "pin"
+  },
+  {
+   "t": 32.84,
+   "id": "sfx-mg-mg_pop",
+   "db": -5,
+   "why": "pin"
+  },
+  {
+   "t": 33.09,
+   "id": "sfx-mg-mg_pop",
+   "db": -5,
+   "why": "pin"
+  },
+  {
+   "t": 33.88,
+   "id": "sfx-rami-whoosh-short",
+   "db": -6,
+   "why": "whoosh"
+  },
+  {
+   "t": 34.02,
+   "id": "sfx-rami-paper",
+   "db": -5,
+   "why": "clipping"
+  },
+  {
+   "t": 34.8,
+   "id": "sfx-rami-click",
+   "db": -8,
+   "why": "highlighter"
+  },
+  {
+   "t": 37.21,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "whoosh"
+  },
+  {
+   "t": 39.78,
+   "id": "sfx-rami-whoosh-short",
+   "db": -9,
+   "why": "snap zoom"
+  },
+  {
+   "t": 40.43,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "whoosh"
+  },
+  {
+   "t": 42.18,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "whoosh"
+  },
+  {
+   "t": 44.61,
+   "id": "sfx-rami-whoosh",
+   "db": -5,
+   "why": "into the phone"
+  },
+  {
+   "t": 44.95,
+   "id": "sfx-mg-mg_tick",
+   "db": -8,
+   "why": "scroll"
+  },
+  {
+   "t": 46.4,
+   "id": "sfx-rami-whoosh-short",
+   "db": -6,
+   "why": "the reel flies out"
+  },
+  {
+   "t": 48.633,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 1"
+  },
+  {
+   "t": 48.911142857142856,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 1"
+  },
+  {
+   "t": 48.97114285714286,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 2"
+  },
+  {
+   "t": 49.24928571428571,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 2"
+  },
+  {
+   "t": 49.309285714285714,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 3"
+  },
+  {
+   "t": 49.58742857142857,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 3"
+  },
+  {
+   "t": 49.64742857142857,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 4"
+  },
+  {
+   "t": 49.92557142857143,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 4"
+  },
+  {
+   "t": 49.98557142857143,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 5"
+  },
+  {
+   "t": 50.263714285714286,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 5"
+  },
+  {
+   "t": 50.32371428571429,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 6"
+  },
+  {
+   "t": 50.60185714285714,
+   "id": "sfx-rami-whoosh-short",
+   "db": -11,
+   "why": "swipe 6"
+  },
+  {
+   "t": 50.661857142857144,
+   "id": "sfx-mg-mg_pop",
+   "db": -6,
+   "why": "flurry pop 7"
+  },
+  {
+   "t": 54.22,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "snap"
+  },
+  {
+   "t": 54.26,
+   "id": "sfx-rami-boom",
+   "db": -2,
+   "why": "UNACCEPTABLE (hit + shake)"
+  },
+  {
+   "t": 54.95,
+   "id": "sfx-rami-riser",
+   "db": -12,
+   "why": "soft riser into 'We should have the same enemy'"
+  },
+  {
+   "t": 56.36,
+   "id": "sfx-rami-click",
+   "db": -2,
+   "why": "SAME ENEMY"
+  },
+  {
+   "t": 57.56,
+   "id": "sfx-rami-whoosh-short",
+   "db": -8,
+   "why": "snap"
+  },
+  {
+   "t": 57.6,
+   "id": "sfx-rami-impact",
+   "db": -3,
+   "why": "EXTREMISM (hit + shake)"
+  },
+  {
+   "t": 61.58,
+   "id": "sfx-rami-whoosh-short",
+   "db": -7,
+   "why": "whoosh into the hug"
+  }
+ ],
+ "nocap": [
+  [
+   4.66,
+   6.967
+  ],
+  [
+   9.18,
+   12.4
+  ],
+  [
+   12.4,
+   14.45
+  ],
+  [
+   24.28,
+   27.26
+  ],
+  [
+   54.16,
+   55.533
+  ],
+  [
+   56.28,
+   58.48
+  ],
+  [
+   68.38,
+   69.5
+  ]
+ ],
+ "flashes": [
+  32.34
+ ],
+ "leaks": [
+  6.967,
+  27.26,
+  44.633
+ ],
+ "whips": [
+  {
+   "t": 6.967
+  },
+  {
+   "t": 14.45
+  },
+  {
+   "t": 29.1
+  },
+  {
+   "t": 33.9
+  },
+  {
+   "t": 37.233
+  },
+  {
+   "t": 40.45
+  },
+  {
+   "t": 44.633
+  },
+  {
+   "t": 61.6
+  }
+ ],
+ "musicUnder": 18,
+ "music": [
+  {
+   "file": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-damascus-torah/v1/sfx/music.wav",
+   "from": 0.2,
+   "at": 0.0,
+   "to": 39.3,
+   "fadeIn": 0.4,
+   "fadeOut": 0.25,
+   "name": "Theme from Eternal Sunshine of the Spotless Mind (score) - levelled bed copied from ai-story-damascus-torah (Tal's Drive library) - part 1, drops out on 'breaks my heart'"
+  },
+  {
+   "file": "C:/Users/taldo/Downloads/videos to edit/system/projects/ai-story-damascus-torah/v1/sfx/music.wav",
+   "from": 39.5,
+   "at": 44.55,
+   "to": 63.8,
+   "fadeIn": 0.5,
+   "fadeOut": 0.12,
+   "name": "Theme from Eternal Sunshine of the Spotless Mind (score) - levelled bed copied from ai-story-damascus-torah (Tal's Drive library) - part 2, back on 'So I'm using my platform', stops dead at 'I'm sorry...'"
+  }
+ ],
+ "faceWindows": [
+  [
+   0.0,
+   2.84,
+   "film"
+  ],
+  [
+   2.84,
+   4.55,
+   "p08-muslim"
+  ],
+  [
+   4.55,
+   6.967,
+   "p01-jew"
+  ],
+  [
+   23.067,
+   24.4,
+   "film"
+  ],
+  [
+   24.4,
+   27.26,
+   "p02-dehum"
+  ],
+  [
+   39.1,
+   40.45,
+   "p03-heart"
+  ],
+  [
+   51.0,
+   52.74,
+   "p04-stand"
+  ],
+  [
+   52.74,
+   54.06,
+   "film"
+  ],
+  [
+   54.06,
+   55.533,
+   "p05-unacc"
+  ],
+  [
+   55.533,
+   57.4,
+   "film"
+  ],
+  [
+   57.4,
+   58.72,
+   "p06-extrem"
+  ],
+  [
+   58.72,
+   61.6,
+   "film"
+  ],
+  [
+   63.733,
+   66.4,
+   "film"
+  ],
+  [
+   66.4,
+   69.5,
+   "p07-alone"
+  ],
+  [
+   69.5,
+   71.2,
+   "film"
+  ]
+ ]
+}

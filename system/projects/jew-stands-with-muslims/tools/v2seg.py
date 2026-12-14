@@ -446,6 +446,27 @@ def render_fx2(fx, out):
             p.stdin.write(fr.tobytes())
         p.stdin.close(); p.wait()
         return size
+    if k == "plaintitle":
+        # V4 (Tal's beach reference): plain white sentence-case text straight on the picture, soft dark shadow, no box,
+        # centred lines at ~1.15 line height, a soft fade-in over ~6 frames
+        f = font("Montserrat.ttf", fx.get("size", 54), fx.get("weight", "SemiBold"))
+        asc, desc = f.getmetrics(); lh = int(fx.get("size", 54) * 1.15)
+        tw = max(int(f.getlength(L)) for L in fx["lines"])
+        size = ((tw + 120) // 2 * 2, (lh * len(fx["lines"]) + desc + 100) // 2 * 2)
+        assert size[0] - 120 <= 0.8 * W, f"title line too wide: {tw}"
+        im = Image.new("RGBA", size, (0, 0, 0, 0)); sh = Image.new("RGBA", size, (0, 0, 0, 0))
+        for i, L in enumerate(fx["lines"]):
+            x = (size[0] - f.getlength(L)) / 2; y = 50 + i * lh
+            ImageDraw.Draw(sh).text((x + 2, y + 4), L, font=f, fill=(0, 0, 0, 200))
+            ImageDraw.Draw(im).text((x, y), L, font=f, fill=(255, 255, 255, 255))
+        o = sh.filter(ImageFilter.GaussianBlur(7)); o.alpha_composite(sh.filter(ImageFilter.GaussianBlur(2))); o.alpha_composite(im)
+        p = writer(out, True, size)
+        for f_ in range(n):
+            a = smooth(f_ / fx.get("fade", 6))
+            fr = o.copy(); fr.putalpha(o.split()[3].point(lambda v, a=a: int(v * a)))
+            p.stdin.write(fr.tobytes())
+        p.stdin.close(); p.wait()
+        return size
     if k == "pill":
         f = font("Montserrat.ttf", 26, "Bold")
         txt = fx["text"].upper()
