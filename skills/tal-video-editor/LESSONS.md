@@ -5781,3 +5781,9 @@ the first slide."* Our cover was a sombre walking shot under "He charged 10 poun
 **Rule:** for a kindness/legacy story the cover photo is the person's WARMEST face (smiling, looking out), full-bleed, and the title
 says who they are in one clear sentence; the surprising numbers move inside. Find the clean original of the photo, never the
 reference's branded copy.
+
+## 2026-12-15 - AI explainer ending line = "Follow for more stories." (Mashaly V1)
+Mashaly V1 ended "Follow The Social Accords for stories that unite people." over a screenshot of the website. Tal: *"When you say
+follow social accords for stories that unite people, that you're not gonna put the ending screen like that. You should follow for
+more stories."* **Rule:** the last spoken line is "Follow for more stories." over a real picture from the story, then the 1 s gold
+outro. No website screenshot as the end shot. formats/sa-story-style.md step 9 updated.

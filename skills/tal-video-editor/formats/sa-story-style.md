@@ -32,7 +32,9 @@ editorial world with ONE gold accent. Every phrase has its picture, and a human 
    Never narrate what the person can say themselves.
 8. **"And here's the incredible part."**: the ANCHOR NUMBER from the start comes back and pays off [T].
 9. **The meaning in one sentence** ("This story is proof that..." / Tal's own line) [E][TAL], then
-   **"Follow The Social Accords for stories that unite people."** or thesocialaccords.org [E][TAL].
+   **"Follow for more stories."** [TAL 2026-12-15, replaces "Follow The Social Accords for stories that unite people." and the
+   end shot of the site page: *"you're not gonna put the ending screen like that. You should follow for more stories."*]
+   Then the 1 s gold outro, nothing else.
 - Short present-tense sentences, each understandable alone [E]. Numbers made relatable [E]. Nothing negative about the
   subject; told so the subject would share it [TAL]. Every number and quote is checked against two sources and kept in the
   fact ledger before the voice is made [TAL].
