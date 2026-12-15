@@ -2,10 +2,11 @@
  "slides": [
   {
    "top": {
-    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p27_stage.jpg",
-    "fx": 0.52,
-    "fy": 0.4,
-    "text": "Ugh, my voice doesn't sound good today."
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p04.jpg",
+    "fx": 0.5,
+    "fy": 0.45,
+    "text": "Ugh, my voice doesn't sound good today.",
+    "zoom": 1.0
    },
    "bottom": {
     "img": "iran2/dl/parastoo_singing_t1020.jpg",
@@ -19,9 +20,10 @@
   {
    "top": {
     "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p28_protest.jpg",
-    "fx": 0.5,
+    "fx": 0.53,
     "fy": 0.35,
-    "text": "I don't feel like protesting today."
+    "text": "I don't feel like protesting today.",
+    "zoom": 1.6
    },
    "bottom": {
     "img": "iran2/dl/diana_stuff.jpg",
@@ -33,10 +35,12 @@
   },
   {
    "top": {
-    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p15.jpeg",
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p26_paris_phone.jpg",
     "fx": 0.5,
-    "fy": 0.28,
-    "text": "He still hasn't texted me back."
+    "fy": 0.516,
+    "text": "My dad doesn't like who I'm dating.",
+    "zoom": 1.0,
+    "tpos": "top"
    },
    "bottom": {
     "img": "iran2/dl/sogand_iranwire.jpg",
@@ -58,7 +62,7 @@
     "fx": 0.5,
     "fy": 0.38,
     "name": "Niloufar Ardalan, team captain",
-    "text": "In Iran, Niloufar needed her husband's permission to get a passport. Her husband wouldn't sign for her, so she missed the Asian championship."
+    "text": "In Iran, all women need their husband's permission to get a passport. Niloufar's husband wouldn't sign for her, so she missed the Asian championship."
    }
   },
   {
@@ -78,17 +82,19 @@
   },
   {
    "top": {
-    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p32_soccer.jpg",
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p33_pickleball.png",
     "fx": 0.5,
-    "fy": 0.32,
-    "text": "My hair looks so bad when I'm playing sports."
+    "fy": 0.47,
+    "text": "Ugh, I lost at pickleball again.",
+    "zoom": 1.25,
+    "tpos": "top"
    },
    "bottom": {
     "img": "iran2/dl/iran_women_team_tal.webp",
     "fx": 0.5,
     "fy": 0.3,
     "name": "Iran's women's football team",
-    "text": "You're allowed to show your hair while playing sports? In Iran, women must cover their hair to compete. For decades, they were banned from even watching men's matches in stadiums."
+    "text": "In Iran, women must cover their hair to compete. For decades, they were banned from even watching men's matches in stadiums."
    }
   },
   {
@@ -119,7 +125,7 @@
     "fx": 0.5,
     "fy": 0.25,
     "name": "Nasrin Sotoudeh",
-    "text": "A lawyer who defended women arrested for removing their hijab. The Islamic Republic sentenced her to 38 years in prison and 148 lashes.",
+    "text": "This is a lawyer who defended women that were arrested for removing their hijab. The Islamic Republic sentenced her to 38 years in prison and 148 lashes.",
     "credit": "Photo: Hosseinronaghi, CC BY-SA 4.0"
    }
   },
