@@ -438,3 +438,56 @@ and obsession now go through the same face placement. On the copies:
 - Al Samawi: 9 FACE refusals.
 - Buffett: 6 FACE refusals.
 - Faiq: 5 captions moved, 0 left on faces.
+
+### b9. glitchcheck counts a cut within 1 frame of a planned cut as planned (no frame-grid snapping)
+A planned cut that falls between frames lands on the neighbouring frame. glitchcheck's micro-shot and stray-frame passes then flagged
+it, which FAILED QA on Hayun V2 and Red Sea V2. Both passes now skip a change within 1/30 s + 0.006 of a planned boundary. The
+0.006 covers the 2-decimal times in `_eng.log`. Pass 1 already allowed ±0.11 s. Backup: `glitchcheck.py.bak-2026-12-15b`.
+Replaced via temp file + `mv`.
+
+```
+hayun V2.mp4      old: 28.83, 60.57, 60.77, 61.57 -> "4 not in the plan"   new: 60.57, 60.77 (tab3 handheld, still shown) -> "2 not in the plan"
+red-sea V2.mp4    old: 28.10 (plan 28.12)          -> "1 not in the plan"   new: "0 not in the plan", exit 0
+```
+
+Trade-off: a real 1-frame stray sitting exactly one frame before a planned cut (the Yossi 29.43 kind) is no longer caught here.
+cutscan.py (two big changes within about 5 frames of a planned cut) still looks at that spot. Frame-grid snapping in the engine
+would remove the ambiguity once no build is mid-wave.
+
+### b10. Safe chin on close-ups and big key-word blocks (2026-12-15c, Sugihara Rick Salomon)
+What changed:
+- `faces.py` v4: the chin is the LOWER of the detector's box bottom and mouth + 1.0 x eye-to-mouth. 12-15b used the HIGHER of the
+  box and mouth + 0.65 x eye-to-mouth.
+- `engine.py`: the no-free-slot fallback now relaxes only the hair margin. The 40 px under the chin always holds.
+- The refusal message now names the face, the chin margin and the name label.
+- Big key-word blocks (deploy BIGTXT / Anton word + its small line) were already checked as one box. The Rick block measured
+  1152-1488 px (half 168).
+- Backups: `engine.py.bak-2026-12-15c`, `faces.py.bak-2026-12-15c`. Replaced via temp file + `mv`.
+- New sha1s: engine.py 04459380, faces.py bc8cb6ce.
+
+Control (copies of Sugihara v2: `story.py.bak-blessed` = the old b1, and the current story with b1 in tall50 z0.7):
+
+```
+old b1 (BLESSED), engine before this fix : 0 refused - c48 block moved 1312 -> 1320 (face box bottom 1107)
+old b1 (BLESSED), live engine now        : REFUSED FACE c48 'We were blessed,' - safe chin 1193 + 40 px, and the name label at
+                                           1562-1624 leaves no room for the 336 px block
+current story (tall50 z0.7), live now    : 0 refused
+```
+
+Measured on the old render (`_qa/old/chiune-sugihara V2.mp4`, frames at 48.4 / 49.0 / 49.8 on a 240 px grid):
+- Rick's chin is at about y 1080.
+- "We were" starts about 1170. BLESSED spans about 1280-1460, on his collar and tie.
+- So in that render the block sat about 90 px under the chin, not on the lip. The y 1484 chin figure does not match these frames.
+  It may have come from a different frame or scale.
+- The 12-15b estimate (box bottom about 1107) was right for this shot. The new rule is deliberately conservative: about +113 px here.
+
+Cost of the safer chin on the other copies:
+
+| copy | before (12-15b) | now |
+|---|---|---|
+| Faiq | passed | 1 FACE (c37, b4 tall bite + name label); 4 lines go to the hair margin above his head (y 480-500) |
+| Buffett copy | 6 FACE | 8 FACE |
+| Hanukkah | passes | passes |
+| Sugihara (current) | passes | passes |
+
+Expect more FACE refusals on close-up bites in the rebuild wave.

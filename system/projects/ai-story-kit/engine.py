@@ -559,7 +559,7 @@ def _capslot(a, b, y0, fs, wpx, what, half=None):          # caption centre y th
             if X2 < xa or X1 > xb:
                 continue
             hh = Y2 - Y1
-            top, bot = (Y1, Y2 + 10) if mouth else (Y1 - 0.2 * hh, Y2 + 40)          # hair above the box; 40 px under the chin (Tal 2026-12-13); fallback: on the hair above the face box, never on the face
+            top, bot = (Y1, Y2 + 40) if mouth else (Y1 - 0.2 * hh, Y2 + 40)          # 2026-12-15c: the fallback relaxes only the HAIR margin; 40 px under the (safe) chin always holds          # hair above the box; 40 px under the chin (Tal 2026-12-13); fallback: on the hair above the face box, never on the face
             if yc + half > top and yc - half < bot:
                 return True
         return False
@@ -576,10 +576,10 @@ def _capslot(a, b, y0, fs, wpx, what, half=None):          # caption centre y th
             return c
     for c in order:
         if not hit(c, mouth=True):
-            GATE_NOTE.append(f"face      {what} at {a:.2f}: no slot clear of the hair/chin margins; y {c} is clear of the face box itself but inside its margin - LOOK at it")
+            GATE_NOTE.append(f"face      {what} at {a:.2f}: no slot clear of the hair margin; y {c} sits on the hair above the face, 40 px+ under no chin - LOOK at it")
             CAPDBG[-1]["y"] = c
             return c
-    GATE_ERR.append(f"FACE     {what} at {a:.2f}-{b:.2f}: the face fills the frame - every caption slot lands on the face (forehead to chin). Frame it smaller (tall50 window, z<1, another take) so the line fits under the chin, or capok after looking")
+    GATE_ERR.append(f"FACE     {what} at {a:.2f}-{b:.2f}: no caption slot clears the face (with 40 px under its chin) and the name label - the face is too big or too low for this block. Frame it smaller (tall50 window, z<1, another take), shorten the block (no big word), move the WHO label, or capok after looking")
     return y0
 for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     d = en - st

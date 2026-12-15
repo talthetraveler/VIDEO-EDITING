@@ -26,6 +26,11 @@ except Exception as e:
     os.chdir(_cwd)
     print("  (could not read the PLAN transitions:", e, ")")
 bounds = sorted({round(s[0], 3) for s in shots} | {round(s[1], 3) for s in shots})
+# 2026-12-15b: a planned cut that falls BETWEEN frames lands on the frame next to it (Red Sea V2: plan 28.12, cut at 28.10; Hayun V2
+# 28.84 -> 28.83, 61.57). Within one frame (1/30 s, +0.006 for the 2-decimal plan times in _eng.log) of a planned boundary = the planned cut.
+PLANNED_TOL = 1 / 30 + 0.006
+def _planned(t):
+    return any(abs(t - b) <= PLANNED_TOL for b in bounds)
 end = shots[-1][1]
 out = subprocess.run(["ffmpeg", "-hide_banner", "-i", VID, "-t", f"{end:.2f}", "-an", "-vf",
                       "scale=180:-2,select='gt(scene,0.14)',metadata=print:file=-", "-f", "null", "-"],
@@ -40,7 +45,7 @@ for t, s in cuts:
 # a micro-shot: two picture changes within 3 frames = one or two frames of some other shot (Yossi 29.43 s: a frame of the
 # source's next shot right before our cut). A white "flash" transition makes the same pair, so look before believing it.
 for (t1, s1), (t2, s2) in zip(cuts, cuts[1:]):
-    if t2 - t1 <= 0.105 and not any(x[0] == t1 for x in bad) and not any(abs(t1 - b) <= 0.15 for b in FL):
+    if t2 - t1 <= 0.105 and not any(x[0] == t1 for x in bad) and not any(abs(t1 - b) <= 0.15 for b in FL) and not _planned(t1):
         sh = next((x for x in shots if x[0] - 0.11 <= t1 < x[1]), None)
         bad.append((t1, s1, sh))
 # frame level: one or two odd frames between two cuts (Yossi 29.43 s scored only 0.11 going in, under any cut threshold).
@@ -54,7 +59,7 @@ for i in range(5, len(fs) - 8):
         continue
     nxt = [j for j in range(i + 1, i + 4) if fs[j][1] >= 0.08]
     calm = sorted(v for _, v in fs[i - 5:i] + fs[i + 4:i + 9])[4]
-    if nxt and calm < 0.03 and not any(abs(t1 - b) <= 0.15 for b in FL) and not any(abs(x[0] - t1) < 0.12 for x in bad):
+    if nxt and calm < 0.03 and not any(abs(t1 - b) <= 0.15 for b in FL) and not any(abs(x[0] - t1) < 0.12 for x in bad) and not _planned(t1):
         sh = next((x for x in shots if x[0] - 0.11 <= t1 < x[1]), None)
         bad.append((t1, v1, sh))
 bad.sort(key=lambda x: x[0])
