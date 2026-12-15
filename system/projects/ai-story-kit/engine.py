@@ -1,5 +1,11 @@
 # Shared engine for the AI story reels (from ai-story-rami-bassam/v4/build.py). Run inside a version folder that holds story.py:
 #   python ../../ai-story-kit/engine.py
+# 2026-12-15 GLITCH GATE (engine.py; AUDIT-2026-12-15.md found glitches in 51 of 54 titles; ENGINE-FIX-2026-12-15.md):
+# the engine now REFUSES to write index.html when a shot would freeze (overrun), flash another picture (a source cut in or
+# within 3 frames of the played range), replay or jump inside the same clip, or sit near-black for 0.5 s; it auto-fixes what it
+# safely can on B-roll (never a lip-synced b_* bite) and prints every fix. Also: card text from the card's first frame,
+# counters never show 0, no white-flash transitions, no letterbox strips (full-frame, face-aware crop), captions moved off faces.
+# Per-shot escape flags (a LOOKED-AT exception, never a habit): cutok, jumpok, darkok, capok.
 import sys, os
 
 def _no_dark(col, what):          # 2026-11-23: a dark card/count background reads as an EMPTY black screen (LESSONS 249); will.i.am's "the chorus" card reached a render that way
@@ -11,6 +17,11 @@ def _no_dark(col, what):          # 2026-11-23: a dark card/count background rea
         raise SystemExit(f"engine: {what} background {col} is dark - that is an empty black screen. Use title: over a photo instead (LESSONS 249).")
 sys.path.insert(0, os.getcwd())
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../tools'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import srccuts as _SC          # source cuts, video length, dark frames per src clip (cached in ai-story-kit/_cache)
+import faces as _FC            # face boxes (CenterFace), cached
+GATE_VERSION = "2026-12-15.1"
+GATE_ERR, GATE_NOTE = [], []
 from mapgen import route_map, MAP_CSS
 from geomap import geo_zoom, GEO_CSS
 import json, re, subprocess
@@ -110,7 +121,7 @@ OB_Y_ON = getattr(S, "OB_Y_ON", OB_Y)
 OB_BOX = bool(getattr(S, "OB_BOX", False))          # CAPLOOK "obsession" only: each word blurs in (6 px, 40% -> 100%) over 4 frames
 HLCOL = getattr(S, "HLCOL", "#F8765E")          # wcard highlighter colour on a light card (Obsession's comment highlighter)
 WCARD_FS = getattr(S, "WCARD_FS", 64 if CAPLOOK == "obsession" else 96)          # wcard text size; Obsession's card text IS the caption (54 px), a touch bigger reads better alone
-WCARDS, CQSPAN, JSDEF, WCH = [], [], set(), []          # (st, en, colour, has_text) per word card; caption-slot counter spans (they hide the captions); JS helpers used
+WCARDS, CQSPAN, JSDEF, WCH, CQPOS, CAPREC = [], [], set(), [], [], []          # (st, en, colour, has_text) per word card; caption-slot counter spans (they hide the captions); JS helpers used
 # ---- 2026-12-05 AUDIT build (formats/IMPLEMENTATION-AUDIT.md, ai-explainer.md 4b "Built"): all OPT-IN as well ----
 #   strip shot mode (x = "strip" / "strip30"), punch:WORD[:1.6], flag:CODE@WORD[@x,y], wflash, leak, hbox:TAG|HEADLINE[@STAY],
 #   wcard:STYLE+type, CAPLOOK = "twofont" (+ TWOFONT_GOLD, TWOFONT_FS), CUTTICK = True | dB, PACE = (lo, hi)
@@ -190,49 +201,302 @@ if getattr(S, "SNAPCUTS", False):          # 2026-12-05 audit: SNAPCUTS = True m
             shots[q] = (best_, p1[1]) + p1[2:]
             if getattr(S, "SNAPSYNC", True) and str(p1[3]).startswith("b_"):          # ONLY talking bites need lip sync; on B-roll the shift pulled in-points back across source cuts = 1-3 frame flashes (glitch hunt 2026-12-06, 4 of 5 bad first frames)          # SNAPSYNC = False on a story whose in-points were hand-synced already (Victor _syncfix.py: it double-counted)
                 SNAPOFF[q] = SNAPOFF.get(q, 0.0) + (best_ - p1[0])          # the clip's in-point moves WITH the cut, or a talking bite slips out of lip sync (head-covering builder 2026-12-06: Fatima 5 frames ahead)
-CONTINUE, LASTMS = set(), {}
-for q_ in range(1, len(shots)):          # JUMP CUT check (Tal 2026-12-06, Hanukkah 16 s: "it like starts again" = the same clip cut into itself, same framing)
-    p0_, p1_ = shots[q_ - 1], shots[q_]
-    if p0_[2] == p1_[2] and str(p0_[3]).split("@")[0] == str(p1_[3]).split("@")[0] and (p0_[2] == "V" or p0_[2] in VID) and p0_[4] == p1_[4]:
-        z0_ = [f for f in p0_[5].split() if f.startswith("z") or f.startswith("punch")]
-        z1_ = [f for f in p1_[5].split() if f.startswith("z") or f.startswith("punch")]
-        def _off(r_):
-            try:
-                return float(str(r_).split("@")[1]) if "@" in str(r_) else float(r_)
-            except (ValueError, IndexError):
-                return None
-        o0_, o1_ = _off(p0_[3]), _off(p1_[3])
-        cont_ = o0_ is not None and o1_ is not None and abs((o0_ + (p0_[1] - p0_[0])) - o1_) < 0.12          # carries straight on = one continuous shot, no visible jump
-        def _fr(f_, t_):          # one 72x128 grey frame of a src clip
-            try:
-                r_ = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, t_):.3f}", "-i", f_, "-frames:v", "1", "-vf", "scale=72:128,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
-                return r_ if len(r_) == 72 * 128 else None
-            except Exception:
-                return None
-        same_ = False
-        if z0_ == z1_ and not cont_ and "jumpok" not in p1_[5].split() and not str(p1_[3]).startswith("b_") and o0_ is not None and o1_ is not None:
-            f_ = (VID[p0_[2]] if p0_[2] in VID else "src/" + str(p0_[3]).split("@")[0])
-            a_, b_ = _fr(f_, o0_ + (p0_[1] - p0_[0]) - 0.04), _fr(f_, o1_ + 0.02)
-            if a_ and b_:
-                same_ = sum(abs(x - y) for x, y in zip(a_, b_)) / len(a_) < 22          # the same framing (a different scene in the same file is NOT a jump cut)
-        if same_:
-            CONTINUE.add(q_)          # auto-fix: the 2nd shot carries straight on from where the 1st ended - one continuous shot, no jump back
-            print(f"NOTE jumpcut auto-joined: shot {q_} {p1_[6]} {p1_[3]} at {p1_[0]:.2f} cuts into the SAME clip and framing as the shot before ({p0_[3]}) - reads as a glitch/restart; use another clip, a punch-in (z1.3) or one continuous shot")
+# ---- 2026-12-15 GLITCH GATE, media plan (AUDIT-2026-12-15.md "Top glitch types" 1-3) --------------------------------------
+# Every video shot's FINAL in-point is decided here, before any HTML: SNAPOFF (bite lip sync), then
+#   (a) same clip replayed / jumped inside itself in consecutive or near shots ("it like starts again", Tal 2026-12-06),
+#   (b) a source cut inside the played range or within 3 frames of the in-point (1-3 frame flash of another picture),
+#   (c) a range that runs past the end of the VIDEO stream (the picture freezes; Al Samawi 0.94 s, Hayun x6).
+# B-roll is auto-fixed (continued / moved to the nearest clean span) and the fix is printed; a b_* bite is never moved (lip
+# sync), it is REFUSED with what to change. Escape flags on a shot, only after LOOKING at the frames: cutok (the "cut" is real
+# camera motion), jumpok (an intended jump/repeat of the same clip).
+FR = 1 / 30
+def _isbite(ref):
+    return str(ref).startswith("b_")
+def _vsrc(k, ref):
+    if k == "V":
+        return "src/" + str(ref).split("@")[0], (float(str(ref).split("@")[1]) if "@" in str(ref) else 0.0)
+    return VID[k], float(ref)
+def _zf(fl):
+    return next((float(f[1:]) for f in fl if re.fullmatch(r"z[\d.]+", f)), 1.0)
+MEDIA = {}
+for i_, (st_, en_, k_, ref_, x_, fl_, seg_) in enumerate(shots):
+    if not (k_ == "V" or k_ in VID):
+        continue
+    f_, ms_ = _vsrc(k_, ref_)
+    if SNAPOFF.get(i_):
+        ms_ = round(max(0.0, ms_ + SNAPOFF[i_]), 3)
+    if not os.path.exists(f_):
+        GATE_ERR.append(f"MISSING  shot {i_} {seg_} {ref_} at {st_:.2f}: {f_} does not exist")
+        continue
+    MEDIA[i_] = {"src": f_, "ms": ms_, "d": round(en_ - st_, 3), "info": _SC.measure(f_), "fl": fl_.split(), "ref": ref_, "seg": seg_}
+_MI = sorted(MEDIA)
+_ERRQ = set()          # shots already refused (the final proof does not repeat them)
+
+
+def _same_src_problem(q_):          # -> (kind, p_) for the first same-clip replay/jump against an earlier near shot, else None
+    m1, st1 = MEDIA[q_], shots[q_][0]
+    for p_ in reversed([p for p in _MI if p < q_ and q_ - p <= 4 and st1 - shots[p][1] < 6.0]):
+        m0, st0 = MEDIA[p_], shots[p_][0]
+        if m0["src"] != m1["src"]:
+            continue
+        if abs((m1["ms"] - m0["ms"]) - (st1 - st0)) < 0.1:          # the clip carries on in real time (also across a cutaway): no jump
+            continue
+        ov_ = min(m0["ms"] + m0["d"], m1["ms"] + m1["d"]) - max(m0["ms"], m1["ms"])
+        if ov_ > 2 * FR:
+            return ("REPLAY", p_, ov_)
+        if p_ == q_ - 1 and abs(_zf(m0["fl"]) / _zf(m1["fl"]) - 1) < 0.15:
+            lo_, hi_ = (m0["ms"] + m0["d"], m1["ms"]) if m1["ms"] >= m0["ms"] else (m1["ms"] + m1["d"], m0["ms"])
+            if any(lo_ - FR < c_ <= hi_ + FR for c_ in m1["info"]["cuts"]):
+                continue          # a source cut lies between the two ranges: two different shots of the source, an ordinary cut
+            return ("JUMP", p_, m1["ms"] - (m0["ms"] + m0["d"]))
+    return None
+
+
+def _span_problem(q_):          # -> text if the played range crosses a source cut or runs off the video stream, else None
+    m = MEDIA[q_]
+    info, ms_, d_ = m["info"], m["ms"], m["d"]
+    out = []
+    if ms_ + d_ > info["vlen"] + FR:
+        out.append(f"plays {ms_:.2f}+{d_:.2f}={ms_ + d_:.2f}s of a {info['vlen']:.2f}s video stream -> {ms_ + d_ - info['vlen']:.2f}s FROZEN")
+    if "cutok" not in m["fl"]:
+        c_ = _SC.bad_cuts(info, ms_, d_)
+        if c_:
+            out.append(f"source cut(s) at file t {c_} inside/at the edge of the played range {ms_:.2f}-{ms_ + d_:.2f} -> a flash of another picture")
+    return "; ".join(out) or None
+
+
+def _avoid(q_):
+    return [(MEDIA[p]["ms"], MEDIA[p]["ms"] + MEDIA[p]["d"]) for p in _MI if p != q_ and MEDIA[p]["src"] == MEDIA[q_]["src"] and abs(shots[p][0] - shots[q_][0]) < 8]
+
+
+for q_ in _MI:          # (a) same clip into itself
+    pr_ = _same_src_problem(q_)
+    if not pr_:
+        continue
+    m1 = MEDIA[q_]
+    kind_, p_, amt_ = pr_
+    m0 = MEDIA[p_]
+    what_ = f"shot {q_} {m1['seg']} {m1['ref']} at {shots[q_][0]:.2f} cuts back into {m0['ref']} (shot {p_}, file {m0['ms']:.2f}-{m0['ms'] + m0['d']:.2f}): " + (f"REPLAYS {amt_:.2f}s" if kind_ == "REPLAY" else f"JUMPS {amt_:+.2f}s inside the same clip")
+    if "jumpok" in m1["fl"]:
+        GATE_NOTE.append(f"jumpok    {what_} - allowed by the story")
+        continue
+    if _isbite(m1["ref"]):
+        GATE_ERR.append(f"{kind_:8s} {what_}. A lip-synced bite cannot be moved: play it as one continuous range, or put B-roll over the repeat")
+        _ERRQ.add(q_)
+        continue
+    tgt_ = round(m0["ms"] + (shots[q_][0] - shots[p_][0]), 3)          # carry on where the clip would be in real time
+    old_ = m1["ms"]
+    m1["ms"] = tgt_
+    if m1["ms"] + m1["d"] > m1["info"]["vlen"] or _SC.bad_cuts(m1["info"], m1["ms"], m1["d"]):
+        alt_ = _SC.clean_span(m1["info"], old_, m1["d"], avoid=_avoid(q_)) if kind_ == "REPLAY" else None          # a back-to-back jump is only fixed by carrying on
+        m1["ms"] = alt_ if alt_ is not None else old_
+        if alt_ is not None and _same_src_problem(q_):
+            alt_ = None
+        if alt_ is None:
+            m1["ms"] = old_
+            GATE_ERR.append(f"{kind_:8s} {what_}; carrying on from the shot before would cross a source cut or the file end, and no other clean {m1['d']:.2f}s span works: use another clip")
+            _ERRQ.add(q_)
+            continue
+        m1["ms"] = alt_
+    GATE_NOTE.append(f"FIXED {kind_.lower():6s} {what_} -> now @{m1['ms']:.2f}")
+for q_ in _MI:          # (b) + (c) source cuts and overruns
+    pb_ = _span_problem(q_)
+    if not pb_:
+        continue
+    m = MEDIA[q_]
+    what_ = f"shot {q_} {m['seg']} {m['ref']} at {shots[q_][0]:.2f}-{shots[q_][1]:.2f} ({m['src']} @{m['ms']:.2f})"
+    if _isbite(m["ref"]):
+        GATE_ERR.append(f"BITE     {what_}: {pb_}. A bite is lip-synced and is not moved: end the shot before the cut / file end, or split the bite there behind B-roll")
+        _ERRQ.add(q_)
+        continue
+    alt_ = _SC.clean_span(m["info"], m["ms"], m["d"], avoid=_avoid(q_))
+    if alt_ is None:
+        GATE_ERR.append(f"CLIP     {what_}: {pb_}. No clean {m['d']:.2f}s span in this file: shorten the shot or use another clip")
+        _ERRQ.add(q_)
+        continue
+    GATE_NOTE.append(f"FIXED in-point {what_}: {pb_} -> moved to @{alt_:.2f} ({alt_ - m['ms']:+.2f}s)")
+    m["ms"] = alt_
+for q_ in _MI:          # final proof: nothing left that was not explicitly allowed
+    if q_ in _ERRQ:
+        continue
+    pb_, pr_ = _span_problem(q_), _same_src_problem(q_)
+    if pb_:
+        GATE_ERR.append(f"STILL    shot {q_} {MEDIA[q_]['ref']}: {pb_}")
+    if pr_ and "jumpok" not in MEDIA[q_]["fl"]:
+        GATE_ERR.append(f"STILL    shot {q_} {MEDIA[q_]['ref']}: {pr_[0]} against shot {pr_[1]}")
+# (d) near-black picture >= 0.5 s (Hedy icon_alldark 3.75-6.03, Buffett black.jpg 34.0-35.4: an EMPTY screen, Tal 2026-11-23). A
+# picture counts as near-black when 92 % of its pixels are under luma 30 (measured: icon_alldark 0.95, black.jpg 1.00; Hedy's
+# noir silhouette cr_silh 0.86 is a real picture and passes). Allowed only with darkok AND text on it from its first
+# frame (title:/num:/count:/check:/card:); a word card covers the picture.
+_DIMF = {"dim": 0.45, "grey": 0.62, "cine": 0.8}
+for i_, (st_, en_, k_, ref_, x_, fl_, seg_) in enumerate(shots):
+    if "wcard:" in fl_ or en_ - st_ < 0.5:
+        continue
+    if i_ in MEDIA:
+        m = MEDIA[i_]
+        fps_, dk_ = m["info"]["fps"], m["info"]["dark"]
+        a_, b_ = int(m["ms"] * fps_), min(len(dk_), int((m["ms"] + m["d"]) * fps_) + 1)
+        run_, best_ = 0, 0
+        for v_ in dk_[a_:b_]:
+            run_ = run_ + 1 if v_ >= 0.92 else 0
+            best_ = max(best_, run_)
+        dark_s = best_ / fps_
+    elif k_ != "V" and os.path.exists(f"photos/{ref_}"):
+        dark_s = (en_ - st_) if _SC.photo_dark(f"photos/{ref_}") >= 0.92 else 0
+    else:
+        continue
+    if dark_s >= 0.5:
+        txt_ = any(t_ in fl_ for t_ in ("title:", "num:", "count:", "check:", "card:"))
+        if "darkok" in fl_.split() and txt_:
+            GATE_NOTE.append(f"darkok    shot {i_} {seg_} {ref_} at {st_:.2f}: near-black for {dark_s:.2f}s, text on it from frame 1 - allowed")
+        else:
+            GATE_ERR.append(f"BLACK    shot {i_} {seg_} {ref_} at {st_:.2f}-{en_:.2f}: the picture is near-black for {dark_s:.2f}s (an empty screen). Use a full-frame picture, or text on it from the first frame + darkok")
+if any(f_ in s_[5].split() for s_ in shots for f_ in ("flash", "bigflash", "wflash")) or any("whip" in s_[5].split() for s_ in shots):
+    GATE_NOTE.append("white-flash transitions (flash/bigflash/wflash, and whip's white veil) are now HARD CUTS (Tal 2026-12-05: no white smear); their sounds stay")
+# ---- 2026-12-15 counters never show "0" inside a sentence (Victor "0.0 million followers", Herat "about 0 families", Koum "more
+# than 0 billion", Ruth "Over 0"): the roll starts at ~60 % of the value, and it has landed on the value by the time the number is
+# SPOKEN (or the value is simply up from the first frame when there is no time to roll).
+_NUMW = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|billion|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen)\b", re.I)
+def _cstart(v1, dec):
+    v = round(v1 * 0.6, dec) if dec else float(int(v1 * 0.6))
+    return v if 0 < v < v1 else v1
+def _croll(seg, st, stay, cd, target=None):          # -> (roll start, roll length); length 0 = show the final value from the first frame
+    ws_ = [(T[seg][0] + w_["start"], re.sub(r"[^0-9]", "", w_["word"]), w_["word"]) for w_ in WORDS.get(seg, []) if _NUMW.search(w_["word"])]
+    ws_ = [w_ for w_ in ws_ if st - 0.3 <= w_[0] <= st + stay]
+    tg_ = re.sub(r"[^0-9]", "", f"{target:.10g}") if target is not None else ""
+    # the word that IS this number ("120,000" for 120000; "3.5" for 3.5), else the first number word that is not a year
+    on_ = next((w_[0] for w_ in ws_ if tg_ and w_[1] and (w_[1] == tg_ or w_[1].startswith(tg_) or tg_.startswith(w_[1]))), None)
+    if on_ is None:
+        on_ = next((w_[0] for w_ in ws_ if not re.fullmatch(r"1[5-9]\d\d|20\d\d", w_[1] or "")), None)
+    if on_ is None:
+        return st + 0.05, cd
+    if on_ - cd >= st + 0.05:
+        return on_ - cd, cd
+    cd = on_ - (st + 0.05)
+    return (st + 0.05, cd) if cd >= 0.1 else (st, 0.0)
+# ---- 2026-12-15 faces: where each shot puts a face ON SCREEN (for strip->full crops and for keeping captions off faces) ----
+SHOTGEO, _SFC, CAPDBG = {}, {}, []
+_BOX = {"": (0, 0, 1080, 1920), "tall": (0, 330, 1080, 1590), "band": (0, 420, 1080, 810), "wide": (0, 600, 1080, 608), "inset": (130, 600, 820, 615), "win": (40, 400, 1000, 1040)}
+
+
+def _faces_safe(path, t):
+    try:
+        return [f for f in _FC.faces(path, t) if f[4] >= 0.5]
+    except Exception as e:
+        GATE_NOTE.append(f"face detection failed on {path} @{t}: {e} (caption placement unchecked there)")
+        return []
+
+
+def _cover_x(path, t, x0):          # object-position x% that centres the biggest face of a landscape picture in a 1080x1920 cover crop
+    fs_ = _faces_safe(path, t)
+    if not fs_:
+        return x0
+    w_, h_ = _FC.size(path)
+    f_ = max(fs_, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
+    s_ = max(1080 / w_, 1920 / h_)
+    W_ = w_ * s_
+    if W_ - 1080 < 2:
+        return x0
+    return int(round(min(1.0, max(0.0, ((f_[0] + f_[2]) / 2 * W_ - 540) / (W_ - 1080))) * 100))
+
+
+def _screen_faces(q):          # -> [(X1, Y1, X2, Y2)] face boxes in 1080x1920 frame pixels over the whole shot (every sample, every zoom)
+    if q in _SFC:
+        return _SFC[q]
+    g = SHOTGEO.get(q)
+    out = []
+    if g and os.path.exists(g["path"]):
+        ex, ey, ew, eh = _BOX.get(g["mode"], _BOX[""])
+        if g["mode"] in ("band", "win", "wide", "inset"):
+            px, py, ox, oy = .5, .5, .5, .5
+        elif g["mode"] == "tall":
+            px, py, ox, oy = g["x"] / 100, .5, .5, .38
+        else:
+            px, py, ox, oy = g["x"] / 100, .30, g["x"] / 100, .34
+        w_, h_ = _FC.size(g["path"])
+        s_ = max(ew / w_, eh / h_)
+        W_, H_ = w_ * s_, h_ * s_
+        offx, offy = (W_ - ew) * px, (H_ - eh) * py
+        Ox, Oy = ex + ew * ox, ey + eh * oy
+        for t_ in g["ts"]:
+            for x1, y1, x2, y2, sc, my in _faces_safe(g["path"], t_):
+                bx = []
+                for k_ in g["k"]:
+                    X1, Y1 = Ox + (ex + x1 * W_ - offx - Ox) * k_, Oy + (ey + y1 * H_ - offy - Oy) * k_
+                    X2, Y2 = Ox + (ex + x2 * W_ - offx - Ox) * k_, Oy + (ey + y2 * H_ - offy - Oy) * k_
+                    vx1, vy1 = Ox + (ex - Ox) * k_, Oy + (ey - Oy) * k_          # the element's own (scaled) box clips the picture
+                    vx2, vy2 = Ox + (ex + ew - Ox) * k_, Oy + (ey + eh - Oy) * k_
+                    X1, Y1, X2, Y2 = max(X1, vx1, 0), max(Y1, vy1, 0), min(X2, vx2, 1080), min(Y2, vy2, 1920)
+                    if X2 - X1 > 20 and Y2 - Y1 > 20:
+                        bx.append((X1, Y1, X2, Y2))
+                if bx and max(b[3] - b[1] for b in bx) >= 110:          # a face under 110 px (~6 % of the height) is a crowd / a false hit (Hanukkah lamps), not a person to keep clear
+                    out.append((min(b[0] for b in bx), min(b[1] for b in bx), max(b[2] for b in bx), max(b[3] for b in bx)))
+    _SFC[q] = out
+    return out
+
+
+def _capslot(a, b, y0, fs, wpx, what):          # caption centre y that clears every face under [a, b]; y0 (the look's own slot) first
+    if any(w_[0] <= a + 0.05 and b - 0.05 <= w_[1] for w_ in WCARDS):
+        return y0          # on a word card: no picture under it
+    sh_ = [q for q, s_ in enumerate(shots) if s_[0] < b - 0.03 and s_[1] > a + 0.03 and "wcard:" not in s_[5] and "capok" not in s_[5].split()]
+    boxes = [bx for q in sh_ for bx in _screen_faces(q)]
+    chips = []          # the name label (WHO) is text too: a caption never sits on it (Mashaly V1, 2026-12-15)
+    for sg_, nm_ in WHO.items():
+        if sg_ in T and T[sg_][0] < b and T[sg_][1] > a:
+            w_ = min(1080, len(re.sub(r"&[#a-z0-9]+;", "x", nm_)) * 24 + 32)
+            ty_ = 1600 if tall_at(T[sg_][0] + 0.3) else 1580
+            chips.append((540 - w_ / 2, ty_ - 10 - 8, 540 + w_ / 2, ty_ + 36 + 8))
+    if os.environ.get("GATE_TEST_NOFACE"):          # control test only: skip the face placement (to inspect other fixes on a story that has face refusals)
+        return y0
+    if os.environ.get("GATE_TEST_NOAVOID"):          # control test only: place captions the old way, so the TEXT-ON-TEXT guard below must catch it
+        boxes, chips = [], []
+    if not boxes and not chips:
+        return y0
+    half, xa, xb = 0.62 * fs * 1.14 + 10, 540 - wpx / 2 - 10, 540 + wpx / 2 + 10
+
+    def hit(yc, mouth=False):
+        for X1, Y1, X2, Y2 in chips:
+            if not (X2 < xa or X1 > xb) and yc + half > Y1 and yc - half < Y2:
+                return True
+        for X1, Y1, X2, Y2 in boxes:
+            if X2 < xa or X1 > xb:
+                continue
+            hh = Y2 - Y1
+            top, bot = (Y1, Y2 + 10) if mouth else (Y1 - 0.2 * hh, Y2 + 40)          # hair above the box; 40 px under the chin (Tal 2026-12-13); fallback: on the hair above the face box, never on the face
+            if yc + half > top and yc - half < bot:
+                return True
+        return False
+    # the look's own slot first, then the house slots, then every 20 px from 380 (under the logo) to 1640 (the lowest line above
+    # Instagram's caption UI), nearest first: the caption goes just under the chin (or just above the hair), not to a fixed place
+    order = [y0] + [c for c in (960, ROLEFONT_LOW) if c != y0] + sorted((c for c in range(380, 1641, 20) if c not in (y0, 960, ROLEFONT_LOW)), key=lambda c: abs(c - y0))
+    CAPDBG.append({"what": what, "a": round(a, 2), "b": round(b, 2), "y0": y0, "half": round(half), "x": [round(xa), round(xb)], "shots": sh_, "faces": [[round(v) for v in bx] for bx in boxes], "chips": [[round(v) for v in c] for c in chips]})
+    for c in order:
+        if not hit(c):
+            if c != y0:
+                GATE_NOTE.append(f"face      {what} at {a:.2f}: moved y {y0} -> {c} (a face or the name label sits under {y0})")
+            CAPDBG[-1]["y"] = c
+            return c
+    for c in order:
+        if not hit(c, mouth=True):
+            GATE_NOTE.append(f"face      {what} at {a:.2f}: no slot clear of the hair margin; y {c} sits on the hair ABOVE the face box - LOOK at it")
+            CAPDBG[-1]["y"] = c
+            return c
+    GATE_ERR.append(f"FACE     {what} at {a:.2f}-{b:.2f}: the face fills the frame - every caption slot lands on the face (forehead to chin). Frame it smaller (tall50 window, z<1, another take) so the line fits under the chin, or capok after looking")
+    return y0
 for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     d = en - st
     mode = x if isinstance(x, str) else ""
     if mode.startswith("tall"):
         x, mode = int(mode[4:]), "tall"
     strip_ = mode.startswith("strip")          # 2026-12-05 audit: 16:9 letterbox strip on black (Business Bulls x2, Corteiz, FOUNDED); "strip30" = framing 30% across
-    if strip_:
-        x, mode = int(mode[5:] or 50), "strip"
-        STRIPSH.append((st, en))
     isvid = k in VID or k == "V"
-    if (k, ref) in MAXLEN:
-        assert d <= MAXLEN[(k, ref)] + 0.02, f"shot {k} {ref} is {d:.2f}s but only {MAXLEN[(k, ref)]}s of it exists ({seg})"
+    if strip_:          # 2026-12-15: NO letterbox strips (Tal 2026-12-13 "they weren't vertical"; LESSONS: an explainer is full-frame
+        # vertical). The shot is a FULL-FRAME cover crop, placed on the biggest face in it (CenterFace), else at the strip's own x.
+        xs_ = int(mode[5:] or 50)
+        fx_ = _cover_x(MEDIA[i]["src"] if i in MEDIA else f"photos/{ref}", (MEDIA[i]["ms"] + d / 2) if i in MEDIA else None, xs_)
+        GATE_NOTE.append(f"strip->full shot {i} {seg} {ref} at {st:.2f}: full-frame crop at x {fx_}%" + (" (face)" if fx_ != xs_ else " (no face found: the strip's x)"))
+        x, mode, strip_ = fx_, "", False
     style = "" if mode in ("band", "win", "wide") else (f"object-position:{x}% 50%;transform-origin:50% 38%;" if mode == "tall" else f"object-position:{x}% 30%;transform-origin:{x}% 34%;")
-    if strip_:
-        style = f"object-position:{x}% 50%;transform-origin:{x}% 50%;"
     if "grey" in flags.split():
         style += "filter:grayscale(1) brightness(.62) contrast(1.1);"
     if "dim" in flags.split():          # a bright busy picture under a title: darken it so the title reads (Inventions hook, 2026-11-24)
@@ -262,24 +526,17 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
         style = style.replace("filter:", "filter:url(#hgrade) ") if "filter:" in style else style + "filter:url(#hgrade);"
     cls = f" {mode}" if mode else ""
     if isvid:
-        src, ms = (f"src/{ref.split('@')[0]}", float(ref.split("@")[1]) if "@" in ref else 0.0) if k == "V" else (VID[k], ref)
-        ms = round(max(0.0, ms + SNAPOFF.get(i, 0.0)), 3) if SNAPOFF.get(i) else ms
-        if i in CONTINUE and (i - 1) in LASTMS:
-            ms = round(LASTMS[i - 1][0] + LASTMS[i - 1][1], 3)
-        LASTMS[i] = (float(ms), d)
+        if i not in MEDIA:          # missing file: already in GATE_ERR, nothing is written
+            continue
+        src, ms = MEDIA[i]["src"], MEDIA[i]["ms"]          # the in-point the glitch gate settled (SNAPOFF, joins, clean spans)
         if mode == "inset":
             h.append(f'      <div id="pg{i}" class="clip" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="30"><div class="solid" style="background:#f6f4ef"></div></div>')
         if mode in ("band", "tall", "wide"):
             h.append(f'      <video id="bg{i}" class="clip footage bandbg" src="{src}" data-start="{st:.2f}" data-duration="{d:.2f}" data-media-start="{ms}" data-track-index="30" muted playsinline></video>')
-        _flen = _vdur(src)
-        if _flen and float(ms) + d > _flen + 0.02:          # glitch hunt 2026-12-06: a clip that runs past its file end FREEZES its last frame (Holy Sepulchre w1/j1: 4 frozen frames)
-            print(f"WARNING overrun: shot {i} {seg} {ref} plays {float(ms):.2f}+{d:.2f} = {float(ms) + d:.2f}s but the file is {_flen:.2f}s -> {float(ms) + d - _flen:.2f}s FROZEN at {en - (float(ms) + d - _flen):.2f}")
         h.append(f'      <video id="v{i}" class="clip footage{cls}" src="{src}" data-start="{st:.2f}" data-duration="{d:.2f}" data-media-start="{ms}" data-track-index="0" muted playsinline style="{style}"></video>')
     else:
         assert os.path.exists(f"photos/{ref}"), f"photos/{ref} is missing: it would render as a BLACK frame ({seg}, {st:.2f}s). Tal 2026-11-23: never anything empty on screen (LESSONS 249)"
         h.append(f'      <img id="v{i}" class="clip footage{cls}" src="photos/{ref}" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="0" style="{style}" />')
-    if strip_:
-        h.append(_stripdiv(i, st, d))
     cred_ = PC.get(ref) or (PC.get(str(ref).split("@")[0] + "@0") if "@" in str(ref) else None) or ("ILLUSTRATION &middot; AI IMAGE" if (str(ref).startswith("g_") and k == "P") else None)          # 2026-12-06: fall back to the clip's @0 credit; only a g_ PHOTO is an AI still (real AP clips named g_* were labelled AI) or (getattr(S, "BITECREDIT", {}).get(seg) if k == "V" else None) or CREDIT.get("X" if k == "V" else k, "")
     if d >= 0.7 and seg != "end" and cred_:
         h.append(f'      <div id="cr{i}" class="clip" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="1"><div class="credit{" lowc" if mode else ""}">{cred_}</div></div>')
@@ -289,6 +546,9 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     fl = flags.split()
     z = next((float(f[1:]) for f in fl if re.fullmatch(r"z[\d.]+", f)), 1.0)
     k0, k1 = round(k0 * z, 3), round(k1 * z, 3)
+    _pf = max([float(p_.split(":")[2]) if p_.count(":") > 1 else 1.6 for p_ in fl if p_.startswith("punch:")] or [1.0])
+    SHOTGEO[i] = {"path": MEDIA[i]["src"] if i in MEDIA else f"photos/{ref}", "ts": [MEDIA[i]["ms"] + d * f_ for f_ in (0.15, 0.5, 0.85)] if i in MEDIA else [None],
+                  "mode": mode, "x": x if isinstance(x, (int, float)) else 50, "k": (k0, max(k1, 1.16 if "cine" in flags else k1) * _pf)}
     num = next((f[4:].replace("_", " ") for f in fl if f.startswith("num:")), None)          # "_" = a space, as in title: ("18_HRS" printed raw, Sugihara V1)
     if num:
         # 330 px is right for "18"; "8,500+" ran off both edges (Save a Child's Heart V1, 2026-11-24): shrink to fit 960 px
@@ -320,24 +580,35 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
             fr_, to_ = num_.split("..") if ".." in num_ else ("0", num_)
             pre_, v1_, dec_, com_ = _num_spec(to_)
             v0_ = _num_spec(fr_)[1]
+            if v0_ == 0:          # 2026-12-15: never "0.0 million" on screen
+                v0_ = _cstart(v1_, dec_)
             cd_ = min(22 / 30, stay_ * 0.6)
+            c0_, cd_ = _croll(seg, st, stay_, cd_, v1_)
+            if cd_ == 0:
+                v0_ = v1_
             fmt0_ = f"{v0_:,.{dec_}f}" if com_ else f"{v0_:.{dec_}f}"
             top_ = 960 if CAPLOOK in ("obsession", "rolefont") else 1170          # rolefont: counters sit where the captions sit (Tal 2026-12-06: nothing jumps up and down)          # 2026-12-06: a counter on a caplow face shot goes under the chin too (Yoel/Yossi review)
             fs_ = 54 if CAPLOOK == "obsession" else 80
             lead_h = f'<span class="cqlead">{lead_.strip()} </span>' if lead_.strip() else ""
-            h.append(f'      <div id="cq{i}" class="clip" data-start="{st:.2f}" data-duration="{stay_:.2f}" data-track-index="19"><div class="cqw" style="top:{top_}px;font-size:{fs_}px">{lead_h}<span class="cqn">{pre_}<span id="cqv{i}">{fmt0_}</span>{suf_}</span></div></div>')
+            h.append(f'      <div id="cq{i}" class="clip" data-start="{st:.2f}" data-duration="{stay_:.2f}" data-track-index="19"><div class="cqw" style="top:__CQTOP{i}__px;font-size:{fs_}px">{lead_h}<span class="cqn">{pre_}<span id="cqv{i}">{fmt0_}</span>{suf_}</span></div></div>')
             JSDEF.add("fmt")
-            tl.append(f'(function(){{var o={{v:{v0_}}}, el=document.querySelector("#cqv{i}"); tl.fromTo(o, {{v:{v0_}}}, {{v:{v1_}, duration:{cd_:.3f}, ease:"steps({max(1, round(cd_ * 15))})", onUpdate:function(){{el.textContent=_fmtN(o.v,{dec_},{1 if com_ else 0});}}}}, {st + 0.05:.2f});}})();')
-            sfx += [] if CAPLOOK == "rolefont" else [(st + 0.05, "mg_counter", 1.05), (st + 0.05 + cd_, "mg_chime", 0.95)]
+            CQPOS.append((i, st, st + stay_, top_, fs_, len(re.sub(r"<[^>]+>", "", lead_ + pre_ + fmt0_ + suf_)) * fs_ * 0.62))
+            if cd_ > 0:
+                tl.append(f'(function(){{var o={{v:{v0_}}}, el=document.querySelector("#cqv{i}"); tl.fromTo(o, {{v:{v0_}}}, {{v:{v1_}, duration:{cd_:.3f}, ease:"steps({max(1, round(cd_ * 15))})", onUpdate:function(){{el.textContent=_fmtN(o.v,{dec_},{1 if com_ else 0});}}}}, {c0_:.2f});}})();')
+            sfx += [] if CAPLOOK == "rolefont" else [(c0_, "mg_counter", 1.05), (c0_ + cd_, "mg_chime", 0.95)]
             CQSPAN.append((st, st + stay_))
         elif f_.startswith("count:"):          # count:#hex|lead|NUMBER|suffix  -> a number that rolls up (Motion Graphics starter kit: "count-up")
             col_, lead_, num_, *suf_ = f_.split(":", 1)[1].replace("_", " ").split("|")
             suf_ = suf_[0] if suf_ else ""
             _no_dark(col_, "count:")
             cd_ = min(1.05, d * 0.5)
-            h.append(f'      <div id="cn{i}" class="clip" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="4"><div class="solid" style="background:{col_}"></div><div class="tw" style="top:600px"><span class="lead" id="cnl{i}">{lead_}</span><span class="big" id="cnb{i}" style="font-size:300px">0</span><span class="cnsuf" id="cns{i}">{suf_}</span></div></div>')
-            tl.append(f'tl.fromTo("#cnl{i}", {{opacity:0, y:18}}, {{opacity:1, y:0, duration:0.16}}, {st + 0.05:.2f}); (function(){{var o={{v:0}}, el=document.querySelector("#cnb{i}"); tl.to(o, {{v:{int(num_)}, duration:{cd_:.2f}, ease:"power2.out", onUpdate:function(){{el.textContent=Math.round(o.v);}}}}, {st + 0.12:.2f});}})(); tl.fromTo("#cns{i}", {{opacity:0, y:24}}, {{opacity:1, y:0, duration:0.2, ease:"back.out(2)"}}, {st + 0.12 + cd_:.2f}); tl.fromTo("#cnb{i}", {{scale:1}}, {{scale:1.1, duration:0.12, yoyo:true, repeat:1}}, {st + 0.12 + cd_:.2f});')
-            sfx += [] if CAPLOOK == "rolefont" else [(st + 0.12, "mg_counter", 1.05), (st + 0.12 + cd_, "mg_chime", 0.95)]
+            n1_ = int(num_)
+            n0_ = int(_cstart(n1_, 0))          # 2026-12-15: never a "0" card; ~60 %, landed by the time the number is spoken
+            c0_, cd_ = _croll(seg, st + 0.07, d, cd_, n1_)
+            n0_ = n1_ if cd_ == 0 else n0_
+            h.append(f'      <div id="cn{i}" class="clip" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="4"><div class="solid" style="background:{col_}"></div><div class="tw" style="top:600px"><span class="lead" id="cnl{i}">{lead_}</span><span class="big" id="cnb{i}" style="font-size:300px">{n0_}</span><span class="cnsuf" id="cns{i}">{suf_}</span></div></div>')
+            tl.append(f'tl.fromTo("#cnl{i}", {{opacity:0, y:18}}, {{opacity:1, y:0, duration:0.16}}, {st + 0.05:.2f}); ' + (f'(function(){{var o={{v:{n0_}}}, el=document.querySelector("#cnb{i}"); tl.fromTo(o, {{v:{n0_}}}, {{v:{n1_}, duration:{cd_:.2f}, ease:"power2.out", onUpdate:function(){{el.textContent=Math.round(o.v);}}}}, {c0_:.2f});}})(); ' if cd_ > 0 else "") + f'tl.fromTo("#cns{i}", {{opacity:0, y:24}}, {{opacity:1, y:0, duration:0.2, ease:"back.out(2)"}}, {c0_ + cd_:.2f}); tl.fromTo("#cnb{i}", {{scale:1}}, {{scale:1.1, duration:0.12, yoyo:true, repeat:1}}, {c0_ + cd_:.2f});')
+            sfx += [] if CAPLOOK == "rolefont" else [(c0_, "mg_counter", 1.05), (c0_ + cd_, "mg_chime", 0.95)]
         if f_.startswith("check:"):          # check:#hex|title|item|item|item  -> a list that ticks itself ("checklist tick"), editorial paper look
             col_, ttl_, *items_ = f_.split(":", 1)[1].replace("_", " ").split("|")
             rows_ = "".join(f'<div class="ckrow" id="ck{i}_{q}"><span class="ckdot" id="ckd{i}_{q}">&#10003;</span><span class="cktxt">{it_}</span></div>' for q, it_ in enumerate(items_))
@@ -391,8 +662,8 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
                 toks_ = wtxt_.replace("|", " | ").replace("_", " ").split()
                 plain_ = [w_.strip("*") for w_ in toks_ if w_ != "|"]
                 ons_ = _onsets(plain_, seg, st, en)
-                if ons_ and ons_[0] - st > 0.12:          # never an EMPTY card: the first word is up from the card's first frame (Shared Gold sat blank up to 1 s, 2026-12-06)
-                    ons_[0] = st + 0.01
+                if ons_:          # never an EMPTY card: the first word is up ON the card's first frame (2026-12-15: it was only pulled when >0.12 s late,
+                    ons_[0] = st - 0.02          # so 1-3 blank yellow frames opened 25 of 28 explainers' cards; the tween now sits before the clip starts)
                 body_, q_, g_, inhl_ = "", 0, 0, False
                 for w_ in toks_:
                     if w_ == "|":
@@ -413,17 +684,18 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
                         if q_ == 0:
                             nall_ = sum(len(x_.strip("*")) for x_ in toks_ if x_ != "|")
                             tfr_ = min(TYPEFR / 30, max(1 / 30, (en - 0.25 - max(st, ons_[0] - 0.012)) / max(1, nall_)))
-                            tch_ = [max(st, ons_[0] - 0.012)]
+                            tch_ = [st - 0.02]          # 2026-12-15: the first character is on the card's first frame
                         body_ += f'<span class="wcw" id="wcw{i}_{q_}" style="opacity:1">' + "".join(f'<span class="wch" id="wch{i}_{q_}_{c_}">{ch_}</span>' for c_, ch_ in enumerate(chs_)) + "</span> "
                         for c_ in range(len(chs_)):
                             tc_ = min(en - 0.05, tch_[0])
+                            tch_[0] = max(tch_[0], st)
                             tch_[0] += tfr_
                             tl.append(f'tl.fromTo("#wch{i}_{q_}_{c_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {tc_:.3f});')
                             sfx.append((round(tc_, 3), "mg_tick", 0.09))
                         WTYPE[0] = True
                     else:
                         body_ += f'<span class="wcw" id="wcw{i}_{q_}">{w_.strip("*")}</span> '
-                        tl.append(f'tl.fromTo("#wcw{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {max(st, ons_[q_] - 0.012):.3f});')
+                        tl.append(f'tl.fromTo("#wcw{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {(st - 0.02) if q_ == 0 else max(st, ons_[q_] - 0.012):.3f});')
                     if w_.endswith("*") and inhl_ and (len(w_) > 1 or not w_.startswith("*")):
                         body_ = body_.rstrip() + "</span> "
                         inhl_ = False
@@ -482,7 +754,7 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
         sfx += [(tf_, "slap", 0.38), (tf_ + 0.12, "pop", 0.72)]
     if "hit" in fl and IMPACTS:          # a person's introduction (one group photo cropped to each person on the name: same photo, z1.8 + x%)
         sfx += [(st, "impact2", 1.2), (st, "boomshort", 1.0)]
-    if "wflash" in fl and i > 0:          # CHAPTER WHITE FLASH (Business Bulls x2, ~10 frames, WITHOUT their glitch, which Tal rejected): up over the last 2 frames of the old shot, pure white 3 frames, fades over 5
+    if "wflash" in fl and i > 0 and False:          # 2026-12-15: no white flash (Tal 2026-12-05 "the white smear transitions"; audit: read as glitches)          # CHAPTER WHITE FLASH (Business Bulls x2, ~10 frames, WITHOUT their glitch, which Tal rejected): up over the last 2 frames of the old shot, pure white 3 frames, fades over 5
         h.append(f'      <div id="wx{i}" class="clip" data-start="{st - 0.07:.2f}" data-duration="0.37" data-track-index="7"><div class="solid" id="wxs{i}" style="background:#fff;opacity:0"></div></div>')
         tl.append(f'tl.fromTo("#wxs{i}", {{opacity:0}}, {{opacity:1, duration:0.06, ease:"none"}}, {st - 0.07:.2f}); tl.to("#wxs{i}", {{opacity:0, duration:0.17, ease:"power1.in"}}, {st + 0.10:.2f});')
         sfx.append((st - 0.30, "whoosh", 0.57))
@@ -507,18 +779,13 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
         HBSPAN.append((st, st + stay_hb))
     if i > 0 and seg != "end":
         if "whip" in fl:                                  # a whip already has its whoosh: add a quick flash
-            h.append(f'      <div id="wf{i}" class="clip" data-start="{st:.2f}" data-duration="0.20" data-track-index="7"><div class="solid" id="wfs{i}" style="background:#fff"></div></div>')
-            tl.append(f'tl.fromTo("#wfs{i}", {{opacity:0.10}}, {{opacity:0, duration:0.16, ease:"power2.out"}}, {st:.2f});')
+            pass          # 2026-12-15: the whip's white veil is gone (a hard cut + its scale pop and whoosh)
         elif "tint" not in fl and "cine" not in fl:        # every other cut clicks
             pass                                           # house model: no click on an ordinary cut (LESSONS 125)
-    if "bigflash" in fl:
-        h.append(f'      <div id="fz{i}" class="clip" data-start="{st:.2f}" data-duration="0.34" data-track-index="7"><div class="solid" id="fzs{i}" style="background:#fff"></div></div>')
-        tl.append(f'tl.fromTo("#fzs{i}", {{opacity:1}}, {{opacity:0, duration:0.30, ease:"power2.out"}}, {st:.2f});')
+    if "bigflash" in fl:          # 2026-12-15: sound only, the white frame is gone
         sfx.append((st - 0.02, "boomshort", 1.0))
-    if "flash" in fl:
-        h.append(f'      <div id="fz{i}" class="clip" data-start="{st:.2f}" data-duration="0.30" data-track-index="7"><div class="solid" id="fzs{i}" style="background:#fff"></div></div>')
+    if "flash" in fl:          # 2026-12-15: sound only, the white frame is gone
         sfx.append((st - 0.08, "whoosh", 0.57))          # Sheikh Musa reel: every flash/whip transition has its whoosh
-        tl.append(f'tl.fromTo("#fzs{i}", {{opacity:0.9}}, {{opacity:0, duration:0.24, ease:"power2.out"}}, {st:.2f});')
     if "pop1" in fl:          # a cut-out pop-in landing 3 frames into the shot (Tal's Arno & Mubin pop, 2026-12-05)
         sfx.append((st + 0.10, "pop", 0.72))
     if "thud0" in fl:
@@ -736,7 +1003,7 @@ HOOK_FS = min([140] + [_wfs(re.sub(r"[,.;:!?]+$", "", x_)) for x_ in _hook])
 PULLED = set()
 if CAPLOOK == "rolefont":          # a blank light card that cuts in before its first word sat EMPTY (Shared Gold) - pull that word to the card's first frame,
     for i_, c_ in enumerate(caps):          # but ONLY if no caption is already on screen there (Victor: "he says," printed over "sold OxyContin,")
-        wcp_ = next((w_ for w_ in WCARDS if w_[4] and not w_[3] and w_[0] < c_[0] - 0.12 and c_[0] - w_[0] <= 0.9), None)
+        wcp_ = next((w_ for w_ in WCARDS if w_[4] and not w_[3] and w_[0] < c_[0] - 0.001 and c_[0] - w_[0] <= 0.9), None)          # 2026-12-15: ANY lateness (was > 0.12 s: 1-3 blank frames)
         if not wcp_:
             continue
         if i_ > 0:
@@ -747,7 +1014,7 @@ if CAPLOOK == "rolefont":          # a blank light card that cuts in before its 
                 pend_ = min(pend_, wcp_[0])          # a low (bite/face) caption is cut at the card, so the card needs the next word (Victor "my new drug." -> empty card)
             if pa_ >= wcp_[0] - 0.01 or pend_ > wcp_[0] + 0.05:          # the previous phrase starts on the card, or is still up when it cuts in
                 continue
-        c_[0] = wcp_[0] + 0.01
+        c_[0] = wcp_[0]          # 2026-12-15: on the card's own start (+0.01 printed one frame later = 1 blank yellow frame)
         PULLED.add(i_)
 for i, (a, txt, seg, key, *_tw) in enumerate(caps):
     nxt = caps[i + 1][0] if i + 1 < len(caps) else VOICE_END
@@ -811,13 +1078,15 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
         else:
             em_ = sum((len(re.sub(r"&[#a-z0-9]+;", "x", w)) * (0.5 * 1.9 if _serif(w, kw) else 0.7)) + 0.28 for w, kw in toks_)
             fs2_ = min(TWOFONT_FS, int(960 / max(1, em_)))
+        ytf_ = _capslot(a, b, ytf_, fs2_, em_ * fs2_, f"caption c{i} '{re.sub(r'<[^>]+>|&[#a-z0-9]+;', '', ' '.join(w for w, _k in toks_))[:30]}'")          # 2026-12-15: never on a face (Tal 2026-12-13 "always")
+        CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a - 0.02, f"c{i}"))
         sp_ = ""
         for q_, (w, kw) in enumerate(toks_):
-            tw_ = a if (pulled_ and q_ == 0) else min(max(a, tws_[min(q_, len(tws_) - 1)]), max(a, b - 0.08))
+            tw_ = (a - 0.02) if q_ == 0 else min(max(a, tws_[min(q_, len(tws_) - 1)]), max(a, b - 0.08))          # 2026-12-15: the first word is ON with the clip
             sf_ = _serif(w, kw)          # numbers always; twofont: a starred word only when it is a Name (capitalised) - "*20 million views" keeps MILLION VIEWS in caps
             sp_ += f'<span class="tfw{" tfs" if sf_ else ""}" id="ow{i}_{q_}">{w}</span> '
             if rf_ and not CAPBLUR:
-                tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {max(a, tw_ - 0.012):.3f});')
+                tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {tw_ if q_ == 0 else max(a, tw_ - 0.012):.3f});')
             else:
                 JSDEF.add("blur")
                 tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0, filter:"blur(3px)"}}, {{opacity:1, filter:"blur(0px)", duration:0.1, ease:_tfE}}, {tw_:.3f});')
@@ -856,16 +1125,17 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
                 continue
             sp_ = ""
             for w in ws:
-                tw_ = a if (pulled_ and q_ == 0) else min(max(a, tws_[min(q_, len(tws_) - 1)]), max(a, b - 0.08))
+                tw_ = (a - 0.02) if q_ == 0 else min(max(a, tws_[min(q_, len(tws_) - 1)]), max(a, b - 0.08))          # 2026-12-15: the first word is ON with the clip
                 sp_ += f'<span class="ow" id="ow{i}_{q_}">{w}</span> '
                 if CAPBLUR:
                     JSDEF.add("blur")
                     tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.13, ease:_obE}}, {tw_:.3f}); tl.fromTo("#ow{i}_{q_}", {{filter:"blur(6px)"}}, {{filter:"blur(0px)", duration:0.13, ease:"none"}}, {tw_:.3f});')
                 else:
-                    tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {max(a, tw_ - 0.012):.3f});')
+                    tl.append(f'tl.fromTo("#ow{i}_{q_}", {{opacity:0}}, {{opacity:1, duration:0.001, ease:"none"}}, {tw_ if q_ == 0 else max(a, tw_ - 0.012):.3f});')
                 q_ += 1
             lines_.append(f'<div class="obl{" obk" if fs > OB_FS1 else ""}" style="font-size:{_fit(ws, fs)}px">{sp_.strip()}</div>')
         _oy = OB_Y_ON if (seg in getattr(S, "ON", {})) else OB_Y          # Deploy: y 0.47 on B-roll, 0.69 over a talking face
+        CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a - 0.02, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5"><div class="obw{dk_}{" obx" if OB_BOX and not dk_ else ""}" style="top:{_oy}px">{"".join(lines_)}</div></div>')
         continue
     if LOOK == "deploy":          # HOUSE look (Tal's Oasis + Yahunda, 2026-11-23): small white sentence line cut on; the starred key word
@@ -924,12 +1194,14 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
             _pl = re.sub(r"</?span[^>]*>", "", txt)
             body_ = f'<div class="capx dp" style="top:{_captop(a)}px;{f"font-size:{_arno_fs(_pl)}px" if CAPLOOK == "arno" else ""}">{_pl}</div>'
         cbx_ = " cb" if (CAPBOX or "capbox" in sh_[5].split()) else ""          # 2026-12-05 audit: CAPBOX = True (or a shot flagged capbox) puts a dark box behind the block (Deploy #1A1514 on busy shots)
+        CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip{cbx_}" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5">{body_}</div>')
         if cbx_:
             CBOXUSED[0] = True
         if STORYOUT and STORYOUT[-1][0] == i:          # the dim and the line fade out over their last 0.2 s: switched off, the picture jumped bright one frame before the cut (Yossi 9.23 s, Al Samawi 12.05 s, 2026-11-25)
             tl.append(f'tl.to(["#kd{i}", "#kb{i}"], {{opacity:0, duration:0.2, ease:"power1.in"}}, {max(a, b - 0.22):.2f});')
     else:
+        CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5"><div class="capx{" dk" if dark else ""}" style="top:{y_}px" id="ct{i}">{txt}</div></div>')
         tl.append(f'tl.fromTo("#ct{i}", {{opacity:0, y:18, scale:0.82}}, {{opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}}, {a:.2f});')
     if key and LOOK != "deploy":
@@ -941,6 +1213,129 @@ for seg, g in SEQ:
         nch_ = len(re.sub(r"&[#a-z0-9]+;", "x", WHO[seg]))
         wfit_ = f' style="font-size:{max(14, int(26 * 1000 / (nch_ * 24 + 32)))}px;white-space:nowrap"' if nch_ * 24 + 32 > 1000 else ""
         h.append(f'      <div id="who_{seg}" class="clip" data-start="{T[seg][0]:.2f}" data-duration="{T[seg][1] - T[seg][0]:.2f}" data-track-index="6"><div class="who" style="top:{1600 if tall_at(T[seg][0] + 0.3) else 1580}px"><span{wfit_}>{WHO[seg]}</span></div></div>')
+# ---- 2026-12-15: caption-slot counters stay off faces too ----
+for i_, a_, b_, y0_, fs_, w_ in CQPOS:
+    y_ = _capslot(a_, b_, y0_, fs_ * 1.35, min(1000, w_ * 1.35), f"counter cq{i_}")
+    h = [x_.replace(f"__CQTOP{i_}__", str(y_)) for x_ in h]
+# ---- 2026-12-15 CARD GUARD: no frame of a word card without words on it (25 of 28 explainers opened cards on 1-3 blank yellow
+# frames; Spielberg 30.80 sat empty 0.15 s mid-card). Checked frame by frame on the PRINTED clip times, the way the renderer sees them.
+_TXT = [[cs_, cs_ + cd_, fw_, id_] for cs_, cd_, fw_, id_ in CAPREC] + [[a_, b_, a_, None] for a_, b_ in CQSPAN + HBSPAN]
+def _blank(ps_, pd_):
+    return [round(k_ / 30, 3) for k_ in range(int(ps_ * 30) - 1, int((ps_ + pd_) * 30) + 2)
+            if ps_ <= k_ / 30 + 1e-6 and k_ / 30 < ps_ + pd_ - 1e-6 and not any(a_ <= k_ / 30 + 1e-6 and k_ / 30 < b_ - 1e-6 and fw_ <= k_ / 30 + 1e-6 for a_, b_, fw_, _i in _TXT)]
+for wst_, wen_, wcol_, has_, light_ in WCARDS:
+    if has_:
+        continue          # a card with its own text: its first word is on from the card's first frame (built that way above)
+    ps_, pd_ = round(wst_, 2), round(wen_ - wst_, 2)
+    blank_ = _blank(ps_, pd_)
+    for t_ in list(blank_):          # auto-fix a short hole (<= 4 frames) right after a caption on this card: that caption holds on
+        if t_ not in _blank(ps_, pd_):
+            continue
+        prv_ = max((x_ for x_ in _TXT if x_[3] and x_[1] <= t_ + 1e-6 and t_ - x_[1] <= 0.14 and x_[0] < t_), key=lambda x_: x_[1], default=None)
+        if not prv_:
+            continue
+        nxt_ = min([x_[0] for x_ in _TXT if x_[0] > t_ - 1e-6] + [ps_ + pd_])
+        if nxt_ - prv_[1] > 0.15:
+            continue
+        new_d = round(nxt_ - prv_[0], 2)
+        h = [re.sub(r'(<div id="' + prv_[3] + r'" class="clip[^"]*" data-start="[\d.]+" data-duration=")[\d.]+"', lambda m_: m_.group(1) + f'{new_d:.2f}"', x_, count=1) for x_ in h]
+        GATE_NOTE.append(f"card      {wcol_} card at {ps_:.2f}: {prv_[3]} held {nxt_ - prv_[1]:.2f}s longer so the card never shows empty at {t_:.2f}")
+        prv_[1] = prv_[0] + new_d
+    blank_ = _blank(ps_, pd_)
+    if blank_:
+        GATE_ERR.append(f"CARD     the {wcol_} card at {ps_:.2f}-{ps_ + pd_:.2f} has {len(blank_)} frame(s) with no words on it (t {blank_[:6]}{' ...' if len(blank_) > 6 else ''}): an empty screen. Give it text (wcard:COLOUR:Words) or move it onto speech")
+# ---- 2026-12-15 TEXT-ON-TEXT GUARD (Mashaly V1: the name label "DR. MOHAMED MASHALY" at y 1580 sat on the low-slot captions at
+# 1600 for 5 s; only hyperframes' layout warnings saw it, at render time). Every text element in the finished clip list gets a box
+# (from its printed top / font size / text length) and its printed time; any two that share time (> 1 frame) AND space are refused.
+def _txtlen(s_):
+    return len(re.sub(r"&[#a-z0-9]+;", "x", re.sub(r"<[^>]+>", "", s_)).strip())
+def _textboxes(items):
+    out = []
+    for x_ in items:
+        m_ = re.match(r'\s*<div id="([^"]+)" class="clip[^"]*" data-start="([\d.]+)" data-duration="([\d.]+)"[^>]*>(.*)$', x_, re.S)
+        if not m_:
+            continue
+        id_, s0_, d0_, body_ = m_.group(1), float(m_.group(2)), float(m_.group(3)), m_.group(4)
+        top_ = re.search(r"top:(-?\d+)px", body_)
+        top_ = int(top_.group(1)) if top_ else None
+        fsm_ = re.search(r"font-size:(\d+)px", body_)
+        fs_ = int(fsm_.group(1)) if fsm_ else None
+        n_ = _txtlen(body_)
+        box_ = None
+        if 'class="tfl' in body_:          # rolefont/twofont caption: centred on top
+            f_ = fs_ or ROLEFONT_FS
+            w_ = min(1000, n_ * f_ * 0.52)
+            box_ = (540 - w_ / 2, top_ - 0.65 * f_, 540 + w_ / 2, top_ + 0.65 * f_)
+        elif 'class="obw' in body_:
+            f_ = OB_FS2
+            nl_ = body_.count('class="obl')
+            w_ = min(1000, n_ / max(1, nl_) * f_ * 0.55)
+            box_ = (540 - w_ / 2, top_ - nl_ * f_ * 0.6, 540 + w_ / 2, top_ + nl_ * f_ * 0.6)
+        elif 'class="who"' in body_:
+            w_ = min(1080, n_ * 24 + 32)
+            box_ = (540 - w_ / 2, top_ - 10, 540 + w_ / 2, top_ + 36)
+        elif 'class="credit' in body_:
+            if LOOK == "deploy":
+                box_ = (40, 1920 - 120 - 34, 40 + n_ * 18 * 0.85 + 20, 1920 - 120)
+            else:
+                t2_ = 340 if "lowc" in body_ else 178
+                box_ = (44, t2_, 44 + n_ * 20 * 0.85 + 20, t2_ + 36)
+        elif 'class="cqw' in body_:
+            f_ = (fs_ or 80) * 1.35
+            w_ = min(1000, n_ * f_ * 0.55)
+            box_ = (540 - w_ / 2, top_ - 0.62 * f_, 540 + w_ / 2, top_ + 0.62 * f_)
+        elif 'class="wct' in body_:
+            f_ = fs_ or WCARD_FS
+            nl_ = body_.count("<br />") + 1
+            box_ = (70, 960 - nl_ * f_ * 0.63, 1010, 960 + nl_ * f_ * 0.63)
+        elif 'class="tw' in body_ and top_ is not None:
+            f_ = fs_ or 230
+            nl_ = body_.count("<br />") + 1
+            box_ = (60, top_, 1020, top_ + 78 + nl_ * f_)
+        elif 'class="tagchip"' in body_:
+            box_ = (70, 240, 70 + n_ * 34 + 48, 316)
+        elif 'class="bignum"' in body_:
+            box_ = (60, 640, 1020, 640 + (fs_ or 230))
+        elif 'class="hbwrap"' in body_:
+            nl_ = body_.count("<br />") + 1
+            box_ = (70, 1200, 1010, 1200 + 46 + nl_ * 70 + 42)
+        elif 'class="capx' in body_ and top_ is not None:          # deploy / house captions (+ a big Anton word, its own top)
+            cs_ = re.search(r'class="capx[^"]*"[^>]*style="([^"]*)"', body_)
+            cf_ = re.search(r"font-size:(\d+)px", cs_.group(1)) if cs_ else None
+            ct_ = re.search(r"top:(-?\d+)px", cs_.group(1)) if cs_ else None
+            top_ = int(ct_.group(1)) if ct_ else top_
+            f_ = int(cf_.group(1)) if cf_ else (80 if " dp" in body_ else 72)
+            n_ = _txtlen(re.sub(r'<div class="kwd".*?</div>', "", body_))
+            box_ = (60, top_, 1020, top_ + f_ * 1.1)
+            k_ = re.search(r'class="kwd"[^>]*font-size:(\d+)px;top:(\d+)px', body_)
+            if k_:
+                out.append((id_ + ":big", s0_, s0_ + d0_, (0, int(k_.group(2)), 1080, int(k_.group(2)) + int(k_.group(1)) * 0.9)))
+        elif 'class="kwd"' in body_:
+            k_ = re.search(r'font-size:(\d+)px;top:(\d+)px', body_)
+            if k_:
+                box_ = (0, int(k_.group(2)), 1080, int(k_.group(2)) + int(k_.group(1)) * 0.9)
+        if box_ and n_:
+            out.append((id_, s0_, s0_ + d0_, box_))
+    return out
+_TB = _textboxes(h) + [("logo", 0.0, DUR, (722, 88, 1040, 168))]          # the wordmark measured on a frame: 88-~165 px
+_TB.sort(key=lambda b: b[1])
+_seen = set()
+for p_ in range(len(_TB)):
+    for q_ in range(p_ + 1, len(_TB)):
+        A_, B_ = _TB[p_], _TB[q_]
+        if B_[1] >= A_[2] - 0.034:
+            if A_[0] != "logo":
+                break
+            continue
+        if min(A_[2], B_[2]) - max(A_[1], B_[1]) <= 0.034 or A_[0].split(":")[0] == B_[0].split(":")[0]:
+            continue          # no time together, or the two lines of ONE caption block (small line + its big word, stacked by design)
+        a_, b_ = A_[3], B_[3]
+        if a_[0] < b_[2] - 4 and b_[0] < a_[2] - 4 and a_[1] < b_[3] - 4 and b_[1] < a_[3] - 4:
+            k_ = (A_[0].split(":")[0], B_[0].split(":")[0])
+            if k_ in _seen:
+                continue
+            _seen.add(k_)
+            GATE_ERR.append(f"OVERLAP  text {A_[0]} ({A_[1]:.2f}-{A_[2]:.2f}, y {a_[1]:.0f}-{a_[3]:.0f}) and {B_[0]} ({B_[1]:.2f}-{B_[2]:.2f}, y {b_[1]:.0f}-{b_[3]:.0f}) are on screen together in the same place. Move one (WHO chip / ROLEFONT_LOW / caption slot) or shorten it")
 sfx = sorted(set((round(max(0, t), 2), n, d) for t, n, d in sfx))
 h.append(f'      <audio id="music" data-start="0" data-duration="{DUR}" data-track-index="80" src="sfx/music_lo.wav"></audio>')
 h.append(f'      <audio id="vo" data-start="0" data-duration="{VOICE_END:.2f}" data-track-index="10" src="voice.wav"></audio>')
@@ -1103,8 +1498,23 @@ html = f'''<!doctype html>
 '''
 if GOLD.upper() != "#FACC27":          # every hard-coded house gold (captions, chips, numbers, base.css) takes the story's gold
     html = re.sub("#FACC27", GOLD, html, flags=re.I).replace("rgba(250,204,39,", "rgba(%d,%d,%d," % tuple(int(GOLD[i:i + 2], 16) for i in (1, 3, 5)))
+# ---- 2026-12-15 GLITCH GATE verdict: nothing is written unless every check passed ----
+import hashlib as _hl
+json.dump({"shotgeo": {str(k_): v_ for k_, v_ in SHOTGEO.items()}, "capslots": CAPDBG}, open("_facegate.json", "w", encoding="utf-8"))          # for facesheet.py          # written on a refusal too, so the refused captions can be looked at
+print(f"GLITCH GATE {GATE_VERSION}: {len(GATE_ERR)} refused, {len(GATE_NOTE)} notes")
+for n_ in GATE_NOTE:
+    print("  NOTE   ", n_)
+for e_ in GATE_ERR:
+    print("  REFUSED", e_)
+if GATE_ERR:
+    open("_GATE-REFUSED.txt", "w", encoding="utf-8").write(f"engine {GATE_VERSION}: index.html NOT written\n" + "\n".join(GATE_ERR) + "\n")
+    sys.exit(f"engine: GLITCH GATE refused {len(GATE_ERR)} problem(s); index.html was NOT written (the REFUSED lines above say what to change)")
+if os.path.exists("_GATE-REFUSED.txt"):
+    os.remove("_GATE-REFUSED.txt")
 open("index.html", "w", encoding="utf-8", newline="").write(html)
-json.dump({"T": T, "shots": shots, "caps": caps, "DUR": DUR}, open("timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+_gate = {"version": GATE_VERSION, "story_sha1": _hl.sha1(open(STORYFILE, "rb").read()).hexdigest(), "index_sha1": _hl.sha1(html.encode("utf-8")).hexdigest(),
+         "media_in": {str(q_): MEDIA[q_]["ms"] for q_ in MEDIA}, "notes": GATE_NOTE}
+json.dump({"T": T, "shots": shots, "caps": caps, "DUR": DUR, "gate": _gate}, open("timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 gaps = [round(T[SEQ[i + 1][0]][0] - T[SEQ[i][0]][1], 2) for i in range(len(SEQ) - 1)]
 print(f"{DUR}s total, voice ends {VOICE_END:.2f}; {len(shots)} shots = {round(len(shots) / DUR * 60)} a minute; shortest shot {min(s[1] - s[0] for s in shots):.2f}s; {len(caps)} captions; longest pause {max(gaps)}s")
 for s in shots:

@@ -1,5 +1,11 @@
 #!/usr/bin/env node
-// TAL'S OUTRO, ready to join onto a video.
+// TAL'S OUTRO, ready to join onto a video.  (make-outro.mjs, 2026-12-15: NO JUDDER)
+//
+// 2026-12-15 (AUDIT-2026-12-15 item 4): his file is 25 fps motion inside a 30 fps container (a repeated frame every 6th). The
+// 12-06 hand rebuild (outro-efafcbe042.mp4) still had a frozen frame at 0.60 s, and make-outro.mjs itself would rebuild the
+// JUDDERING version from scratch on --force or a new source. Here the repeats are dropped (mpdecimate), the 25 unique frames a
+// second are put back on their own clock, and motion-interpolated to 30 fps (minterpolate mci): 30 different frames a second.
+// Cached as outro2-<key>.mp4 next to the old one (the old make-outro.mjs only ever deletes outro-*.mp4, so the two never clash).
 //
 //   node scripts/make-outro.mjs [--force]   -> prints the path of the joinable outro, or nothing (exit 3) if none
 //
@@ -24,9 +30,9 @@ if (!src) process.exit(3);
 // Tal, 2026-11-26: "new rule, the ending screens should only be one second." His 5 s file is cut to its FIRST second: the gold
 // flash and the logo landing (clear from 0.6 s). The length is part of the cache key, so the old 5 s copy is never reused.
 const SECONDS = 1.0;
-const key = createHash("sha1").update(readFileSync(src)).update(`len=${SECONDS}`).digest("hex").slice(0, 10);
+const key = createHash("sha1").update(readFileSync(src)).update(`len=${SECONDS}|interp=mci-v1`).digest("hex").slice(0, 10);
 const DIR = join(ROOT, "projects/_brand");
-const out = join(DIR, `outro-${key}.mp4`);
+const out = join(DIR, `outro2-${key}.mp4`);
 if (existsSync(out) && statSync(out).size > 0 && !process.argv.includes("--force")) { console.log(out); process.exit(0); }
 
 mkdirSync(DIR, { recursive: true });
@@ -38,7 +44,8 @@ const hdr = /arib-std-b67|smpte2084/.test(execFileSync("ffprobe", ["-v", "error"
 // a landscape file to 9:16 would cut its logo; it sits whole on black instead. Range + colour fields are tagged in
 // the graph (ffmpeg 9 writes the range only with all four set - stamp-logo.py, 2026-10-21).
 const tone = hdr ? "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv," : "";
-const vf = `${tone}scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos:out_range=tv,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,` +
+const DEJUDDER = "mpdecimate=hi=64*2:lo=64*1:frac=0.33,setpts=N/25/TB,fps=25,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,";
+const vf = `${DEJUDDER}${tone}scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos:out_range=tv,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,` +
   "fps=30,setsar=1,format=yuv420p,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709";
 execFileSync("ffmpeg", ["-v", "error", "-y", "-i", src,
   ...(hasAudio ? [] : ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]),
@@ -46,5 +53,5 @@ execFileSync("ffmpeg", ["-v", "error", "-y", "-i", src,
   "-t", String(SECONDS), "-af", `afade=t=out:st=${SECONDS - 0.15}:d=0.15`,
   "-vf", vf, "-c:v", "libx264", "-crf", "15", "-preset", "medium", "-color_range", "tv",
   "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]);
-for (const f of readdirSync(DIR)) if (/^outro-[0-9a-f]+\.mp4$/.test(f) && join(DIR, f) !== out) rmSync(join(DIR, f));
+for (const f of readdirSync(DIR)) if (/^outro2-[0-9a-f]+\.mp4$/.test(f) && join(DIR, f) !== out) rmSync(join(DIR, f));
 console.log(out);

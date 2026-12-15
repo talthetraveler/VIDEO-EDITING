@@ -2,6 +2,10 @@
 # renderq2.sh <project v1 dir> [...]: render ALREADY-BUILT stories one at a time (no prep, no engine re-run - several stories fix
 # their words.json by hand), then outro, blackcheck, glitchcheck, loudnorm -14 / TP -1.5 / 48 kHz, phone copy, frame sheet and
 # the finished-audio read-back. Waits while another hyperframes render is running. Main session, 2026-12-05.
+# renderq2.sh (2026-12-15, ENGINE-FIX-2026-12-15.md): (1) renders ONLY a folder whose index.html was written by engine.py
+# and passed its GLITCH GATE (timeline.json "gate" stamp, with story.py and index.html unchanged since); (2) the outro is
+# append-outro.sh (no judder, no audio drop at the join); (3) blackcheck.sh also fails a NEAR-black stretch >= 0.5 s.
+# A failed check still stops the video: no "<name> V1.mp4" is made (the 2026-12-06 runner shipped Hedy past a failed blackcheck).
 HFBIN=/c/Users/taldo/AppData/Local/npm-cache/_npx/8b1d39f893cfde56/node_modules/hyperframes/bin/hyperframes.mjs   # 0.8.133 DIRECT: npx render hung 3x with an empty log (2026-12-05/06; npx cache lock when another npx runs)
 K="$(cd "$(dirname "$0")" && pwd)"
 export PYTHONUTF8=1 TEMP=C:/Users/taldo/AppData/Local/Temp/hfq TMP=C:/Users/taldo/AppData/Local/Temp/hfq
@@ -11,6 +15,11 @@ for d in "$@"; do
   cd "$d" || continue
   name=$(basename "$(dirname "$d")" | sed 's/^ai-story-//')
   echo "== $name $(date +%H:%M)"
+  python -c "
+import json,hashlib,sys
+g=json.load(open('timeline.json',encoding='utf-8')).get('gate') or {}
+ok=g.get('version','').startswith('2026-12-15') and g.get('story_sha1')==hashlib.sha1(open('story.py','rb').read()).hexdigest() and g.get('index_sha1')==hashlib.sha1(open('index.html','rb').read()).hexdigest()
+sys.exit(0 if ok else 1)" || { echo "SKIP $name: index.html was not built (or was changed after) engine.py's GLITCH GATE - run engine.py first"; echo "$(date '+%F %T') SKIPPED $d: no glitch-gate stamp" >> "$K/_renderfailed.log"; continue; }
   node "$K/jscheck.mjs" index.html || { echo "SKIP $name: timeline script"; continue; }
   # HyperFrames' own gate (Tal 2026-12-06 "you should be using hyperframes to do this"): lint + runtime + layout + WCAG contrast.
   timeout 900 node "$HFBIN" check . --samples 24 --timeout 120000 --json > _hfcheck.json 2>/dev/null
