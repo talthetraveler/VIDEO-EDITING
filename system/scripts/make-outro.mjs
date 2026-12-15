@@ -29,7 +29,7 @@ if (!src) process.exit(3);
 
 // Tal, 2026-11-26: "new rule, the ending screens should only be one second." His 5 s file is cut to its FIRST second: the gold
 // flash and the logo landing (clear from 0.6 s). The length is part of the cache key, so the old 5 s copy is never reused.
-const SECONDS = 1.0;
+const SECONDS = 1.8;          // Tal 2026-12-15 (Sapir V4): "for more stories ... a 1 second ... a glitch. It's way too fast." -> 1.8 s, joined by a 0.35 s cross-fade in append-outro.sh
 const key = createHash("sha1").update(readFileSync(src)).update(`len=${SECONDS}|interp=mci-v1`).digest("hex").slice(0, 10);
 const DIR = join(ROOT, "projects/_brand");
 const out = join(DIR, `outro2-${key}.mp4`);
