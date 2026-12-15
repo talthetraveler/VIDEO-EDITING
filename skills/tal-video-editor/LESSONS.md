@@ -5819,3 +5819,8 @@ tighten.py on his voice unless he asks; his natural pauses are part of sounding 
   ai-story-kit/faith-symbols/ (star_david.png, crescent.png - his images; cross.png made to match). Never on a face or text.
 - *"For more stories ... 1 second ... a glitch. It's way too fast."* The outro's white flash on a hard cut read as a glitch: outro is
   now 1.8 s with a 0.35 s cross-fade (append-outro.sh, make-outro.mjs); hold the last picture ~0.8-1.0 s, ease the music out.
+
+## 2026-12-15 - No magnifying-glass loupe on a face (Sapir V3 Vox preview)
+The archive-lighttable insert put a loupe circle over Dr. Sapir's eyes. Tal sent the frame: *"I don't like this animation."* It also
+broke "nothing covers a face". **Rule:** archive portraits get a clean print + gentle push-in; loupes, rings, stamps and highlights
+never sit on a face.
