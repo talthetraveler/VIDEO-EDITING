@@ -5853,3 +5853,16 @@ right"* - base.css .wordmark now 74% (16/28/28 px, left 805, right edge kept); e
   the stream's top is bright sky, white alone did not read.
 - **Videos Tal uploads himself (druze.mov, nazareth.mov, Good news V1/V2) may not be ours**: no spec, no project. Check the repo
   and A: by clip names before promising a revision; say plainly when the edit was made elsewhere.
+
+## 2026-12-15 - Replacing the glitched AI videos on Frame.io
+- Tal: "fix all the notes, and then replace it in the frame IO ... take out the other ones. There shouldn't be any ones in the
+  frame IO that have comments." A fixed version is uploaded INTO THE SAME FOLDER as the old one (ai videos, SCHEDULED FOR TRIALS,
+  NEEDS TO BE POSTED), the next version number in its Frame.io name, verified, and only then the old file is deleted. Copies in
+  POSTED stay (already published, no comments).
+- **The 0.35 s xfade outro (12-15d) made every render yuv444p** (High 4:4:4 - many phones and Instagram will not play it). The
+  delivery QA gate caught it (pix_fmt hard fail). append-outro.sh now forces -pix_fmt yuv420p. Any kit render from 12-15d to
+  12-15e needs a yuv420p delivery copy before upload. True peak was also -0.9 dBTP: delivery copies are limited to <= -1.5.
+- Run the delivery QA gate on AI renders too: the kit's own checks (glitchcheck, framescan, audioscan) do not look at pix_fmt or
+  true peak.
+- A tall window cannot fix a face the SOURCE crop already cut (Al Samawi b5: the 404x720 crop clips his head). Re-crop from the
+  wide original, or play the line over another picture (the rescuers who "said yes").

@@ -46,3 +46,14 @@ tall-window use, open doubts, Montana content notes not acted on.
 - The A: drive is mounted again: projects whose sources live on A: can be rebuilt now (Dalia Ziada, Irena Sendler, Parastoo,
   Imam Abubakar, Levi Marhabi) and close-ups can be re-cropped wider from the A: originals where that beats a window.
 - glitchcheck now tolerates planned cuts within 1 frame.
+
+## UPDATE 12-15d (wave 3 - the last 20 titles still glitched on Frame.io)
+- Tal 12-15: "fix all the notes, and then replace it in the frame IO ... there shouldn't be any ones in the frame IO that have
+  comments". Every story in this wave gets uploaded over its old Frame.io file once it renders clean, so it must be glitch-free.
+- Counters must never show 0 or a wrong number on their first frame (audit item 9): start the roll near the target or hold the
+  final value. Number cards on near-black need a real picture behind them.
+- Montana's voice notes ("should be your voice") are acted on in this wave where named in the story's brief line: re-voice with
+  Tal's voice A (VOICE 3s5Mlp2AkrifV1ZooVYY, STABILITY 0.55, SIMILARITY 0.95, STYLE 0, SPEED 1.0, no tighten.py) and write full
+  sentences, not fragments (Tal: "it needs to make full sentences").
+- Old-style white-flash photo transitions are out: hard cuts or the pop-in.
+- All renders now come out yuv420p (append-outro.sh fixed 12-15e); nothing to do in story.py.
