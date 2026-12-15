@@ -40,7 +40,7 @@ sys.exit(0 if ok else 1)" || { echo "SKIP $name: index.html was not built (or wa
   # "<name> V1 FAILED-QA.mp4", written to _QA-FAILED.txt and $K/_renderfailed.log, and gets no phone copy or read-back.
   qafail=""
   bash "$K/blackcheck.sh" final_draft.mp4 > _blackcheck.log 2>&1 || qafail="blackcheck: $(head -3 _blackcheck.log | tr '\n' ' ')"
-  python "$K/glitchcheck.py" . > _glitchcheck.log 2>&1; gc=$?; tail -4 _glitchcheck.log
+  PYTHONPATH="$PWD" python "$K/glitchcheck.py" . > _glitchcheck.log 2>&1; gc=$?; tail -4 _glitchcheck.log          # 2026-12-15: PYTHONPATH so a story.py that imports a helper in its own folder (_retime) loads
   if [ $gc -ne 0 ]; then
     if grep -q "^glitchcheck:" _glitchcheck.log; then qafail="$qafail glitchcheck: $(grep -c 'GLITCH?' _glitchcheck.log) cut(s) not in the plan"
     else echo "  glitchcheck could not run (exit $gc) - UNCHECKED, see _glitchcheck.log; qa-gate.mjs re-runs it before any upload"; fi
