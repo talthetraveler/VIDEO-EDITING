@@ -280,3 +280,161 @@ Test on an old render (Chiune draft.mp4, `outro/chiune_new.mp4`), scanning 68.5-
 - Not run: any render, hyperframes, the full renderq2_next.sh, or qa-gate.mjs. The 28 explainers with no local render were checked
   statically only.
 - Caches live in `ai-story-kit/_cache/` (keyed by path + size + mtime). Delete them to force a re-measure.
+
+## 2026-12-15b: gaps found by the rebuild builders (fixed in the LIVE files)
+
+The `_next` files went live as engine.py, srccuts.py, faces.py, facesheet.py, blackcheck.sh, append-outro.sh, renderq2.sh and
+make-outro.mjs (commit fe05333). These fixes were edited and tested in `engine_wip.py` / `faces_wip.py` / `renderq2_wip.sh`, then
+copied to a temp name in the same folder and `mv`ed over the live file. Every replaced file has a `.bak-2026-12-15b`.
+
+### b1. The face gate covers EVERY caption look and the name label
+Before, only rolefont/twofont captions were placed off faces. Deploy (small line at 1150 + big Anton word at 1262), arno, house
+`capx` and obsession captions sat wherever the look put them. wasi v3 had them on his mouth.
+
+What changed:
+- Each caption block's geometry is read from its own HTML: every line's top, its font size and its text length.
+- The whole block moves to the nearest clear centre (the same search as rolefont: the look's slot, then every 20 px, between the
+  logo and Instagram's UI), and every `top:` inside it shifts by the same amount. `caplow` is honoured: the block prefers to sit
+  under the chin.
+- The WHO name label is checked against the faces under it, and refused if it sits on one.
+- `facesheet.py` now sees every look, so it no longer says "no captions over faces" on a deploy story.
+- faces.py v3: the face box ends at the CHIN LINE (mouth + 0.65 x eye-to-mouth, from the landmarks), not at the detector's loose
+  box. On wasi b0 the loose box ran to 0.85 of the frame height while his chin is at about 0.74, which made every slot look blocked.
+- Test-only switch `GATE_TEST_WRITE_REFUSED=1` writes the refused build, so an outside checker can count what is left.
+
+Control tests. The outside checker is the builder's `capface.py` (copied as `scratchpad/enginefix/tools/capface_wip.py`, using faces v3):
+- wasi v3 copy, live engine: `0 refused`, 22 caption/face hits (the builder counted 18 + the WHO label).
+- wasi v3 copy, new engine: `14 refused`.
+  - 13 captions are refused because the face fills the frame: b0 0-6.9 (HBO close-up, punched in further at 4.97), c22 at 19.0 and c66 at 55.0.
+  - who_b0 is refused because it sits on his chin.
+  - 5 captions moved (c21, c23, c24 from 1194 to 1640; c64, c65 to 1620).
+  - capface on the written-anyway build: the 17 remaining hits are exactly the refused captions and the label. The captions the engine placed have 0 hits.
+  - So wasi v3 cannot reach 0 without a story change. Its b0 picture has no room under the chin in the safe area; the gate now stops it instead of shipping it.
+  - Sheet: `scratchpad/enginefix/wasi_facesheet.jpg`.
+- Planted case (`b/K2_deploy_facefill`, Faiq deploy with the b3 bite at full frame z2.2): `REFUSED FACE` for c18 and c19, plus `REFUSED FACE name label who_b3`, exit 1.
+- Clean deploy story (Faiq): passes, with 5 captions moved off his face to 1480, and capface counts `0 caption/face hits`.
+
+### b2. Saving story.py no longer wipes words.json
+`_voice.stamp` holds three hashes, compared on every run instead of file times:
+- **words** = the bytes of every vo/<seg>.wav, plus BITELANG and BITES_AR. If it changes, words.json is re-transcribed.
+- **mix** = words + SEQ order/gaps + the mix method. If it changes, voice.wav is re-mixed and words.json is KEPT. words.json is
+  per segment, so the mix never affects it.
+- **script** = narration lines L, VOICE, SPEED and ON bite ranges. If it changes while the audio did not, the engine prints a WARNING
+  and keeps both files: the new text is not spoken until voice.py / prep.py re-make vo/<seg>.wav, and that changes "words".
+- No stamp, or an older stamp format: the current words.json is adopted, unless a vo/*.wav is newer than voice.wav. An unreadable
+  stamp is never treated as "changed", because that would wipe hand fixes. This cost one test copy before it was fixed.
+
+Control (`b/V_stamp3`, Faiq copy, GROQ key unset on purpose so nothing reaches the network):
+
+```
+start: words 23a9094a31 voice 4013014b9f
+(a)  first run, no stamp            -> adopted words.json; mix re-done once (round)     words 23a9094a31 (kept)
+(a2) old-format stamp file          -> adopted                                          words 23a9094a31 (kept)
+(b)  PLAN flag edit, story.py newer -> nothing rebuilt                                  words 23a9094a31 (kept)
+(c)  SEQ gap n6 .25 -> .30          -> voice.wav re-mixed (words.json kept)              words 23a9094a31, voice 2e3d080560
+(d)  narration line n6 edited only  -> WARNING ... KEPT (they match the audio)          words 23a9094a31 (kept)
+(e)  vo/n6.wav re-made (new audio)  -> voice.wav rebuilt + words.json re-transcribed    (stops at KeyError GROQ_API_KEY = it tried)
+LIVE engine.py, step (b) on a copy  -> words.json deleted, then KeyError GROQ_API_KEY  (the reported bug, reproduced)
+```
+
+### b3. renderq2.sh names the output after the version folder
+`VER` is taken from the folder name: `.../ai-story-wasi-mohamed/v3` gives `wasi-mohamed V3.mp4`, `V3 (phone).mp4` and `V3 FAILED-QA.mp4`.
+A folder that is not named vN stays V1. The gate-stamp check is untouched. `bash -n` is clean. Naming test:
+
+```
+/x/ai-story-wasi-mohamed/v3     -> "wasi-mohamed V3.mp4" + "wasi-mohamed V3 (phone).mp4"
+/x/ai-story-wasi-mohamed/v3/    -> "wasi-mohamed V3.mp4" + ...
+/x/ai-story-hedy-lamarr/v1      -> "hedy-lamarr V1.mp4"
+/x/explainer-red-sea-resort/v12 -> "explainer-red-sea-resort V12.mp4"
+/x/ai-story-foo/draft           -> "foo V1.mp4"
+```
+
+### b4. voice.wav placement rounded, not truncated (Hayun builder)
+`adelay=int(T*1000)` truncated float error, so a segment due at 32.605 s started at 32604 ms. At a 0-gap join that leaves a 1 ms hole
+mid-word, which is a click. It is now `round()`.
+- Measured: 741 of 90,000 three-decimal start times lose 1 ms with `int()` (1.001 -> 1000, 32.605 -> 32604).
+- The mix stamp carries `mix=adelay-round-v2`, so every folder re-mixes voice.wav once on its next build and keeps its words.json.
+
+### b5. The WHO name label ends with its speaker's shot (Hayun builder)
+The label used to live for the whole segment's speech, so it ran on over the next B-roll. Now it runs from the segment start to the end
+of the last in-sync shot (a `b_*` bite or a VID clip) of the first run of them in that segment. A segment with no in-sync shot (a
+narrator naming someone over their picture) keeps its speech span. The face check, the caption avoidance and the overlap guard all use
+the new span.
+
+Control (Faiq copy, old live build vs new):
+
+```
+who_b0 0.00-7.15  -> 0.00-6.00   (bite shots end 6.00; dangoor.jpg follows)
+who_b3 27.05-31.35 -> 27.05-28.50 (first bite shot ends 28.50; g_ledger.jpg follows)
+who_b4 49.38-56.56 -> 49.38-55.28 (three bite shots end 55.28; g_keys.jpg follows)
+```
+
+### b6. glitchcheck's "1 frame early" planned cuts (Hayun 61.53, 28.83): the render, not the comparison
+The tab3 case is withdrawn: the pink-shirt picture is tab2.mp4 frame 0, the next planned shot. The detector stays as it was (tab3:
+0 cuts, shake residual 5.1 / 4.8 against a threshold of 12; a planted tab3+tab2 join at 2.70 is found at 2.7).
+
+What actually happens:
+- `_eng.log` put the cut at 61.56, which is frame 1846.8 at 30 fps.
+- The render's picture changed at **frame 1846 (61.533)**, seen frame by frame in that draft. That draft has since been rebuilt by
+  the Hayun builder, so this cannot be re-checked now.
+- glitchcheck measured the render correctly. The cut lands one frame before the plan because the boundary is not on the frame grid
+  and the renderer starts the clip on the frame before it. glitchcheck's frame-level stray pass then reads it as a change 1 frame from
+  another change.
+- So glitchcheck's comparison is not off by one; plan times that are not on frames are.
+- The cure is to snap every shot boundary to the 1/30 s grid in the engine and print it so that the renderer's rounding cannot move
+  it. It is not done here: it moves every build by up to 17 ms, and how the renderer rounds `data-start` has to be confirmed with one
+  test render first (renders are not allowed in this pass).
+- Until then, a glitchcheck flag within 1 frame of a planned cut, showing the planned next shot, is the planned cut.
+
+### b7. darkok accepts a big caption word (Buffett n3, Tal's black "$72 BILLION" card)
+- `darkok` with no `title:` / `num:` / `count:` / `check:` / `card:` flag is now decided after the captions are laid out.
+- It passes if a big caption word (the deploy key word / BIGTXT Anton line) is on screen within 2 frames of the shot's first frame and still on at that point.
+- Otherwise it is refused, and the message says when the word arrives.
+
+Control (Buffett copies, `GATE_TEST_NOFACE=1`):
+
+```
+K3a black.jpg "still darkok" as built (word 1.31 s late): REFUSED BLACK ... darkok, but no text is on the near-black picture within 2
+    frames of its start (the big word arrives at 35.34, 1.31s in). Start the shot on the word, or put the word up from the first frame
+K3b same card, the shot starts on the word (-5.42 portrait, then black): NOTE darkok shot 10 n3 black.jpg at 35.33: near-black for
+    2.50s, a big caption word is on it from 35.34 - allowed
+```
+
+So Buffett as built is still refused. Its card sits black for 1.3 s before the number, which is the audit's 34.0-35.4. The rebuild
+should start the black shot on "$72 billion".
+
+### b8. A short whip, and the same photo cut to itself (builders)
+- `whip` / `pan` take at most half the shot. A shot of 0.26 s or less used to make the push-in duration negative; the live build of the planted case had `duration:-0.06`.
+- Every push duration is at least 0.04 s.
+- When the same PHOTO follows itself at the same x and z, with no whip, pan or punch on the second shot, the push-in now carries on
+  from where it stopped instead of jumping back to 1.0. A `NOTE photo` line is printed.
+- A different z on the second shot is still a deliberate punch-in.
+
+Control (`b/L_whip_photo`, Faiq copy: g_door 0.2 s whip, then g_door at the same framing):
+
+```
+live engine.py : duration:-0.06 ; v20 restarts {scale:1.0, x:18} after v19 ended at 1.1 -> a jump back
+new            : no negative duration ; v19 ends {scale:1.1, x:18} -> v20 {scale:1.1, x:18} to {scale:1.2, x:18}
+                 NOTE photo shot 20 n4 g_door.jpg at 37.54: ... push-in carries on (scale 1.1 -> 1.2)
+```
+
+### Swap record (2026-12-15b)
+- Live now: `engine.py` sha1 601b727e, `faces.py` f9c87a4a, `renderq2.sh` f2b17f71.
+- Backups: `engine.py.bak-2026-12-15b`, `faces.py.bak-2026-12-15b`, `renderq2.sh.bak-2026-12-15b`. These were the 05:53 swap, unchanged until this replacement.
+- Each file was written to a temp name in the kit folder, syntax-checked, then `mv`ed over.
+
+Post-swap check with the live files:
+
+| copy | result | words.json |
+|---|---|---|
+| Faiq | 0 refused | kept |
+| L_whip_photo | 0 refused | kept |
+| Hanukkah | 0 refused | kept |
+| K3b black card | BLACK allowed | kept |
+| wasi v3 | 14 FACE refused; capface: 17 hits = only the refused items | kept |
+
+The deploy look is the one the builders listed (Al Samawi, Wasi, Winton, Sugihara, Buffett, Ella). The house look (capx at y 1322)
+and obsession now go through the same face placement. On the copies:
+- Al Samawi: 9 FACE refusals.
+- Buffett: 6 FACE refusals.
+- Faiq: 5 captions moved, 0 left on faces.

@@ -52,14 +52,46 @@ for n, g in SEQ:
     t += d + g
 VOICE_END = t
 DUR = round(VOICE_END + END_CARD, 2)
-if not os.path.exists("voice.wav") or os.path.getmtime("voice.wav") < max([os.path.getmtime(STORYFILE)] + [os.path.getmtime(f"vo/{n}.wav") for n, g in SEQ]):
+# 2026-12-15b VOICE STAMP (_voice.stamp): voice.wav and words.json are rebuilt from what they are MADE OF, never because story.py
+# was saved. (Before: any story.py edit newer than voice.wav rebuilt the voice, deleted words.json and re-transcribed with Groq,
+# wiping hand-fixed words: Hedy, Buffett fix_words.)
+#   words  = the bytes of every vo/<seg>.wav + BITELANG/BITES_AR   -> changed: words.json is re-transcribed
+#   mix    = words + SEQ order/gaps + the mix method               -> changed: voice.wav is re-mixed, words.json KEPT
+#   script = narration lines L, VOICE, SPEED, ON bite ranges       -> changed while the audio did not: a WARNING, both kept (the
+#            new text is not spoken until vo/<seg>.wav is re-made by voice.py / prep.py - which then changes "words")
+# No stamp yet (or an older stamp format): the current words.json is adopted, unless a vo/*.wav is newer than voice.wav.
+import hashlib as _hl0
+def _fsha(p_):
+    return _hl0.sha1(open(p_, "rb").read()).hexdigest() if os.path.exists(p_) else None
+_WIN = {"bitelang": getattr(S, "BITELANG", {}), "bites_ar": list(BITES), "vo": {n: _fsha(f"vo/{n}.wav") for n, g in SEQ}}          # what words.json is made of: the audio + the language asked for
+_SIN = {"lines": [list(x) for x in getattr(S, "L", [])], "voice": getattr(S, "VOICE", None), "speed": getattr(S, "SPEED", None),
+        "on": {k_: [str(x) for x in v_] for k_, v_ in getattr(S, "ON", {}).items()}}          # what the vo/*.wav files SHOULD be made of
+_SSTAMP = _hl0.sha1(json.dumps(_SIN, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+# two stamps: WORDS (what was said: lines, voice, bites, the vo/<seg>.wav bytes - words.json is per segment, so the mix does not
+# matter to it) and MIX (WORDS + the segment order/gaps + how voice.wav is mixed). A mix-only change (the 2026-12-15b round() fix,
+# a new gap) rebuilds voice.wav and KEEPS words.json.
+_WSTAMP = _hl0.sha1(json.dumps(_WIN, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+_MSTAMP = _hl0.sha1(json.dumps([_WSTAMP, [[n, g] for n, g in SEQ], "mix=adelay-round-v2"], ensure_ascii=False).encode()).hexdigest()
+_vst = json.load(open("_voice.stamp", encoding="utf-8")) if os.path.exists("_voice.stamp") else {}
+if "words" not in _vst or "script" not in _vst:
+    _vst = {}          # no stamp, or an older stamp format: adopt (never treat an unreadable stamp as "changed" - that would wipe hand-fixed words)
+_wold, _mold = _vst.get("words"), _vst.get("mix")
+if not _vst and os.path.exists("words.json") and os.path.exists("voice.wav") and os.path.getmtime("voice.wav") >= max(os.path.getmtime(f"vo/{n}.wav") for n, g in SEQ):
+    _wold = _WSTAMP          # adopt the words (first run of this engine on an existing folder); the mix is redone once with round()
+    print("voice stamp: adopted the existing words.json (no _voice.stamp yet)")
+_VSTAMP, _vold = (_WSTAMP, _MSTAMP), (_wold, _mold)
+if _vst and _vst.get("script") != _SSTAMP and _wold == _WSTAMP:
+    print("voice stamp: WARNING the narration text / voice / bite ranges changed but no vo/*.wav did - words.json and voice.wav are KEPT (they match the audio). Delete the changed vo/<seg>.wav and run voice.py / prep.py to re-voice")
+if not os.path.exists("voice.wav") or _mold != _MSTAMP:
+    print("voice stamp: " + ("the voice audio (vo/*.wav) or a bite language changed" if _wold != _WSTAMP else "segment order / gaps / mix changed (words.json kept)") + " -> voice.wav rebuilt")
     ins, fc = [], []
     for i, (n, g) in enumerate(SEQ):
         ins += ["-i", f"vo/{n}.wav"]
-        fc.append(f"[{i}]adelay={int(T[n][0] * 1000)}:all=1[a{i}]")
+        fc.append(f"[{i}]adelay={round(T[n][0] * 1000)}:all=1[a{i}]")          # 2026-12-15b: round, not int - float error truncated yb1 to 32604 ms (not 32605): a 1 ms hole at a 0-gap join = a click (Hayun)
     subprocess.run(["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(fc) + ";" + "".join(f"[a{i}]" for i in range(len(SEQ))) + f"amix=inputs={len(SEQ)}:normalize=0[o]", "-map", "[o]", "-ar", "44100", "-ac", "1", "voice.wav"])
-    if os.path.exists("words.json"):
-        os.remove("words.json")
+if _wold != _WSTAMP and os.path.exists("words.json"):
+    print("voice stamp: the voice audio (vo/*.wav) or a bite language changed -> words.json re-transcribed")
+    os.remove("words.json")
 if not os.path.exists("words.json"):          # time the words one segment at a time (LESSONS 106)
     key, allw = os.environ["GROQ_API_KEY"], []
     for n, g in SEQ:
@@ -81,6 +113,8 @@ if not os.path.exists("words.json"):          # time the words one segment at a 
         allw.append({"seg": n, "words": [{"word": x["word"].strip(), "start": round(x["start"], 3)} for x in js_["words"]]})
     os.remove("vo/_x.flac")
     json.dump(allw, open("words.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+if _vold != _VSTAMP or not os.path.exists("_voice.stamp") or _vst.get("script") != _SSTAMP:
+    json.dump({"words": _WSTAMP, "mix": _MSTAMP, "script": _SSTAMP, "note": "engine.py voice stamps. words: narration lines, voice settings, bites, vo/*.wav bytes. mix: + SEQ order/gaps + mix method. Delete to force a full rebuild."}, open("_voice.stamp", "w", encoding="utf-8"))
 WORDS = {s["seg"]: s["words"] for s in json.load(open("words.json", encoding="utf-8"))}
 
 
@@ -329,6 +363,7 @@ for q_ in _MI:          # final proof: nothing left that was not explicitly allo
 # noir silhouette cr_silh 0.86 is a real picture and passes). Allowed only with darkok AND text on it from its first
 # frame (title:/num:/count:/check:/card:); a word card covers the picture.
 _DIMF = {"dim": 0.45, "grey": 0.62, "cine": 0.8}
+DARKDEFER, BIGREC, PUSHEND = [], [], {}          # darkok shots waiting for a big caption word; (clip start, time the big word is on, clip end)
 for i_, (st_, en_, k_, ref_, x_, fl_, seg_) in enumerate(shots):
     if "wcard:" in fl_ or en_ - st_ < 0.5:
         continue
@@ -349,10 +384,56 @@ for i_, (st_, en_, k_, ref_, x_, fl_, seg_) in enumerate(shots):
         txt_ = any(t_ in fl_ for t_ in ("title:", "num:", "count:", "check:", "card:"))
         if "darkok" in fl_.split() and txt_:
             GATE_NOTE.append(f"darkok    shot {i_} {seg_} {ref_} at {st_:.2f}: near-black for {dark_s:.2f}s, text on it from frame 1 - allowed")
+        elif "darkok" in fl_.split():          # 2026-12-15b: the text may be a BIG caption word (deploy BIGTXT "$72 BILLION", Tal's Buffett card) - decided after the captions are laid out
+            DARKDEFER.append((i_, st_, en_, seg_, ref_, dark_s))
         else:
             GATE_ERR.append(f"BLACK    shot {i_} {seg_} {ref_} at {st_:.2f}-{en_:.2f}: the picture is near-black for {dark_s:.2f}s (an empty screen). Use a full-frame picture, or text on it from the first frame + darkok")
 if any(f_ in s_[5].split() for s_ in shots for f_ in ("flash", "bigflash", "wflash")) or any("whip" in s_[5].split() for s_ in shots):
     GATE_NOTE.append("white-flash transitions (flash/bigflash/wflash, and whip's white veil) are now HARD CUTS (Tal 2026-12-05: no white smear); their sounds stay")
+# ---- 2026-12-15b: face-aware placement for EVERY caption look (deploy small line + big word, house capx, obsession). The block is
+# measured from its own HTML (each line's top, font size, text length), moved as ONE piece to the nearest clear centre, and every
+# top inside it shifts by the same amount. Before this only rolefont/twofont was checked: wasi v3 had 18 deploy captions on his mouth.
+def _blockgeom(body):
+    tops = []
+    for m_ in re.finditer(r'<div class="(capx[^"]*|kwd|storyl|obw[^"]*)"[^>]*?style="([^"]*)"[^>]*>(.*?)</div>', body, re.S):
+        cls_, sty_, txt_ = m_.groups()
+        t_ = re.search(r"top:(-?\d+)px", sty_)
+        if not t_:
+            continue
+        f_ = re.search(r"font-size:(\d+)px", sty_)
+        n_ = len(re.sub(r"&[#a-z0-9]+;", "x", re.sub(r"<[^>]+>", "", txt_)).strip())
+        if cls_.startswith("kwd"):
+            fs_ = int(f_.group(1)) if f_ else 230
+            nl_, w_ = txt_.count("<br") + 1, min(1080, n_ / (txt_.count("<br") + 1) * fs_ * 0.48)
+            tops.append((int(t_.group(1)), int(t_.group(1)) + nl_ * fs_ * 0.92, w_, fs_))
+        elif cls_.startswith("storyl"):
+            fs_ = int(f_.group(1)) if f_ else 140
+            tops.append((int(t_.group(1)), int(t_.group(1)) + fs_ * 1.05, min(1080, n_ * fs_ * 0.45), fs_))
+        elif cls_.startswith("obw"):
+            nl_ = txt_.count('class="obl') or 1
+            tops.append((int(t_.group(1)) - nl_ * OB_FS2 * 0.6, int(t_.group(1)) + nl_ * OB_FS2 * 0.6, min(1000, n_ / nl_ * OB_FS2 * 0.55), OB_FS2))
+        else:
+            fs_ = int(f_.group(1)) if f_ else (80 if " dp" in " " + cls_ else 72)
+            w0_ = n_ * fs_ * 0.52
+            nl_ = 1 if "nowrap" in sty_ or CAPLOOK == "arno" else max(1, int(w0_ // 1000) + 1)
+            tops.append((int(t_.group(1)), int(t_.group(1)) + nl_ * fs_ * 1.1, min(1000, w0_), fs_))
+    if not tops:
+        return None
+    return min(t[0] for t in tops), max(t[1] for t in tops), max(t[2] for t in tops), max(t[3] for t in tops)
+def _placeblock(body, a, b, what, low=False):          # -> body with its tops moved off faces / the name label (or unchanged)
+    g_ = _blockgeom(body)
+    if not g_:
+        return body
+    t0_, t1_, w_, fs_ = g_
+    half_ = (t1_ - t0_) / 2 + 6
+    c0_ = (t0_ + t1_) / 2
+    if low:          # caplow honoured: the look's preferred place is under the chin (the block's bottom at ~1640)
+        c0_ = max(c0_, 1640 - half_)
+    c_ = _capslot(a, b, round(c0_), fs_, w_, what, half=half_)
+    dy_ = round(c_ - (t0_ + t1_) / 2)
+    if not dy_:
+        return body
+    return re.sub(r"top:(-?\d+)px", lambda m_: f"top:{int(m_.group(1)) + dy_}px", body)
 # ---- 2026-12-15 counters never show "0" inside a sentence (Victor "0.0 million followers", Herat "about 0 families", Koum "more
 # than 0 billion", Ruth "Over 0"): the roll starts at ~60 % of the value, and it has landed on the value by the time the number is
 # SPOKEN (or the value is simply up from the first frame when there is no time to roll).
@@ -435,14 +516,30 @@ def _screen_faces(q):          # -> [(X1, Y1, X2, Y2)] face boxes in 1080x1920 f
     return out
 
 
-def _capslot(a, b, y0, fs, wpx, what):          # caption centre y that clears every face under [a, b]; y0 (the look's own slot) first
+def _whospan(sg):          # 2026-12-15b: the name label lives while its SPEAKER is on screen - from the segment start to the end of the last
+    # in-sync (b_* bite / VID) shot of the first run of them in the segment - never on into the next B-roll (Hayun). A segment with no
+    # in-sync shot (a narrator naming someone over a picture of them) keeps the segment's speech span.
+    t0_, t1_ = T[sg][0], T[sg][1]
+    run_ = []
+    for s_ in shots:
+        if s_[6] != sg or s_[1] <= t0_ + 0.03:
+            continue
+        sync_ = (s_[2] == "V" and str(s_[3]).startswith("b_")) or (s_[2] in VID and s_[2] != "V")
+        if sync_:
+            run_.append(s_)
+        elif run_:
+            break
+    if run_:
+        t1_ = run_[-1][1]
+    return t0_, max(t0_ + 0.5, t1_)
+def _capslot(a, b, y0, fs, wpx, what, half=None):          # caption centre y that clears every face under [a, b]; y0 (the look's own slot) first. half = the block's half height (default: one line of fs)
     if any(w_[0] <= a + 0.05 and b - 0.05 <= w_[1] for w_ in WCARDS):
         return y0          # on a word card: no picture under it
     sh_ = [q for q, s_ in enumerate(shots) if s_[0] < b - 0.03 and s_[1] > a + 0.03 and "wcard:" not in s_[5] and "capok" not in s_[5].split()]
     boxes = [bx for q in sh_ for bx in _screen_faces(q)]
     chips = []          # the name label (WHO) is text too: a caption never sits on it (Mashaly V1, 2026-12-15)
     for sg_, nm_ in WHO.items():
-        if sg_ in T and T[sg_][0] < b and T[sg_][1] > a:
+        if sg_ in T and _whospan(sg_)[0] < b and _whospan(sg_)[1] > a:
             w_ = min(1080, len(re.sub(r"&[#a-z0-9]+;", "x", nm_)) * 24 + 32)
             ty_ = 1600 if tall_at(T[sg_][0] + 0.3) else 1580
             chips.append((540 - w_ / 2, ty_ - 10 - 8, 540 + w_ / 2, ty_ + 36 + 8))
@@ -452,7 +549,7 @@ def _capslot(a, b, y0, fs, wpx, what):          # caption centre y that clears e
         boxes, chips = [], []
     if not boxes and not chips:
         return y0
-    half, xa, xb = 0.62 * fs * 1.14 + 10, 540 - wpx / 2 - 10, 540 + wpx / 2 + 10
+    half, xa, xb = (half if half is not None else 0.62 * fs * 1.14 + 10), 540 - wpx / 2 - 10, 540 + wpx / 2 + 10
 
     def hit(yc, mouth=False):
         for X1, Y1, X2, Y2 in chips:
@@ -469,6 +566,7 @@ def _capslot(a, b, y0, fs, wpx, what):          # caption centre y that clears e
     # the look's own slot first, then the house slots, then every 20 px from 380 (under the logo) to 1640 (the lowest line above
     # Instagram's caption UI), nearest first: the caption goes just under the chin (or just above the hair), not to a fixed place
     order = [y0] + [c for c in (960, ROLEFONT_LOW) if c != y0] + sorted((c for c in range(380, 1641, 20) if c not in (y0, 960, ROLEFONT_LOW)), key=lambda c: abs(c - y0))
+    order = [c for c in order if c == y0 or (c - half >= 300 and c + half <= 1700)]          # a tall block (deploy small line + big word) stays between the logo and Instagram's caption UI
     CAPDBG.append({"what": what, "a": round(a, 2), "b": round(b, 2), "y0": y0, "half": round(half), "x": [round(xa), round(xb)], "shots": sh_, "faces": [[round(v) for v in bx] for bx in boxes], "chips": [[round(v) for v in c] for c in chips]})
     for c in order:
         if not hit(c):
@@ -478,7 +576,7 @@ def _capslot(a, b, y0, fs, wpx, what):          # caption centre y that clears e
             return c
     for c in order:
         if not hit(c, mouth=True):
-            GATE_NOTE.append(f"face      {what} at {a:.2f}: no slot clear of the hair margin; y {c} sits on the hair ABOVE the face box - LOOK at it")
+            GATE_NOTE.append(f"face      {what} at {a:.2f}: no slot clear of the hair/chin margins; y {c} is clear of the face box itself but inside its margin - LOOK at it")
             CAPDBG[-1]["y"] = c
             return c
     GATE_ERR.append(f"FACE     {what} at {a:.2f}-{b:.2f}: the face fills the frame - every caption slot lands on the face (forehead to chin). Frame it smaller (tall50 window, z<1, another take) so the line fits under the chin, or capok after looking")
@@ -797,14 +895,16 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     drift = 0 if (isvid or "still" in flags) else (-1) ** i * 18
     t0 = st
     if "pan" in flags.split():          # Sheikh Musa reference: whip pan, sideways smear (not a scale pop), 0.28 s, whoosh
-        tl.append(f'tl.fromTo("#hbg{i}", {{attr:{{stdDeviation:"80 0"}}}}, {{attr:{{stdDeviation:"0 0"}}, duration:0.28, ease:"power2.out"}}, {st:.2f});')
-        tl.append(f'tl.fromTo("#v{i}", {{x:300}}, {{x:0, duration:0.28, ease:"power3.out"}}, {st:.2f});')
+        dp_ = round(min(0.28, max(0.04, d * 0.5)), 2)          # 2026-12-15b: never longer than half the shot (a 0.2 s shot gave a negative push duration)
+        tl.append(f'tl.fromTo("#hbg{i}", {{attr:{{stdDeviation:"80 0"}}}}, {{attr:{{stdDeviation:"0 0"}}, duration:{dp_}, ease:"power2.out"}}, {st:.2f});')
+        tl.append(f'tl.fromTo("#v{i}", {{x:300}}, {{x:0, duration:{dp_}, ease:"power3.out"}}, {st:.2f});')
         sfx.append((st - 0.06, "whoosh-short", 0.57))
-        t0 = st + 0.28
+        t0 = st + dp_
     if "whip" in flags:
-        tl.append(f'tl.fromTo("#v{i}", {{scale:{round(k0 * (1.10 if small else 1.16), 3)}}}, {{scale:{k0}, duration:0.26, ease:"power3.out"}}, {st:.2f});')
+        dw_ = round(min(0.26, max(0.04, d * 0.5)), 2)          # 2026-12-15b: a whip on a shot of <= 0.26 s gave the push-in a NEGATIVE duration
+        tl.append(f'tl.fromTo("#v{i}", {{scale:{round(k0 * (1.10 if small else 1.16), 3)}}}, {{scale:{k0}, duration:{dw_}, ease:"power3.out"}}, {st:.2f});')
         sfx.append((st - 0.05, "whoosh-short", 0.57))
-        t0 = st + 0.26
+        t0 = st + dw_
     pun_ = next((f_ for f_ in fl if f_.startswith("punch:")), None)
     if pun_ and "cine" not in flags:
         # PUNCH-IN ON A WORD (Corteiz De9Mk8GphXi x2: the same photo jumps ~1.6x on a spoken word, with an air whoosh into it).
@@ -824,7 +924,18 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
         tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:{drift}}}, {{scale:{k1}, x:0, duration:{mid - t0:.2f}, ease:"none"}}, {t0:.2f});')
         tl.append(f'tl.fromTo("#v{i}", {{scale:{k1 + 0.14:.2f}, x:0}}, {{scale:{k1 + 0.2:.2f}, x:{-drift}, duration:{en - mid:.2f}, ease:"none"}}, {mid:.2f});')
     elif "still" not in flags and "cine" not in flags:
-        tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:{drift}}}, {{scale:{k1}, x:{-drift}, duration:{en - t0:.2f}, ease:"none"}}, {t0:.2f});')
+        pv_ = PUSHEND.get(i - 1)
+        if pv_ and k == "P" and pv_[0] == (ref, x, z) and t0 == st and i - 1 >= 0 and abs(shots[i - 1][1] - st) < 0.02:
+            # 2026-12-15b: the SAME photo cut to itself at the same framing restarted the push-in (a visible jump back): carry it on
+            ks_, xs_ = pv_[1], pv_[2]
+            ke_ = round(ks_ + (k1 - k0), 4)          # the same push a fresh shot gets, from where the last one stopped
+            tl.append(f'tl.fromTo("#v{i}", {{scale:{ks_}, x:{xs_}}}, {{scale:{ke_}, x:{xs_}, duration:{max(0.04, en - t0):.2f}, ease:"none"}}, {t0:.2f});')
+            GATE_NOTE.append(f"photo     shot {i} {seg} {ref} at {st:.2f}: the same photo at the same framing as the shot before - its push-in carries on (scale {ks_} -> {ke_}) instead of jumping back")
+            PUSHEND[i] = ((ref, x, z), ke_, xs_, pv_[3])
+        else:
+            tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:{drift}}}, {{scale:{k1}, x:{-drift}, duration:{max(0.04, en - t0):.2f}, ease:"none"}}, {t0:.2f});')
+            if k == "P":
+                PUSHEND[i] = ((ref, x, z), k1, -drift, max(0.1, en - t0))
     if "tint" in flags:
         h.append(f'      <div id="tn{i}" class="clip" data-start="{st:.2f}" data-duration="{d:.2f}" data-track-index="3"><div class="solid" style="background:{GOLD};mix-blend-mode:multiply"></div><div class="solid" style="background:rgba(250,204,39,.25)"></div></div>')
         sfx.append((st, "click", 0.2))
@@ -1137,6 +1248,7 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
         _oy = OB_Y_ON if (seg in getattr(S, "ON", {})) else OB_Y          # Deploy: y 0.47 on B-roll, 0.69 over a talking face
         CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a - 0.02, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5"><div class="obw{dk_}{" obx" if OB_BOX and not dk_ else ""}" style="top:{_oy}px">{"".join(lines_)}</div></div>')
+        h[-1] = _placeblock(h[-1], a, b, f"caption c{i} '{re.sub(r'<[^>]+>|&[#a-z0-9]+;', '', ' '.join(l1_ + l2_))[:30]}'", low="caplow" in sh_[5].split())          # 2026-12-15b: off faces
         continue
     if LOOK == "deploy":          # HOUSE look (Tal's Oasis + Yahunda, 2026-11-23): small white sentence line cut on; the starred key word
         # becomes one big white Anton word stacked under it, cut on its own word with a low hit; at most one big word per 3.5 s
@@ -1189,6 +1301,7 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
                     caps[i + 1][0] = hold_ + 0.03          # the next line starts when the held one ends (a few tenths late, never mismatched)
             body_ = (f'<div class="capx dp" style="top:{_captop(a)}px;{f'font-size:{_arno_fs(small_)}px' if CAPLOOK == 'arno' else ''}">{small_}</div>' if small_ else "") + kw_
             tl.append(f'tl.set("#kb{i}", {{opacity:1}}, {k0_:.2f});')
+            BIGREC.append((round(a, 2), round(k0_, 2), round(a, 2) + round(max(0.25, b - a), 2)))
             sfx.append((max(a, key), "thud", 0.3))
         else:
             _pl = re.sub(r"</?span[^>]*>", "", txt)
@@ -1196,6 +1309,7 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
         cbx_ = " cb" if (CAPBOX or "capbox" in sh_[5].split()) else ""          # 2026-12-05 audit: CAPBOX = True (or a shot flagged capbox) puts a dark box behind the block (Deploy #1A1514 on busy shots)
         CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip{cbx_}" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5">{body_}</div>')
+        h[-1] = _placeblock(h[-1], a, b, f"caption c{i} '{re.sub(r'<[^>]+>|&[#a-z0-9]+;', '', txt)[:30]}'", low="caplow" in sh_[5].split())          # 2026-12-15b: deploy/arno block off faces (wasi v3: 18 on his mouth)
         if cbx_:
             CBOXUSED[0] = True
         if STORYOUT and STORYOUT[-1][0] == i:          # the dim and the line fade out over their last 0.2 s: switched off, the picture jumped bright one frame before the cut (Yossi 9.23 s, Al Samawi 12.05 s, 2026-11-25)
@@ -1203,6 +1317,7 @@ for i, (a, txt, seg, key, *_tw) in enumerate(caps):
     else:
         CAPREC.append((round(a, 2), round(max(0.25, b - a), 2), a, f"c{i}"))
         h.append(f'      <div id="c{i}" class="clip" data-start="{a:.2f}" data-duration="{max(0.25, b - a):.2f}" data-track-index="5"><div class="capx{" dk" if dark else ""}" style="top:{y_}px" id="ct{i}">{txt}</div></div>')
+        h[-1] = _placeblock(h[-1], a, b, f"caption c{i} '{re.sub(r'<[^>]+>|&[#a-z0-9]+;', '', txt)[:30]}'")          # 2026-12-15b: house capx off faces
         tl.append(f'tl.fromTo("#ct{i}", {{opacity:0, y:18, scale:0.82}}, {{opacity:1, y:0, scale:1, duration:0.14, ease:"back.out(2.4)"}}, {a:.2f});')
     if key and LOOK != "deploy":
         sfx.append((key, "mg_snap", 0.16))
@@ -1212,7 +1327,24 @@ for seg, g in SEQ:
         # 26 px + .2em tracking is ~24 px a character; a chip wider than 1000 px now shrinks to one line. Chips that fit are unchanged.
         nch_ = len(re.sub(r"&[#a-z0-9]+;", "x", WHO[seg]))
         wfit_ = f' style="font-size:{max(14, int(26 * 1000 / (nch_ * 24 + 32)))}px;white-space:nowrap"' if nch_ * 24 + 32 > 1000 else ""
-        h.append(f'      <div id="who_{seg}" class="clip" data-start="{T[seg][0]:.2f}" data-duration="{T[seg][1] - T[seg][0]:.2f}" data-track-index="6"><div class="who" style="top:{1600 if tall_at(T[seg][0] + 0.3) else 1580}px"><span{wfit_}>{WHO[seg]}</span></div></div>')
+        h.append(f'      <div id="who_{seg}" class="clip" data-start="{_whospan(seg)[0]:.2f}" data-duration="{_whospan(seg)[1] - _whospan(seg)[0]:.2f}" data-track-index="6"><div class="who" style="top:{1600 if tall_at(T[seg][0] + 0.3) else 1580}px"><span{wfit_}>{WHO[seg]}</span></div></div>')
+        _wy, _ww = (1600 if tall_at(T[seg][0] + 0.3) else 1580), min(1080, nch_ * 24 + 32)          # 2026-12-15b: the name label is text too - never on a face (wasi v3 b0: on his chin)
+        if not os.environ.get("GATE_TEST_NOFACE"):
+            for q_, s_ in enumerate(shots):
+                if s_[0] < _whospan(seg)[1] - 0.03 and s_[1] > _whospan(seg)[0] + 0.03 and "wcard:" not in s_[5] and "capok" not in s_[5].split():
+                    if any(not (X2 < 540 - _ww / 2 or X1 > 540 + _ww / 2) and _wy - 10 < Y2 and _wy + 36 > Y1 for X1, Y1, X2, Y2 in _screen_faces(q_)):
+                        GATE_ERR.append(f"FACE     name label who_{seg} ({_whospan(seg)[0]:.2f}-{_whospan(seg)[1]:.2f}, y {_wy - 10}-{_wy + 36}) sits on a face in shot {q_} {s_[3]}. Put WHO on a segment whose picture has room under the chin")
+                        break
+# ---- 2026-12-15b: a darkok near-black shot passes when a BIG caption word (deploy key word / BIGTXT) is on it within 2 frames of its
+# first frame and stays on (Buffett n3: black card + "$72 BILLION" on the spoken word = Tal's design). Arriving later = an empty screen first.
+for i_, st_, en_, seg_, ref_, dark_s in DARKDEFER:
+    f0_ = round(st_, 2) + 2 / 30 + 0.001          # the frame 2 frames into the shot
+    on_ = [r_ for r_ in BIGREC if r_[0] <= f0_ and r_[1] <= f0_ and r_[2] > f0_]
+    if on_:
+        GATE_NOTE.append(f"darkok    shot {i_} {seg_} {ref_} at {st_:.2f}: near-black for {dark_s:.2f}s, a big caption word is on it from {max(on_[0][1], st_):.2f} - allowed")
+    else:
+        late_ = min((r_[1] for r_ in BIGREC if st_ - 0.05 <= r_[1] < en_), default=None)
+        GATE_ERR.append(f"BLACK    shot {i_} {seg_} {ref_} at {st_:.2f}-{en_:.2f}: darkok, but no text is on the near-black picture within 2 frames of its start" + (f" (the big word arrives at {late_:.2f}, {late_ - st_:.2f}s in)" if late_ is not None else "") + ". Start the shot on the word, or put the word up from the first frame")
 # ---- 2026-12-15: caption-slot counters stay off faces too ----
 for i_, a_, b_, y0_, fs_, w_ in CQPOS:
     y_ = _capslot(a_, b_, y0_, fs_ * 1.35, min(1000, w_ * 1.35), f"counter cq{i_}")
@@ -1506,6 +1638,9 @@ for n_ in GATE_NOTE:
     print("  NOTE   ", n_)
 for e_ in GATE_ERR:
     print("  REFUSED", e_)
+if GATE_ERR and os.environ.get("GATE_TEST_WRITE_REFUSED"):          # control test only: write the refused build so an outside checker can count what is left
+    open("index.html", "w", encoding="utf-8", newline="").write(html)
+    json.dump({"T": T, "shots": shots, "caps": caps, "DUR": DUR}, open("timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 if GATE_ERR:
     open("_GATE-REFUSED.txt", "w", encoding="utf-8").write(f"engine {GATE_VERSION}: index.html NOT written\n" + "\n".join(GATE_ERR) + "\n")
     sys.exit(f"engine: GLITCH GATE refused {len(GATE_ERR)} problem(s); index.html was NOT written (the REFUSED lines above say what to change)")

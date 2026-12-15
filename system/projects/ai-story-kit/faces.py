@@ -12,7 +12,7 @@ _CF = [None]
 
 def _key(path, t):
     st = os.stat(path)
-    return hashlib.sha1(f"{os.path.abspath(path).lower()}|{st.st_size}|{int(st.st_mtime)}|{t}|v2".encode()).hexdigest()[:16]
+    return hashlib.sha1(f"{os.path.abspath(path).lower()}|{st.st_size}|{int(st.st_mtime)}|{t}|v3".encode()).hexdigest()[:16]
 
 
 def faces(path, t=None, thr=0.5):
@@ -50,7 +50,11 @@ def faces(path, t=None, thr=0.5):
                     x1, y1, x2, y2, sc = [float(v) for v in dets[j][:5]]
                     lm = lms[j]
                     my = ((float(lm[7]) + float(lm[9])) / 2 - ph_) / k_ / h          # mouth corners (landmarks 3 and 4)
-                    cand.append(((x1 - pw_) / k_ / w, (y1 - ph_) / k_ / h, (x2 - pw_) / k_ / w, (y2 - ph_) / k_ / h, sc, my))
+                    ey = ((float(lm[1]) + float(lm[3])) / 2 - ph_) / k_ / h          # eyes (landmarks 0 and 1)
+                    yb = (y2 - ph_) / k_ / h
+                    if my > ey:          # 2026-12-15b: the box bottom from the CHIN LINE (mouth + 0.65 x eye-to-mouth), not the detector's loose box
+                        yb = min(yb, my + 0.65 * (my - ey))          # (wasi b0: box to 0.85 of the frame, his chin at 0.74 - every caption slot looked blocked)
+                    cand.append(((x1 - pw_) / k_ / w, (y1 - ph_) / k_ / h, (x2 - pw_) / k_ / w, yb, sc, my))
             def iou(a, b):
                 ix = max(0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
                 u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - ix * iy

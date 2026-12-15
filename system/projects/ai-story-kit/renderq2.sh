@@ -14,6 +14,7 @@ for d in "$@"; do
   while [ "$(tasklist 2>/dev/null | grep -ci chrome-headless)" -gt 0 ]; do sleep 30; done
   cd "$d" || continue
   name=$(basename "$(dirname "$d")" | sed 's/^ai-story-//')
+  VER=$(basename "$d" | sed -n 's/^v\([0-9][0-9]*\)$/V\1/p'); VER=${VER:-V1}          # 2026-12-15b: the version folder names the file (.../v3 -> "<slug> V3.mp4"); not a vN folder -> V1
   echo "== $name $(date +%H:%M)"
   python -c "
 import json,hashlib,sys
@@ -45,19 +46,19 @@ sys.exit(0 if ok else 1)" || { echo "SKIP $name: index.html was not built (or wa
     else echo "  glitchcheck could not run (exit $gc) - UNCHECKED, see _glitchcheck.log; qa-gate.mjs re-runs it before any upload"; fi
   fi
   if [ -n "$qafail" ]; then
-    ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name V1 FAILED-QA.mp4"
+    ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER FAILED-QA.mp4"
     ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg
     echo "$(date '+%F %T') $qafail" > _QA-FAILED.txt
     echo "$(date '+%F %T') FAILED $d: $qafail" >> "$K/_renderfailed.log"
-    echo "FAILED QA $name: $qafail  ->  \"$name V1 FAILED-QA.mp4\" (not a finished V1; fix and re-queue)"
+    echo "FAILED QA $name: $qafail  ->  \"$name $VER FAILED-QA.mp4\" (not a finished $VER; fix and re-queue)"
     continue
   fi
   rm -f _QA-FAILED.txt
-  ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name V1.mp4"
-  ffmpeg -v error -y -i "$name V1.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -crf 19 -maxrate 4M -bufsize 8M -preset slow -pix_fmt yuv420p -c:a copy "$name V1 (phone).mp4"
+  ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER.mp4"
+  ffmpeg -v error -y -i "$name $VER.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -crf 19 -maxrate 4M -bufsize 8M -preset slow -pix_fmt yuv420p -c:a copy "$name $VER (phone).mp4"
   ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg
-  ffmpeg -v error -y -i "$name V1.mp4" -vn -ac 1 -ar 16000 _chk.flac && curl -s https://api.groq.com/openai/v1/audio/transcriptions \
+  ffmpeg -v error -y -i "$name $VER.mp4" -vn -ac 1 -ar 16000 _chk.flac && curl -s https://api.groq.com/openai/v1/audio/transcriptions \
     -H "Authorization: Bearer $GROQ_API_KEY" -F file=@_chk.flac -F model=whisper-large-v3-turbo -F response_format=verbose_json -F language=en \
     | python -c "import sys,json; d=json.load(sys.stdin); [print(f\"{s['start']:6.2f} {s['text'].strip()}\") for s in d.get('segments',[])]" > _readback.txt; rm -f _chk.flac
-  echo "DONE $name: $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$name V1.mp4") s"
+  echo "DONE $name: $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$name $VER.mp4") s"
 done
