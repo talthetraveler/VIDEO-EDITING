@@ -269,3 +269,4 @@ skills/toolbox/collage-broll-explainers/examples/*.gif
 system/library/thumbs/
 # rebuilt by: python system/library/build.py
 system/library/library.json
+system/projects/ai-story-kit/FRAMEIO-NOTES-*.md
