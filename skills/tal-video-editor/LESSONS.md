@@ -5831,3 +5831,25 @@ place across a cut; stickers keep their screen position across a cut or leave wi
 MUSLIM on the hook card, like the star with JEWS. (3) *"An issue with the sound on 22 seconds"* - an uneven clone take (isolated
 blip, uneven pauses): re-make the take and pick the smoothest envelope. (4) *"Make the Social Accords logo a bit smaller on the top
 right"* - base.css .wordmark now 74% (16/28/28 px, left 805, right edge kept); engine.py logo box updated.
+
+## 2026-12-15 - Frame.io notes on the street/podcast cuts (Montana 12-07/12-09/12-15, Tal 12-10/12-12)
+- **Podcast clips: the premise headline and the captions sat ON the speaker** (will.i.am V4 0:16 "the title is blocking his head";
+  Dr Phil V1 "text needs to be cleaned up throughout"). The podcast crops put the head at the top and the chin at 0.97 of the crop,
+  so `.headl` (y 250) covered the hat and `.capd` (y 1150) the mouth. podcast.py now takes CAPTOP / HLTOP / BIGGAP / KWDMAX /
+  EXTRA_CSS (defaults unchanged). Fixes: will.i.am = picture 150 px lower on the black studio + headline left-aligned at y 96;
+  Dr Phil = the approved tall picture-in-blur window (CROPS chain `...,split...overlay`), captions y 1360, a big word every 3.5 s.
+  **Measure the face per angle with `ai-story-kit/faces.py <src> <t>` before choosing a crop** - Dr Phil's last line is the
+  show's WIDE angle (face x 1157), which the close-up crop cut in half ("face needs to be centered").
+- **"Her mouth is off timing" (Dalia podcast V1):** the cut matched the source (0 frames, sound +0.000 s) and the render showed the
+  cut's frames on time, but the HyperFrames DRAFT render repeated frames: 43-51 % vs 20-23 % in cut.mp4 (Dr Phil 34 % vs 1 %,
+  will.i.am 40 % vs 20 %). Render podcasts at `-q standard` and run `ai-story-kit/dupcheck.py <render> cut.mp4` (exit 1 = jerky).
+  Not yet proven that standard fixes it: check the first standard render.
+- **No fade-to-black between scenes on a street story** (Montana, Homeless Day V7 0:25/0:32 "Don't like any of these fade to black
+  transitions"). This reverses Tal's 11-13 ask for black fades around the walk-up: hard cut + a short whoosh.
+- **A translated line reads as English** ("let's go give a haircut to a homeless" -> "let's go give a homeless man a haircut").
+- **Never open on a person the crop cuts off** (Good news V1/V2: the first woman walks in with her head out of frame). Open on a
+  well-framed face; a mis-framed walk-in starts at the first frame the face is in.
+- A title on a split-screen debate (Myron V4) goes at the very top over a soft dark fade, plain white sentence case, no box -
+  the stream's top is bright sky, white alone did not read.
+- **Videos Tal uploads himself (druze.mov, nazareth.mov, Good news V1/V2) may not be ours**: no spec, no project. Check the repo
+  and A: by clip names before promising a revision; say plainly when the edit was made elsewhere.

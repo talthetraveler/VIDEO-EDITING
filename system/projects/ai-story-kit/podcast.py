@@ -26,6 +26,8 @@
 #                        zoom track on the speaker (every jump cut hidden by a framing change, a punch-in on a long word about
 #                        every 1.8 s), the open zooms OUT 1.3 -> 1.0 over 6 frames with a boom, a big key word every ~1.6 s
 #                        (was 3.5) blurring in over 2 frames, sized to ~41% of the frame width.
+#   CAPTOP = 1290 / HLTOP = 200 / BIGGAP = 3.5 / KWDMAX = 220 / EXTRA_CSS = ".headl {...}"   (2026-12-15, optional) caption block top, headline top, seconds between
+#                        big key words, biggest key-word size. Use with a "tall window" CROPS chain when the face fills the crop.
 #        ("video",  {"src": "raw/x.mp4", "ss": 12.0, "pos": "50% 50%", "tag": "..."})   moving B-roll, full-bleed (cut from ss)
 #        ("card",   {"key": "JUDAISM", "bg": "#DEDCDD"})     a paper card, the spoken words one at a time, the key word big
 #        ("count",  {"to": 3500000, "suffix": "", "at": src_t, "label": "VIEWS"})   a number counting up on a dark card
@@ -404,6 +406,7 @@ h.append(f'      <div id="logo" class="clip" data-start="0" data-duration="{CUT_
 # a small white sentence-case phrase that cuts on in one frame, centred on the chest; a KEY word becomes one big white Anton word
 # stacked under it (Yahunda: "I was a dedicated / GANGSTER"), cut on its own spoken word with a low hit. At most one big word per 3.5 s.
 KEYS = {k.lower() for k in getattr(C, "KEYS", set())}
+CAPDY = getattr(C, "CAPTOP", 1150) - 1150          # CAPTOP (2026-12-15): the caption block lower, below the chin, when the face sits low (nothing covers a face)
 groups, cur = [], []
 for i, w in enumerate(W):
     cur.append(w)
@@ -435,15 +438,15 @@ for g in groups:
         soon = any(re.sub(r"[^a-z0-9']", "", w["w"].lower()) in KEYS for w in W if g[-1]["s"] < w["s"] < g[-1]["s"] + 2.5)
         cand = [] if soon else [q for q, w in enumerate(g) if _ok(w)]
         kq = max(cand, key=lambda q: len(g[q]["w"])) if cand and len(g) > 1 else None
-    if kq is not None and g[kq]["s"] - last_big < (1.6 if LEVEL else 3.5):
+    if kq is not None and g[kq]["s"] - last_big < getattr(C, "BIGGAP", 1.6 if LEVEL else 3.5):          # BIGGAP (2026-12-15, Montana on Dr Phil: "text needs to be cleaned up"): fewer big words
         kq = None
     small = " ".join(esc(w["w"]) for q, w in enumerate(g) if q != kq)
     body = f'<div class="capd">{small}</div>' if small else ""
     if kq is not None:
         last_big = g[kq]["s"]
         bw = re.sub(r"&([A-Za-z]+);", lambda e: "&" + e.group(1).lower() + ";", re.sub(r"[,.;:!?]+$", "", g[kq]["w"]).upper())          # keep HTML entities lower-case (2026-11-24)
-        fs = min(300 if LEVEL else 230, int((1900 if LEVEL else 1650) / max(1, len(bw))))
-        body += f'<div class="kwd" id="kb{caps}" style="font-size:{fs}px;top:{1262 if small else 1170}px;opacity:0">{esc(bw)}</div>'
+        fs = min(getattr(C, "KWDMAX", 300 if LEVEL else 230), int((1900 if LEVEL else 1650) / max(1, len(bw))))
+        body += f'<div class="kwd" id="kb{caps}" style="font-size:{fs}px;top:{(1262 if small else 1170) + CAPDY}px;opacity:0">{esc(bw)}</div>'
         if LEVEL:          # in over 2 frames with a blur (R1: 1-3 frames), a soft swoosh on every other big word
             tl.append(f'tl.fromTo("#kb{caps}", {{opacity:0, filter:"blur(14px)", scale:1.12}}, {{opacity:1, filter:"blur(0px)", scale:1, duration:{2 / FPS:.3f}}}, {g[kq]["s"] - 0.02:.3f});')
             if caps % 2 == 0:
@@ -545,6 +548,11 @@ css = open(os.path.join(KIT, "base.css"), encoding="utf-8").read() + GEO_CSS + '
       .cnum { position: absolute; left: 0; width: 1080px; top: 760px; text-align: center; font: 400 210px/1 "Anton", sans-serif; color: #FACC27; text-shadow: 0 8px 30px rgba(0,0,0,.6); }
       .clab { position: absolute; left: 0; width: 1080px; top: 1010px; text-align: center; font: 800 58px/1 "Montserrat", Arial, sans-serif; letter-spacing: .25em; color: #fff; }
 '''
+if getattr(C, "CAPTOP", None):
+    css += f"      .capd {{ top: {C.CAPTOP}px; }}\n"
+if getattr(C, "HLTOP", None):          # HLTOP: the premise headline higher/lower than 250 px
+    css += f"      .headl {{ top: {C.HLTOP}px; }}\n"
+css += getattr(C, "EXTRA_CSS", "")          # EXTRA_CSS (2026-12-15): per-clip CSS overrides, e.g. a headline moved off the speaker's head
 html = f'''<!doctype html>
 <html lang="en" data-resolution="portrait">
   <head>
