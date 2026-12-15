@@ -5787,3 +5787,9 @@ Mashaly V1 ended "Follow The Social Accords for stories that unite people." over
 follow social accords for stories that unite people, that you're not gonna put the ending screen like that. You should follow for
 more stories."* **Rule:** the last spoken line is "Follow for more stories." over a real picture from the story, then the 1 s gold
 outro. No website screenshot as the end shot. formats/sa-story-style.md step 9 updated.
+
+## 2026-12-15 - Close-ups that fill the frame: the tall picture-in-blur window is approved (Winton V2)
+When a face fills the 9:16 frame there is no slot for a caption off the face. The glitch-gate rebuilds played those bites in the
+engine's "tall" window (the clip smaller, over a blurred copy of itself, captions under the window). Tal watched Winton V2
+(~19 s of window) and said: *"Window is fine."* **Rule:** for a full-face talking bite, prefer a re-frame or the slot above the
+head; if neither clears the face, the tall window is approved. The horizontal band/letterbox is still banned (12-13).
