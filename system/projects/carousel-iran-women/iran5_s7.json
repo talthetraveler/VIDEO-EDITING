@@ -1,0 +1,20 @@
+{
+ "slides": [
+  {
+   "top": {
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p31_podium.jpg",
+    "fx": 0.5,
+    "fy": 0.3,
+    "text": "I wish I sounded better while speaking at a rally.",
+    "zoom": 1.45
+   },
+   "bottom": {
+    "img": "iran2/dl/v2.jpg",
+    "fx": 0.5,
+    "fy": 0.35,
+    "name": "Vida Movahed",
+    "text": "She stood on a utility box in Tehran and silently waved her white headscarf on a stick. She was arrested, and later sentenced to a year in prison."
+   }
+  }
+ ]
+}
