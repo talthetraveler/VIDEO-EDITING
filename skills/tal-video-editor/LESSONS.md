@@ -5808,3 +5808,14 @@ person - for HIS voice keep similarity high (0.9-0.95), style 0, stability 0.5-0
 **Rule:** for Tal's own voice, send 2-3 short test reads (same 3 sentences, different settings) and let him choose BEFORE re-voicing
 a whole video. Reference: his real VO reel (assets/references/tal-own-vo-DT77olYDAJI) runs 4.1 words/s while talking. Don't run
 tighten.py on his voice unless he asks; his natural pauses are part of sounding like him.
+
+## 2026-12-15 (later) - Tal's voice picked, full sentences, faith stickers, softer ending (Sapir)
+- Voice A picked: VOICE 3s5Mlp2AkrifV1ZooVYY, STABILITY 0.55, SIMILARITY 0.95, STYLE 0, SPEED 1.0, no tighten.py.
+- *"It needs to make full sentences ... 'In the heart of Tehran, Jews built a hospital, and almost every single patient was Muslim'
+  ... that way it tells the story and [is] grammatically correct."* Narration flows as connected sentences (and/but/so), voiced a
+  paragraph per take; never chopped three-word lines.
+- *"Give me the AI voice ... and then give me this voice."* Deliver BOTH: AI narrator (George) and his voice.
+- *"When you say Jewish, add a Jewish star, Muslim, add an Islam thing, Christian..."* A faith sticker pops on the word:
+  ai-story-kit/faith-symbols/ (star_david.png, crescent.png - his images; cross.png made to match). Never on a face or text.
+- *"For more stories ... 1 second ... a glitch. It's way too fast."* The outro's white flash on a hard cut read as a glitch: outro is
+  now 1.8 s with a 0.35 s cross-fade (append-outro.sh, make-outro.mjs); hold the last picture ~0.8-1.0 s, ease the music out.
