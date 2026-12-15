@@ -5800,3 +5800,11 @@ Tal: *"the problem with the Sapir video is that it's way too slow, or like it so
 STABILITY 0.30, SIMILARITY 0.85, STYLE 0.45, then `ai-story-kit/tighten.py vo/*.wav` cuts pauses inside a line to 0.22 s:
 56.4 s -> 44.7 s of narration. voice.py now reads STABILITY/SIMILARITY/STYLE from story.py (defaults unchanged for George).
 The expressive settings add long pauses inside lines (up to 1 s), so tighten.py is part of the recipe, not optional.
+
+## 2026-12-15 (later) - Overcorrected Tal's voice: "doesn't sound like me ... way too fast now" (Sapir V4)
+V4 used SPEED 1.2 + STABILITY 0.30 + STYLE 0.45 + tighten.py on every pause. Tal: *"it doesn't sound like me ... You're not doing a
+good job. It's like it's way too fast now."* Two mistakes: (1) STYLE and low stability pull a Professional Voice Clone AWAY from the
+person - for HIS voice keep similarity high (0.9-0.95), style 0, stability 0.5-0.7; (2) I guessed twice instead of letting him pick.
+**Rule:** for Tal's own voice, send 2-3 short test reads (same 3 sentences, different settings) and let him choose BEFORE re-voicing
+a whole video. Reference: his real VO reel (assets/references/tal-own-vo-DT77olYDAJI) runs 4.1 words/s while talking. Don't run
+tighten.py on his voice unless he asks; his natural pauses are part of sounding like him.
