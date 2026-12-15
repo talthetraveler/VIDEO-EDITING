@@ -5824,3 +5824,10 @@ tighten.py on his voice unless he asks; his natural pauses are part of sounding 
 The archive-lighttable insert put a loupe circle over Dr. Sapir's eyes. Tal sent the frame: *"I don't like this animation."* It also
 broke "nothing covers a face". **Rule:** archive portraits get a clean print + gentle push-in; loupes, rings, stamps and highlights
 never sit on a face.
+
+## 2026-12-15 - Sapir V5 notes: sticker jump at a cut, crescent under MUSLIM, smaller logo
+Tal on V5 ("I think this is good"): (1) *"On 28 seconds there's like a glitch"* - the three faith stickers re-popped in a different
+place across a cut; stickers keep their screen position across a cut or leave with their shot. (2) The crescent goes under the word
+MUSLIM on the hook card, like the star with JEWS. (3) *"An issue with the sound on 22 seconds"* - an uneven clone take (isolated
+blip, uneven pauses): re-make the take and pick the smoothest envelope. (4) *"Make the Social Accords logo a bit smaller on the top
+right"* - base.css .wordmark now 74% (16/28/28 px, left 805, right edge kept); engine.py logo box updated.

@@ -58,10 +58,10 @@
       .strike { position: absolute; left: -3%; top: 50%; width: 106%; height: 16px; margin-top: -8px; background: #FACC27; border-radius: 8px; transform-origin: 0 50%; }
       .e2 { display: block; margin-top: 30px; font: 900 132px/1 "Montserrat", sans-serif; letter-spacing: -0.04em; color: #FACC27; }
       .e3 { margin-top: 70px; font-family: "Montserrat", sans-serif; font-weight: 700; }
-      .wordmark { position: absolute; left: 722px; top: 88px; text-align: left; line-height: 1; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 2px 14px rgba(0,0,0,.75); }          /* Tal 2026-11-24 "logo top right obv": the white lines vanished on bright photos, so a firmer shadow */          /* house logo, measured on Tal's Oasis of Peace 2026-11-23 (was right-aligned 17/29/31 px) */
+      .wordmark { position: absolute; left: 805px; top: 88px;          /* Tal 2026-12-15 (Sapir V5): "make the Social Accords logo a bit smaller" -> 74%, right edge kept */ text-align: left; line-height: 1; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 2px 14px rgba(0,0,0,.75); }          /* Tal 2026-11-24 "logo top right obv": the white lines vanished on bright photos, so a firmer shadow */          /* house logo, measured on Tal's Oasis of Peace 2026-11-23 (was right-aligned 17/29/31 px) */
       .wordmark span { display: block; font-family: "Montserrat", sans-serif; }
-      .wordmark .w1 { font-weight: 400; font-size: 22px; letter-spacing: 0.48em; color: #fff; }
-      .wordmark .w2 { font-weight: 400; font-size: 38px; letter-spacing: 0.40em; color: #fff; margin-top: 9px; }
-      .wordmark .w3 { font-weight: 700; font-size: 38px; letter-spacing: 0.39em; color: #CD9F3C; margin-top: 7px; }
+      .wordmark .w1 { font-weight: 400; font-size: 16px; letter-spacing: 0.48em; color: #fff; }
+      .wordmark .w2 { font-weight: 400; font-size: 28px; letter-spacing: 0.40em; color: #fff; margin-top: 7px; }
+      .wordmark .w3 { font-weight: 700; font-size: 28px; letter-spacing: 0.39em; color: #CD9F3C; margin-top: 5px; }
       .footage.bandbg { filter: blur(28px) brightness(0.42); }
       .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.38) 100%); }

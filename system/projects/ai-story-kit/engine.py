@@ -1449,7 +1449,7 @@ def _textboxes(items):
         if box_ and n_:
             out.append((id_, s0_, s0_ + d0_, box_))
     return out
-_TB = _textboxes(h) + [("logo", 0.0, DUR, (722, 88, 1040, 168))]          # the wordmark measured on a frame: 88-~165 px
+_TB = _textboxes(h) + [("logo", 0.0, DUR, (805, 88, 1040, 148))]          # the wordmark measured on a frame: 88-~165 px
 _TB.sort(key=lambda b: b[1])
 _seen = set()
 for p_ in range(len(_TB)):
