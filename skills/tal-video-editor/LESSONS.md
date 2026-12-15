@@ -5793,3 +5793,10 @@ When a face fills the 9:16 frame there is no slot for a caption off the face. Th
 engine's "tall" window (the clip smaller, over a blurred copy of itself, captions under the window). Tal watched Winton V2
 (~19 s of window) and said: *"Window is fine."* **Rule:** for a full-face talking bite, prefer a re-frame or the slot above the
 head; if neither clears the face, the tall window is approved. The horizontal band/letterbox is still banned (12-13).
+
+## 2026-12-15 - Tal's own ElevenLabs voice: fast and lively, never the George defaults (Sapir V2)
+Sapir V2 was narrated with Tal's Professional Voice Clone (3s5Mlp2AkrifV1ZooVYY) at the kit defaults (stability 0.45, speed 1.0).
+Tal: *"the problem with the Sapir video is that it's way too slow, or like it sounds like a robot."* Fix (V4): SPEED 1.2 (API max),
+STABILITY 0.30, SIMILARITY 0.85, STYLE 0.45, then `ai-story-kit/tighten.py vo/*.wav` cuts pauses inside a line to 0.22 s:
+56.4 s -> 44.7 s of narration. voice.py now reads STABILITY/SIMILARITY/STYLE from story.py (defaults unchanged for George).
+The expressive settings add long pauses inside lines (up to 1 s), so tighten.py is part of the recipe, not optional.
