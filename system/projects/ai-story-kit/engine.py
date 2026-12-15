@@ -1468,6 +1468,26 @@ for p_ in range(len(_TB)):
                 continue
             _seen.add(k_)
             GATE_ERR.append(f"OVERLAP  text {A_[0]} ({A_[1]:.2f}-{A_[2]:.2f}, y {a_[1]:.0f}-{a_[3]:.0f}) and {B_[0]} ({B_[1]:.2f}-{B_[2]:.2f}, y {b_[1]:.0f}-{b_[3]:.0f}) are on screen together in the same place. Move one (WHO chip / ROLEFONT_LOW / caption slot) or shorten it")
+# ---- 2026-12-15d: BIG NUMBERS, TITLES, CARD TEXT AND DATELINE CHIPS never cover a face (Buffett v2 ~30 s: "99%" num: across his nose
+# and mouth passed - only captions were face-checked). Every such element's full box (from the built HTML) is tested against the face
+# boxes (+20 % hair, +40 px under the chin) of every shot it is on screen over. A shot whose own overlay is a solid card (card:, a
+# full-card count:, wcard:) hides the picture and has no face to cover. Refused, not moved: these are designed placements.
+_FACEKIND = {"bn": "big number (num:)", "tw": "title", "cn": "count", "tg": "dateline/tag chip", "hb": "headline box", "wc": "card text"}
+for id_, t0_, t1_, (bx1, by1, bx2, by2) in _TB:
+    kk_ = re.match(r"([a-z]+)\d", id_)
+    if not kk_ or kk_.group(1) not in _FACEKIND:
+        continue
+    for q_, s_ in enumerate(shots):
+        if not (s_[0] < t1_ - 0.034 and s_[1] > t0_ + 0.034):
+            continue
+        fl5_ = s_[5]
+        if "wcard:" in fl5_ or "capok" in fl5_.split() or re.search(r"(^| )card:", fl5_) or re.search(r"(^| )count:(?!cap)", fl5_):
+            continue
+        hitf_ = [f_ for f_ in _screen_faces(q_) if not (f_[2] < bx1 or f_[0] > bx2) and by1 < f_[3] + 40 and by2 > f_[1] - 0.2 * (f_[3] - f_[1])]
+        if hitf_:
+            f_ = hitf_[0]
+            GATE_ERR.append(f"FACE     {_FACEKIND[kk_.group(1)]} {id_} ({t0_:.2f}-{t1_:.2f}, box y {by1:.0f}-{by2:.0f}) covers a face in shot {q_} {s_[3]} (face y {f_[1]:.0f}-{f_[3]:.0f}). Re-frame the picture (x / z / another photo), or put the number on a card")
+            break
 sfx = sorted(set((round(max(0, t), 2), n, d) for t, n, d in sfx))
 h.append(f'      <audio id="music" data-start="0" data-duration="{DUR}" data-track-index="80" src="sfx/music_lo.wav"></audio>')
 h.append(f'      <audio id="vo" data-start="0" data-duration="{VOICE_END:.2f}" data-track-index="10" src="voice.wav"></audio>')

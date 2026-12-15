@@ -25,3 +25,24 @@ For EACH story, in the order given:
 
 Report per story, concisely: ready folder path (gate stamped), refusals resolved and how, FIXED lines accepted/overridden, any
 tall-window use, open doubts, Montana content notes not acted on.
+
+## UPDATE 12-15b (engine live, commit c2a52cf)
+- The face gate now covers EVERY caption look (deploy, capx, default, obsession) and the WHO label; facesheet.py shows all looks.
+- story.py edits no longer wipe words.json (audio-hash stamp). No more touch/keep workarounds needed.
+- renderq2 names files "<slug> V<n>" from the version folder.
+- FACE refusal, in this order of preference: (1) re-frame the shot (x / zoom) so the chin clears; (2) the engine's slot above
+  the head (on hair/background), if it reads cleanly; (3) the "tall" picture-in-blur window for THAT BITE ONLY (precedent:
+  Mashaly's two talking bites); (4) swap the picture. NEVER the horizontal "band"/letterbox (Tal banned strips 12-13).
+  Never hide a spoken line's caption to dodge the gate unless nothing else works - and then say so.
+
+## UPDATE 12-15c (wave 2)
+- Engine 12-15c is live: safe chin on close-ups (box bottom or mouth + 1.0 x eye-mouth, +40 px), big key-word blocks face-checked.
+- Tal APPROVED the tall picture-in-blur window for full-face talking bites ("Window is fine"). Still never the horizontal band.
+- Ending: if the story ends on "Follow The Social Accords for stories that unite people" (or any website end card), replace the
+  line with exactly "Follow for more stories." (voice.py, the story's own VOICE) over a real picture; stories that end on their
+  own line without a CTA stay as they are. Give the last line a 0.8-1.0 s hold; ease the music out, no dead stop.
+  The outro is now 1.8 s with a 0.35 s cross-fade (append-outro.sh) - nothing to do in story.py.
+- Do NOT re-voice a story with another voice. Keep its narrator.
+- The A: drive is mounted again: projects whose sources live on A: can be rebuilt now (Dalia Ziada, Irena Sendler, Parastoo,
+  Imam Abubakar, Levi Marhabi) and close-ups can be re-cropped wider from the A: originals where that beats a window.
+- glitchcheck now tolerates planned cuts within 1 frame.

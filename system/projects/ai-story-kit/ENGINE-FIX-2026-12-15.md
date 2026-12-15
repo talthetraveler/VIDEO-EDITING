@@ -491,3 +491,27 @@ Cost of the safer chin on the other copies:
 | Sugihara (current) | passes | passes |
 
 Expect more FACE refusals on close-up bites in the rebuild wave.
+
+### b11. Big numbers, titles, card text and tag chips go through the face check too (2026-12-15d, Buffett v2 "99%")
+Before, only captions (and the WHO label and caption-slot counters) were checked against faces.
+
+What changed:
+- After the build, every `num:` big number, `title:`, full-card `count:`, `tag:` dateline chip, `hbox:` headline and word-card text
+  is checked with its full box from the built HTML. It is compared with the face boxes (20 % hair margin above, 40 px under the
+  safe chin) of every shot it is on screen over.
+- A shot whose own overlay is a solid card (`card:`, a full `count:`, `wcard:`) hides the picture and is skipped. `capok` skips a shot.
+- These elements are REFUSED, not moved, because their placement is designed.
+- Backup: `engine.py.bak-2026-12-15d`. Replaced via temp + `mv`.
+
+Control (copy of Buffett v2):
+
+```
+live engine before : 1 refused (caption c10 only) - the 99% passed
+now                : 2 refused - REFUSED FACE big number (num:) bn8 (29.86-33.40, box y 640-870) covers a face in shot 8
+                     ku-portrait.jpg (face y 339-1045)
+```
+
+Regression:
+- Hanukkah: 0 refused. Current Sugihara: 0 refused.
+- Faiq copy: one more refusal. The `title:` "FAIQ AL-SHEIKH ALI" (y 1090-1360) is over the faiq_a tall shot, whose face box with
+  the safe chin runs to 1196. Its old render is gone, so this was not checked by eye.
