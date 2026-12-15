@@ -5866,3 +5866,10 @@ right"* - base.css .wordmark now 74% (16/28/28 px, left 805, right edge kept); e
   true peak.
 - A tall window cannot fix a face the SOURCE crop already cut (Al Samawi b5: the 404x720 crop clips his head). Re-crop from the
   wide original, or play the line over another picture (the rescuers who "said yes").
+
+## 2026-12-16 - Podcast headline: centred, low, first 3 seconds only (will.i.am)
+Montana on will.i.am V4: the headline at y 250 blocked his head. My V5 fix moved it to the top band, left-aligned and smaller,
+and at a punch-in his hat still touched it. Tal: "I liked it how it was centered in the middle. Just put it down lower and
+... only for the first 3 seconds ... it doesn't have to cover his face." So the premise headline on a podcast clip stays
+CENTRED at its normal size, sits LOW (y 1480, under the captions, clear of the chin) and leaves after 3 s
+(`HLDUR = 3.0`, new knob in podcast.py). Don't solve "it covers the face" by restyling a title he liked; move it or shorten it.

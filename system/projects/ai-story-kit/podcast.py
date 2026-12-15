@@ -20,6 +20,7 @@
 #        ("punch",  {"img": "raw/x.jpg" or None (over the live face), "words": [(src_t, "NOT"), ...], "tag": "..."})      the yellow punch block over a photo
 #   FLASH  = (src_t_after, ["raw/a.jpg", ...])     a 4-frame flash montage in the silence after that source time, then a light leak
 #   HEADLINE = "LINE ONE|LINE TWO"           optional: the premise held at the top for the whole clip (BJEA look)
+#   HLDUR = 3.0                               optional (2026-12-16, Tal on will.i.am): show the headline only for the first N seconds
 #   FIX    = [(about_out_s, "Pugrams,", "pogroms,")]   caption spelling fixes, read as English
 #   MUSIC  = [(out_t, gain_db), ...]               music bed keyframes (sfx/music_lo.wav); [] = no bed
 #   LEVEL  = True        2026-11-26 "the level" (assets/references/podcast-level-refs + podcast-edit-refs STUDY.md): an automatic
@@ -397,7 +398,7 @@ h.append(f'      <div id="nt" class="clip" data-start="{na:.3f}" data-duration="
 tl.append(f'tl.fromTo("#ntg", {{clipPath:"inset(0 100% 0 0)"}}, {{clipPath:"inset(0 0% 0 0)", duration:0.2, ease:"power2.out"}}, {na:.3f}); tl.to("#ntg", {{opacity:0, duration:0.15}}, {na + 2.42:.3f});')
 HL = getattr(C, "HEADLINE", "")          # BJEA (will.i.am reference, 73K): the premise stays on screen the whole time, two lines, top
 if HL:
-    h.append(f'      <div id="hl" class="clip" data-start="0" data-duration="{CUT_DUR:.3f}" data-track-index="19"><div class="headl">' + "".join(f"<span>{x}</span>" for x in HL.split("|")) + "</div></div>")
+    h.append(f'      <div id="hl" class="clip" data-start="0" data-duration="{min(CUT_DUR, getattr(C, 'HLDUR', 0) or CUT_DUR):.3f}" data-track-index="19"><div class="headl">' + "".join(f"<span>{x}</span>" for x in HL.split("|")) + "</div></div>")
     for ha, hb in hide:          # the premise steps aside while a title block is up (they share the top of the frame)
         tl.append(f'tl.set("#hl .headl", {{opacity:0}}, {max(0, ha - 0.05):.3f}); tl.set("#hl .headl", {{opacity:1}}, {hb:.3f});')
 h.append(f'      <div id="logo" class="clip" data-start="0" data-duration="{CUT_DUR:.3f}" data-track-index="20"><div class="wordmark"><span class="w1">THE</span><span class="w2">SOCIAL</span><span class="w3">ACCORDS</span></div></div>')
