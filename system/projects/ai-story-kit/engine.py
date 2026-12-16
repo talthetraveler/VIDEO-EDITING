@@ -644,11 +644,6 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     fl = flags.split()
     z = next((float(f[1:]) for f in fl if re.fullmatch(r"z[\d.]+", f)), 1.0)
     k0, k1 = round(k0 * z, 3), round(k1 * z, 3)
-    if k == "P" and "still" not in flags and z >= 1.0:
-        # 2026-12-16: a photo slides 18 px (drift below) while it pushes in, but it started at scale 1.0, so the slide uncovered an
-        # 18 px BLACK strip on one edge for the first 5-12 frames of every photo shot (head-covering V4: 12 of 19 photo shots,
-        # right/left 10 px luma 8). 1.04 covers 2 x 18 px of 1080 with margin; the push keeps its size.
-        k0, k1 = max(k0, round(1.04 * z, 3)), max(k1, round(k1 + (1.04 * z - k0), 3))
     _pf = max([float(p_.split(":")[2]) if p_.count(":") > 1 else 1.6 for p_ in fl if p_.startswith("punch:")] or [1.0])
     SHOTGEO[i] = {"path": MEDIA[i]["src"] if i in MEDIA else f"photos/{ref}", "ts": [MEDIA[i]["ms"] + d * f_ for f_ in (0.15, 0.5, 0.85)] if i in MEDIA else [None],
                   "mode": mode, "x": x if isinstance(x, (int, float)) else 50, "k": (k0, max(k1, 1.16 if "cine" in flags else k1) * _pf)}
@@ -920,13 +915,13 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
         tp_ = min(max(t0 + 0.12, _onsets([pw_], seg, st, en)[0]), en - 0.12)
         ks_, ke_ = (k0, k0) if "still" in flags else (k0, k1)
         r_ = (tp_ - t0) / max(0.01, en - t0)
-        km_, xm_ = round(ks_ + (ke_ - ks_) * r_, 4), round(drift * (1 - 2 * r_), 2)
-        tl.append(f'tl.fromTo("#v{i}", {{scale:{ks_}, x:{drift}}}, {{scale:{km_}, x:{xm_}, duration:{tp_ - t0:.2f}, ease:"none"}}, {t0:.2f});')
+        km_, xm_ = round(ks_ + (ke_ - ks_) * r_, 4), round(-drift * r_, 2)          # 2026-12-16: the slide starts at x 0 (see below)
+        tl.append(f'tl.fromTo("#v{i}", {{scale:{ks_}, x:0}}, {{scale:{km_}, x:{xm_}, duration:{tp_ - t0:.2f}, ease:"none"}}, {t0:.2f});')
         tl.append(f'tl.fromTo("#v{i}", {{scale:{round(km_ * pf_, 4)}, x:{xm_}}}, {{scale:{round(ke_ * pf_, 4)}, x:{-drift}, duration:{en - tp_:.2f}, ease:"none", immediateRender:false}}, {tp_:.2f});')
         sfx.append((tp_ - 0.42, "whoosh", 0.57))
     elif d >= 99 and "still" not in flags:          # the mid-shot punch-in read as a cut: off
         mid = t0 + (en - t0) / 2
-        tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:{drift}}}, {{scale:{k1}, x:0, duration:{mid - t0:.2f}, ease:"none"}}, {t0:.2f});')
+        tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:0}}, {{scale:{k1}, x:0, duration:{mid - t0:.2f}, ease:"none"}}, {t0:.2f});')
         tl.append(f'tl.fromTo("#v{i}", {{scale:{k1 + 0.14:.2f}, x:0}}, {{scale:{k1 + 0.2:.2f}, x:{-drift}, duration:{en - mid:.2f}, ease:"none"}}, {mid:.2f});')
     elif "still" not in flags and "cine" not in flags:
         pv_ = PUSHEND.get(i - 1)
@@ -938,7 +933,10 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
             GATE_NOTE.append(f"photo     shot {i} {seg} {ref} at {st:.2f}: the same photo at the same framing as the shot before - its push-in carries on (scale {ks_} -> {ke_}) instead of jumping back")
             PUSHEND[i] = ((ref, x, z), ke_, xs_, pv_[3])
         else:
-            tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:{drift}}}, {{scale:{k1}, x:{-drift}, duration:{max(0.04, en - t0):.2f}, ease:"none"}}, {t0:.2f});')
+            # 2026-12-16: the slide used to run x +18 -> -18 from scale 1.0, so its first frames uncovered an 18 px BLACK strip down one
+            # edge (head-covering V4: 12 of 19 photo shots). It now runs x 0 -> -18: the push-in always covers the slide (at scale 1+0.06t
+            # the margin is 32t px each side, the slide 18t px). Same zoom as before, so the face gate's measurements still hold.
+            tl.append(f'tl.fromTo("#v{i}", {{scale:{k0}, x:0}}, {{scale:{k1}, x:{-drift}, duration:{max(0.04, en - t0):.2f}, ease:"none"}}, {t0:.2f});')
             if k == "P":
                 PUSHEND[i] = ((ref, x, z), k1, -drift, max(0.1, en - t0))
     if "tint" in flags:

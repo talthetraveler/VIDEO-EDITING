@@ -5891,6 +5891,8 @@ Each still photo slides 18 px sideways while it pushes in (`drift`), but it star
 18 px BLACK strip down the left or right edge for the first 5-12 frames of every photo shot. Measured on head-covering V4:
 12 of 19 photo shots, the outer 10 px at luma 8 while the picture was 160. glitchcheck, blackcheck and qa-gate all passed it
 (it is a sliver, not a cut or a black frame); found only because qa-gate's duplicate-shot check tripped near one and the frames
-were measured edge by edge. Fix: engine.py starts every sliding photo at scale 1.04 (covers 2 x 18 px of 1080). Every kit
-story rendered before 2026-12-16 has it; all are being re-rendered. CHECK: after any change to a move, measure the outer 10 px
-of the first frame of each photo shot - `grep "scale:1.0, x:-\?18" index.html` must find nothing.
+were measured edge by edge. Fix: the slide now runs x 0 -> -18 instead of +18 -> -18, so the push-in always covers it (margin
+32t px a side at scale 1+0.06t, slide 18t px). The first fix, starting at scale 1.04, made faces 4% bigger and the face gate then
+refused 3-7 captions in older stories (Faiq, Hayun, Ella, Save a Child's Heart, Red Sea): change the slide, never the zoom.
+Every kit story rendered before 2026-12-16 has the strip; all are being re-rendered. CHECK: `grep "scale:1.0, x:-\?18" index.html`
+must find nothing, and measure the outer 10 px of the first frame of a photo shot on the render.

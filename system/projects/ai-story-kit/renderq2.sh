@@ -6,6 +6,8 @@
 # and passed its GLITCH GATE (timeline.json "gate" stamp, with story.py and index.html unchanged since); (2) the outro is
 # append-outro.sh (no judder, no audio drop at the join); (3) blackcheck.sh also fails a NEAR-black stretch >= 0.5 s.
 # A failed check still stops the video: no "<name> V1.mp4" is made (the 2026-12-06 runner shipped Hedy past a failed blackcheck).
+# 2026-12-16: a queue line "POD:<podcast clip dir>" renders a podcast clip through the podcast lane instead (one render runner for both)
+if [[ "$1" == POD:* ]]; then exec bash "$(cd "$(dirname "$0")" && pwd)/podlane.sh" "${1#POD:}"; fi
 HFBIN=/c/Users/taldo/AppData/Local/npm-cache/_npx/8b1d39f893cfde56/node_modules/hyperframes/bin/hyperframes.mjs   # 0.8.133 DIRECT: npx render hung 3x with an empty log (2026-12-05/06; npx cache lock when another npx runs)
 K="$(cd "$(dirname "$0")" && pwd)"
 export PYTHONUTF8=1 TEMP=C:/Users/taldo/AppData/Local/Temp/hfq TMP=C:/Users/taldo/AppData/Local/Temp/hfq
