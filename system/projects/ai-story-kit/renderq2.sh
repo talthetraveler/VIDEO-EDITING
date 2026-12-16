@@ -46,7 +46,7 @@ sys.exit(0 if ok else 1)" || { echo "SKIP $name: index.html was not built (or wa
     else echo "  glitchcheck could not run (exit $gc) - UNCHECKED, see _glitchcheck.log; qa-gate.mjs re-runs it before any upload"; fi
   fi
   if [ -n "$qafail" ]; then
-    ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER FAILED-QA.mp4"
+    ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.75:attack=2:release=40:level=false" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER FAILED-QA.mp4"
     ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg
     echo "$(date '+%F %T') $qafail" > _QA-FAILED.txt
     echo "$(date '+%F %T') FAILED $d: $qafail" >> "$K/_renderfailed.log"
@@ -54,7 +54,7 @@ sys.exit(0 if ok else 1)" || { echo "SKIP $name: index.html was not built (or wa
     continue
   fi
   rm -f _QA-FAILED.txt
-  ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER.mp4"
+  ffmpeg -v error -y -i final_draft.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.75:attack=2:release=40:level=false" -ar 48000 -c:v copy -c:a aac -b:a 192k "$name $VER.mp4"
   ffmpeg -v error -y -i "$name $VER.mp4" -vf scale=720:1280:flags=lanczos -c:v libx264 -crf 19 -maxrate 4M -bufsize 8M -preset slow -pix_fmt yuv420p -c:a copy "$name $VER (phone).mp4"
   ffmpeg -v error -y -i final_draft.mp4 -vf "fps=2,scale=120:-1,tile=14x10" -frames:v 1 _sheetq.jpg
   ffmpeg -v error -y -i "$name $VER.mp4" -vn -ac 1 -ar 16000 _chk.flac && curl -s https://api.groq.com/openai/v1/audio/transcriptions \

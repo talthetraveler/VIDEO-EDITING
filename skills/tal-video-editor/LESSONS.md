@@ -5873,3 +5873,15 @@ and at a punch-in his hat still touched it. Tal: "I liked it how it was centered
 ... only for the first 3 seconds ... it doesn't have to cover his face." So the premise headline on a podcast clip stays
 CENTRED at its normal size, sits LOW (y 1480, under the captions, clear of the chin) and leaves after 3 s
 (`HLDUR = 3.0`, new knob in podcast.py). Don't solve "it covers the face" by restyling a title he liked; move it or shorten it.
+
+## 2026-12-16 - The face gate missed a Black woman's face (Chabad Jamaica, p_social)
+The AI-story face finder found no face on a photo of a Black woman, so the gate accepted a caption at y 960 under her chin.
+Until the detector is checked on darker skin, LOOK at the face sheet for every shot with a Black or dark-lit face; never trust
+"0 refused" there. Same rebuild: cuts within 0.3 s of a word get snapped onto the word on split bites - place them further out.
+
+## 2026-12-16 - A flag sticker landed on Lourd's mouth (the gate does not face-check stickers)
+`flag:CODE@WORD` puts the sticker at a FIXED 540,1250. On a tall-window shot (h_set, z0.55) her face sits low in the window, so
+the Israeli flag covered her mouth and chin for a second - "0 refused" from the gate, caught only on the 1-fps sheet. Stickers,
+flags and counters are not face-checked like captions are: on any shot with a face, either place the sticker clear of it
+(`@x,y`) or drop it, and look at the frame where it appears before sending. Same day, second case: Jews from Everywhere put the
+China flag on a woman's eye and the Nigeria flag on a man's kippah (strip shots, no position given). Moved to @540,1650, under the caption.
