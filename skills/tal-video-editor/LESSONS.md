@@ -5885,3 +5885,12 @@ the Israeli flag covered her mouth and chin for a second - "0 refused" from the 
 flags and counters are not face-checked like captions are: on any shot with a face, either place the sticker clear of it
 (`@x,y`) or drop it, and look at the frame where it appears before sending. Same day, second case: Jews from Everywhere put the
 China flag on a woman's eye and the Nigeria flag on a man's kippah (strip shots, no position given). Moved to @540,1650, under the caption.
+
+## 2026-12-16 - Every photo shot opened with a black strip on one edge (AI-story kit)
+Each still photo slides 18 px sideways while it pushes in (`drift`), but it started at scale 1.0, so the slide uncovered an
+18 px BLACK strip down the left or right edge for the first 5-12 frames of every photo shot. Measured on head-covering V4:
+12 of 19 photo shots, the outer 10 px at luma 8 while the picture was 160. glitchcheck, blackcheck and qa-gate all passed it
+(it is a sliver, not a cut or a black frame); found only because qa-gate's duplicate-shot check tripped near one and the frames
+were measured edge by edge. Fix: engine.py starts every sliding photo at scale 1.04 (covers 2 x 18 px of 1080). Every kit
+story rendered before 2026-12-16 has it; all are being re-rendered. CHECK: after any change to a move, measure the outer 10 px
+of the first frame of each photo shot - `grep "scale:1.0, x:-\?18" index.html` must find nothing.

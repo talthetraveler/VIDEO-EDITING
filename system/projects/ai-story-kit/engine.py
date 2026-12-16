@@ -644,6 +644,11 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     fl = flags.split()
     z = next((float(f[1:]) for f in fl if re.fullmatch(r"z[\d.]+", f)), 1.0)
     k0, k1 = round(k0 * z, 3), round(k1 * z, 3)
+    if k == "P" and "still" not in flags and z >= 1.0:
+        # 2026-12-16: a photo slides 18 px (drift below) while it pushes in, but it started at scale 1.0, so the slide uncovered an
+        # 18 px BLACK strip on one edge for the first 5-12 frames of every photo shot (head-covering V4: 12 of 19 photo shots,
+        # right/left 10 px luma 8). 1.04 covers 2 x 18 px of 1080 with margin; the push keeps its size.
+        k0, k1 = max(k0, round(1.04 * z, 3)), max(k1, round(k1 + (1.04 * z - k0), 3))
     _pf = max([float(p_.split(":")[2]) if p_.count(":") > 1 else 1.6 for p_ in fl if p_.startswith("punch:")] or [1.0])
     SHOTGEO[i] = {"path": MEDIA[i]["src"] if i in MEDIA else f"photos/{ref}", "ts": [MEDIA[i]["ms"] + d * f_ for f_ in (0.15, 0.5, 0.85)] if i in MEDIA else [None],
                   "mode": mode, "x": x if isinstance(x, (int, float)) else 50, "k": (k0, max(k1, 1.16 if "cine" in flags else k1) * _pf)}
