@@ -7,7 +7,11 @@
 import sys, os, re, subprocess
 d = sys.argv[1]
 VID = sys.argv[2] if len(sys.argv) > 2 else os.path.join(d, "draft.mp4")
-log = open(os.path.join(d, "_eng.log"), encoding="utf-8").read()
+# 2026-12-16: the NEWEST engine log, not always _eng.log - a re-gate run writes _eng_regate.log / _eng_fix.log, and reading a stale
+# _eng.log flagged a planned cut as a glitch (head-covering V4: the Talmud shot moved 43.88 -> 44.82, the old plan said no cut there)
+import glob
+_logs = [f for f in glob.glob(os.path.join(d, "_eng*.log")) if re.search(r"^\s+[\d.]+-\s*[\d.]+\s+\w+\s+\w\s+\S+", open(f, encoding="utf-8", errors="replace").read(), re.M)]
+log = open(max(_logs, key=os.path.getmtime) if _logs else os.path.join(d, "_eng.log"), encoding="utf-8").read()
 shots = [(float(a), float(b), seg, k, ref) for a, b, seg, k, ref in re.findall(r"^\s+([\d.]+)-\s*([\d.]+)\s+(\w+)\s+(\w)\s+(\S+)", log, re.M)]
 # the planned transitions: a "flash"/"whip"/"pan" makes a 1-2 frame picture change on purpose
 FL = {}
