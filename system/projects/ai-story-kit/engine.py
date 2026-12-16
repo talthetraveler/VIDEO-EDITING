@@ -893,6 +893,17 @@ for i, (st, en, k, ref, x, flags, seg) in enumerate(shots):
     if "shim" in fl:
         sfx.append((st + 0.1, "shimmer", 2.48))
     drift = 0 if (isvid or "still" in flags) else (-1) ** i * 18
+    # 2026-12-16: the slide must go TOWARD the side the push-in grows. The zoom is anchored at the framing point (transform-origin
+    # x%), so at x 100% the picture only grows to the left: a slide to the left then uncovered a black strip on the RIGHT edge
+    # (Emmanuel Acho p_kids2, x 100%). Framed right of centre -> slide right; left of centre -> slide left; centre -> alternate.
+    try:
+        ox_ = 50.0 if mode in ("band", "win", "wide", "tall") else float(x)
+    except (TypeError, ValueError):
+        ox_ = 50.0
+    if drift and ox_ > 50:
+        drift = -18          # ends at x +18 (moves right)
+    elif drift and ox_ < 50:
+        drift = 18           # ends at x -18 (moves left)
     t0 = st
     if "pan" in flags.split():          # Sheikh Musa reference: whip pan, sideways smear (not a scale pop), 0.28 s, whoosh
         dp_ = round(min(0.28, max(0.04, d * 0.5)), 2)          # 2026-12-15b: never longer than half the shot (a 0.2 s shot gave a negative push duration)
