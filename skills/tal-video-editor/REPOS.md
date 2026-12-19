@@ -1443,3 +1443,23 @@ Python 3.12.10. ffmpeg 9.0.1 (needs 7+). Codex CLI absent, so the ✦ image-gene
   `page.goto` timeout. Renders go through the coordinator's queue lanes anyway (memory: render-one-queue).
 - Test files in `A:/_work/lemo-test/` were deleted after measuring.
 - The old vendor copy (`f171360`) is left in place; the skill uses the A: clone only.
+
+## The "AI Video Studio" brief, items 16-30 (Tal pasted it 2026-12-19; items 1-15 are the table above)
+
+| # | repo | status 2026-12-19 | test | where |
+|---|---|---|---|---|
+| 16 | `FFmpeg/FFmpeg` | **works** | ffmpeg 9.0.1 full build (Gyan); libplacebo + Vulkan used by `iphone-sdr.py` | PATH |
+| 17 | `remotion-dev/remotion` | **works** | 4.0.520, the whole Remotion side of the pipeline | `system/node_modules` |
+| 18 | `m-bain/whisperX` | **works** | the caption alignment authority (`tools/align-cache.py`) | system Python |
+| 19 | `Breakthrough/PySceneDetect` | **works** | 0.7.1 | system Python |
+| 20 | `opencv/opencv` | **works** | cv2 5.0.0; Haar faces in `capface-check.py` | system Python |
+| 21 | `Zulko/moviepy` | **installed + works** (new) | 2.1.2: a 1 s 1080x1920 30 fps clip, 30 frames | `A:\tools\studio-venv` (own venv; slow renderer - never the main pipeline) |
+| 22 | `librosa/librosa` | **works** | 1.0.0; the pitch split of interviewer vs coach on the Dose shoot | system Python |
+| 23 | `facebookresearch/demucs` | **works** | 4.1.0 | system Python |
+| 24 | `google-ai-edge/mediapipe` | **installed + works** (new) | 1.5.0, Tasks API imports; **`mp.solutions` is gone in 1.x** (the old face_tracker break) | `A:\tools\studio-venv` |
+| 25 | `greensock/GSAP` | **works** | inside HyperFrames (gsap 3.14) | HyperFrames CLI |
+| 26 | `diffusionstudio/editor` | **cloned, not built** | `af570c1`, MPL-2.0, active (Oct 2026). An Electron editor that writes edits as code; its `npx skills add diffusionstudio/skills` would add "make a video" triggers that compete with tal-video-editor, so NOT added. Tal Studio (localhost:4400) already is the visual layer | `A:\tools\repos\diffusionstudio-editor` |
+| 27 | `SYSTRAN/faster-whisper` | **works** | 1.2.1 | system Python |
+| 28 | `blender/blender` | **works** | Blender 5.3.0 portable, headless | `A:\tools\blender-5.3.0-windows-x64` |
+| 29 | `mrdoob/three.js` | **works** | 0.186, one 1080x1920 frame headless | `A:\tools\three-test` |
+| 30 | `ManimCommunity/manim` | **installed + works** (new) | 0.22.1: `Write(Text("Shalom"))` rendered at 480p15 | `A:\tools\studio-venv\Scripts\manim` |
