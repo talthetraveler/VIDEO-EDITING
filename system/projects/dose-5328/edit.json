@@ -17,7 +17,13 @@
   "christian": "Christian",
   "shabbat shalom": "Shabbat shalom",
   "Alekh Adash": "Oleh Hadash",
-  "alekh adash": "Oleh Hadash"
+  "alekh adash": "Oleh Hadash",
+  "from family.": "for my family.",
+  "bad job": "do job",
+  "start a repatriation system": "started repatriation (aliyah)",
+  "repatriation system": "repatriation (aliyah)",
+  "I I in Israel": "I'm in Israel",
+  "two months ago": "Two months ago"
  },
  "title": "",
  "out": "DOSE_5328_RAW.mp4",
@@ -38,9 +44,9 @@
   [
    "local-1f31e82616f3d0cb",
    3.563,
-   10.688,
+   7.99,
    0.5,
-   "I was born in Moscow in Russia and all my life I live in Moscow from family. My father is a musician from 19",
+   "I was born in Moscow in Russia and all my life I live in Moscow from family.",
    null,
    {
     "nocap": true
@@ -48,43 +54,10 @@
   ],
   [
    "local-1f31e82616f3d0cb",
-   11.051,
-   14.42,
-   0.5,
-   "years of Soviet Union and I'm a musician too.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-1f31e82616f3d0cb",
-   15.994,
-   23.0,
-   0.5,
-   "I'm a creator from Russia and I try myself to make myself popularity, be a superstar in Russia.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-1f31e82616f3d0cb",
-   23.36,
-   32.36,
-   0.5,
-   "but Russian industry is so bad because people are not friendly. He tried to bite you. Big producers, big labels tried to bite you.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-1f31e82616f3d0cb",
-   32.522,
+   34.408,
    37.778,
    0.5,
-   "And two months ago, my stepfather kicked me out of the house.",
+   "two months ago, my stepfather kicked me out of the house.",
    null,
    {
     "nocap": true

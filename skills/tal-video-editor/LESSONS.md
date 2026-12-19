@@ -5954,3 +5954,10 @@ DOSE merge pass in phrase-captions: a piece shown under 0.8 s joins the next (<=
 two balanced lines at one size). 5321: 108 -> 63 cues, under-0.8 s 14 -> 5 (the opening question pops + min-read holds).
 I also flagged every follow-up question with the big look, then undid it: the measured reference gives ONLY the opening
 question the big look (`formats/street-qa-dose.md`) - read the format before "improving" on it.
+
+## 2026-12-19 - Dose 5328 (Russian musician) notes from Tal
+Tal on V1: keep "born in Moscow, in Russia, and all my life I live in Moscow for my family", cut there; drop the father /
+creator / "big labels tried to bite you" stretch (film 6.6-28.5 s) and resume on "two months ago my stepfather kicked me out";
+the caption is "go to do job", not "bad job" (the transcript misheard him); "repatriation" gets a bracket so a viewer knows
+what it means. Rule: on a non-native speaker, read the caption against his MOUTH and the sense, not the transcript; and a
+long backstory that does not reach the turning point (kicked out -> streets -> Israel) is cut before it.

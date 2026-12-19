@@ -7,10 +7,10 @@ p = Pov("dose-2026-12-19"); p.dir = os.path.dirname(os.path.abspath(__file__))
 B = p.B
 beats = [
     B("5328", "What's the experience", "your life?", question=True),
-    B("5328", "I was born in Moscow", "a musician too."),
-    B("5328", "I'm a creator from Russia", "superstar in Russia."),
-    B("5328", "but Russian industry", "labels tried to bite you."),
-    B("5328", "And two months ago", "out of the house."),
+    # Tal 2026-12-19 notes on V1: cut after "...in Moscow for my family", drop the father / creator / big-labels part
+    # (film 6.6-28.5 s), resume on the stepfather line
+    B("5328", "I was born in Moscow", "family."),
+    B("5328", "two months ago", "out of the house.", after=34),
     B("5328", "He told me", "go to bad job.", after=37),
     B("5328", "And I fight with", "my stepfather."),
     B("5328", "I live outside", "streets in Moscow."),
@@ -47,7 +47,11 @@ beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5328_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
         autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.74, maxZoom=1.12,
-        fix={"Alekh Adash": "Oleh Hadash", "alekh adash": "Oleh Hadash"})
+        fix={"Alekh Adash": "Oleh Hadash", "alekh adash": "Oleh Hadash",
+             # Tal 2026-12-19: "for my family"; "go to do job, not bad job"; repatriation explained in brackets
+             "from family.": "for my family.", "bad job": "do job",
+             "start a repatriation system": "started repatriation (aliyah)", "repatriation system": "repatriation (aliyah)",
+             "I I in Israel": "I'm in Israel", "two months ago": "Two months ago"})
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json
 _p = os.path.join(p.dir, "edit.json"); _d = json.load(open(_p, encoding="utf-8"))
