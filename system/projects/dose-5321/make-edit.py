@@ -45,7 +45,7 @@ beats[-1][2] = round(beats[-1][2] + 1.0, 2)
 beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5321_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
-        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.842, maxZoom=1.12,
+        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.74, maxZoom=1.12,
         fix={"don know": "don't know", "there no reward": "there's no reward", "where there is no risk": "where there's no risk", "where it easy": "where it's easy", "it not worth": "it's not worth", "where it difficult": "where it's difficult", "i've": "I've", "i think": "I think"})
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json

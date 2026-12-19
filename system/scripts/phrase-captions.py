@@ -340,6 +340,22 @@ for n, b in enumerate(cfg["beats"], 1):
                         nxt += [[a2, cut, t1], [cut, z2, t3]]
                     parts = nxt
                 fit += [p + [sb] for p in parts]
+            if DOSE and not push.get("question"):
+                # 2026-12-19 (Dose 5321: fast speech left 3-word answer captions on screen 0.26-0.44 s): a piece that
+                # would show under 0.8 s joins the next one, up to 7 words (render_dose puts it on two lines), and never
+                # across a sentence end. Same rule as holdCaptions in the builder (LESSONS 62, 66).
+                mg = []
+                for p_ in fit:
+                    if mg:
+                        a0, z0, t0, s0 = mg[-1]
+                        if p_[0] - a0 < 0.8 and len((t0 + " " + p_[2]).split()) <= 7 and not re.search(r"[.!?]$", t0):
+                            mg[-1] = [a0, p_[1], t0 + " " + p_[2], s0]
+                            continue
+                    mg.append(list(p_))
+                if len(mg) > 1 and mg[-1][1] - mg[-1][0] < 0.8 and len((mg[-2][2] + " " + mg[-1][2]).split()) <= 7 \
+                        and not re.search(r"[.!?]$", mg[-2][2]):
+                    mg[-2:] = [[mg[-2][0], mg[-1][1], mg[-2][2] + " " + mg[-1][2], mg[-2][3]]]
+                fit = mg
             for k, (a, z, t, sb) in enumerate(fit):
                 nxt = fit[k + 1][0] if k + 1 < len(fit) else d
                 z = min(nxt, max(z + 0.25, a + 0.8))  # readable, never past the next line or the cut

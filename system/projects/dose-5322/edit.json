@@ -7,7 +7,7 @@
  "denoise": "auto",
  "captionStyle": "dose",
  "capSize": 84,
- "capY": 0.842,
+ "capY": 0.74,
  "captionFix": {
   "israel": "Israel",
   "jewish": "Jewish",
@@ -81,9 +81,20 @@
   [
    "local-1cb7dc40aac517d7",
    39.941,
+   41.479,
+   0.5,
+   "And what inspires you?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   42.605,
    43.5,
    0.5,
-   "And what inspires you? The beach.",
+   "The beach.",
    null,
    {
     "nocap": true
@@ -92,9 +103,20 @@
   [
    "local-1cb7dc40aac517d7",
    45.601,
+   46.94,
+   0.5,
+   "What makes you happy?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   47.384,
    49.34,
    0.5,
-   "What makes you happy? To see people dance.",
+   "To see people dance.",
    null,
    {
     "nocap": true,

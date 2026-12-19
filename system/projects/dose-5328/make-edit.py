@@ -46,7 +46,7 @@ beats[-1][2] = round(beats[-1][2] + 1.0, 2)          # hold the smile ~1 s after
 beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5328_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
-        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.842, maxZoom=1.12,
+        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.74, maxZoom=1.12,
         fix={"Alekh Adash": "Oleh Hadash", "alekh adash": "Oleh Hadash"})
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json

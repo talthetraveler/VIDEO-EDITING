@@ -5945,3 +5945,12 @@ and clears the chin - when both cannot hold, the box goes ABOVE the head, never 
 Tal: *"I asked you to fix the Iran carousel, and you told me you fixed it. But you didn't upload the picture to frame."* Slide 3
 of Iran Women 2 was re-rendered at 02:16 (new top line) and reported fixed; the file never left the laptop. Uploaded as `3 v6.png`
 to IRAN WOMEN 2 - MONTANA. Rule: a fix to something already on Frame.io is reported done only with the new file_id in hand.
+
+## 2026-12-19 - Dose answers flashed and sat on the mic flag (caught before sending)
+First Dose render (5321): answer captions at y 0.842 sat ON the white-and-gold SOCIAL ACCORDS mic flag, white on a white
+shirt, and fast speech split into 3-word pieces gave 14 captions of 0.26-0.44 s. Fixed in the pipeline, all six re-captioned:
+answers at capY 0.74 (above the flag, below the chin; capface 0 hits), a dark outline under the white (render_dose), and a
+DOSE merge pass in phrase-captions: a piece shown under 0.8 s joins the next (<= 7 words, never across a sentence end,
+two balanced lines at one size). 5321: 108 -> 63 cues, under-0.8 s 14 -> 5 (the opening question pops + min-read holds).
+I also flagged every follow-up question with the big look, then undid it: the measured reference gives ONLY the opening
+question the big look (`formats/street-qa-dose.md`) - read the format before "improving" on it.

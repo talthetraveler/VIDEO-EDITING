@@ -11,8 +11,10 @@ beats = [
     B("5322", "I knew in my heart", "music producer."),
     B("5322", "And what's your favorite", "making music?", after=30.5),
     B("5322", "Is that I can see", "my sound."),
-    B("5322", "And what inspires", "The beach.", after=40),
-    B("5322", "What makes you happy?", "people dance.", after=45.5),
+    B("5322", "And what inspires", "you?", after=40),
+    B("5322", "The", "beach.", after=42.5),
+    B("5322", "What makes you happy?", "happy?", after=45.5),
+    B("5322", "To see", "people dance.", after=47),
 ]
 # Dose cuts on every pause inside an answer: split a beat wherever the speaker stops for > 0.7 s
 def split(b):
@@ -39,7 +41,7 @@ beats[-1][2] = round(beats[-1][2] + 1.0, 2)          # hold the smile ~1 s after
 beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5322_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
-        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.842, maxZoom=1.12,
+        autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.74, maxZoom=1.12,
         fix={'a radical fantasy': 'Radical Fantasy'})
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json

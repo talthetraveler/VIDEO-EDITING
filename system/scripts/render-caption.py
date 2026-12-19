@@ -364,31 +364,49 @@ def render_dose(text, idx, size, track=None):
         track = 0.06 if size < 110 else 0.0
     # their face (Futura Medium) is heavier than Century Gothic regular: thicken by a white stroke
     bold = max(1, round(size * 0.025))
-    def width(fnt, sz):
-        return sum(fnt.getlength(ch) for ch in t) + track * sz * (len(t) - 1) + 2 * max(1, round(sz * 0.025))
-    while width(f, size) > 1000 and size > 40:
+    # 2026-12-19 (Tal's Dose shoot: every speaker holds the white-and-gold SA mic flag and wears light clothes): a dark
+    # outline under the white, so the words read on a white shirt or the flag. Tal's standard: white with a dark outline.
+    edge = max(2, round(size * 0.06))
+    def width(s_, fnt, sz):
+        return sum(fnt.getlength(ch) for ch in s_) + track * sz * (len(s_) - 1) + 2 * (bold + edge)
+    # an answer line too wide for one line goes onto TWO balanced lines at the same size (short captions are merged
+    # upstream so nothing flashes; shrinking them instead gave every caption a different size). A question still shrinks.
+    lines = [t]
+    if size < 110 and width(t, f, size) > 1000 and len(t.split()) >= 2:
+        w_ = t.split()
+        k = min(range(1, len(w_)), key=lambda k: abs(width(" ".join(w_[:k]), f, size) - width(" ".join(w_[k:]), f, size)))
+        lines = [" ".join(w_[:k]), " ".join(w_[k:])]
+    while max(width(L, f, size) for L in lines) > 1000 and size > 40:
         size -= 4
         f = ImageFont.truetype(DOSE_FONT, size)
+        bold = max(1, round(size * 0.025)); edge = max(2, round(size * 0.06))
     pad = round(size * 0.4)
     asc, desc = f.getmetrics()
-    W, H = int(width(f, size)) + pad * 2, asc + desc + pad * 2
+    lh = int((asc + desc) * 1.05)
+    W = int(max(width(L, f, size) for L in lines)) + pad * 2
+    H = lh * (len(lines) - 1) + asc + desc + pad * 2
+    dark = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(txt)
-    x = pad
-    for ch in t:
-        d.text((x, pad), ch, font=f, fill=WHITE, stroke_width=bold, stroke_fill=WHITE)
-        x += f.getlength(ch) + track * size
+    dd, d = ImageDraw.Draw(dark), ImageDraw.Draw(txt)
+    for i, L in enumerate(lines):
+        x = pad + (W - 2 * pad - width(L, f, size)) / 2 + bold + edge
+        y = pad + i * lh
+        for ch in L:
+            dd.text((x, y), ch, font=f, fill=(0, 0, 0, 255), stroke_width=bold + edge, stroke_fill=(0, 0, 0, 255))
+            d.text((x, y), ch, font=f, fill=WHITE, stroke_width=bold, stroke_fill=WHITE)
+            x += f.getlength(ch) + track * size
     alpha = txt.getchannel("A")
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sh.putalpha(alpha.point(lambda v: int(v * 0.6)))
     soft = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     soft.alpha_composite(sh, (0, max(2, round(size * 0.04))))
     soft = soft.filter(ImageFilter.GaussianBlur(max(2, size * 0.06)))
-    img = Image.alpha_composite(soft, txt)
+    dark.putalpha(dark.getchannel("A").point(lambda v: int(v * 0.72)))
+    img = Image.alpha_composite(Image.alpha_composite(soft, dark), txt)
     path = os.path.join(OUT, f"cap_{idx:04d}.png")
     img.save(path)
     # cy = the text's visual centre inside the image, so the caller can centre the WORDS on capY
-    return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": size, "cy": pad + (asc + desc) / 2}
+    return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": size, "cy": pad + (lh * (len(lines) - 1) + asc + desc) / 2}
 
 # ============================================================ STYLE "classic"
 # Tal, 2026-11-15, a screenshot of a reel caption: "look at these captions, do this".

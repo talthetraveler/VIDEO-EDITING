@@ -7,7 +7,7 @@
  "denoise": "auto",
  "captionStyle": "dose",
  "capSize": 84,
- "capY": 0.842,
+ "capY": 0.74,
  "captionFix": {
   "israel": "Israel",
   "jewish": "Jewish",
@@ -37,7 +37,8 @@
    "what's the experience that changed your life?",
    null,
    {
-    "nocap": true
+    "nocap": true,
+    "question": true
    }
   ],
   [
