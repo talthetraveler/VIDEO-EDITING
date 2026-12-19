@@ -7,7 +7,7 @@
  "denoise": "auto",
  "captionStyle": "dose",
  "capSize": 84,
- "capY": 0.74,
+ "capY": 0.62,
  "captionFix": {
   "israel": "Israel",
   "jewish": "Jewish",
@@ -20,8 +20,7 @@
   "alekh adash": "Oleh Hadash",
   "from family.": "for my family.",
   "bad job": "do job",
-  "start a repatriation system": "started repatriation (aliyah)",
-  "repatriation system": "repatriation (aliyah)",
+  "repatriation system": "repatriation (aliyah).",
   "I I in Israel": "I'm in Israel",
   "two months ago": "Two months ago"
  },
@@ -44,9 +43,9 @@
   [
    "local-1f31e82616f3d0cb",
    3.563,
-   7.99,
+   7.156,
    0.5,
-   "I was born in Moscow in Russia and all my life I live in Moscow from family.",
+   "I was born in Moscow in Russia and all my life I live in Moscow",
    null,
    {
     "nocap": true
@@ -126,7 +125,8 @@
    "I don't have a job right now. I have one friend right now.",
    null,
    {
-    "nocap": true
+    "nocap": true,
+    "keepOut": false
    }
   ],
   [
@@ -137,48 +137,28 @@
    "I don't have people around me, but right now, I start a new life",
    null,
    {
-    "nocap": true
+    "nocap": true,
+    "keepOut": false
    }
   ],
   [
    "local-1f31e82616f3d0cb",
    107.273,
-   109.197,
+   109.68,
    0.5,
    "right here from zero.",
    null,
    {
-    "nocap": true
+    "nocap": true,
+    "keepOut": true
    }
   ],
   [
    "local-1f31e82616f3d0cb",
    109.78,
-   111.891,
+   111.95,
    0.5,
    "Started from the bottom. Now we're here.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-1f31e82616f3d0cb",
-   121.163,
-   122.911,
-   0.5,
-   "What would you say to your younger self?",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-1f31e82616f3d0cb",
-   126.092,
-   127.81,
-   0.5,
-   "Don't worry.",
    null,
    {
     "nocap": true,

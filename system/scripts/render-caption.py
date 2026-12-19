@@ -369,13 +369,8 @@ def render_dose(text, idx, size, track=None):
     edge = max(2, round(size * 0.06))
     def width(s_, fnt, sz):
         return sum(fnt.getlength(ch) for ch in s_) + track * sz * (len(s_) - 1) + 2 * (bold + edge)
-    # an answer line too wide for one line goes onto TWO balanced lines at the same size (short captions are merged
-    # upstream so nothing flashes; shrinking them instead gave every caption a different size). A question still shrinks.
+    # Tal 2026-12-19: Dose answers are ONE line ("like 'My community here'"); phrase-captions keeps pieces short enough.
     lines = [t]
-    if size < 110 and width(t, f, size) > 1000 and len(t.split()) >= 2:
-        w_ = t.split()
-        k = min(range(1, len(w_)), key=lambda k: abs(width(" ".join(w_[:k]), f, size) - width(" ".join(w_[k:]), f, size)))
-        lines = [" ".join(w_[:k]), " ".join(w_[k:])]
     while max(width(L, f, size) for L in lines) > 1000 and size > 40:
         size -= 4
         f = ImageFont.truetype(DOSE_FONT, size)

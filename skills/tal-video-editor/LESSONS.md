@@ -5961,3 +5961,15 @@ creator / "big labels tried to bite you" stretch (film 6.6-28.5 s) and resume on
 the caption is "go to do job", not "bad job" (the transcript misheard him); "repatriation" gets a bracket so a viewer knows
 what it means. Rule: on a non-native speaker, read the caption against his MOUTH and the sense, not the transcript; and a
 long backstory that does not reach the turning point (kicked out -> streets -> Israel) is cut before it.
+
+## 2026-12-19 - Dose V2 notes from Tal: ONE line, higher, off the mic; whisper mis-timed "zero"
+- Captions: ONE line, short phrases ("My community here," - 18 chars - is the one he pointed at). My two-line wrap and
+  7-word merges were wrong. Now: an answer piece is <= 20 chars (doseMaxChars) on one line; short pieces still merge but
+  only while they fit one line. Height: capY 0.62 ("a bit in the middle", not covering the SA mic flag), over the black
+  mic foam, below the chin (capface 0 real hits on 5321).
+- 5328: "Right here from zero" - the zero got cut. Whisper timed "zero." at 108.58-108.78 but the word sounds 109.06-109.56;
+  the beat ended at 109.20 from the transcript. Measure the waveform at every out-point that ends a beat, never trust the
+  last word's end time. (Also: povlib's pause-splitter dropped a_out on the last piece - fixed in that make-edit.)
+- Tal changes his mind between versions ("for my family" was in on V1's note, out on V2's): the latest note wins.
+- The Dublin man (5320) dropped: "the video is bad, not interesting". A full story needs a hook a stranger cares about.
+- Woman from Russia: the hate/negativity question and answer out; keep "I love them all" and the favorite-part answer.

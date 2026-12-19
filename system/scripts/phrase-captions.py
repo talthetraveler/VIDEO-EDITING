@@ -77,6 +77,9 @@ if DOSE:
     SIZE = cfg.get("capSize", 84)
     CAP_Y = cfg.get("capY", 0.842)
     DOSE_QSIZE, DOSE_QY = cfg.get("questionSize", 132), cfg.get("questionY", 0.618)
+    # Tal 2026-12-19 on the first Dose renders: "the captions need to be one line ... like 'My community here', I liked
+    # how that was". An answer caption is ONE line of at most ~20 characters (that one is 18), never two lines.
+    DOSE_MAXC = cfg.get("doseMaxChars", 20)
     FONT = ImageFont.truetype("C:/Windows/Fonts/GOTHIC.TTF", SIZE)
     MAXW = 1000
 # "karaoke" (Tal 2026-11-20, his reel Df8FR3ro9e5): ONE line of 2-4 caps words, the spoken word yellow. Measured in
@@ -312,7 +315,7 @@ for n, b in enumerate(cfg["beats"], 1):
             fit = []
             for a, z, t, sb in mine:                  # split what cannot fit on one line (a split keeps its phrase's sub)
                 parts = [[a, z, t]]
-                big = (lambda t: (len(t.split()) > KMAX or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if KARAOKE                     else (lambda t: len(t.split()) > (2 if push.get("question") else 3) and len(t.split()) >= 2) if DOSE                     else (lambda t: (len(t.split()) > NASWORDS or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if NASLOOK                     else (lambda t: FONT.getlength(t) > MAXW and len(t.split()) >= 4)
+                big = (lambda t: (len(t.split()) > KMAX or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if KARAOKE                     else (lambda t: (len(t.split()) > (2 if push.get("question") else 3) or (not push.get("question") and len(t) > DOSE_MAXC)) and len(t.split()) >= 2) if DOSE                     else (lambda t: (len(t.split()) > NASWORDS or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if NASLOOK                     else (lambda t: FONT.getlength(t) > MAXW and len(t.split()) >= 4)
                 while any(big(x[2]) for x in parts):
                     nxt = []
                     for a2, z2, t2 in parts:
@@ -348,11 +351,11 @@ for n, b in enumerate(cfg["beats"], 1):
                 for p_ in fit:
                     if mg:
                         a0, z0, t0, s0 = mg[-1]
-                        if p_[0] - a0 < 0.8 and len((t0 + " " + p_[2]).split()) <= 7 and not re.search(r"[.!?]$", t0):
+                        if p_[0] - a0 < 0.8 and len(t0 + " " + p_[2]) <= DOSE_MAXC and not re.search(r"[.!?]$", t0):
                             mg[-1] = [a0, p_[1], t0 + " " + p_[2], s0]
                             continue
                     mg.append(list(p_))
-                if len(mg) > 1 and mg[-1][1] - mg[-1][0] < 0.8 and len((mg[-2][2] + " " + mg[-1][2]).split()) <= 7 \
+                if len(mg) > 1 and mg[-1][1] - mg[-1][0] < 0.8 and len(mg[-2][2] + " " + mg[-1][2]) <= DOSE_MAXC \
                         and not re.search(r"[.!?]$", mg[-2][2]):
                     mg[-2:] = [[mg[-2][0], mg[-1][1], mg[-2][2] + " " + mg[-1][2], mg[-2][3]]]
                 fit = mg

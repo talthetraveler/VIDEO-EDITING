@@ -7,7 +7,7 @@
  "denoise": "auto",
  "captionStyle": "dose",
  "capSize": 84,
- "capY": 0.74,
+ "capY": 0.62,
  "captionFix": {
   "israel": "Israel",
   "jewish": "Jewish",
@@ -105,28 +105,6 @@
    41.175,
    0.5,
    "I think they will see this video, so I send a very big love and hug.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-e15fbf61f27083ba",
-   65.283,
-   69.23,
-   0.5,
-   "There is a lot of hate and negativity addressed to Jews all around the world.",
-   null,
-   {
-    "nocap": true
-   }
-  ],
-  [
-   "local-e15fbf61f27083ba",
-   85.12,
-   87.512,
-   0.5,
-   "I think everyone will understand everything in a time.",
    null,
    {
     "nocap": true
