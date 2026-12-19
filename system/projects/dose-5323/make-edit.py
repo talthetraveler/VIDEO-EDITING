@@ -44,7 +44,7 @@ beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5323_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
         autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.62, maxZoom=1.12,
-        fix={})
+        fix={"It's more moving": "It was moving"})   # Tal 2026-12-19: she says "It was moving to Israel" (Groq x6 agree)
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json
 _p = os.path.join(p.dir, "edit.json"); _d = json.load(open(_p, encoding="utf-8"))

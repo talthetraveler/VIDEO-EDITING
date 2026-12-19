@@ -45,7 +45,9 @@ beats[-1][6]["keepOut"] = True
 p.write(beats, "", "DOSE_5329_RAW.mp4", name="edit.json",
         _brief="Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
         autoFrame=True, denoise="auto", captionStyle="dose", capSize=84, capY=0.79, maxZoom=1.12,
-        fix={'shigui': 'crazy stuff'})
+        fix={'shigui': 'crazy stuff',
+             # re-heard 2026-12-19 (caption-rehear.py): the transcript dropped or misheard words and the lines were not English
+             "didn't take care": "didn't need to take care", "Like, see everything": "I can see everything", "the growing up": "the grown-up"})
 # povlib.write carries the POV karaoke/pill defaults; this format uses none of them
 import json
 _p = os.path.join(p.dir, "edit.json"); _d = json.load(open(_p, encoding="utf-8"))

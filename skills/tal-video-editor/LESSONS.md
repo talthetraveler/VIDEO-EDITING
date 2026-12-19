@@ -5982,3 +5982,11 @@ flags one whose last word is missing; run it on every cut before sending. Off-mi
 - capY is per video, set by where the MIC sits, not one number for the batch: 0.62 clears the mic on the close-ups
   (5321/5322/5323/5328), but on 5329 the interviewer holds the mic high in front of the dad's chest and 0.62 put every
   caption across the SA flag - 0.79 (below the flag, on his shirt) there. Look at one still per video before rendering.
+
+## 2026-12-19 - "It's more moving to Israel": a caption that is not English is a WRONG caption
+Tal: "You should be able to know that because the grammar doesn't make sense." The transcript misheard "It was moving to
+Israel". I had printed the line, and read past it. Rule: read every caption line as an English sentence BEFORE sending; a
+line that does not parse means re-listen, not "the guest is foreign". `scripts/caption-rehear.py <slug>` re-hears every
+beat with whisper-large-v3 and prints each mismatch. It found four more the same day: "I didn't take care" (didn't NEED TO
+take care), "Like, see everything different" (I can see), "the growing up" (the grown-up), "I'm Israel" (I'm IN Israel).
+A DIFF is not proof by itself (it also heard "a Jew" as "a Duke"): grammar plus the source audio decides.
