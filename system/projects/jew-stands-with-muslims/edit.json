@@ -5,7 +5,7 @@
  "grade": false,
  "captionStyle": "nissim",
  "capWords": 3,
- "capY": 0.73,
+ "capY": 0.69,
  "captionFix": {
   "assalamu alaikum": "Assalamu alaikum",
   "as-salamu alaykum": "Assalamu alaikum",
@@ -19,7 +19,7 @@
  "inserts": [
   "v1 nocap windows"
  ],
- "out": "JSWM_V4_BROLL_RAW.mp4",
+ "out": "JSWM_V4F_BROLL_RAW.mov",
  "arollOut": "JSWM_V2_RAW.mp4",
  "beats": [
   [
@@ -213,5 +213,6 @@
    }
   ]
  ],
- "_v2": "V2: zoomed beats framed at y 0.55 (V1 0.40 pushed his chin to y~1390 - captions at 0.68 touched his face); captions at 0.73, below the chin (faces_*.json)"
+ "_v2": "V2: zoomed beats framed at y 0.55 (V1 0.40 pushed his chin to y~1390 - captions at 0.68 touched his face); captions at 0.73, below the chin (faces_*.json)",
+ "_v5": "V5: captions 0.73 -> 0.69 (Tal: 'cut on the bottom'); face bottom measured <= 1180 (hook) so 0.69 (y 1325) still clears the chin"
 }

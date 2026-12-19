@@ -5931,3 +5931,17 @@ Two corrections from Tal on the same shoot.
    question beat before rendering. When Tal asked a question himself, the beat plays the guest listening over room tone
    with the question as a silent card (`push.card` in phrase-captions.py); a question nobody but Tal asked, with a weak
    answer, is dropped.
+
+## 2026-12-19 - Jew stands with Muslims V4: text sat too low; "a Jew" in red in the title
+Tal on `jew-stands-with-muslims` V4 FINAL: *"the captions need to be a bit higher because they're cut on the bottom. 19-year-old
+wearing a swastika should be up a bit higher. Same enemy extremism ... put it a bit higher. You're not alone"* and *"at the top,
+a message from a Jew. A Jew should be highlighted in red. The Muslim should be not highlighted."* He liked the style (the Iman
+toolchain, red boxes, snap zooms) and the "from a Jew / I stand with you / my Muslim brothers" opening; asked for it more engaging.
+Cause: the red boxes were placed by face clearance alone (y 1470-1590 centre, two lines reaching ~1750), inside Instagram's
+bottom UI band. Rule: **every caption and red box ends above y 1500 on 1080x1920** (Reels caption/buttons cover the bottom ~420 px),
+and clears the chin - when both cannot hold, the box goes ABOVE the head, never into the UI band. Check both on a still.
+
+## 2026-12-19 - "Fixed" is not done until it is on Frame.io
+Tal: *"I asked you to fix the Iran carousel, and you told me you fixed it. But you didn't upload the picture to frame."* Slide 3
+of Iran Women 2 was re-rendered at 02:16 (new top line) and reported fixed; the file never left the laptop. Uploaded as `3 v6.png`
+to IRAN WOMEN 2 - MONTANA. Rule: a fix to something already on Frame.io is reported done only with the new file_id in hand.

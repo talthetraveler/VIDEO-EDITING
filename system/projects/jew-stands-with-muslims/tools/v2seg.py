@@ -507,22 +507,45 @@ def render_fx2(fx, out):
         return size
     if k == "plaintitle":
         # V4 (Tal's beach reference): plain white sentence-case text straight on the picture, soft dark shadow, no box,
-        # centred lines at ~1.15 line height, a soft fade-in over ~6 frames
+        # centred lines at ~1.15 line height. V5 (Tal 2026-12-19: "a Jew should be highlighted in red"): any phrase in
+        # fx["red"] is drawn in SA red with a white-free dark shadow, and with fx["stagger"] the lines land one after
+        # another (fade + 14 px rise over 6 frames each), the red phrase popping last.
         f = font("Montserrat.ttf", fx.get("size", 54), fx.get("weight", "SemiBold"))
+        fb = font("Montserrat.ttf", fx.get("size", 54), "ExtraBold")
         asc, desc = f.getmetrics(); lh = int(fx.get("size", 54) * 1.15)
-        tw = max(int(f.getlength(L)) for L in fx["lines"])
+        reds = fx.get("red", [])
+        def runs(L):                                   # [(text, is_red)]
+            for r in reds:
+                i = L.find(r)
+                if i >= 0:
+                    return [(L[:i], False), (r, True), (L[i + len(r):], False)]
+            return [(L, False)]
+        def width(L):
+            return sum((fb if red else f).getlength(t) for t, red in runs(L))
+        tw = int(max(width(L) for L in fx["lines"]))
         size = ((tw + 120) // 2 * 2, (lh * len(fx["lines"]) + desc + 100) // 2 * 2)
         assert size[0] - 120 <= 0.8 * W, f"title line too wide: {tw}"
-        im = Image.new("RGBA", size, (0, 0, 0, 0)); sh = Image.new("RGBA", size, (0, 0, 0, 0))
+        layers = []                                    # one RGBA per line, so each can land on its own
         for i, L in enumerate(fx["lines"]):
-            x = (size[0] - f.getlength(L)) / 2; y = 50 + i * lh
-            ImageDraw.Draw(sh).text((x + 2, y + 4), L, font=f, fill=(0, 0, 0, 200))
-            ImageDraw.Draw(im).text((x, y), L, font=f, fill=(255, 255, 255, 255))
-        o = sh.filter(ImageFilter.GaussianBlur(7)); o.alpha_composite(sh.filter(ImageFilter.GaussianBlur(2))); o.alpha_composite(im)
+            im = Image.new("RGBA", size, (0, 0, 0, 0)); sh = Image.new("RGBA", size, (0, 0, 0, 0))
+            x = (size[0] - width(L)) / 2; y = 50 + i * lh
+            for t_, red in runs(L):
+                ff = fb if red else f
+                ImageDraw.Draw(sh).text((x + 2, y + 4), t_, font=ff, fill=(0, 0, 0, 220 if red else 200))
+                ImageDraw.Draw(im).text((x, y), t_, font=ff, fill=(RED + (255,)) if red else (255, 255, 255, 255))
+                x += ff.getlength(t_)
+            o = sh.filter(ImageFilter.GaussianBlur(7)); o.alpha_composite(sh.filter(ImageFilter.GaussianBlur(2))); o.alpha_composite(im)
+            layers.append(o)
+        st = fx.get("stagger", 0)
         p = writer(out, True, size)
         for f_ in range(n):
-            a = smooth(f_ / fx.get("fade", 6))
-            fr = o.copy(); fr.putalpha(o.split()[3].point(lambda v, a=a: int(v * a)))
+            fr = Image.new("RGBA", size, (0, 0, 0, 0))
+            for i, o in enumerate(layers):
+                a = smooth((f_ - i * st) / fx.get("fade", 6)) if f_ >= i * st else 0.0
+                if a <= 0:
+                    continue
+                lo = o.copy(); lo.putalpha(o.split()[3].point(lambda v, a=a: int(v * a)))
+                fr.alpha_composite(lo, (0, int(round(14 * (1 - a)))) if st else (0, 0))
             p.stdin.write(fr.tobytes())
         p.stdin.close(); p.wait()
         return size
