@@ -5900,3 +5900,10 @@ grows (framed right of centre -> slide right). `ai-story-kit/edgecheck.py` check
 exposures on the old head-covering file, 1 on a synthetic x-100% case) and renderq2 refuses to render when it finds one.
 Every kit story rendered before 2026-12-16 has the strip; all are being re-rendered. CHECK: `grep "scale:1.0, x:-\?18" index.html`
 must find nothing, and measure the outer 10 px of the first frame of a photo shot on the render.
+
+## 2026-12-19 - A reference is studied for its SHOT and SOUND, not to clone its caption font (Dose of Society)
+Tal, while I was pixel-matching the Dose of Society captions: *"It has nothing to do with the caption style ... You don't
+need to copy the exact same caption style ... the idea is just so you can see how it's in the middle, how the camera's
+focused on her, the audio, clean up the back audio."* Cause: I spent the time where it was easiest to measure (caption
+pixels) instead of where he looks (framing, focus, clean voice). Rule: when he hands a reference "to recreate", lead with
+framing, camera, sound and story shape; captions get a near match and no more. formats/street-qa-dose.md has the order.

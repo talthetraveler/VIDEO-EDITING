@@ -14,6 +14,16 @@ in `assets/references/dose-of-society-2026-12-19/`, gitignored):
 No B-roll, no music, no graphics, no title card, no outro. The whole edit is the cuts and the captions.
 This is NOT `street-interview.md` (many people, one question, a chorus). Here one person carries the reel.
 
+> **WHAT MATTERS (Tal, 2026-12-19, after the first study):** *"You don't need to copy the exact same caption style.
+> It's okay if you change it up a bit. But the idea is just so you can see how it's in the middle, how the camera's
+> focused on her, the audio, clean up the back audio."* So the priorities, in order:
+> 1. **The person is centred and the camera stays on them.** Face in the middle of the frame, top third, chest-up.
+>    If a take drifts off-centre, reframe the crop on the face; never let them sit at the edge.
+> 2. **Clean audio.** Their voice clear, the street noise behind pulled down: `"denoise": "auto"` (DPDFNet) in
+>    edit.json, and prove the words still transcribe the same. This OVERRIDES section 5 below (they leave the street raw).
+> 3. The question-then-answer shape and the tight jump cuts.
+> 4. Captions: close is enough. The `dose` style below is a near match; changing it up is fine.
+
 Below, **[M]** means measured on the files, and **[E]** means judged by eye from frames.
 
 ## 1. How it is shot
@@ -108,7 +118,8 @@ Two looks, the same font:
 6. Tal's own brand rules still apply on top: the logo top right (`stamp-logo.py`) and the 1 s gold SA ending
    screen, unless Tal says this format goes without them. **Ask him on the first one.**
 
-**Pipeline status 2026-12-19:** the cut rules work today (build-edit + autotrim). The two-size Futura-style
-captions are **not built yet**. They need a `"captionStyle": "dose"` in `phrase-captions.py` / `render-caption.py`
+**Pipeline status 2026-12-19:** built. `"captionStyle": "dose"` in edit.json, `"question": true` on the opening
+beat's push; measured against the reference frames (question width 740 px = theirs, answer 502 x 67 px vs 555 x 66).
+The old note, kept for the record: the two-size captions were **not built yet**. They need a `"captionStyle": "dose"` in `phrase-captions.py` / `render-caption.py`
 (big question cue at y 0.62, small answer cues at y 0.84, Century Gothic, shadow, no outline) and a per-beat
 `"question": true` flag. Build it on the first real clip and test it against `study/f_q.png` / `study/f_a.png`.

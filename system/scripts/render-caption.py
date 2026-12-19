@@ -345,6 +345,51 @@ def render_nas(text, key, idx):
     img.save(path)
     return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": base}
 
+# ============================================================ STYLE "dose"
+# Tal 2026-12-19, the Dose of Society street Q&A (formats/street-qa-dose.md). MEASURED on DgdA46EI_BS frames:
+# a Futura-like geometric sans (Century Gothic regular is the installed match), WHITE, sentence case with punctuation,
+# a soft dark drop shadow, NO outline, NO box, one line. Two sizes: the opening QUESTION big (132 px, 1-2 words,
+# centred y 0.62) and every answer small (84 px, letter-spaced 0.06 em, thickened, 1-3 words, centred y 0.84). Placement is phrase-captions.py's job.
+DOSE_FONT = "C:/Windows/Fonts/GOTHIC.TTF"
+_dose_cache = {}
+def render_dose(text, idx, size, track=None):
+    from PIL import ImageFilter
+    if size not in _dose_cache:
+        _dose_cache[size] = ImageFont.truetype(DOSE_FONT, size)
+    f = _dose_cache[size]
+    t = " ".join(text.split())
+    # the small answer line is letter-spaced (measured: "in love with" 555 px wide at 66 px tall on 1080x1920);
+    # the big question line is not. track = extra space per letter, in em.
+    if track is None:
+        track = 0.06 if size < 110 else 0.0
+    # their face (Futura Medium) is heavier than Century Gothic regular: thicken by a white stroke
+    bold = max(1, round(size * 0.025))
+    def width(fnt, sz):
+        return sum(fnt.getlength(ch) for ch in t) + track * sz * (len(t) - 1) + 2 * max(1, round(sz * 0.025))
+    while width(f, size) > 1000 and size > 40:
+        size -= 4
+        f = ImageFont.truetype(DOSE_FONT, size)
+    pad = round(size * 0.4)
+    asc, desc = f.getmetrics()
+    W, H = int(width(f, size)) + pad * 2, asc + desc + pad * 2
+    txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(txt)
+    x = pad
+    for ch in t:
+        d.text((x, pad), ch, font=f, fill=WHITE, stroke_width=bold, stroke_fill=WHITE)
+        x += f.getlength(ch) + track * size
+    alpha = txt.getchannel("A")
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sh.putalpha(alpha.point(lambda v: int(v * 0.6)))
+    soft = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    soft.alpha_composite(sh, (0, max(2, round(size * 0.04))))
+    soft = soft.filter(ImageFilter.GaussianBlur(max(2, size * 0.06)))
+    img = Image.alpha_composite(soft, txt)
+    path = os.path.join(OUT, f"cap_{idx:04d}.png")
+    img.save(path)
+    # cy = the text's visual centre inside the image, so the caller can centre the WORDS on capY
+    return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": size, "cy": pad + (asc + desc) / 2}
+
 # ============================================================ STYLE "classic"
 # Tal, 2026-11-15, a screenshot of a reel caption: "look at these captions, do this".
 # MEASURED off that frame (assets/references/caption-classic-what-makes-you-happy/):
@@ -1040,6 +1085,9 @@ def main():
             res.append(render_titleword(it.get("big", ""), it.get("lead"), i, it.get("size", 154), it.get("leadSize"),
                                         it.get("leadFont", "serif"), it.get("shadow", "extrude"), it.get("align", "center"),
                                         it.get("color"), 980, it.get("squeeze", 1.0)))
+            continue
+        if isinstance(it, dict) and it.get("style") == "dose":
+            res.append(render_dose(it["text"], i, it.get("size", 84), it.get("track")))
             continue
         if isinstance(it, dict) and it.get("style") == "classic":
             res.append(render_classic(it["text"], i, it.get("color"), it.get("caps", False)))

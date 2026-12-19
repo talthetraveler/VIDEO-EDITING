@@ -58,6 +58,7 @@ via `no-money-travel.md`).
 | a SCRIPT + footage HE shot (him talking + his B-roll) | **NAS Daily style** | `formats/nas-explainer.md` (target: his own "Tal x nvidia in ISRAEL") |
 | a topic/story, no footage of his: AI narrator over found footage, AI shots, maps, graphics | **AI explainer** | `formats/ai-explainer.md` + `formats/ai-story-reel.md` |
 | a real kindness/hope story found online, AI narrator + the real people's voices (Yossi Uzan, Flight 1073, Thaha & Sarah) | **AI story** | `formats/ai-story-reel.md` |
+| ONE stranger + a handheld mic, one deep question (Tal, 2026-12-19: *"I have some Dose of Society style videos"*) | **Dose of Society** | `formats/street-qa-dose.md` |
 | Meta-glasses / first-person street footage | **POV** | `formats/pov-walk-up.md`, `pov-kindness.md`, `pov-meta-glasses.md` |
 | him (or someone) talking to camera, cut with a lot of B-roll of what is said | **Talking to camera + B-roll** | `formats/voiceover-broll.md` (top box) — reference **`Ddg_B1-gXCf`** (@montanatucker, measured 2026-12-05: 42 cuts/min, A-roll 32 %, receipt cards over blurred A-roll, the other side's own quote clips); `talking-head.md` only if the take should be held |
 
@@ -73,6 +74,7 @@ via `no-money-travel.md`).
 | **Greeting many strangers** (Shabbat Shalom / Salam / Shana Tova) | POV street | **~1.9s/shot, 30/min** | *The side of Israel* 59.3s, 30 cuts |
 | **Giving out many things** (roses, water, hugs, notes) | POV street, faster | **~1.1-1.5s/shot, 40-55/min** | `DS9-SeKjD6N` 54/min · `DT_GXspgP7x` 40/min · `DYwzJLmoB2S` 52/min |
 | **Street Q&A, many answers** ("what makes you happy") | Q&A compilation | **~2.1s/shot, 26/min** | *Love is the answer* 36.2s, 16 cuts |
+| **ONE stranger answering a deep question into a handheld mic** (interviewer off camera, mic in the bottom of frame, phone at eye level, ends on "name and where you're from") | **Dose of Society** - `formats/street-qa-dose.md` | **jump cuts on every pause, 9-24/min, ~115 % punch-in on alternate jumps; big question caption, small answer captions, no music** | Beyhan `DgdA46EI_BS` 24/min · Matt Damon `Da3BSRDNznw` 14/min · Rath `Dg7_lzNonqm` 9/min |
 | **One conversation with one person** | Hold the shot | **6-15s/shot, 3-7/min** | `DWwnzm1jUTn` 3/min · `DY25uksM6iP` 4/min |
 | **Horizontal footage of a conversation** | Square band + punch-ins | **~3.6s/shot, 15/min** | `DdeLOuyBAd2` 40.1s, 10 cuts |
 | **No speech at all — music montage** | Montage | fast, zoom into faces | `DdY0DfwMFRo` 30.8/min |

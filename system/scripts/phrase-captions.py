@@ -69,6 +69,16 @@ if NASLOOK:
         FONT = ImageFont.truetype("C:/Windows/Fonts/arial.ttf", SIZE)
     MAXW = {"nissim": 900, "fabian": 2 * 880, "nvidia": 760}[NASLOOK]
     NASWORDS = cfg.get("capWords", {"nissim": 3, "fabian": 5, "nvidia": 4}[NASLOOK])
+# "dose" (Tal 2026-12-19, formats/street-qa-dose.md): Century Gothic, white, shadow, one line. A beat whose push has
+# "question": true gets the big opening-question look (DOSE_QSIZE, 1-2 words, centred y 0.62); every other cue is the
+# small answer look (capSize, 1-3 words, centred at capY 0.84).
+DOSE = cfg.get("captionStyle") == "dose"
+if DOSE:
+    SIZE = cfg.get("capSize", 84)
+    CAP_Y = cfg.get("capY", 0.842)
+    DOSE_QSIZE, DOSE_QY = cfg.get("questionSize", 132), cfg.get("questionY", 0.618)
+    FONT = ImageFont.truetype("C:/Windows/Fonts/GOTHIC.TTF", SIZE)
+    MAXW = 1000
 # "karaoke" (Tal 2026-11-20, his reel Df8FR3ro9e5): ONE line of 2-4 caps words, the spoken word yellow. Measured in
 # its own face, upper-cased; KMAX words a line at most.
 KARAOKE = cfg.get("captionStyle") == "karaoke"
@@ -289,7 +299,7 @@ for n, b in enumerate(cfg["beats"], 1):
             fit = []
             for a, z, t, sb in mine:                  # split what cannot fit on one line (a split keeps its phrase's sub)
                 parts = [[a, z, t]]
-                big = (lambda t: (len(t.split()) > KMAX or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if KARAOKE                     else (lambda t: (len(t.split()) > NASWORDS or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if NASLOOK                     else (lambda t: FONT.getlength(t) > MAXW and len(t.split()) >= 4)
+                big = (lambda t: (len(t.split()) > KMAX or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if KARAOKE                     else (lambda t: len(t.split()) > (2 if push.get("question") else 3) and len(t.split()) >= 2) if DOSE                     else (lambda t: (len(t.split()) > NASWORDS or FONT.getlength(t) > MAXW) and len(t.split()) >= 2) if NASLOOK                     else (lambda t: FONT.getlength(t) > MAXW and len(t.split()) >= 4)
                 while any(big(x[2]) for x in parts):
                     nxt = []
                     for a2, z2, t2 in parts:
@@ -328,6 +338,8 @@ for n, b in enumerate(cfg["beats"], 1):
                     continue
                 if z - a >= 0.25:
                     c = {"beat": n, "at": round(off + a, 3), "to": round(off + z, 3), "text": t, "src": src}
+                    if DOSE and push.get("question"):
+                        c["q"] = True
                     if sb and cfg.get("subLine", True):
                         c["sub"] = sb
                     if KARAOKE:
@@ -378,6 +390,11 @@ if KARAOKE:                       # one cue per word: the same line, that word y
                                                         "sub": c.get("sub")}
                                                        for c in cues]).encode("utf-8"),
                                      capture_output=True).stdout.decode("utf-8").strip())
+elif DOSE:
+    meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", R, str(MAXW), str(SIZE)],
+                                     input=json.dumps([{"text": c["text"], "style": "dose", "size": DOSE_QSIZE if c.get("q") else SIZE}
+                                                       for c in cues]).encode("utf-8"),
+                                     capture_output=True).stdout.decode("utf-8").strip())
 elif POVSUB:
     meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", R, str(MAXW), str(SIZE)],
                                      input=json.dumps([{"text": c["text"], "style": "povsub", "size": SIZE} for c in cues]).encode("utf-8"),
@@ -395,6 +412,8 @@ else:
 for c, m in zip(cues, meta):
     c["file"], c["w"], c["h"] = m["file"], m["w"], m["h"]
     c["text"] = c["text"].replace("*", "")         # *gold* marks are for the renderer; checkers read plain words
+    if DOSE:
+        c["y"] = round(1920 * (DOSE_QY if c.get("q") else CAP_Y) - m["cy"])
     if m.get("cy") is not None and (c.get("sub") or NASLOOK):       # a sub line hangs BELOW: the English line stays at capY
         c["y"] = round(1920 * CAP_Y - m["cy"])
 
