@@ -8,7 +8,7 @@ B = p.B
 beats = [
     B("5329", "What's your favorite part of", "a father?", after=8, question=True),
     B("5329", "I think those moments", "doing shigui."),
-    B("5329", "And what's the hardest part", "a father?", after=20),
+    B("5329", "And what's the hardest part", "a father?", after=20, a_out=22.42),   # Tal: "sounds clipped". Whisper put "father?" at 21.84-22.00; it really ends ~22.40 (dip 22.41-22.45). Cut at 22.22 / 22.26 Groq hears "of being a..."; at 22.32+ it hears "father?"
     B("5329", "When things are getting", "hard part.", after=25),
     B("5329", "How did your life", "this experience?"),
     B("5329", "Well,", "all different.", after=32),

@@ -48,12 +48,13 @@
   [
    "local-dbca7b82d204c1ff",
    20.526,
-   22.22,
+   22.42,
    0.5,
    "And what's the hardest part of being a father?",
    null,
    {
-    "nocap": true
+    "nocap": true,
+    "keepOut": true
    }
   ],
   [

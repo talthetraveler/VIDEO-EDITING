@@ -5973,3 +5973,9 @@ long backstory that does not reach the turning point (kicked out -> streets -> I
 - Tal changes his mind between versions ("for my family" was in on V1's note, out on V2's): the latest note wins.
 - The Dublin man (5320) dropped: "the video is bad, not interesting". A full story needs a hook a stranger cares about.
 - Woman from Russia: the hate/negativity question and answer out; keep "I love them all" and the favorite-part answer.
+
+## 2026-12-19 - Dose 5329: the interviewer's question "sounded clipped"
+Whisper put "father?" at 21.84-22.00; it really ends ~22.40 (a quiet, rising, off-mic voice, his answer right after it).
+The beat ended at 22.22 and the word was half gone: Groq on the source cut there hears "of being a...", at 22.32+ it hears
+"father?". Fix: a_out 22.42 (in the dip). New gate: `scripts/beat-endcheck.py <slug>` re-hears every rendered beat and
+flags one whose last word is missing; run it on every cut before sending. Off-mic questions are where this happens.

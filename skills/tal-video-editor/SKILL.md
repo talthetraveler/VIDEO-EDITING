@@ -240,6 +240,7 @@ Use `curves` (it holds the endpoints); `eq=contrast` lifts blacks.
 | 3 — the rendered file | `python system/scripts/caption-sync.py <render.mp4> <slug>` |
 | 4, 5 | `node system/scripts/check-beats.mjs <slug>` |
 | 6 | band-energy / `signalstats` |
+| 5 - no word clipped at a beat's end | `python system/scripts/beat-endcheck.py <slug>` - re-hears every rendered beat (Groq) and checks its last word is there. Control-tested on dose-5329 (flags the old 22.22 cut of "father?", passes 22.42). A MISS means LISTEN: an accent can be misheard ("those two" -> "those do") |
 | no flash: every shot >= 1.2 s | `node system/scripts/min-shot.mjs <render.mp4>` — exit 1 lists every shot under 1.2 s. Control-tested: a planted 0.5 s shot came back as 2.00-2.50. A whip pan can score as a cut, so a hit means LOOK, not reject |
 
 1, 2 and 7 are judgement. Make them by looking at stills of the opening, each
