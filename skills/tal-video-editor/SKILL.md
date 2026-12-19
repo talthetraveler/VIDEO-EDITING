@@ -412,6 +412,7 @@ speaker's first word. Anything else, or a finer match, from the full table:
 | One person to camera, no script | `talking-head` |
 | **Tal on camera asking for effects** (said on camera or typed): zooms on a word, logo in his hand, cutouts, split-screen explainer | `talking-to-camera-effects` |
 | Asking strangers a question, many answers | `street-interview` |
+| ONE stranger, one deep question, the answer cut tight, name + city at the end ("Dose of Society" style) | `street-qa-dose` |
 | An organisation, a cause, a mission | `nonprofit-story` |
 | A product, a company, technology | `startup-tech` |
 | Music-led, feeling over information | `emotional-montage` |

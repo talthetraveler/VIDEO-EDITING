@@ -3,6 +3,8 @@
 One question, many strangers. The answers are the content, and the range of
 people *is* the point. This is the Abraham Accords / "send a message" shape.
 
+> **One person, one deep question, cut tight (Dose of Society style)?** That is `street-qa-dose.md`, not this file.
+
 | | |
 |---|---|
 | **Title card** | Often the question itself, or the premise. Top y ≈ 0.11 |
