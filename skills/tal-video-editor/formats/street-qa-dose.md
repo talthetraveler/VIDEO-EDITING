@@ -28,7 +28,8 @@ This is NOT `street-interview.md` (many people, one question, a chorus). Here on
 > then she messes it up. So just use the last version."* Only her final clean ask is heard. Measure the pitch of every
 > question beat (hers ~225-260 Hz, his ~90-150 Hz); a question Tal asked himself becomes a silent card over the guest
 > listening (`"card": "<question>"` + `"audio": {"id", "at": <a silent gap>}` in the beat's push). Footage is iPhone
-> HLG: convert to SDR with a plain bt2020->bt709 matrix change before cutting (LESSONS 2026-12-19), never the hable map.
+> Dolby Vision HLG: `system/scripts/iphone-sdr.py` converts it (libplacebo, DV applied) before cutting; build-edit does it
+> automatically (LESSONS 2026-12-19). A matrix-only change looks exactly as washed out as the raw HDR.
 
 Below, **[M]** means measured on the files, and **[E]** means judged by eye from frames.
 

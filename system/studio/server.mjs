@@ -519,6 +519,13 @@ async function prepareOne(job, slug) {
     const tone = ["arib-std-b67", "smpte2084"].includes(trc) ? "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,lut3d=file='C\\:/Users/taldo/Downloads/videos to edit/system/assets-luts/iphone-hlg-hable-to-apple.cube':interp=tetrahedral," : "";   // + the fit that matches Apple's own SDR colours (tools/fit-hdr-lut.py, 2026-11-27)
     const out = join(src, f.replace(/^in_/, "").replace(/\.\w+$/, ".mp4"));
     setStep(job, `converting ${f}`);
+    // 2026-12-19: iPhone HDR (Dolby Vision / HLG / PQ) goes through iphone-sdr.py - libplacebo, the clip's own DV
+    // metadata, measured closest to Drive's preview. The hable + LUT line below is now only for SDR re-encodes.
+    if (["arib-std-b67", "smpte2084"].includes(trc)) {
+      await must(job, "python", [join(SYS, "scripts/iphone-sdr.py"), p, out]);
+      rmSync(p, { force: true });
+      continue;
+    }
     await must(job, "ffmpeg", ["-v", "error", "-y", "-i", p, "-vf", tone + "scale='if(gt(iw,ih),-2,1080)':'if(gt(iw,ih),1080,-2)':flags=lanczos,format=yuv420p,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709",
       "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-color_range", "tv", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out + ".tmp.mp4"]);
     renameSync(out + ".tmp.mp4", out); rmSync(p, { force: true });

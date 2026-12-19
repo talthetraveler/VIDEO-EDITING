@@ -5910,14 +5910,21 @@ framing, camera, sound and story shape; captions get a near match and no more. f
 
 ## 2026-12-19 - iPhone HDR is converted, not tone-mapped; and only the interviewer's FINAL ask is heard (Dose shoot)
 Two corrections from Tal on the same shoot.
-1. *"I think you're downloading them in HDR. Stop doing this."* The Drive files ARE iPhone HDR (HEVC HLG). build-edit's
-   hable tone-map (desat 0) plus the saturation step turned a dusk sky electric blue, and the studio's Apple-fit LUT
-   (assets-luts/iphone-hlg-hable-to-apple.cube) made faces red on this footage. HLG is built to look right on an SDR
-   screen as it is: a plain matrix change (bt2020 -> bt709, no tone-map) matched the camera's own look on a side-by-side
-   still. Recipe, before cutting: `ffmpeg -i IMG.MOV -vf "scale=...:in_color_matrix=bt2020:out_color_matrix=bt709,
-   format=yuv420p,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709" -c:v libx264 -crf 16
-   -c:a copy` into a sibling `sdr/` folder, and point local-sources.json at it (the HDR path is kept as `hdr_original`).
-   CHECK: compare one still of sky + skin from the SDR file against the hable render before re-cutting anything.
+1. *"I think you're downloading them in HDR. Stop doing this."*, then (same day) *"extremely overexposed, washed out
+   ... the originals look completely normal in Google Drive ... fix the underlying color management issue."*
+   Facts measured: every clip is **Dolby Vision 8.4** (HLG base, BT.2020, limited range, rotation -90); the downloads are
+   **byte-identical to Drive** (md5 of all six), so downloading was never the fault. Three wrong conversions, all mine:
+   (a) build-edit's zscale+hable (npl 100, desat 0) -> electric-blue sky; (b) the studio's Apple-fit LUT -> red faces;
+   (c) a matrix-only change (bt2020->bt709 coefficients, HLG left as gamma) -> IDENTICAL to reading the HDR untouched:
+   grey sky, flat skin, chroma 13.9 against Drive's 23.7. That is the washed-out picture Tal saw. Fix, chosen by
+   measurement: the Drive preview frame was grabbed, matched to its source time by image correlation (0.98+), and 15
+   conversions scored in CIE Lab against it on two clips. Winner: **libplacebo on the GPU (Vulkan), tonemapping
+   st2094-40, apply_dolbyvision=1** (dE 8.4 / 14.8 vs untouched 20.0 / 14.6, by eye the closest on both; Tal approved the
+   before/after + 10 s test with "OK GO"). It is `system/scripts/iphone-sdr.py` (probe -> convert only HDR; keeps
+   resolution, every frame via -fps_mode passthrough, audio copied; crf 14). build-edit now converts any HDR source ONCE
+   through it into `sdr/` beside the source (isHdr also catches PQ and Dolby Vision) and the hable chain is only a
+   fallback. CHECK on any new HDR shoot: `python system/scripts/iphone-sdr.py --probe <file>` and one still against the
+   platform's own preview (Drive / iCloud) before cutting. Out-of-range pixels on the result: 0.014 %.
 2. *"Sometimes I tell her what to say ... then she asks the question ... then she messes it up. So just use the last
    version."* Tal coaches the interviewer on camera. Only HER last clean ask goes in; his coaching and her fumbled tries
    are cut. Voice pitch separates them reliably on this shoot (her ~225-260 Hz, Tal and the men ~90-150 Hz): measure every

@@ -32,4 +32,4 @@ Footage: NOT YET PROVIDED (2026-12-19). This file is the plan to cut it with on 
 - A per-question TOP CARD: phrase-captions has `push.card` (silent question, Dose shoot 2026-12-19) drawn in the caption
   style; this needs a `cardStyle: "top"` variant (white box, y ~0.10-0.16, held across the answer beats). Test it on a
   still against the face boxes before the first render.
-- iPhone footage is HLG: convert to SDR with the plain matrix change first (LESSONS 2026-12-19).
+- iPhone footage is Dolby Vision HLG: `system/scripts/iphone-sdr.py` (automatic in build-edit; LESSONS 2026-12-19).

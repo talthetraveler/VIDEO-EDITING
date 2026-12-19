@@ -17,7 +17,7 @@
 // }
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync, statSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
-import { join, resolve } from "node:path";
+import { join, resolve, dirname, basename } from "node:path";
 import { locate, frameFor } from "./lib/framing.mjs";
 
 const FFDIR = "C:/Users/taldo/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.1-full_build/bin";
@@ -1201,13 +1201,29 @@ const ACONT = new Map();   // beat -> {prev,next,group}
 
 const HDR_TO_SDR = "zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:rin=tv:t=linear:npl=100,format=gbrpf32le," +
   "zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,";
+// iPhone HDR IS CONVERTED ONCE, PROPERLY, BEFORE ANYTHING READS IT (Tal 2026-12-19: "extremely overexposed, washed
+// out ... the originals look completely normal in Google Drive"). scripts/iphone-sdr.py tone-maps on the GPU with
+// libplacebo (ST 2094-40 curve, the clip's own Dolby Vision metadata applied), measured closest to Drive's preview on
+// two clips (LESSONS 2026-12-19). The SDR copy sits in an sdr/ folder beside the source, is made once and reused, and
+// is BT.709, so isHdr() is false on it and nothing converts it again. HDR_TO_SDR below is only the fallback when the
+// converter fails (no Vulkan): it is the old hable chain that overshot saturation.
+function sdrCopy(src) {
+  const out = join(dirname(src), "sdr", basename(src).replace(/\.\w+$/, ".mp4"));
+  if (!existsSync(out)) {
+    mkdirSync(dirname(out), { recursive: true });
+    console.log(`      colour: HDR source -> converting once to SDR (iphone-sdr.py): ${out}`);
+    spawnSync("python", [join(ROOT, "scripts/iphone-sdr.py"), src, out], { stdio: "inherit" });
+  }
+  return existsSync(out) ? out : null;
+}
 const HDR_SEEN = new Map();
 function isHdr(src) {
   if (HDR_SEEN.has(src)) return HDR_SEEN.get(src);
   let v = false;
   try {
-    v = /arib-std-b67/.test(execFileSync(FP, ["-v", "error", "-select_streams", "v:0", "-show_entries",
-      "stream=color_transfer", "-of", "csv=p=0", src], { encoding: "utf8" }));
+    // HLG or PQ transfer, or a Dolby Vision record (iPhone = DV 8.4 on an HLG base)
+    v = /arib-std-b67|smpte2084|DOVI/.test(execFileSync(FP, ["-v", "error", "-select_streams", "v:0", "-show_entries",
+      "stream=color_transfer:stream_side_data=side_data_type", "-of", "csv=p=0", src], { encoding: "utf8" }));
   } catch {}
   HDR_SEEN.set(src, v);
   return v;
@@ -1320,6 +1336,7 @@ cfg.beats.forEach(([id, ss, to, xc, why, beatRot, push], i) => {
     src = join(PROXY, `${id}.mp4`);
   }
   if (!existsSync(src)) { console.log(`  !! no source for ${id} (checked local, hq, proxy)`); return; }
+  if (isHdr(src)) { const sdr = sdrCopy(src); if (sdr) src = sdr; else console.log(`      !! SDR conversion failed for ${id} - falling back to the hable chain`); }
   // 4 decimals, not 2: a 4-frame beat is 0.1333s, and .toFixed(2) made it 0.13s
   // = 3.9 frames = 3 frames plus a frozen one (flowers-notes-erez, 2026-10-03).
   const dur = +(to - ss).toFixed(4);
