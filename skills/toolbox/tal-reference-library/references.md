@@ -912,7 +912,10 @@ Gemini, no Groq, nothing uploaded): 135 frames at 1 fps + 10-15 fps strips throu
 pages 25 %**; ~170 wpm; continuous bed (0 % frames < -60 dBFS; control 11.9 %). Devices: warm light-leak bloom on section
 turns, receipts as white pages that drop in with a yellow-marked sentence and a slow push, alternate A-roll set-ups, a news
 clip on every noun, a feed screen-recording; no maps / counters / graphs / logo / end card. Captions white bold sentence
-case 1-3 words, soft shadow, y ~0.66. SFX NOT measured (detector failed its control). Files
+case 1-3 words, soft shadow, y ~0.66. SFX NOT measured (detector failed its control). 2026-12-19 retry (demucs voice split + transient/boom/whoosh detectors, planted-SFX and negative
+controls): FAILED again - held-out 4/8 found, and 37 false SFX/min on a voice + song with no SFX, because the music bed's own
+hits cannot be told from SFX. Do NOT trust the "SFX 48 (21.3/min)" in DEEP.md (untested heuristic + Gemini). Next instrument:
+4-stem split + an AudioSet tagger (PANNs/AST), same controls; or Tal's ears. Files
 `assets/references/montana-human-right-v3/` (STUDY.md; video gitignored). Format: `formats/voiceover-broll.md` (2026-12-10 box).
 
 ## tal-x-dr-jonna-v6 — "Tal x Dr Jonna V6" (Tal's own Social Accords edit; private, unposted; 360x640 proxy) — MEASURED 2026-12-10 — **THE LEVEL for talking-to-camera + B-roll**
