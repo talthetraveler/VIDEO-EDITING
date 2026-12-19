@@ -5979,3 +5979,6 @@ Whisper put "father?" at 21.84-22.00; it really ends ~22.40 (a quiet, rising, of
 The beat ended at 22.22 and the word was half gone: Groq on the source cut there hears "of being a...", at 22.32+ it hears
 "father?". Fix: a_out 22.42 (in the dip). New gate: `scripts/beat-endcheck.py <slug>` re-hears every rendered beat and
 flags one whose last word is missing; run it on every cut before sending. Off-mic questions are where this happens.
+- capY is per video, set by where the MIC sits, not one number for the batch: 0.62 clears the mic on the close-ups
+  (5321/5322/5323/5328), but on 5329 the interviewer holds the mic high in front of the dad's chest and 0.62 put every
+  caption across the SA flag - 0.79 (below the flag, on his shirt) there. Look at one still per video before rendering.
