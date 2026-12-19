@@ -1,0 +1,216 @@
+{
+ "_brief": "Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": true,
+ "grade": false,
+ "denoise": "auto",
+ "captionStyle": "dose",
+ "capSize": 84,
+ "capY": 0.842,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "Alekh Adash": "Oleh Hadash",
+  "alekh adash": "Oleh Hadash"
+ },
+ "title": "",
+ "out": "DOSE_5328_RAW.mp4",
+ "maxZoom": 1.12,
+ "beats": [
+  [
+   "local-1f31e82616f3d0cb",
+   0.544,
+   2.756,
+   0.5,
+   "What's the experience that changed your life?",
+   null,
+   {
+    "nocap": true,
+    "question": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   3.563,
+   10.688,
+   0.5,
+   "I was born in Moscow in Russia and all my life I live in Moscow from family. My father is a musician from 19",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   11.051,
+   14.42,
+   0.5,
+   "years of Soviet Union and I'm a musician too.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   15.994,
+   23.0,
+   0.5,
+   "I'm a creator from Russia and I try myself to make myself popularity, be a superstar in Russia.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   23.36,
+   32.36,
+   0.5,
+   "but Russian industry is so bad because people are not friendly. He tried to bite you. Big producers, big labels tried to bite you.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   32.522,
+   37.778,
+   0.5,
+   "And two months ago, my stepfather kicked me out of the house.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   37.88,
+   41.42,
+   0.5,
+   "He told me, yo, go to bad job.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   44.303,
+   46.816,
+   0.5,
+   "And I fight with my stepfather.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   49.236,
+   52.92,
+   0.5,
+   "I live outside, I live in the streets in Moscow.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   56.14,
+   65.825,
+   0.5,
+   "And one day I think I'm a Jew by my mama. My mama Jew and I start a repatriation system And now I I in Israel",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   95.78,
+   99.9,
+   0.5,
+   "And right now, I'm Israel. It's my third day. Third day. I'm Alekh Adash.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   99.9,
+   102.916,
+   0.5,
+   "I don't have a job right now. I have one friend right now.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   103.121,
+   106.89,
+   0.5,
+   "I don't have people around me, but right now, I start a new life",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   107.273,
+   109.197,
+   0.5,
+   "right here from zero.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   109.78,
+   111.891,
+   0.5,
+   "Started from the bottom. Now we're here.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   121.163,
+   122.911,
+   0.5,
+   "What would you say to your younger self?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1f31e82616f3d0cb",
+   126.092,
+   127.81,
+   0.5,
+   "Don't worry.",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ]
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "_brief": "Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": true,
+ "grade": false,
+ "denoise": "auto",
+ "captionStyle": "dose",
+ "capSize": 84,
+ "capY": 0.842,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "a radical fantasy": "Radical Fantasy"
+ },
+ "title": "",
+ "out": "DOSE_5322_RAW.mp4",
+ "maxZoom": 1.12,
+ "beats": [
+  [
+   "local-1cb7dc40aac517d7",
+   8.42,
+   10.493,
+   0.5,
+   "What's the experience that changed your life?",
+   null,
+   {
+    "nocap": true,
+    "question": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   10.86,
+   18.337,
+   0.5,
+   "When I first heard Infected Mushroom and their first album changed my life.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   23.621,
+   27.017,
+   0.5,
+   "I knew in my heart I will be a music producer.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   30.64,
+   33.18,
+   0.5,
+   "And what's your favorite part about making music?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   33.88,
+   39.88,
+   0.5,
+   "Is that I can see somebody in the other part of the world dancing to my sound.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   39.941,
+   43.5,
+   0.5,
+   "And what inspires you? The beach.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-1cb7dc40aac517d7",
+   45.601,
+   49.34,
+   0.5,
+   "What makes you happy? To see people dance.",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ]
+ ]
+}

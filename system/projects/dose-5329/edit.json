@@ -1,0 +1,171 @@
+{
+ "_brief": "Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": true,
+ "grade": false,
+ "denoise": "auto",
+ "captionStyle": "dose",
+ "capSize": 84,
+ "capY": 0.842,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "shigui": "crazy stuff"
+ },
+ "title": "",
+ "out": "DOSE_5329_RAW.mp4",
+ "maxZoom": 1.12,
+ "beats": [
+  [
+   "local-dbca7b82d204c1ff",
+   7.941,
+   9.976,
+   0.5,
+   "What's your favorite part of being a father?",
+   null,
+   {
+    "nocap": true,
+    "question": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   9.92,
+   16.878,
+   0.5,
+   "I think those moments, like having fun on Saturday, laugh all the time, and doing shigui.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   20.526,
+   22.22,
+   0.5,
+   "And what's the hardest part of being a father?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   25.266,
+   30.195,
+   0.5,
+   "When things are getting crazy and you need to be, you know, the growing up. That's the hard part.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   30.181,
+   32.34,
+   0.5,
+   "How did your life change with this experience?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   32.641,
+   39.099,
+   0.5,
+   "Well, I didn't take care of anyone. I could think only about myself. And now it's all different.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   56.083,
+   58.62,
+   0.5,
+   "What's the experience that changed the way you see the world?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   61.884,
+   64.674,
+   0.5,
+   "I think those are the kids. Like, see everything different.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   65.022,
+   68.097,
+   0.5,
+   "Everything is, you know, in perspective.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   69.56,
+   71.337,
+   0.5,
+   "And how did your perspective change?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   71.26,
+   77.755,
+   0.5,
+   "What's really important? You know, when things are going down or up, you know, what's really important? And those are those two.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   86.54,
+   90.698,
+   0.5,
+   "There is so much hate and negativity online. What would be your message to the world?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-dbca7b82d204c1ff",
+   90.741,
+   105.0,
+   0.5,
+   "Well, if people would think, before they speak, like, if they would speak to their kids like that, or if they want other people to speak to their kids like that, probably people would be more calm and, you know, more generous.",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ]
+ ]
+}

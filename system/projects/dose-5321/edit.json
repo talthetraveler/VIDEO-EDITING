@@ -1,0 +1,232 @@
+{
+ "_brief": "Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": true,
+ "grade": false,
+ "denoise": "auto",
+ "captionStyle": "dose",
+ "capSize": 84,
+ "capY": 0.842,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom",
+  "don know": "don't know",
+  "there no reward": "there's no reward",
+  "where there is no risk": "where there's no risk",
+  "where it easy": "where it's easy",
+  "it not worth": "it's not worth",
+  "where it difficult": "where it's difficult",
+  "i've": "I've",
+  "i think": "I think"
+ },
+ "title": "",
+ "out": "DOSE_5321_RAW.mp4",
+ "maxZoom": 1.12,
+ "beats": [
+  [
+   "local-5905a0f922b32f2d",
+   21.97,
+   24.017,
+   0.5,
+   "what's the experience that changed your life?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   24.668,
+   25.915,
+   0.5,
+   "Coming to Israel.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   26.241,
+   31.12,
+   0.5,
+   "I spent the first 23 years of my life in the United States, which is a completely different culture.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   35.401,
+   42.28,
+   0.5,
+   "And when I came here and I learned about the culture, I realized that you can live life in a variety of ways.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   42.28,
+   49.675,
+   0.5,
+   "And so I felt like being here far from my family, far from everything that I had known previously, changed my perspective on everything.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   54.583,
+   56.618,
+   0.5,
+   "What would you tell to your younger self?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   58.28,
+   65.388,
+   0.5,
+   "I would say that where there is no risk there no reward And I think that you have to be willing to",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   65.769,
+   67.731,
+   0.5,
+   "just go out of your comfort zone or else",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   68.393,
+   77.553,
+   0.5,
+   "I don know I think that where it easy maybe it not worth it and where it difficult it becomes worth it so yeah I would tell my younger self just to be willing to be uncomfortable",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   91.552,
+   96.706,
+   0.5,
+   "there is so much hate and negativity on social media what would be your message to the world",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   99.08,
+   102.527,
+   0.5,
+   "that's the big thing that i've learned since i've been here is",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   103.211,
+   112.46,
+   0.5,
+   "being open to speak with people from a variety of cultures and try to understand other people i think is the best way to to make the world better",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   112.382,
+   114.478,
+   0.5,
+   "I know it sounds cliche, but it's the truth.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   123.143,
+   125.248,
+   0.5,
+   "But I think that the more people are able",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   125.511,
+   129.143,
+   0.5,
+   "to be willing to interact with people outside of their group, I",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   129.328,
+   131.358,
+   0.5,
+   "think the better everything will be.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   0.403,
+   2.454,
+   0.5,
+   "What's your favorite part of being a Jew?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-5905a0f922b32f2d",
+   3.301,
+   14.96,
+   0.5,
+   "My favorite part has been finding my community here, meeting people, experiencing something different from where I came from in the United States. Yeah, really just the community.",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ]
+ ]
+}

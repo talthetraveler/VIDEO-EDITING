@@ -264,6 +264,19 @@ for n, b in enumerate(cfg["beats"], 1):
     push = (b[6] if len(b) > 6 else None) or {}
     aid = (push.get("audio") or {}).get("id") or b[0]
     A = (push.get("audio") or {}).get("at", b[1])
+    if push.get("card"):
+        # A question shown as TEXT with no voice under it (Tal 2026-12-19, Dose shoot: only the interviewer's own final
+        # ask is heard; a question Tal asked himself plays the guest listening, over room tone, with the words on screen).
+        # Split like a spoken Dose question (2 words a piece), spread evenly over the beat.
+        cw = fix(push["card"]).split()
+        pcs = [" ".join(cw[i:i + 2]) for i in range(0, len(cw), 2)]
+        a0, span = 0.1, max(0.5, d - 0.15)
+        for k, t in enumerate(pcs):
+            c = {"beat": n, "at": round(off + a0 + span * k / len(pcs), 3),
+                 "to": round(off + a0 + span * (k + 1) / len(pcs), 3), "text": t, "src": "card"}
+            if DOSE:
+                c["q"] = True
+            cues.append(c)
     if not push.get("mute") and not push.get("nocue"):
         tf = f"{CACHE}/transcripts/{aid}.json"
         if not os.path.exists(tf):

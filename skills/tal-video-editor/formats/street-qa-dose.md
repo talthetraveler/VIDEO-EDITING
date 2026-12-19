@@ -23,6 +23,12 @@ This is NOT `street-interview.md` (many people, one question, a chorus). Here on
 >    edit.json, and prove the words still transcribe the same. This OVERRIDES section 5 below (they leave the street raw).
 > 3. The question-then-answer shape and the tight jump cuts.
 > 4. Captions: close is enough. The `dose` style below is a near match; changing it up is fine.
+>
+> **Tal coaches the interviewer on camera** (2026-12-19): *"I tell her what to say ... then she asks the question ...
+> then she messes it up. So just use the last version."* Only her final clean ask is heard. Measure the pitch of every
+> question beat (hers ~225-260 Hz, his ~90-150 Hz); a question Tal asked himself becomes a silent card over the guest
+> listening (`"card": "<question>"` + `"audio": {"id", "at": <a silent gap>}` in the beat's push). Footage is iPhone
+> HLG: convert to SDR with a plain bt2020->bt709 matrix change before cutting (LESSONS 2026-12-19), never the hable map.
 
 Below, **[M]** means measured on the files, and **[E]** means judged by eye from frames.
 

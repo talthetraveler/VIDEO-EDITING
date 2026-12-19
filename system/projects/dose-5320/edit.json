@@ -1,0 +1,259 @@
+{
+ "_brief": "Tal 2026-12-19: Dose of Society style. One person, centred, clean audio, tight jump cuts, no music.",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": true,
+ "grade": false,
+ "denoise": "auto",
+ "captionStyle": "dose",
+ "capSize": 84,
+ "capY": 0.842,
+ "captionFix": {
+  "israel": "Israel",
+  "jewish": "Jewish",
+  "jews": "Jews",
+  "muslim": "Muslim",
+  "muslims": "Muslims",
+  "christian": "Christian",
+  "shabbat shalom": "Shabbat shalom"
+ },
+ "title": "",
+ "out": "DOSE_5320_RAW.mp4",
+ "maxZoom": 1.12,
+ "beats": [
+  [
+   "local-c34284b396b15e13",
+   0.844,
+   3.173,
+   0.5,
+   "What is the story that changed your life?",
+   null,
+   {
+    "nocap": true,
+    "question": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   4.983,
+   7.271,
+   0.5,
+   "Wow, meaningful one.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   8.8,
+   15.6,
+   0.5,
+   "I think relocating to Dublin for a few years before Corona changed my life.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   15.6,
+   18.629,
+   0.5,
+   "I started a new career, a new mindset",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   18.831,
+   22.225,
+   0.5,
+   "and just helped me get a different perspective on life.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   32.1,
+   35.595,
+   0.5,
+   "And what was the hardest part of it and how did you get over it?",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   36.622,
+   38.707,
+   0.5,
+   "Probably getting used to the weather",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   39.692,
+   44.251,
+   0.5,
+   "and to the drinking culture, which is extremely different from the one here.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   45.561,
+   56.92,
+   0.5,
+   "But it was quite an experience, like just working in an international company surrounded international people and getting out of the Middle Eastern bubble here.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   64.3,
+   66.6,
+   null,
+   "",
+   null,
+   {
+    "audio": {
+     "id": "local-c34284b396b15e13",
+     "at": 2.8
+    },
+    "card": "The hardest thing you've been through?"
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   73.357,
+   86.852,
+   0.5,
+   "the fact that my dog died three years ago and after a long period of mourning about it I just decided to adopt a new dog and then it helped me forget",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   87.094,
+   92.141,
+   0.5,
+   "or maybe at least overcome gradually the death of the previous dog.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   92.8,
+   94.6,
+   null,
+   "",
+   null,
+   {
+    "audio": {
+     "id": "local-c34284b396b15e13",
+     "at": 43.85
+    },
+    "card": "Your message to anyone going through a hard time?"
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   95.805,
+   97.548,
+   0.5,
+   "Adopt a dog maybe,",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   98.652,
+   102.2,
+   0.5,
+   "but seriously I'm thinking like if you fast forward",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   102.581,
+   111.913,
+   0.5,
+   "into the future then you realize a lot of things can be overcome after a while over time",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   123.545,
+   133.142,
+   0.5,
+   "the instinct of like surviving and carrying on with life is stronger than everything",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   140.774,
+   144.476,
+   0.5,
+   "it helps you realize that in the long run it will be better.",
+   null,
+   {
+    "nocap": true
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   145.3,
+   147.0,
+   null,
+   "",
+   null,
+   {
+    "audio": {
+     "id": "local-c34284b396b15e13",
+     "at": 6.9
+    },
+    "card": "Favorite part of being a Jew?"
+   }
+  ],
+  [
+   "local-c34284b396b15e13",
+   148.461,
+   150.71,
+   0.5,
+   "The circumcision obviously.",
+   null,
+   {
+    "nocap": true,
+    "keepOut": true
+   }
+  ]
+ ]
+}

@@ -5907,3 +5907,20 @@ need to copy the exact same caption style ... the idea is just so you can see ho
 focused on her, the audio, clean up the back audio."* Cause: I spent the time where it was easiest to measure (caption
 pixels) instead of where he looks (framing, focus, clean voice). Rule: when he hands a reference "to recreate", lead with
 framing, camera, sound and story shape; captions get a near match and no more. formats/street-qa-dose.md has the order.
+
+## 2026-12-19 - iPhone HDR is converted, not tone-mapped; and only the interviewer's FINAL ask is heard (Dose shoot)
+Two corrections from Tal on the same shoot.
+1. *"I think you're downloading them in HDR. Stop doing this."* The Drive files ARE iPhone HDR (HEVC HLG). build-edit's
+   hable tone-map (desat 0) plus the saturation step turned a dusk sky electric blue, and the studio's Apple-fit LUT
+   (assets-luts/iphone-hlg-hable-to-apple.cube) made faces red on this footage. HLG is built to look right on an SDR
+   screen as it is: a plain matrix change (bt2020 -> bt709, no tone-map) matched the camera's own look on a side-by-side
+   still. Recipe, before cutting: `ffmpeg -i IMG.MOV -vf "scale=...:in_color_matrix=bt2020:out_color_matrix=bt709,
+   format=yuv420p,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709" -c:v libx264 -crf 16
+   -c:a copy` into a sibling `sdr/` folder, and point local-sources.json at it (the HDR path is kept as `hdr_original`).
+   CHECK: compare one still of sky + skin from the SDR file against the hable render before re-cutting anything.
+2. *"Sometimes I tell her what to say ... then she asks the question ... then she messes it up. So just use the last
+   version."* Tal coaches the interviewer on camera. Only HER last clean ask goes in; his coaching and her fumbled tries
+   are cut. Voice pitch separates them reliably on this shoot (her ~225-260 Hz, Tal and the men ~90-150 Hz): measure every
+   question beat before rendering. When Tal asked a question himself, the beat plays the guest listening over room tone
+   with the question as a silent card (`push.card` in phrase-captions.py); a question nobody but Tal asked, with a weak
+   answer, is dropped.
