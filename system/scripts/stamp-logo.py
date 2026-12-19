@@ -32,8 +32,22 @@ else:
     box = ImageDraw.Draw(Image.new("RGBA", (10, 10))).textbbox((0, 0), text, font=ft, stroke_width=s)
     im = Image.new("RGBA", (box[2] - box[0] + 2 * s, box[3] - box[1] + 2 * s), (0, 0, 0, 0))
     ImageDraw.Draw(im).text((s - box[0], s - box[1]), text, font=ft, fill=(255, 255, 255, 255), stroke_width=s, stroke_fill=(0, 0, 0, 235))
+# --shadow: a soft dark halo under the mark, for a light or busy background (dose-5322 2026-12-19: the gold/white mark
+# over a sunlit white building scored 0.48 in the logo gate and was hard to see by eye)
+pad = 0
+if "--shadow" in sys.argv:
+    from PIL import ImageFilter
+    pad = max(6, round(im.width * 0.08))
+    halo = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    a = im.split()[3].point(lambda v: min(255, v * 2))
+    blk = Image.new("RGBA", im.size, (0, 0, 0, 255)); blk.putalpha(a)
+    halo.paste(blk, (pad, pad), blk)
+    halo = halo.filter(ImageFilter.GaussianBlur(pad / 2))
+    halo.putalpha(halo.split()[3].point(lambda v: round(v * 0.75)))
+    halo.alpha_composite(im, (pad, pad))
+    im = halo
 im.save(png)
-x, y = W - im.width - round(44 * k), round(float(arg("--y", "96")) * k)   # top right; 96 keeps it above a title that starts near y=170
+x, y = W - im.width - round(44 * k) + pad, round(float(arg("--y", "96")) * k) - pad   # top right; 96 keeps it above a title that starts near y=170
 # --y: a pill title at titleY 130 starts at y~161, so the default 260-wide mark (92 px tall) sits ON it: use --width 170 --y 40
 a, b = arg("--from", "0"), arg("--to")
 en = f":enable='gte(t,{a})" + (f"*lt(t,{b})'" if b else "'")
