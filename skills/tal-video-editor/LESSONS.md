@@ -6025,3 +6025,12 @@ crop: re-check every card and caption against the face.
   frame and to his cut, windows are half-open, starts are 10 ms early. A fourth cause: his own take had a jump cut 1-2 frames after my cut (SLIVER in v6make.py
   holds the B-roll over it). Look at the frames of every flash-check hit; only a planned flash, a card popping in, or fast
   motion inside one clip may stay.
+
+## 2026-12-20 - "Take out the part where you try to stabilize the footage"
+After seeing the steadied marriage video Tal asked for the original back. Software stabilising is OFF by default on every
+video (marriage build.py: STEADY=1 turns it on); the crop and the gliding look are not worth it. Only when he asks for it
+again, and then show one shot first, not a whole film.
+- A name he says by voice can arrive as another word: "a video called Keyboard ... Ask Daily Style" was SIVAN / NAS STYLE.
+  Match it by what he DESCRIBES (walks up to her, flowers, her answers), then say in the reply which folder it was.
+- `scripts/_frameio-live-tree.mjs "<folder path>" out.json` lists a Frame.io branch live in ~30 s (the full inventory takes
+  10+ minutes and times out).
