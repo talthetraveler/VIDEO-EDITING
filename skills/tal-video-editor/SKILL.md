@@ -390,6 +390,7 @@ couple styles"*). Each file opens with a CURRENT RECIPE; read that first, the re
 | a topic, no footage of his: AI narrator over found footage, AI shots, maps, graphics | **AI explainer** | `formats/ai-explainer.md` (+ `ai-story-reel.md` for the engine) |
 | a real kindness/hope story found online, AI narrator + the real people's voices | **AI story** | `formats/ai-story-reel.md` |
 | Meta-glasses / first-person street footage | **POV** | `formats/pov-walk-up.md` (one stranger, the default), `pov-meta-glasses.md` (many strangers), `pov-kindness.md` (helping one person) |
+| one tender meeting (hospital, survivor, old couple), told by white cards over the real talk | **Story-card reel** | `formats/story-card-reel.md` |
 | him (or someone) talking to camera, cut with a lot of B-roll | **Talking to camera + B-roll** | `formats/voiceover-broll.md` |
 
 Cross-style rules from his 2026-12-05 notes, in every recipe: the most surprising picture goes in the hook; a country
