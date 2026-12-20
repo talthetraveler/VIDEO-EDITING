@@ -140,7 +140,7 @@ if spec.get("scrims"):
     for _y in range(1130, 1490):
         _dd.line([(0, _y), (1080, _y)], fill=(0, 0, 0, int(150 * min(1, (_y - 1130) / 110, (1490 - _y) / 110))))
     _im.save(_g); inputs += ["-loop", "1", "-framerate", "30", "-t", f"{FILM_DUR:.3f}", "-i", _g]
-    _w = "+".join(f"between(t,{x:.3f},{y - 0.02:.3f})" for x, y in spec["scrims"])
+    _w = "+".join(f"between(t,{x - 0.01:.3f},{y - 0.02:.3f})" for x, y in spec["scrims"])
     fc.append(f"{cur}[{k}:v]overlay=0:0:eof_action=pass:format=auto:enable='{_w}'[v{k}]"); cur = f"[v{k}]"; k += 1
 # ---- V5: overlays (red-box titles, flags, IN IRAN, the cross, the CTA pill): RGBA movs from v5seg.py, each placed by its centre
 for j, o in enumerate(spec.get("fx", [])):

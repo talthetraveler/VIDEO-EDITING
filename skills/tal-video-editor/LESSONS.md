@@ -6022,4 +6022,6 @@ crop: re-check every card and caption against the face.
 - Iman V5 had nine 1-3 frame blinks of his face between two pictures (flash-check found them, nobody named them). Three
   causes, all in v5comp.py: a shot edge 1-4 frames off his own jump cut; an overlay window closed at BOTH ends (one frame
   too long); a start time rounded UP to the next millisecond, so the shot arrived one frame late. Edges now snap to the
-  frame and to his cut, windows are half-open, starts are 10 ms early. flash-check.py must exit 0 on every B-roll film.
+  frame and to his cut, windows are half-open, starts are 10 ms early. A fourth cause: his own take had a jump cut 1-2 frames after my cut (SLIVER in v6make.py
+  holds the B-roll over it). Look at the frames of every flash-check hit; only a planned flash, a card popping in, or fast
+  motion inside one clip may stay.

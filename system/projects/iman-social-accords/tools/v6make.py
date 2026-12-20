@@ -173,7 +173,7 @@ seg("s40-glitch", 89.14, 90.42, "glitch", "'evil voices' - his own face breaks u
 s(89.14, "sfx-rami-glitch", -3, "glitch")
 seg("s41-site", 90.42, 92.87, "stack", "'Social media shapes what we believe' - V6: highlight that line - the live site's own headline, marked as he says it",
     base={"color": [0, 0, 0]}, layers=[dict(type="shot", src=f"{N6}/sa.png", crop=[0, 0, 1080, 1920], w=1080, hl=["Social media", "shapes what we", "believe"], hlStyle="box",
-                                             cx=540, cy=1200, shadow=False, hlAt=0.12, hlDur=0.5, in_=0.01)], z=[1.0, 1.05])
+                                             cx=540, cy=1200, shadow=False, hlAt=0.62, hlDur=0.5, at=-0.5)], z=[1.0, 1.05])
 s(90.42, "sfx-rami-click", -3, "site")
 fx.append(dict(id="f-url", kind="png", src=f"{M}/prep/url_pill.png", w=620, t=92.95, t1=94.333, x=540, y=1090,
                why="the CTA on his last line: the address, highlighted"))
@@ -188,9 +188,10 @@ _c, CUT = 0, []
 for _b in json.load(open(os.path.join(P, "edit.json"), encoding="utf-8"))["beats"]:
     _c += round((_b[2] - _b[1]) * 30); CUT.append(_c)
 segs.sort(key=lambda x: x["t"])
+SLIVER = {205: 207, 532: 533}      # his own take has a jump cut 1-2 frames after these cuts: the B-roll stays until it has passed
 for _s in segs:
     for _k in ("t", "t1"):
-        _f = round(_s[_k] * 30); _n = min(CUT, key=lambda q: abs(q - _f)); _f = _n if abs(_n - _f) <= 4 else _f
+        _f = round(_s[_k] * 30); _n = min(CUT, key=lambda q: abs(q - _f)); _f = _n if abs(_n - _f) <= 4 else _f; _f = SLIVER.get(_f, _f)
         if _k == "t" and _s["kind"] in ("punch", "glitch"): _s["ss"] = round(_f / 30, 4)
         _s[_k] = round(_f / 30, 4)
 for _a, _b in zip(segs, segs[1:]):
@@ -204,7 +205,7 @@ spec = {
     "segs": segs, "fx": fx, "sfx": sorted(sfx, key=lambda c: c["t"]), "nocap": nocap,
     "flashes": [20.63, 52.27, 80.54], "leaks": [42.72, 73.62], "whips": [{"t": 10.66}],
     "musicUnder": 17,
-    "scrims": [[50.57, 52.27], [70.14, 71.40], [79.18, 80.54], [80.54, 82.56], [82.56, 84.72]],      # captions over busy pictures
+    "scrims": [[50.57, 52.18], [70.13, 71.40], [79.18, 80.54], [80.54, 82.56], [82.56, 84.72]],      # captions over busy pictures
     "music": [
         {"file": f"{MU}/ai-story-milwaukee-mosque/v2/sfx/music.wav", "from": 20.0, "at": 0.0, "to": 18.10, "fadeIn": 0.05, "fadeOut": 0.35,
          "name": "Trent Reznor & Atticus Ross - Hand Covers Bruise (The Social Network OST) - levelled bed copied from ai-story-milwaukee-mosque (A: offline)"},
