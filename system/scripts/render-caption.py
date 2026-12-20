@@ -496,7 +496,8 @@ KARAOKE_ITALIC_K = 0.2
 _AF = "C:/Users/taldo/Downloads/videos to edit/system/assets-fonts/"
 KFONTS = {"montserrat": STREET_PATH, "arial": TAL_PATH, "arial-black": FONT_PATH, "segoe": "C:/Windows/Fonts/seguibl.ttf",
           "gothic": GOTHIC_PATH, "impact": "C:/Windows/Fonts/impact.ttf", "anton": _AF + "Anton-Regular.ttf",
-          "archivo": _AF + "ArchivoBlack-Regular.ttf"}
+          "archivo": _AF + "ArchivoBlack-Regular.ttf",
+          "segoe-bold": "C:/Windows/Fonts/segoeuib.ttf"}      # + italic: the face of his reel Dgy4x3aIomh (2026-12-20)
 _KFONT = ["montserrat"]
 def kfont(size):
     f = ImageFont.truetype(KFONTS.get(_KFONT[0], STREET_PATH), size)
@@ -545,10 +546,13 @@ def render_karaoke(text, key, idx, color=None, case="upper", italic=False, outli
     d = ImageDraw.Draw(txt)
     x = (W - full) / 2
     hi = tuple(color or (255, 222, 0)) + (255,)
-    sw, sf = (max(3, round(size * 0.06)), (0, 0, 0, 255)) if outline else (max(1, round(size * 0.025)), (0, 0, 0, 150))
-    for i, w in enumerate(words):
-        d.text((x, pad), w, font=f, fill=hi if i == key else WHITE, stroke_width=sw, stroke_fill=sf)
-        x += f.getlength(w) + sp
+    # outline: True = 6 % of the face; a number sets it (his reel Dgy4x3aIomh measures ~0.115)
+    sw, sf = (max(3, round(size * (0.06 if outline is True else outline))), (0, 0, 0, 255)) if outline else (max(1, round(size * 0.025)), (0, 0, 0, 150))
+    for over in ((False, True) if outline and outline is not True else (True,)):     # a thick outline must not bite the next word
+        x = (W - full) / 2
+        for i, w in enumerate(words):
+            d.text((x, pad), w, font=f, fill=hi if i == key else WHITE, stroke_width=0 if over and outline and outline is not True else sw, stroke_fill=sf)
+            x += f.getlength(w) + sp
     eb = txt.getbbox() or (0, 0, W, H)
     cy_line = (eb[1] + eb[3]) / 2          # the English line's ink centre, before any sub line is drawn
     if italic:

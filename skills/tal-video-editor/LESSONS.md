@@ -5990,3 +5990,10 @@ line that does not parse means re-listen, not "the guest is foreign". `scripts/c
 beat with whisper-large-v3 and prints each mismatch. It found four more the same day: "I didn't take care" (didn't NEED TO
 take care), "Like, see everything different" (I can see), "the growing up" (the grown-up), "I'm Israel" (I'm IN Israel).
 A DIFF is not proof by itself (it also heard "a Jew" as "a Duke"): grammar plus the source audio decides.
+
+## 2026-12-20 - "There was a glitch on 32 seconds": ONE frame of another shot
+The in-point was 8.20 and the source clip has its own cut at 8.22, so one frame of the shot before it flashed. min-shot.mjs
+said "every shot >= 1.2 s" and missed it. New gate: `python system/scripts/flash-check.py <video>` (flags two hard cuts 1-5
+frames apart). Control-tested on the V1 he complained about: it found 32.03 AND a second one at 76.30 nobody had named.
+Run it on every render. When footage arrives already cut, start each shot at least 0.04 s after the source's own cut.
+- A check that prints NOTHING has not passed: hear.py crashed on a changed cue format and the empty output looked clean.
