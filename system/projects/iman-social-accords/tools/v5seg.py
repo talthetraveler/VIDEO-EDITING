@@ -154,11 +154,22 @@ def shot_png(L):
     return im, rects
 
 
-def highlighted(card, rects, t, t0, per, underline=False):
+def highlighted(card, rects, t, t0, per, underline=False, style=None):
     """multiply a yellow marker under each rect, sweeping left to right one after another (a dark page: a yellow
     underline instead, since a multiply vanishes on black)."""
     if not rects:
         return card
+    if style == "box":            # white type on a dark page (V6): the marker is a yellow box, the letters on it turn black
+        out = card.copy()
+        for i, r in enumerate(rects):
+            e = (t - t0 - i * per) / per
+            if e <= 0:
+                continue
+            x0, y0, x1, y1 = (int(v) for v in (r["x"] - 4, r["y"] + r["h"] * 0.06, r["x"] + r["w"] * ease_out(e) + 4, r["y"] + r["h"] * 0.94))
+            if x1 > x0:
+                lum = out.crop((x0, y0, x1, y1)).convert("L").point(lambda v: 0 if v < 110 else min(255, (v - 110) * 2))
+                out.paste(Image.composite(Image.new("RGB", lum.size, (14, 14, 14)), Image.new("RGB", lum.size, YEL), lum), (x0, y0))
+        return out
     if underline:
         out = card.copy(); d = ImageDraw.Draw(out)
         for i, r in enumerate(rects):
@@ -178,8 +189,12 @@ def highlighted(card, rects, t, t0, per, underline=False):
         d.rectangle([r["x"], r["y"], r["x"] + r["w"] * a, r["y"] + r["h"]], fill=YEL)
     if not any_:
         return card
-    rgb = ImageChops.multiply(card.convert("RGB"), hl)
-    out = rgb.convert("RGBA"); out.putalpha(card.split()[3])
+    # V6: a typeset article with no card is transparent around its letters, so the marker was multiplied onto nothing and
+    # never showed (Tal had to ask for a highlight that V5 "had"). Letters over white, and the marker itself is opaque.
+    page = Image.new("RGBA", card.size, (255, 255, 255, 255)); page.alpha_composite(card)
+    out = ImageChops.multiply(page.convert("RGB"), hl).convert("RGBA")
+    mark = ImageChops.invert(hl.split()[2]).point(lambda v: 255 if v > 4 else 0)
+    out.putalpha(ImageChops.lighter(card.split()[3], mark))
     return out
 
 
@@ -299,7 +314,7 @@ def render_stack(s, out):
             if t < at or t >= L.get("until", 999):
                 continue
             e = (t - at) / L.get("in", 0.22)
-            c = highlighted(im, rects, t, at + L.get("hlAt", 0.2), L.get("hlDur", 0.3), L.get("underline", False))
+            c = highlighted(im, rects, t, at + L.get("hlAt", 0.2), L.get("hlDur", 0.3), L.get("underline", False), L.get("hlStyle"))
             ent = L.get("enter", "rise")
             sc = 1.0
             dx = dy = 0

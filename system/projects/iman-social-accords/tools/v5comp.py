@@ -81,8 +81,8 @@ for s in spec["segs"]:
         continue
     t0, t1 = s["t"], min(FILM_DUR, s["t1"])
     inputs += ["-i", f]
-    fc.append(f"[{k}:v]tpad=stop_mode=clone:stop_duration=0.15,setpts=PTS-STARTPTS+{t0:.3f}/TB[b{k}]")   # never a one-frame gap at the end
-    fc.append(f"{cur}[b{k}]overlay=0:0:eof_action=pass:enable='between(t,{t0 - 0.004:.3f},{t1 + 0.004:.3f})'[v{k}]")   # boundaries overlap by a hair: a frame time that lands exactly on a cut never falls between two windows (it showed one A-roll frame at 54.70)
+    fc.append(f"[{k}:v]tpad=stop_mode=clone:stop_duration=0.15,setpts=PTS-STARTPTS+{max(0, t0 - 0.010):.4f}/TB[b{k}]")   # never a one-frame gap at the end
+    fc.append(f"{cur}[b{k}]overlay=0:0:eof_action=pass:enable='gte(t,{t0 - 0.004:.3f})*lt(t,{t1 - 0.004:.3f})'[v{k}]")   # boundaries overlap by a hair: a frame time that lands exactly on a cut never falls between two windows (it showed one A-roll frame at 54.70)
     cur = f"[v{k}]"
     ledger["segments"].append({"id": s["id"], "t": t0, "t1": t1, "used": True, "src": s.get("src") or s.get("ai"), "why": s.get("why", "")})
     k += 1
@@ -134,6 +134,14 @@ for tc in spec.get("paperwipes", []):
     fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{max(0, tc - 0.22):.3f}/TB[pw{k}]")
     fc.append(f"{cur}[pw{k}]overlay=0:0:eof_action=pass:format=auto[v{k}]"); cur = f"[v{k}]"; k += 1
 
+# ---- V6: a soft dark band behind the caption line where the picture under it is busy (a grid, white robes, like bubbles)
+if spec.get("scrims"):
+    _g = os.path.join(SEG, "_scrim.png"); _im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); _dd = ImageDraw.Draw(_im)
+    for _y in range(1130, 1490):
+        _dd.line([(0, _y), (1080, _y)], fill=(0, 0, 0, int(150 * min(1, (_y - 1130) / 110, (1490 - _y) / 110))))
+    _im.save(_g); inputs += ["-loop", "1", "-framerate", "30", "-t", f"{FILM_DUR:.3f}", "-i", _g]
+    _w = "+".join(f"between(t,{x:.3f},{y - 0.02:.3f})" for x, y in spec["scrims"])
+    fc.append(f"{cur}[{k}:v]overlay=0:0:eof_action=pass:format=auto:enable='{_w}'[v{k}]"); cur = f"[v{k}]"; k += 1
 # ---- V5: overlays (red-box titles, flags, IN IRAN, the cross, the CTA pill): RGBA movs from v5seg.py, each placed by its centre
 for j, o in enumerate(spec.get("fx", [])):
     f = os.path.join(SEG, "fx_" + o["id"] + ".mov")
@@ -141,8 +149,8 @@ for j, o in enumerate(spec.get("fx", [])):
         print("  !! fx missing", o["id"]); continue
     w_, h_ = json.loads(open(f + ".spec").read().split("|")[1])
     inputs += ["-i", f]
-    fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{o['t']:.3f}/TB[fx{k}]")
-    fc.append(f"{cur}[fx{k}]overlay=x={int(o['x'] - w_ / 2)}:y={int(o['y'] - h_ / 2)}:eof_action=pass:format=auto:enable='between(t,{o['t']:.3f},{o['t1']:.3f})'[v{k}]")
+    fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{max(0, o['t'] - 0.010):.4f}/TB[fx{k}]")
+    fc.append(f"{cur}[fx{k}]overlay=x={int(o['x'] - w_ / 2)}:y={int(o['y'] - h_ / 2)}:eof_action=pass:format=auto:enable='gte(t,{o['t'] - 0.004:.3f})*lt(t,{o['t1'] - 0.004:.3f})'[v{k}]")
     cur = f"[v{k}]"; k += 1
     ledger.setdefault("fx", []).append({"id": o["id"], "t": o["t"], "t1": o["t1"], "why": o.get("why", "")})
 leak = os.path.join(SEG, "_leak.mov")

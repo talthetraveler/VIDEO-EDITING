@@ -400,6 +400,18 @@ if NOCAP_WIN:                     # inserts that carry their own words: no capti
         cues = [{**c, "wst": [max(c["at"], min(x, c["to"])) for x in c["wst"]]} for c in cues]
     print(f"  inserts: {_n - len(cues)} caption(s) dropped, others trimmed out of {len(NOCAP_WIN)} nocap window(s)")
 
+# 2026-12-20 (Iman V5, Tal: "22 seconds, there's no captions"): a hand phrase that runs across a cut belongs to neither beat
+# and was dropped WITHOUT A WORD - 7 seconds of speech. Every spoken word must now have a caption or a nocap window.
+_miss = []
+for _n2, (_o, _a, _d, _id) in BEATS.items():
+    _f = f"{CACHE}/transcripts/{_id}.json"
+    for _w in (json.load(open(_f, encoding="utf-8")).get("words", []) if os.path.exists(_f) else []):
+        _t = _o + _w["start"] - _a + 0.05
+        if _a <= _w["start"] < _a + _d - 0.1 and not any(c["at"] - 0.35 <= _t <= c["to"] + 0.15 for c in cues) and not any(x <= _t < y for x, y in NOCAP_WIN):
+            _miss.append((round(_t, 2), _w["word"].strip()))
+if _miss:
+    print(f"  !! {len(_miss)} SPOKEN WORD(S) WITH NO CAPTION: " + " ".join(f"{w}@{t}" for t, w in _miss[:40]), file=sys.stderr)
+
 total = dur(film)
 if abs(total - off) > 0.25:
     print(f"  !! beats add up to {off:.2f}s but the film is {total:.2f}s - captions may drift", file=sys.stderr)

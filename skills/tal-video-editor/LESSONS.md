@@ -5997,3 +5997,29 @@ said "every shot >= 1.2 s" and missed it. New gate: `python system/scripts/flash
 frames apart). Control-tested on the V1 he complained about: it found 32.03 AND a second one at 76.30 nobody had named.
 Run it on every render. When footage arrives already cut, start each shot at least 0.04 s after the source's own cut.
 - A check that prints NOTHING has not passed: hear.py crashed on a changed cue format and the empty output looked clean.
+
+## 2026-12-20 - Iman V5 notes -> V6: two things the checks said were there were NOT there
+- "22 seconds, there's no captions": a hand-written phrase that runs across a cut belonged to neither beat and
+  phrase-captions.py dropped it WITHOUT A WORD (7 s of speech, 20.7-28.1). Split such a phrase at the cut. The script now
+  prints "!! n SPOKEN WORD(S) WITH NO CAPTION" - that line must not appear before sending.
+- "Highlight performing without a headscarf": V5's plan HAD a highlight there; it never drew, because the marker was
+  multiplied onto a transparent page. A plan line is not proof: look at the rendered frame of every highlight.
+- A red title goes over his HAIR (y ~400), never across the eyes; on a punch-in re-measure, the face grows.
+- No label "AI ILLUSTRATION" and no AI picture for "I can't show his face": a drawn black figure in a print says it better.
+- A number gets a BLACK SCREEN with the number counting up, then the thing it counts (prison from the air).
+- A named object ("a Bible") = a clean photo that reads in half a second (HOLY BIBLE on the spine), not a page turning.
+- Never the same protest clip twice in one film; each line about the regime gets its own real clip.
+- "The world is silent": the sound is sucked out, a boom, one heartbeat, then nothing - silence needs a sound to be heard.
+- A wide clip cropped to 9:16 is aimed at the PERSON the line is about (the covered woman), not at the middle.
+- His ending: a LIVE screen share of the profile (capture it the same day, highlight the follower count AS SHOWN - 49.9K on
+  2026-12-20, do not round it up on screen), his own videos playing, the site's headline marked as it is said.
+
+## 2026-12-20 - "Stabilize it as much as possible"
+scripts/stabilize-shot.py, per shot, zoom at most 1.22. It smooths SHAKE; a real camera turn (1,500 px from her to him)
+stays a turn, but glides. A source clip with its own cut inside spoils the whole path, so the script now finds cuts and
+steadies each side alone. Steady FIRST, then lay cards and captions, so text never moves. Faces sit ~10% higher after the
+crop: re-check every card and caption against the face.
+- Iman V5 had nine 1-3 frame blinks of his face between two pictures (flash-check found them, nobody named them). Three
+  causes, all in v5comp.py: a shot edge 1-4 frames off his own jump cut; an overlay window closed at BOTH ends (one frame
+  too long); a start time rounded UP to the next millisecond, so the shot arrived one frame late. Edges now snap to the
+  frame and to his cut, windows are half-open, starts are 10 ms early. flash-check.py must exit 0 on every B-roll film.
