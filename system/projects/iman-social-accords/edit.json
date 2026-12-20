@@ -8,7 +8,7 @@
  "capWords": 3,
  "capY": 0.68,
  "captionFix": {},
- "out": "IMAN_V5_BROLL_RAW.mp4",
+ "out": "IMAN_V61_BROLL_RAW.mp4",
  "beats": [
   [
    "local-eb9dbf333715d631",
@@ -492,5 +492,17 @@
   {
    "_v5": "no HyperFrames inserts in V5: red boxes, flags and cards are drawn by tools/v5seg.py; their nocap windows go to inserts.resolved.json from v5.json"
   }
+ ],
+ "capYAt": [
+  [
+   10.6,
+   12.04,
+   0.875
+  ],
+  [
+   71.97,
+   73.9,
+   0.8
+  ]
  ]
 }

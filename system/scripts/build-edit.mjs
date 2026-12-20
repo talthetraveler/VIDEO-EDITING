@@ -40,15 +40,30 @@ const LOCAL = existsSync(join(ROOT, "projects/_frameio/cache/local-sources.json"
   ? JSON.parse(readFileSync(join(ROOT, "projects/_frameio/cache/local-sources.json"), "utf8"))
   : {};
 // id -> offset(seconds) for every fetched HQ span, merged across projects.
+// THERE IS ONE hq/<id>.mp4 BUT ONE RECORD PER PROJECT. Every fetch-hq overwrites the shared file with ITS span, and the
+// old merge took whichever project's json sorted last - Sivan V2 (2026-12-21) read sivan-pov.json's offset for files
+// that sivan-pov-v2's fetch had just replaced: every POV beat 3.7 s off, one beat seeking 92 s into an 8 s file. So the
+// record that describes THE FILE ON DISK wins (its `bytes` equal the file's size); then this project's own record; a
+// record that matches neither is a guess and is said out loud.
 const HQ_OFFSET = (() => {
   const m = {};
   if (!existsSync(HQDIR)) return m;
+  const cand = {};
   for (const f of readdirSync(HQDIR)) {
     if (!f.endsWith(".json")) continue;
     try {
       const j = JSON.parse(readFileSync(join(HQDIR, f), "utf8"));
-      for (const [id, v] of Object.entries(j)) if (Number.isFinite(v?.offset)) m[id] = { offset: v.offset, length: v.length ?? Infinity };
+      for (const [id, v] of Object.entries(j)) if (Number.isFinite(v?.offset)) (cand[id] ||= []).push({ ...v, _from: f });
     } catch {}
+  }
+  const me = `${process.argv[2]}.json`;
+  for (const [id, L] of Object.entries(cand)) {
+    const p = join(HQDIR, `${id}.mp4`);
+    const size = existsSync(p) ? statSync(p).size : -1;
+    const pick = L.find((v) => v.bytes === size) || L.find((v) => v._from === me) || L[L.length - 1];
+    if (size > 0 && pick.bytes !== size && L.length > 1)
+      console.log(`  !! hq ${id.slice(0, 8)}: no record matches the file on disk (${size} B) - using ${pick._from}'s offset, unverified`);
+    m[id] = { offset: pick.offset, length: pick.length ?? Infinity };
   }
   return m;
 })();

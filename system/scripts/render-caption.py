@@ -1068,6 +1068,48 @@ def render_titleword(big, lead, idx, size=154, leadsize=None, leadfont="serif", 
     return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": size,
             "cy": round((bbig[1] + bbig[3]) / 2 - crop[1], 1)}
 
+# ============================================================ STYLE "md"
+# Tal 2026-12-20, the MD Motivator kindness reels (DIbgjrNObxf "copy the captions"; formats/pov-kindness-md.md):
+# sentence case with punctuation, a condensed bold grotesk (Arial Narrow Bold matched his "Would you rather have /
+# a $1000 dollars cash?" side by side), WHITE with a thin dark outline and a soft shadow, one line up to ~24
+# characters, else two balanced lines. YELLOW (250,200,10, sampled) for the hook question, the message voice-over and
+# *stage notes*. Measured: "Would you rather have" spans 56% of the frame = Arial Narrow Bold ~69 px at 1080.
+MD_FONT = "C:/Windows/Fonts/ARIALNB.TTF"
+MD_YELLOW = (250, 200, 10)
+
+def render_md(text, idx, size=70, yellow=False):
+    from PIL import ImageFilter
+    words = [w for w in re.split(r"\s+", " ".join(text.split("\n")).strip()) if w]
+    if not words:
+        return None
+    f = ImageFont.truetype(MD_FONT, size)
+    sp = f.getlength(" ")
+    L = lambda ws: sum(f.getlength(w) for w in ws) + sp * (len(ws) - 1)
+    if len(" ".join(words)) <= 24 or len(words) == 1:
+        lines = [words]
+    else:
+        k = min(range(1, len(words)), key=lambda k: max(L(words[:k]), L(words[k:])) - (6 if re.search(r"[,.!?]$", words[k - 1]) else 0))
+        lines = [words[:k], words[k:]]
+    while max(L(l) for l in lines) > 940 and size > 44:
+        size -= 4; f = ImageFont.truetype(MD_FONT, size); sp = f.getlength(" ")
+    lh = round(size * 1.12); pad = round(size * 0.4); stroke = max(3, round(size * 0.05))
+    W = int(max(L(l) for l in lines)) + pad * 2; H = lh * len(lines) + pad * 2
+    txt = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(txt)
+    col = MD_YELLOW + (255,) if yellow else (255, 255, 255, 255)
+    y = pad
+    for ln in lines:
+        s = " ".join(ln); x = (W - f.getlength(s)) / 2
+        d.text((x, y), s, font=f, fill=col, stroke_width=stroke, stroke_fill=(20, 20, 20, 255))
+        y += lh
+    a = txt.getchannel("A")
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sh.putalpha(a.point(lambda v: int(v * 0.6)))
+    soft = Image.new("RGBA", (W, H), (0, 0, 0, 0)); soft.alpha_composite(sh, (0, max(2, round(size * 0.05))))
+    soft = soft.filter(ImageFilter.GaussianBlur(max(2, size * 0.05)))
+    img = Image.alpha_composite(soft, txt)
+    img = img.crop(img.getbbox() or (0, 0, W, H))
+    path = os.path.join(OUT, f"cap_{idx:04d}.png"); img.save(path)
+    return {"file": path.replace("\\", "/"), "w": img.width, "h": img.height, "size": size}
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     items = json.loads(sys.stdin.buffer.read().decode("utf-8"))   # never the console codepage: Arabic arrived as mojibake
@@ -1105,6 +1147,9 @@ def main():
             continue
         if isinstance(it, dict) and it.get("style") == "dose":
             res.append(render_dose(it["text"], i, it.get("size", 84), it.get("track")))
+            continue
+        if isinstance(it, dict) and it.get("style") == "md":
+            res.append(render_md(it["text"], i, it.get("size", 70), it.get("yellow", False)))
             continue
         if isinstance(it, dict) and it.get("style") == "classic":
             res.append(render_classic(it["text"], i, it.get("color"), it.get("caps", False)))

@@ -47,6 +47,15 @@ if POVSUB:
         pass
     MAXW = 2 * 470
     MAXCH = cfg.get("phraseChars", 36)
+# "md" (Tal 2026-12-20, MD Motivator reels): Arial Narrow Bold, white, yellow for phrases marked "yellow": true in
+# phrases.json (hook, message voice-over, *stage notes*). The yellow flag rides in the cue's "sub" slot as "__yellow__"
+# so a split phrase keeps it. capSize 70, capY 0.62.
+MD = cfg.get("captionStyle") == "md"
+if MD:
+    SIZE = cfg.get("capSize", 70)
+    CAP_Y = cfg.get("capY", 0.62)
+    FONT = ImageFont.truetype("C:/Windows/Fonts/ARIALNB.TTF", SIZE)
+    MAXW = 2 * 600
 if cfg.get("captionStyle") == "classic":
     FONT = ImageFont.truetype("C:/Windows/Fonts/seguibl.ttf", SIZE)
     MAXW = int(2 * 930 * 0.92)
@@ -311,7 +320,7 @@ for n, b in enumerate(cfg["beats"], 1):
                 if KARAOKE and KCASE == "spoken":
                     t = spoken(t)
                 if t:
-                    mine.append([max(0.0, st - A), min(d, s["end"] - A), t, s.get("sub")])
+                    mine.append([max(0.0, st - A), min(d, s["end"] - A), t, s.get("sub") or ("__yellow__" if MD and s.get("yellow") else None)])
             fit = []
             for a, z, t, sb in mine:                  # split what cannot fit on one line (a split keeps its phrase's sub)
                 parts = [[a, z, t]]
@@ -443,6 +452,11 @@ elif POVSUB:
     meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", R, str(MAXW), str(SIZE)],
                                      input=json.dumps([{"text": c["text"], "style": "povsub", "size": SIZE} for c in cues]).encode("utf-8"),
                                      capture_output=True).stdout.decode("utf-8").strip())
+elif MD:
+    meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", R, str(MAXW), str(SIZE)],
+                                     input=json.dumps([{"text": c["text"], "style": "md", "size": SIZE, "yellow": c.get("sub") == "__yellow__"}
+                                                       for c in cues]).encode("utf-8"),
+                                     capture_output=True).stdout.decode("utf-8").strip())
 elif NASLOOK:
     meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", R, str(MAXW), str(SIZE)],
                                      input=json.dumps([{"text": c["text"], "style": NASLOOK, "size": SIZE, "sub": c.get("sub")}
@@ -565,6 +579,12 @@ SFXLIB = os.path.join(ROOT, "projects", "ai-story-rami-bassam", "v4", "sfx")
 def sfx_path(n):
     p_ = os.path.join(SFXDIR, n + ".wav")
     return p_ if os.path.exists(p_) else os.path.join(SFXLIB, n + ".wav")
+# "capYAt": [[from_s, to_s, centre_y]] - a close punch-in puts the chin under the caption line; move the captions
+# of those seconds below it (Iman V6.1, 2026-12-20: 0.66 sat on his mouth at 10.7 s and 72 s).
+for c in cues:
+    for a_, b_, y_ in cfg.get("capYAt", []):
+        if a_ <= c["at"] < b_ and not c.get("anim"):
+            c["y"] = round(1920 * y_ - c["h"] / 2)
 for k, c in enumerate(cues, 1):
     y = c.get("y", round(1920 * CAP_Y - c["h"] / 2))
     if c.get("anim"):

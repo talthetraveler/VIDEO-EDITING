@@ -35,7 +35,7 @@
 //
 // A measuring instrument that invents defects is worse than none: it sends you
 // re-cutting films that were fine. Verify a flag by LOOKING before acting.
-import { readFileSync, existsSync, readdirSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, mkdtempSync, rmSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -49,15 +49,20 @@ const LOCAL = existsSync(join(CACHE, "local-sources.json"))
   ? JSON.parse(readFileSync(join(CACHE, "local-sources.json"), "utf8")) : {};
 
 // id -> {offset,length} for every fetched HQ span, merged across ALL projects,
-// exactly as build-edit.mjs does it.
+// exactly as build-edit.mjs does it: the record whose `bytes` match the file on disk wins, then this project's own.
 const HQMAN = (() => {
-  const m = {};
+  const m = {}, cand = {};
   if (existsSync(HQDIR)) for (const f of readdirSync(HQDIR).filter((x) => x.endsWith(".json"))) {
     try {
       const j = JSON.parse(readFileSync(join(HQDIR, f), "utf8"));
       for (const [id, v] of Object.entries(j))
-        if (Number.isFinite(v?.offset)) m[id] = { offset: v.offset, length: v.length ?? Infinity };
+        if (Number.isFinite(v?.offset)) (cand[id] ||= []).push({ ...v, _from: f });
     } catch {}
+  }
+  for (const [id, L] of Object.entries(cand)) {
+    const p = join(HQDIR, `${id}.mp4`), size = existsSync(p) ? statSync(p).size : -1;
+    const v = L.find((x) => x.bytes === size) || L.find((x) => x._from === `${process.argv[2]}.json`) || L[L.length - 1];
+    m[id] = { offset: v.offset, length: v.length ?? Infinity };
   }
   return m;
 })();

@@ -23,7 +23,7 @@ Decide by the FOOTAGE first; his words break ties. Print `FORMAT: <file> — con
 | "Nas Daily style" / "explain how X works" | no footage of his | `ai-explainer.md` |
 | "emotional kindness video" | Tal helps ONE person and they talk | `pov-kindness.md` |
 | ″ | a stranger is quietly TESTED and chooses well | `kindness-test.md` (The World Sucks row) |
-| ″ | he helps someone who tells their story | `kindness-test.md` MD Motivator row + `pov-kindness.md` recipe |
+| ″ | he helps someone who tells their story | `pov-kindness-md.md` (MD Motivator, 2026-12-20) + `pov-kindness.md` |
 | ″ | many people are given things | `pov-meta-glasses.md` / `giving-things.md` |
 | ″ | no speech, music-led | `emotional-montage.md` |
 | ″ | two cameras on any of the above | add `two-camera-kindness.md` |

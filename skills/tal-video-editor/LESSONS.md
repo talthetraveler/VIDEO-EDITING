@@ -6034,3 +6034,25 @@ again, and then show one shot first, not a whole film.
   Match it by what he DESCRIBES (walks up to her, flowers, her answers), then say in the reply which folder it was.
 - `scripts/_frameio-live-tree.mjs "<folder path>" out.json` lists a Frame.io branch live in ~30 s (the full inventory takes
   10+ minutes and times out).
+
+## 2026-12-20 - Sivan V1 rejected: "copy exactly like how it starts ... not hi, how are you?"
+Tal: *"The Sivan one I didn't like ... copy exactly like how it starts. Like the video, not hi, how are you? I want to buy.
+I saw it's written here donations ... copy the music ... look how it zooms in ... see how when I give her the money, look
+how emotional this is."* Six MD Motivator reels handed over as the target.
+- V1 opened on the greeting. The MD reels open INSIDE the deal: the first sound is the ask ("How much are you selling a
+  flower for?"), yellow hook caption from frame 0, the price inside 2 s. A greeting is a polite procedural line: cut it.
+- V1 had no music. This format has music throughout, 8-15 dB under the voices, level with them only on the montage and
+  the ending (measured on demucs stems of three of the reels).
+- V1 cut the money moment into short shots. Hold it in ONE shot, 10-20 s, with only a slow creep-in.
+- The intro camera moves (whip-in, punch-in) are done in post on the finished film, before captions, so text never zooms.
+Format: `formats/pov-kindness-md.md` (new). References: `assets/references/md-kindness-2026-12-20/`.
+
+## 2026-12-21 - Two projects on the same clips: the HQ offset belonged to the OTHER project
+Sivan V2 died at beat 20 (ffprobe: probe_20.png missing). Cause: `projects/_frameio/cache/hq/<id>.mp4` is ONE file per
+clip, overwritten by every project's `fetch-hq`, but each project writes its own `hq/<slug>.json` offset. build-edit and
+check-beats merged all jsons and the alphabetically last won (`sivan-pov.json` > `sivan-pov-v2.json`), so V2 read V1's
+offsets for files V2 had just replaced: 10 clips wrong, the main POV 3.7 s off, one beat 92 s past the end of an 8 s span.
+Nothing errored for the first 19 beats - they would have shipped saying the wrong words under the captions.
+Fix: the record whose `bytes` equal the file on disk wins, then the project's own record; a mismatch prints `!! hq`.
+Rule: a re-cut of a shoot that already has a project (V2 of anything) is exactly the case that triggers this - after
+the build, check-beats must pass before captions.

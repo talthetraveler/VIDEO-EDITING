@@ -1,0 +1,563 @@
+{
+ "_brief": "Tal 2026-12-20: Sivan again, in the MD Motivator / POV-kindness style: start like C8wuIGZOgBX (mid-ask, no hello), their camera moves, music that enters and swells, the money moment held, their captions (DIbgjrNObxf).",
+ "layout": "vertical",
+ "snap": false,
+ "autoFrame": false,
+ "grade": false,
+ "denoise": 12,
+ "captionStyle": "md",
+ "capSize": 70,
+ "capY": 0.62,
+ "captionFix": {
+  "sivan": "Sivan",
+  "tal": "Tal",
+  "shabbat": "Shabbat",
+  "god": "God"
+ },
+ "moves": [
+  {
+   "kind": "whip",
+   "beat": 0,
+   "dur": 0.3
+  },
+  {
+   "kind": "punch",
+   "beat": 4,
+   "at": 13.2,
+   "z": 1.2,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "kind": "punch",
+   "beat": 6,
+   "at": 22.05,
+   "z": 1.15,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "kind": "push",
+   "beat": 13,
+   "z0": 1.0,
+   "z1": 1.22,
+   "cx": 0.5,
+   "cy": 0.4
+  }
+ ],
+ "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
+ "out": "SIVAN_V2_BUILD_RAW.mp4",
+ "beats": [
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   55.719,
+   57.569,
+   0.5,
+   "POV: HOOK: How much are you selling a flower for?",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 55.93
+    },
+    "z": [
+     1.2,
+     1.2
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   58.149,
+   60.269,
+   0.5,
+   "POV: We sell the flower for 45 shekels.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 58.36
+    },
+    "z": [
+     1.3,
+     1.3
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   66.589,
+   68.269,
+   0.5,
+   "POV: I want to buy five flowers.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 66.8
+    },
+    "z": [
+     1.2,
+     1.2
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   7.089,
+   8.569,
+   0.5,
+   "POV: I saw that it's written 100% donation.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 7.3
+    },
+    "z": [
+     1.3,
+     1.3
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   10.269,
+   13.769,
+   0.5,
+   "POV: What is this money being donated for? - For my family.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 10.48
+    },
+    "z": [
+     1.35,
+     1.35
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+   18.42,
+   20.02,
+   0.5,
+   "Can I ask what happened?",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "z": [
+     1.18,
+     1.18
+    ],
+    "manual": true,
+    "x": 0.66,
+    "y": 0.44
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   20.969,
+   23.309,
+   0.5,
+   "POV: My family was murdered by terrorists. (music enters)",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 21.18
+    },
+    "z": [
+     1.6,
+     1.68
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   24.839,
+   27.069,
+   0.5,
+   "POV: Unfortunately, I lost three generations",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 25.05
+    },
+    "z": [
+     1.68,
+     1.75
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "6fb5dda7-f8ed-4a5e-b4e6-1eb8ab7e0b58",
+   4.9,
+   10.45,
+   0.5,
+   "her family on the stall poster: brother, sister-in-law, two nieces, 18 and 20",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 27.4
+    }
+   }
+  ],
+  [
+   "c96e780c-088e-4274-aca5-a60e3ae12ba9",
+   1.45,
+   4.53,
+   0.5,
+   "her and her husband: my husband got sick with cancer",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 41.52
+    }
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   44.989,
+   48.209,
+   0.5,
+   "POV: And we were forced to close our business",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 45.2
+    },
+    "z": [
+     1.5,
+     1.56
+    ],
+    "x": 0.56,
+    "y": 0.46,
+    "manual": true
+   }
+  ],
+  [
+   "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+   51.02,
+   53.45,
+   0.5,
+   "I'm so sorry. What's your name? - My name is Sivan.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "z": [
+     1.18,
+     1.18
+    ],
+    "manual": true,
+    "x": 0.66,
+    "y": 0.44
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   96.739,
+   99.789,
+   0.5,
+   "POV: Okay, Sivan, I'm going to buy five flowers from you.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 96.95
+    }
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   101.209,
+   117.539,
+   0.5,
+   "POV: THE HOLD: I have a thousand shekels for you ... I'm serious. Wow. Wow. I was really touched by your story. This is for you.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 101.42
+    }
+   }
+  ],
+  [
+   "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+   118.22,
+   125.7,
+   0.5,
+   "And I'm gonna buy these five flowers, and I want to give them to random people in the market. - Wow. Thank you so much.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   145.169,
+   147.469,
+   0.5,
+   "POV: You want to give them out to people with me? - Sure.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
+     "at": 145.38
+    }
+   }
+  ],
+  [
+   "69d7ae65-4da3-4b62-8025-6a321500d925",
+   9.15,
+   12.3,
+   0.5,
+   "Shabbat shalom. It's for you. - For me? - Yeah.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "69dfb6ca-2a05-432d-8dd8-38db89d7c514",
+   12.1,
+   14.95,
+   0.5,
+   "It's for free? - It's for you. Yeah, it's for Shabbat.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "boost": [
+     [
+      12.1,
+      15.0,
+      4
+     ]
+    ]
+   }
+  ],
+  [
+   "4389e27c-b6c9-475b-aed5-76121a81f9d7",
+   13.18,
+   18.45,
+   0.5,
+   "How did I earn that? - Just because. - Oh my God. This is for you.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "56935483-aa51-41a7-abff-5b14e7f9e1d8",
+   116.779,
+   120.959,
+   0.5,
+   "POV the man: I wanted to give you flowers for Shabbat. For you, for free.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "f6182297-0980-4fa3-8028-4a91b19207f5",
+     "at": 7.02
+    }
+   }
+  ],
+  [
+   "69d7ae65-4da3-4b62-8025-6a321500d925",
+   12.32,
+   16.93,
+   0.5,
+   "VO over the hand-out: People are people, people are not governments. Try to spread love and not hate,",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "5f7c4862-c7d6-4c1b-9f69-1fc778b9d62e",
+     "at": 36.95
+    }
+   }
+  ],
+  [
+   "4389e27c-b6c9-475b-aed5-76121a81f9d7",
+   18.6,
+   22.09,
+   0.5,
+   "VO: because it's the only hope that we have for humankind.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "5f7c4862-c7d6-4c1b-9f69-1fc778b9d62e",
+     "at": 41.56
+    }
+   }
+  ],
+  [
+   "458dd5db-e99e-41cd-b913-34d5246f28eb",
+   4.0,
+   10.43,
+   0.5,
+   "VO over her handing flowers: I feel like my purpose on earth is to spread love and light, seriously.",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "audio": {
+     "id": "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+     "at": 11.52
+    }
+   }
+  ],
+  [
+   "14e60a8f-615b-448e-9af1-41ea3a3e8df3",
+   36.55,
+   46.35,
+   0.5,
+   "What's your dream? - My dream is to see my husband healthy ... and to raise my brother's kid with her.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+   5.06,
+   6.9,
+   0.5,
+   "How do you keep smiling with all this?",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+   12.3,
+   18.86,
+   0.5,
+   "I'm just holding on to the small moments, to the light that my children bring me.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "04da4675-f02a-44fa-9d3c-aa13cd97cf9a",
+   50.33,
+   55.87,
+   0.5,
+   "Can I hug you? - Of course. THE HUG",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "515a19e2-27c7-4d42-9f73-7308c434b50b",
+   18.92,
+   25.38,
+   0.5,
+   "THE REVEAL: I've actually been recording this whole interaction ... I'm going to post it",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "z": [
+     1.17,
+     1.17
+    ],
+    "manual": true,
+    "y": 0.57
+   }
+  ],
+  [
+   "515a19e2-27c7-4d42-9f73-7308c434b50b",
+   28.7,
+   32.0,
+   0.5,
+   "I can raise you a lot of money to support your family.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "515a19e2-27c7-4d42-9f73-7308c434b50b",
+   40.95,
+   45.75,
+   0.5,
+   "END: So you don't need to be selling flowers. - Thank you so much. I truly appreciate it.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ]
+ ]
+}
