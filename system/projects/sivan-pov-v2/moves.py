@@ -42,9 +42,13 @@ def clip0(n):                       # the source time that sits at the start of 
 ease = lambda x: x * x * (3 - 2 * x)
 zoom = {}                           # frame -> (z, cx, cy)
 whip = {}                           # frame -> progress 0..1
+WHIPDIR = -1                        # -1 = slides in from the left (camera pans right to left)
 for m in cfg.get("moves", []):
     n = m["beat"]; f0 = round(offs[n] * FPS); f1 = f0 + counts[n]
     if m["kind"] == "whip":
+        # "from": "right" - the picture slides in from the right, i.e. the CAMERA pans left to right (Tal on V2,
+        # 2026-12-21: "you started right to left ... you should start from left to right")
+        WHIPDIR = 1 if m.get("from") == "right" else -1
         k = max(1, round(m.get("dur", 0.3) * FPS))
         for i in range(k): whip[f0 + i] = (i + 1) / (k + 1)
     elif m["kind"] == "punch":
@@ -54,7 +58,7 @@ for m in cfg.get("moves", []):
     elif m["kind"] == "push":
         # "path": [[film_s, cx, cy], ...] follows a face that moves (the glasses turn); else a fixed cx/cy
         path = m.get("path") or [[f0 / FPS, m.get("cx", .5), m.get("cy", .42)]]
-        pt = [p[0] for p in path]
+        pt = [p[0] + (offs[n] if m.get("rel") else 0) for p in path]   # "rel": path times from the beat's start
         for f in range(f0, f1):
             cx = float(np.interp(f / FPS, pt, [p[1] for p in path])); cy = float(np.interp(f / FPS, pt, [p[2] for p in path]))
             zoom[f] = (m["z0"] + (m["z1"] - m["z0"]) * ease((f - f0) / max(1, f1 - f0 - 1)), cx, cy)
@@ -85,7 +89,7 @@ while True:
     g = f - LEAD                    # the frame's index in the BEAT timeline
     if g in zoom: img = scale(img, *zoom[g])
     if g in whip:                   # the frame slides in from the left; blur = the distance it travels this frame
-        p = ease(whip[g]); prev = ease(whip.get(g - 1, 0)); sx = -(1 - p) * W * 0.9; step = (p - prev) * W * 0.9
+        p = ease(whip[g]); prev = ease(whip.get(g - 1, 0)); sx = WHIPDIR * (1 - p) * W * 0.9; step = -WHIPDIR * (p - prev) * W * 0.9
         acc = np.zeros_like(img, np.float32)
         for j in range(8):
             M = np.float32([[1, 0, sx - step * j / 8], [0, 1, 0]])

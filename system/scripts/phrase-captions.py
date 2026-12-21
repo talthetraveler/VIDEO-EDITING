@@ -490,6 +490,7 @@ for c, m in zip(cues, meta):
 #           style that sits near 0.62-0.70, also set "replace": true so the caption steps aside under it
 #   replace: true - his "EXCUSE ME" / "WE EXIST." / "I'm a / BLACK JEW": sits where the subtitle sits and the
 #             subtitle steps aside for those seconds
+#   md: true - the line in the md caption look (yellow unless "yellow": false), e.g. Sivan's held "Link in bio"
 # Each pop is a cue with "src": "pop" - a graphic, not a transcript line.
 pops = []
 for pp in cfg.get("pops") or []:
@@ -509,7 +510,9 @@ for pp in cfg.get("pops") or []:
     at = round(boff + max(0.0, st - 0.05), 3)
     pops.append({"beat": pp["beat"], "at": at, "to": round(min(off, at + pp.get("hold", 2.0)), 3),
                  "text": pp.get("pill") or " / ".join(x for x in (pp.get("lead"), pp.get("big") or pp.get("word")) if x), "src": "pop",
-                 "_r": ({"style": "titleword", "big": pp.get("big") or pp.get("word", ""), "lead": pp.get("lead"),
+                 "_r": ({"style": "md", "text": pp.get("big") or pp.get("word", ""), "size": pp.get("size", 70),
+                         "yellow": pp.get("yellow", True)} if pp.get("md") else
+                        {"style": "titleword", "big": pp.get("big") or pp.get("word", ""), "lead": pp.get("lead"),
                          "size": pp.get("size", 154), "leadSize": pp.get("leadSize"), "leadFont": pp.get("leadFont", "serif"),
                          "shadow": pp.get("shadow", "extrude"), "align": pp.get("align", "center"), "color": pp.get("color"),
                          "squeeze": pp.get("squeeze", 1.0)} if pp.get("titleword") else
@@ -534,7 +537,7 @@ if pops:
     for p, m in zip(pops, pm):
         p["file"], p["w"], p["h"] = m["file"], m["w"], m["h"]
         _yy = p.pop("_y")
-        p["y"] = round(1920 * _yy - m["top"]) if p["photo"] else round(1920 * _yy - m["cy"]); p.pop("_r")
+        p["y"] = round(1920 * _yy - m["top"]) if p["photo"] else round(1920 * _yy - m.get("cy", m["h"] / 2)); p.pop("_r")
     for p in [p for p in pops if p.pop("photo")]:           # his pastor reel: captions go UP (~0.205 H) over a photo card
         for c in cues:
             if c["at"] < p["to"] - 0.02 and c["to"] > p["at"] + 0.02:

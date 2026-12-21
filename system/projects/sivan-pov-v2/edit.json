@@ -18,72 +18,186 @@
   {
    "kind": "whip",
    "beat": 0,
-   "dur": 0.3
-  },
-  {
-   "kind": "punch",
-   "beat": 4,
-   "at": 12.45,
-   "z": 1.2,
-   "cx": 0.42,
-   "cy": 0.42
-  },
-  {
-   "kind": "punch",
-   "beat": 6,
-   "at": 21.84,
-   "z": 1.15,
-   "cx": 0.48,
-   "cy": 0.38
+   "dur": 0.3,
+   "from": "right"
   },
   {
    "kind": "push",
-   "beat": 13,
-   "z0": 1.0,
-   "z1": 1.2,
+   "beat": 2,
+   "z0": 1.08,
+   "z1": 1.08,
+   "rel": true,
    "path": [
     [
-     34.1,
+     0,
+     0.5,
+     0.57
+    ],
+    [
+     1.15,
+     0.5,
+     0.57
+    ],
+    [
+     1.45,
+     0.5,
+     0.463
+    ],
+    [
+     2.3,
+     0.5,
+     0.463
+    ],
+    [
+     2.55,
+     0.5,
+     0.49
+    ],
+    [
+     2.87,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "kind": "push",
+   "beat": 11,
+   "z0": 1.0,
+   "z1": 1.2,
+   "rel": true,
+   "path": [
+    [
+     0.0,
      0.62,
      0.44
     ],
     [
-     41.0,
+     6.9,
      0.67,
      0.42
     ],
     [
-     43.5,
+     9.4,
      0.86,
      0.32
     ],
     [
-     46.0,
+     11.9,
      0.95,
      0.28
     ],
     [
-     50.5,
+     16.4,
      0.97,
      0.27
     ]
    ]
   }
  ],
- "capYAt": [
+ "capYAtBeats": [
   [
-   76.0,
-   90.8,
+   18,
+   -0.3,
+   21,
+   0.0,
    0.8
   ],
   [
-   114.4,
-   121.6,
+   25,
+   -0.2,
+   26,
+   0.6,
    0.78
   ]
  ],
- "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
- "out": "SIVAN_V2_RAW.mp4",
+ "musicEnvBeats": [
+  [
+   0,
+   0,
+   "off"
+  ],
+  [
+   5,
+   -0.23,
+   -17
+  ],
+  [
+   11,
+   0,
+   -17
+  ],
+  [
+   11,
+   7.9,
+   -13
+  ],
+  [
+   11,
+   16.3,
+   -14
+  ],
+  [
+   12,
+   1.5,
+   -17
+  ],
+  [
+   14,
+   0,
+   -13
+  ],
+  [
+   18,
+   -0.1,
+   -6
+  ],
+  [
+   21,
+   -0.25,
+   -6
+  ],
+  [
+   21,
+   0.95,
+   -20
+  ],
+  [
+   22,
+   -0.05,
+   -17
+  ],
+  [
+   24,
+   -0.05,
+   -10
+  ],
+  [
+   25,
+   -0.1,
+   -15
+  ],
+  [
+   27,
+   2.2,
+   -12
+  ]
+ ],
+ "pops": [
+  {
+   "beat": 27,
+   "word": "raise",
+   "md": true,
+   "big": "Link in bio",
+   "size": 84,
+   "y": 0.22,
+   "hold": 12,
+   "anim": false,
+   "sfx": false
+  }
+ ],
+ "buildOut": "SIVAN_V3_BUILD_RAW.mp4",
+ "out": "SIVAN_V3_RAW.mp4",
  "beats": [
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
@@ -107,7 +221,7 @@
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
    58.149,
-   60.269,
+   60.949,
    0.5,
    "POV: We sell the flower for 45 shekels.",
    null,
@@ -125,27 +239,8 @@
   ],
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
-   66.589,
-   68.269,
-   0.5,
-   "POV: I want to buy five flowers.",
-   null,
-   {
-    "nocap": true,
-    "keep": true,
-    "z": [
-     1.2,
-     1.2
-    ],
-    "x": 0.56,
-    "y": 0.46,
-    "manual": true
-   }
-  ],
-  [
-   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
    7.089,
-   8.569,
+   9.749,
    0.5,
    "POV: I saw that it's written 100% donation.",
    null,
@@ -157,7 +252,7 @@
      1.3
     ],
     "x": 0.56,
-    "y": 0.46,
+    "y": 0.4,
     "manual": true
    }
   ],
@@ -172,11 +267,11 @@
     "nocap": true,
     "keep": true,
     "z": [
-     1.35,
-     1.35
+     1.3,
+     1.42
     ],
-    "x": 0.56,
-    "y": 0.46,
+    "x": 0.53,
+    "y": 0.44,
     "manual": true
    }
   ],
@@ -210,8 +305,8 @@
     "nocap": true,
     "keep": true,
     "z": [
-     1.6,
-     1.68
+     1.55,
+     1.72
     ],
     "x": 0.56,
     "y": 0.46,
@@ -221,67 +316,66 @@
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
    24.839,
-   27.069,
+   32.739,
    0.5,
-   "POV: Unfortunately, I lost three generations",
+   "POV: Unfortunately, I lost three generations. My brother, sister-in-law, two nieces, 18 and 20",
    null,
    {
     "nocap": true,
     "keep": true,
     "z": [
-     1.68,
-     1.75
+     1.6,
+     1.72
     ],
-    "x": 0.56,
-    "y": 0.46,
+    "x": 0.53,
+    "y": 0.44,
     "manual": true
    }
   ],
   [
-   "6fb5dda7-f8ed-4a5e-b4e6-1eb8ab7e0b58",
-   4.9,
-   10.45,
-   0.5,
-   "her family on the stall poster: brother, sister-in-law, two nieces, 18 and 20",
-   null,
-   {
-    "nocap": true,
-    "keep": true,
-    "audio": {
-     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
-     "at": 27.4
-    }
-   }
-  ],
-  [
-   "c96e780c-088e-4274-aca5-a60e3ae12ba9",
-   1.45,
-   4.53,
-   0.5,
-   "her and her husband: my husband got sick with cancer",
-   null,
-   {
-    "nocap": true,
-    "keep": true,
-    "audio": {
-     "id": "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
-     "at": 41.52
-    }
-   }
-  ],
-  [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
-   44.989,
+   41.309,
    48.209,
    0.5,
-   "POV: And we were forced to close our business",
+   "POV: Unfortunately, my husband got sick with cancer. And we were forced to close our business",
    null,
    {
     "nocap": true,
     "keep": true,
     "z": [
-     1.5,
+     1.42,
      1.56
+    ],
+    "x": 0.52,
+    "y": 0.44,
+    "manual": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   97.849,
+   99.949,
+   0.5,
+   "POV: I'm going to buy five flowers from you.",
+   null,
+   {
+    "nocap": true,
+    "keep": true
+   }
+  ],
+  [
+   "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+   69.079,
+   70.149,
+   0.5,
+   "POV: How much is that?",
+   null,
+   {
+    "nocap": true,
+    "keep": true,
+    "z": [
+     1.2,
+     1.2
     ],
     "x": 0.56,
     "y": 0.46,
@@ -289,34 +383,11 @@
    }
   ],
   [
-   "8fa2b20c-943b-4cf5-a580-5897d6cb22f3",
-   51.02,
-   53.45,
-   0.5,
-   "I'm so sorry. What's your name? - My name is Sivan.",
-   null,
-   {
-    "nocap": true,
-    "keep": true,
-    "audio": {
-     "id": "cc8c0100-7a6c-460d-9c12-637ada48ea64",
-     "at": 50.809000000000005
-    },
-    "z": [
-     1.18,
-     1.18
-    ],
-    "manual": true,
-    "x": 0.66,
-    "y": 0.44
-   }
-  ],
-  [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
-   96.739,
-   99.789,
+   93.279,
+   95.249,
    0.5,
-   "POV: Okay, Sivan, I'm going to buy five flowers from you.",
+   "POV: So it's 225 shekels, please.",
    null,
    {
     "nocap": true,
@@ -328,7 +399,7 @@
    101.209,
    117.539,
    0.5,
-   "POV: THE HOLD: I have a thousand shekels for you ... I'm serious. Wow. Wow. I was really touched by your story. This is for you.",
+   "POV: THE HOLD: I have a thousand shekels for you ... Seriously? I'm serious. Wow. Wow. I was really touched by your story. This is for you.",
    null,
    {
     "nocap": true,
@@ -559,6 +630,18 @@
     "nocap": true,
     "keep": true
    }
+  ]
+ ],
+ "capYAt": [
+  [
+   76.53,
+   91.37,
+   0.8
+  ],
+  [
+   114.9,
+   122.17,
+   0.78
   ]
  ]
 }

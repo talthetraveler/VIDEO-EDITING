@@ -6151,3 +6151,6 @@ Same day - Tal: *"the top should be in color"*. Montana's half is ALWAYS colour 
 woman's black-and-white story); `p30_bw_hair.jpg` is a B&W photo at the source, so `pop()` could not save it. Never use a B&W
 photo of her on top. Slide 7 now uses p21 (colour, hair across her face, not smiling); p18 uploaded beside it as
 "7 option B" for them to choose.
+- **Found in my own V3 watch, before sending:** extending a beat to save a word can bring in a camera move the old
+  out-point hid ("donation" ran ~0.8 s past the transcript's end, and in that second the glasses tilt to the
+  flowers, putting her head at the top edge). After any out-point change, look at stills across the NEW seconds.

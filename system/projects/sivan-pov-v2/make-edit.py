@@ -27,25 +27,29 @@ HER = {"x": 0.56, "y": 0.46, "manual": True}
 TWO = {"z": [1.18, 1.18], "manual": True, "x": 0.66, "y": 0.44}
 P17 = {"z": [1.17, 1.17], "manual": True, "y": 0.42}
 beats = [
+ # V3 (Tal on V2, 2026-12-21): price -> "100% donation" -> what for; no "I want to buy five" up front; her story on
+ # HER FACE, no photo B-roll; no "I'm so sorry / what's your name"; the price of five, then the thousand.
  # ---- 1. HOOK: mid-ask, like the fruit-cup reel
  pov(55.93, 57.78, "HOOK: How much are you selling a flower for?", z=[1.2, 1.2], **HER),
- pov(58.36, 60.48, "We sell the flower for 45 shekels.", z=[1.3, 1.3], **HER),
- pov(66.80, 68.48, "I want to buy five flowers.", z=[1.2, 1.2], **HER),
- pov(7.30, 8.78, "I saw that it's written 100% donation.", z=[1.3, 1.3], **HER),
- pov(10.48, 13.98, "What is this money being donated for? - For my family.", z=[1.35, 1.35], **HER),
- # ---- 2. STORY
+ # "shekels" ends ~60.5 glasses time (whisper medium on growing windows); 60.48 obs cut it. Next word "And" 61.41 obs.
+ pov(58.36, 61.16, "We sell the flower for 45 shekels.", z=[1.3, 1.3], **HER),
+ # "donation" runs to ~9.35 glasses time (energy -13..-16 dB to 9.35, -29 after; whisper medium hears the word only in
+ # a window that reaches 9.6). The transcript put it at 8.23 - "100%" is said as three words. 8.78 obs cut it off.
+ # the extra second tilts down to the flowers (her face 0.40 -> 0.22 of the source frame, stills 2026-12-21):
+ # crop sits higher (y .40) and moves.py pans with the tilt so her face holds ~0.42
+ pov(7.30, 9.96, "I saw that it's written 100% donation.", z=[1.3, 1.3], x=0.56, y=0.40, manual=True),
+ # a SLOW zoom in the build (z ramp), not a 3-frame punch: Tal called the V2 punch-ins a glitch
+ pov(10.48, 13.98, "What is this money being donated for? - For my family.", z=[1.3, 1.42], x=0.53, y=0.44, manual=True),
+ # ---- 2. STORY, all on her face
  obs(I, 18.42, 20.02, "Can I ask what happened?", keep=True, **TWO),
- pov(21.18, 23.52, "My family was murdered by terrorists. (music enters)", z=[1.6, 1.68], **HER),
- pov(25.05, 27.28, "Unfortunately, I lost three generations", z=[1.68, 1.75], **HER),
- snd(POSTER, 4.9, 27.40, 32.95, I, "her family on the stall poster: brother, sister-in-law, two nieces, 18 and 20"),
- snd(COUPLE, 1.45, 41.52, 44.60, I, "her and her husband: my husband got sick with cancer"),
- pov(45.20, 48.42, "And we were forced to close our business", z=[1.5, 1.56], **HER),
- # observer picture, GLASSES sound: Sivan's replies are ~15 dB down on the observer phone (her "Wow. Thank you so much"
- # did not survive the cleanup there, 2026-12-21)
- snd(I, 51.02, 51.02 - 0.211, 53.45 - 0.211, V, "I'm so sorry. What's your name? - My name is Sivan.", **TWO),
- # ---- 3. MONEY: one unbroken shot, the cash at the bottom of frame (DHFKJhWPu1W)
- pov(96.95, 100.00, "Okay, Sivan, I'm going to buy five flowers from you."),
- pov(101.42, 117.75, "THE HOLD: I have a thousand shekels for you ... I'm serious. Wow. Wow. I was really touched by your story. This is for you."),
+ pov(21.18, 23.52, "My family was murdered by terrorists. (music enters)", z=[1.55, 1.72], **HER),
+ pov(25.05, 32.95, "Unfortunately, I lost three generations. My brother, sister-in-law, two nieces, 18 and 20", z=[1.6, 1.72], x=0.53, y=0.44, manual=True),
+ pov(41.52, 48.42, "Unfortunately, my husband got sick with cancer. And we were forced to close our business", z=[1.42, 1.56], x=0.52, y=0.44, manual=True),
+ # ---- 3. MONEY
+ pov(98.06, 100.16, "I'm going to buy five flowers from you."),
+ pov(69.29, 70.36, "How much is that?", z=[1.2, 1.2], **HER),
+ pov(93.49, 95.46, "So it's 225 shekels, please."),
+ pov(101.42, 117.75, "THE HOLD: I have a thousand shekels for you ... Seriously? I'm serious. Wow. Wow. I was really touched by your story. This is for you."),
  snd(I, 118.22, 118.22 - 0.211, 125.70 - 0.211, V, "And I'm gonna buy these five flowers, and I want to give them to random people in the market. - Wow. Thank you so much."),
  pov(145.38, 148.25, "You want to give them out to people with me? - Sure."),   # her "Sure" is 147.61-147.81 (glasses energy + whisper medium); 147.68 cut it in half
  # ---- 4. PASS IT ON: real hand-outs, then her words over the montage in yellow
@@ -72,34 +76,40 @@ cfg = {"_brief": "Tal 2026-12-20: Sivan again, in the MD Motivator / POV-kindnes
  "captionFix": {"sivan": "Sivan", "tal": "Tal", "shabbat": "Shabbat", "god": "God"},
  # moves.py (after the build, before captions): the MD intro whip-in, punch-ins on the two turn lines, a slow creep on
  # the money hold. "at" = time in the beat's SOUND clip (8fa2b20c), from phrases.json.
- "moves": [{"kind": "whip", "beat": 0, "dur": 0.30},
-           {"kind": "punch", "beat": 4, "at": 12.45, "z": 1.2, "cx": .42, "cy": .42},
-           {"kind": "punch", "beat": 6, "at": 21.84, "z": 1.15, "cx": .48, "cy": .38},
-           # her face on the BUILD film (stills 2026-12-21): x .62-.67 to 41 s, then she swings right handing it back
-           {"kind": "push", "beat": 13, "z0": 1.0, "z1": 1.2,
-            "path": [[34.1, .62, .44], [41.0, .67, .42], [43.5, .86, .32], [46.0, .95, .28], [50.5, .97, .27]]}],
- # capface-check 2026-12-21: the hand-out montage faces sit at 0.45-0.55 of the frame and the reveal opens on Tal's
- # face low in frame - their captions go below the chins
- "capYAt": [[76.0, 90.8, 0.80], [114.4, 121.6, 0.78]],
- "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
- "out": "SIVAN_V2_BUILD_RAW.mp4", "beats": beats}
+ "moves": [{"kind": "whip", "beat": 0, "dur": 0.30, "from": "right"},
+           {"kind": "push", "beat": 2, "z0": 1.08, "z1": 1.08, "rel": True,
+            "path": [[0, .5, .57], [1.15, .5, .57], [1.45, .5, .463], [2.3, .5, .463], [2.55, .5, .49], [2.87, .5, .55]]},
+           # the money hold: her face in the BUILD film, times from the beat's start (V2 stills 2026-12-21)
+           {"kind": "push", "beat": 11, "z0": 1.0, "z1": 1.2, "rel": True,
+            "path": [[0.0, .62, .44], [6.9, .67, .42], [9.4, .86, .32], [11.9, .95, .28], [16.4, .97, .27]]}],
+ # capface-check 2026-12-21: the hand-out montage faces sit at 0.45-0.55 and the reveal opens on Tal's face low in
+ # frame - their captions go below the chins. [beat_a, from, beat_b, to, y], resolved by beat-times.py
+ "capYAtBeats": [[18, -0.3, 21, 0.0, 0.80], [25, -0.2, 26, 0.6, 0.78]],
+ # music (V2 levels, Tal kept the feel): enters just before "murdered", sits under the hold, the VO montage at -6
+ "musicEnvBeats": [[0, 0, "off"], [5, -0.23, -17], [11, 0, -17], [11, 7.9, -13], [11, 16.3, -14], [12, 1.5, -17],
+                   [14, 0, -13], [18, -0.1, -6], [21, -0.25, -6], [21, 0.95, -20], [22, -0.05, -17], [24, -0.05, -10],
+                   [25, -0.1, -15], [27, 2.2, -12]],
+ # Tal: "add link in bio" on "I can raise you a lot of money", held to the end (pops count beats from 1)
+ "pops": [{"beat": 27, "word": "raise", "md": True, "big": "Link in bio", "size": 84, "y": 0.22, "hold": 12, "anim": False, "sfx": False}],
+ "buildOut": "SIVAN_V3_BUILD_RAW.mp4",
+ "out": "SIVAN_V3_BUILD_RAW.mp4", "beats": beats}
 json.dump(cfg, open("edit.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 R = lambda *r: [{"start": a, "end": b, "text": t} for a, b, t in r]
 Y = lambda *r: [{"start": a, "end": b, "text": t, "yellow": True} for a, b, t in r]
 X = lambda *r: [{"start": a, "end": b, "text": t, "yellow": True, "exact": True} for a, b, t in r]
 phrases = {
  I: Y((56.01, 57.60, "How much are you selling a flower for?")) +
-    R((58.44, 60.34, "We sell the flower for 45 shekels."), (66.89, 68.32, "I want to buy five flowers..."), (7.39, 8.58, "I saw that it's written 100% donation."),
+    R((58.44, 60.75, "We sell the flower for 45 shekels."), (7.39, 9.56, "I saw that it's written 100% donation."),
       (10.58, 12.20, "What is this money being donated for?"), (12.66, 13.30, "For my family..."), (18.55, 19.87, "Can I ask what happened?"),
       (21.31, 23.44, "My family was murdered by terrorists..."), (25.17, 27.12, "Unfortunately, I lost three generations."), (27.50, 28.63, "My brother was murdered,"),
       (28.69, 30.12, "my sister-in-law and two nieces."), (30.98, 32.84, "One was 18 and the other one was 20..."), (41.64, 44.48, "Unfortunately, my husband got sick with cancer."),
-      (45.32, 48.30, "And we were forced to close our business..."), (51.13, 51.72, "I'm so sorry."), (51.88, 52.34, "What's your name?"), (52.65, 53.32, "My name is Sivan."),
-      (97.07, 97.84, "Okay, Sivan,"), (98.18, 99.83, "I'm going to buy five flowers from you."), (101.55, 102.79, "I have a thousand shekels for you."),
-      (103.79, 105.45, "Okay, thank you so much..."), (105.75, 107.29, "This is a donation from me"), (109.52, 109.98, "to your family."), (110.00, 111.74, "I'm serious."),
-      (112.60, 112.84, "Wow..."), (113.94, 114.19, "Wow..."), (114.93, 116.35, "I was really touched by your story."), (116.97, 117.65, "This is for you."),
+      (45.32, 48.30, "And we were forced to close our business..."), (98.18, 99.83, "I'm going to buy five flowers from you."), (69.45, 69.95, "How much is that?"), (93.58, 95.10, "So it's 225 shekels, please."),
+      (101.55, 102.79, "I have a thousand shekels for you."),
+      (103.79, 105.45, "Okay, thank you so much..."), (105.75, 107.29, "This is a donation from me"), (109.52, 110.05, "to your family."), (110.21, 111.10, "Seriously?"), (111.24, 111.90, "I'm serious."),
+      (114.93, 116.35, "I was really touched by your story."), (116.97, 117.65, "This is for you."),
       (118.31, 120.00, "And I'm gonna buy these five flowers,"), (120.85, 123.43, "and I want to give them to random people in the market."), (123.45, 124.47, "Wow..."), (124.57, 125.58, "Thank you so much."),
       (145.48, 146.77, "You want to give them out to people with me?"), (147.60, 148.05, "Sure.")) +
-    X((107.45, 109.40, "*Speechless*")),
+    X((112.50, 114.40, "*Speechless*")),
  G1: R((9.28, 9.72, "Shabbat shalom."), (10.18, 10.72, "It's for you."), (11.40, 11.72, "For me?"), (11.96, 12.10, "Yeah.")),
  O: [{"start": a, "end": b, "text": t, "exact": True} for a, b, t in ((12.25, 12.95, "It's for free?"), (13.35, 13.92, "It's for you."), (14.05, 14.90, "Yeah, it's for Shabbat."))],
  G2: R((13.29, 14.69, "How did I earn that?"), (15.05, 16.00, "Just because."), (16.31, 17.37, "Oh my God."), (17.58, 18.20, "This is for you.")),
