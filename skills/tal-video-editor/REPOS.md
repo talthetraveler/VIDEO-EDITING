@@ -1465,3 +1465,36 @@ Python 3.12.10. ffmpeg 9.0.1 (needs 7+). Codex CLI absent, so the ✦ image-gene
 | 30 | `ManimCommunity/manim` | **installed + works** (new) | 0.22.1: `Write(Text("Shalom"))` rendered at 480p15 | `A:\tools\studio-venv\Scripts\manim` |
 
 **Refused 2026-12-21: `gaurang1512/youtube-seo-generator` is a malware lure. Never install it.** README sells a "Python script" that queries the YouTube Data API; the repo holds no Python at all. Only `index.html` (a "PowerShell install button" page whose one-liner contains `iex`, i.e. download-and-run), a randomly named `.github/` stamp file, and a workflow that sleeps a random time and then commits random word salad ("fix update refactor (1234)") to fake activity. Read as text only, nothing run, clone deleted. For YouTube SEO use the installed `ig-*` text skills (they write titles/captions) plus Studio analytics; no tool needed. Same family as `obi19999/smart-video-reframe`: **an "install button" or "download zip" instead of code is the tell.**
+
+## `aaron-he-zhu/aaron-marketing-skills` (`f1a9d5c`, Apache-2.0) - installed 2026-12-21, REFERENCE ONLY, not loadable
+
+Tal asked for it to help fix his YouTube and Instagram (SEO, profile, highlights, cadence). **961 files** (523 `.md`, 244 `.json`, 158 `.py`, 16 `.sh`, no binaries, no images) copied whole (no `.git`) to
+`skills/toolbox/aaron-marketing-skills/`. Clean clone: `A:/CLAUDE WORK/repos/aaron-marketing-skills`. **Not loadable on purpose:** ~120 SKILL.md files, many triggering on "script this video" / "write a Short", which collide with `tal-video-editor`. Reach one **by path**: open its `SKILL.md` and follow it. Its `curl ... | bash` skillhub installer was NOT run, nothing was run.
+
+**What it is:** plain-Markdown instructions (SEO/GEO, social, influencer, email, ad). Its `.py` files are lint/registry helpers for its own `memory/` folder, not needed to use a skill. **Cannot:** post, download, read his channel or analytics (it expects him to paste YouTube Studio numbers), render anything. Skills are written for brands/companies; the "memory/claims/channels" registry flow is overhead for a solo creator, ignore it.
+
+**Most useful for Tal (paths under `skills/toolbox/aaron-marketing-skills/`):**
+
+| job | path |
+|---|---|
+| YouTube channel + video SEO (title/description/chapters/tags rules, the dated norm card) | `references/platforms/youtube.md` |
+| YouTube SEO keyword set for a topic ("Hunza travel") | `seo-geo/survey/keyword-research/SKILL.md` |
+| What already ranks for a title (read competitors' packaging) | `seo-geo/survey/serp-analysis/SKILL.md` |
+| Shorts titles/hooks, 0-2 s hook families, 9:16 beat sheet | `social/craft/short-video-scripter/SKILL.md` |
+| Instagram profile/highlights: which channel does what | `social/explore/channel-portfolio-planner/SKILL.md`, `social/explore/platform-norm-profiler/SKILL.md` |
+| Posting cadence / content mix per week | `social/craft/social-calendar-builder/SKILL.md` |
+| What is trending, go/skip per idea | `influencer/scout/trend-spotter/SKILL.md` |
+| Pre-publish check of a finished package | `social/host/social-quality-auditor/SKILL.md` |
+
+**Test, 2026-12-21** (followed `references/platforms/youtube.md` packaging rules + `short-video-scripter` hook steps; input: YouTube Short, 18 s, Pakistan (Hunza valley), no-money world travel, hook text "POV: people tell you not to go to Pakistan, so you go anyway"). Output, as produced:
+
+- **Title (58 chars):** `Everyone said don't go to Pakistan. I went to Hunza anyway`
+  (alternates: `POV: They Said Don't Go to Pakistan, So I Did (Hunza)`, 53; `Hunza, Pakistan: What I Found After Being Told Not to Go`, 55)
+- **Description:**
+  line 1: `Everyone told me not to go to Pakistan, so I went to Hunza Valley with no money.`
+  line 2: `A no-money world trip, POV from Hunza, Pakistan. New country every video.`
+  then: `Follow The Side Quester for more no-money travel: @talthetraveler` and (once he has them) chapters are not needed on an 18 s Short.
+- **3 hashtags** (first three show above a Short's title): `#Pakistan #Hunza #TravelWithNoMoney`
+- **Tags:** pakistan travel, hunza valley, hunza pakistan, is pakistan safe, travel pakistan, travel with no money, no money travel, the side quester, travel the world no money, pov travel, shorts
+- Hook options (hook families from the skill): result-first `I went to Pakistan anyway.`; contrarian `Pakistan isn't what they told you.`; his own text card `POV: people tell you not to go to Pakistan, so you go anyway`. Confirmation beat (2-5 s) = show Hunza itself, not a talking shot.
+- **Honest verdict:** the skill added *little beyond common sense*. Concrete gains: (1) it states the rule that the first 2-3 description lines are the visible snippet and should hold the primary keyword, and tags are a minor signal (stop at a small set); (2) the "confirmation beat" (2-5 s must prove the hook) is a useful check on his cuts; (3) the repo's own YouTube card says "let Shorts do discovery, long-form wins AI citations". It gives **no real search-volume data** (no keyword tool without keys), so the keyword choices above are judgment, not measured. Treat it as a checklist, not an oracle. The `ig-*` skills already installed cover captions better for his voice.
