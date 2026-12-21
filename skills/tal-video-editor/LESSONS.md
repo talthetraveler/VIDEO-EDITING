@@ -6123,3 +6123,27 @@ the names wall). Spec `projects/carousel-iran-women/iran6.json` (iran5 kept), re
 "My hair looks so bad today." top (hair <-> headscarf); the rally line went with Vida. Her poster photo needed a
 pre-composed crop (`tal/15_mahsa_slide.jpg`) so the caption sits under her chin, not across her mouth. Their "in 2022"
 was left out per the no-years rule. `make.py` faces: `"center_last": true` centres a short last row (23 faces).
+
+## 2026-12-21 - Tal's notes on Sivan V2 (MD Motivator cut) -> V3
+- **Intro whip direction:** the camera should pan LEFT to RIGHT (picture slides in from the right). moves.py whip now
+  takes "from": "right"; default is still left so older specs don't change.
+- **Last word of a beat:** "45 shekels" lost "shekels". A number + unit is the payload of the line; never end a beat
+  on the transcript's word end for a soft voice - test growing windows with whisper and end ~0.45 s after it.
+- **Logic of the ask:** price -> "I saw it's written 100% donation" -> "what is it for". Do not announce "I want to buy
+  five" before the story; the buy comes after it, followed by "How much is that?" / "225 shekels" and THEN the
+  thousand - the gap between 225 and 1,000 is the payoff.
+- **3-frame punch-ins read as a GLITCH to him** ("on 13 seconds there's a glitch, just slowly zoom into her").
+  MD-style punches are not his taste on a slow emotional line; use a slow zoom (build z ramp).
+- **No photo B-roll during her story** (poster, couple photo): stay on her face while she tells it.
+- **Cut "I'm so sorry / what's your name / my name is Sivan"** - it stalls the story.
+- **Captions follow who speaks:** "Seriously?" (her) then "I'm serious." (Tal) - not merged into one line.
+  The observer transcript dropped her "Seriously?"; the glasses transcript had it.
+- **"Speechless" goes on HER speechless moment** (the "Wow... Wow..."), not on a pause in Tal's sentence.
+- **End: "Link in bio"** held from "I can raise you a lot of money" to the end when he asks people to help.
+- **"You need to make sure you're watching the videos before you give it to me, so there's no issues."**
+Frame.io, same day - Tal: *"just replace the current one on the frame"* (not a new set of uploads). Done in place in
+IRAN WOMEN 2 - MONTANA (folder c474ceb0): new slide stacked on top of "7" and "9" with
+`scripts/_fio-stack-replace.mjs <folderId> <file> "<name>" "<name>.png"` (uploads, renames to the bare name, stacks, checks the
+head), and the Nasrin "8" deleted with `_frameio-delete-one.mjs --expect "8" --yes` as the partners asked. The folder had
+changed since my notes (slides were plain files named "1".."9", only 5 and 10 stacked): `folders.list` returned EMPTY for it;
+`files.list` + `versionStacks.list` are what list a folder's contents. Thumbnails before and after were checked.
