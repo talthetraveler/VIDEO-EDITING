@@ -40,12 +40,14 @@ beats = [
  snd(POSTER, 4.9, 27.40, 32.95, I, "her family on the stall poster: brother, sister-in-law, two nieces, 18 and 20"),
  snd(COUPLE, 1.45, 41.52, 44.60, I, "her and her husband: my husband got sick with cancer"),
  pov(45.20, 48.42, "And we were forced to close our business", z=[1.5, 1.56], **HER),
- obs(I, 51.02, 53.45, "I'm so sorry. What's your name? - My name is Sivan.", keep=True, **TWO),
+ # observer picture, GLASSES sound: Sivan's replies are ~15 dB down on the observer phone (her "Wow. Thank you so much"
+ # did not survive the cleanup there, 2026-12-21)
+ snd(I, 51.02, 51.02 - 0.211, 53.45 - 0.211, V, "I'm so sorry. What's your name? - My name is Sivan.", **TWO),
  # ---- 3. MONEY: one unbroken shot, the cash at the bottom of frame (DHFKJhWPu1W)
  pov(96.95, 100.00, "Okay, Sivan, I'm going to buy five flowers from you."),
  pov(101.42, 117.75, "THE HOLD: I have a thousand shekels for you ... I'm serious. Wow. Wow. I was really touched by your story. This is for you."),
- obs(I, 118.22, 125.70, "And I'm gonna buy these five flowers, and I want to give them to random people in the market. - Wow. Thank you so much.", keep=True),
- pov(145.38, 147.68, "You want to give them out to people with me? - Sure."),
+ snd(I, 118.22, 118.22 - 0.211, 125.70 - 0.211, V, "And I'm gonna buy these five flowers, and I want to give them to random people in the market. - Wow. Thank you so much."),
+ pov(145.38, 148.25, "You want to give them out to people with me? - Sure."),   # her "Sure" is 147.61-147.81 (glasses energy + whisper medium); 147.68 cut it in half
  # ---- 4. PASS IT ON: real hand-outs, then her words over the montage in yellow
  obs(G1, 9.15, 12.30, "Shabbat shalom. It's for you. - For me? - Yeah.", keep=True),
  obs(O, 12.10, 14.95, "It's for free? - It's for you. Yeah, it's for Shabbat.", keep=True, boost=[[12.1, 15.0, 4]]),
@@ -78,7 +80,7 @@ cfg = {"_brief": "Tal 2026-12-20: Sivan again, in the MD Motivator / POV-kindnes
             "path": [[34.1, .62, .44], [41.0, .67, .42], [43.5, .86, .32], [46.0, .95, .28], [50.5, .97, .27]]}],
  # capface-check 2026-12-21: the hand-out montage faces sit at 0.45-0.55 of the frame and the reveal opens on Tal's
  # face low in frame - their captions go below the chins
- "capYAt": [[75.5, 90.2, 0.80], [113.9, 121.0, 0.78]],
+ "capYAt": [[76.0, 90.8, 0.80], [114.4, 121.6, 0.78]],
  "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
  "out": "SIVAN_V2_BUILD_RAW.mp4", "beats": beats}
 json.dump(cfg, open("edit.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -96,7 +98,7 @@ phrases = {
       (103.79, 105.45, "Okay, thank you so much..."), (105.75, 107.29, "This is a donation from me"), (109.52, 109.98, "to your family."), (110.00, 111.74, "I'm serious."),
       (112.60, 112.84, "Wow..."), (113.94, 114.19, "Wow..."), (114.93, 116.35, "I was really touched by your story."), (116.97, 117.65, "This is for you."),
       (118.31, 120.00, "And I'm gonna buy these five flowers,"), (120.85, 123.43, "and I want to give them to random people in the market."), (123.45, 124.47, "Wow..."), (124.57, 125.58, "Thank you so much."),
-      (145.48, 146.77, "You want to give them out to people with me?"), (146.79, 147.57, "Sure.")) +
+      (145.48, 146.77, "You want to give them out to people with me?"), (147.60, 148.05, "Sure.")) +
     X((107.45, 109.40, "*Speechless*")),
  G1: R((9.28, 9.72, "Shabbat shalom."), (10.18, 10.72, "It's for you."), (11.40, 11.72, "For me?"), (11.96, 12.10, "Yeah.")),
  O: [{"start": a, "end": b, "text": t, "exact": True} for a, b, t in ((12.25, 12.95, "It's for free?"), (13.35, 13.92, "It's for you."), (14.05, 14.90, "Yeah, it's for Shabbat."))],

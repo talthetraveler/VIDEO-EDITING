@@ -6091,3 +6091,9 @@ Tal's corrections and what the first renders got wrong (project: `A:/CLAUDE WORK
   lower third "CASSIE SCERBO - ACTRESS" was the right picture. Look at the frame under every name.
 - **Music**: the shared Sound Design library is commercial songs; Tal said to use the Sivan/MD track (Max Richter, On the
   Nature of Daylight) for Cassie - commercial, so it must be the licensed/IG-library version at posting.
+Same day, two more from the same render. (1) A beat cut her "Sure." in half: the observer transcript put it at
+146.79, the glasses at 147.39; the glasses energy (-29 -> -16 dB at 147.4) and whisper medium on 1 s windows agreed
+with the glasses. When two transcripts disagree on a last word, measure the energy, then end 0.45 s after it. (2) The
+post-build moves were still one frame early after the frame-count fix: build-edit's video stream starts one frame
+after its audio (start_time 0.0333) and the decoder pads a duplicate first frame. moves.py now reads start_time and
+shifts by it. Measured by frame difference at three cuts (RAW frame N == BUILD frame N-1 before the fix).

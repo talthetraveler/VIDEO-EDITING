@@ -72,18 +72,18 @@
  ],
  "capYAt": [
   [
-   75.5,
-   90.2,
+   76.0,
+   90.8,
    0.8
   ],
   [
-   113.9,
-   121.0,
+   114.4,
+   121.6,
    0.78
   ]
  ],
  "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
- "out": "SIVAN_V2_BUILD_RAW.mp4",
+ "out": "SIVAN_V2_RAW.mp4",
  "beats": [
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
@@ -298,6 +298,10 @@
    {
     "nocap": true,
     "keep": true,
+    "audio": {
+     "id": "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+     "at": 50.809000000000005
+    },
     "z": [
      1.18,
      1.18
@@ -340,13 +344,17 @@
    null,
    {
     "nocap": true,
-    "keep": true
+    "keep": true,
+    "audio": {
+     "id": "cc8c0100-7a6c-460d-9c12-637ada48ea64",
+     "at": 118.009
+    }
    }
   ],
   [
    "cc8c0100-7a6c-460d-9c12-637ada48ea64",
    145.169,
-   147.469,
+   148.039,
    0.5,
    "POV: You want to give them out to people with me? - Sure.",
    null,

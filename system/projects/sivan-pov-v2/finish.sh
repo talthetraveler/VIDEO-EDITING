@@ -17,5 +17,5 @@ M="A:/CLAUDE WORK/reels/shorts/music/drive-sound-design/Background Music/Jordy/M
 # film times = beat offsets: 12.2 "murdered" | 34.1-50.4 money hold | 60.2 hand-outs | 75.7-90.2 yellow VO | 90.2 dream
 # | 108.4 hug | 114 reveal | ~128.5 end, outro after
 python -X utf8 scripts/music-bed.py $P/SIVAN_V2_LOGO.mp4 "$M" $P/SIVAN_V2_FULL.mp4 --start 0.8 \
-  --env "0:off,12.0:-17,34.1:-17,42:-13,50.4:-14,52:-17,60.2:-13,75.6:-6,90.0:-6,91.2:-20,100:-17,108.4:-10,113.9:-15,126:-12" || exit 1
+  --env "0:off,12:-17,34.1:-17,42:-13,50.4:-14,52:-17,60.77:-13,76.17:-6,90.57:-6,91.77:-20,100.57:-17,108.97:-10,114.47:-15,126.57:-12" || exit 1
 python scripts/flash-check.py $P/SIVAN_V2_FULL.mp4; ls -la $P/*.mp4

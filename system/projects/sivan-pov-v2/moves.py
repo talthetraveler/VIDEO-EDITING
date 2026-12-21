@@ -65,6 +65,13 @@ def scale(img, z, cx, cy):
     M = np.float32([[z, 0, -x0 * z], [0, z, -y0 * z]])
     return cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
 
+# build-edit's video stream starts one frame AFTER its audio (start_time 0.0333) and the decoder pads that with a
+# duplicate first frame, so decoded frame f is beat-timeline frame f - LEAD. Without this every move ended one frame
+# early: an un-zoomed frame before three cuts (Sivan V2 2026-12-21, measured RAW[200] == BUILD[199]).
+_st = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=start_time",
+                      "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().strip(",")
+LEAD = round(float(_st or 0) * FPS)
+print(f"video starts {LEAD} frame(s) after the audio")
 dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
                         "-i", "-", "-i", src, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
@@ -75,9 +82,10 @@ while True:
     buf = dec.stdout.read(nb)
     if len(buf) < nb: break
     img = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
-    if f in zoom: img = scale(img, *zoom[f])
-    if f in whip:                   # the frame slides in from the left; blur = the distance it travels this frame
-        p = ease(whip[f]); prev = ease(whip.get(f - 1, 0)); sx = -(1 - p) * W * 0.9; step = (p - prev) * W * 0.9
+    g = f - LEAD                    # the frame's index in the BEAT timeline
+    if g in zoom: img = scale(img, *zoom[g])
+    if g in whip:                   # the frame slides in from the left; blur = the distance it travels this frame
+        p = ease(whip[g]); prev = ease(whip.get(g - 1, 0)); sx = -(1 - p) * W * 0.9; step = (p - prev) * W * 0.9
         acc = np.zeros_like(img, np.float32)
         for j in range(8):
             M = np.float32([[1, 0, sx - step * j / 8], [0, 1, 0]])
