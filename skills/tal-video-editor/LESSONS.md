@@ -6113,3 +6113,13 @@ the shows, and then they'll pop in all in one screen."*
   ending moral lost its middle ("...something even more, because the greatest gifts in life don't always come wrapped").
 - **Transcribe every source, the TV reels too.** The reel nobody had transcribed holds her best fact: she got into
   anti-bullying BECAUSE she played the bully.
+
+## 2026-12-21 - Iran Women 2 carousel: partners' notes (Mahsa in, Vida and Nasrin out)
+The partners asked: replace Vida Movahed with Mahsa Amini ("22, died in police custody after being arrested for allegedly
+violating rules requiring women to wear the headscarf"), and the Pahlavis asked to drop the Nasrin Sotoudeh slide - "a
+considerable gap between her international recognition and how many Iranians perceive the impact of her work"; they did not
+want the controversy to overshadow the piece. Rule for any Iran piece: Nasrin Sotoudeh is left out entirely (feature slide AND
+the names wall). Spec `projects/carousel-iran-women/iran6.json` (iran5 kept), renders `iran6out/`, 9 slides. Mahsa took the
+"My hair looks so bad today." top (hair <-> headscarf); the rally line went with Vida. Her poster photo needed a
+pre-composed crop (`tal/15_mahsa_slide.jpg`) so the caption sits under her chin, not across her mouth. Their "in 2022"
+was left out per the no-years rule. `make.py` faces: `"center_last": true` centres a short last row (23 faces).

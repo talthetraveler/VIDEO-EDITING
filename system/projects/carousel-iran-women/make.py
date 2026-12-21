@@ -421,6 +421,9 @@ def faces(g, out):
     nf = bold(F + "Montserrat.ttf", g.get("nsize", 17))
     for i, t in enumerate(g["tiles"]):
         x = side + (i % cols) * (tw + gap)
+        last = len(g["tiles"]) % cols
+        if g.get("center_last") and last and i >= len(g["tiles"]) - last:
+            x += (cols - last) * (tw + gap) // 2   # short last row sits centred, no hole
         y = top + (i // cols) * (th + gap)
         im = trim(ImageOps.exif_transpose(Image.open(t["img"])).convert("RGB"))
         s = max(tw / im.width, th / im.height) * t.get("zoom", 1)
