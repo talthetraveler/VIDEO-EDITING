@@ -1559,3 +1559,15 @@ A link list (7 files: README + licence/contributing). No code. Only the README w
 4. **AnswerThePublic** (answerthepublic.com), shows the questions people ask ("is Pakistan safe"), good title/pinned-comment fuel. UNVETTED.
 5. **Morningfame** (morningfa.me), SEO/growth recommendations aimed at small channels. UNVETTED.
 (TubeBuddy and CapCut are also listed; he already edits with his own pipeline.)
+
+## 123angmish/ai-virality-predictor — installed as reference, its SCORE is not used (2026-12-21)
+`skills/toolbox/ai-virality-predictor` (not loadable). Tal sent it to help pick viral videos and organise them by status.
+Vetted: no install button/zip, no `iex`, no network calls in the backend, CI only compiles + tests. Ships a pickled model
+(`backend/virality_model.pkl`, a code-execution risk on load); `pickletools` opcode scan done without loading it.
+**Measured verdict: the model is trained on a SYNTHETIC dataset** (its own `docs/DATASET.md`: 10,000 records drawn from
+uniform distributions, seed 42; `MODEL_CARD.md`: R2 0.88 because "the engineered target is largely a linear combination of
+input features"). Its score rewards cut rate, motion, loud audio, saturated colour and text coverage — none of which is in
+Tal's rules (`formats/side-quester-growth.md`: the idea and the human moment beat the picture). So its number would rank a
+fast montage over a stranger inviting him home. **Never use its score to select.** What is reusable:
+`backend/vision_audio_extractor.py` (cut rate, motion in the first 3 s, audio energy) as a secondary measurement of a cut.
+Frame.io "organise by status" is done by `system/scripts/_sq-status-set.mjs` with the new `SQ PLAN` field instead.

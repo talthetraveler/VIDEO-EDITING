@@ -1,5 +1,7 @@
 # TRAVEL VIDEOS — THE SIDE QUESTER / TRAVELING AROUND THE WORLD WITH NO MONEY
 
+> **What to POST, how often, and how it is packaged: `side-quester-growth.md` (Tal's rules, 2026-12-21).** This file is how it is CUT.
+
 Tal, 2026-10-30: *"you're gonna need to know how to edit my travel videos."*
 Then: *"u basically need to understand the framework and workflow, how it was able to edit."*
 

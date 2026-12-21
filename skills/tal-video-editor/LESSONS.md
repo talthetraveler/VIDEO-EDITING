@@ -6156,3 +6156,5 @@ photo of her on top. Slide 7 now uses p21 (colour, hair across her face, not smi
   flowers, putting her head at the top edge). After any out-point change, look at stills across the NEW seconds.
 
 - **2026-12-21, Side Quester YouTube post — titles must sound like a human.** I titled the Pakistan Short "Everyone Said Don't Go to Pakistan… So I Went With $0 🇵🇰" (marketing-skill style). Tal: "It should sound like a human" and gave "I can't believe this happened to me in Pakistan". Rule: first person, sentence case, one spoken sentence, no $0 gimmick or title-case hook; rewrite any marketing-skill output in his voice before posting.
+
+- **2026-12-21, Frame.io: NEVER update a select field's options through the API.** Tal asked for new Status options. Tested on a throwaway field first: `metadataFieldDefinitionsUpdate` re-creates EVERY option with a new id (it takes no option ids; passing one is a 422) and the value on every file that used the field is wiped (`[{A}]` -> `[]`). On the real Status field that would erase the status of every video in every project. New options go in a NEW field (`SQ PLAN`), or Tal adds them in the Frame.io web UI himself.
