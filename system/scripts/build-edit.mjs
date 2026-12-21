@@ -1224,6 +1224,12 @@ const HDR_TO_SDR = "zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:rin=tv:t=lin
 // converter fails (no Vulkan): it is the old hable chain that overshot saturation.
 function sdrCopy(src) {
   const out = join(dirname(src), "sdr", basename(src).replace(/\.\w+$/, ".mp4"));
+  // An hq/<id>.mp4 is overwritten by every project's fetch-hq, so an SDR copy older than its source is a copy of
+  // ANOTHER span (Sivan V2, 2026-12-21: 7 stale copies, the dream beat sought past the end of V1's 15.9 s span).
+  if (existsSync(out) && statSync(out).mtimeMs < statSync(src).mtimeMs) {
+    console.log(`      colour: SDR copy is older than its source (another project's span) - converting again`);
+    rmSync(out, { force: true });
+  }
   if (!existsSync(out)) {
     mkdirSync(dirname(out), { recursive: true });
     console.log(`      colour: HDR source -> converting once to SDR (iphone-sdr.py): ${out}`);

@@ -19,7 +19,10 @@ HATE, POSTER, COUPLE, G3 = map(full, ("5f7c4862", "6fb5dda7", "c96e780c", "458dd
 def obs(c, a, b, why, **k): return [c, a, b, 0.5, why, None, {"nocap": True, **k}]
 def snd(pic, at, a, b, sound, why, **k):              # picture `pic` from `at`, sound `sound` a..b
     return [pic, round(at, 3), round(at + b - a, 3), 0.5, why, None, {"nocap": True, "keep": True, "audio": {"id": sound, "at": a}, **k}]
-pov = lambda a, b, why, **k: snd(V, a - 0.211, a, b, I, "POV: " + why, **k)
+# A POV beat plays the GLASSES' OWN SOUND (2026-12-21): the observer phone across the stall had Sivan ~15 dB quieter
+# (mean -40 vs -25 dB on her "Wow. Wow."), and the speech cleanup then erased her soft "For my family" entirely.
+# Times stay written in IMG_0206 (observer) time, as the transcript phrases below are; shifted by the sync here.
+pov = lambda a, b, why, **k: [V, round(a - 0.211, 3), round(b - 0.211, 3), 0.5, "POV: " + why, None, {"nocap": True, "keep": True, **k}]
 HER = {"x": 0.56, "y": 0.46, "manual": True}
 TWO = {"z": [1.18, 1.18], "manual": True, "x": 0.66, "y": 0.44}
 P17 = {"z": [1.17, 1.17], "manual": True, "y": 0.42}
@@ -68,9 +71,14 @@ cfg = {"_brief": "Tal 2026-12-20: Sivan again, in the MD Motivator / POV-kindnes
  # moves.py (after the build, before captions): the MD intro whip-in, punch-ins on the two turn lines, a slow creep on
  # the money hold. "at" = time in the beat's SOUND clip (8fa2b20c), from phrases.json.
  "moves": [{"kind": "whip", "beat": 0, "dur": 0.30},
-           {"kind": "punch", "beat": 4, "at": 13.20, "z": 1.2, "cx": .5, "cy": .40},
-           {"kind": "punch", "beat": 6, "at": 22.05, "z": 1.15, "cx": .5, "cy": .40},
-           {"kind": "push", "beat": 13, "z0": 1.0, "z1": 1.22, "cx": .5, "cy": .40}],
+           {"kind": "punch", "beat": 4, "at": 12.45, "z": 1.2, "cx": .42, "cy": .42},
+           {"kind": "punch", "beat": 6, "at": 21.84, "z": 1.15, "cx": .48, "cy": .38},
+           # her face on the BUILD film (stills 2026-12-21): x .62-.67 to 41 s, then she swings right handing it back
+           {"kind": "push", "beat": 13, "z0": 1.0, "z1": 1.2,
+            "path": [[34.1, .62, .44], [41.0, .67, .42], [43.5, .86, .32], [46.0, .95, .28], [50.5, .97, .27]]}],
+ # capface-check 2026-12-21: the hand-out montage faces sit at 0.45-0.55 of the frame and the reveal opens on Tal's
+ # face low in frame - their captions go below the chins
+ "capYAt": [[75.5, 90.2, 0.80], [113.9, 121.0, 0.78]],
  "buildOut": "SIVAN_V2_BUILD_RAW.mp4",
  "out": "SIVAN_V2_BUILD_RAW.mp4", "beats": beats}
 json.dump(cfg, open("edit.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -80,29 +88,30 @@ X = lambda *r: [{"start": a, "end": b, "text": t, "yellow": True, "exact": True}
 phrases = {
  I: Y((56.01, 57.60, "How much are you selling a flower for?")) +
     R((58.44, 60.34, "We sell the flower for 45 shekels."), (66.89, 68.32, "I want to buy five flowers..."), (7.39, 8.58, "I saw that it's written 100% donation."),
-      (10.58, 12.35, "What is this money being donated for?"), (13.25, 13.85, "For my family..."), (18.55, 19.87, "Can I ask what happened?"),
+      (10.58, 12.20, "What is this money being donated for?"), (12.66, 13.30, "For my family..."), (18.55, 19.87, "Can I ask what happened?"),
       (21.31, 23.44, "My family was murdered by terrorists..."), (25.17, 27.12, "Unfortunately, I lost three generations."), (27.50, 28.63, "My brother was murdered,"),
       (28.69, 30.12, "my sister-in-law and two nieces."), (30.98, 32.84, "One was 18 and the other one was 20..."), (41.64, 44.48, "Unfortunately, my husband got sick with cancer."),
       (45.32, 48.30, "And we were forced to close our business..."), (51.13, 51.72, "I'm so sorry."), (51.88, 52.34, "What's your name?"), (52.65, 53.32, "My name is Sivan."),
       (97.07, 97.84, "Okay, Sivan,"), (98.18, 99.83, "I'm going to buy five flowers from you."), (101.55, 102.79, "I have a thousand shekels for you."),
       (103.79, 105.45, "Okay, thank you so much..."), (105.75, 107.29, "This is a donation from me"), (109.52, 109.98, "to your family."), (110.00, 111.74, "I'm serious."),
       (112.60, 112.84, "Wow..."), (113.94, 114.19, "Wow..."), (114.93, 116.35, "I was really touched by your story."), (116.97, 117.65, "This is for you."),
-      (118.31, 120.00, "And I'm gonna buy these five flowers,"), (121.63, 123.43, "and I want to give them to random people in the market."), (123.45, 124.47, "Wow..."), (124.57, 125.58, "Thank you so much."),
+      (118.31, 120.00, "And I'm gonna buy these five flowers,"), (120.85, 123.43, "and I want to give them to random people in the market."), (123.45, 124.47, "Wow..."), (124.57, 125.58, "Thank you so much."),
       (145.48, 146.77, "You want to give them out to people with me?"), (146.79, 147.57, "Sure.")) +
     X((107.45, 109.40, "*Speechless*")),
  G1: R((9.28, 9.72, "Shabbat shalom."), (10.18, 10.72, "It's for you."), (11.40, 11.72, "For me?"), (11.96, 12.10, "Yeah.")),
  O: [{"start": a, "end": b, "text": t, "exact": True} for a, b, t in ((12.25, 12.95, "It's for free?"), (13.35, 13.92, "It's for you."), (14.05, 14.90, "Yeah, it's for Shabbat."))],
  G2: R((13.29, 14.69, "How did I earn that?"), (15.05, 16.00, "Just because."), (16.31, 17.37, "Oh my God."), (17.58, 18.20, "This is for you.")),
- M: [{"start": a, "end": b, "text": t, "exact": True} for a, b, t in ((7.10, 8.45, "I wanted to give you flowers"), (8.45, 9.07, "for Shabbat."), (10.33, 11.05, "For you, for free."))],
+ M: [{"start": a, "end": b, "text": t, "exact": True} for a, b, t in ((7.10, 8.45, "I wanted to give you flowers"), (8.45, 9.07, "for Shabbat."), (9.55, 11.05, "For you, for free."))],
  HATE: Y((37.01, 37.90, "People are people,"), (38.00, 39.24, "people are not governments..."), (39.76, 41.52, "Try to spread love and not hate,"),
          (41.60, 43.49, "because it's the only hope"), (43.53, 44.96, "that we have for humankind...")),
  Q: Y((11.59, 13.64, "I feel like my purpose on earth"), (14.24, 16.75, "is to spread love and light,"), (17.27, 17.88, "seriously...")) +
     R((36.80, 37.34, "What's your dream?"), (38.76, 41.15, "My dream is to see my husband healthy,"), (41.53, 43.83, "and to live next to my sister,"), (43.95, 46.22, "and to raise my brother's kid with her...")),
- H: R((5.16, 6.80, "How do you keep smiling with all this?"), (12.40, 14.94, "I'm just holding on to the small moments,"), (16.33, 18.74, "to the light that my children bring me..."),
+ H: R((5.16, 6.80, "How do you keep smiling with all this?"), (12.40, 14.94, "I'm just holding on to the small moments,"), (15.28, 15.95, "I gotta say,"), (16.33, 18.74, "to the light that my children bring me..."),
       (50.43, 50.86, "Can I hug you?"), (51.81, 52.36, "Of course.")) + X((52.45, 54.40, "*Hugs*")) + R((55.20, 55.83, "I really mean this.")),
  RV: R((19.00, 21.50, "But I've actually been recording this whole interaction."), (22.10, 22.64, "Seriously."),
        (22.84, 23.77, "I have a social media page"), (24.33, 25.30, "and I'm gonna post it."), (28.78, 30.97, "I can raise you a lot of money"), (31.03, 31.89, "to support your family."),
        (41.04, 42.44, "So you don't need to be selling flowers."), (42.46, 43.83, "Thank you so much..."), (44.56, 45.40, "I truly appreciate it.")),
 }
+phrases[V] = [{**p, "start": round(p["start"] - 0.211, 3), "end": round(p["end"] - 0.211, 3)} for p in phrases[I]]
 json.dump(phrases, open("phrases.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(beats), "beats", round(sum(b[2] - b[1] for b in beats), 1), "s")

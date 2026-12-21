@@ -7,7 +7,8 @@
 #   {"kind": "whip",  "beat": 0, "dur": 0.30}                       slide in from the left, blurred along the move
 #   {"kind": "punch", "beat": n, "at": <clip s>, "z": 1.25, "cx": .5, "cy": .42, "ramp": 3}
 #                     from the SOUND clip's time `at` to the end of the beat, eased over `ramp` frames
-#   {"kind": "push",  "beat": n, "z0": 1.0, "z1": 1.25, "cx": .5, "cy": .42}   slow, eased, the whole beat
+#   {"kind": "push",  "beat": n, "z0": 1.0, "z1": 1.25, "cx": .5, "cy": .42}   slow, eased, the whole beat;
+#                     "path": [[film_s, cx, cy], ...] instead of cx/cy to follow a face that moves (measure it on stills)
 # Beat offsets = the running sum of the beats' lengths (no speed changes in this edit); asserted against the film.
 import json, os, subprocess, sys
 import numpy as np, cv2
@@ -18,12 +19,21 @@ src = os.path.join(P, cfg["buildOut"])
 OUT = cfg["buildOut"].replace("_BUILD_RAW", "_RAW"); dst = os.path.join(P, OUT)
 W, H, FPS = 1080, 1920, 30
 beats = cfg["beats"]
+# Beat offsets from the BEAT FILES' OWN FRAME COUNTS, not the edit's durations: build-edit rounds every beat up to
+# whole frames, so summed seconds drift 1-2 frames by mid-film and a move ended early left one un-zoomed frame before
+# the cut (Sivan V2 2026-12-21, flashes at 10.63 / 14.57 / 50.47).
+import glob
+BD = sorted(glob.glob(os.path.join(P, "beats_*")), key=os.path.getmtime)[-1]
+def nframes(f):
+    out = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                          "stream=nb_read_packets", "-of", "csv=p=0", f], capture_output=True, text=True).stdout
+    return int(out.strip().strip(",").split(",")[0])
+counts = [nframes(os.path.join(BD, f"{i + 1:02d}.mp4")) for i in range(len(beats))]
+dur = nframes(src) / FPS          # the VIDEO's length; the container runs a little longer with the audio
 offs, t = [], 0.0
-for b in beats:
-    offs.append(t); t += b[2] - b[1]
-dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
-                           capture_output=True, text=True).stdout)
-assert abs(dur - t) < 0.35, f"beats add up to {t:.2f}s, film is {dur:.2f}s"
+for c in counts:
+    offs.append(t); t += c / FPS
+print(f"beat files add up to {t:.3f}s, film {dur:.3f}s"); assert abs(dur - t) < 0.05, f"beats add up to {t:.2f}s, film is {dur:.2f}s"
 
 def clip0(n):                       # the source time that sits at the start of beat n (the sound clip's, if grafted)
     b = beats[n]; a = (b[6] or {}).get("audio")
@@ -33,7 +43,7 @@ ease = lambda x: x * x * (3 - 2 * x)
 zoom = {}                           # frame -> (z, cx, cy)
 whip = {}                           # frame -> progress 0..1
 for m in cfg.get("moves", []):
-    n = m["beat"]; f0 = round(offs[n] * FPS); f1 = round((offs[n] + beats[n][2] - beats[n][1]) * FPS)
+    n = m["beat"]; f0 = round(offs[n] * FPS); f1 = f0 + counts[n]
     if m["kind"] == "whip":
         k = max(1, round(m.get("dur", 0.3) * FPS))
         for i in range(k): whip[f0 + i] = (i + 1) / (k + 1)
@@ -42,8 +52,12 @@ for m in cfg.get("moves", []):
         for f in range(fs, f1):
             zoom[f] = (1 + (m["z"] - 1) * ease(min(1, (f - fs + 1) / r)), m.get("cx", .5), m.get("cy", .42))
     elif m["kind"] == "push":
+        # "path": [[film_s, cx, cy], ...] follows a face that moves (the glasses turn); else a fixed cx/cy
+        path = m.get("path") or [[f0 / FPS, m.get("cx", .5), m.get("cy", .42)]]
+        pt = [p[0] for p in path]
         for f in range(f0, f1):
-            zoom[f] = (m["z0"] + (m["z1"] - m["z0"]) * ease((f - f0) / max(1, f1 - f0 - 1)), m.get("cx", .5), m.get("cy", .42))
+            cx = float(np.interp(f / FPS, pt, [p[1] for p in path])); cy = float(np.interp(f / FPS, pt, [p[2] for p in path]))
+            zoom[f] = (m["z0"] + (m["z1"] - m["z0"]) * ease((f - f0) / max(1, f1 - f0 - 1)), cx, cy)
 
 def scale(img, z, cx, cy):
     # zoom about (cx, cy), clamped so the frame stays covered

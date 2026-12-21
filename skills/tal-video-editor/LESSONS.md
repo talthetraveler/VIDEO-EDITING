@@ -6054,5 +6054,18 @@ check-beats merged all jsons and the alphabetically last won (`sivan-pov.json` >
 offsets for files V2 had just replaced: 10 clips wrong, the main POV 3.7 s off, one beat 92 s past the end of an 8 s span.
 Nothing errored for the first 19 beats - they would have shipped saying the wrong words under the captions.
 Fix: the record whose `bytes` equal the file on disk wins, then the project's own record; a mismatch prints `!! hq`.
+SECOND LAYER, same cause: `hq/sdr/<id>.mp4` (the iPhone HDR->SDR copy) is "made once and reused", so after V2's fetch
+7 SDR copies were still V1's spans (the dream beat sought 27 s into a 15.9 s copy). build-edit now re-converts an SDR
+copy that is older than its source file. Any cache derived from hq/<id>.mp4 must be invalidated by the source's mtime.
 Rule: a re-cut of a shoot that already has a project (V2 of anything) is exactly the case that triggers this - after
 the build, check-beats must pass before captions.
+
+## 2026-12-21 - Sivan V2 self-review: the soft answer was on the other camera's mic
+caption-sync flagged "For my family..." with 0% speech under it. Measured: the POV beats borrowed the observer phone's
+sound (across the stall); Sivan sat ~15 dB lower there (mean -40 vs -25 dB on "Wow. Wow.") and DPDFNet removed her
+quiet answer outright, while the glasses mic had every word. The observer transcript had also misplaced the answer by
+~1 s, so the caption and the punch-in were late over silence. Rules: on a two-camera kindness cut, take each beat's
+sound from the mic nearest the person who SPEAKS in it (the glasses for the stranger in front of Tal), compare
+both mics with whisper on the exact seconds before choosing, and time a caption from the transcript of the sound
+actually used. Also: post-build moves must take beat lengths from the beat files' frame counts (build-edit rounds up
+to whole frames; seconds drifted 1-2 frames and left one un-zoomed frame before three cuts).

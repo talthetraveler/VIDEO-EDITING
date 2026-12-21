@@ -560,6 +560,16 @@ if cfg.get("endText"):
     cues.append({"beat": nb, "at": round(last_start + 0.25, 3), "to": round(off, 3), "text": " / ".join(cfg["endText"]),
                  "file": ep, "w": im.width, "h": im.height, "y": cfg.get("endTextY", 190), "src": "endText"})
 
+# "capYAt": [[from_s, to_s, centre_y]] - a close punch-in puts the chin under the caption line; move the captions
+# of those seconds below it (Iman V6.1, 2026-12-20: 0.66 sat on his mouth at 10.7 s and 72 s).
+for c in cues:
+    for a_, b_, y_ in cfg.get("capYAt", []):
+        if a_ <= c["at"] < b_ and not c.get("anim"):
+            c["y"] = round(1920 * y_ - c["h"] / 2)
+# Every cue carries its real y BEFORE cues.json is written: capface-check reads it (2026-12-21, the md style left y to
+# the overlay loop, and capYAt was applied after the dump, so the check saw neither).
+for c in cues:
+    c.setdefault("y", round(1920 * CAP_Y - c["h"] / 2))
 json.dump({"total": round(off, 3), "cues": cues}, open(P + "/cues.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # Every caption position is in 1080x1920 pixels. A film built with `build-edit --preview` is 540x960, and
@@ -579,12 +589,6 @@ SFXLIB = os.path.join(ROOT, "projects", "ai-story-rami-bassam", "v4", "sfx")
 def sfx_path(n):
     p_ = os.path.join(SFXDIR, n + ".wav")
     return p_ if os.path.exists(p_) else os.path.join(SFXLIB, n + ".wav")
-# "capYAt": [[from_s, to_s, centre_y]] - a close punch-in puts the chin under the caption line; move the captions
-# of those seconds below it (Iman V6.1, 2026-12-20: 0.66 sat on his mouth at 10.7 s and 72 s).
-for c in cues:
-    for a_, b_, y_ in cfg.get("capYAt", []):
-        if a_ <= c["at"] < b_ and not c.get("anim"):
-            c["y"] = round(1920 * y_ - c["h"] / 2)
 for k, c in enumerate(cues, 1):
     y = c.get("y", round(1920 * CAP_Y - c["h"] / 2))
     if c.get("anim"):
