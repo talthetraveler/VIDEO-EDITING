@@ -6069,3 +6069,25 @@ sound from the mic nearest the person who SPEAKS in it (the glasses for the stra
 both mics with whisper on the exact seconds before choosing, and time a caption from the transcript of the sound
 actually used. Also: post-build moves must take beat lengths from the beat files' frame counts (build-edit rounds up
 to whole frames; seconds drifted 1-2 frames and left one un-zoomed frame before three cuts).
+
+## 2026-12-21 - Social Accords VO reels (Cassie Scerbo toy drive, Montana Special Children's Center)
+Tal's corrections and what the first renders got wrong (project: `A:/CLAUDE WORK/The_Social_Accords/`, tool `_tools/assemble.py`):
+- **A reference is the IDEA, not a shot list.** Tal: "You don't need to copy the reference shot by shot. Just the idea for
+  the voiceover reel to kind of do good storytelling." Take its storytelling (VO carries it, every line gets its picture).
+- **Montana's .MTS camera was on its side: rotate 90 deg to the LEFT** (`transpose=2`), deinterlace TFF. 26 of 60 proxies
+  were left over from a first unrotated pass because the prep script skipped existing files: after changing a transform,
+  delete ALL derived files, then check every output's dimensions (`ffprobe` width,height), not one sample.
+- **When the VO names a credit or a partner, it pops on screen with a sound** (show posters swipe in as cards on the word,
+  Boo2Bullying + Social Accords logos pop with SFX) - Tal: "like the Iman video, so fast paced".
+- **Every noun in the VO gets its own shot** (Tal: "when she says bikes, choose the part where it's about bikes").
+- **Reduce background noise whenever anyone speaks** (DPDFNet 12 dB per speech beat).
+- **A VO recording contains restarts.** Cassie's first read says "Hey, my name is..." and restarts "Hey there, my name is
+  Cassie Scerbo"; whisper smeared "Cassie" over 2.2 s and hid the restart. The cut said her name twice. Found only by
+  re-transcribing the RENDERED file - do that on every VO cut, and re-transcribe a suspicious span on its own.
+- **A shot's own sound under a VO talks over it** ("Hello everyone", "nice to meet you guys" audible under Cassie's VO).
+  Shots under VO: bed at 0.12 or none, and listen to the render transcript for words that are not in the VO.
+- **The film's end can cut the last VO word** ("spread kindness" lost to the fade): the last beat must outlast VO + fade.
+- **A cut shot of a TV segment can show the WRONG person** - "my name is" landed on an empty supply room; the speaking reel's
+  lower third "CASSIE SCERBO - ACTRESS" was the right picture. Look at the frame under every name.
+- **Music**: the shared Sound Design library is commercial songs; Tal said to use the Sivan/MD track (Max Richter, On the
+  Nature of Daylight) for Cassie - commercial, so it must be the licensed/IG-library version at posting.
