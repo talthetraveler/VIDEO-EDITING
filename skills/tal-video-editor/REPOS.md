@@ -1498,3 +1498,27 @@ Tal asked for it to help fix his YouTube and Instagram (SEO, profile, highlights
 - **Tags:** pakistan travel, hunza valley, hunza pakistan, is pakistan safe, travel pakistan, travel with no money, no money travel, the side quester, travel the world no money, pov travel, shorts
 - Hook options (hook families from the skill): result-first `I went to Pakistan anyway.`; contrarian `Pakistan isn't what they told you.`; his own text card `POV: people tell you not to go to Pakistan, so you go anyway`. Confirmation beat (2-5 s) = show Hunza itself, not a talking shot.
 - **Honest verdict:** the skill added *little beyond common sense*. Concrete gains: (1) it states the rule that the first 2-3 description lines are the visible snippet and should hold the primary keyword, and tags are a minor signal (stop at a small set); (2) the "confirmation beat" (2-5 s must prove the hook) is a useful check on his cuts; (3) the repo's own YouTube card says "let Shorts do discovery, long-form wins AI citations". It gives **no real search-volume data** (no keyword tool without keys), so the keyword choices above are judgment, not measured. Treat it as a checklist, not an oracle. The `ig-*` skills already installed cover captions better for his voice.
+
+## `sergebulaev/instagram-skills` (`449b179`, MIT) - installed 2026-12-21, REFERENCE ONLY, not loadable
+
+Tal pasted the link. **163 files** (89 `.md`, 50 `.py`, a few json/yml/txt, 4 images in `assets/`) copied whole (no `.git`) to `skills/toolbox/instagram-skills/`. Clean clone: `A:/CLAUDE WORK/repos/instagram-skills`. **Not loadable:** it has 9 skills (`ig-caption-writer`, `ig-carousel-planner`, `ig-content-planner`, `ig-hashtag-strategist`, `ig-hook-extractor`, `ig-humanizer`, `ig-profile-optimizer`, `ig-repurposer`, `ig-audience-insights`) whose **names collide with the 13 loadable `ig-*` skills** from `Jakeschincariol/instagram-agent-skill` already installed. Read one by path: `skills/toolbox/instagram-skills/skills/<name>/SKILL.md`. The loadable `ig-*` set stays the default for captions in his voice; this is the second opinion.
+
+**Overlap:** captions, hooks, carousels, profile, content plan, repurpose all duplicate the loadable `ig-*`. **What is genuinely different:** `references/hook-formulas.md` (10 named 2026 hook shapes IG1-IG10 by goal: saves/shares/comments/follows), the **grounding rule** (`references/source-grounding.md`: no invented number or opinion, `[MY TAKE]` placeholder instead; fits his honesty rule), `ig-humanizer` (AI-vocab density pass + a judge loop against the author's own rubric and approved "gold" posts), `ig-profile-optimizer` (highlights/bio).
+
+**Needs paid or outside accounts (none exist here, none signed up for):** `lib/apify_client.py` + `ig-audience-insights` (Apify: reads hashtag/profile data), `lib/publora_client.py` (Publora: auto-publish/schedule), `lib/pixfaro_client.py` (Pixfaro: image generation). Without them every skill still drafts text; publishing is a copy-paste block he pastes into Instagram himself. The same applies to its read-layer ("MCP read layer").
+
+**Python library:** `requirements.txt` = `requests` + `python-dotenv`, both already present, no compiled deps, nothing pip-installed. `PYTHONUTF8=1 python -c "import lib, lib.voice_stats, lib.grounding, lib.url_parser, lib.memory, lib.judge, lib.approval"` -> **ok**; `import lib.publora_client, lib.apify_client, lib.pixfaro_client` -> **ok** (imports fine, calling them needs keys). Run from inside `skills/toolbox/instagram-skills/`.
+
+**Test, 2026-12-21** (followed `ig-caption-writer` steps with formula IG3 Relatable Cold-Open + its hard rules: hook in first 125 chars, one idea, one CTA, 3-5 hashtags, no invented specifics). Input: the same 18 s Hunza Short, hook text "POV: people tell you not to go to Pakistan, so you go anyway". Offline, no keys. Output:
+
+- **Hook (65 chars, well inside 125):** `Everyone told me not to go to Pakistan. So I went. This is Hunza.`
+- **Caption:**
+  `Everyone told me not to go to Pakistan. So I went. This is Hunza.`
+  ``
+  `No money, no plan, just a valley I was warned about.`
+  ``
+  `Send this to someone who's been told not to go somewhere.`
+  ``
+  `#Pakistan #Hunza #TravelWithNoMoney #TheSideQuester`
+- **On-screen text for the Reel (from its Reel hook note: the hook lives in the video):** `POV: people tell you not to go to Pakistan, so you go anyway`
+- **Honest verdict:** it did add something over common sense: the skill refused to let me pad with a made-up figure (no "7 days", no "$0 for 30 days"), which is exactly what produces a retraction; and the first-125-chars rule shaped the hook. But the caption is the same one the loadable `ig-caption` would write, and the caption's "no plan" line is mine, not Tal's: **he must confirm "no money, no plan" is true before it is posted** (the skill's own grounding rule says unsupported claims get dropped). Humanizer judge loop was not run: it needs his rubric/gold memory folder, which does not exist yet.
