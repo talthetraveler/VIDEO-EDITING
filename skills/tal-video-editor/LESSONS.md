@@ -6147,3 +6147,7 @@ IRAN WOMEN 2 - MONTANA (folder c474ceb0): new slide stacked on top of "7" and "9
 head), and the Nasrin "8" deleted with `_frameio-delete-one.mjs --expect "8" --yes` as the partners asked. The folder had
 changed since my notes (slides were plain files named "1".."9", only 5 and 10 stacked): `folders.list` returned EMPTY for it;
 `files.list` + `versionStacks.list` are what list a folder's contents. Thumbnails before and after were checked.
+Same day - Tal: *"the top should be in color"*. Montana's half is ALWAYS colour (that is the contrast: her colour life over the
+woman's black-and-white story); `p30_bw_hair.jpg` is a B&W photo at the source, so `pop()` could not save it. Never use a B&W
+photo of her on top. Slide 7 now uses p21 (colour, hair across her face, not smiling); p18 uploaded beside it as
+"7 option B" for them to choose.

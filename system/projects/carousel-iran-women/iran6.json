@@ -98,10 +98,11 @@
   },
   {
    "top": {
-    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p30_bw_hair.jpg",
+    "img": "C:/Users/taldo/claude-work/carousel-iran/mtphotos/p21.jpg",
     "fx": 0.5,
-    "fy": 0.3,
-    "text": "My hair looks so bad today."
+    "fy": 0.4,
+    "text": "My hair looks so bad today.",
+    "zoom": 1.0
    },
    "bottom": {
     "img": "tal/15_mahsa_slide.jpg",
