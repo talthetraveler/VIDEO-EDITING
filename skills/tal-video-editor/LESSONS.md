@@ -6097,3 +6097,19 @@ with the glasses. When two transcripts disagree on a last word, measure the ener
 post-build moves were still one frame early after the frame-count fix: build-edit's video stream starts one frame
 after its audio (start_time 0.0333) and the decoder pads a duplicate first frame. moves.py now reads start_time and
 shifts by it. Measured by frame difference at three cuts (RAW frame N == BUILD frame N-1 before the fix).
+
+## 2026-12-21 - Cassie V1 "didn't love it": no name intro, the credits on ONE screen, tighter VO
+
+Tal on Cassie V1: *"hey there, my name's Cassie ... we really need that? You can just say, you might recognize me from
+the shows, and then they'll pop in all in one screen."*
+- **A famous face does not introduce herself.** Open on her face + "You might recognize me from..."; her name goes in
+  the on-screen title only. The spoken name cost 4 s before anything happened.
+- **A list of credits = one screen that fills up**, each poster popping in (with a pop) on the word, all staying
+  visible, then a push to the one that matters (Lauren Tanner, the bully she played). Not one swipe per poster.
+  `assemble.py` photo `"anim": "collage"` does it (cards, at, x/y/w/rot, label, focus).
+- **A VO you are handed is raw material, not the script.** Reorder and cut it: here the strongest line ("the mean and
+  misunderstood Lauren Tanner ... but what you might not know is I've spent over a decade fighting bullying") was 9 s
+  in; it is now the hook. "Come spend the day with me" repeated "making the holidays brighter" and was dropped; the
+  ending moral lost its middle ("...something even more, because the greatest gifts in life don't always come wrapped").
+- **Transcribe every source, the TV reels too.** The reel nobody had transcribed holds her best fact: she got into
+  anti-bullying BECAUSE she played the bully.
