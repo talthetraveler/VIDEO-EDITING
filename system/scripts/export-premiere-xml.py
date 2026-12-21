@@ -172,17 +172,26 @@ def export(slug):
     cfgcap = e.get("captionStyle") if e.get("captionStyle") == "classic" else "tal"
     size, capy = e.get("capSize", 52), e.get("capY", 0.68)
     maxw = int(2 * 930 * 0.92) if cfgcap == "classic" else 1000
-    talk = [c for c in cues if c.get("src") != "endText"]
+    # THE PREVIEW'S OWN CAPTION IMAGES (2026-12-21, Sivan V3 for an editor in Premiere): phrase-captions.py keeps every
+    # cue's rendered PNG ("file") and its place ("y", "x"), so the timeline gets the exact look of the preview - the md
+    # yellow, the pops - instead of a lookalike re-drawn in a default style. Only cues without one are drawn here.
+    own = lambda c: bool(c.get("file")) and os.path.exists(c["file"])
+    talk = [c for c in cues if c.get("src") != "endText" and not own(c)]
     tmp = capdir + "/_raw"
     os.makedirs(tmp, exist_ok=True)
     meta = json.loads(subprocess.run(["python", ROOT + "/scripts/render-caption.py", tmp, str(maxw), str(size)],
                                      input=json.dumps([{"text": c["text"], "style": cfgcap, "keepcase": True} for c in talk]).encode("utf-8"),
-                                     capture_output=True).stdout.decode("utf-8").strip())
+                                     capture_output=True).stdout.decode("utf-8").strip()) if talk else []
     from PIL import Image, ImageDraw, ImageFont
     vcap = []
     for k, c in enumerate(sorted(cues, key=lambda c: c["at"]), 1):
         canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        if c.get("src") == "endText":
+        if own(c):
+            im = Image.open(c["file"]).convert("RGBA")
+            x0 = (W - im.width) // 2 if c.get("x") is None else int(round(c["x"]))
+            y0 = int(c.get("y", H * capy - im.height / 2))
+            canvas.alpha_composite(im, (x0 & ~1, y0 & ~1))   # ffmpeg's overlay on yuv420 snaps x/y down to even: match it
+        elif c.get("src") == "endText":
             ef = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 46)
             px, py = 20, 11
             boxes = [(ef.getlength(t), t) for t in c["text"].split(" / ")]

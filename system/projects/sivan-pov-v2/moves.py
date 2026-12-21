@@ -86,15 +86,18 @@ while True:
     buf = dec.stdout.read(nb)
     if len(buf) < nb: break
     img = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
-    g = f - LEAD                    # the frame's index in the BEAT timeline
+    g = max(0, f - LEAD)            # the frame's index in the BEAT timeline; the lead frame is a copy of frame 0, so it
+                                    # gets frame 0's move (V3 2026-12-21: it was left un-moved = a clean flash before the whip)
     if g in zoom: img = scale(img, *zoom[g])
     if g in whip:                   # the frame slides in from the left; blur = the distance it travels this frame
         p = ease(whip[g]); prev = ease(whip.get(g - 1, 0)); sx = WHIPDIR * (1 - p) * W * 0.9; step = -WHIPDIR * (p - prev) * W * 0.9
-        acc = np.zeros_like(img, np.float32)
-        for j in range(8):
-            M = np.float32([[1, 0, sx - step * j / 8], [0, 1, 0]])
-            acc += cv2.warpAffine(img, M, (W, H), borderMode=cv2.BORDER_REFLECT)
-        img = (acc / 8).astype(np.uint8)
+        # the uncovered side is the frame's own edge STRETCHED (replicate) and everything is smeared sideways by a
+        # blur that is longest at the start of the whip: REFLECT left a readable mirror image ("100%" backwards) in the
+        # first frames (V3 2026-12-21, qa-gate + a look at frames 0-2)
+        M = np.float32([[1, 0, sx], [0, 1, 0]])
+        img = cv2.warpAffine(img, M, (W, H), borderMode=cv2.BORDER_REPLICATE)
+        L = int(max(abs(step), 0.45 * W * (1 - p), 3)) | 1
+        img = cv2.blur(img, (L, 1))
     enc.stdin.write(img.tobytes()); f += 1
 enc.stdin.close(); enc.wait(); dec.wait()
 cfg["out"] = OUT

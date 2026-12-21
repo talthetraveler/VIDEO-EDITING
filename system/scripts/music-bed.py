@@ -13,7 +13,14 @@ ap = argparse.ArgumentParser()
 ap.add_argument("film"); ap.add_argument("music"); ap.add_argument("out")
 ap.add_argument("--start", type=float, default=0.0); ap.add_argument("--env", required=True)
 ap.add_argument("--fade", type=float, default=1.2); ap.add_argument("--tail", type=float, default=1.0)
+# --bed-out FILE.wav: write ONLY the music, levelled and shaped exactly as it would be mixed, and stop (no video needed:
+# the film may be an audio file). For an editor's Premiere timeline, where the bed goes on its own track (2026-12-21).
+ap.add_argument("--bed-out")
+# --ceiling: the mix's sample peak, dBFS. -1.5 keeps the TRUE peak under qa-gate's -1 dBTP (Sivan V3 2026-12-21 measured
+# -0.5 dBTP with the old 0.98 = -0.18 dBFS ceiling, a hard fail).
+ap.add_argument("--ceiling", type=float, default=-1.5)
 a = ap.parse_args()
+CEIL = 10 ** (a.ceiling / 20)
 SR = 48000
 
 def load(f, ss=0.0, t=None):
@@ -53,10 +60,21 @@ music_lvl = db(mus[used]) if used.any() else -60
 gain = 10 ** ((voice + gdb - music_lvl) / 20)
 gain[tt > dur - a.tail] *= np.clip((dur - tt[tt > dur - a.tail]) / a.tail, 0, 1)   # always land softly
 bed = mus * gain[:, None].astype(np.float32)
+if a.bed_out:
+    pk = float(np.max(np.abs(film + bed)))
+    # NOT scaled: the render turns the WHOLE mix down (voice too) when it peaks over the ceiling, so the bed keeps its
+    # level against the untouched dialogue on the editor's timeline; the master trim is printed for the notes
+    if pk > CEIL:
+        print(f"render master trim: {20 * np.log10(CEIL / pk):.2f} dB on the whole mix (voice + music)")
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s16le",
+                          a.bed_out], stdin=subprocess.PIPE)
+    p.stdin.write(bed.astype(np.float32).tobytes()); p.stdin.close()
+    print(f"bed only -> {a.bed_out} ({dur:.2f}s)")
+    sys.exit(p.wait())
 mix = film + bed
 peak = float(np.max(np.abs(mix)))
-if peak > 0.98:
-    mix *= 0.98 / peak
+if peak > CEIL:
+    mix *= CEIL / peak
 print(f"voice {voice:.1f} dB, music (used part) {music_lvl:.1f} dB, mix peak {20*np.log10(peak):.1f} dBFS")
 step = 4 * SR
 print("  film s: voice/bed dB  " + " ".join(f"{i//SR}:{db(film[i:i+step]):.0f}/{db(bed[i:i+step]):.0f}" for i in range(0, n - step, step)))

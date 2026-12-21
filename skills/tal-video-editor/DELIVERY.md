@@ -216,3 +216,17 @@ finished balloon video to be moved from `TAL STUDIOS / FINAL VIDEOS!` into the
 shoot's own folder, `TAL STUDIOS / STRANGER HELI BALLOON`: a finished cut may
 live next to its footage when he says so. Adding a file there is fine; the
 source clips in that folder are still never renamed, moved or deleted.
+
+
+## Premiere Pro package for an outside editor (2026-12-21)
+
+```bash
+node system/scripts/probe-originals.mjs <slug>                    # originals' fps/size/rotation, no download
+PYTHONUTF8=1 python system/scripts/export-premiere-xml.py <slug>  # V1 shots + A1/A2 sound + caption PNGs (the preview's own)
+python system/scripts/music-bed.py <film-audio.wav> "<song>" x --start S --env "$(cat music-env.txt)" --bed-out premiere/media/<NAME>_MUSIC.wav
+PYTHONUTF8=1 python system/scripts/premiere-extras.py <slug>      # premiere.json: outro, logo, music; markers for moves
+python system/scripts/premiere-xml-check.py <slug>
+LOCS=<locs.json> node system/scripts/_premiere-to-frameio.mjs "SHOT IN ISRAEL/FINAL VIDEOS/TO REVIEW" <slug>
+```
+Folder on Frame.io: `FINAL VIDEOS / TO REVIEW / <NAME> - PREMIERE` (xml, srt, HOW TO OPEN.txt, `<NAME>_REFERENCE.mp4`, media/).
+The originals stay where they are; HOW TO OPEN lists each one with its folder. The reference MP4 needs a passing qa-gate.

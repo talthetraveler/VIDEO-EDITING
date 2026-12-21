@@ -25,7 +25,8 @@ for slug in sys.argv[1:]:
                 last = en
     # semantic: each V1 shot's source in-point (seconds) = the edit's beat in-point
     e = json.load(open(f"projects/{slug}/edit.json", encoding="utf8")); beats = [b for b in e["beats"] if b[0] != "CARD"]
-    v1 = seq.find("media").find("video").findall("track")[0].findall("clipitem")
+    v1 = [c for c in seq.find("media").find("video").findall("track")[0].findall("clipitem")
+          if not c.get("id", "").startswith("x")]    # x_* = premiere-extras.py (the outro after the last shot)
     off = [abs(int(c.findtext("in")) / 30 - b[1]) for c, b in zip(v1, beats)]
     if len(v1) != len(beats) or max(off) > 0.05: errs.append(f"in-points vs edit: {len(v1)} shots/{len(beats)} beats, max off {max(off):.3f}s")
     ntr = len(seq.find("media").find("video").findall("track"))

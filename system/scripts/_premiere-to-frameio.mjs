@@ -25,7 +25,10 @@ async function up(path, fid, have) {
 for (const slug of slugs) {
   const dir = `projects/${slug}/premiere`; const x = readdirSync(dir).find((n) => n.endsWith(".xml")); const NAME = x.slice(0, -4);
   const L = locs[slug]; const shoot = [...new Set(L.map((l) => l.folder))].join(" + ");
-  writeFileSync(`${dir}/HOW TO OPEN.txt`, [
+  // a package finished by premiere-extras.py (premiere.json) carries its own HOW TO OPEN.txt, music, logo, outro and
+  // reference render: keep that text, and send every media file, not only the caption PNGs (2026-12-21, Sivan V3)
+  const full = existsSync(`projects/${slug}/premiere.json`);
+  if (!full) writeFileSync(`${dir}/HOW TO OPEN.txt`, [
     `${NAME} - Premiere Pro timeline (FCP7 XML). Works in Premiere Pro 2025 / 2026, Mac or Windows.`, ``,
     `1. Download this whole folder (keep the "media" folder next to the .xml).`,
     `2. Download the ${L.length} original clips below from Frame.io (SOCIAL ACCORDS / ${shoot})`,
@@ -40,9 +43,10 @@ for (const slug of slugs) {
     `Originals (${L.reduce((t, l) => t + (l.mb || 0), 0)} MB):`, ...L.map((l) => `  ${l.name}  (${l.mb} MB)`), ``].join("\n"));
   const top = await ensure(dest.folderId, `${NAME} - PREMIERE`); const med = await ensure(top, "media");
   let h = await names(top);
-  for (const f of [x, `${NAME}.srt`, "HOW TO OPEN.txt"]) { try { console.log(f, await up(`${dir}/${f}`, top, h)); } catch (e) { console.log("FAILED", f, e.message); if (f === x) throw e; } }
+  const tops = [x, `${NAME}.srt`, "HOW TO OPEN.txt", ...readdirSync(dir).filter((n) => full && n.endsWith("_REFERENCE.mp4"))];
+  for (const f of tops) { try { console.log(f, await up(`${dir}/${f}`, top, h)); } catch (e) { console.log("FAILED", f, e.message); if (f === x) throw e; } }
   h = await names(med); let k = 0;
-  for (const f of readdirSync(`${dir}/media`).filter((n) => n.startsWith("cap_")).sort()) { if ((await up(`${dir}/media/${f}`, med, h)) === "up") k++; }
-  const nT = (await names(top)).size, nM = (await names(med)).size, want = readdirSync(`${dir}/media`).filter((n) => n.startsWith("cap_")).length;
-  console.log(`DONE ${NAME}: files beside the xml ${nT}/3, captions on Frame.io ${nM}/${want}, uploaded now ${k}`);
+  for (const f of readdirSync(`${dir}/media`).filter((n) => n.startsWith("cap_") || (full && /^[^_].*\.(png|wav|mp4)$/.test(n))).sort()) { if ((await up(`${dir}/media/${f}`, med, h)) === "up") k++; }
+  const nT = (await names(top)).size, nM = (await names(med)).size, want = readdirSync(`${dir}/media`).filter((n) => n.startsWith("cap_") || (full && /^[^_].*\.(png|wav|mp4)$/.test(n))).length;
+  console.log(`DONE ${NAME}: files beside the xml ${nT}/${tops.length}, captions on Frame.io ${nM}/${want}, uploaded now ${k}`);
 }

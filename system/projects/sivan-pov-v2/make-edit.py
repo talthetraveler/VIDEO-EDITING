@@ -47,7 +47,7 @@ beats = [
  pov(41.52, 48.42, "Unfortunately, my husband got sick with cancer. And we were forced to close our business", z=[1.42, 1.56], x=0.52, y=0.44, manual=True),
  # ---- 3. MONEY
  pov(98.06, 100.16, "I'm going to buy five flowers from you."),
- pov(69.29, 70.36, "How much is that?", z=[1.2, 1.2], **HER),
+ pov(69.29, 70.62, "How much is that?", z=[1.2, 1.2], **HER),
  pov(93.49, 95.46, "So it's 225 shekels, please."),
  pov(101.42, 117.75, "THE HOLD: I have a thousand shekels for you ... Seriously? I'm serious. Wow. Wow. I was really touched by your story. This is for you."),
  snd(I, 118.22, 118.22 - 0.211, 125.70 - 0.211, V, "And I'm gonna buy these five flowers, and I want to give them to random people in the market. - Wow. Thank you so much."),
