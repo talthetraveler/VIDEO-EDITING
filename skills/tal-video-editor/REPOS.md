@@ -1522,3 +1522,40 @@ Tal pasted the link. **163 files** (89 `.md`, 50 `.py`, a few json/yml/txt, 4 im
   `#Pakistan #Hunza #TravelWithNoMoney #TheSideQuester`
 - **On-screen text for the Reel (from its Reel hook note: the hook lives in the video):** `POV: people tell you not to go to Pakistan, so you go anyway`
 - **Honest verdict:** it did add something over common sense: the skill refused to let me pad with a made-up figure (no "7 days", no "$0 for 30 days"), which is exactly what produces a retraction; and the first-125-chars rule shaped the hook. But the caption is the same one the loadable `ig-caption` would write, and the caption's "no plan" line is mine, not Tal's: **he must confirm "no money, no plan" is true before it is posted** (the skill's own grounding rule says unsupported claims get dropped). Humanizer judge loop was not run: it needs his rubric/gold memory folder, which does not exist yet.
+
+## `social-media-skills/skills` (`f28cef2`, MIT, Oct 2026) - vetted and installed 2026-12-21, REFERENCE ONLY, not loadable
+
+**Vetted first (shallow clone to `A:/CLAUDE WORK/repos/social-media-skills`, read as text, nothing run):** 685 files (564 md, 111 json, 5 yml, 3 sh), no binaries/images/archives. Its `.github/workflows` are ordinary (release zips, scorecard, a daily traffic-stats snapshot to a `stats` branch, validate); no random commits, no `iex`, no `curl | bash`. The README's `npx skills add ... -s '*'` command was **not run** (it would make all 106 loadable and collide with `tal-video-editor`). Copied whole to `skills/toolbox/social-media-skills/` (685 files). Reach a skill by path: `skills/toolbox/social-media-skills/skills/<name>/SKILL.md`.
+
+**What it is:** 106 Markdown skills across 14 topics (strategy, YouTube long-form/Shorts/metadata, Instagram growth/SEO/profile/reels, TikTok, hooks, captions, scheduling, thumbnails, analytics). Each reads a "brand profile" first (`skills/brand-profile`). **Needs accounts, none exist here:** publishing goes through **WoopSocial** (paid scheduler); `veo-3`, `kling`, `runway`, `heygen`, `suno`, `synthesia`, `opus-clip`, `canva`, `ideogram`, `flux`, `nano-banana` skills are prompt guides for those paid tools. Writing/strategy skills work offline. Honest honesty rules inside (no invented metrics, no bought views).
+
+**Test, 2026-12-21:** `youtube-publishing-and-metadata` (INDEX framework: keyword in first ~40 chars, 50-60 total, description above-the-fold, first tag = exact primary keyword, truthful `madeForKids`) + `youtube-shorts` (Retention Ladder), on the 18 s Hunza Short. Output:
+- **Title (57 chars, "Hunza Valley, Pakistan" in the first 40):** `Hunza Valley, Pakistan: They Said Don't Go, I Went Anyway`
+- **Description:** line 1 `I was told not to go to Pakistan, so I went to Hunza Valley with no money.` / line 2 `Hunza Valley, Pakistan, filmed POV on a no-money trip around the world.` then 2 short natural lines about the trip and a follow line. (An 18 s Short has no use for the skill's 300-500-word body or chapters; I skipped them.)
+- **Tags (first = exact primary keyword), 196 chars:** hunza valley, hunza pakistan, pakistan travel, travel pakistan, is pakistan safe, travel with no money, no money travel, the side quester, pov travel, solo travel pakistan, pakistan shorts, northern pakistan
+- **Category Travel & Events, privacy public, `madeForKids: false`** (truthful: not made for children). Altered-content disclosure: not needed, real footage.
+- **Cadence line from `youtube-shorts`:** ~3-7 Shorts a week, consistency over spam; it also warns Shorts are deprioritised after ~28-30 days so keep shipping. Shorts have no thumbnail/CTR; the metric is **viewed vs swiped away**, read in YouTube Studio.
+- **Verdict:** more useful than aaron's YouTube card: it adds the swipe-based metric, a concrete cadence, the madeForKids and AI-disclosure flags. Its numbers (27% search / 70% recommendations, 3-7 a week) are the skill's own claims, marked "verify quarterly"; unmeasured here.
+
+## `sharbelxyz/nova-youtube-agent` (`221a7f8`, MIT) - vetted and installed 2026-12-21, REFERENCE ONLY, not loadable
+
+**Vetted:** 28 files (26 md), no code at all, no binaries, no workflows. README matches the contents. Copied whole to `skills/toolbox/nova-youtube-agent/` (28 files); open `skills/toolbox/nova-youtube-agent/SKILL.md`. It is a **Hermes Agent** skill (a different agent); we only read it as a method.
+
+**What it is:** an onboarding + research + script + upload-package + performance-log workflow, with channel/competitor "outlier" scans, `config.md`, a `memory/` folder for approved/rejected ideas, `templates/script-template.md`. **Needs:** vidIQ (paid; the skill says to label results honestly when it is absent). **`references/vidiq-cdp-deep-research.md` describes driving a logged-in vidIQ tab in Brave through the Chrome DevTools Protocol on port 9222. Do not do that: it is a debug port on a logged-in browser. It is only text here; nothing was run.** The `references/` format notes are about AI/Hermes videos, not travel; ignore them.
+
+**Test, 2026-12-21:** followed its "Upload SEO workflow" (promise, proof, chapters, payoff, tags near 500 chars, title variants, pinned comment) on the Hunza Short, vidIQ absent so keywords are labeled fallback (my YouTube autocomplete-style guess, not measured):
+- **Title variants:** `Told Not to Go to Pakistan. Hunza Valley Anyway` / `Hunza Valley, Pakistan: I Went Anyway` / `Everyone Said Don't Go to Pakistan`
+- **Pinned comment:** `Where should the side quest go next? Pakistan was told "no" by everyone. Tell me the country people warn you about.`
+- **Thumbnail concept:** a Short has none; use a frame of the valley, no face over the text.
+- **Tags:** the skill wants ~500 chars. I stopped at 196 because `youtube-publishing-and-metadata` above says tags are a minor signal, relevant only, no stuffing. **The two repos disagree; keep it short.**
+- **Verdict:** adds nothing for an 18 s Short; its value is the long-form planning loop (idea log, rejected ideas, performance log), which he does not run today.
+
+## `inspirejar/awesome-youtube-growth-tools` (`7b7c2cf`, CC0) - READ ONLY, nothing installed, nothing linked was visited
+
+A link list (7 files: README + licence/contributing). No code. Only the README was read. **Do not buy anything from its "Promotion & Growth Services" section** (Promolta, Veefly, Prodvigate, ArtistPush, Fiverr promotion): those sell views/subscribers, which breaks YouTube policy and risks his channel. The 5 entries that look most useful for a travel Shorts channel, **all UNVETTED**:
+1. **Google Trends** (trends.google.com), free, filter to YouTube search to compare "Hunza" vs "Pakistan travel" demand. UNVETTED.
+2. **YouTube Studio analytics** (studio.youtube.com), his own data: viewed-vs-swiped, retention, traffic source. It is YouTube's own, already his. UNVETTED as a list entry.
+3. **vidIQ** (vidiq.com), keyword scores and competitor/outlier tracking; paid tiers, browser extension. UNVETTED.
+4. **AnswerThePublic** (answerthepublic.com), shows the questions people ask ("is Pakistan safe"), good title/pinned-comment fuel. UNVETTED.
+5. **Morningfame** (morningfa.me), SEO/growth recommendations aimed at small channels. UNVETTED.
+(TubeBuddy and CapCut are also listed; he already edits with his own pipeline.)
