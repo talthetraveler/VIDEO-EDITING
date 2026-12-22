@@ -118,3 +118,21 @@ delete or overwrite originals. Never assume unpublished without checking records
 without Tal's authorisation** (he gave it for the daily 3 YT + 3 IG + trials on 2026-12-21; a new platform or a long-form
 upload still needs his yes). Flag sensitive footage, private information and consent concerns before publishing. Keep
 progress records. Finish all accessible work before asking him.
+
+## 19. MEASURED 2026-12-22 (YouTube @thesidequesterr, yt-dlp; IG views read off the profile)
+- 76 old Shorts titled "... #travel #trending #hitchhiking #bagpacking": median 1,132 views, best 16,360. The hashtag
+  title does nothing; never write one again.
+- First-person story titles posted 21-22 Dec: "A kid in Jordan invited me into his home" 38,468 in about a day (best
+  Short the channel has had; its IG twin DXgjyARgKr3 = 2.1M), "A kid in Petra offered me 2 camels for my sunglasses"
+  11,423. Same days: "Day one of traveling Jordan with no money" 959, Bedouin small house 940, "I had a hotel for
+  tonight, then a Bedouin invited me" 441.
+- So an IG winner with a stranger on screen in the first second transfers to YouTube. Day-one, hotel/deal and
+  no-people videos do not, even on the same day. Post IG winners to YouTube first.
+- IG winners are 23-68 s (2.8M = 68 s, 2.1M = 22.8 s, 617K = 33 s). The YT winners were 23 and 28 s. Length is not the
+  lever, the person is.
+- E5nmmKWT5PU is the 617K IG reel ("A very unexpected conversation in Pakistan") at 285 views on YouTube as "Are There
+  Gay People in Pakistan?". Reuse the IG caption that worked as the YouTube title.
+- SL1c_6-mXPA (friend broke his arm) is AGE-RESTRICTED on YouTube ("Sign in to confirm your age"). Hospital/injury
+  shots can get a Short restricted and cut off from the Shorts feed. Check Restrictions in Studio after every upload.
+- Long form: Pakistan ep1 "I Trusted Strangers in Pakistan" 20,585; ep2 6,541; ep3 6,328.
+- Ready-to-apply titles, playlists, bios, the next-30 queue and the highlight list: system/projects/sq-library/APPLY-NOW.md
