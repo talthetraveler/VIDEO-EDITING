@@ -136,3 +136,15 @@ progress records. Finish all accessible work before asking him.
   shots can get a Short restricted and cut off from the Shorts feed. Check Restrictions in Studio after every upload.
 - Long form: Pakistan ep1 "I Trusted Strangers in Pakistan" 20,585; ep2 6,541; ep3 6,328.
 - Ready-to-apply titles, playlists, bios, the next-30 queue and the highlight list: system/projects/sq-library/APPLY-NOW.md
+
+## 20. Instagram web limits, measured 2026-12-22 (@thesidequesterr, Chrome profile talsidequests)
+
+- **The web scheduler starts refusing after a heavy day.** After dozens of reels scheduled the same day, "Your post
+  could not be scheduled. Please try again" came back for Mauritania (x2), Ecuador blowgun (x2) and Mongolia, while
+  Taiwan and Egypt went through between them. Same encode (HEVC 1080x1920, ~9.8 MB) for all, so it is a rate
+  limit, not the file. Rule: schedule IG in batches of about 5, spread across the day; when one is refused, stop
+  for a few hours instead of retrying (retries risk an action block). Always check the week view afterwards:
+  a reel can look sent and not be there.
+- **Web cannot pin a reel, edit the name field, post a story or make a highlight.** The reel menu offers only
+  Manage post (Delete / Edit / Remove from grid / Hide likes / Comments). Those four are phone jobs for Tal.
+- Bio CAN be edited on web (accounts/edit). Old bio is saved in system/projects/sq-library/PROFILE-BEFORE.txt.
