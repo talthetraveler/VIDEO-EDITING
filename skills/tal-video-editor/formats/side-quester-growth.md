@@ -1,5 +1,7 @@
 # THE SIDE QUESTER — GROWTH RULES (viral strategy, selection, posting)
 
+> **2026-12-22 (Tal): LISTEN before choosing, and 3 a day.** Every reel is heard (`python system/scripts/_sq-listen.py <file>`) and seen (contact sheet) before it is scheduled. No narrated recaps or "paying with my camera" pitches (the Turkey reel was pulled). Cadence: 3 Instagram reels + 3 YouTube Shorts a day, scheduled at least 10 days ahead.
+
 Tal, 2026-12-21, pasted as "MASTER INSTRUCTIONS — VIRAL CONTENT STRATEGY & VIDEO SELECTION" and then: *"these are rules"*.
 This file is those rules, condensed without dropping any. It governs WHAT gets posted on the travel accounts
 (@thesidequesterr, The Side Quester YouTube) and how it is packaged. HOW a video is cut stays `no-money-travel.md`.
