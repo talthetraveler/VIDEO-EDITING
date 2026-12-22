@@ -148,3 +148,7 @@ progress records. Finish all accessible work before asking him.
 - **Web cannot pin a reel, edit the name field, post a story or make a highlight.** The reel menu offers only
   Manage post (Delete / Edit / Remove from grid / Hide likes / Comments). Those four are phone jobs for Tal.
 - Bio CAN be edited on web (accounts/edit). Old bio is saved in system/projects/sq-library/PROFILE-BEFORE.txt.
+
+## 21. Profile images are his (2026-12-22)
+Never change the YouTube/IG profile picture or add a banner unless Tal names that image. The channel has NO banner on
+purpose. Bio and channel description changes are fine (approved). Back up the current state before any profile edit.

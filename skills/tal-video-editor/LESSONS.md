@@ -6184,3 +6184,10 @@ Tal, mid-V7: *"make sure there is a lot of b roll."* A long on-camera talking st
 host's 5 s "so happy to be here") is where B-roll is missing even when every VO section is covered. Keep the speech
 continuous (`audio: {src, in}` on the B-roll beat) and cut the PICTURE to the room / the kids / the gifts the words name.
 Rule: no single on-camera face shot over ~5 s unless the face itself is the moment (a reaction, an interview answer).
+
+## Side Quester profile (2026-12-22): "dont change banner" / "keep my picture"
+I swapped his YouTube profile picture (his own photo -> an eagle-hunting still) and added a banner where the channel had
+none. Tal: *"dont change banner"*, *"keep my picture"*, *"i used to not have a banner"*. Both reverted the same hour (the
+old picture recovered from the still-open channel tab's cached avatar, at s800). Rule: his profile PICTURE and BANNER are
+his; "update the profile" means the words (bio, description), never the images, unless he names the image. Before any
+profile change, save what is there now so it can be put back.
