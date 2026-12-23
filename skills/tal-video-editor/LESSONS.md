@@ -6191,3 +6191,16 @@ none. Tal: *"dont change banner"*, *"keep my picture"*, *"i used to not have a b
 old picture recovered from the still-open channel tab's cached avatar, at s800). Rule: his profile PICTURE and BANNER are
 his; "update the profile" means the words (bio, description), never the images, unless he names the image. Before any
 profile change, save what is there now so it can be put back.
+
+## Cassie V8 (2026-12-23): hug first, pictures pop in over her, interviews with movement
+Tal on V7: open on the hug ("a much stronger, more emotional opening"); no "you might recognize me" list, just "Yes, I'm an
+actress" with her show pictures popping in, titles under them, with sound; no Boo2Bullying; the mic line the way V1 had it (whole,
+live, on her - V6/V7 had split it and laid B-roll over half of it); interviews "more engaging and dynamic".
+- "Lots of B-roll" does not cover a live line he already liked. Before changing a scene, check whether he praised it earlier.
+- One camera still gives reaction shots: crop the same clip to the listener's face while the answer runs on.
+- Graphics that pile up hide each other's titles: look at the frame where ALL of them are on screen.
+- `assemble.py` caches shots by content now, so inserting one shot no longer re-renders the film.
+- Caption lines for a finished cut are written by hand (`cfg.phrases`, each line keeps its words' own times): the automatic
+  3-word grouping gave "drive," alone, "We're making the", "you guys,". It also refuses to render if a line does not match the words.
+- A shot's sound window catches words just past its edge ("If you could" after a question): read the caption list as English first.
+- A long key phrase must never come out SMALLER than the normal line; size floor 1.25x. Close-up shots need the caption lower (capY .74-.78).
