@@ -6303,3 +6303,15 @@ V4 opened on a slow zoom with intro text ("I saw this woman selling flowers...")
 real "Hi, how are you?" is heard, the first question gets its answer. No zoom, no intro text, no voiceover, no title box; captions of
 what is said only; music from the first frame. This narrows 295 (zoom instead of a whip pan): zoom only when there is no walk-in on camera.
 The shared high-quality cut of a clip can start AFTER the walk-in: fetch the first 20 s of the original again.
+
+### 298. The Sivan style on the promenade footage: what the checks caught before Tal saw it (2026-12-25)
+
+Tal on Sivan V5: *"I like it. Do the same for the Holocaust video."* The approved emotional format now runs on a second shoot.
+- **Read past the end of every beat the old cut used.** The older film stopped at "My name is Emily. Emily!" and cut the next line:
+  "My granddaughter's name is Emily." That was the best moment of the day. When re-cutting, re-listen from each old in point to 10 s after its out point.
+- **A phone number can be written on a prop.** His donation box carried it in three places and in five clips. Look at the lower half of the frame at
+  full size before choosing wide shots; crop first, blur only the digits where the crop would cost the shot, and check every frame while someone passes in front.
+- **iPhone HDR: libplacebo `tonemapping=auto` leaves a shaded face dark.** `bt.2390` gave the natural face (compared side by side with the proxy).
+  Shrinking to the size the shot needs inside libplacebo (`w=:h=`) also made each shot about 3x faster to build.
+- **`-ss` + `-c copy` from a cloud original can drop the first 0.7 s of SOUND while the picture is exact.** Match the audio AND the picture against the proxy
+  for every fetched piece; refetch with another start when they disagree.
