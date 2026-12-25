@@ -44,3 +44,5 @@ Copy these to any film in this style. They win over the measurements above.
 - **Reactions:** keep only the best ones, short. A weak reaction is cut, not stretched.
 - **Length:** 2:15-2:40. **Ending:** one full picture with one line of text and "Link in bio" (only if there is a link).
 - This film has no logo and no gold outro because Tal asked for that HERE. Other films keep the house rule unless he says so.
+
+**Opening, Tal 2026-12-25 on Sivan (LESSONS 297):** on POV footage with a filmed approach he prefers the plain walk-in over a text-and-zoom hook.

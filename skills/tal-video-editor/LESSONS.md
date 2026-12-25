@@ -6295,3 +6295,11 @@ fact about them. Three people = cover + 3 + closer, five slides, not nine.
 - **A soft last word hides under the room noise.** "225 shekels, *please*" was cut off, and the short-window transcript of the clipped line still read as complete. Transcribe the line with the end at +0.4, +0.8 and +1.3 s: if a word appears, the cut is too early.
 - **Measure voice minus music per caption line on the stems.** Loud songs sat only 2 to 6 dB under quiet lines. Turn the song down only while somebody talks (aim for about 10 dB), so it still rises between lines.
 - **ffmpeg's AAC at 192k can make one false spike** (+1 dB peak from a mix limited at -1.9). Compare the mix as WAV with the AAC before touching the mix; 256k came out clean.
+
+### 297. "I want the intro to be like, it used I liked it before" ... "Just walking in" (2026-12-25, Sivan V4)
+
+V4 opened on a slow zoom with intro text ("I saw this woman selling flowers..."). Tal wanted V1's opening back.
+**Rule:** when the glasses filmed the approach, a POV kindness story opens on that plain walk-in: the person comes into view, the first
+real "Hi, how are you?" is heard, the first question gets its answer. No zoom, no intro text, no voiceover, no title box; captions of
+what is said only; music from the first frame. This narrows 295 (zoom instead of a whip pan): zoom only when there is no walk-in on camera.
+The shared high-quality cut of a clip can start AFTER the walk-in: fetch the first 20 s of the original again.
