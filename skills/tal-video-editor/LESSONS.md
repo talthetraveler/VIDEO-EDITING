@@ -6288,3 +6288,10 @@ not a list of credits. `make-accords-carousel.py` now takes `"labels"` (tags acr
 Then, on the 9-slide version: *"It should be the first picture and explaining his story ... 3 slides about them. He put his name, Johnny.
 He didn't celebrate Christmas."* **Rule:** one slide per person, with the person's NAME in the headline next to the most surprising
 fact about them. Three people = cover + 3 + closer, five slides, not nine.
+
+### 296. Found by the checks on Sivan V4, before Tal saw it (2026-12-25)
+
+- **A photo that drops in over a talking person moves the FACE down.** The caption height that was clear before it lands on the face after it. Set the height from a frame WITH the photo up.
+- **A soft last word hides under the room noise.** "225 shekels, *please*" was cut off, and the short-window transcript of the clipped line still read as complete. Transcribe the line with the end at +0.4, +0.8 and +1.3 s: if a word appears, the cut is too early.
+- **Measure voice minus music per caption line on the stems.** Loud songs sat only 2 to 6 dB under quiet lines. Turn the song down only while somebody talks (aim for about 10 dB), so it still rises between lines.
+- **ffmpeg's AAC at 192k can make one false spike** (+1 dB peak from a mix limited at -1.9). Compare the mix as WAV with the AAC before touching the mix; 256k came out clean.
