@@ -18,6 +18,14 @@
         "system/studio/server.mjs"
       ],
       "port": 4400
+    },
+    {
+      "name": "live-edit",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "system/studio/live/server.mjs"
+      ],
+      "port": 4410
     }
   ]
 }

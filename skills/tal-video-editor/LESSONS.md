@@ -6204,3 +6204,32 @@ live, on her - V6/V7 had split it and laid B-roll over half of it); interviews "
   3-word grouping gave "drive," alone, "We're making the", "you guys,". It also refuses to render if a line does not match the words.
 - A shot's sound window catches words just past its edge ("If you could" after a question): read the caption list as English first.
 - A long key phrase must never come out SMALLER than the normal line; size floor 1.25x. Close-up shots need the caption lower (capY .74-.78).
+
+## The live edit studio (2026-12-25): "literally see it working"
+Tal wants to WATCH the edit being built: `system/studio/live` (http://localhost:4410, `OPEN LIVE EDIT.cmd`). Look = the reel DhU8TvIypM2:
+glowing monitor, shot tiles left, Claude's working notes, RAW, EDITED, timeline filling below. Every long edit writes `Edit_Project/live.json`
+as each shot lands (copy the pattern of the newest `build_edit.py`). Captions are drawn by the page, so a change shows at once; "My videos" = past projects.
+It must show real progress, never an animation of progress. He may be on his phone: film the screen and send the clip.
+- A `display:block` rule beats the `hidden` attribute: the photo layer sat black on top of the video. `[hidden]{display:none!important}`.
+- A black screenshot is not always the screenshot tool. The first time I blamed the tool; the page really was black.
+- New iPhone clips have a second sound track (`apple_apac`) ffmpeg cannot read: map the aac track by index. One failed shot in a thread pool
+  only shows at the very end, so check the list of placed shots while it runs.
+- Two cameras, one sound: check start, middle and end of EVERY shot. A swing, a hand over the lens or an empty lawn hides in the middle.
+- Tal asked about Hop MCP and Higgsfield: he wants the LOOK, not the service. Do not add paid services to an edit of real people.
+
+## Surprise-gift edit, Tal's notes while watching it build (2026-12-25)
+- "When you put a picture, it shouldn't just be a picture and then the video stops ... as he's speaking, a picture should pop in."
+  Never cut away to a full-screen photo in the middle of a story. The person keeps talking and the photo SNAPS IN above them
+  (`"snap"` on a beat in `assemble.py`: photo in the top half, live shot slides down, 0.2 s). Check the speaker's face stays clear.
+- "Make sure there's no parts where the music is missing." This beats the references' 2-3 s of silence before the reveal:
+  every song overlaps the next one, also under the countdown.
+- Before the gift: a big 3, 2, 1, then GO, and the happy song starts on GO. Right after it, the biggest smiles.
+- End on one picture of the kids, with the cheering still going under it, so the end never stops dead.
+- Opening = zoom in on the family sitting, host walks up, one short line that leads straight into the father's hard fact. No small talk between.
+- Best picture is the one where they SMILE at the camera: search the whole reveal for it, do not stop at the first good hug.
+- Several jobs at once: he asked for one agent on music, one on captions, one on a full run-through. Only one of them may render.
+- "Captions need to be in the middle" (2026-12-25): height .50 of the screen, and only as far below it as a face forces.
+  `Edit_Project/cap_y.py` measures the faces in every finished shot and sets the height per shot.
+- Zoom bug in `assemble.py`: ffmpeg's crop keeps the FIRST frame's size, so a zoom slid to the top left instead of onto cx,cy.
+  `"zoomFix": true` in the timeline fixes it. Look at the first AND last frame of every zoom, never only the middle.
+- Transcript word times were 0.5-1.5 s wrong on street sound in five places. Check payoff lines against a second camera's sound.
