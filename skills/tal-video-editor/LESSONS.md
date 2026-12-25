@@ -6260,3 +6260,12 @@ Tal's correction on a cut that had passed every automatic check. Three causes, a
 - **Hardship first, then how they cope.** Order he asked for: no home of their own -> it is tough -> how do you stay positive -> faith -> then the surprise. A fun detour (a child rapping) in the middle of the sad part breaks the story: leave it out.
 - **A silent shot reads as "too much space".** A person just sitting there over music for 2 s was flagged, even with a photo on screen. Put the photo over the next question instead, so somebody is always talking. (He meant TIME, not the gap in the frame: ask what kind of space before re-framing.)
 - **Never two questions that ask the same thing.** "What did you want for Christmas?" and "what would you want?" back to back: keep one, then each child's short answer in turn, with both presents named so the reveal pays off both.
+
+### 294. "There are some issues with the captions" + "I need the video under 3 minutes" (2026-12-25, third round on the surprise-gift reel)
+
+- **Intro formula he dictated:** "I saw this [person] doing [thing], and you're not going to believe their story." Then straight into the hardest line. No greetings, no names, no "I'm a single dad" first.
+- **No working labels on the picture.** "VOICEOVER - NOT RECORDED YET" was noise to him: show the line itself, keep the reminder for the message. (`"voLabel": false` in `assemble.py`; `"lines"` on a voiceover slot sets the line breaks.)
+- **A caption never crosses a cut.** Lines were held up to 0.25 s and sat on the NEXT person's face. `"capClamp": true` ends every line with its shot, `"capHold"` shortens the hold.
+- **A line under about 0.9 s is a flash.** Join it to its neighbour as one two-row line ("so we have to figure out / where else to go"), never split a short sentence in two.
+- **An echoed question is a repeat.** "You've been living with family?" right before "Who have you been living with?" read as a mistake. Keep one question and its answer.
+- **Length: the emotional gift reel is 2:30 to 2:40**, not 3:20. First to go: the second example of a point already made, gift hand-over talk ("this one's for you"), and the second half of a long goodbye.
