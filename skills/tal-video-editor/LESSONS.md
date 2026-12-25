@@ -6315,3 +6315,10 @@ Tal on Sivan V5: *"I like it. Do the same for the Holocaust video."* The approve
   Shrinking to the size the shot needs inside libplacebo (`w=:h=`) also made each shot about 3x faster to build.
 - **`-ss` + `-c copy` from a cloud original can drop the first 0.7 s of SOUND while the picture is exact.** Match the audio AND the picture against the proxy
   for every fetched piece; refetch with another start when they disagree.
+
+## 299. Sound moved away from its picture, and a check that started a build (Holocaust survivor V1, 2026-12-25)
+- **Read sound from the START of a cut-out .mov, never by jumping in.** `ffmpeg -ss` into the trimmed iPhone pieces returned sound up to 0.5 s away from the asked second, and a shot whose handle began before second 0 was pulled up to 1.4 s early (the hug question was "too quiet": it was really a different second). Decode the whole piece once (`aresample=async=1:first_pts=0`), slice it, and pad silence when the handle starts before 0. Whole camera files (Sivan V5: 28 shots, Zion V5: 43 shots) were not affected.
+- **Before mixing by ear or by number, prove sync:** match every shot's dialogue against its original clip; the offset must be 0. (`sync.py` in the project.) A line that measures strangely quiet may be the wrong second, not a quiet voice.
+- **Word times measured on shifted sound are wrong too.** Re-check every in and out point and caption start after the fix: three word tails were clipped.
+- **A line nobody can make out twice gets no caption.** "I'm 26" came back as four different sentences, so it went.
+- **Never `import` a project's build script to inspect it:** Zion's calls `main()` on load and started rebuilding over its working copy. Parse it and drop the call, or read the file.
