@@ -6233,3 +6233,10 @@ It must show real progress, never an animation of progress. He may be on his pho
 - Zoom bug in `assemble.py`: ffmpeg's crop keeps the FIRST frame's size, so a zoom slid to the top left instead of onto cx,cy.
   `"zoomFix": true` in the timeline fixes it. Look at the first AND last frame of every zoom, never only the middle.
 - Transcript word times were 0.5-1.5 s wrong on street sound in five places. Check payoff lines against a second camera's sound.
+
+### 291. Quiet replies vanished under the music, and the music itself felt missing (surprise-gift reel, 2026-12-25)
+
+- **One gain per shot is set by the loudest person.** A child's soft answer in the same shot as a loud question sat 20-30 dB under the music, and the noise cleaner then removed it as noise. Lift the soft reply on its own seconds BEFORE the cleaning (`LIFT` / `AMP` in the build script), then re-transcribe the render to prove it is there.
+- **Measure music against the voice, not alone.** "The music is missing" was music playing at 15-20 dB under the voices, plus piano gaps. Aim for about 10-12 dB under while people talk, lift the quiet stretches of a piano track, and never duck for a voiceover that is not recorded yet.
+- **Look at the picture under every caption line.** Glasses footage swings away mid-sentence: two lines were playing over an empty path and an empty gate while another camera held the faces.
+- **Review renders use the fast setting** (`--full` only after approval). The full-quality encode was most of the wait.
