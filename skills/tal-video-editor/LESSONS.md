@@ -6240,3 +6240,13 @@ It must show real progress, never an animation of progress. He may be on his pho
 - **Measure music against the voice, not alone.** "The music is missing" was music playing at 15-20 dB under the voices, plus piano gaps. Aim for about 10-12 dB under while people talk, lift the quiet stretches of a piano track, and never duck for a voiceover that is not recorded yet.
 - **Look at the picture under every caption line.** Glasses footage swings away mid-sentence: two lines were playing over an empty path and an empty gate while another camera held the faces.
 - **Review renders use the fast setting** (`--full` only after approval). The full-quality encode was most of the wait.
+
+### 292. "So many parts where the audio gets cut off, you can't even hear the full name" (2026-12-25)
+
+Tal's correction on a cut that had passed every automatic check. Three causes, all in how the sound was cut:
+
+- **The noise cleaner was run on the TRIMMED line.** Started cold, it swallowed the first and last word (both children's names went). Give it 1-2 s of real sound either side, clean, then trim (`"ctx"` on a beat's audio in `assemble.py`).
+- **Cut points came from one transcript.** Transcript word ends are up to 0.5 s wrong. Place every in and out in a measured pause: print the speech-band level every 40 ms around the cut and pick the quiet run. If there is no pause, take the whole next phrase or end the shot on the other camera.
+- **One line spread over two or three picture cuts was cut into two or three sounds.** Same recording back to back = ONE unbroken sound under several pictures (`JOIN`, `"mute"`).
+
+**The gate:** re-transcribing the render as a whole hides this, because the transcriber guesses the missing half of a word. Compare word by word, per shot, against the ORIGINAL recording (`wordcheck`), and look at every difference before sending.
