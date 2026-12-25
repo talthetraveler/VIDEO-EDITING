@@ -6250,3 +6250,6 @@ Tal's correction on a cut that had passed every automatic check. Three causes, a
 - **One line spread over two or three picture cuts was cut into two or three sounds.** Same recording back to back = ONE unbroken sound under several pictures (`JOIN`, `"mute"`).
 
 **The gate:** re-transcribing the render as a whole hides this, because the transcriber guesses the missing half of a word. Compare word by word, per shot, against the ORIGINAL recording (`wordcheck`), and look at every difference before sending.
+
+- **A soft answer needs its own loudness.** One gain per shot left quiet replies 10-25 dB under a loud question in the same shot. Level per caption LINE (`"lines"` on the beat's audio in `assemble.py`), and pick the microphone nearest the speaker: compare all cameras on the same words first.
+- **Overlay titles are captions too.** An end title sat on a face in a group shot because only spoken captions were checked against faces. Look at every title, counter and note at full size, on the moving shot as well as the photo.
