@@ -6322,3 +6322,14 @@ Tal on Sivan V5: *"I like it. Do the same for the Holocaust video."* The approve
 - **Word times measured on shifted sound are wrong too.** Re-check every in and out point and caption start after the fix: three word tails were clipped.
 - **A line nobody can make out twice gets no caption.** "I'm 26" came back as four different sentences, so it went.
 - **Never `import` a project's build script to inspect it:** Zion's calls `main()` on load and started rebuilding over its working copy. Parse it and drop the call, or read the file.
+
+## 300. "It doesn't really tell this full story" (Holocaust survivor V1 -> V2, 2026-12-25)
+Tal on V1: starts on "I'll ask you some questions"; one angle; "Why did you blur the thing on the bottom?"; captions "need to be fixed ... in the middle".
+- **Open on the strongest thing HE says, not on the interviewer's set-up.** "When I was five or six I was kidnapped" is second 0. The walk-in comes later, as a breather. (Sivan's walk-in opening is the exception, for a surprise visit.)
+- **Transcribe EVERY clip in full before choosing.** V1 used the lines around the ones already known and missed the heart of the story: "I was the only Jew among 1,500 children, I got beaten and cursed because I'm Jewish", 60 seconds further in the same clip, plus the two people who turned his flowers down.
+- **One interview angle is not one angle.** Cut in on each new thought (wide, tight, tighter) and lay another picture of the same person over the running voice (the silhouettes from behind).
+- **Carry the viewer across a jump with a bridge line on screen:** "So then this happened…", "And then he did this…", "Wait for it…". Do not explain the trick beforehand (what the flowers are for), show it.
+- **Show the noes before the yes**, both for him and for Emily. Without them the giving has no stakes.
+- **Hide private writing by framing it out, never by a blur he can see.**
+- **Captions: one line, white, one fixed height for the whole film** (`capY` .62, `capLook` clean, 74 px, 28 characters at most). Move the framing when a face is in the way, not the caption. Gold is only for the bridge lines. His picture: `assets/references/caption-one-line-middle-2026-12-25/`.
+- A place name in a story can get its flag, and an arrow with a sound to the next flag. No map.
