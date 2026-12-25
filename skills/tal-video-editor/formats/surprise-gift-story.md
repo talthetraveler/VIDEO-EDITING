@@ -29,3 +29,18 @@ Arial Narrow Bold, sentence case (`"capLook": "md"` in `assemble.py`), yellow fo
 
 **Sensitive:** hospital photos only when the family gave them; no phone numbers, no remarks about absent relatives, no amounts
 nobody asked to publish. Never fake the host's voice: show the line as text until the recording arrives.
+
+## Settled on the Montana gift reel (Tal's notes on versions 1-4, 2026-12-25; version 5 not approved yet)
+Copy these to any film in this style. They win over the measurements above.
+- **Opening:** 2-3 short shots with the hook as text ("I saw ... so I wanted to surprise them ... but then he told me this..."), then
+  straight into the hardest line. No "I'm X" introductions. No working labels on screen.
+- **Order:** hardship first, then how they cope, then one light moment, then the gift. The question is heard before every answer.
+  An echoed question ("Good thoughts?") is a repeat: cut it.
+- **Captions:** sentence case, white, yellow for the hook and from the reveal on, middle of the frame, never on a face. They do NOT move:
+  no pop, no fade, line breaks fixed in advance, off one frame before the cut, never held over the next person's shot.
+- **Sound:** cut in the quiet next to a word, measured on the original recording, never inside a word. Lift soft replies before cleaning.
+  A quiet bed of the place's own sound runs under everything, so the background never drops to nothing between lines.
+- **Music:** never stops; low under talking, up on the reveal and the hug. **Photos** snap in above the speaker while they keep talking.
+- **Reactions:** keep only the best ones, short. A weak reaction is cut, not stretched.
+- **Length:** 2:15-2:40. **Ending:** one full picture with one line of text and "Link in bio" (only if there is a link).
+- This film has no logo and no gold outro because Tal asked for that HERE. Other films keep the house rule unless he says so.

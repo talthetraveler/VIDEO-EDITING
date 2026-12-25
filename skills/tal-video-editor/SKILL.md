@@ -215,6 +215,10 @@ Use `curves` (it holds the endpoints); `eq=contrast` lifts blacks.
   "deepfilter"` brings the old engine back. Never past 18. No heavy EQ. The 70
   Hz highpass and floor expander still run only with `"audioCleanup": true`.
 - Ambient location sound low enough to keep realism without masking speech.
+- **MUSIC CHANGES WITH THE STORY (Tal, 2026-12-25: "make this a rule for our edits").** An emotional story is not one song on a
+  loop: soft opening -> sad piano on the hard part -> hope -> build-up -> big happy lift on the best moment -> quiet close-up ->
+  happy end. Crossfaded, never silent, low under talking. Songs, start points and the full recipe: `formats/surprise-gift-story.md`.
+  Commercial songs: say so with the preview (a YouTube Short over 1 minute with a music claim is blocked).
 - Music supports the arc, stays below dialogue, rises on movement, reactions,
   the payoff. **Tal, 2026-09-24: "you don't need to add music."** Deliver
   without it; do not caveat every cut for its absence.

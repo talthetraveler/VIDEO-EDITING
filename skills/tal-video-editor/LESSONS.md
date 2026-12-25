@@ -6269,3 +6269,22 @@ Tal's correction on a cut that had passed every automatic check. Three causes, a
 - **A line under about 0.9 s is a flash.** Join it to its neighbour as one two-row line ("so we have to figure out / where else to go"), never split a short sentence in two.
 - **An echoed question is a repeat.** "You've been living with family?" right before "Who have you been living with?" read as a mistake. Keep one question and its answer.
 - **Length: the emotional gift reel is 2:30 to 2:40**, not 3:20. First to go: the second example of a point already made, gift hand-over talk ("this one's for you"), and the second half of a long goodbye.
+
+### 295. "I don't like the intro, should zoom in or something, not that weird transition" (2026-12-25, Sivan V3)
+
+- **No whip pan as the first thing on screen.** V3 opened on a 9-frame sideways smear; he called it a weird transition even after its technical defects were fixed. Passing the QA gate does not make an effect a good idea.
+- **Open on a smooth slow zoom in on the person** with the short text hook over it, then cut straight to the strongest line. Clean hard cuts after that.
+
+## 2026-12-25 - Christmas songwriters carousel: a headline must make sense read alone
+Tal, on slide 7 ("Rudolph is a misfit who gets shut out"): *"That doesn't really make sense. Fix this up a bit."* The line named two
+abstract ideas and no event, and the drawing behind it was cropped so tight that the reindeer was hard to read.
+**Rule:** a carousel headline says what happened in plain words ("Rudolph was laughed at for being different") and works without the
+small kicker above it ("wrote this classic" / "three of the biggest" did not). A drawing or artwork is shown whole; fill the rest
+of the slide with its own paper colour instead of cropping it. Spec: `system/projects/carousels/jews-who-wrote-christmas/spec.json`.
+Same day, his cover idea: *"say these ... were written by these three Jews. And then maybe put pictures of them, swipe to hear their
+story ... that way it'll want people to swipe."* **Rule:** when a carousel is about several people, the cover shows their faces side by
+side with what each one is known for, promises the stories ("Swipe to hear their stories"), and the slides tell each person's life,
+not a list of credits. `make-accords-carousel.py` now takes `"labels"` (tags across the faces), `"labels_y"` and `"readmore"`.
+Then, on the 9-slide version: *"It should be the first picture and explaining his story ... 3 slides about them. He put his name, Johnny.
+He didn't celebrate Christmas."* **Rule:** one slide per person, with the person's NAME in the headline next to the most surprising
+fact about them. Three people = cover + 3 + closer, five slides, not nine.
