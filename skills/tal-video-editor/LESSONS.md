@@ -6253,3 +6253,10 @@ Tal's correction on a cut that had passed every automatic check. Three causes, a
 
 - **A soft answer needs its own loudness.** One gain per shot left quiet replies 10-25 dB under a loud question in the same shot. Level per caption LINE (`"lines"` on the beat's audio in `assemble.py`), and pick the microphone nearest the speaker: compare all cameras on the same words first.
 - **Overlay titles are captions too.** An end title sat on a face in a group shot because only spoken captions were checked against faces. Look at every title, counter and note at full size, on the moving shot as well as the photo.
+
+### 293. "You can't just say 'my faith', you gotta ask him" (2026-12-25, second round on the surprise-gift reel)
+
+- **An answer never appears without its question.** The host's question must be HEARD before every answer; the viewer was not there. Before sending, read the captions top to bottom as a script: each answer needs the question that asked it.
+- **Hardship first, then how they cope.** Order he asked for: no home of their own -> it is tough -> how do you stay positive -> faith -> then the surprise. A fun detour (a child rapping) in the middle of the sad part breaks the story: leave it out.
+- **A silent shot reads as "too much space".** A person just sitting there over music for 2 s was flagged, even with a photo on screen. Put the photo over the next question instead, so somebody is always talking. (He meant TIME, not the gap in the frame: ask what kind of space before re-framing.)
+- **Never two questions that ask the same thing.** "What did you want for Christmas?" and "what would you want?" back to back: keep one, then each child's short answer in turn, with both presents named so the reveal pays off both.
