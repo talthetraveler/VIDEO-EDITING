@@ -6333,3 +6333,13 @@ Tal on V1: starts on "I'll ask you some questions"; one angle; "Why did you blur
 - **Hide private writing by framing it out, never by a blur he can see.**
 - **Captions: one line, white, one fixed height for the whole film** (`capY` .62, `capLook` clean, 74 px, 28 characters at most). Move the framing when a face is in the way, not the caption. Gold is only for the bridge lines. His picture: `assets/references/caption-one-line-middle-2026-12-25/`.
 - A place name in a story can get its flag, and an arrow with a sound to the next flag. No map.
+
+## 301. "I don't need the other angle" and "super overexposed" (Holocaust survivor V2 -> V3, 2026-12-26)
+Tal on V2: "Let's just have parts of him speaking ... we don't need any B-roll"; "it needs to lead casually into the conversation"; "I feel like there's more of the conversation with that one"; "the videos look super overexposed".
+- **When someone tells their own pain, stay on their face.** No silhouettes or cutaways over the voice, even of the same person (this corrects the cutaway line in lesson 300). Change the size of the shot, not the picture.
+- **Open on the worst thing that happened to him** ("I was the only Jew among 1,500 children ... beaten because I'm Jewish"), then how he got there.
+- **Cut the interviewer's question when the answer stands alone** ("What's the saddest thing", "What's the hardest thing"), and skip info text the viewer will hear anyway ("He is 91. He survived the Holocaust").
+- **A big question needs its lead-in.** "Did you go through the Holocaust?" came from nowhere; in the footage her father's death leads to it. Find what was said in the 15 seconds before.
+- **Listen past the thank-you with a stranger too.** The one who said yes had lost an uncle the day before; that is why the hug and "some angels, they send you to me" matter.
+- **HDR beach footage: `tonemapping=bt.2390` clipped 10-39% of the picture to white.** `hable` keeps it to 2-5%; then a small gamma lift for faces in the shade. Count the pixels at 250+ on a sunny shot before building.
+- Review pictures at 62% of the working size: the preview is shrunk anyway. Full size only after the yes.
