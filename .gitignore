@@ -270,3 +270,10 @@ system/library/thumbs/
 # rebuilt by: python system/library/build.py
 system/library/library.json
 system/projects/ai-story-kit/FRAMEIO-NOTES-*.md
+
+# Other people's example files with made-up keys: they trip the pre-push check, so they stay on the laptop (2026-12-26)
+skills/toolbox/aaron-marketing-skills/tests/test_control_artifact.py
+skills/toolbox/ai-virality-predictor/frontend/.env.example
+skills/toolbox/instagram-skills/.codex-marketplace/instagram-skills/.env.example
+skills/toolbox/instagram-skills/.env.example
+skills/toolbox/social-media-skills/skills/ai-image-editing/SKILL.md
