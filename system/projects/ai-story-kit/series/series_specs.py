@@ -49,7 +49,7 @@ def jewish():
     for t,e,sh,c,n,at,ref,z in ((0,1.63,"UGA",Y,"Uganda",[32.4,1.5],.65,150),(1.63,2.74,"IND",O,"India",[79.5,22],2.25,165),(2.74,5.05,"IDN",R,"Indonesia",[117,-1.5],3.7,140)): s.fill(t,e,sh,c,"grow",.45); s.label(t,e,n,at,ref,c,z)
     s.c(5.05,[74,16],104,0,cut=True); s.c(10.2,[76,16],112,-2,5.0)
     for i,(sh,c,at) in enumerate((("UGA",Y,UG),("IND",O,IN),("IDN",R,[113.9,0]))): s.fill(5.3+i*.15,10.55,sh,c,"flash",.3); s.e(type="icon",name="magen",t=5.9+i*.18,end=10.55,at=at,glow="#4EA8FF",ref=5.1)
-    s.two(6.6,10.4,"Jewish Communities","Around the World","#FFD21E",100,112)
+    s.two(6.6,10.4,"Jewish Communities","Around the World","#FFD21E",100,112); s.el[-1]["outro"]="scatter"   # the zoom-out landed on the letter C, which looks like a crescent
     s.chap(1,10.57,26.8,"#E0A800"); s.fill(10.8,26.8,"UGA",Y); s.c(11.4,UG,14,-3,.9); s.c(14.6,[33.2,1.3],10,3,1.2); s.c(19.4,UG,13,-2,1.2); s.c(23.6,[33.4,1.2],10,2,1.6)
     s.title(11.02,12.1,"Uganda","#FFD21E"); s.strip(12.32,14.1,"1919",150); s.strip(14.16,15.95,"SEMEI KAKUNGULU",88); s.emo(15.5,17.85,"📖",270,[32.5,.4],14.6); s.e(type="icon",name="magen",t=17.05,end=19.1,at=[33.9,2.3],glow="#4EA8FF",ref=14.6)
     s.strip(20.0,21.45,"ABOUT 2,000 JEWS",92); s.pins(20.2,21.45,[[34.18,1.08],[34.0,1.2],[34.05,.9],[33.8,1.05]],19.4); s.emo(21.95,26.75,"☕",250,[32.6,-.75],23.6)
