@@ -1,0 +1,952 @@
+{
+ "words": "words.json",
+ "vo": "vo.wav",
+ "music": "bed.wav",
+ "music_db": -7.8,
+ "dur": 54.4,
+ "looks": [
+  [
+   0,
+   "dark"
+  ],
+  [
+   5.05,
+   "sat"
+  ],
+  [
+   48.75,
+   "dark"
+  ]
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "w": 3,
+   "rot": 3
+  },
+  {
+   "t": 0.65,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "w": 15,
+   "rot": 0,
+   "dur": 0.62
+  },
+  {
+   "t": 1.63,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "w": 10,
+   "rot": -3,
+   "cut": true
+  },
+  {
+   "t": 2.25,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "w": 46,
+   "rot": 0,
+   "dur": 0.6
+  },
+  {
+   "t": 2.74,
+   "at": [
+    118,
+    -2.2
+   ],
+   "w": 14,
+   "rot": 3,
+   "cut": true
+  },
+  {
+   "t": 3.7,
+   "at": [
+    118,
+    -2.2
+   ],
+   "w": 54,
+   "rot": 0,
+   "dur": 0.8
+  },
+  {
+   "t": 5.05,
+   "at": [
+    74,
+    16
+   ],
+   "w": 104,
+   "rot": 0,
+   "cut": true
+  },
+  {
+   "t": 10.2,
+   "at": [
+    76,
+    16
+   ],
+   "w": 112,
+   "rot": -2,
+   "dur": 5.0
+  },
+  {
+   "t": 11.4,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "w": 14,
+   "rot": -3,
+   "dur": 0.9
+  },
+  {
+   "t": 14.6,
+   "at": [
+    33.2,
+    1.3
+   ],
+   "w": 10,
+   "rot": 3,
+   "dur": 1.2
+  },
+  {
+   "t": 19.4,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "w": 13,
+   "rot": -2,
+   "dur": 1.2
+  },
+  {
+   "t": 23.6,
+   "at": [
+    33.4,
+    1.2
+   ],
+   "w": 10,
+   "rot": 2,
+   "dur": 1.6
+  },
+  {
+   "t": 27.7,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "w": 40,
+   "rot": -3,
+   "dur": 0.95
+  },
+  {
+   "t": 30.0,
+   "at": [
+    73.2,
+    18.3
+   ],
+   "w": 13,
+   "rot": 3,
+   "dur": 1.5
+  },
+  {
+   "t": 35.6,
+   "at": [
+    75.5,
+    19.5
+   ],
+   "w": 24,
+   "rot": -2,
+   "dur": 1.4
+  },
+  {
+   "t": 38.6,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "w": 38,
+   "rot": 1,
+   "dur": 2.0
+  },
+  {
+   "t": 40.1,
+   "at": [
+    118,
+    -2.2
+   ],
+   "w": 50,
+   "rot": -3,
+   "dur": 0.95
+  },
+  {
+   "t": 44.6,
+   "at": [
+    121.3,
+    -1.8
+   ],
+   "w": 17,
+   "rot": 3,
+   "dur": 1.4
+  },
+  {
+   "t": 48.2,
+   "at": [
+    123.2,
+    0
+   ],
+   "w": 12,
+   "rot": -2,
+   "dur": 3.0
+  },
+  {
+   "t": 48.75,
+   "at": [
+    74,
+    16
+   ],
+   "w": 96,
+   "rot": 0,
+   "cut": true
+  },
+  {
+   "t": 53.8,
+   "at": [
+    76,
+    16
+   ],
+   "w": 112,
+   "rot": 2,
+   "dur": 5.0
+  }
+ ],
+ "elements": [
+  {
+   "type": "fill",
+   "t": 0,
+   "end": 1.63,
+   "shape": "UGA",
+   "color": "#F9E43D",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 0,
+   "end": 1.63,
+   "text": "Uganda",
+   "font": "label",
+   "size": 150,
+   "glow": "#F9E43D",
+   "at": [
+    32.4,
+    1.5
+   ],
+   "ref": 0.65,
+   "map_wipe": true,
+   "rot": -3,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": 1.63,
+   "end": 2.74,
+   "shape": "IND",
+   "color": "#E07A00",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 1.63,
+   "end": 2.74,
+   "text": "India",
+   "font": "label",
+   "size": 165,
+   "glow": "#E07A00",
+   "at": [
+    79.5,
+    22
+   ],
+   "ref": 2.25,
+   "map_wipe": true,
+   "rot": -3,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": 2.74,
+   "end": 5.05,
+   "shape": "IDN",
+   "color": "#CC0003",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 2.74,
+   "end": 5.05,
+   "text": "Indonesia",
+   "font": "label",
+   "size": 140,
+   "glow": "#CC0003",
+   "at": [
+    117,
+    -1.5
+   ],
+   "ref": 3.7,
+   "map_wipe": true,
+   "rot": -3,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": 5.3,
+   "end": 10.55,
+   "shape": "UGA",
+   "color": "#F9E43D",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 5.9,
+   "end": 10.55,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "glow": "#4EA8FF",
+   "ref": 5.1
+  },
+  {
+   "type": "fill",
+   "t": 5.45,
+   "end": 10.55,
+   "shape": "IND",
+   "color": "#E07A00",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 6.08,
+   "end": 10.55,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "glow": "#4EA8FF",
+   "ref": 5.1
+  },
+  {
+   "type": "fill",
+   "t": 5.6,
+   "end": 10.55,
+   "shape": "IDN",
+   "color": "#CC0003",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 6.260000000000001,
+   "end": 10.55,
+   "at": [
+    113.9,
+    0
+   ],
+   "glow": "#4EA8FF",
+   "ref": 5.1
+  },
+  {
+   "type": "text",
+   "t": 6.6,
+   "end": 10.4,
+   "lines": [
+    {
+     "text": "Jewish Communities",
+     "size": 100
+    },
+    {
+     "text": "Around the World",
+     "size": 112,
+     "glow": "#FFD21E"
+    }
+   ],
+   "xy": [
+    0.5,
+    0.27
+   ],
+   "rot": -4,
+   "in": "land",
+   "outro": "scatter"
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "t": 10.57,
+   "end": 26.8,
+   "color": "#E0A800"
+  },
+  {
+   "type": "fill",
+   "t": 10.8,
+   "end": 26.8,
+   "shape": "UGA",
+   "color": "#F9E43D",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 11.02,
+   "end": 12.1,
+   "text": "Uganda",
+   "size": 180,
+   "glow": "#FFD21E",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "strip",
+   "t": 12.32,
+   "end": 14.1,
+   "text": "1919",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 150
+  },
+  {
+   "type": "strip",
+   "t": 14.16,
+   "end": 15.95,
+   "text": "SEMEI KAKUNGULU",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 88
+  },
+  {
+   "type": "cutout",
+   "t": 15.5,
+   "end": 17.85,
+   "image": "e_1f4d6.png",
+   "h": 270,
+   "at": [
+    32.5,
+    0.4
+   ],
+   "ref": 14.6
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 17.05,
+   "end": 19.1,
+   "at": [
+    33.9,
+    2.3
+   ],
+   "glow": "#4EA8FF",
+   "ref": 14.6
+  },
+  {
+   "type": "strip",
+   "t": 20.0,
+   "end": 21.45,
+   "text": "ABOUT 2,000 JEWS",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 92
+  },
+  {
+   "type": "pins",
+   "t": 20.2,
+   "end": 21.45,
+   "at": [
+    [
+     34.18,
+     1.08
+    ],
+    [
+     34.0,
+     1.2
+    ],
+    [
+     34.05,
+     0.9
+    ],
+    [
+     33.8,
+     1.05
+    ]
+   ],
+   "size": 76,
+   "ref": 19.4
+  },
+  {
+   "type": "cutout",
+   "t": 21.95,
+   "end": 26.75,
+   "image": "e_2615.png",
+   "h": 250,
+   "at": [
+    32.6,
+    -0.75
+   ],
+   "ref": 23.6
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 22.7,
+   "end": 26.75,
+   "at": [
+    30.9,
+    2.9
+   ],
+   "glow": "#4EA8FF",
+   "ref": 23.6
+  },
+  {
+   "type": "icon",
+   "name": "crescent",
+   "t": 23.05,
+   "end": 26.75,
+   "at": [
+    32.9,
+    3.0
+   ],
+   "glow": "#4EA8FF",
+   "ref": 23.6
+  },
+  {
+   "type": "icon",
+   "name": "cross",
+   "t": 23.55,
+   "end": 26.75,
+   "at": [
+    34.6,
+    2.8
+   ],
+   "glow": "#4EA8FF",
+   "ref": 23.6
+  },
+  {
+   "type": "strip",
+   "t": 25.4,
+   "end": 26.75,
+   "text": "DELICIOUS PEACE",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 92
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "t": 26.82,
+   "end": 39.15,
+   "color": "#D06A00"
+  },
+  {
+   "type": "fill",
+   "t": 27.0,
+   "end": 39.15,
+   "shape": "IND",
+   "color": "#E07A00",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 27.28,
+   "end": 28.15,
+   "text": "India",
+   "size": 180,
+   "glow": "#FF9A2E",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "cutout",
+   "t": 29.0,
+   "end": 31.3,
+   "image": "e_26f5.png",
+   "h": 250,
+   "at": [
+    70.6,
+    18.6
+   ],
+   "ref": 30.0
+  },
+  {
+   "type": "pins",
+   "t": 29.7,
+   "end": 34.05,
+   "at": [
+    [
+     72.88,
+     19.08
+    ]
+   ],
+   "size": 84,
+   "ref": 30.0
+  },
+  {
+   "type": "strip",
+   "t": 29.7,
+   "end": 31.4,
+   "text": "NEAR MUMBAI",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 104
+  },
+  {
+   "type": "strip",
+   "t": 31.65,
+   "end": 34.0,
+   "text": "7 MEN + 7 WOMEN",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 92
+  },
+  {
+   "type": "arrow",
+   "t": 32.9,
+   "end": 34.1,
+   "path": [
+    [
+     69.6,
+     17.3
+    ],
+    [
+     71.2,
+     17.8
+    ],
+    [
+     72.7,
+     18.55
+    ]
+   ],
+   "ref": 30.0,
+   "style": "dash",
+   "color": "#0B5EC1",
+   "px": [
+    12,
+    30
+   ],
+   "head": 84,
+   "dur": 0.8
+  },
+  {
+   "type": "strip",
+   "t": 34.72,
+   "end": 36.0,
+   "text": "BENE ISRAEL",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 112
+  },
+  {
+   "type": "strip",
+   "t": 36.4,
+   "end": 39.05,
+   "text": "ABOUT 5,000 JEWS",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 92
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "t": 39.22,
+   "end": 48.7,
+   "color": "#C2181C"
+  },
+  {
+   "type": "fill",
+   "t": 39.4,
+   "end": 48.7,
+   "shape": "IDN",
+   "color": "#CC0003",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": 39.8,
+   "end": 41.0,
+   "text": "Indonesia",
+   "size": 160,
+   "glow": "#FF4A4A",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "strip",
+   "t": 41.4,
+   "end": 43.4,
+   "text": "200+ MILLION MUSLIMS",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 72
+  },
+  {
+   "type": "strip",
+   "t": 44.25,
+   "end": 46.6,
+   "text": "SULAWESI",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 120
+  },
+  {
+   "type": "pins",
+   "t": 44.9,
+   "end": 48.6,
+   "at": [
+    [
+     124.91,
+     1.3
+    ]
+   ],
+   "size": 84,
+   "ref": 48.2
+  },
+  {
+   "type": "cutout",
+   "t": 45.8,
+   "end": 48.6,
+   "image": "e_1f54d.png",
+   "h": 250,
+   "at": [
+    123.0,
+    -0.9
+   ],
+   "ref": 48.2
+  },
+  {
+   "type": "strip",
+   "t": 47.55,
+   "end": 48.62,
+   "text": "GATE OF HEAVEN",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 96
+  },
+  {
+   "type": "fill",
+   "t": 48.75,
+   "end": 60,
+   "shape": "UGA",
+   "color": "#F9E43D",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 49.0,
+   "end": 51.1,
+   "at": [
+    32.4,
+    1.3
+   ],
+   "glow": "#4EA8FF",
+   "ref": 48.8
+  },
+  {
+   "type": "fill",
+   "t": 48.89,
+   "end": 60,
+   "shape": "IND",
+   "color": "#E07A00",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 49.14,
+   "end": 51.1,
+   "at": [
+    79.5,
+    21.5
+   ],
+   "glow": "#4EA8FF",
+   "ref": 48.8
+  },
+  {
+   "type": "fill",
+   "t": 49.03,
+   "end": 60,
+   "shape": "IDN",
+   "color": "#CC0003",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "icon",
+   "name": "magen",
+   "t": 49.28,
+   "end": 51.1,
+   "at": [
+    113.9,
+    0
+   ],
+   "glow": "#4EA8FF",
+   "ref": 48.8
+  },
+  {
+   "type": "text",
+   "t": 49.75,
+   "end": 51.15,
+   "lines": [
+    {
+     "text": "One big",
+     "size": 110
+    },
+    {
+     "text": "family",
+     "size": 170,
+     "glow": "#FFD21E"
+    }
+   ],
+   "xy": [
+    0.5,
+    0.27
+   ],
+   "rot": -4,
+   "in": "land",
+   "outro": "cut"
+  },
+  {
+   "type": "text",
+   "t": 51.25,
+   "end": 52.5,
+   "lines": [
+    {
+     "text": "Where",
+     "size": 120
+    },
+    {
+     "text": "next?",
+     "size": 170,
+     "glow": "#FFD21E"
+    }
+   ],
+   "xy": [
+    0.5,
+    0.27
+   ],
+   "rot": -4,
+   "in": "land",
+   "outro": "cut"
+  }
+ ],
+ "captions": [
+  "There are Jews in Uganda",
+  "In India",
+  "And on an island in Indonesia",
+  "Welcome to our new series",
+  "where we discover",
+  "Jewish communities",
+  "in the most unexpected",
+  "places around the world",
+  "First",
+  "Uganda",
+  "In nineteen nineteen",
+  "a local leader",
+  "named Semei Kakungulu",
+  "read the Bible",
+  "and decided",
+  "to live as a Jew",
+  "His people followed him",
+  "Today",
+  "there are about two thousand",
+  "And they grow coffee together",
+  "with their Muslim and",
+  "Christian neighbors",
+  "They call it Delicious Peace",
+  "Second",
+  "India",
+  "The story says a ship",
+  "sank near Mumbai",
+  "many centuries ago",
+  "Seven men and seven women",
+  "made it to the beach",
+  "They became the Bene Israel",
+  "And about five thousand Jews",
+  "still live in India today",
+  "Third",
+  "Indonesia",
+  "More than two hundred million",
+  "Muslims live here",
+  "And on the island of Sulawesi",
+  "there is one small synagogue",
+  "Its name means",
+  "Gate of Heaven",
+  "Three countries",
+  "One big family",
+  "Where should we go next",
+  "Follow for more stories"
+ ]
+}

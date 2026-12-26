@@ -2,6 +2,8 @@
 
 Videos in. Videos out.
 
+**New here, or not Tal? Read [START-HERE.md](START-HERE.md) first.** Finished examples: [system/social-accords](system/social-accords/README.md).
+
 **New PC or new AI? Start with [SETUP.md](SETUP.md): every account, key, program, package and repo needed, plus the first-run steps.**
 
 ```

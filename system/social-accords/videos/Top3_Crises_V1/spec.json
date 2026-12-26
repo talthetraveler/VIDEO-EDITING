@@ -1,0 +1,1269 @@
+{
+ "words": "words.json",
+ "vo": "vo.wav",
+ "music": "bed.wav",
+ "music_db": -7.8,
+ "dur": 56.9,
+ "looks": [
+  [
+   0,
+   "dark"
+  ],
+  [
+   2.5,
+   "sat"
+  ],
+  [
+   "@Three-0.1",
+   "dark"
+  ]
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 5,
+   "rot": 3
+  },
+  {
+   "t": 0.62,
+   "dur": 0.62,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 30,
+   "rot": 0
+  },
+  {
+   "t": "@Congo-0.05",
+   "cut": true,
+   "at": [
+    23.6,
+    -2.9
+   ],
+   "w": 5,
+   "rot": -3
+  },
+  {
+   "t": 1.45,
+   "dur": 0.6,
+   "at": [
+    23.6,
+    -2.9
+   ],
+   "w": 34,
+   "rot": 0
+  },
+  {
+   "t": "@Yemen-0.05",
+   "cut": true,
+   "at": [
+    47.6,
+    15.7
+   ],
+   "w": 3.4,
+   "rot": 4
+  },
+  {
+   "t": 2.15,
+   "dur": 0.6,
+   "at": [
+    47.6,
+    15.7
+   ],
+   "w": 22,
+   "rot": 0
+  },
+  {
+   "t": 2.5,
+   "cut": true,
+   "at": [
+    33,
+    8
+   ],
+   "w": 40,
+   "rot": 0
+  },
+  {
+   "t": 4.9,
+   "dur": 2.3,
+   "at": [
+    33,
+    7
+   ],
+   "w": 62,
+   "rot": -3
+  },
+  {
+   "t": 8.6,
+   "dur": 2.6,
+   "at": [
+    34,
+    6
+   ],
+   "w": 52,
+   "rot": 2
+  },
+  {
+   "t": 9.5,
+   "dur": 0.85,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 27,
+   "rot": -2
+  },
+  {
+   "t": 12.2,
+   "dur": 1.2,
+   "at": [
+    31.5,
+    15.4
+   ],
+   "w": 20,
+   "rot": 3
+  },
+  {
+   "t": 14.9,
+   "dur": 1.0,
+   "at": [
+    30,
+    15
+   ],
+   "w": 36,
+   "rot": -3
+  },
+  {
+   "t": 18.2,
+   "dur": 1.1,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 26,
+   "rot": 2
+  },
+  {
+   "t": 20.6,
+   "dur": 1.1,
+   "at": [
+    28,
+    12
+   ],
+   "w": 60,
+   "rot": -2
+  },
+  {
+   "t": 23.0,
+   "dur": 1.0,
+   "at": [
+    31.0,
+    15.6
+   ],
+   "w": 22,
+   "rot": 3
+  },
+  {
+   "t": 27.0,
+   "dur": 1.6,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 25,
+   "rot": -2
+  },
+  {
+   "t": 29.4,
+   "dur": 1.2,
+   "at": [
+    30.2,
+    16.0
+   ],
+   "w": 29,
+   "rot": 1
+  },
+  {
+   "t": 30.4,
+   "dur": 0.95,
+   "at": [
+    23.6,
+    -2.9
+   ],
+   "w": 32,
+   "rot": -3
+  },
+  {
+   "t": 32.2,
+   "dur": 1.1,
+   "at": [
+    27.5,
+    -1.5
+   ],
+   "w": 16,
+   "rot": 3
+  },
+  {
+   "t": 34.9,
+   "dur": 1.2,
+   "at": [
+    25,
+    -2
+   ],
+   "w": 26,
+   "rot": -2
+  },
+  {
+   "t": 37.0,
+   "dur": 1.2,
+   "at": [
+    23.6,
+    -2.9
+   ],
+   "w": 34,
+   "rot": 2
+  },
+  {
+   "t": 39.1,
+   "dur": 0.95,
+   "at": [
+    47.6,
+    15.7
+   ],
+   "w": 17,
+   "rot": -3
+  },
+  {
+   "t": 41.9,
+   "dur": 1.3,
+   "at": [
+    47,
+    15.4
+   ],
+   "w": 13.5,
+   "rot": 3
+  },
+  {
+   "t": 45.2,
+   "dur": 1.2,
+   "at": [
+    47.6,
+    15.7
+   ],
+   "w": 20,
+   "rot": -2
+  },
+  {
+   "t": "@Three-0.1",
+   "cut": true,
+   "at": [
+    33,
+    8
+   ],
+   "w": 46,
+   "rot": 0
+  },
+  {
+   "t": 49.0,
+   "dur": 2.0,
+   "at": [
+    33,
+    7
+   ],
+   "w": 60,
+   "rot": -3
+  },
+  {
+   "t": 52.4,
+   "dur": 2.6,
+   "at": [
+    33,
+    7
+   ],
+   "w": 66,
+   "rot": 2
+  },
+  {
+   "t": 56.4,
+   "dur": 3.2,
+   "at": [
+    33,
+    7
+   ],
+   "w": 52,
+   "rot": -2
+  }
+ ],
+ "elements": [
+  {
+   "type": "fill",
+   "t": 0,
+   "end": "@Congo-0.05",
+   "shape": "SDN",
+   "color": "#F9E43D",
+   "style": "flat",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8,
+   "out": 0.01
+  },
+  {
+   "type": "text",
+   "t": 0,
+   "end": "@Congo-0.05",
+   "text": "Sudan",
+   "font": "label",
+   "size": 170,
+   "glow": "#F9E43D",
+   "at": [
+    30.2,
+    16.8
+   ],
+   "ref": 0.62,
+   "map_wipe": true,
+   "rot": -3,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": "@Congo-0.05",
+   "end": "@Yemen-0.05",
+   "shape": "COD",
+   "color": "#CC0003",
+   "style": "flat",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8,
+   "out": 0.01
+  },
+  {
+   "type": "text",
+   "t": "@Congo-0.05",
+   "end": "@Yemen-0.05",
+   "text": "Congo",
+   "font": "label",
+   "size": 170,
+   "glow": "#CC0003",
+   "at": [
+    23.6,
+    -2.2
+   ],
+   "ref": 1.45,
+   "map_wipe": true,
+   "rot": -5,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": "@Yemen-0.05",
+   "end": 2.5,
+   "shape": "YEM",
+   "color": "#1E90FF",
+   "style": "flat",
+   "in": "grow",
+   "dur": 0.45,
+   "glow": 8,
+   "out": 0.01
+  },
+  {
+   "type": "text",
+   "t": "@Yemen-0.05",
+   "end": 2.5,
+   "text": "Yemen",
+   "font": "label",
+   "size": 165,
+   "glow": "#1E90FF",
+   "at": [
+    47.6,
+    16.4
+   ],
+   "ref": 2.15,
+   "map_wipe": true,
+   "rot": -3,
+   "outro": "cut"
+  },
+  {
+   "type": "fill",
+   "t": 2.5,
+   "end": "@First-0.05",
+   "shape": "SDN",
+   "color": "#F9E43D",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 7
+  },
+  {
+   "type": "fill",
+   "t": 2.5,
+   "end": "@First-0.05",
+   "shape": "COD",
+   "color": "#CC0003",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 7
+  },
+  {
+   "type": "fill",
+   "t": 2.5,
+   "end": "@First-0.05",
+   "shape": "YEM",
+   "color": "#0B5EC1",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 7
+  },
+  {
+   "type": "strip",
+   "t": 2.62,
+   "end": "@Nearly-0.15",
+   "text": "BY PEOPLE IN NEED",
+   "xy": [
+    0.5,
+    0.2
+   ],
+   "size": 74
+  },
+  {
+   "type": "text",
+   "t": "@Nearly-0.1",
+   "end": "@So-0.1",
+   "lines": [
+    {
+     "text": "Nearly",
+     "size": 110
+    },
+    {
+     "text": "80 Million",
+     "size": 165,
+     "glow": "#FF1E46"
+    }
+   ],
+   "xy": [
+    0.5,
+    0.28
+   ],
+   "in": "land",
+   "outro": "fly",
+   "rot": -4
+  },
+  {
+   "type": "text",
+   "t": "@nobody-0.35",
+   "end": "@First-0.1",
+   "text": "“Nobody”",
+   "size": 165,
+   "glow": "#FFD21E",
+   "quote_color": "#FFF000",
+   "xy": [
+    0.5,
+    0.26
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "t": "@First-0.08",
+   "end": "@Second-0.12",
+   "color": "#E0A800"
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "t": "@Second-0.08",
+   "end": "@Third-0.12",
+   "color": "#C2181C"
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "t": "@Third-0.08",
+   "end": "@Three-0.12",
+   "color": "#1478BE"
+  },
+  {
+   "type": "fill",
+   "t": "@First+0.1",
+   "end": "@Second-0.1",
+   "shape": "SDN",
+   "color": "#F9E43D",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 9
+  },
+  {
+   "type": "fill",
+   "t": "@Second+0.1",
+   "end": "@Third-0.1",
+   "shape": "COD",
+   "color": "#CC0003",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 9
+  },
+  {
+   "type": "fill",
+   "t": "@Third+0.1",
+   "end": "@Three-0.12",
+   "shape": "YEM",
+   "color": "#0B5EC1",
+   "in": "rough",
+   "dur": 0.55,
+   "glow": 9
+  },
+  {
+   "type": "text",
+   "t": "@Sudan#2-0.04",
+   "end": "@In-0.05",
+   "text": "Sudan",
+   "size": 190,
+   "glow": "#FFD21E",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "text",
+   "t": "@Congo#2-0.04",
+   "end": 30.93,
+   "text": "Congo",
+   "size": 190,
+   "glow": "#FF3A3A",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "text",
+   "t": "@Yemen#2-0.04",
+   "end": 39.66,
+   "text": "Yemen",
+   "size": 190,
+   "glow": "#28A0FF",
+   "xy": [
+    0.5,
+    0.255
+   ],
+   "rot": -4,
+   "in": "scatter"
+  },
+  {
+   "type": "strip",
+   "t": "@April-0.05",
+   "end": "@two-0.05",
+   "text": "APRIL 2023",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 120
+  },
+  {
+   "type": "arrow",
+   "t": "@two",
+   "end": "@More#2-0.1",
+   "path": [
+    [
+     24.5,
+     13.5
+    ],
+    [
+     28.5,
+     14.6
+    ],
+    [
+     31.6,
+     15.4
+    ]
+   ],
+   "ref": 12.2,
+   "style": "solid",
+   "color": "#CC0003",
+   "px": [
+    14,
+    44
+   ],
+   "head": 100,
+   "dur": 0.9
+  },
+  {
+   "type": "arrow",
+   "t": "@armies",
+   "end": "@More#2-0.1",
+   "path": [
+    [
+     36.6,
+     19.0
+    ],
+    [
+     34.9,
+     17.4
+    ],
+    [
+     33.1,
+     16.0
+    ]
+   ],
+   "ref": 12.2,
+   "style": "solid",
+   "color": "#120276",
+   "px": [
+    14,
+    44
+   ],
+   "head": 100,
+   "dur": 0.8
+  },
+  {
+   "type": "strip",
+   "t": "@eleven-0.15",
+   "end": "@And-0.1",
+   "text": "11 MILLION",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 120
+  },
+  {
+   "type": "arrow",
+   "t": "@run+0.00",
+   "end": "@And-0.05",
+   "path": [
+    [
+     30,
+     17.5
+    ],
+    [
+     30.6,
+     22
+    ],
+    [
+     31.0,
+     26.5
+    ]
+   ],
+   "ref": 14.9,
+   "style": "dash",
+   "color": "#E1AF06",
+   "px": [
+    10,
+    26
+   ],
+   "head": 74,
+   "dur": 0.9
+  },
+  {
+   "type": "arrow",
+   "t": "@run+0.09",
+   "end": "@And-0.05",
+   "path": [
+    [
+     26,
+     14.5
+    ],
+    [
+     22,
+     14
+    ],
+    [
+     18.5,
+     13.4
+    ]
+   ],
+   "ref": 14.9,
+   "style": "dash",
+   "color": "#E1AF06",
+   "px": [
+    10,
+    26
+   ],
+   "head": 74,
+   "dur": 0.9
+  },
+  {
+   "type": "arrow",
+   "t": "@run+0.18",
+   "end": "@And-0.05",
+   "path": [
+    [
+     30,
+     11.5
+    ],
+    [
+     30.4,
+     9
+    ],
+    [
+     30.8,
+     6.4
+    ]
+   ],
+   "ref": 14.9,
+   "style": "dash",
+   "color": "#E1AF06",
+   "px": [
+    10,
+    26
+   ],
+   "head": 74,
+   "dur": 0.9
+  },
+  {
+   "type": "arrow",
+   "t": "@run+0.27",
+   "end": "@And-0.05",
+   "path": [
+    [
+     34.6,
+     13.6
+    ],
+    [
+     37,
+     12
+    ],
+    [
+     39.4,
+     10.2
+    ]
+   ],
+   "ref": 14.9,
+   "style": "dash",
+   "color": "#E1AF06",
+   "px": [
+    10,
+    26
+   ],
+   "head": 74,
+   "dur": 0.9
+  },
+  {
+   "type": "arrow",
+   "t": "@run+0.36",
+   "end": "@And-0.05",
+   "path": [
+    [
+     27,
+     18.5
+    ],
+    [
+     23.5,
+     22
+    ],
+    [
+     20,
+     25.4
+    ]
+   ],
+   "ref": 14.9,
+   "style": "dash",
+   "color": "#E1AF06",
+   "px": [
+    10,
+    26
+   ],
+   "head": 74,
+   "dur": 0.9
+  },
+  {
+   "type": "cutout",
+   "t": "@homes-0.12",
+   "end": "@And-0.05",
+   "image": "house.png",
+   "at": [
+    30.0,
+    14.6
+   ],
+   "ref": 14.9,
+   "h": 230
+  },
+  {
+   "type": "strip",
+   "t": "17.72",
+   "end": "@That's-0.08",
+   "text": "34 MILLION",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 126
+  },
+  {
+   "type": "pins",
+   "t": "@million#3-0.1",
+   "end": "@That's-0.05",
+   "at": [
+    [
+     32.5,
+     15.6
+    ],
+    [
+     25.3,
+     13.6
+    ],
+    [
+     30.2,
+     13.2
+    ],
+    [
+     33.5,
+     14.4
+    ],
+    [
+     36.4,
+     15.5
+    ],
+    [
+     24.9,
+     12.0
+    ],
+    [
+     37.2,
+     19.6
+    ],
+    [
+     29.7,
+     11.0
+    ],
+    [
+     31.0,
+     18.5
+    ],
+    [
+     22.9,
+     13.5
+    ]
+   ],
+   "size": 64,
+   "ref": 18.2
+  },
+  {
+   "type": "strip",
+   "t": "@biggest-0.1",
+   "end": "@But-0.12",
+   "text": "BIGGEST IN THE WORLD",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 70
+  },
+  {
+   "type": "cutout",
+   "t": "@free-0.1",
+   "end": "@And#2-0.1",
+   "image": "pot.png",
+   "at": [
+    32.5,
+    14.0
+   ],
+   "ref": 23.0,
+   "h": 330
+  },
+  {
+   "type": "strip",
+   "t": "@free-0.05",
+   "end": "@And#2-0.1",
+   "text": "FREE KITCHENS",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 104
+  },
+  {
+   "type": "pins",
+   "t": "@kitchens",
+   "end": "@And#2-0.1",
+   "at": [
+    [
+     32.55,
+     15.6
+    ],
+    [
+     32.5,
+     15.65
+    ],
+    [
+     33.5,
+     14.4
+    ],
+    [
+     30.2,
+     13.2
+    ],
+    [
+     34.4,
+     13.2
+    ],
+    [
+     35.4,
+     14.0
+    ],
+    [
+     30.4,
+     16.6
+    ],
+    [
+     34.0,
+     17.7
+    ]
+   ],
+   "size": 66,
+   "ref": 23.0
+  },
+  {
+   "type": "cutout",
+   "t": "@nominated-0.1",
+   "end": "@Second-0.12",
+   "image": "dove.png",
+   "at": [
+    30.2,
+    14.6
+   ],
+   "ref": 27.0,
+   "h": 300
+  },
+  {
+   "type": "strip",
+   "t": "@Nobel-0.08",
+   "end": "@Second-0.12",
+   "text": "NOBEL PEACE PRIZE",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 80
+  },
+  {
+   "type": "strip",
+   "t": "@Twice-0.08",
+   "end": "@Second-0.12",
+   "text": "NOMINATED TWICE",
+   "xy": [
+    0.5,
+    0.31
+   ],
+   "size": 72
+  },
+  {
+   "type": "pins",
+   "t": "@war#2-0.1",
+   "end": "@And#3-0.05",
+   "at": [
+    [
+     29.2,
+     -1.7
+    ],
+    [
+     28.9,
+     -2.5
+    ],
+    [
+     29.5,
+     0.5
+    ],
+    [
+     30.2,
+     1.6
+    ],
+    [
+     29.2,
+     -3.4
+    ],
+    [
+     28.0,
+     0.2
+    ]
+   ],
+   "size": 74,
+   "ref": 32.2,
+   "marks": {
+    "0": "#FFC81E"
+   }
+  },
+  {
+   "type": "strip",
+   "t": "@decades-0.1",
+   "end": "@And#3-0.05",
+   "text": "DECADES OF WAR",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 96
+  },
+  {
+   "type": "strip",
+   "t": "@Ebola-0.08",
+   "end": "@Today-0.1",
+   "text": "EBOLA",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 140
+  },
+  {
+   "type": "strip",
+   "t": "36.05",
+   "end": "@Third-0.12",
+   "text": "22 MILLION",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 126
+  },
+  {
+   "type": "strip",
+   "t": "@twenty#2-0.08",
+   "end": "@Two#2-0.1",
+   "text": "SINCE 2014",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 112
+  },
+  {
+   "type": "cutout",
+   "t": "@enough-0.1",
+   "end": "@And#4-0.08",
+   "image": "bowl.png",
+   "at": [
+    47.3,
+    15.0
+   ],
+   "ref": 41.9,
+   "h": 230
+  },
+  {
+   "type": "strip",
+   "t": "@Two#2-0.05",
+   "end": "@And#4-0.08",
+   "text": "2 MILLION CHILDREN",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 78
+  },
+  {
+   "type": "strip",
+   "t": "44.28",
+   "end": "@Three-0.15",
+   "text": "22 MILLION",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 126
+  },
+  {
+   "type": "fill",
+   "t": "@Three-0.10",
+   "end": 60,
+   "shape": "SDN",
+   "color": "#F9E43D",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": "@Three+0.00",
+   "end": "@So#2-0.1",
+   "text": "Sudan",
+   "font": "label",
+   "size": 70,
+   "glow": "#F9E43D",
+   "at": [
+    30.0,
+    16.6
+   ],
+   "ref": 49.0,
+   "outro": "cut",
+   "in": "land"
+  },
+  {
+   "type": "fill",
+   "t": "@Three+0.02",
+   "end": 60,
+   "shape": "COD",
+   "color": "#CC0003",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": "@Three+0.14",
+   "end": "@So#2-0.1",
+   "text": "Congo",
+   "font": "label",
+   "size": 70,
+   "glow": "#CC0003",
+   "at": [
+    23.4,
+    -3.6
+   ],
+   "ref": 49.0,
+   "outro": "cut",
+   "in": "land"
+  },
+  {
+   "type": "fill",
+   "t": "@Three+0.14",
+   "end": 60,
+   "shape": "YEM",
+   "color": "#0B5EC1",
+   "in": "flash",
+   "dur": 0.3,
+   "glow": 8
+  },
+  {
+   "type": "text",
+   "t": "@Three+0.28",
+   "end": "@So#2-0.1",
+   "text": "Yemen",
+   "font": "label",
+   "size": 70,
+   "glow": "#0B5EC1",
+   "at": [
+    48.5,
+    17.6
+   ],
+   "ref": 49.0,
+   "outro": "cut",
+   "in": "land"
+  },
+  {
+   "type": "strip",
+   "t": "@eighty#2-0.12",
+   "end": "@Behind-0.1",
+   "text": "80 MILLION PEOPLE",
+   "xy": [
+    0.5,
+    0.23
+   ],
+   "size": 92
+  },
+  {
+   "type": "cutout",
+   "t": "@mom-0.1",
+   "end": "@So#2-0.05",
+   "image": "mom.png",
+   "xy": [
+    0.24,
+    0.33
+   ],
+   "h": 230
+  },
+  {
+   "type": "cutout",
+   "t": "@dad-0.1",
+   "end": "@So#2-0.05",
+   "image": "dad.png",
+   "xy": [
+    0.5,
+    0.33
+   ],
+   "h": 230
+  },
+  {
+   "type": "cutout",
+   "t": "@kid-0.1",
+   "end": "@So#2-0.05",
+   "image": "kid.png",
+   "xy": [
+    0.76,
+    0.33
+   ],
+   "h": 230
+  },
+  {
+   "type": "text",
+   "t": "@talk#2-0.15",
+   "end": "@Follow-0.1",
+   "lines": [
+    {
+     "text": "Talk",
+     "size": 170,
+     "glow": "#FFD21E"
+    },
+    {
+     "text": "about it",
+     "size": 130
+    }
+   ],
+   "xy": [
+    0.5,
+    0.27
+   ],
+   "rot": -4,
+   "in": "land"
+  }
+ ],
+ "captions": [
+  "Sudan",
+  "Congo",
+  "Yemen",
+  "More people need help here",
+  "than anywhere else on Earth",
+  "Nearly eighty million",
+  "So why does nobody",
+  "talk about it",
+  "First Sudan",
+  "In April twenty twenty-three",
+  "two armies started fighting",
+  "over the country",
+  "More than eleven million people",
+  "had to run from their homes",
+  "And thirty-four million",
+  "now need help",
+  "That's the biggest crisis",
+  "in the world",
+  "But look what",
+  "the neighbors did",
+  "They opened free kitchens",
+  "in the middle of a war",
+  "And they were nominated",
+  "for the Nobel Peace Prize",
+  "Twice",
+  "Second the Congo",
+  "In the east",
+  "people have lived with war",
+  "for decades",
+  "And this year",
+  "Ebola came back",
+  "Today twenty-two million",
+  "people need help",
+  "Third Yemen",
+  "The war started",
+  "in twenty fourteen",
+  "Two million children",
+  "don't get enough to eat",
+  "And about twenty-two million",
+  "people need help there too",
+  "Three countries",
+  "Nearly eighty million people",
+  "Behind every number",
+  "is a mom a dad a kid",
+  "So talk about it",
+  "Send this to one friend",
+  "Follow for more stories"
+ ]
+}
