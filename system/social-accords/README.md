@@ -44,5 +44,5 @@ spoken language (see `videos/Trumpet_Player_V2/shots.py`, `HEB`).
 ## Where the style is explained
 - `skills/tal-video-editor/formats/social-accords-house-guide.md`: the whole look on one page, with a check list
 - `skills/tal-video-editor/SKILL.md` (the standard) and `LESSONS.md` (every mistake and its fix; 306 is this batch)
-- `skills/tal-video-editor/formats/`: `pov-walk-up.md` (street), `two-faiths-qa.md`, `map-explainer.md`, `sa-story-style.md`
+- `skills/tal-video-editor/formats/`: `pov-walk-up.md` (street), `two-faiths-qa.md`, `two-faiths-walk-talk.md` (build kit in `two-faiths-walk-talk/`), `map-explainer.md`, `sa-story-style.md`
 - `skills/toolbox/tal-reference-library/`: `references.md` (every reference measured) and `studies/` (long studies of public reels)

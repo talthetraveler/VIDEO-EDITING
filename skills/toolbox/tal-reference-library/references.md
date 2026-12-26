@@ -968,3 +968,5 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 - **lost-wallet-yemenite-jew** (2026-12-26) - POV walk-up, 121 s. Tal: "This is amazing, loved this video, great editing." MEASURED: 72 stills, transcript, cuts, story beats. THE model for lost-wallet / kindness-test clips. `formats/pov-walk-up.md`. Path: `assets/references/lost-wallet-yemenite-jew/`.
 
 - **social-accords-house-guide** (2026-12-26) - style guide Tal pasted, made by another tool from 8 Social Accords reels. NOT re-measured by us; where it clashes with his own words (music, caption face, walk-in opening, gold ending) his words win. Filed in `skills/tal-video-editor/formats/social-accords-house-guide.md`.
+
+- **ig-DeKdfwTIlWS** (2026-12-27) - Social Accords "Jews and Muslims are cousins" reel (85.5 s, 27.6K likes), cut from Tal's own IMG 9268-9276. Tal: "Literally recreate it." MEASURED: all 31 shots with source second and zoom, colour look, every English + Arabic caption, titles behind heads, flashes, sound map. `formats/two-faiths-walk-talk.md`. Study: `studies/ig-DeKdfwTIlWS-2026-12-27.md`.

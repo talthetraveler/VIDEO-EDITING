@@ -6391,3 +6391,12 @@ Tal: *"Make sure they all have music ... there were some issues with the caption
 
 ## 307. A pasted style guide is evidence, not an order that cancels his notes (2026-12-26)
 Tal pasted a guide to his own Social Accords reels and said to implement it. It says "no music" on own interviews; the same day he said *"Make sure they all have music"*. File the guide whole, use everything that agrees, and write the clashes in a table with his own words winning (`formats/social-accords-house-guide.md`, section 0). Tell him the clashes in one line each so he can change his mind.
+
+## 308. "Literally recreate it": find the reel inside his own footage first (2026-12-27)
+Tal sent a posted reel and asked for an exact copy. It was the same interview as his raw clips, so nothing had to be guessed:
+- **Match by SOUND.** Correlating each half second of the reel with the raw clips gave every cut to the frame and 0.000 s of drift.
+- **Match the framing by picture points, the colour by the same pixels.** Zoom, centre, tilt and a full colour look come out as numbers.
+- **Compare reel sound with raw sound to find hidden effects.** One comic "huh" at 36.28 s sat in the voice track and no one had heard it. First run
+  gave 300 false hits: one file was 44.1 kHz and the other 48 kHz. Resample before comparing (LESSONS 53 again).
+- **Voice cleaning ate the laugh after a joke.** On laughs and reactions use the raw sound; elsewhere mix 30% raw back in.
+- Recipe: `formats/two-faiths-walk-talk.md`.
