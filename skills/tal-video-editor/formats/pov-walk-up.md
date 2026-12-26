@@ -1,5 +1,7 @@
 # FORMAT — POV walk-up interview
 
+**For @thesocialaccords, read `social-accords-house-guide.md` first** (Tal's guide, 2026-12-26: title box, story order, length, 8-point check).
+
 ## TOP LESSONS (read before building; from LESSONS.md, 2026-12-09)
 
 Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here whenever a correction changes this format.

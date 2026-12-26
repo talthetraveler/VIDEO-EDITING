@@ -8,6 +8,7 @@ You can use it for your own videos.
    **not** Tal's name, handle, logo, title style, voice, accounts, Frame.io folders or posting rules. Ask the new person for theirs, and
    write them in a new `CLAUDE.local.md` that wins over `CLAUDE.md`.
 2. **Read, in this order:** `skills/tal-video-editor/SKILL.md`, `skills/tal-video-editor/LESSONS-CORE.md`,
+   `skills/tal-video-editor/formats/social-accords-house-guide.md` (one page, the clearest example of a full style),
    `system/social-accords/README.md` (15 finished recipes), then the one file in `skills/tal-video-editor/formats/` that fits the job.
    Do not read everything: it is thousands of files.
 3. **Install only what the first video needs:** FFmpeg (full build), Python 3.12, Node.js, faster-whisper or a free Groq key for transcripts.

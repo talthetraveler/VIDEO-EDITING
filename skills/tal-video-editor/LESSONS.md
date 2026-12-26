@@ -6388,3 +6388,6 @@ Tal: *"Make sure they all have music ... there were some issues with the caption
 - **A second pair of eyes that did not make the cut finds these.** Give a reviewer the raw transcript and the preview, ask for the missed moment and exact seconds, then check its claims on real frames.
 - **A caption height that is right for one framing sits on the chin in the next.** The trumpet player leaned down and .667 landed on his mouth. Make a one-frame-per-second sheet of the face area only (`crop` to the face and caption band) and set `CAPY` per shot.
 - **`sync.py` can cry wolf on a short last shot** (Druze S17: "+2.475 s", which was the length of the shot). Match the raw sound against the finished film directly before changing anything; it was 0.01 s off.
+
+## 307. A pasted style guide is evidence, not an order that cancels his notes (2026-12-26)
+Tal pasted a guide to his own Social Accords reels and said to implement it. It says "no music" on own interviews; the same day he said *"Make sure they all have music"*. File the guide whole, use everything that agrees, and write the clashes in a table with his own words winning (`formats/social-accords-house-guide.md`, section 0). Tell him the clashes in one line each so he can change his mind.

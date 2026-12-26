@@ -27,7 +27,7 @@ Decide by the FOOTAGE first; his words break ties. Print `FORMAT: <file> — con
 | ″ | many people are given things | `pov-meta-glasses.md` / `giving-things.md` |
 | ″ | no speech, music-led | `emotional-montage.md` |
 | ″ | two cameras on any of the above | add `two-camera-kindness.md` |
-| "POV walk-up", "POV: meeting a…" | Meta glasses, ONE stranger | `pov-walk-up.md` |
+| "POV walk-up", "POV: meeting a…" | Meta glasses, ONE stranger | `social-accords-house-guide.md`, then `pov-walk-up.md` |
 | "Shabbat Shalom montage", "what makes you happy" | Meta glasses, MANY strangers | `pov-meta-glasses.md` + `COMPILATION-ORDER.md` |
 | "like Montana" | (a person, not a format) to camera with receipts → `voiceover-broll.md`; helping someone → `pov-kindness.md`; a carousel → `accords-story-carousel.md`; fast talking head → `social-accords.md` | by footage |
 | "MD Motivator" | his own street footage → `kindness-test.md`; no footage, a story ABOUT him → `ai-explainer.md` | by footage |
