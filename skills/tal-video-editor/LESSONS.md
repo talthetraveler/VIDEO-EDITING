@@ -6370,3 +6370,4 @@ Tal, on Hava V1: *"Colors should be like this I don't think u downloaded it corr
 - **A phone number on a sign is blurred with keyframed boxes that follow the zoom**, then looked at on several frames of the render.
 - **Series scripts: read the article, not the search summary.** "They cook" and "this month" were both wrong for the Chinese riders (October; cleaning, laundry, rubbish), and the man in Vietnam had passed out, he was not stuck.
 - **Emoji with the hidden colour mark (U+FE0F) draw cut in half** when centred: strip it first. Pictures on a map go BELOW the pin, or they hide behind the label strip.
+- **Two emoji side by side in a title lost the second one** (the title about Jews and Muslims showed only the Star of David). Fixed in `make-title.py`; look at the title at full size, never only on the contact sheet. A caption or title fix does not need a new render: `_tools/recap.py PROJECT` on A: redoes captions, title, logo and sound only.

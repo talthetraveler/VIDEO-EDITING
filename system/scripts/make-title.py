@@ -143,7 +143,8 @@ probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
 def emoji_ink(part, fe):
     """A colour emoji cropped to its visible pixels: its font box is wider than the glyph, which left a big gap
     after every emoji ("MUSLIM <crescent>    AND HER", 2026-11-20)."""
-    tmp = Image.new("RGBA", (fe.size * 3, fe.size * 2), (0, 0, 0, 0))
+    part = part.replace("\ufe0f", "")            # invisible, but it takes room and pushed a second emoji off the canvas
+    tmp = Image.new("RGBA", (fe.size * (2 * len(part) + 1), fe.size * 2), (0, 0, 0, 0))
     ImageDraw.Draw(tmp).text((fe.size // 2, fe.size // 4), part, font=fe, embedded_color=True)
     bb = tmp.getbbox()
     return tmp.crop(bb) if bb else tmp
