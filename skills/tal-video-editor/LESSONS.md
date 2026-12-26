@@ -6251,7 +6251,7 @@ Tal's correction on a cut that had passed every automatic check. Three causes, a
 
 **The gate:** re-transcribing the render as a whole hides this, because the transcriber guesses the missing half of a word. Compare word by word, per shot, against the ORIGINAL recording (`wordcheck`), and look at every difference before sending.
 
-- **A soft answer needs its own loudness.** One gain per shot left quiet replies 10-25 dB under a loud question in the same shot. Level per caption LINE (`"lines"` on the beat's audio in `assemble.py`), and pick the microphone nearest the speaker: compare all cameras on the same words first.
+- **A soft answer needs its own loudness.** One gain per shot left quiet replies 10-25 dB under a loud question in the same shot. Level per caption LINE (`"lines"` on the beat's audio in `assemble.py`), and pick the microphone nearest the speaker: compare all cameras on the same words first. Correction 2026-12-25: nearest is only the first guess. The co-host's mic can be the clean one, so transcribe the same words from EVERY mic, then listen to the finished MIX, not only the stem. And never build over a file that is still uploading.
 - **Overlay titles are captions too.** An end title sat on a face in a group shot because only spoken captions were checked against faces. Look at every title, counter and note at full size, on the moving shot as well as the photo.
 
 ### 293. "You can't just say 'my faith', you gotta ask him" (2026-12-25, second round on the surprise-gift reel)
@@ -6343,3 +6343,10 @@ Tal on V2: "Let's just have parts of him speaking ... we don't need any B-roll";
 - **Listen past the thank-you with a stranger too.** The one who said yes had lost an uncle the day before; that is why the hug and "some angels, they send you to me" matter.
 - **HDR beach footage: `tonemapping=bt.2390` clipped 10-39% of the picture to white.** `hable` keeps it to 2-5%; then a small gamma lift for faces in the shade. Count the pixels at 250+ on a sunny shot before building.
 - Review pictures at 62% of the working size: the preview is shrunk anyway. Full size only after the yes.
+
+## 302. One person, one good deed, one ride along (the Yemenite woman on the motorbike, V1, 2026-12-26; not yet approved)
+- **Folders on Frame.io carry his spelling** ("YEMNE WOMEN"). Search the fresh inventory for the misspelling too, before saying footage was not found.
+- **What someone says after "I'm not filming" or "I'll cut that" stays out**, however strong it is. Tell Tal what was left out and why; it goes in only if he and the person both say yes.
+- **When an English word is a Hebrew one in disguise, caption the meaning** ("I'm excited" = moved, so "I'm emotional"). Light grammar tidying only, never new content.
+- **Shape:** her surprise line (78, on a motorbike) -> one riding shot -> "This is how we met..." -> what she does -> why -> "can I come with you?" -> the ride on the chorus -> the first door -> flowers for both -> her own closing line -> the hug.
+- **Look at a turned phone clip upright before using it:** `-display_rotation -90` on a stream copy fixes it without touching the original; check one frame, 90 and -90 are easy to swap.
