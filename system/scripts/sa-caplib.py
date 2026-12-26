@@ -92,7 +92,7 @@ def main(EP, inp, outp, AT, LEN, TITLE, TITLE_ON, TITLE_Y, full=False):
     M = json.loads(r.stdout.decode().strip()); assert len(M) == len(items), r.stderr[-400:]; print("rows smaller than 62:", sorted({t["text"] for m, t in zip(M, items) if m["size"] < 62}))
     r = subprocess.run([sys.executable, SYS + "/scripts/make-title.py", TITLE, EP + "/title.png", "52"], capture_output=True, text=True, env=env); assert r.returncode == 0, r.stderr
     BH = 340; band = round(CY * 1920 - BH / 2); n = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", inp], capture_output=True, text=True).stdout.strip().strip(","))
-    sys.path.insert(0, EP); import shots; KC = []
+    sys.path.insert(0, EP); import shots; KC = []; DY = {k: max(0, 2 * round((v - CY) * 960)) for k, v in getattr(shots, "CAPY", {}).items()}; BH += max([0, *DY.values()])          # shots.CAPY: lower a shot's captions when his chin is there
     for q, (s0, s1, tx) in enumerate(getattr(shots, "CARDS", [])):
         r = subprocess.run([sys.executable, SYS + "/scripts/make-title.py", tx, f"{EP}/card{q}.png", "56"], capture_output=True, text=True, env=env); assert r.returncode == 0, r.stderr; KC.append((f"{EP}/card{q}.png", AT[f"S{s0:02d}"] + .1, AT[f"S{s1:02d}"] + LEN[f"S{s1:02d}"] - .05))
     pic = {}; blank = Image.new("RGBA", (1080, BH), (0, 0, 0, 0)).tobytes()
@@ -100,7 +100,7 @@ def main(EP, inp, outp, AT, LEN, TITLE, TITLE_ON, TITLE_Y, full=False):
         if j not in pic:
             q = Image.new("RGBA", (1080, BH), (0, 0, 0, 0)); im_ = C[j]["im"]
             for v, ii in enumerate(im_):
-                m = M[ii]; im = Image.open(m["file"]).convert("RGBA"); cy = BH / 2 + (v - (len(im_) - 1) / 2) * ROW; q.alpha_composite(im, (max(0, (1080 - im.width) // 2), max(0, round(cy - m["cy"]))))
+                m = M[ii]; im = Image.open(m["file"]).convert("RGBA"); cy = 170 + DY.get(C[j]["shot"], 0) + (v - (len(im_) - 1) / 2) * ROW; q.alpha_composite(im, (max(0, (1080 - im.width) // 2), max(0, round(cy - m["cy"]))))
             pic.clear(); pic[j] = q.tobytes()
         return pic[j]
     who = [None] * (n + 1)
