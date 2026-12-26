@@ -52,3 +52,7 @@ plot, the Indian and Pakistani Harvard friends (article never names them).
 Hard-news topics (need a hopeful angle before they fit "nothing negative"):
 2.4 million Afghan girls out of school, Christians in Nigeria, Sudan, Myanmar,
 Coptic Christians in Egypt (ai-story-coptic-oct7 is a different story).
+
+## Series, map look (formats/map-explainer.md 7)
+- Built 2026-12-26 (previews): Jewish Communities E1 (Uganda, India, Indonesia), Righteous E1 (Albania, Refik Veseli), Kindness Has No Religion E1 (Victoria, Pittsburgh, Christchurch), Good News on Purpose E1 (Da Nang, Ningbo, Iowa City), Top 3 crises (Sudan, DR Congo, Yemen).
+- Next: Nigeria (Igbo Jews, word it carefully: not recognised by Israel); the neighbours who paid about $20,000 to pave a road for a mother in a wheelchair near Austin (one source so far).

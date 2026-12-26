@@ -3,7 +3,7 @@
 Tal, 2026-12-19: *"I liked how [the Chef Tova video] started with one person, zoomed in on her, and then the camera moved
 to the other person ... I have something similar ... a religious Muslim and a religious Jew sitting next to each other ...
 then I ask them questions. So maybe you'll put like on the top, like in a card or something, like the question."*
-Footage: NOT YET PROVIDED (2026-12-19). This file is the plan to cut it with on day one.
+Footage arrived 2026-12-26: `Religious_Jew_and_Muslim_V1` (IMG_3070) and `Muslim_From_Jaffa_V1` (IMG_9268-9276), both in A:/CLAUDE WORK/The_Social_Accords.
 
 ## What he liked (measured on `system/projects/ai-story-zar-tova/v4/zar-tova V4.mp4`, 6 fps sheet)
 - 0.0-0.8 s: TIGHT SINGLE on person A, a 2x crop of the wide two-shot (`crop=540:960:67:300` on 1080x1920), saying
@@ -28,8 +28,7 @@ Footage: NOT YET PROVIDED (2026-12-19). This file is the plan to cut it with on 
 5. **Sound:** clean voices (`denoise: auto`), no music needed; whooshes on whips only.
 6. **Ending:** the warmest moment between THEM (a laugh, a hug, a shared word: salaam / shalom), then logo + 1 s outro.
 
-## To build when the footage arrives
-- A per-question TOP CARD: phrase-captions has `push.card` (silent question, Dose shoot 2026-12-19) drawn in the caption
-  style; this needs a `cardStyle: "top"` variant (white box, y ~0.10-0.16, held across the answer beats). Test it on a
-  still against the face boxes before the first render.
-- iPhone footage is Dolby Vision HLG: `system/scripts/iphone-sdr.py` (automatic in build-edit; LESSONS 2026-12-19).
+## Built (2026-12-26)
+`system/scripts/whip-cards.py` adds three things to a project's `shots.py`: `WHIP = {shot: +1 or -1}` (4 frames out, 4 in, sideways blur,
+swish 0.14 s early), `CARDS = [(first shot, last shot, "TEXT\nTEXT")]` (white card, size 56, y 290) and, with `bed=True`, the Chef Tova
+bed at gain .045. Crop each face alone (`ZOOM`), check the crops on stills, keep the card off their heads. iPhone clips: LESSONS 303 colours.

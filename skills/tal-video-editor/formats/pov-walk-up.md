@@ -22,6 +22,35 @@ Also read `../LESSONS-CORE.md`. Line numbers are LESSONS.md's. Add one line here
 
 
 
+## HIS NEWEST TARGETS (2026-12-26, measured; these win over the older numbers below)
+
+Tal sent four reels in one evening: colours + flow = Dfkjpa7vk9u, captions = DgA4TzhRAxr, title + everything = DhV54H_hisX.
+| | Dfkjpa7vk9u (Hava, 78, Shabbat food) | DgA4TzhRAxr (Black Jew) | DhV54H_hisX (Lebanese Christian) |
+|---|---|---|---|
+| length / cuts a min / median shot | 152 s / 10.3 / 6.2 s | 82 s / 7 / - | 112 s / 10.7 / 4.8 s |
+| words a minute | 169 | 225 | 206 |
+| title | white box, italic condensed, 3 s | "POV: MEETING A BLACK JEW ✡️ IN ISRAEL 🇮🇱", ~8 s | "POV: MEETING A LEBANESE CHRISTIAN 🇱🇧 ✝️ / IN ISRAEL 🇮🇱", ~3 s |
+| captions | white, two lines | **the ones to copy:** CAPS, one line, spoken word yellow | as spoken, bold italic, spoken word yellow, thick black edge |
+
+- **Title:** white rounded card (~920 x 130 at 1080), black Arial Bold CAPS ~42-52 px, two centred lines, the identity on line 1 with its flag and symbol, "IN ISRAEL 🇮🇱" on line 2, top at ~y 300, only over the walk-up.
+- **Captions (default for POV now):** karaoke, CAPS, `[248, 233, 9]`, size 77, one line of 2-5 words, `capY` .667, soft shadow, no punctuation except "?".
+- **Shape (Lebanese):** greeting mid-step -> who he is inside 6 s -> quick question, quick answer -> a small framing change at each question -> the camera turns to Tal for his own reaction ("What's your dream, man?", "When innocent people die, it hurts my heart") and swings back, the blur of the swing is kept as the transition -> the name and a handshake -> "You are the best".
+- **No music bed**, only the place. Hard cuts. Full natural frame. Colours: LESSONS 303.
+
+### THE LOST-WALLET SHAPE - "This is amazing, loved this video, great editing here" (Tal, 2026-12-26)
+
+Reference `assets/references/lost-wallet-yemenite-jew/reel.mp4` (POV: MEETING A JEW ✡️ FROM YEMEN 🇾🇪 IN ISRAEL 🇮🇱). 117 s + outro, 11 cuts (5.6 a minute), ~190 words a minute while people talk. Copy this shape for every "I lost my wallet, can you help me?" clip:
+1. **0 s** the ask, mid walk-up, no intro: "Hey, excuse me, I just lost my wallet and I'm really hungry". Title box for the first ~5 s only.
+2. **7 s** "Of course. You want to eat?" The yes comes inside 10 s.
+3. **10 s** "Why did you decide to help me?" straight away. The answer IS the story (his family came from Yemen with nothing and people helped them).
+4. **21-56 s** who are you: quick questions, common ground; the camera turns to Tal for his own reactions four times, the swing blur stays in.
+5. **56 s** something to look at with the hands (the malawach being made).
+6. **64 s** the reveal: "I actually want to be honest. I actually do have money", the notes held in the frame.
+7. **70-88 s** he refuses. "Then take it, and the next person that comes, give them a free meal." The refusal is the best part: keep all of it.
+8. **92 s** he plays music, everyone dances: joy, no captions, no talking for ~9 s.
+9. **107 s** "Now let's go make someone happy" -> the food goes to a street cleaner -> his smile -> outro. **The kindness is passed on, on camera.**
+Long takes, almost no zooms, no music bed under the talk.
+
 ## PRODUCTION WORKFLOW (2026-12-09)
 
 No script, no plan table beyond the beat list (AUTOPILOT step 4). Build with `povlib.py` -> `_pov_who.py` -> `_povbuild.sh`. INDEX.md = `system/projects/<slug>/index/INDEX.md` from `tools/footage-index.py`: per clip `shot_kind`, capture time, language, `speakers` (with `--diarize`), moments tagged `[question] [reveal] [emotion] [stat] [place] [date] [hook] [laugh] [audio]`, `flags`.

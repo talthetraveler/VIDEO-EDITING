@@ -55,10 +55,10 @@ FLAG_CODE = {"🇯🇲": "JM", "🇮🇱": "IL",
              "🇺🇦": "UA", "🇮🇩": "ID", "🇧🇪": "BE", "🇫🇷": "FR", "🇷🇴": "RO", "🇳🇬": "NG",
              "🇵🇱": "PL", "🇮🇷": "IR", "🇪🇹": "ET", "🇻🇪": "VE",
              # icloud-pov 2026-11-20: drawn below (LB cedar, IN wheel)
-             "🇱🇧": "LB", "🇮🇳": "IN", "🇩🇪": "DE", "🇬🇭": "GH", "🇷🇺": "RU"}
+             "🇱🇧": "LB", "🇮🇳": "IN", "🇩🇪": "DE", "🇬🇭": "GH", "🇷🇺": "RU", "🇾🇪": "YE", "🇵🇰": "PK", "🇺🇿": "UZ"}
 # (direction, colours). IR / ET / VE are drawn WITHOUT their centre emblem or
 # stars: at title size it is a few pixels, and a wrong emblem is worse than none.
-STRIPES = {"RU": ("h", [(255, 255, 255), (0, 57, 166), (213, 43, 30)]), "DE": ("h", [(0, 0, 0), (221, 0, 0), (255, 206, 0)]), "UA": ("h", [(0, 87, 183), (255, 215, 0)]), "ID": ("h", [(206, 17, 38), (255, 255, 255)]),
+STRIPES = {"YE": ("h", [(206, 17, 38), (255, 255, 255), (0, 0, 0)]), "RU": ("h", [(255, 255, 255), (0, 57, 166), (213, 43, 30)]), "DE": ("h", [(0, 0, 0), (221, 0, 0), (255, 206, 0)]), "UA": ("h", [(0, 87, 183), (255, 215, 0)]), "ID": ("h", [(206, 17, 38), (255, 255, 255)]),
            "PL": ("h", [(255, 255, 255), (220, 20, 60)]), "IR": ("h", [(35, 159, 64), (255, 255, 255), (218, 0, 0)]),
            "ET": ("h", [(7, 137, 48), (252, 221, 9), (218, 18, 26)]), "VE": ("h", [(255, 204, 0), (0, 36, 125), (207, 20, 43)]),
            "BE": ("v", [(0, 0, 0), (253, 218, 36), (239, 51, 64)]), "FR": ("v", [(0, 85, 164), (255, 255, 255), (239, 65, 53)]),
@@ -92,6 +92,18 @@ def draw_flag(code, h):
             pts = [(cx + r * math.sin(math.radians(rot + a)), cy - r * math.cos(math.radians(rot + a))) for a in (0, 120, 240)]
             d2.line(pts + [pts[0]], fill=b, width=lw, joint="curve")
         tri(0); tri(180)
+    elif code == "PK":                     # white band at the pole, green field, white crescent and star
+        import math
+        g = (1, 65, 28, 255); d2.rectangle([0, 0, w, h], fill=g); d2.rectangle([0, 0, w * 0.25, h], fill=(255, 255, 255, 255))
+        cx, cy, r = w * 0.60, h * 0.52, h * 0.29; d2.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 255))
+        x2, y2, r2 = cx + h * 0.08, cy - h * 0.08, h * 0.27; d2.ellipse([x2 - r2, y2 - r2, x2 + r2, y2 + r2], fill=g)
+        sx, sy, R = cx + h * 0.13, cy - h * 0.13, h * 0.11
+        d2.polygon([(sx + (R if i % 2 == 0 else R * 0.4) * math.sin(math.radians(i * 36 + 40)), sy - (R if i % 2 == 0 else R * 0.4) * math.cos(math.radians(i * 36 + 40))) for i in range(10)], fill=(255, 255, 255, 255))
+        d2.rectangle([0, 0, w - 1, h - 1], outline=(0, 0, 0, 60))
+    elif code == "UZ":                     # blue / white / green with thin red lines, small crescent
+        for a, b2, c in ((0, .32, (0, 153, 181)), (.32, .35, (206, 17, 38)), (.35, .65, (255, 255, 255)), (.65, .68, (206, 17, 38)), (.68, 1, (30, 181, 58))): d2.rectangle([0, h * a, w, h * b2], fill=c + (255,))
+        cx, cy, r = w * 0.15, h * 0.16, h * 0.11; d2.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 255)); d2.ellipse([cx - r * .55, cy - r * .9, cx + r * 1.25, cy + r * .9], fill=(0, 153, 181, 255))
+        d2.rectangle([0, 0, w - 1, h - 1], outline=(0, 0, 0, 60))
     elif code == "LB":                     # red / white (double height) / red, green cedar in the middle
         red, green = (237, 28, 36, 255), (0, 166, 81, 255)
         d2.rectangle([0, 0, w, h * 0.25], fill=red)

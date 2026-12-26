@@ -121,3 +121,13 @@ PYTHONUTF8=1 python fx/mapexplain.py A:/.../spec.json A:/.../final.mp4          
 - The reference's cut-outs are photo collages. The tool places any cut-out PNG; the pictures have to be made or found per story.
 - Sea names in small capitals, and the dashed line behind the flying portrait, are possible with `text` and `arrow` but have no preset.
 - No music in the tool's test. `"music"` and `"music_db"` add a track; start about 8 dB under the voice.
+
+## 7. The series (Tal, 2026-12-26)
+
+Four repeating shows, all in this look, plans in `system/projects/ai-story-kit/series/series_specs.py` (helpers `chap`, `title`, `strip`, `emo`, `pins`, `label`;
+it also breaks the captions at natural places) and the scripts in `series_text.json`:
+1. **Jewish Communities Around the World**, three countries an episode. His opening line: "Welcome to our new series, where we discover Jewish communities in the most unexpected places around the world."
+2. **Righteous Among the Nations**, one rescuer an episode (E1: Refik Veseli, Albania).
+3. **Kindness Has No Religion**, one faith helping another, always both directions.
+4. **Good News on Purpose**, three real stories with two sources each. His opening line: "Welcome to Good News on Purpose, where we share the stories that deserve more attention."
+Every number and every action in the script needs a source in the project's `src/facts.md`. Close: "Follow for more stories."

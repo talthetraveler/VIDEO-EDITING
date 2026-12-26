@@ -6350,3 +6350,23 @@ Tal on V2: "Let's just have parts of him speaking ... we don't need any B-roll";
 - **When an English word is a Hebrew one in disguise, caption the meaning** ("I'm excited" = moved, so "I'm emotional"). Light grammar tidying only, never new content.
 - **Shape:** her surprise line (78, on a motorbike) -> one riding shot -> "This is how we met..." -> what she does -> why -> "can I come with you?" -> the ride on the chorus -> the first door -> flowers for both -> her own closing line -> the hug.
 - **Look at a turned phone clip upright before using it:** `-display_rotation -90` on a stream copy fixes it without touching the original; check one frame, 90 and -90 are easy to swap.
+
+## 303. "Colors should be like this" (2026-12-26): the phone-HDR conversion, scored against his own posted reel
+Tal, on Hava V1: *"Colors should be like this I don't think u downloaded it correctly"* + his posted reel of the SAME shoot (Dfkjpa7vk9u). The download was fine (byte-identical original). My conversion was wrong: `libplacebo ... tonemapping=hable` also applies the clip's Dolby Vision data, which turned her orange bag yellow and her skin cool.
+- **Scored on 14 matched frames, reel vs our original (Lab difference, lower = closer):** old card chain 7.5 (hue off by 6.3) - st2094-40 7.6 - bt.2390 12.4 - card chain without Dolby Vision 5.3 - **zscale + hable, npl 120, `eq=saturation=1.08:gamma=0.97`: 4.1 (hue 2.7, brightness +0.8). Use this one for iPhone clips:**
+  `zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:rin=tv:t=linear:npl=120,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=saturation=1.08:gamma=0.97`
+  Scale down BEFORE it (it runs on the processor). No extra gamma lift on top. Fitted on one sunny street shoot: on a new shoot look at one frame first (an older note says this family once gave an electric-blue sky).
+- **Before cutting any shoot, check whether it was already edited or posted** (`system/projects/`, the account, Frame.io). The Hava story had been posted on 10 November. The posted cut is the colour reference and the flow reference, for free.
+- **"I liked how the flow was, I want mine to be like that" = copy the CUT.** The posted reel can be mapped back to the originals by sound (normalised correlation, 1 s windows, all clips in one buffer: 26 s for a 2.5-minute reel), then exact edges by which source explains each 20 ms better. It gave 23 pieces to the frame.
+- His flow, measured: 10 cuts a minute, hard cuts, the full wide phone frame, no zoom moves, **no music**, chronological walk-up, questions first, the pauses where a face changes stay in.
+- **Captions he told me to copy (DgA4TzhRAxr): `captionStyle "karaoke"`**, `capColor [248, 233, 9]`, size 77, capY .667, ALL CAPS, one line of 2-5 words, the word being said is yellow, the line stays until the next one. Time words with forced alignment on the exact caption text, then check every word that scored under 0.3 and every pause over 1 s: the aligner slides words across a long pause ("I'm excited", "she is like an angel").
+- A title needs a real line break: `make-title.py` in this build got `\n` as text once. Flags must be in its `FLAG_CODE` (Yemen added).
+
+## 304. Two faiths, question cards, series maps (2026-12-26)
+- **Captions are all the same size.** A line too wide for the frame is SPLIT in two, never shrunk (`fit()` in each project's `caps.py`, installed by `system/scripts/fixcaps-split.py`).
+- **Tal, on the two-faith clips: "use the same Chef Tova style and NAS Daily ... tell a story".** The swipe between faces, the white question card, the quiet bed and the pops come from `system/scripts/whip-cards.py` (`patch(project, bed=True)`). Only the two-faith talks get this; his other street talks stay POV.
+- **The swipe asked for a fifth frame that does not exist** and killed two renders in seconds. A render that ends in under a minute failed: read the log, do not wait for the next one.
+- **"OUT OF SYNC" on the LAST shot can be a false alarm** (the search runs into the ending). Match that shot's sound to the source directly before touching it: Druze S20 was 0.01 s off, not 2.5 s.
+- **A phone number on a sign is blurred with keyframed boxes that follow the zoom**, then looked at on several frames of the render.
+- **Series scripts: read the article, not the search summary.** "They cook" and "this month" were both wrong for the Chinese riders (October; cleaning, laundry, rubbish), and the man in Vietnam had passed out, he was not stuck.
+- **Emoji with the hidden colour mark (U+FE0F) draw cut in half** when centred: strip it first. Pictures on a map go BELOW the pin, or they hide behind the label strip.
