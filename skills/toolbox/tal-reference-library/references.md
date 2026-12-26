@@ -959,3 +959,5 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 - **live-edit-studio** (2026-12-25) - reel DhU8TvIypM2 (31 s) + one screenshot + a timeline photo (A-Roll Studio) + a Facebook reel. WATCHED as stills: the look Tal wants for the live edit screen. Path: `assets/references/live-edit-studio/`.
 
 - **split-talk-gordon** (2026-12-25) - reel DhI0HOqSODg (49.4 s). MEASURED from stills, picture changes and word timings: split screen, speaker below, subject above, one-word captions on the seam. Tal loves the look, in general. Filed in `formats/split-talk.md`. Path: `assets/references/split-talk-gordon/`.
+
+- **mapwise-map-explainer** (2026-12-26) - reel DagGoFTp_P7, @mapwise01 (64.3 s, 113K likes). MEASURED: every transition as frame strips, camera tracked, colours sampled, voice and music separated. One moving map (dark, then satellite), labels printed on the map that shrink from giant as the camera pulls out, chapter discs, number strips, arrows. Its facts have errors: technique only. Filed in `formats/map-explainer.md`, tool `ai-story-kit/fx/mapexplain.py`. Path: `assets/references/ig-DagGoFTp_P7-2026-12-26/`.

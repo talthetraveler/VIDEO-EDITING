@@ -60,6 +60,7 @@ editorial world with ONE gold accent. Every phrase has its picture, and a human 
    - Every move or country is a globe that spins to the place with the country lit gold, plus its flag sticker on the word [3][W].
    - A city is the subject's cut-out standing in front of a real photo of that place [3].
    - Check every map still: the shape must be the place named [W lesson].
+   - **Map mode**: when the whole story is places, words or numbers by country, run it on one moving map: `map-explainer.md` (`fx/mapexplain.py`).
 5. **Numbers**: a gold count-up over darkened real footage, with a sub-drop under it [D][T]. The anchor number lives on a prop
    (a POSTCARD / receipt / ticket) that gets STAMPED when the number returns [T].
 6. **The past**: designed period props instead of stock:
