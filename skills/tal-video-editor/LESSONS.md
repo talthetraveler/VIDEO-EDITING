@@ -6426,3 +6426,15 @@ you deliver any videos."
 - **A country he comes from:** its flag waves behind his head on the words ("From Lebanon"), and flag, arrow, flag under the captions for
   "from Lebanon to Israel" (`flagfx.py`). No old war photos for a personal story they do not belong to.
 - Read every caption alone: one wrong word turned "I can't hate anybody" into "I can hate anybody".
+
+## 311. Listen before the render, not only after (2026-12-27, protest shorts)
+
+- `pre.py <key>` joins the chosen spans from the small copies, has two models listen to them and prints every word that is spoken but not captioned (or the
+  other way round). One minute a short, before a render that takes three. It found a missing "I don't care", a stutter with a dead pause after it,
+  a line given to the wrong person, and an ending that was not said there at all.
+- **Two people close to one microphone: look at the mouths.** Pitch could not tell them apart. A strip of 15 stills at the word times could.
+- **The title and the captions must know about each other.** A caption pushed down to clear a chin landed on the title. Now captions stay above a low title
+  (`capy` in `vlog.py`), and when the face is low the title goes to the top over the sky.
+- Uncertain word: listen in at least five windows of different length and take what most of them hear. If it stays split, write what is surely said.
+- A sign behind him can carry a political slogan. Read the signs in the frame; move the crop so they are out.
+- A small click from touching the microphone: `cousins-look/declick.py` rebuilds about 6 ms and leaves the picture alone.

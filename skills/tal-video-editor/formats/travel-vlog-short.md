@@ -32,3 +32,13 @@ maybe 1 minute maximum ... similar to Seal on Tour and all these other travel vl
 8. **Tal's tone: curious and warm, never a gotcha.** Take the structure of the interview reel, not the trap. On politics let each side finish its thought,
    and never cut an answer so that it says something else.
 9. A crowd shot or a sign goes in only if it explains the line being said.
+
+## The kit: `system/social-accords/travel-vlog-short/`
+Order for a night of raw camera files (4K wide, English or mixed):
+1. `ingest.py` (words of every clip), `prox.py` (small copies), `read.py 1 60` (read them all), `sheet.py` / `strip.py` (see them).
+2. Write the short in `shorts.py`: clip, from, to, where the frame looks (`f`), who says what (`say`, or `tr` with exact times).
+3. `vlog.py look <key>` (pictures in a minute) and `pre.py <key>` (listening check). Fix. Only then `vlog.py all <key>` (about 3 min).
+4. `check.py <key>` on the finished file, one still a second, then send.
+
+What worked on the first night (143 clips, nine shorts): start on the question; a zoom of 1.15 to 1.35 on the answer gives a second "camera"; kindness between
+strangers (a free drink, a free ride, a free haircut) is as strong as the hard questions.
