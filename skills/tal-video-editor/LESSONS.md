@@ -6543,3 +6543,11 @@ Tal: *"make sure it sounds human and flows, and use my scriptwriting skills"*, *
 - **News he sends:** the headline as text with the outlet and the real date. A clip from a channel only when he says so: short, dated, credited on screen, one separate shot, and tell him his OK is not the owner's.
 - **No blurring of faces** in this film (his words: "Don't blur any faces it's ok").
 - Stopping a job can leave its lock folder behind, and everything after it waits. Check nothing is running, then remove only your own lock.
+
+## 319. His own intro for the long documentary, and a wrong word shouted on camera (2026-12-27)
+
+- **He wrote the intro himself; it goes in word for word.** Shape: bangs and running, "just 16 days ago", one-word "Why?", the reason, two sides in one sentence, signs and confrontations, "come with me", drone diving into the crowd and landing on him, his hardest question, three faces cut before they answer, "Let's dive in", title on the drop. *"let's make the intro like 1-3 mins"*: this one is 1:18. The background part comes after we have arrived with him, not before.
+- **Do not add commas to his lines for the voice.** One added comma made the voice stop three times in one sentence. His own punctuation read fine.
+- **When he shouts the wrong thing** (tear gas): *"just wrote over it, stun grenade or smoke grenade ***"*. Keep the caption, add a star, and the correction in white right above it, about 3 seconds, every time he says it.
+- **A sign label must point at one sign.** Two signs in the picture, one translation: people read it as the bigger one. Crop until one sign is the subject.
+- Faces for "cut before the answer" are adults only, and no answer is given away earlier in the opening.
