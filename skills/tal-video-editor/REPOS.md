@@ -1571,3 +1571,10 @@ Tal's rules (`formats/side-quester-growth.md`: the idea and the human moment bea
 fast montage over a stranger inviting him home. **Never use its score to select.** What is reusable:
 `backend/vision_audio_extractor.py` (cut rate, motion in the first 3 s, audio energy) as a secondary measurement of a cut.
 Frame.io "organise by status" is done by `system/scripts/_sq-status-set.mjs` with the new `SQ PLAN` field instead.
+
+### doorlessai/explainer-video (2026-12-27)
+
+MIT, commit `59c6782`, at `A:/CLAUDE WORK/repos/explainer-video`; wrapper skill `skills/explainer-video`. Read before install: two
+packages (`three`, `playwright-core`), no install scripts, uses the Chrome already here. 133 code-drawn templates. It has no
+headline match cut (Tal's paste said so too), so that was built as `system/scripts/headline-match-cut.py`. Its voice service is
+an outside paid one: not used. First test render (27 Dec, computer busy with a film): the page was not ready inside its fixed 15 s limit, no video. To be tried again on a quiet computer.

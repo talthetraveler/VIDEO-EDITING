@@ -108,6 +108,10 @@ film, short, promo, explainer"*, the same words as his edit requests. **FOOTAGE 
 for `lemo-opuscar` only when the picture is to be DRAWN (an insert, an explainer graphic, "in the transit-map style"),
 and even then the edit it goes into stays `tal-video-editor`.
 
+**FIFTH EXCEPTION, 2026-12-27 (Tal: *"download and install this open source, you can use it"*): `explainer-video` is loadable**
+(`skills/explainer-video`, our own wrapper; library at `A:/CLAUDE WORK/repos/explainer-video`). 133 templates drawn in code
+(Vox map, 3D globe, battle maps). Same collision, same answer: **FOOTAGE stays `tal-video-editor`, always.**
+
 ## 0a-2. SUPERPOWERS — kept, and scoped
 
 Tal, 2026-09-27: *"Can I use superpowers? ... I think it makes it better."*

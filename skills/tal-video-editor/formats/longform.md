@@ -79,3 +79,22 @@ His words: *"it should feel like a Netflix-quality mini-documentary"*, *"8, 10 o
 **Order that came out of it:** heartbeat, bang, fast cuts, two answers that disagree, black and silence, his voice, the promise with three questions and three real answers, then the explainer.
 
 **One week earlier.** A dated aerial shot before the escalation tells people it has happened before. Then the voice must say "And tonight?" to bring them back.
+
+### The thrilling opening: his face, the slam, the headlines, the TV (2026-12-27)
+
+Four references in one evening. *"study the sound design ... deeply ... i need mine to match ... i think it was so thrilling."*
+
+**"Shoot The People" trailer (93 s). MEASURED, sound split into voice, drums, bass and music.**
+- 0 to 5 s: one voice and camera clicks. Music 35 dB under the voice, so really nothing.
+- 5.4 s: drums at full power, a hit every **0.38 s**, 70 to 88 percent of the energy under 120 Hz, a cut every 0.5 to 0.8 s. At 9.0 s **everything stops** (-12 to -29 dB in one second) and one calm voice goes on.
+- 12 to 48 s: single lonely notes over a dark pad, F minor. Photos arrive on a **camera click** (29 photos: 17.6 dB over the room, against 9.5 at random times).
+- 69 to 87 s: drum hits **in pairs** 0.38 s apart, black title cards of 2 to 4 words between them, one tone climbing for 6 s, a hard stop, the title, a long tail.
+- 90 shots, median 0.92 s. Someone is talking three quarters of the time. It ends louder than it starts.
+
+**The $10 Travel Show, "Entering Armenia" (first 75 s).** *"i love that intro ... how it has sound bytes ... tells the amazing story."* Face and the most shocking sentence in the **first second**; at 0.8 s the voice carries on over proof pictures (median shot 1.17 s); a stranger's own sentence at 25 s; "my mission here is simple" at 28 s; "the road trip starts now", then the name of the place on screen at 38 s. Music sits about 3 dB under the voice, never silent.
+
+**Vox text match cut.** *"copy exactly ... more zoomed in and copy sound effects."* Real headlines, the same word locked in one place, **0.2 s each**, the last one held about a second; a page zoomed until the lines run off the edges, tilted 1 to 3 degrees, a colour bar on top, edges out of focus; **one** marker stroke growing across all the pages. Sound on every swap: a shutter, two clicks 57 ms apart, centre about 6.5 kHz, gone in 20 ms. Tool: `system/scripts/headline-match-cut.py`. Only real headlines, copied from the outlet's own page with name and date; the rest of the page is blurred lines, never invented text.
+
+**What we built from it:** his face and his own line with only the street around it, the date on screen -> slam, every shot a multiple of 0.4 s so the cuts land on the drums -> dead stop -> his voice over one lonely note at a time -> headlines on shutter clicks -> two TV sound bites -> "Why?" -> signs with paired hits and a rising tone -> silence for the question -> title.
+
+**TV sound bites** (his call: *"then the TV networks"*): 1.5 to 5 s each, outlet and date on screen, in one separate file so they come out in a minute, and he is told they are not free to use. Check the upload date: a perfect line ("it's close to chaos") was about another week and stayed out. Best use: the anchor says what the narrator just claimed, so the next line can be "Why?".

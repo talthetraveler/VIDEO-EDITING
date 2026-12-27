@@ -6551,3 +6551,15 @@ Tal: *"make sure it sounds human and flows, and use my scriptwriting skills"*, *
 - **When he shouts the wrong thing** (tear gas): *"just wrote over it, stun grenade or smoke grenade ***"*. Keep the caption, add a star, and the correction in white right above it, about 3 seconds, every time he says it.
 - **A sign label must point at one sign.** Two signs in the picture, one translation: people read it as the bigger one. Crop until one sign is the subject.
 - Faces for "cut before the answer" are adults only, and no answer is given away earlier in the opening.
+
+## 320. The opening that thrills: silence, slam, dead stop (2026-12-27)
+
+Tal on a trailer: *"study the sound design ... and music ... i need mine to match."*
+- **The thrill is the contrast, not the volume.** Five seconds of almost nothing, then drums on a fixed beat, then a full stop. Our first version had a heartbeat and a riser from the first second, so nothing could slam.
+- **Put his face and his own sentence first.** A black card with a date is not an opening. He had already said the perfect line on camera, in front of a fire. Search the transcripts for what he said before writing a line for him.
+- **Pick the drum speed first, then cut to it.** 150 a minute = 12 frames; every shot is a multiple of 12, speech shots too. The mix script stops if the lengths no longer fit.
+- **Generated music does not always do what was asked.** "A drum on every beat" came back as three single hits. Measure the beat before using it; we cut the best hits out and laid the run ourselves.
+- **Look at what the reference really is.** The sound split showed clicks on photos, not on every cut, and hits in pairs only near the end.
+- **A clip shot vertical is not usable in a wide film** (his note on 0704). Check the picture, not only the words.
+- **"Reduce background noise so you can hear me."** On a street this loud 13 dB was not enough: 20 dB down for every on-camera line, checked by transcribing before and after (829 of 883 words understood, 822 before). At 28 dB words bent ("care" became "scare"). The cleaner's model need not run again for another strength: cleaned = k*raw + (1-k)*voice, so solve for the voice (proved to -40 dB).
+- **Start a line on its own first word.** "injured, how dare you do that?" leaked the end of the sentence before. Transcribe the finished mix, not only the plan.
