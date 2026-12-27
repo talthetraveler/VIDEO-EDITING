@@ -63,7 +63,7 @@ class Shot:
         x=sh["x"]; s.sh=sh; s.k=skip; s.mz=bool(getattr(p["m"],"HIDE",{}).get(sh["id"])) or bool(getattr(p["m"],"SIGN",{}).get(sh["id"])); s.mv=x[6] or [[0,1,.5,.5],[9,1,.5,.5]]; f,off=p["m"].src(x[1]); ss=x[2]-off
         if s.mz: f=f"{p['E']}/mezz/{x[0]}.mp4"; ss=0; s.mv=[[0,1,.5,.5],[9,1,.5,.5]]
         w,h,hdr=probe(f); mzm=max(m[1] for m in s.mv)*max(q[2] for q in sh["pieces"]); tw=min(w,int(np.ceil(1080*min(mzm,2)/2)*2)) if w>1080 else w; th=int(round(tw*h/w/2)*2); s.w,s.h=tw,th
-        vf=f"fps=30,scale={tw}:{th}:flags=area,"+(HDR if hdr else "")+f"eq=gamma={GP.get(str(x[1])[:4],GAM)},"+CUBE+(",unsharp=7:7:.55:5:5:0" if tw>800 else ",unsharp=5:5:.5:3:3:0"); s.r=Rd(f,ss+skip/30,vf,tw,th)
+        vf=f"fps=30,scale={tw}:{th}:flags=area,"+(HDR if hdr else "")+("null" if sp.get("nograde") else f"eq=gamma={GP.get(str(x[1])[:4],GAM)},"+CUBE)+(",unsharp=7:7:.55:5:5:0" if tw>800 else ",unsharp=5:5:.5:3:3:0"); s.r=Rd(f,ss+skip/30,vf,tw,th)
     def rd(s):
         I=s.r.rd(); t=s.k/30; z,cx,cy=at(s.mv,t); W,H=s.w,s.h; cw=min(W,H*9/16)/z; ch=cw*16/9; l=min(max(cx*W-cw/2,0),W-cw); u=min(max(cy*H-ch/2,0),H-ch)
         q=next((q for q in s.sh["pieces"] if q[0]<=s.k<q[1]),s.sh["pieces"][-1]); s.k+=1; w=cw/q[2]; l,u=l+cw*q[3]-w/2,u+ch*q[4]-w*16/9/2; k=w/1080

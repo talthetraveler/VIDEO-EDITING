@@ -6489,3 +6489,17 @@ his black hair ran into the tree and the red stripe framed his face.
 - A flag, map or logo = a flat, still picture with a thin white edge, in the empty space ABOVE the head (about 375 px wide, centre 252 px from the top).
 - No cut-out tricks "behind the person" for flags. Text behind a head stays allowed only when he asked for it.
 - Fixing one graphic: draw only those frames again, keep the old sound file, save as the next version.
+
+## 315. The reel's colour look must not darken an indoor clip: natural colours on the Lebanese video (2026-12-27)
+
+Tal: "I like the Lebanon one, but take out the color grading." He had liked the same look on the Jaffa video, which was filmed outside in the sun.
+- On this indoor clip I had pushed the look darker (gamma .82 plus the reel's colour table): the black shirt lost its folds, the skin went orange, the middle
+  tones fell by 10 to 34 steps of 255. A clip that needs such a push to fit a look is the wrong clip for that look.
+- Phone footage from a shop or a room keeps its own colours. In the engine: `nograde=True` in the video's spec (no colour table, no gamma; captions, cuts,
+  light flashes and sound stay).
+- Before sending a graded video, put the untouched shot next to the graded one. If the shirt, hair or skin loses detail, leave the grade out.
+- "Take out the grade" = only the colours change. Copy the old sound file as it is, save as the next version.
+- **Every POV walk-up opens with its title card, also when it is redone in another look** (Tal, same day: "the intro for this POV video needs a title card.
+  POV meeting a Lebanese Christian in Israel"). His own card (reel DhV54H_hisX): white rounded box about 955 x 132 px, top edge 318 px down, black Arial Bold
+  caps 40 px, the flag and the cross inside line 1, the Israel flag on line 2. There from the first frame, gone (about 4 s) before the next graphic comes.
+- A changed drawing function must be tested on a FULL render, not only on the frames that were drawn again: the arrow graphic crashed two versions later.
