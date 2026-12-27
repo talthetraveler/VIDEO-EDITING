@@ -132,3 +132,4 @@ What to take:
 
 What not to take: the angle. He sets out to expose people. Tal is curious and fair to everybody on camera.
 
+**Thumbnail and title:** `formats/youtube-thumbnail.md`.

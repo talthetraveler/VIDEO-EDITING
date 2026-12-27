@@ -981,3 +981,4 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 
 - **nick-shirley-canada-opening** (2026-12-27) - Instagram reel DhOpeJXyexZ, sent by Tal for the long protest documentary ("amazing reference, forget the title screen"). MEASURED: cuts by part, words a minute, loudness by part, every second on a sheet. Findings: `skills/tal-video-editor/formats/longform.md`, lesson 322. Study copy stays on the A: drive, not in the repo.
 
+- **youtube-thumbnails-2026-12-28** - two "I snuck into" search screenshots ("prolly will be like this", "great") and Drew Binsky's video page, sent by Tal for the protest film's thumbnail. LOOKED AT, not measured. Findings: `skills/tal-video-editor/formats/youtube-thumbnail.md`.
