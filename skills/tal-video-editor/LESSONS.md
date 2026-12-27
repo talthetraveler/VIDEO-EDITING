@@ -6593,3 +6593,14 @@ Tal on the first long draft: *"when I'm speaking to someone ... do you hate Arab
 - **Compare the recordings before filtering harder.** Tal's microphone goes into the phone clip: his lines there had about 15 dB more room above the market noise than the glasses. His lines come from the phone, the other person's from the glasses.
 - **Strong cleaning swallows soft replies** ("Yes, I am."). Measure voice against music line by line on the finished file, not on the whole.
 - **Two heavy jobs at once ran the memory out**, the cleaner died, and the builder went on with uncleaned sound. A cleaning step that fails must stop the build, and renders wait in one queue.
+
+## 324. Tal's own voiceover: choosing the takes, and pictures on the exact words (2026-12-28)
+
+His words: "Obviously I made mistakes so just choose the parts", "when I speak about October 7th, I put footage of October 7th ... he never declared about Hamas, then find an article about that".
+
+- **A transcript of a whole recording hides repeats.** It read two false starts as clean sentences (a half sentence said twice, a name and verb said twice). Two seconds with no words in a line is the sign. Cut the takes, then transcribe **every phrase by itself** and read the list.
+- **Never glue half of one take to half of another inside a sentence.** Join only in a real silence, between phrases.
+- **His script changes when he speaks.** The words he really said become the script; graphics and shots are timed to them. Lines he skipped are dropped, not read by an AI voice.
+- **No robot voice next to his real one.** Where he did not record, the street sound carries it and hard facts go on screen as text.
+- **Every claim gets its picture on that word:** the event gets footage of that day (dated on screen), a claim about a person gets the real headline, outlet and date, and that person's own answer under it.
+- **Footage of an attack: wide and human, never cruel.** People running, places, memorials. No victims, captives, blurred bodies or children. Check that a clip really is from that day before putting a date on it.
