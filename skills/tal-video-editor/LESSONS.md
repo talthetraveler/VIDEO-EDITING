@@ -6424,7 +6424,7 @@ you deliver any videos."
 - **A wider view can show what the old crop was hiding** (a phone number on a sign). Look at stills after any change that widens a shot.
 - **Originals from our own HDR conversion are brighter than phone copies**: compare one frame side by side and match before rendering.
 - **A country he comes from:** its flag waves behind his head on the words ("From Lebanon"), and flag, arrow, flag under the captions for
-  "from Lebanon to Israel" (`flagfx.py`). No old war photos for a personal story they do not belong to.
+  "from Lebanon to Israel" (`flagfx.py`). **The flag behind the head is out: see 314.** No old war photos for a personal story they do not belong to.
 - Read every caption alone: one wrong word turned "I can't hate anybody" into "I can hate anybody".
 
 ## 311. Listen before the render, not only after (2026-12-27, protest shorts)
@@ -6481,3 +6481,11 @@ video. And do you think I should make it square so people can see it fully? ... 
   first to the last frame. In a tall clip: `band=420, blur=1, box=1` without `ph`, so the picture stays tall and the title still never lands on a face.
   Captions then sit lower (1180 to 1690), because the whole picture moves down.
 - "Show me the videos you made" = send ALL recent ones again as files, newest version of each, not a list of names.
+
+## 314. A flag is a clean picture in free space, never behind a head (2026-12-27, Lebanese)
+
+Tal: "the lebanon flag is wrong, like covering his face, so just put a picture of the flag." The big waving flag was cut out around his head, so
+his black hair ran into the tree and the red stripe framed his face.
+- A flag, map or logo = a flat, still picture with a thin white edge, in the empty space ABOVE the head (about 375 px wide, centre 252 px from the top).
+- No cut-out tricks "behind the person" for flags. Text behind a head stays allowed only when he asked for it.
+- Fixing one graphic: draw only those frames again, keep the old sound file, save as the next version.
