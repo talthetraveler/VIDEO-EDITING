@@ -6586,7 +6586,7 @@ Tal on the first long draft: *"when I'm speaking to someone ... do you hate Arab
 
 ## 323. Sivan V6: his notes, and cleaner street voices (2026-12-27)
 
-- **The person is fully in the picture on the first frame.** "At the beginning you don't see her." The glasses were still turning; the second camera already had her face. Look at frame 0, not at the first second.
+- **The person is fully in the picture on the first frame.** "At the beginning you don't see her." The glasses were still turning; look at frame 0, not at the first second. **But keep HIS view for the opening:** I swapped to the second camera and he said no, "with my VID like it was before". The fix: start his glasses video at the first frame where she is whole and play its first 1.3 s about 17% slower until it is back in time with the sound.
 - **Start on the question that matters**, not on "Hi, how are you?". Then a slow small zoom on her.
 - **Captions: one line, then it switches** ("is to spread" / "love and light"), higher, about the middle of the frame. He said "Let's have captions like that. It's better."
 - **Cut her answer to the strongest sentence** ("My family was murdered."); the music changes on that sentence.
