@@ -101,8 +101,9 @@ def capy(p):
         elif "cap" in sh: Y=sh["cap"]
         else:
             def hit(Y): return sum(1 for k,a,u,b,d in vis if b>150 and a<930 and u<Y+25 and d>Y-85 and any(c["s"]-sh["f0"]-3<=k<=c["e"]-sh["f0"]+3 for c in C))
-            top=p.get("title_y",250)-115 if p.get("title_y",250)>900 and sh["f0"]<int(p.get("title_s",6)*30) else 1600   # never on the title
+            top=p.get("title_y",250)-115 if p.get("title_y",250)>900 and sh["f0"]<int(p.get("title_s",6)*30) else (1700 if p.get("box") else 1600)   # never on the title
             if "ph" in p: lo,hi,best=BAND+int(PH*.62),BAND+PH-55,BAND+int(PH*.84)      # square: low on the picture, above its edge
+            elif p.get("box"): lo,hi,best=1180,1690,1420      # tall picture under a title strip: everything sits lower
             else: lo,hi,best=1180,1600,1330
             Y=min([Q for Q in [last]+list(range(lo,hi,20)) if lo<=Q<=min(hi,top)],key=lambda Y:(hit(Y),abs(Y-best)*.2+abs(Y-last))) if C else last
             sh["hit"]=hit(Y)

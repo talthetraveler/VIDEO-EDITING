@@ -6477,3 +6477,7 @@ video. And do you think I should make it square so people can see it fully? ... 
   planning a silent card: he often says it on camera. `cta=[(text, colour, size, height), ...]` and `cta=1` on the last shot, about 3 s.
 - A clip filmed sideways: make an upright copy in `turned/` (never touch the original) and give it its own number.
 - A comment word only works with an auto-reply behind it: tell him it needs the YouTube link, and set it up only after his yes.
+- **The white title box is now the title of every protest clip** (Tal: "for the clips from protest just fix title like that"): on top, flag inside, from the
+  first to the last frame. In a tall clip: `band=420, blur=1, box=1` without `ph`, so the picture stays tall and the title still never lands on a face.
+  Captions then sit lower (1180 to 1690), because the whole picture moves down.
+- "Show me the videos you made" = send ALL recent ones again as files, newest version of each, not a list of names.
