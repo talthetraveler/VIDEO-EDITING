@@ -6512,6 +6512,20 @@ Tal, after 11 protest clips and a mixed cut: "I need best vlog from the protest,
 - **Look for the same stranger in two clips.** He charged ten shekels, and two clips later he gave Tal one for free "because you're kind". Asking a high price and
   then giving it away is a joke with a warm ending: that is the whole video, 21 seconds.
 - One idea, one title that sets up the joke ("Everyone came to protest. He came to sell iced tea"), 20 to 28 s, first spoken word in the first 0.1 s.
-- Do not promise what the camera did not catch: Tal shouts "50 horses", but no horse can be seen, so there is no horse video.
+- Do not promise what the camera did not catch, but look at EVERY clip before saying it is not there (see 317: I said "no horses", they were in a clip I had not opened).
 - Never let a joke lean on "they came to make money" about people at a Jewish or Arab event. Cut that line, the joke works without it.
 - Say honestly that nobody can promise a number of views.
+
+## 317. The mini documentary: he opens it live, B-roll runs over his voice, one question goes round (2026-12-27)
+
+Tal: "a series of questions, do you hate Palestinians, and a bunch of their answers. Or more a documentary: right now I'm here in the protest, and all the
+B-roll of the horses and the cops. B-roll over me speaking, clean up my audio. 0707 is vertical, start with that."
+- Shape: he says where he is, full screen vertical -> police and horses land on the WORD that names them -> why everyone is here (one line) -> "I have no political
+  stance, I'm here to document" -> the funny one -> the same question to person after person, a 2 s police, horse or fire shot between them -> the most human answer
+  -> his own closing line.
+- His voice keeps running while the picture changes. In the protest engine that is `over=[(from,to,dict(c=,a=,f=))]` on a shot; `full=1` fills the phone, `lift` opens a dark shot.
+- A clip filmed sideways says 3840x2160 with no rotation. Turn it, look at a frame, check it is not upside down.
+- **"It is not in the footage" needs a strip of every clip.** I trusted the clips where he shouts "horses" and missed the one where a whole minute of them is in view.
+- Who says a line is decided by the mouth, not by the transcript: two lines had the wrong speaker colour until I looked frame by frame.
+- Fair means telling Tal who was left out: when an answer that says "yes" is not in the cut, say so when sending, and never let the title claim "everyone said no".
+- Read the signs behind him. On "I don't have any political stance" a political poster stood over his head: closer frame.
