@@ -6503,3 +6503,15 @@ Tal: "I like the Lebanon one, but take out the color grading." He had liked the 
   POV meeting a Lebanese Christian in Israel"). His own card (reel DhV54H_hisX): white rounded box about 955 x 132 px, top edge 318 px down, black Arial Bold
   caps 40 px, the flag and the cross inside line 1, the Israel flag on line 2. There from the first frame, gone (about 4 s) before the next graphic comes.
 - A changed drawing function must be tested on a FULL render, not only on the frames that were drawn again: the arrow graphic crashed two versions later.
+
+## 316. "The best one to post now, crazy, funny" = one funny idea, not one more mix (2026-12-27)
+
+Tal, after 11 protest clips and a mixed cut: "I need best vlog from the protest, show me 2-3 to post now. Something crazy funny good."
+- Read ALL the night's transcripts again for the joke, not for the topic. The funniest answer of the night (a seller who, asked if he cares about the
+  protest, says "Nah") was in none of the first 11 clips.
+- **Look for the same stranger in two clips.** He charged ten shekels, and two clips later he gave Tal one for free "because you're kind". Asking a high price and
+  then giving it away is a joke with a warm ending: that is the whole video, 21 seconds.
+- One idea, one title that sets up the joke ("Everyone came to protest. He came to sell iced tea"), 20 to 28 s, first spoken word in the first 0.1 s.
+- Do not promise what the camera did not catch: Tal shouts "50 horses", but no horse can be seen, so there is no horse video.
+- Never let a joke lean on "they came to make money" about people at a Jewish or Arab event. Cut that line, the joke works without it.
+- Say honestly that nobody can promise a number of views.
