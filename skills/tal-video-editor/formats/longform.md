@@ -118,8 +118,13 @@ Studied: every second on a contact sheet, a close look at two graphics, transcri
 
 About 23 cuts a minute, a shot is 2 seconds in the middle, 180 words a minute, almost no moment without a voice after the first 19 seconds.
 
+**Why he sent it (his words, same day): "I showed you that reel not really to copy the maps ... I liked the storytelling", "I loved Nick Shirley's voiceover. They really told the story, and then said, all right, now we're getting into."** A reference is for the thing he loved: ask or listen for it before copying the most visible trick.
+
+The voiceover order to reuse, in Tal's own words and subject:
+1. real people, no introduction; 2. the claim in one sentence; 3. why it matters; 4. what it cost him to film it; 5. who you will meet, one line for each person, and THAT person finishes the line; 6. "to understand why, first..."; 7. the story so far, with a real person after every part; 8. "Now, let's get into it", and the vlog starts.
+
 What to take:
-- **A photo on the map becomes the footage.** The camera travels over a paper map to a pinned photo, the photo fills the screen and starts to move, and the person speaks. Built for the protest film: `gfx_b/map.py`, the last seconds.
+- **A photo on the map becomes the footage** (a detail, he said fine, not the point). The camera travels over a paper map to a pinned photo, the photo fills the screen and starts to move, and the person speaks. Built for the protest film: `gfx_b/map.py`, the last seconds.
 - **The voiceover never runs long alone.** After one or two sentences a real person finishes the thought.
 - **Every number is shown on the paper it came from**, with a marker over it.
 - **Say what made it hard to film.** For Tal: with the police, the grenades, the horses.
