@@ -6438,3 +6438,7 @@ you deliver any videos."
 - Uncertain word: listen in at least five windows of different length and take what most of them hear. If it stays split, write what is surely said.
 - A sign behind him can carry a political slogan. Read the signs in the frame; move the crop so they are out.
 - A small click from touching the microphone: `cousins-look/declick.py` rebuilds about 6 ms and leaves the picture alone.
+- **Check the language of every shot, not of the clip.** A man answered in Hebrew and then said it again in English; the caption carried the English
+  sentence over the Hebrew one. `ear2.py` prints both readings: when the Hebrew line is a clean sentence, he is speaking Hebrew. Move the shot.
+- A caption that is too long gets split in two, never made smaller than the others.
+- Small pops from the microphone are repaired in `vlog.py join` (`pops.py`: only spikes 38 times sharper than the sound around them, about 2 ms each).

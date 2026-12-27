@@ -12,7 +12,16 @@ def T(c):
 nz=lambda w: re.sub(r"[^\w]","",w.lower())
 def say(sh):
     """caption pieces with times: my wording, laid on the heard word times"""
-    if "tr" in sh: return [(a,b,w,t) for a,b,w,t in sh["tr"]]
+    if "tr" in sh:
+        R=[]
+        for a,b,w,t in sh["tr"]:   # a long line becomes two or three, it never shrinks
+            n=max(1,-(-len(t)//24)); W_=t.split(); q=[[]]
+            for x in W_:
+                if q[-1] and len(q)<n and len(" ".join(q[-1]+[x]))>len(t)/n+3: q.append([])
+                q[-1].append(x)
+            c=[" ".join(x) for x in q]; tot=sum(map(len,c)); u=a
+            for x in c: v=u+(b-a)*len(x)/tot; R.append((u,v,w,x)); u=v
+        return R
     G=[w for w in T(sh["c"])["words"] if sh["a"]-.25<(w[1]+w[2])/2<sh["b"]+.25]; L=[(q,w) for q,t in sh.get("say",[]) for w in t.split()]
     if not L: return []
     ts=[None]*len(L); m=difflib.SequenceMatcher(None,[nz(w) for _,w in L],[nz(g[0]) for g in G],autojunk=False)
@@ -167,7 +176,7 @@ def sound(key):
         g+=-14-l
     print(key,"sound done, loudness",l)
 def join(key):
-    f=P+f"out/{key}/"; n=plan(key)["file"]; subprocess.run(["ffmpeg","-v","error","-y","-i",f+"pic.mp4","-i",f+"mix.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","256k","-movflags","+faststart",f+n+"_REVIEW.mp4"],check=True); d=plan(key)["end"]/30; r=int(min(3000,26*8192/d-150)); subprocess.run(["ffmpeg","-v","error","-y","-i",f+n+"_REVIEW.mp4","-vf","scale=720:1280:flags=lanczos","-c:v","libx264","-preset","medium","-crf","23","-maxrate",f"{r}k","-bufsize",f"{2*r}k","-threads","4","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-movflags","+faststart",f+n+"_preview.mp4"],check=True); print(key,"READY",round(d,1),"s",round(os.path.getsize(f+n+"_preview.mp4")/1e6,1),"MB")
+    f=P+f"out/{key}/"; n=plan(key)["file"]; import pops; q=pops.fixwav(f+"mix.wav"); print(key,"pops repaired",q); subprocess.run(["ffmpeg","-v","error","-y","-i",f+"pic.mp4","-i",f+"mix.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","256k","-movflags","+faststart",f+n+"_REVIEW.mp4"],check=True); d=plan(key)["end"]/30; r=int(min(3000,26*8192/d-150)); subprocess.run(["ffmpeg","-v","error","-y","-i",f+n+"_REVIEW.mp4","-vf","scale=720:1280:flags=lanczos","-c:v","libx264","-preset","medium","-crf","23","-maxrate",f"{r}k","-bufsize",f"{2*r}k","-threads","4","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-movflags","+faststart",f+n+"_preview.mp4"],check=True); print(key,"READY",round(d,1),"s",round(os.path.getsize(f+n+"_preview.mp4")/1e6,1),"MB")
 def look(key):
     """a quick sheet from the small previews: start, middle and end of every shot in its frame, with the caption line drawn"""
     p=capy(plan(key)); R=[]
