@@ -978,3 +978,6 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 - **efe-protest-sounds + times-now-protest + apt-drone** (2026-12-27) - three YouTube links Tal sent for the long documentary (JRbgxm86SjU, 0urhXjindNI, PkTZ3ffNDT8). MEASURED: cut rate, black and picture lengths, loudness of the opening; the other two looked at as picture sheets. Findings: `skills/tal-video-editor/formats/longform.md`. Study copies stay on the A: drive, not in the repo.
 
 - **shoot-the-people-trailer + ten-dollar-travel-armenia + vox-match-cut** (2026-12-27) - three YouTube links Tal sent for the opening of the long documentary (6xtzfNP-Yz8, ilg6pVufxh0, OzPzbvVjmFE). MEASURED: every shot, cut rate, loudness by the second, sound split into voice, drums, bass and music, drum spacing, camera clicks against photos, the rising tone, the match cut's click. Findings: `skills/tal-video-editor/formats/longform.md`, lesson 320. Study copies stay on the A: drive, not in the repo.
+
+- **nick-shirley-canada-opening** (2026-12-27) - Instagram reel DhOpeJXyexZ, sent by Tal for the long protest documentary ("amazing reference, forget the title screen"). MEASURED: cuts by part, words a minute, loudness by part, every second on a sheet. Findings: `skills/tal-video-editor/formats/longform.md`, lesson 322. Study copy stays on the A: drive, not in the repo.
+

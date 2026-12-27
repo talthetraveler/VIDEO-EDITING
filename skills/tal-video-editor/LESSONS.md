@@ -6563,3 +6563,24 @@ Tal on a trailer: *"study the sound design ... and music ... i need mine to matc
 - **A clip shot vertical is not usable in a wide film** (his note on 0704). Check the picture, not only the words.
 - **"Reduce background noise so you can hear me."** On a street this loud 13 dB was not enough: 20 dB down for every on-camera line, checked by transcribing before and after (829 of 883 words understood, 822 before). At 28 dB words bent ("care" became "scare"). The cleaner's model need not run again for another strength: cleaned = k*raw + (1-k)*voice, so solve for the voice (proved to -40 dB).
 - **Start a line on its own first word.** "injured, how dare you do that?" leaked the end of the sentence before. Transcribe the finished mix, not only the plan.
+
+## 321. When he asks, cut in on the person; the strongest question goes in the hook without its answer (2026-12-27)
+
+Tal on the first long draft: *"when I'm speaking to someone ... do you hate Arabs? Then maybe cut and zoom, just make the camera zoomed in on him."* and *"do you care about the Gazan people? I think that should be in the hook ... but not with his answer."*
+- **Two people in one long shot is a wide AND a close-up.** Wide while he asks, a hard cut to 1.3 to 1.8x on the person as the answer starts, back to the wide when he speaks again. 4K source stays sharp up to 2x.
+- **The frame follows the face.** On a handheld phone the person drifts: find the face five times a second, smooth over half a second, never lock the crop to one point. A masked man has no face for the machine to find: follow the head shape instead, and look at every one.
+- **Leave short answers wide.** Under 1.2 s a zoom in and out is a flash.
+- **The hook takes the question and the face, never the answer.** Look for the half second when the person takes the question in and has not spoken yet, slow it down, cut there.
+- **Ask which voice before making a narration.** *"what about the voiceover, you need to ask me."* His answer, now standing: ElevenLabs TAL VOICE for drafts, his own recording for the final. Write the lines so they can be recorded one by one and swapped in.
+
+## 322. His notes on the first long cut (protest film, 2026-12-27)
+
+- **The picture changes with the name.** Netanyahu is on screen, the voice says he was replaced: the photo has to become the new man on that word, not stay.
+- **The headline flash lands on a spoken line and hands over.** Voice line, about three seconds of flashing headlines, then straight into the TV line. No second news clip in between.
+- **Shouting is cut to the shout.** "Tear gas, get down" came with a pause before it and after it. Start on the first word, leave on the last.
+- **No odd zoomed sign for a cutaway.** He called it "a weird cut". Use his own footage of the place: police, fire, crowd, him talking.
+- **A run of hard questions with no answers, then one short shot for each reason people came.** Then "to understand why" and the explainer. After the explainer it is a vlog: "Alright guys, so I decided to pull up."
+- **A cloned voice in single short lines sounds robotic.** Whole paragraphs in one take, the newer engine (eleven_v3, stability 0.5), then cut into lines, sounds closer to talking. It is still a copy: ask him for a voice note early, with the lines numbered, and be ready to change words while he records.
+- **One question carries the script.** Asked once before the vlog, tested on every person, answered at the end.
+- **Edit a script file with a check that it still opens.** A line with an apostrophe broke the file for a minute while shots were being drawn from it.
+

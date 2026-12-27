@@ -80,6 +80,10 @@ His words: *"it should feel like a Netflix-quality mini-documentary"*, *"8, 10 o
 
 **One week earlier.** A dated aerial shot before the escalation tells people it has happened before. Then the voice must say "And tonight?" to bring them back.
 
+### Every interview: cut in when he asks (2026-12-27)
+
+Tal: *"do you hate Arabs? Then maybe cut and zoom, just make the camera zoomed in on him."* Wide on his question, hard cut to a close-up (1.3 to 1.8x, following the face, creeping in 5 percent) for the answer, wide again when he speaks. Nothing under 1.2 s. The strongest question also goes in the hook, cut on the face before the answer. Narration: ElevenLabs TAL VOICE in drafts, his own recording in the final. LESSONS 321.
+
 ### The thrilling opening: his face, the slam, the headlines, the TV (2026-12-27)
 
 Four references in one evening. *"study the sound design ... deeply ... i need mine to match ... i think it was so thrilling."*
@@ -98,3 +102,28 @@ Four references in one evening. *"study the sound design ... deeply ... i need m
 **What we built from it:** his face and his own line with only the street around it, the date on screen -> slam, every shot a multiple of 0.4 s so the cuts land on the drums -> dead stop -> his voice over one lonely note at a time -> headlines on shutter clicks -> two TV sound bites -> "Why?" -> signs with paired hits and a rising tone -> silence for the question -> title.
 
 **TV sound bites** (his call: *"then the TV networks"*): 1.5 to 5 s each, outlet and date on screen, in one separate file so they come out in a minute, and he is told they are not free to use. Check the upload date: a perfect line ("it's close to chaos") was about another week and stayed out. Best use: the anchor says what the narrator just claimed, so the next line can be "Why?".
+
+## Reference: Nick Shirley, "Inside Canada's" opening (DhOpeJXyexZ, sent by Tal 2026-12-27: "amazing reference, forget the title screen")
+
+Studied: every second on a contact sheet, a close look at two graphics, transcript with word times, cuts and loudness measured on the picture strip only (it is a 16:9 film inside a black vertical frame; the first count was wrong because most of the frame never changes). The title strip on top is not to be copied.
+
+| part | seconds | what happens | cuts a minute |
+|---|---|---|---|
+| street answers | 0-19 | six short exchanges with no introduction, the hardest one third | 25 |
+| the claim | 19-42 | his voice over a wall of papers, then an article, then a table with the number marked in yellow | 31 |
+| what it cost him to film it | 42-73 | stopped at the border, followed, his photo handed out | 27 |
+| "in this video" | 73-101 | a map, one photo for each place, then the total | 13 |
+| "now let's go show you" | 101-150 | in a car with someone who knows, pictures over what he says | 26 |
+| first place | 150-173 | map pin, the money on paper, then inside | 16 |
+
+About 23 cuts a minute, a shot is 2 seconds in the middle, 180 words a minute, almost no moment without a voice after the first 19 seconds.
+
+What to take:
+- **A photo on the map becomes the footage.** The camera travels over a paper map to a pinned photo, the photo fills the screen and starts to move, and the person speaks. Built for the protest film: `gfx_b/map.py`, the last seconds.
+- **The voiceover never runs long alone.** After one or two sentences a real person finishes the thought.
+- **Every number is shown on the paper it came from**, with a marker over it.
+- **Say what made it hard to film.** For Tal: with the police, the grenades, the horses.
+- **"Let's go show you"** is the door from the setup into the vlog.
+
+What not to take: the angle. He sets out to expose people. Tal is curious and fair to everybody on camera.
+
