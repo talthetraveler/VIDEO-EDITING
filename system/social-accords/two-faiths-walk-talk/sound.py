@@ -1,7 +1,7 @@
 """python sound.py -> build/mix.wav : clean voices at the reel's own levels + our music in the reel's sections + light-flash sounds"""
 import sys,os,subprocess,numpy as np,soundfile as sf; P=os.path.dirname(os.path.abspath(__file__)).replace("\\","/"); sys.path.insert(0,P)
 from plan import *; from scipy.signal import butter,sosfilt
-SR=48000; M="A:/CLAUDE WORK/The_Social_Accords/Montana_Zion_Family/Assets/music/"; X="C:/Users/taldo/Downloads/videos to edit/skills/tal-video-editor/assets/sfx/"; T=2416/30; END=T+1.8; N=int(END*SR); os.makedirs(P+"/build",exist_ok=True)
+SR=48000; M=(os.environ.get("SA_MUSIC") or __import__("glob").glob("A:/CLAUDE WORK/The_Social_Accords/Montana_*_Family/Assets/music/")[0].replace("\\","/")); X="C:/Users/taldo/Downloads/videos to edit/skills/tal-video-editor/assets/sfx/"; T=2416/30; END=T+1.8; N=int(END*SR); os.makedirs(P+"/build",exist_ok=True)
 OFF=dict(eval(open(P+"/offsets.json").read())) if os.path.exists(P+"/offsets.json") else {}
 def rd(f,a=0,d=None): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-ss",f"{a:.4f}"]+(["-t",f"{d:.4f}"] if d else [])+["-i",f,"-ac","2","-ar",str(SR),"-f","f32le","-"],capture_output=True).stdout,np.float32).reshape(-1,2).copy()
 rms=lambda x:float(np.sqrt((np.asarray(x,float)**2).mean())+1e-9); dB=lambda v:20*np.log10(v)
@@ -31,7 +31,7 @@ def riser(d,tail):        # noise sweep + shimmer that climbs to a peak and fall
     n=int((d+tail)*SR); t=np.arange(n)/SR; e=np.where(t<d,(t/d)**2.4,np.exp(-(t-d)/.32)); z=rng.standard_normal((n,2)); lo=sosfilt(butter(2,[250,1800],"bandpass",fs=SR,output="sos"),z,axis=0); hi=sosfilt(butter(2,[2500,9000],"bandpass",fs=SR,output="sos"),z,axis=0); u=np.clip(t/d,0,1)[:,None]
     sh=sum(np.sin(2*np.pi*q*t+p)*(1+.4*np.sin(2*np.pi*r*t)) for q,p,r in ((2900,0,5),(5020,1,7),(8010,2,6)))[:,None]*.05; x=(lo*(1-.6*u)+hi*.7*u+sh*u**2)*e[:,None]; return x/np.abs(x).max()
 hit=rd(X+"impact-bass-1.mp3"); hit/=np.abs(hit).max(); spk=rd(X+"sparkle.mp3"); spk/=np.abs(spk).max(); wh=rd(X+"whoosh-cinematic.mp3"); wh/=np.abs(wh).max()
-put(hit,.12,.16); put(riser(1.65,1.3),.2,.15); put(riser(1.4,1.4),37.6,.5); put(riser(1.0,1.6),79.5,.26); put(hit,80.47,.22)
+SW=sf.read(P+"/swell.wav")[0]; put(SW,0,1.); put(SW,39.13-1.86,.62); put(SW,80.5-1.86,.6)
 def huh():               # the comic "huh" before "Screw them": a short low voice-like honk that slides up, made here, not copied
     d=.36; t=np.arange(int(d*SR))/SR; f0=np.interp(t,[0,.08,.2,d],[112,124,146,182]); ph=2*np.pi*np.cumsum(f0)/SR; F=[(620,130),(1150,200),(2500,350)]; x=0
     for h in range(1,28): x=x+np.sin(h*ph)*sum(np.exp(-((h*f0-c)/w)**2)*a for (c,w),a in zip(F,(1,.6,.25)))/h**.35

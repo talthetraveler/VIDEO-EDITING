@@ -1,4 +1,11 @@
-# Two faiths, walk and talk - big word captions + Arabic line (the "Jews and Muslims are cousins" reel)
+# Two faiths, walk and talk - big word captions (the "Jews and Muslims are cousins" reel)
+
+> **Tal, 27 December 2026, wins over everything below:** (1) **No Arabic captions**, on any video ("take out all Arabic captions, no need"). The
+> Arabic measurements below only describe the original reel. (2) **The opening sound is a soft swell** that builds from almost nothing (-46 dB to
+> -13.5 dB in 1.86 s) and stops on the cut: `swell.py`. Never a boom or steady hiss over the first words. (3) He likes this look and wants it on
+> his street interviews: colour, close-ups, captions, big words behind the head. **Any project with a `shots.py` can be redone in it with
+> `system/social-accords/cousins-look/`** (`bash one.sh <key>`): new framing at each new sentence, gold key words, big words that land when they
+> are said, light flash before the turn and the gold ending, voices levelled line by line, music in sections.
 
 Tal, 2026-12-27, about `@thesocialaccords` reel DeKdfwTIlWS (6 Oct 2026, 27.6K likes): *"Watch this video frame by frame, every
 single caption, color grading, sound effects, every single sound design ... Literally recreate it."*

@@ -6400,3 +6400,14 @@ Tal sent a posted reel and asked for an exact copy. It was the same interview as
   gave 300 false hits: one file was 44.1 kHz and the other 48 kHz. Resample before comparing (LESSONS 53 again).
 - **Voice cleaning ate the laugh after a joke.** On laughs and reactions use the raw sound; elsewhere mix 30% raw back in.
 - Recipe: `formats/two-faiths-walk-talk.md`.
+
+## 309. The opening sound, no Arabic, and one look for all street interviews (2026-12-27)
+Tal on Muslim From Jaffa V3: "the audio in the beginning is messed up", then "this color grading ... implement that on the past videos", then
+"take out all Arabic captions, no need".
+- **Cause of the bad opening:** our boom + white noise sat at a constant -17 dB over "Excuse me"; the reel starts near -46 dB and climbs. Measure an
+  effect as a CURVE over time, not one average level. Check: transcribe the first 10 s of the finished file.
+- **No Arabic line on any video** unless he asks for it.
+- **The colour look was measured on normal (SDR) phone clips.** iPhone HDR clips go through the corrected HDR chain first (LESSONS 303), then the look.
+- **Words behind the head:** a person cut-out also catches poles and flags. Above the chin only the area around a detected face counts as "in front";
+  if no face is found for a moment, keep the last area, or the letters get chopped. No room above a big hat = no big word.
+- **Voice cleaning only on the parts the film uses** (1.2 s extra each side), not whole clips: same result, half the time.

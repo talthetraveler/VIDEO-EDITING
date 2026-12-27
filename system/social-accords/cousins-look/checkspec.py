@@ -1,0 +1,3 @@
+import sys; sys.path.insert(0,__file__.rsplit("\\",1)[0].rsplit("/checkspec",1)[0]); from specs import S; from lines import shots
+for k,s in S.items():
+    E,m,sh=shots(s["base"]); A={l.split(" ",1)[0]:l.split(" ",1)[1].split("|") for l in s["ar"].strip().split("\n")}; bad=[(x["id"],len(x["sent"]),len(A.get(x["id"],[]))) for x in sh if len(x["sent"])!=len(A.get(x["id"],[]))]; ids=[x["id"] for x in sh]; print(k,len(ids),"shots, sentences",sum(len(x["sent"]) for x in sh),"MISMATCH" if bad else "ok",bad,[i for i in A if i not in ids],[q for q in [s["leak"]]+[b[0] for b in s["big"]]+[z for m_ in s["music"] for z in m_[2:4] if z] if q not in ids])

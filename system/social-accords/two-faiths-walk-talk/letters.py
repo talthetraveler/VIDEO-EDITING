@@ -2,7 +2,7 @@ import sys,os,json,html,subprocess,re; sys.path.insert(0,os.path.dirname(os.path
 from plan import *; from PIL import Image
 P=os.path.dirname(os.path.abspath(__file__)).replace("\\","/"); FT="file:///C:/Users/taldo/Downloads/videos%20to%20edit/system/projects/ai-story-kit/tal/fonts/"
 Y0,CH,COL=1040,400,5; cells=[]
-J=[dict(en=e,ar=a) for _,e,a in CAP]+[dict(en="",ar=A1)]
+J=[dict(en=e,ar="") for _,e,a in CAP]+[dict(en="",ar="")]
 G=[dict(k="exhi",t="EXCUSE ME",l=148,r=928,b=607,c=101,it=1),dict(k="exlo",t="EXCUSE ME",l=175,r=954,b=1273,c=101,it=1),dict(k="ram",t="RAMADAN",l=72,r=1015,b=645,c=134),dict(k="wedo",t="WE DO",l=82,r=452,b=456,c=68,se=1),dict(k="days",t="DAYS",l=125,r=563,b=322,c=124),dict(k="n30",t="30",l=146,r=931,b=812,c=436,g=1),dict(k="yom",t="YOM KIPPUR",l=60,r=1020,b=684,c=113),dict(k="youh",t="YOU HAVE",l=75,r=466,b=527,c=51,se=1)]
 H='''<meta charset=utf8><style>@font-face{font-family:IV;src:url("%sInter.ttf");font-weight:100 900}@font-face{font-family:EG;src:url("%sEBGaramond-Italic.ttf");font-weight:400 800;font-style:italic}
 html,body{margin:0;background:transparent}.c{position:absolute;overflow:hidden}.c span{position:absolute;white-space:pre;line-height:1;font-kerning:normal;font-optical-sizing:none;font-variation-settings:"opsz" 32}</style><body><script>
@@ -32,5 +32,5 @@ def bb(k,i=None):
 T={e:i for i,(f,e,a) in enumerate(CAP)}
 for e,w in (("Thank you, brother.",760),("as we respect",540),("WE'RE *COUSINS*",674),("^101*TZEDAKA*",670),("^122*ZAKAH*",585),("^82HAVE?",354)):
     a=np.array(Image.open(P+f"/cap/c{T[e]:03d}.png")).astype(int)[:215]; y,x=np.where((a[...,3]>200)&(a[...,0]>150)); print(e,"width",x.max()-x.min(),"reel",w,"y",y.min()+Y0,y.max()+Y0)
-a=np.array(Image.open(P+f"/cap/c{T['Thank you, brother.']:03d}.png")).astype(int)[230:]; y,x=np.where((a[...,3]>200)&(a[...,0]>150)); print("arabic x",x.min(),x.max(),"reel 348-737 y",y.min()+Y0+230,y.max()+Y0+230,"reel 1314-1363")
+
 for q in G: print(q["k"],bb(q["k"]),(q["l"],q["r"],q["b"]))

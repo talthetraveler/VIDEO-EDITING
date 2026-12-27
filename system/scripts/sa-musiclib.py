@@ -1,6 +1,6 @@
 """Shared music bed (26 Dec): instrumentals only, because people talk nearly all the time. shots.MUSIC = [(song, first shot, extra seconds in dB, start inside the song)], each runs into the next; the last one carries over the gold ending."""
-import subprocess, wave, numpy as np
-MUS = "A:/CLAUDE WORK/The_Social_Accords/Montana_Zion_Family/Assets/music/"; SR = 48000
+import os, subprocess, wave, numpy as np
+MUS = (os.environ.get("SA_MUSIC") or __import__("glob").glob("A:/CLAUDE WORK/The_Social_Accords/Montana_*_Family/Assets/music/")[0].replace("\\","/")); SR = 48000
 def pcm(f, a, d): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", f, "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2).copy()
 def bed(out, AT, T, OUTRO, MUSIC):
     E_ = T + OUTRO; B = np.zeros((int((T + 3) * SR), 2), np.float32)
