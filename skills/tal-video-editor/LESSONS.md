@@ -6445,3 +6445,16 @@ you deliver any videos."
 - **The last shot ends on a face, on a finished word.** One short ended with the camera dropping to the dark ground and "Thank you" cut in half, while
   the words matched on paper. Look at the last two seconds frame by frame (`sh.py <key>`: one still a second plus the last frame). If the goodbye is
   cut in the recording, end one line earlier.
+
+## 312. "The best one": the most action, very fast, title on top the whole time (2026-12-27, protest night)
+
+Tal, after eleven one-conversation shorts: "Find me the best clip from the protest or make me the best one that's the most action, dramatic and tells
+story ... make sure there is a title on top", then "with the best parts and tear gas and crazy and hair and Arab questions, very fast. 1 minute".
+- **From a big night, also make ONE short of the best moments of the whole night.** One conversation per short is not enough: he wants the action too.
+- **Order that carries a story:** the scariest line first, how he got in, the danger grows, a calm question with a warm answer, more danger, something funny,
+  a question again, run, and his own thought as the ending. Danger and question take turns, so neither gets boring.
+- **Title on top from the first to the last frame.** In selfie shots the face fills the upper half, so a title over the picture lands on it. `band=380` in
+  `shorts.py` gives the title its own dark strip above the picture. The picture gets wider too, so more of the action is seen.
+- A shot of about 1.5 s with no words (horses, fire, water cannon) between two talking shots makes it feel fast. Several people, one same question.
+- **Read what is written on clothes, not only on signs.** The best fire shot had a political slogan on a hoodie. Zoom in on the original before using it.
+- Leave out hurt people and swearing, also when they are the most dramatic seconds.

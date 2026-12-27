@@ -10,7 +10,7 @@ def find(m):
     d=np.abs(np.diff(m,2)); T=[]; h=480
     for i in range(0,len(d)-h,h//2):
         w=d[i:i+h]; k=int(w.argmax()); pk=w[k]
-        if pk<.12: continue
+        if pk<.075: continue
         z=d[max(0,i+k-480):i+k+480]
         if pk>38*np.median(z) and (z>pk*.3).sum()<30 and (not T or i+k-T[-1]>200): T.append(i+k)
     return T

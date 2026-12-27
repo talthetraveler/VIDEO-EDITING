@@ -2,7 +2,7 @@
 A shot: dict(c="0628", a=0.0, b=5.3, f=.5, z=1, say=[("T","What Tal says"),("X","what the other one says")])
  f = where the face sits across the picture (0..1): the frame then follows that face. hold=True keeps the frame still. z = closer. tr=[(t0,t1,"X","English words")] for other languages."""
 import sys,os,json,glob,re,subprocess,difflib,cv2,numpy as np; from functools import lru_cache
-P=os.environ.get("VLOG_WORK","./"); S=os.environ.get("VLOG_FOOTAGE","A:/NEW CAMERA FOOTAGE/SHOOT/"); SYS="C:/Users/taldo/Downloads/videos to edit/"; W,H=1080,1920; cv2.setNumThreads(3); sys.stdout.reconfigure(encoding="utf8"); sys.path.insert(0,P)
+P="A:/CLAUDE WORK/Protest_Israel/"; S="A:/NEW CAMERA FOOTAGE/PROTEST ISRAEL/"; SYS="C:/Users/taldo/Downloads/videos to edit/"; W,H=1080,1920; BAND=0; PH=H; cv2.setNumThreads(3); sys.stdout.reconfigure(encoding="utf8"); sys.path.insert(0,P)
 src=lambda c: glob.glob(S+f"*_{c}_D.MP4")[0]; prox=lambda c: glob.glob(P+f"prox/*_{c}.mp4")[0]
 @lru_cache(None)
 def T(c):
@@ -41,8 +41,8 @@ def say(sh):
         if cur and (L[cur[-1]][0]!=q or re.search(r"[.?!,]$",L[cur[-1]][1]) or len(cur)>=4 or sum(len(L[k][1])+1 for k in cur)+len(w)>22 or ts[i][0]-ts[cur[-1]][1]>.45): flush()
         cur.append(i)
     flush(); return C
-def plan(key):
-    from shorts import SH; s=SH[key]; f=0; shots=[]; caps=[]
+def plan(key):   # band=420: a strip above the picture that belongs to the title
+    global BAND,PH; from shorts import SH; s=SH[key]; BAND=s.get("band",0); PH=H-BAND; f=0; shots=[]; caps=[]
     for sh in s["shots"]:
         n=int(round((sh["b"]-sh["a"])*30)); c=[(int(round((a-sh["a"])*30)),int(round((b-sh["a"])*30)),q,t) for a,b,q,t in say(sh)]; c=[(max(0,a),min(n,max(b,a+6)),q,t) for a,b,q,t in c if a<n]
         for i,(a,b,q,t) in enumerate(c):
@@ -68,7 +68,7 @@ def faces(c,a,b):
     return [(k/30,J[str(k)]) for k in ks]
 def path(sh):
     """(cx,cy) of the frame for every frame of the shot + lowest chin on screen"""
-    i=T(sh["c"])["info"]; asp=i["w"]/i["h"]; z=sh.get("z",1); cw=(9/16)/asp/z if asp>9/16 else 1/z; ch=1/z if asp>9/16 else asp/(9/16)/z; F=faces(sh["c"],sh["a"],sh["b"]); n=sh["n"]; f=sh.get("f"); cy0=sh.get("y")
+    i=T(sh["c"])["info"]; asp=i["w"]/i["h"]; z=sh.get("z",1); A=W/PH; cw=A/asp/z if asp>A else 1/z; ch=1/z if asp>A else asp/A/z; F=faces(sh["c"],sh["a"],sh["b"]); n=sh["n"]; f=sh.get("f"); cy0=sh.get("y")
     keys=f if isinstance(f,list) else None
     if keys: x=np.interp(np.arange(n)/30+sh["a"],[k[0] for k in keys],[k[1] for k in keys]); y=np.full(n,cy0 or .5)
     elif f is None and not sh.get("hold"): f=.5
@@ -89,7 +89,7 @@ def path(sh):
     for tt,q in F:
         k=min(max(int((tt-sh["a"])*30),0),n-1)
         for g in q:
-            a=(g[0]-g[2]/2-(x[k]-cw/2))/cw*W; b=(g[0]+g[2]/2-(x[k]-cw/2))/cw*W; u=(g[1]-g[3]/2-(y[k]-ch/2))/ch*H; d=(g[1]+g[3]/2-(y[k]-ch/2))/ch*H
+            a=(g[0]-g[2]/2-(x[k]-cw/2))/cw*W; b=(g[0]+g[2]/2-(x[k]-cw/2))/cw*W; u=BAND+(g[1]-g[3]/2-(y[k]-ch/2))/ch*PH; d=BAND+(g[1]+g[3]/2-(y[k]-ch/2))/ch*PH
             if b>60 and a<W-60 and d-u>110: vis.append((k,a,u,b,d))
     return x,y,cw,ch,vis
 def capy(p):
@@ -108,7 +108,7 @@ def capy(p):
     return p
 FT="file:///C:/Users/taldo/Downloads/videos%20to%20edit/system/projects/ai-story-kit/tal/fonts/"
 def letters(p,key):
-    from PIL import Image; D=P+f"cap/{key}"; os.makedirs(D,exist_ok=True); J=[dict(k=f"c{i}",t=c["t"],col="#ffba00" if c["q"]=="T" else "#fff",s=86) for i,c in enumerate(p["caps"])]+[dict(k=f"t{i}",t=t,col="#fff",s=74) for i,t in enumerate(p["title"])]
+    from PIL import Image; D=P+f"cap/{key}"; os.makedirs(D,exist_ok=True); J=[dict(k=f"c{i}",t=c["t"],col="#ffba00" if c["q"]=="T" else "#fff",s=86) for i,c in enumerate(p["caps"])]+[dict(k=f"t{i}",t=t,col=p.get("title_col",["#fff"]*9)[i],s=p.get("title_px",74)) for i,t in enumerate(p["title"])]
     h='''<meta charset=utf8><style>@font-face{font-family:IV;src:url("%sInter.ttf");font-weight:100 900}html,body{margin:0;background:transparent}.c{position:absolute;overflow:hidden}.c span{position:absolute;white-space:pre;line-height:1;font-family:IV,"Segoe UI Emoji";font-weight:850;letter-spacing:-.013em;filter:drop-shadow(0 0 3px rgba(0,0,0,.85)) drop-shadow(4px 5px 7px rgba(0,0,0,.75))}</style><body><script>
 const J=%s;document.fonts.load("850 80px IV").then(()=>{J.forEach((q,i)=>{const d=document.createElement("div");d.className="c";d.style.cssText=`left:${(i%%5)*1080}px;top:${Math.floor(i/5)*200}px;width:1080px;height:200px`;document.body.append(d);const s=document.createElement("span");s.textContent=q.t;s.style.color=q.col;s.style.fontSize=q.s+"px";d.append(s);let w=s.getBoundingClientRect().width;if(w>940){s.style.fontSize=q.s*940/w+"px"}
 const m=document.createElement("i");m.style.cssText="display:inline-block;width:0;height:0;vertical-align:baseline";s.append(m);s.style.top="0px";const b=m.getBoundingClientRect().bottom-d.getBoundingClientRect().top;m.remove();s.style.top=(120-b)+"px";s.style.left=(540-s.getBoundingClientRect().width/2)+"px"})})</script>'''%(FT,json.dumps(J,ensure_ascii=False))
@@ -122,7 +122,7 @@ def lay(F,L,base,al=1.):
     c,a,dy=L; y=base+dy; T_=F[y:y+len(c)]; q=a*al; T_[:]=(T_*(1-q)+c*q+.5).astype(np.uint8)
 class Rd:
     def __init__(s,sh):
-        i=T(sh["c"])["info"]; z=sh.get("z",1); w,h=i["w"],i["h"]; hh=min(h,int(np.ceil(H*z/2)*2)) if w>h else min(h,int(np.ceil(W*z*h/w/2)*2)); ww=int(round(w*hh/h/2)*2); rw,rh=(hh,ww) if i["rot"]%180 else (ww,hh); s.w,s.h=ww,hh; tp={0:"",90:",transpose=2",-90:",transpose=1",180:",hflip,vflip",-180:",hflip,vflip",270:",transpose=1",-270:",transpose=2"}[i["rot"]]
+        i=T(sh["c"])["info"]; z=sh.get("z",1); w,h=i["w"],i["h"]; hh=min(h,int(np.ceil(PH*z/2)*2)) if w>h else min(h,int(np.ceil(W*z*h/w/2)*2)); ww=int(round(w*hh/h/2)*2); rw,rh=(hh,ww) if i["rot"]%180 else (ww,hh); s.w,s.h=ww,hh; tp={0:"",90:",transpose=2",-90:",transpose=1",180:",hflip,vflip",-180:",hflip,vflip",270:",transpose=1",-270:",transpose=2"}[i["rot"]]
         s.p=subprocess.Popen(["ffmpeg","-v","error","-hwaccel","cuda","-hwaccel_output_format","cuda","-noautorotate","-ss",f"{sh['a']:.3f}","-i",src(sh["c"]),"-map","0:v:0","-vf",f"scale_cuda={rw}:{rh}:format=yuv420p,hwdownload,format=yuv420p,fps=30{tp},scale=in_color_matrix=bt709:out_color_matrix=bt709,format=bgr24","-f","rawvideo","-"],stdout=subprocess.PIPE); s.l=None
     def rd(s):
         b=s.p.stdout.read(s.w*s.h*3)
@@ -136,11 +136,12 @@ def film(key,only=None):
         R=Rd(sh); x,y,cw,ch=sh["path"]; cs=[(j,c) for j,c in enumerate(p["caps"]) if c["i"]==i]
         for k in range(sh["n"]):
             I=R.rd(); assert I is not None,("no picture",sh["c"]); f=sh["f0"]+k; q=cw*R.w/W; l=(x[k]-cw/2)*R.w; u=(y[k]-ch/2)*R.h
-            F=cv2.warpAffine(I,np.array([[q,0,l+(q-1)/2],[0,q,u+(q-1)/2]]),(W,H),flags=(cv2.INTER_CUBIC if q<1 else cv2.INTER_LINEAR)|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
+            F=cv2.warpAffine(I,np.array([[q,0,l+(q-1)/2],[0,q,u+(q-1)/2]]),(W,PH),flags=(cv2.INTER_CUBIC if q<1 else cv2.INTER_LINEAR)|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
+            if BAND: F=np.vstack([np.full((BAND,W,3),12,np.uint8),F])
             for j,c in cs:
                 if c["s"]<=f<c["e"]: lay(F,L[f"c{j}"],c["y"])
             if f<te:
-                for j in range(len(p["title"])): lay(F,L[f"t{j}"],ty+j*84,min(1,(te-f)/8))
+                for j in range(len(p["title"])): lay(F,L[f"t{j}"],ty+j*p.get("title_px",74)*84//74,min(1,(te-f)/8))
             out.stdin.write(F.tobytes())
         R.end()
     out.stdin.close(); out.wait(); print(key,"picture done",p["end"]/30)
@@ -185,7 +186,9 @@ def look(key):
         for k in (1,sh["n"]//2,sh["n"]-2):
             v.set(1,int(sh["a"]*30)+k); ok,I=v.read(); 
             if not ok: I=np.zeros((int(ph),int(pw),3),np.uint8)
-            q=cw*pw/200; F=cv2.warpAffine(I,np.array([[q,0,(x[k]-cw/2)*pw],[0,q,(y[k]-ch/2)*ph]]),(200,356),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP); c=[c for c in p["caps"] if c["s"]<=sh["f0"]+k<c["e"]]
+            q=cw*pw/200; bh=round(BAND/H*356); F=cv2.warpAffine(I,np.array([[q,0,(x[k]-cw/2)*pw],[0,q,(y[k]-ch/2)*ph]]),(200,356-bh),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP); F=np.vstack([np.zeros((bh,200,3),np.uint8),F]); c=[c for c in p["caps"] if c["s"]<=sh["f0"]+k<c["e"]]
+            if sh["f0"]+k<int(p.get("title_s",6)*30):
+                u=(p.get("title_y",250)-60)/H*356; cv2.rectangle(F,(15,int(u)),(185,int(u+148/H*356)),(255,255,255),1)
             if c: cv2.putText(F,re.sub(r"[^\x20-\x7e]","?",c[0]["t"]),(8,int(c[0]["y"]/H*356)),0,.42,(0,186,255) if c[0]["q"]=="T" else (255,255,255),1,cv2.LINE_AA)
             r.append(F)
         r=np.hstack(r); cv2.putText(r,f"{i} {sh['c']} {sh['f0']/30:.1f}s"+(f" HIT{sh['hit']}" if sh.get("hit") else ""),(4,14),0,.45,(0,255,255),1,cv2.LINE_AA); R.append(np.hstack([r,np.zeros((356,6,3),np.uint8)]))

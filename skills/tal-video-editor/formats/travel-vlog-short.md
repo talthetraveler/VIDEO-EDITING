@@ -42,3 +42,8 @@ Order for a night of raw camera files (4K wide, English or mixed):
 
 What worked on the first night (143 clips, nine shorts): start on the question; a zoom of 1.15 to 1.35 on the answer gives a second "camera"; kindness between
 strangers (a free drink, a free ride, a free haircut) is as strong as the hard questions.
+
+## Second shape: the best of the night, very fast (Tal, 2026-12-27)
+For a night with real action, make one of these next to the single conversations. 50 to 60 s, about 20 shots, 1.5 to 4 s each.
+Scariest line, how he got in, danger, question + warm answer, danger, something funny, question, danger, question, run, his own thought.
+Title on top the whole time in its own strip (`band=380, title_y=245, title_s=999`), second line in Tal gold. Real street sound. LESSONS 312.
