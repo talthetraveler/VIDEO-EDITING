@@ -1578,3 +1578,14 @@ MIT, commit `59c6782`, at `A:/CLAUDE WORK/repos/explainer-video`; wrapper skill 
 packages (`three`, `playwright-core`), no install scripts, uses the Chrome already here. 133 code-drawn templates. It has no
 headline match cut (Tal's paste said so too), so that was built as `system/scripts/headline-match-cut.py`. Its voice service is
 an outside paid one: not used. First test render (27 Dec, computer busy with a film): the page was not ready inside its fixed 15 s limit, no video. To be tried again on a quiet computer.
+
+## Six YouTube and marketing links in one evening (2026-12-28)
+
+All read before anything ran. Clean clones in `A:/CLAUDE WORK/repos/`. None can post, upload or change a channel by itself, and no key was added.
+
+- **`pH-7/Thumbnails-Maker`** (`ae5cc0b`, MIT) -> `A:/CLAUDE WORK/repos/thumbnails-maker`, opened with `OPEN THUMBNAIL MAKER.cmd`. A desktop app: 1 to several photos side by side with slanted lines and text. Works offline, its "telemetry" is a local file. Engine tested on three real frames: a 1280x720 picture in 30 s on a busy PC. Keep the line tilt at 0: with a tilt it drew double lines. It joins pictures, it does not design; for a real cover still use `thumbnail-designer` and look at the result.
+- **`sergebulaev/youtube-skills`** (`ace74da`, MIT) -> 9 loadable `yt-*` skills, code in `toolbox/youtube-skills`. Own tests: 79 passed. Its YouTube reading needs a free `YOUTUBE_API_KEY`, its uploading a Publora account: neither is set, both optional.
+- **`deeployCO/youtube-seo-skills`** (`779b0f1`, MIT) -> 8 loadable `youtube-seo*` skills, scripts in `toolbox/youtube-seo-skills`. Its `curl | bash` installer was not used. Two fixes: `/tmp` does not exist on this PC, and **its triggers "provides a YouTube URL" were removed, because Tal pastes YouTube links as references to study.** Tested: video details and thumbnail measuring work with no key. Face detection does not (OpenCV here has no `CascadeClassifier`), CLIP comparison not installed.
+- **`coreyhaines31/marketingskills`** (`52e78c7`, MIT) -> 53 playbooks in `toolbox/marketingskills/skills`, reached through ONE loadable skill, `/marketingskills`. Fifty-three separate triggers (`video`, `social`, `image`, `emails`) would fight the editing skill. It names partner tools of the author: never pushed. Nothing in its `tools/` was run.
+- **`rahulanand1103/youtube-script-writer`** (`60e0425`) -> downloaded, NOT installed. It cannot run without a paid OpenAI key and a You.com key, and only accepts OpenAI. `tal-scriptwriting` + `yt-hook-scripter` do the same job here for nothing.
+- **`dtcrout/yt-title-generator`** (2019, MIT) -> downloaded, NOT installed. A joke project: no trained model inside, needs a Kaggle account, a 2019 TensorFlow and hours of training, and its own README shows nonsense titles. Use `yt-title-optimizer`.

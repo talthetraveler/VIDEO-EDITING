@@ -112,6 +112,12 @@ and even then the edit it goes into stays `tal-video-editor`.
 (`skills/explainer-video`, our own wrapper; library at `A:/CLAUDE WORK/repos/explainer-video`). 133 templates drawn in code
 (Vox map, 3D globe, battle maps). Same collision, same answer: **FOOTAGE stays `tal-video-editor`, always.**
 
+**SIXTH EXCEPTION, 2026-12-28 (Tal pasted the links and said *"install this"*, *"use thus"*): 9 `yt-*` skills, 8 `youtube-seo*` skills
+and `/marketingskills` are loadable** (REPOS.md has the tests). WORDS and channel checks only: YouTube titles, descriptions, hooks, thumbnail
+ideas, search, a marketing plan. `yt-*` first for one title, hook or description; `youtube-seo*` only for search, ranking or channel health.
+**FOOTAGE stays `tal-video-editor`, always, and a YouTube link pasted alone is a REFERENCE to study, never an SEO job.** They post nothing.
+Titles still follow Tal: they sound like a person talking.
+
 ## 0a-2. SUPERPOWERS — kept, and scoped
 
 Tal, 2026-09-27: *"Can I use superpowers? ... I think it makes it better."*
