@@ -3,7 +3,7 @@ A shot: dict(c="0628", a=0.0, b=5.3, f=.5, z=1, say=[("T","What Tal says"),("X",
  f = where the face sits across the picture (0..1): the frame then follows that face. hold=True keeps the frame still. z = closer. tr=[(t0,t1,"X","English words")] for other languages."""
 import sys,os,json,glob,re,subprocess,difflib,cv2,numpy as np; from functools import lru_cache
 P="A:/CLAUDE WORK/Protest_Israel/"; S="A:/NEW CAMERA FOOTAGE/PROTEST ISRAEL/"; SYS="C:/Users/taldo/Downloads/videos to edit/"; W,H=1080,1920; BAND=0; PH=H; cv2.setNumThreads(3); sys.stdout.reconfigure(encoding="utf8"); sys.path.insert(0,P)
-src=lambda c: glob.glob(S+f"*_{c}_D.MP4")[0]; prox=lambda c: glob.glob(P+f"prox/*_{c}.mp4")[0]
+src=lambda c: (glob.glob(P+f"turned/*_{c}_D.MP4")+glob.glob(S+f"*_{c}_D.MP4"))[0]; prox=lambda c: glob.glob(P+f"prox/*_{c}.mp4")[0]
 @lru_cache(None)
 def T(c):
     j=json.load(open(glob.glob(P+f"txt/*_{c}.json")[0],encoding="utf8")); e=P+f"en/{c}.json"
@@ -42,7 +42,7 @@ def say(sh):
         cur.append(i)
     flush(); return C
 def plan(key):   # band=420: a strip above the picture that belongs to the title
-    global BAND,PH; from shorts import SH; s=SH[key]; BAND=s.get("band",0); PH=H-BAND; f=0; shots=[]; caps=[]
+    global BAND,PH; from shorts import SH; s=SH[key]; BAND=s.get("band",0); PH=s.get("ph",H-BAND); f=0; shots=[]; caps=[]
     for sh in s["shots"]:
         n=int(round((sh["b"]-sh["a"])*30)); c=[(int(round((a-sh["a"])*30)),int(round((b-sh["a"])*30)),q,t) for a,b,q,t in say(sh)]; c=[(max(0,a),min(n,max(b,a+6)),q,t) for a,b,q,t in c if a<n]
         for i,(a,b,q,t) in enumerate(c):
@@ -94,21 +94,24 @@ def path(sh):
     return x,y,cw,ch,vis
 def capy(p):
     """one caption height per shot: below every face that is on screen there, same height as the shot before when it fits"""
-    last=1330
+    last=BAND+int(PH*.84) if "ph" in p else 1330
     for i,sh in enumerate(p["shots"]):
         x,y,cw,ch,vis=path(sh); sh["path"]=(x,y,cw,ch); sh["vis"]=vis; C=[c for c in p["caps"] if c["i"]==i]
-        if "cap" in sh: Y=sh["cap"]
+        if "cap_y" in p: Y=p["cap_y"]   # captions have their own place under a square picture
+        elif "cap" in sh: Y=sh["cap"]
         else:
             def hit(Y): return sum(1 for k,a,u,b,d in vis if b>150 and a<930 and u<Y+25 and d>Y-85 and any(c["s"]-sh["f0"]-3<=k<=c["e"]-sh["f0"]+3 for c in C))
             top=p.get("title_y",250)-115 if p.get("title_y",250)>900 and sh["f0"]<int(p.get("title_s",6)*30) else 1600   # never on the title
-            Y=min([Q for Q in [last]+list(range(1180,1600,20)) if Q<=top],key=lambda Y:(hit(Y),abs(Y-1330)*.2+abs(Y-last))) if C else last
+            if "ph" in p: lo,hi,best=BAND+int(PH*.62),BAND+PH-55,BAND+int(PH*.84)      # square: low on the picture, above its edge
+            else: lo,hi,best=1180,1600,1330
+            Y=min([Q for Q in [last]+list(range(lo,hi,20)) if lo<=Q<=min(hi,top)],key=lambda Y:(hit(Y),abs(Y-best)*.2+abs(Y-last))) if C else last
             sh["hit"]=hit(Y)
         for c in C: c["y"]=Y
         last=Y
     return p
 FT="file:///C:/Users/taldo/Downloads/videos%20to%20edit/system/projects/ai-story-kit/tal/fonts/"
 def letters(p,key):
-    from PIL import Image; D=P+f"cap/{key}"; os.makedirs(D,exist_ok=True); J=[dict(k=f"c{i}",t=c["t"],col="#ffba00" if c["q"]=="T" else "#fff",s=86) for i,c in enumerate(p["caps"])]+[dict(k=f"t{i}",t=t,col=p.get("title_col",["#fff"]*9)[i],s=p.get("title_px",74)) for i,t in enumerate(p["title"])]
+    from PIL import Image; D=P+f"cap/{key}"; os.makedirs(D,exist_ok=True); J=[dict(k=f"c{i}",t=c["t"],col="#ffba00" if c["q"]=="T" else "#fff",s=86) for i,c in enumerate(p["caps"])]+[dict(k=f"t{i}",t=t,col=p.get("title_col",["#fff"]*9)[i],s=p.get("title_px",74)) for i,t in enumerate(p["title"])]+[dict(k=f"e{i}",t=q[0],col=q[1],s=q[2]) for i,q in enumerate(p.get("cta",[]))]
     h='''<meta charset=utf8><style>@font-face{font-family:IV;src:url("%sInter.ttf");font-weight:100 900}html,body{margin:0;background:transparent}.c{position:absolute;overflow:hidden}.c span{position:absolute;white-space:pre;line-height:1;font-family:IV,"Segoe UI Emoji";font-weight:850;letter-spacing:-.013em;filter:drop-shadow(0 0 3px rgba(0,0,0,.85)) drop-shadow(4px 5px 7px rgba(0,0,0,.75))}</style><body><script>
 const J=%s;document.fonts.load("850 80px IV").then(()=>{J.forEach((q,i)=>{const d=document.createElement("div");d.className="c";d.style.cssText=`left:${(i%%5)*1080}px;top:${Math.floor(i/5)*200}px;width:1080px;height:200px`;document.body.append(d);const s=document.createElement("span");s.textContent=q.t;s.style.color=q.col;s.style.fontSize=q.s+"px";d.append(s);let w=s.getBoundingClientRect().width;if(w>940){s.style.fontSize=q.s*940/w+"px"}
 const m=document.createElement("i");m.style.cssText="display:inline-block;width:0;height:0;vertical-align:baseline";s.append(m);s.style.top="0px";const b=m.getBoundingClientRect().bottom-d.getBoundingClientRect().top;m.remove();s.style.top=(120-b)+"px";s.style.left=(540-s.getBoundingClientRect().width/2)+"px"})})</script>'''%(FT,json.dumps(J,ensure_ascii=False))
@@ -118,6 +121,20 @@ const m=document.createElement("i");m.style.cssText="display:inline-block;width:
     for i,q in enumerate(J):
         x=np.array(im.crop((i%5*1080,i//5*200,i%5*1080+1080,i//5*200+200))); assert x[...,3].any(),q; yy=np.where(x[...,3].max(1)>0)[0]; x=x[yy[0]:yy[-1]+1].astype(np.float32); L[q["k"]]=(x[...,2::-1],x[...,3:]/255,int(yy[0])-120)
     return L
+def box(p):
+    """white title box with black text and a small flag above it, measured off Tal's screenshot (picture square, box sits on its top edge)"""
+    from PIL import Image,ImageDraw,ImageFont; Z=2; M=Image.new("RGBA",(W*Z,460*Z),(0,0,0,0)); d=ImageDraw.Draw(M); px=p.get("title_px",64)*Z; f=ImageFont.truetype(SYS+"system/projects/ai-story-kit/tal/fonts/Inter.ttf",px); f.set_variation_by_axes([32,720] if len(f.get_variation_axes())==2 else [720]); ls=p["title"]; wd=[d.textlength(x,font=f) for x in ls]; ph=int(px*1.17); bw=max(wd)+40*Z; bh=ph*len(ls)+24*Z; b1=(BAND+22)*Z; b0=b1-bh; cx=W*Z/2; assert bw<(W-60)*Z,"title too wide"
+    d.rounded_rectangle((cx-bw/2,b0,cx+bw/2,b1),radius=16*Z,fill=(255,255,255,255))
+    for i,x in enumerate(ls): d.text((cx,b0+12*Z+ph*(i+.5)),x,font=f,fill=(8,8,8,255),anchor="mm")
+    if p.get("flag")=="il":
+        w,h=66*Z,46*Z; x0,y0=cx-w/2,b0-18*Z-h; bl=(0,56,184,255); d.rounded_rectangle((x0,y0,x0+w,y0+h),radius=4*Z,fill=(255,255,255,255))
+        for q in(.12,.74): d.rectangle((x0,y0+h*q,x0+w,y0+h*(q+.14)),fill=bl)
+        R_=h*.185; c=(cx,y0+h/2)
+        for s in(1,-1): v=[(c[0]+R_*np.sin(a)*s,c[1]-R_*np.cos(a)*s) for a in(0,2*np.pi/3,4*np.pi/3)]; d.line(v+[v[0],v[1]],fill=bl,width=3*Z//2)
+    M=np.array(M.resize((W,460),Image.LANCZOS)).astype(np.float32); yy=np.where(M[...,3].max(1)>0)[0]; M=M[yy[0]:yy[-1]+1]; return M[...,2::-1],M[...,3:]/255,int(yy[0])
+def back(F):
+    """the same picture, big and blurred, behind the square"""
+    c=(W-W*W//H)//2; B=cv2.resize(F[:,c:W-c],(54,96),interpolation=cv2.INTER_AREA); B=cv2.GaussianBlur(B,(0,0),3.2); return cv2.convertScaleAbs(cv2.resize(B,(W,H),interpolation=cv2.INTER_CUBIC),alpha=.8,beta=6)
 def lay(F,L,base,al=1.):
     c,a,dy=L; y=base+dy; T_=F[y:y+len(c)]; q=a*al; T_[:]=(T_*(1-q)+c*q+.5).astype(np.uint8)
 class Rd:
@@ -130,18 +147,22 @@ class Rd:
         return s.l
     def end(s): s.p.stdout.close(); s.p.kill()
 def film(key,only=None):
-    p=capy(plan(key)); L=letters(p,key); os.makedirs(P+f"out/{key}",exist_ok=True); o=P+f"out/{key}/pic.mp4"; te=int(p.get("title_s",6)*30); ty=p.get("title_y",250)
+    p=capy(plan(key)); L=letters(p,key); TB=box(p) if p.get("box") else None; os.makedirs(P+f"out/{key}",exist_ok=True); o=P+f"out/{key}/pic.mp4"; te=int(p.get("title_s",6)*30); ty=p.get("title_y",250)
     out=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s","1080x1920","-r","30","-i","-","-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p","-c:v","libx264","-preset","fast","-crf","16","-maxrate","30M","-bufsize","60M","-g","60","-threads","4","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-color_range","tv",o],stdin=subprocess.PIPE)
     for i,sh in enumerate(p["shots"]):
         R=Rd(sh); x,y,cw,ch=sh["path"]; cs=[(j,c) for j,c in enumerate(p["caps"]) if c["i"]==i]
         for k in range(sh["n"]):
             I=R.rd(); assert I is not None,("no picture",sh["c"]); f=sh["f0"]+k; q=cw*R.w/W; l=(x[k]-cw/2)*R.w; u=(y[k]-ch/2)*R.h
             F=cv2.warpAffine(I,np.array([[q,0,l+(q-1)/2],[0,q,u+(q-1)/2]]),(W,PH),flags=(cv2.INTER_CUBIC if q<1 else cv2.INTER_LINEAR)|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE)
-            if BAND: F=np.vstack([np.full((BAND,W,3),12,np.uint8),F])
+            if p.get("blur"): G=back(F); G[BAND:BAND+PH]=F; F=G
+            elif BAND: F=np.vstack([np.full((BAND,W,3),12,np.uint8),F]+([np.full((H-BAND-PH,W,3),12,np.uint8)] if H>BAND+PH else []))
             for j,c in cs:
                 if c["s"]<=f<c["e"]: lay(F,L[f"c{j}"],c["y"])
-            if f<te:
+            if p.get("box"): lay(F,TB,0)
+            elif f<te:
                 for j in range(len(p["title"])): lay(F,L[f"t{j}"],ty+j*p.get("title_px",74)*84//74,min(1,(te-f)/8))
+            if sh.get("cta"):          # the ask at the end, over a shot without words
+                for j,q in enumerate(p["cta"]): lay(F,L[f"e{j}"],q[3],min(1,(k+1)/5))
             out.stdin.write(F.tobytes())
         R.end()
     out.stdin.close(); out.wait(); print(key,"picture done",p["end"]/30)
@@ -186,7 +207,7 @@ def look(key):
         for k in (1,sh["n"]//2,sh["n"]-2):
             v.set(1,int(sh["a"]*30)+k); ok,I=v.read(); 
             if not ok: I=np.zeros((int(ph),int(pw),3),np.uint8)
-            q=cw*pw/200; bh=round(BAND/H*356); F=cv2.warpAffine(I,np.array([[q,0,(x[k]-cw/2)*pw],[0,q,(y[k]-ch/2)*ph]]),(200,356-bh),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP); F=np.vstack([np.zeros((bh,200,3),np.uint8),F]); c=[c for c in p["caps"] if c["s"]<=sh["f0"]+k<c["e"]]
+            q=cw*pw/200; bh=round(BAND/H*356); ih=round(PH/H*356); F=cv2.warpAffine(I,np.array([[q,0,(x[k]-cw/2)*pw],[0,q,(y[k]-ch/2)*ph]]),(200,ih),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP); F=np.vstack([np.zeros((bh,200,3),np.uint8),F,np.zeros((356-bh-ih,200,3),np.uint8)]); c=[c for c in p["caps"] if c["s"]<=sh["f0"]+k<c["e"]]
             if sh["f0"]+k<int(p.get("title_s",6)*30):
                 u=(p.get("title_y",250)-60)/H*356; cv2.rectangle(F,(15,int(u)),(185,int(u+148/H*356)),(255,255,255),1)
             if c: cv2.putText(F,re.sub(r"[^\x20-\x7e]","?",c[0]["t"]),(8,int(c[0]["y"]/H*356)),0,.42,(0,186,255) if c[0]["q"]=="T" else (255,255,255),1,cv2.LINE_AA)

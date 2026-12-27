@@ -6458,3 +6458,19 @@ story ... make sure there is a title on top", then "with the best parts and tear
 - A shot of about 1.5 s with no words (horses, fire, water cannon) between two talking shots makes it feel fast. Several people, one same question.
 - **Read what is written on clothes, not only on signs.** The best fire shot had a political slogan on a hoodie. Zoom in on the original before using it.
 - Leave out hurt people and swearing, also when they are the most dramatic seconds.
+
+## 313. Square picture + "Comment LINK" at the end (Tal, 2026-12-27)
+
+Tal on the protest short: "towards the end of the video, I want people to say, comment the word link, and I'll send you the full video, full YouTube
+video. And do you think I should make it square so people can see it fully? ... Make me a version that's square."
+- **Wide footage in a tall frame loses most of the scene.** A 4K wide shot keeps about 40% of its width full-height, 56% as a square. In interviews the
+  square holds both people, so the asker and the answer are seen together.
+- **Square means HIS screenshot look, never a black background** ("Like this with a title"): the same video big and blurred behind it, a white box with
+  black text on the top edge of the picture, a small flag above the box, captions low ON the picture. `ph=1080, band=420, blur=1, box=1, flag="il"`.
+  Numbers: `formats/travel-vlog-short.md`. If a face fills the bottom of a shot, that shot's captions go under the picture (`cap=1600`).
+- When he says a screenshot is coming, wait with the long render until it is there: the first one was built on a guess and thrown away.
+- With the square, drop most of the extra zooms (`z`): seeing more is the reason for it.
+- **The ask at the end = his own words first, then big text over a strong shot without words.** Search the night's transcripts for "YouTube" before
+  planning a silent card: he often says it on camera. `cta=[(text, colour, size, height), ...]` and `cta=1` on the last shot, about 3 s.
+- A clip filmed sideways: make an upright copy in `turned/` (never touch the original) and give it its own number.
+- A comment word only works with an auto-reply behind it: tell him it needs the YouTube link, and set it up only after his yes.
