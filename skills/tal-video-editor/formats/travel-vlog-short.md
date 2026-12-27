@@ -38,7 +38,7 @@ Order for a night of raw camera files (4K wide, English or mixed):
 1. `ingest.py` (words of every clip), `prox.py` (small copies), `read.py 1 60` (read them all), `sheet.py` / `strip.py` (see them).
 2. Write the short in `shorts.py`: clip, from, to, where the frame looks (`f`), who says what (`say`, or `tr` with exact times).
 3. `vlog.py look <key>` (pictures in a minute) and `pre.py <key>` (listening check). Fix. Only then `vlog.py all <key>` (about 3 min).
-4. `check.py <key>` on the finished file, one still a second, then send.
+4. `check.py <key>` on the finished file, `sh.py <key>` for one still a second plus the last frame (it must be a face), then send.
 
 What worked on the first night (143 clips, nine shorts): start on the question; a zoom of 1.15 to 1.35 on the answer gives a second "camera"; kindness between
 strangers (a free drink, a free ride, a free haircut) is as strong as the hard questions.

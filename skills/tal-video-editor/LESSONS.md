@@ -6442,3 +6442,6 @@ you deliver any videos."
   sentence over the Hebrew one. `ear2.py` prints both readings: when the Hebrew line is a clean sentence, he is speaking Hebrew. Move the shot.
 - A caption that is too long gets split in two, never made smaller than the others.
 - Small pops from the microphone are repaired in `vlog.py join` (`pops.py`: only spikes 38 times sharper than the sound around them, about 2 ms each).
+- **The last shot ends on a face, on a finished word.** One short ended with the camera dropping to the dark ground and "Thank you" cut in half, while
+  the words matched on paper. Look at the last two seconds frame by frame (`sh.py <key>`: one still a second plus the last frame). If the goodbye is
+  cut in the recording, end one line earlier.
