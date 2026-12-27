@@ -6411,3 +6411,18 @@ Tal on Muslim From Jaffa V3: "the audio in the beginning is messed up", then "th
 - **Words behind the head:** a person cut-out also catches poles and flags. Above the chin only the area around a detected face counts as "in front";
   if no face is found for a moment, keep the last area, or the letters get chopped. No room above a big hat = no big word.
 - **Voice cleaning only on the parts the film uses** (1.2 s extra each side), not whole clips: same result, half the time.
+
+## 310. Every cut must make sense: check each one, go back to the originals (2026-12-27)
+Tal on Lebanese Christian V3: "There were some weird cuts with the Lebanese guy ... Just make sure the cuts all make sense. Do like a deep audit before
+you deliver any videos."
+- **Cause 1:** the video was made from his posted reel, which was already chopped (24 pieces, some out of order). Our own zooms on top gave 39 cuts in
+  105 s. **Look for the original clips first** (`projects/*/src`, `A:/videos-to-edit-offload/FOOTAGE IN`; same length = same clip). `align.py` finds by
+  sound which moment of which original a finished reel uses. Then cut long natural pieces in story order.
+- **Cause 2:** a cut where the same person stays the same size in the same place looks like a glitch. **Rule: a cut must change the face size by 1.24x or
+  more, or change the person or place. If the framing cannot change that much, do not cut.** Built into `plan.py`; `cutaudit.py <key>` lists every weak
+  cut of a finished file with before/after pictures. Run it on every video before sending. A cut from one person to another can show up as weak: look.
+- **A wider view can show what the old crop was hiding** (a phone number on a sign). Look at stills after any change that widens a shot.
+- **Originals from our own HDR conversion are brighter than phone copies**: compare one frame side by side and match before rendering.
+- **A country he comes from:** its flag waves behind his head on the words ("From Lebanon"), and flag, arrow, flag under the captions for
+  "from Lebanon to Israel" (`flagfx.py`). No old war photos for a personal story they do not belong to.
+- Read every caption alone: one wrong word turned "I can't hate anybody" into "I can hate anybody".

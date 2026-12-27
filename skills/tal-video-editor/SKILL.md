@@ -390,6 +390,7 @@ couple styles"*). Each file opens with a CURRENT RECIPE; read that first, the re
 
 | he hands over | style | open |
 |---|---|---|
+| "like Seal on Tour", "travel vlog shorts", him questioning people, 45-60 s | **Travel-vlog short** | `formats/travel-vlog-short.md` |
 | a SCRIPT + footage HE shot (him to camera + his B-roll) | **NAS Daily style** | `formats/nas-explainer.md` (target: his "Tal x nvidia in ISRAEL") |
 | a topic, no footage of his: AI narrator over found footage, AI shots, maps, graphics | **AI explainer** | `formats/ai-explainer.md` (+ `ai-story-reel.md` for the engine) |
 | a real kindness/hope story found online, AI narrator + the real people's voices | **AI story** | `formats/ai-story-reel.md` |
