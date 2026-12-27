@@ -36,6 +36,7 @@ Copy these to any film in this style. They win over the measurements above.
   straight into the hardest line. No "I'm X" introductions. No working labels on screen.
 - **Order:** hardship first, then how they cope, then one light moment, then the gift. The question is heard before every answer.
   An echoed question ("Good thoughts?") is a repeat: cut it.
+- **Captions, 2026-12-27:** one line at a time that switches with the voice, higher, near the middle (LESSONS 323: "Let's have captions like that. It's better.").
 - **Captions:** sentence case, white, yellow for the hook and from the reveal on, middle of the frame, never on a face. They do NOT move:
   no pop, no fade, line breaks fixed in advance, off one frame before the cut, never held over the next person's shot.
 - **Sound:** cut in the quiet next to a word, measured on the original recording, never inside a word. Lift soft replies before cleaning.

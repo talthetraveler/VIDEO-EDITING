@@ -6584,3 +6584,12 @@ Tal on the first long draft: *"when I'm speaking to someone ... do you hate Arab
 - **One question carries the script.** Asked once before the vlog, tested on every person, answered at the end.
 - **Edit a script file with a check that it still opens.** A line with an apostrophe broke the file for a minute while shots were being drawn from it.
 
+## 323. Sivan V6: his notes, and cleaner street voices (2026-12-27)
+
+- **The person is fully in the picture on the first frame.** "At the beginning you don't see her." The glasses were still turning; the second camera already had her face. Look at frame 0, not at the first second.
+- **Start on the question that matters**, not on "Hi, how are you?". Then a slow small zoom on her.
+- **Captions: one line, then it switches** ("is to spread" / "love and light"), higher, about the middle of the frame. He said "Let's have captions like that. It's better."
+- **Cut her answer to the strongest sentence** ("My family was murdered."); the music changes on that sentence.
+- **Compare the recordings before filtering harder.** Tal's microphone goes into the phone clip: his lines there had about 15 dB more room above the market noise than the glasses. His lines come from the phone, the other person's from the glasses.
+- **Strong cleaning swallows soft replies** ("Yes, I am."). Measure voice against music line by line on the finished file, not on the whole.
+- **Two heavy jobs at once ran the memory out**, the cleaner died, and the builder went on with uncleaned sound. A cleaning step that fails must stop the build, and renders wait in one queue.
