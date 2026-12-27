@@ -974,3 +974,5 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 - **seal-on-tour + ig-DhZFpYeThIW** (2026-12-27) - travel-vlog street shorts (Seal On Tour, 8 YouTube shorts) and a Nate Friedman interview reel (80 s, 62.5K likes). MEASURED: cuts, words, caption colours, title use, framing. Findings: `skills/tal-video-editor/formats/travel-vlog-short.md`
 
 - **arthurhill-square-title** (2026-12-27) - one screenshot of an @arthurhilltravel YouTube Short, sent by Tal for the square version of the protest short. MEASURED: layout only (picture, blur, title box, flag, caption place). Filed in `skills/tal-video-editor/formats/travel-vlog-short.md`. Path: `assets/references/arthurhill-square-title/`.
+
+- **efe-protest-sounds + times-now-protest + apt-drone** (2026-12-27) - three YouTube links Tal sent for the long documentary (JRbgxm86SjU, 0urhXjindNI, PkTZ3ffNDT8). MEASURED: cut rate, black and picture lengths, loudness of the opening; the other two looked at as picture sheets. Findings: `skills/tal-video-editor/formats/longform.md`. Study copies stay on the A: drive, not in the repo.

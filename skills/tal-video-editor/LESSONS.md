@@ -6529,3 +6529,17 @@ B-roll of the horses and the cops. B-roll over me speaking, clean up my audio. 0
 - Who says a line is decided by the mouth, not by the transcript: two lines had the wrong speaker colour until I looked frame by frame.
 - Fair means telling Tal who was left out: when an answer that says "yes" is not in the cut, say so when sending, and never let the title claim "everyone said no".
 - Read the signs behind him. On "I don't have any political stance" a political poster stood over his head: closer frame.
+
+## 318. The long documentary: script, voice and animation timing (2026-12-27)
+
+Tal: *"make sure it sounds human and flows, and use my scriptwriting skills"*, *"in this video I'm taking you with me, deep inside a protest, to find out a couple of things ... then add sound bites, and make it flow"*.
+
+- **Read the whole script in film order with the real answers between his lines**, before recording and again after. Read line by line it looked fine; read in order it had one phrase twice, "you'll hear me yell" after we had already heard it, and a jump to last week with no way back to tonight.
+- **The promise:** after the cold open, "in this video I'm taking you with me", then three short questions, each answered by one real line from the street. The last answer is the surprise.
+- **Say it the way he talks.** "The protest never came" became "And the protest? It never came." Facts stay exact: check every number again after a rewrite.
+- **Show him the script as pictures** (his lines white, street answers yellow, time at the left). He reads on a phone.
+- **A new voice moves every animation.** Faster speech put "leave" before "come in" on one label, and it stayed on screen for 45 seconds on top of the numbers. Check that each label leaves after it has arrived, then look at a sheet of the whole scene.
+- **After any change to the lines, list overlaps and holes** between every line and the next sound.
+- **News he sends:** the headline as text with the outlet and the real date. A clip from a channel only when he says so: short, dated, credited on screen, one separate shot, and tell him his OK is not the owner's.
+- **No blurring of faces** in this film (his words: "Don't blur any faces it's ok").
+- Stopping a job can leave its lock folder behind, and everything after it waits. Check nothing is running, then remove only your own lock.
