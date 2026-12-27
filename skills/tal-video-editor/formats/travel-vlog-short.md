@@ -52,6 +52,6 @@ Title on top the whole time in its own strip (`band=380, title_y=245, title_s=99
 Measured from the still, scaled to 1080x1920 (one still: layout only, no cuts or sound):
 - Picture 1080x1080, from y=420 to 1500. Behind it the same frame, zoomed to fill and strongly blurred.
 - White title box about 730 wide, two centred lines, y=292 to 444, so it covers the top 24 px of the picture. Bold black sans, about 62 px, line step 74.
-- Flag emoji of the country centred just above the box. Emoji flags do not draw on Windows: the engine draws it.
+- Theirs has the country flag above the box. Tal wants it INSIDE the title. Emoji flags do not draw on Windows: the engine draws it (`{il}`).
 - Captions about 720 wide, on the picture, baseline about y=1275. Theirs are yellow with a black outline; ours keep his gold for him and white for others.
 Ending with "Comment LINK": LESSONS 313.

@@ -122,15 +122,17 @@ const m=document.createElement("i");m.style.cssText="display:inline-block;width:
         x=np.array(im.crop((i%5*1080,i//5*200,i%5*1080+1080,i//5*200+200))); assert x[...,3].any(),q; yy=np.where(x[...,3].max(1)>0)[0]; x=x[yy[0]:yy[-1]+1].astype(np.float32); L[q["k"]]=(x[...,2::-1],x[...,3:]/255,int(yy[0])-120)
     return L
 def box(p):
-    """white title box with black text and a small flag above it, measured off Tal's screenshot (picture square, box sits on its top edge)"""
-    from PIL import Image,ImageDraw,ImageFont; Z=2; M=Image.new("RGBA",(W*Z,460*Z),(0,0,0,0)); d=ImageDraw.Draw(M); px=p.get("title_px",64)*Z; f=ImageFont.truetype(SYS+"system/projects/ai-story-kit/tal/fonts/Inter.ttf",px); f.set_variation_by_axes([32,720] if len(f.get_variation_axes())==2 else [720]); ls=p["title"]; wd=[d.textlength(x,font=f) for x in ls]; ph=int(px*1.17); bw=max(wd)+40*Z; bh=ph*len(ls)+24*Z; b1=(BAND+22)*Z; b0=b1-bh; cx=W*Z/2; assert bw<(W-60)*Z,"title too wide"
-    d.rounded_rectangle((cx-bw/2,b0,cx+bw/2,b1),radius=16*Z,fill=(255,255,255,255))
-    for i,x in enumerate(ls): d.text((cx,b0+12*Z+ph*(i+.5)),x,font=f,fill=(8,8,8,255),anchor="mm")
-    if p.get("flag")=="il":
-        w,h=66*Z,46*Z; x0,y0=cx-w/2,b0-18*Z-h; bl=(0,56,184,255); d.rounded_rectangle((x0,y0,x0+w,y0+h),radius=4*Z,fill=(255,255,255,255))
-        for q in(.12,.74): d.rectangle((x0,y0+h*q,x0+w,y0+h*(q+.14)),fill=bl)
-        R_=h*.185; c=(cx,y0+h/2)
-        for s in(1,-1): v=[(c[0]+R_*np.sin(a)*s,c[1]-R_*np.cos(a)*s) for a in(0,2*np.pi/3,4*np.pi/3)]; d.line(v+[v[0],v[1]],fill=bl,width=3*Z//2)
+    """white title box with black text, a small flag INSIDE it ({il} in a title line); measured off Tal's screenshot, sits on the top edge of the square picture"""
+    from PIL import Image,ImageDraw,ImageFont; Z=2; M=Image.new("RGBA",(W*Z,460*Z),(0,0,0,0)); d=ImageDraw.Draw(M); px=p.get("title_px",64)*Z; f=ImageFont.truetype(SYS+"system/projects/ai-story-kit/tal/fonts/Inter.ttf",px); f.set_variation_by_axes([32,720] if len(f.get_variation_axes())==2 else [720]); ls=p["title"]; fw,fh=px*.98,px*.70
+    wd=[d.textlength(x.replace("{il}","").rstrip(),font=f)+((fw+px*.24) if "{il}" in x else 0) for x in ls]; ph=int(px*1.17); bw=max(wd)+44*Z; bh=ph*len(ls)+24*Z; b1=(BAND+22)*Z; b0=b1-bh; cx=W*Z/2; assert bw<(W-60)*Z,("title too wide",bw/Z)
+    d.rounded_rectangle((cx-bw/2,b0,cx+bw/2,b1),radius=16*Z,fill=(255,255,255,255)); bl=(0,56,184,255)
+    for i,x in enumerate(ls):
+        y=b0+12*Z+ph*(i+.5); x0=cx-wd[i]/2; d.text((x0,y),x.replace("{il}","").rstrip(),font=f,fill=(8,8,8,255),anchor="lm")
+        if "{il}" in x:
+            x0=x0+wd[i]-fw; y0=y-fh*.5; d.rounded_rectangle((x0,y0,x0+fw,y0+fh),radius=4*Z,fill=(255,255,255,255),outline=(190,196,206,255),width=Z)
+            for q in(.12,.73): d.rectangle((x0,y0+fh*q,x0+fw,y0+fh*(q+.15)),fill=bl)
+            R_=fh*.19; c=(x0+fw/2,y0+fh/2)
+            for s in(1,-1): v=[(c[0]+R_*np.sin(a)*s,c[1]-R_*np.cos(a)*s) for a in(0,2*np.pi/3,4*np.pi/3)]; d.line(v+[v[0],v[1]],fill=bl,width=3*Z//2)
     M=np.array(M.resize((W,460),Image.LANCZOS)).astype(np.float32); yy=np.where(M[...,3].max(1)>0)[0]; M=M[yy[0]:yy[-1]+1]; return M[...,2::-1],M[...,3:]/255,int(yy[0])
 def back(F):
     """the same picture, big and blurred, behind the square"""

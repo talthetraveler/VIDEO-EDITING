@@ -6466,8 +6466,11 @@ video. And do you think I should make it square so people can see it fully? ... 
 - **Wide footage in a tall frame loses most of the scene.** A 4K wide shot keeps about 40% of its width full-height, 56% as a square. In interviews the
   square holds both people, so the asker and the answer are seen together.
 - **Square means HIS screenshot look, never a black background** ("Like this with a title"): the same video big and blurred behind it, a white box with
-  black text on the top edge of the picture, a small flag above the box, captions low ON the picture. `ph=1080, band=420, blur=1, box=1, flag="il"`.
-  Numbers: `formats/travel-vlog-short.md`. If a face fills the bottom of a shot, that shot's captions go under the picture (`cap=1600`).
+  black text on the top edge of the picture, captions low ON the picture. `ph=1080, band=420, blur=1, box=1`.
+  **The flag goes INSIDE the title, not above it** (Tal, same day): `{il}` in a title line.
+- **The title says what the event is about, then the hook.** He asked for "the protests, the new government in Israel". Check in the transcripts what
+  people there say it is about, then write it as he would say it: "I went to the protest against Israel's new government and it turned into chaos".
+- Square look numbers: `formats/travel-vlog-short.md`. If a face fills the bottom of a shot, that shot's captions go under the picture (`cap=1600`).
 - When he says a screenshot is coming, wait with the long render until it is there: the first one was built on a guess and thrown away.
 - With the square, drop most of the extra zooms (`z`): seeing more is the reason for it.
 - **The ask at the end = his own words first, then big text over a strong shot without words.** Search the night's transcripts for "YouTube" before
