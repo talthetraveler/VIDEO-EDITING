@@ -6781,3 +6781,8 @@ to shock through the real moment and the real voice, with small one-line caption
   words, marked as an estimate ("are believed to have been"). Check who really says the number: the UN's "tens of thousands" was the injured, not the killed.
 - **Too many comparison slides weakens the post:** four strong pairs, then the facts, then the names, then the call.
 - **A timeline's first line frames the cause.** Opening on the currency made the uprising look economic. Economy goes on the "today" slide, if at all.
+
+354. **A dark night shot gets light first, then voiceover. It is not cut out.** Tal, 2026-12-29, on a long travel film: *"just try to add light for the dark shots, or add a voiceover there."* Test three
+versions side by side (as filmed / soft / strong curve with light noise removal): a face lit by a phone comes back clearly, a black frame never does. Where light fails, he records a line over a
+picture that can be seen. This is the one allowed exception to "no grade", only on the dark shots. Same note: he is fine with the children who were part of the meeting, and an upright clip in a
+wide film is cropped wide as long as the person stays in the picture (follow the face, then prove it on stills).
