@@ -6638,3 +6638,14 @@ Tal, about the protest film: "I love the long form video you made, but you didn'
 - **Before a long film goes out, list every moment where Tal does something with a stranger** (a ride, food, a gift, a joke) from ALL the clips, and tell him which ones are left out and why.
 - They go in the real order of the night, in one block before the ending, after the hardest part.
 - Leave out the word nobody can agree on. The driver says something like "no" or the Hebrew "nu" ("come on"): the sound stays whole, no caption, and Tal is told.
+
+## 327. Eight sentences ended a fraction too early in a film that had passed every check (2026-12-28)
+
+The captions showed the whole sentence, the transcript of the whole film looked right, and still the last word was chopped ("both si-", "Jewish st-", "police fl-"). Two reasons it slipped through: the word times in a transcript are often 0.1 to 0.5 s early or late, and a speech model that hears a whole film fills in the missing word by itself.
+
+- **Listen only up to the cut.** For every spoken shot, send the finished film's sound from 6 seconds before the cut to exactly the cut, and ask: is the last caption word in the last three words heard? 81 shots take about 20 seconds. Same test for the first word of every shot.
+- **Then find the real end in the original:** transcribe the same line ending 0, 0.2, 0.4, 0.6 and 1.6 s after the cut. The word is whole from the first version that hears it, and the next speaker's first word is the limit.
+- **A search for a word is not the end of a sentence.** A man says "we are against the...", looks for two seconds, then says "government". The caption had the word, the sound did not.
+- **A longer shot needs its close-up tracked again,** otherwise the zoom jumps back for the last frames.
+- Run it on every edit before the first preview, not only on long films.
+
