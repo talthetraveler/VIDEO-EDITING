@@ -990,3 +990,6 @@ Jimmy Darts, instagram DgN1cXlPa34, 123.5 s, 45 cuts. Surprise teaser -> "24 hou
 
 ### humans-of-new-york-quiet-portrait (2026-12-28) - MEASURED
 Humans of New York, instagram DbBaIhgsJoS, 99.75 s, 9 shots. Silent portrait with the voice over it, long calm shots, B-roll of his work, no effects. Sent by Tal for the trumpet player. Recipe: `tal-video-editor/formats/pov-walk-up.md`, "The quiet portrait". Copy in `assets/references/humans-of-new-york-quiet-portrait/` (not in git).
+
+### wehatethecold-accidentally-witnessed (2026-12-28) - TITLE ONLY, film not measured
+YouTube IyxSqeFrlp0, "I Accidentally Witnessed A Revolution (Not Clickbait)", 23:09, 33 million views on a channel of 774K. Sent by Tal as a TITLE reference. What the title does: first person, one honest surprise word ("accidentally"), a big plain noun, and brackets that promise it is real. It works because it is true: he was crossing the country by motorbike when it started. Copy the shape only when the surprise word is true for our film.
