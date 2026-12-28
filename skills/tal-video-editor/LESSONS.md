@@ -6761,3 +6761,10 @@ solved it. Look at the full-size frame at the start, middle and end of the shot,
 
 349. **Music under an old person's story: calm, and clearly low.** Tal: *"The music is also bad ... way too high."* About 8 dB lower than a normal street cut, almost no
 rise in the gaps, one soft song from start to end, and a real sound (his own trumpet) low under the voice instead of effects.
+
+350. **Filmed in 4K, delivered in 4K (YouTube long-form).** Tal, 2026-12-28: *"why do i film 4k if ur editing and exporting in 1080p"*. Build a wide film on a 4K canvas from
+the start (lay text out in 1080 units, draw it at 2x), keep previews small, and always say the export size when handing over a final. On this laptop `h264_nvenc` fails
+(driver too old for ffmpeg 9.0.1) and it fails quietly behind a pipe; `h264_qsv` works. Prove the 4K file is the same film: compare one frame every 6 s with the 1080p one.
+
+351. **A stopped background job can leave its ffmpeg running.** After stopping one, list the ffmpeg processes and close only the ones whose command line is yours; three leftovers
+took half the processor. One heavy job at a time, checks included.
