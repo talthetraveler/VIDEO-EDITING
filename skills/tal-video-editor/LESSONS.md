@@ -6723,3 +6723,18 @@ the full scene are not the same clip twice.
 339. **Voiceover arrives as takes with slips: pick per line, not per file.** Transcribe with two models, cut at measured quiet points, remove a slipped word
 only where there is silence on both sides, fill the join with the room sound of the same recording, clean the whole file once, then transcribe each finished
 line again. The picture under each line is then cut to the real length of the recording, never the guessed one.
+
+340. **A long travel film opens on the craziest thing he ever did, not on the first country.** Tal on preview 1 of a two-country film, 2026-12-28: *"I hate
+the music, and I want it to be more high quality ... let's make the intro like way more intro ... it could start with clips from me on the iron ore train."*
+What was wrong: music made in code, an intro of four lines, upright clips with blurred sides, small graphics. The order that answers it: (1) him, his real
+voice, in the wildest place, no music; (2) drums hit, the problem in two words filling the screen; (3) his own recorded sentence of the challenge, one country
+per beat; (4) full stop, "is it possible?"; (5) a map flies back to where it began, how old he is, the flight being booked on screen; (6) every place of THIS
+film named on the beat; (7) dead stop on him in trouble, the one question, title. Search his old reels and vlogs for the sentence before writing a line for
+him: three of the seven were already recorded.
+
+341. **Never compose the music in code.** Real tracks, one per chapter, chosen by measured level and build; the last drum hit of the track is where the tease
+ends and he speaks. Cut on counted beats (frame = round(beat x 30 x 60 / bpm)), never on a stretched track.
+
+342. **An upright clip in a wide film is cropped to a wide window that follows the face, never shown with blurred sides.** Find the face three times a second,
+smooth it, hold the chin at 80% of the height so the caption stays under it. When the face is too tall for that and the background is black night, keep a
+taller piece and let the black carry on to one side.
