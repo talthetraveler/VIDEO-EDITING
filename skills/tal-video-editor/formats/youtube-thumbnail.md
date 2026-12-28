@@ -18,3 +18,13 @@ References he sent 2026-12-28 (`assets/references/youtube-thumbnails-2026-12-28/
 6. Send three that change ONE big thing (what is behind him) for Test & Compare, and recommend one.
 
 Built for the protest film: `longform/thumb/mk.py` on the A drive (cut-out with the u2net person model + GrabCut, skin and colour lift, soft dark edge behind him).
+
+## Second round, same day: "Generate best thumbnail like reference"
+
+The first three used one calm talking face. What made the second round work:
+- **Search for the face first, the place second.** Scan every selfie clip four times a second for a big, straight, sharp face, make one sheet, then pull EVERY frame of the best second at full size and pick the sharpest. The best look lasts about ten frames.
+- **Natural light on the face stays, the colour cast goes down** (a red lamp turned the skin purple when saturation went up). Raise brightness, keep saturation of the person low, raise it on the background only.
+- **Two edges:** a soft, picture-following edge where hair meets a bright background, a hard clean edge on neck, jaw and shoulders. The soft one everywhere leaves dotted noise on dark backgrounds.
+- **A number on the picture must be in the sources file.** One number was from memory and had no source, so it was replaced by one a newspaper reported.
+- **An arrow must not point at one stranger's face.** With a crowd of officers there is no safe spot: no arrow.
+- **SEO words come from YouTube's own search suggestions,** not from guessing: `suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=...`. Use them in the title, the first two lines of the description and the chapter names.
