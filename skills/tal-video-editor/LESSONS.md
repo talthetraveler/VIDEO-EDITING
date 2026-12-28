@@ -6674,3 +6674,8 @@ The new intro's lines were called n1 to n14. Eleven draft files from the day bef
 - **A voice line plays only when it is listed as a real recording**, never because a file with that name exists.
 - **Read every warning of the build before sending**, also when it finished without an error.
 - **Before cutting a short street line, ask two models for the word times.** One caption was wrong and the cut began in the middle of a word.
+
+331. **A clip whose first word is in its first second played 1.3 s early, and only a listen-back of that stretch showed it.** The builder takes 1.5 s
+of sound before each line for the cleaner; a line at 0.16 s has no such lead, ffmpeg quietly started at 0, and lips and voice no longer matched. Pad the
+missing lead with silence (`adelay`), and after every render measure each spoken line's lag against its source clip (cross-correlate the dialogue stem):
+anything over 0.04 s is a fault. After changing how sound is cut, change the cache key too, or the old file is reused.
