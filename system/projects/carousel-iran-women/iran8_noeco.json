@@ -1,0 +1,28 @@
+{
+ "slides": [
+  {
+   "still": {
+    "title": "One year later, it hasn’t stopped.",
+    "big": "TENS OF THOUSANDS",
+    "under": "of Iranians are believed to have been massacred.",
+    "items": [
+     [
+      "Executed",
+      "At least 41 people have been executed over the protests. More than 130 are on death row."
+     ],
+     [
+      "Silenced",
+      "Grieving families are being stopped from holding memorials for their loved ones."
+     ],
+     [
+      "Disappeared",
+      "Tens of thousands were arrested. Some were disappeared. Others faced sham trials."
+     ]
+    ],
+    "source": "Sources: UN, TIME, Amnesty International, HRANA, Iran International",
+    "y0": 560,
+    "gap": 90
+   }
+  }
+ ]
+}

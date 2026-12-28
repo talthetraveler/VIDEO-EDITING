@@ -494,6 +494,31 @@ def numbers(o, out):
     canvas.save(out, quality=95)
 
 
+def still(o, out):
+    """what is still happening: a title, one big gold line, then gold-headed facts, sources at the bottom."""
+    canvas = Image.new("RGB", (W, H), (12, 12, 12))
+    d = ImageDraw.Draw(canvas)
+    text_c(d, [o["title"]], bold(F + "Montserrat.ttf", 50), 84, (255, 255, 255), 60, shadow=False)
+    size = 150
+    while d.textlength(o["big"], font=bold(F + "Montserrat.ttf", size)) > W - 120:
+        size -= 2
+    text_c(d, [o["big"]], bold(F + "Montserrat.ttf", size), 196, GOLD, size, shadow=False)
+    lab = ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 46)
+    text_c(d, wrap(d, o["under"], lab, 940), lab, 196 + round(size * 1.35), (255, 255, 255), 56, shadow=False)
+    y, body = o.get("y0", 480), ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 42)
+    for head, txt in o["items"]:
+        d.rectangle((76, y + 6, 82, y + 44 + 52 * len(wrap(d, txt, body, 860))), fill=GOLD)
+        d.text((112, y), head.upper(), font=bold(F + "Montserrat.ttf", 32), fill=GOLD)
+        y += 46
+        for ln in wrap(d, txt, body, 860):
+            d.text((112, y), ln, font=body, fill=(255, 255, 255))
+            y += 52
+        y += o.get("gap", 40)
+    print("  still text ends at", y - o.get("gap", 40), "of", H - 66)
+    text_c(d, [o["source"]], bold(F + "Montserrat.ttf", 22), H - 66, (175, 175, 175), 26, shadow=False)
+    canvas.save(out, quality=95)
+
+
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
     os.makedirs(sys.argv[2], exist_ok=True)
@@ -517,6 +542,8 @@ if __name__ == "__main__":
             timeline(s["timeline"], o)
         elif s.get("numbers"):
             numbers(s["numbers"], o)
+        elif s.get("still"):
+            still(s["still"], o)
         elif s.get("message"):
             message(s["message"], o)
         else:

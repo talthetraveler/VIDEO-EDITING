@@ -6775,3 +6775,9 @@ drops (here 0.2 s later than the word time). A re-transcription still "hears" a 
 
 353. **"Take out the title" means every big word on the picture.** Not only the headline: also a big animated number, and the hit sound that came with it. He wants the opening
 to shock through the real moment and the real voice, with small one-line captions at most.
+
+## 2026-12-28 - Iran Women 2, second round of notes
+- **An exact death toll reads as the whole toll.** On an ongoing atrocity, lead with what is still happening (executions, silenced families) and give the scale in
+  words, marked as an estimate ("are believed to have been"). Check who really says the number: the UN's "tens of thousands" was the injured, not the killed.
+- **Too many comparison slides weakens the post:** four strong pairs, then the facts, then the names, then the call.
+- **A timeline's first line frames the cause.** Opening on the currency made the uprising look economic. Economy goes on the "today" slide, if at all.

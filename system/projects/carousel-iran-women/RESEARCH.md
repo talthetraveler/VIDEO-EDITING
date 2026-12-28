@@ -186,3 +186,15 @@ Hengaw photos (`F*`) are Hengaw's 1200x1200 news cards. They include Hengaw grap
 - HRANA one-year statement: at least 7,068 killed (6,548 protesters, 236 children, 77 bystanders, rest not listed in the excerpt), at least 53,987 arrested. Say "people killed", never "protesters killed". Read as search excerpts; the page itself blocks automated reading.
 - Other totals: Iranian authorities 3,117 (RFE/RL); some estimates are far higher.
 - Photo: `08_jan2026_protest_neyshabur_CC0.jpg` (CC0).
+
+## H. Revised anniversary slides after outside feedback (2026-12-28, iran8.json, slides 5-7)
+- **"Tens of thousands" killed = a serious ESTIMATE, not a confirmed count**, so the slide says "are believed to have been massacred". For it: TIME, two senior
+  Iranian health ministry officials, about 30,000 on 8-9 Jan (TIME could not verify it); UN Special Rapporteur Mai Sato, reports she receives say it "may reach tens
+  of thousands" (Euronews, 27 Jan 2026). Against stating it flat: the UN Fact-Finding Mission (23 Dec 2026) and Amnesty (7 Jul 2026) both say "thousands" killed; the
+  UN's "tens of thousands" is the INJURED. HRANA confirmed 7,000+. Iran says 3,117 and calls the TIME report false.
+- Chants: 28 Dec was "mainly focused on economic issues" (Iran International, 29 Dec 2025); "Death to the dictator" in several cities on 29 Dec, day TWO (same page,
+  Times of Israel). "From the very first day" was not found in any source read.
+- Executed over the protests: 41 (HRANA annual report via Iran International, 25 Dec 2026); Iran Human Rights counts 39. Death row: over 130 (UN Fact-Finding Mission).
+- Memorials: Iran International, 8, 16 and 19 Dec 2026; the UN mission also reports families threatened. Al Jazeera (search excerpt) says the authorities deny it.
+- Arrests: 53,987 (HRANA). Enforced disappearances: Amnesty, 7 Jul 2026. Unfair trials: UN mission, "expedited trials", no lawyer of choice, forced confessions.
+- Rial: about 2.9 million per dollar on 22 Dec 2026 (Iran International), against about 1.3 million in mid-December 2025 (AP/Bloomberg). Re-check on posting day.
