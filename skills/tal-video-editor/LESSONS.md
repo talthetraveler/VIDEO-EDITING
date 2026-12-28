@@ -6768,3 +6768,10 @@ the start (lay text out in 1080 units, draw it at 2x), keep previews small, and 
 
 351. **A stopped background job can leave its ffmpeg running.** After stopping one, list the ffmpeg processes and close only the ones whose command line is yours; three leftovers
 took half the processor. One heavy job at a time, checks included.
+
+352. **The transcript's end time is not the end of the word.** Twice in one intro a cut clipped speech although the transcript said the word was over: the first word came
+in too late, and Tal heard the last one: *"absolutely got cut out."* Read the sound level in 0.08 s steps around BOTH ends of every spoken shot, and cut where it really
+drops (here 0.2 s later than the word time). A re-transcription still "hears" a clipped word, so it does not prove the cut. The same for a hug: cut when they let go.
+
+353. **"Take out the title" means every big word on the picture.** Not only the headline: also a big animated number, and the hit sound that came with it. He wants the opening
+to shock through the real moment and the real voice, with small one-line captions at most.
