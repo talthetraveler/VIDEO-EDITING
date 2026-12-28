@@ -118,6 +118,15 @@ ideas, search, a marketing plan. `yt-*` first for one title, hook or description
 **FOOTAGE stays `tal-video-editor`, always, and a YouTube link pasted alone is a REFERENCE to study, never an SEO job.** They post nothing.
 Titles still follow Tal: they sound like a person talking.
 
+**SEVENTH EXCEPTION, 2026-12-28 (Tal: *"integrate OpenAI Codex into my workflow for all AI image generation"*): `openai-image` is loadable.**
+
+## 0a-1. PICTURES = OPENAI, ALWAYS
+
+Any AI still image (missing B-roll, thumbnail picture, cutout, cartoon, a photo edit) is made with OpenAI through his ChatGPT plan, without being asked:
+`PYTHONUTF8=1 python system/scripts/ai-image.py --kind broll|thumb|edit|cutout|plain [--ref ...] --out <project>/assets/x.png --prompt "..."` (`skills/openai-image`).
+**It uses the subscription only. If that fails or hits a limit, tell Tal; never switch to a paid API (or OpenArt credits) without his yes.**
+Real footage comes first; an AI picture never poses as a real event and in a documentary it says "Illustration". Moving pictures stay Remotion / HyperFrames, final render FFmpeg.
+
 ## 0a-2. SUPERPOWERS — kept, and scoped
 
 Tal, 2026-09-27: *"Can I use superpowers? ... I think it makes it better."*

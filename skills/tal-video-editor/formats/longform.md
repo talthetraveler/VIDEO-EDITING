@@ -133,3 +133,18 @@ What to take:
 What not to take: the angle. He sets out to expose people. Tal is curious and fair to everybody on camera.
 
 **Thumbnail and title:** `formats/youtube-thumbnail.md`.
+
+## Fast opening, one picture per phrase (Nick Kratka, "I Survived 24 Hours In The Bermuda Triangle", n5uiTX3aEoM)
+
+Tal, 2026-12-28: *"how good this is, the storytelling and how fast paced ... mostly study the script writing and the editing."* Studied: the first 4 minutes, every line of the script, cuts counted from the picture (fast blur moves may hide a few).
+
+**The script, first 30 seconds:** place ("This is the Bermuda Triangle") -> how dangerous, with a number -> who I am in one line -> THE QUESTION at 13.8 s ("Am I good enough to survive here?") -> somebody who doubts it -> what I have to do -> three quick dangers -> the clock starts (29 s) and he is already doing it. No greeting, no "in this video".
+**After that every beat is: want -> problem -> turn.** The turn word carries it: "but", "so", "it turns out", "but then once I picked it up". A win is taken away at once (the crab is an empty shell). Each piece opens the next one (the bait brings the fish that brings the barracuda). At 3:15 a second goal reopens the story.
+
+**The editing:**
+- 0 to 42 s: about 37 cuts, one every 1.1 s. **Every noun gets its own picture on its own word**: map with a red triangle, a number counting up, an animal with a name and arrow, a headline with two words marked red, a graph shooting up, childhood photos on a line, a ranking, "ME" with an arrow on the island.
+- 42 to 180 s: he lets it breathe, single shots of 4 to 25 s, held together by voice and an "hours left" clock in the corner. So the speed is a TOOL for the opening, not the whole film.
+- 180 to 245 s: fast again (one every 2 to 3 s), with little drawings of himself for anything he explains.
+- Labels are 1 to 3 words with one arrow. Moves between pictures are fast blurred pushes, not fades. Voice never stops for longer than a breath; loud, -8 LUFS (YouTube turns it down, so do not copy that).
+
+**For Tal:** put the question inside the first 40 seconds, count numbers up on screen, one picture per phrase in the opening only, then let real people talk. Do not copy the cartoon faces in a serious film.

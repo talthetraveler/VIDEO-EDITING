@@ -6649,3 +6649,20 @@ The captions showed the whole sentence, the transcript of the whole film looked 
 - **A longer shot needs its close-up tracked again,** otherwise the zoom jumps back for the last frames.
 - Run it on every edit before the first preview, not only on long films.
 
+
+## 328. The narrator said the same words twice and every check missed it (2026-12-28)
+
+Tal: *"I also made a mistake ... I stuttered there."* A recorded line said "X's side... X's side won 53", and another carried a take that broke off in the middle of a word. The check compared the recording with the SCRIPT, and a speech model writes the clean sentence: it quietly drops the repeat.
+
+- **Listen for mistakes on purpose.** Transcribe every voice line twice, with two models, and a prompt full of "um, uh, I, I mean", so that repeats and false starts are written down instead of cleaned away. Then look for the same word twice, a word longer than about 1 s, and a gap inside a line.
+- **Cut to the last complete take of the phrase**, not the first, then transcribe the cut line again with both models.
+- **A shorter line moves everything timed to it.** Keep the other lines byte for byte, set the new word times, draw again only the graphic that follows that line.
+
+## 329. An opening that makes a claim shows the proof on the word (2026-12-28)
+
+Tal: *"put the headline of the article and highlight it as soon as I'm speaking over it ... we want to be like investigator mode."*
+
+- Outlet, date and the exact headline as they printed it; the marker moves on the spoken word. "Said to" and "accused of" stay in the voice when the article says so.
+- **Check who really did it and who is still in office** before the line is recorded: a plan can be frozen by a court, a minister can be out since last week ("wanted to", "until this new government").
+- **A quote card from social media is not a source.** One of them had a word added that changed the meaning; the man's own video says it better and cannot be argued with. Keep his whole sentence and say who he is talking to.
+- "Some people came here to..." runs straight into a real person finishing the sentence. The voice stops one word early.
