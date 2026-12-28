@@ -6694,3 +6694,13 @@ piece before using it. And use the picture in which the person really says the l
 335. **"There's a glitch": half sentences under the hug shots.** Shots that carry only low background sound still had people talking in them, cut off in
 the middle ("$30,000..." and "now you guys are..."). The transcript check of the whole film did not flag it, because it read as one more line. After
 every render transcribe the sound under EACH background shot alone; if a word is heard there, take the sound out and let the music carry the shot.
+
+336. **Open a surprise film on the promise, not on the presenter.** Tal, 2026-12-28: start on the most emotional line of the whole track ("I made you a
+promise..."), show pieces of the first film and the hardship photos under it for people who missed part one, say the result, then the reaction and cut
+straight into the hug. The presenter's selfie moves to just before the big reveal and runs directly into the result. Do not say the same speech twice.
+Measure where the word after a pause really starts from the sound: the transcript was half a second late and the cut lost the first word.
+
+337. **Before sending, look for the same background person in EVERY shot, not only at the time he named.** He asked to crop one onlooker out of one
+shot; the same person was behind the family in two others. Also check on the finished file: a sticker or caption touching a chin, a sentence that goes on
+over a cut starting with a capital, and a caption sitting on the text of a web page. When he sends the real page, animate the real page (redraw only the
+number, the ring and the percentage) and take other people's names off it.
