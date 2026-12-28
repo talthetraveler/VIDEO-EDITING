@@ -6629,3 +6629,12 @@ Tal: "make sure iys perfect". The first full render passed the length and loudne
 - **Word times from a transcript end too early on loud outdoor clips.** Three sentences lost the end of their last word. Measure the sound level around every cut point, move the cut to where it drops, then transcribe each spoken clip of the finished file by itself: a transcript of the whole film skips and invents words.
 - **Loud peaks on a phone copy came from the sound encoder,** not the mix: ffmpeg's `-aac_coder fast` brought the same mix from +0.6 to -1.1 dBFS.
 - **A title card made as a video can carry its own black background.** Look at the end card over the picture, not only on its own.
+
+## 326. The funny, warm side moments belong in the serious film (2026-12-28)
+
+Tal, about the protest film: "I love the long form video you made, but you didn't include the part where I get him the ride and hitchhiking and like with the haircut guy. I feel like you missed out some of those parts."
+
+- The cut kept the answers and the chaos and dropped the moments where Tal is himself: asking a stranger for a ride, jumping on, a scooter that dies, a barber in the road, a free lemonade. For Tal these are not extras. They are why people follow him.
+- **Before a long film goes out, list every moment where Tal does something with a stranger** (a ride, food, a gift, a joke) from ALL the clips, and tell him which ones are left out and why.
+- They go in the real order of the night, in one block before the ending, after the hardest part.
+- Leave out the word nobody can agree on. The driver says something like "no" or the Hebrew "nu" ("come on"): the sound stays whole, no caption, and Tal is told.
