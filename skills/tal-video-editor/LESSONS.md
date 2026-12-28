@@ -6604,3 +6604,13 @@ His words: "Obviously I made mistakes so just choose the parts", "when I speak a
 - **No robot voice next to his real one.** Where he did not record, the street sound carries it and hard facts go on screen as text.
 - **Every claim gets its picture on that word:** the event gets footage of that day (dated on screen), a claim about a person gets the real headline, outlet and date, and that person's own answer under it.
 - **Footage of an attack: wide and human, never cruel.** People running, places, memorials. No victims, captives, blurred bodies or children. Check that a clip really is from that day before putting a date on it.
+
+## 325. Finishing a long film: the last checks that caught something (2026-12-28)
+
+Tal: "make sure iys perfect", "there better be no issues". The film was joined and looked done. These checks still found mistakes:
+
+- **A word that is said twice in one line.** A map scene ended on the first "are" instead of the second, one second too early, and the voice ran into the next shot. Every "cut on this word" needs the number of the word (first, second), and the length of each drawn scene is compared with the voice before the join.
+- **Captions against the original clip, twice.** Transcribe the finished sound, compare it with the captions, and where they differ transcribe that one line again from the ORIGINAL clip with two models. "And now we go" was "And now he go"; "anybody" was "influencers". An accent also fools the models ("back" was heard as "big"): when both hear nonsense, the caption that makes sense stays.
+- **A head cut off by the camera for more than a few seconds** gets the crowd over part of it while the person keeps talking. Look at the first frame of the cutaway too: a stranger's face was still at the edge.
+- **One pass for everything at the end:** phone copy, sharp opening, black, freeze, silence and loudness in a single ffmpeg read.
+- **Two films on one computer:** the shared queue has no order. A flag file puts the one he is waiting for first (`.protest_first`, read by `lock.sh`).
