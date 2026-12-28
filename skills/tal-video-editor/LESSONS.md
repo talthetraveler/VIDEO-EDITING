@@ -6706,3 +6706,10 @@ Measure where the word after a pause really starts from the sound: the transcrip
 shot; the same person was behind the family in two others. Also check on the finished file: a sticker or caption touching a chin, a sentence that goes on
 over a cut starting with a capital, and a caption sitting on the text of a web page. When he sends the real page, animate the real page (redraw only the
 number, the ring and the percentage) and take other people's names off it.
+
+## 2026-12-28 - Iran Women 2: news slides added, uploaded as 1-11
+- **Sweeping words get checked before upload** ("all women need their husband's permission" -> HRW: *married* women). One wrong word in a
+  post about real victims gives critics the whole post. Also say "people killed" when the count includes non-protesters.
+- **Inserting slides into a numbered Frame.io folder without deleting:** upload the new last number, then stack the shifted slides on the
+  old numbers (`_fio-add-new.mjs` + `_fio-stack-replace.mjs`), then download every head back and compare. `folders.list` returns
+  sub-folders only; use `files.list` + `versionStacks.list` to see what is there.
