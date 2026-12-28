@@ -6666,3 +6666,11 @@ Tal: *"put the headline of the article and highlight it as soon as I'm speaking 
 - **Check who really did it and who is still in office** before the line is recorded: a plan can be frozen by a court, a minister can be out since last week ("wanted to", "until this new government").
 - **A quote card from social media is not a source.** One of them had a word added that changed the meaning; the man's own video says it better and cannot be argued with. Keep his whole sentence and say who he is talking to.
 - "Some people came here to..." runs straight into a real person finishing the sentence. The voice stops one word early.
+
+## 330. Old draft voice files played under new lines with the same name (2026-12-28)
+
+The new intro's lines were called n1 to n14. Eleven draft files from the day before had the same names, so the mix quietly played yesterday's AI voice over the new pictures. The build said "clashes: n10, n11", and that small warning was the only sign.
+
+- **A voice line plays only when it is listed as a real recording**, never because a file with that name exists.
+- **Read every warning of the build before sending**, also when it finished without an error.
+- **Before cutting a short street line, ask two models for the word times.** One caption was wrong and the cut began in the middle of a word.
