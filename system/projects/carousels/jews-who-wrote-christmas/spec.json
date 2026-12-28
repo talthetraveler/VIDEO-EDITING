@@ -1,0 +1,49 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "photos/cover-three.jpg",
+   "pos": "50% 0%",
+   "labels": [
+    "White Christmas",
+    "The Grinch",
+    "Rudolph"
+   ],
+   "labels_y": 610,
+   "readmore": "Swipe to hear their stories",
+   "kicker": "Did you know?",
+   "head": "These Christmas classics\nwere written by\n[these three Jews]",
+   "credit": "Irving Berlin · Albert Hague (MGM) · Johnny Marks (St. Nicholas Music)"
+  },
+  {
+   "photo": "photos/berlin-nywts.jpg",
+   "pos": "50% 0%",
+   "kicker": "He wrote White Christmas",
+   "head": "Irving Berlin's son\n[died on Christmas Day]",
+   "body": "Berlin was a Jewish immigrant who fled the pogroms at age five. He lost his baby boy on Christmas 1928. Years later he wrote “White Christmas,” the [best-selling single] of all time.",
+   "credit": "Irving Berlin · New York World-Telegram & Sun / Library of Congress"
+  },
+  {
+   "photo": "photos/hague-young-slide.jpg",
+   "pos": "50% 0%",
+   "kicker": "He wrote the Grinch's music",
+   "head": "Albert Hague fled\n[the Hitler Youth]",
+   "body": "He was a Jewish teenager in Berlin when he and his mother [escaped to Rome]. He reached America with no money and no English. Later he wrote the music for the Grinch.",
+   "credit": "Albert Hague · via Kids From Fame Media"
+  },
+  {
+   "photo": "photos/marks-piano-1.jpg",
+   "pos": "34% 0%",
+   "kicker": "He wrote Rudolph",
+   "head": "Johnny Marks didn't\n[celebrate Christmas]",
+   "body": "He was Jewish. But he wrote three songs you hear every December: [“Rudolph the Red-Nosed Reindeer,”] “A Holly Jolly Christmas” and “Rockin' Around the Christmas Tree.”",
+   "credit": "Johnny Marks at his piano · Courtesy St. Nicholas Music / Library of Congress"
+  },
+  {
+   "final": true,
+   "size": 148,
+   "head": "Outsiders\nwrote the\n[songs we\nall sing.]",
+   "body": "Jews were being kept out of colleges, clubs and neighborhoods. They still helped shape how the whole world celebrates Christmas.\n\nMerry Christmas to all who celebrate,\nand happy holidays."
+  }
+ ]
+}

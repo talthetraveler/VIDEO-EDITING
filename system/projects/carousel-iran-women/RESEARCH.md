@@ -177,3 +177,12 @@ Hengaw photos (`F*`) are Hengaw's 1200x1200 news cards. They include Hengaw grap
 - The Mahsa Amini portrait is fair use at low resolution only.
 - The CNN "singer and four members of her concert team" clip is the Parastoo Ahmadi flogging of 23 Nov 2026. Roya Heshmati (74 lashes, Jan 2024) is superseded by it and not used.
 - Not fetchable here: Al Jazeera (TLS error), so its football and Narges details come from search results only. IHR pages were read through the site's print view.
+
+---
+
+## G. One-year anniversary slides (2026-12-28, slides 8 and 9 of iran7.json)
+- Began 28 Dec 2025 with Tehran merchants closing over the rial's collapse; all 31 provinces (17 by 31 Dec, 27 by 6 Jan, all 31 reported 9 Jan, so the slide says "within two weeks"); internet cut 8 Jan 2026: GOV.UK country bulletin IRN-001-02-26.
+- Mass killings mainly on 8 and 9 January; true toll likely higher: Amnesty, https://www.amnesty.org/en/latest/campaigns/2026/01/what-happened-at-the-protests-in-iran/
+- HRANA one-year statement: at least 7,068 killed (6,548 protesters, 236 children, 77 bystanders, rest not listed in the excerpt), at least 53,987 arrested. Say "people killed", never "protesters killed". Read as search excerpts; the page itself blocks automated reading.
+- Other totals: Iranian authorities 3,117 (RFE/RL); some estimates are far higher.
+- Photo: `08_jan2026_protest_neyshabur_CC0.jpg` (CC0).

@@ -445,6 +445,55 @@ def faces(g, out):
     canvas.save(out, quality=95)
 
 
+def timeline(o, out):
+    """what happened: a protest photo on top, the title, then dated lines down a gold rule."""
+    canvas = Image.new("RGB", (W, H), (10, 10, 10))
+    ph = o.get("ph", 640)
+    im = ImageOps.exif_transpose(Image.open(o["img"])).convert("RGB")
+    s = max(W / im.width, ph / im.height) * o.get("zoom", 1)
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x = min(max(round(im.width * o.get("fx", .5) - W / 2), 0), im.width - W)
+    y = min(max(round(im.height * o.get("fy", .5) - ph / 2), 0), im.height - ph)
+    g = ImageOps.autocontrast(ImageOps.grayscale(im.crop((x, y, x + W, y + ph))), cutoff=(1, 1))
+    canvas.paste(ImageEnhance.Brightness(g).enhance(o.get("bright", 0.95)).convert("RGB"), (0, 0))
+    grad(canvas, ph - 330, ph, 255)
+    d = ImageDraw.Draw(canvas)
+    text_c(d, [o["title"]], bold(F + "Montserrat.ttf", 72), ph - 110, (255, 255, 255), 80)
+    if o.get("credit"):
+        d.text((26, 23), o["credit"], font=bold(F + "Montserrat.ttf", 20), fill=(0, 0, 0))
+        d.text((24, 21), o["credit"], font=bold(F + "Montserrat.ttf", 20), fill=(235, 235, 235))
+    df, y, dots = bold(F + "Montserrat.ttf", 34), ph + 24, []
+    for date, txt in o["items"]:
+        dots.append(y + 21)
+        d.text((130, y), date.upper(), font=df, fill=GOLD)
+        y += 46
+        for ln in wrap(d, txt, SENT, 880):
+            d.text((130, y), ln, font=SENT, fill=(255, 255, 255))
+            y += 50
+        y += o.get("gap", 24)
+    d.rectangle((79, dots[0], 82, dots[-1]), fill=GOLD)
+    for yy in dots:
+        d.ellipse((69, yy - 11, 92, yy + 12), fill=GOLD)
+    print("  timeline text ends at", y, "of", H)
+    canvas.save(out, quality=95)
+
+
+def numbers(o, out):
+    """what it cost: big gold figures on black, each with one plain line, the source at the bottom."""
+    canvas = Image.new("RGB", (W, H), (12, 12, 12))
+    d = ImageDraw.Draw(canvas)
+    text_c(d, [o["title"]], bold(F + "Montserrat.ttf", 60), 90, (255, 255, 255), 70, shadow=False)
+    lab, y = ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 48), o.get("y0", 250)
+    for n, txt in o["items"]:
+        text_c(d, [n], bold(F + "Montserrat.ttf", o.get("size", 170)), y, GOLD, 190, shadow=False)
+        text_c(d, [txt], lab, y + 200, (255, 255, 255), 56, shadow=False)
+        y += o.get("step", 310)
+    it = ImageFont.truetype("C:/Windows/Fonts/georgiai.ttf", 40)
+    y = text_c(d, wrap(d, o["note"], it, 900), it, H - 190, (225, 225, 225), 50, shadow=False)
+    text_c(d, [o["source"]], bold(F + "Montserrat.ttf", 22), H - 66, (175, 175, 175), 26, shadow=False)
+    canvas.save(out, quality=95)
+
+
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
     os.makedirs(sys.argv[2], exist_ok=True)
@@ -464,6 +513,10 @@ if __name__ == "__main__":
             namelist(s["namelist"], o)
         elif s.get("grid"):
             grid(s["grid"], o)
+        elif s.get("timeline"):
+            timeline(s["timeline"], o)
+        elif s.get("numbers"):
+            numbers(s["numbers"], o)
         elif s.get("message"):
             message(s["message"], o)
         else:

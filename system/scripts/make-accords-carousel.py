@@ -60,6 +60,9 @@ body{{font-family:Inter,Arial,sans-serif;color:#fff}}
 .credit{{position:absolute;left:60px;bottom:26px;z-index:5;font:500 15px/1 Inter;color:#C9CBD0;
   letter-spacing:.8px;text-transform:uppercase}}
 .readmore{{font:600 25px/1 Inter;color:#fff;margin-top:22px;opacity:.92}}
+.lab{{position:absolute;z-index:5;text-align:center}}
+.lab span{{display:inline-block;background:#C4122F;color:#fff;font:800 28px/1.1 Inter;padding:13px 18px;border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,.45)}}
 .readmore span{{color:{YEL};margin-left:6px}}
 .final{{position:absolute;inset:0;background:#0A0A0B}}
 .grain{{position:absolute;inset:0;opacity:.2}}
@@ -159,9 +162,13 @@ def slide_html(s, base, idx, n):
                 f'<div class="fbody">{paras}</div>'
                 f'<div class="fbot"><div class="bar"></div><div class="tag">HUMANITY OVER HATE</div></div>')
     inset = f'<img class="inset" src="{uri(base, s["inset"])}">' if s.get("inset") else ""
+    # optional name tags across a multi-face cover: "labels": ["White Christmas", ...], "labels_y": 700
+    L = s.get("labels", [])
+    labels = "".join(f'<div class="lab" style="left:{W * i // len(L)}px;width:{W // len(L)}px;top:{s.get("labels_y", 700)}px">'
+                     f'<span>{html.escape(x)}</span></div>' for i, x in enumerate(L))
     body = f'<div class="body">{rich(s["body"])}</div>' if s.get("body") else ""
     if idx == 0:  # Tal 2026-11-23: "swipe to read more on the bottom ... that would be nice" (cover only)
-        body += f'<div class="readmore">Swipe to read more <span>&#8594;</span></div>'
+        body += f'<div class="readmore">{html.escape(s.get("readmore", "Swipe to read more"))} <span>&#8594;</span></div>'
     if s.get("video"):
         # VIDEO slide (Tal 2026-12-04, ref @buildersofmideast): dark slide, the real clip in a
         # rounded yellow-bordered box under the logo, live subtitles under the box, the
@@ -183,7 +190,7 @@ def slide_html(s, base, idx, n):
         pic = f'<img class="photo" src="{uri(base, s["photo"])}" style="object-position:{s.get("pos", "50% 30%")}">'
     return (f'{pic}'
             f'<div class="topshade"></div><div class="fade"></div>{LOGO}'
-            f'{inset}'
+            f'{inset}{labels}'
             f'<div class="panel"><div class="bar"></div><div class="kicker">{html.escape(s.get("kicker", ""))}</div>'
             f'<div class="head">{rich(s["head"])}</div>{body}</div>'
             f'<div class="credit">{html.escape(s.get("credit", ""))}</div>')
