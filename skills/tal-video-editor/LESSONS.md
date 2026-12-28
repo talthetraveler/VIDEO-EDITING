@@ -6713,3 +6713,13 @@ number, the ring and the percentage) and take other people's names off it.
 - **Inserting slides into a numbered Frame.io folder without deleting:** upload the new last number, then stack the shifted slides on the
   old numbers (`_fio-add-new.mjs` + `_fio-stack-replace.mjs`), then download every head back and compare. `folders.list` returns
   sub-folders only; use `files.list` + `versionStacks.list` to see what is there.
+
+338. **On a surprise film the intro IS the surprise. This replaces 336.** Tal, 2026-12-28: *"I like the old version where you could see her surprising them
+at the intro, like copy the reference that I gave you."* First frame = the gift coming out, the amount said over their faces, one line of reaction, the hug,
+then "how we met". No promise, no hardship photos and no selfie in front of it. The selfie stays right before the full surprise. When a new note about the
+opening clashes with a measured reference he asked to copy, build the reference's opening. Keep one line of the speech for the full scene, so the teaser and
+the full scene are not the same clip twice.
+
+339. **Voiceover arrives as takes with slips: pick per line, not per file.** Transcribe with two models, cut at measured quiet points, remove a slipped word
+only where there is silence on both sides, fill the join with the room sound of the same recording, clean the whole file once, then transcribe each finished
+line again. The picture under each line is then cut to the real length of the recording, never the guessed one.

@@ -70,7 +70,8 @@ Reference: Jimmy Darts DgN1cXlPa34, 123.5 s, 45 cuts, about 616K likes. Measured
 - The number on the page and in the voice must be the real total on the day, checked on the fundraiser.
 
 **Tal's changes to his own first cut (2026-12-28), they win over the table:**
-- 0-3 s: the host's selfie clip ("we're about to go surprise them"). Then the whole reveal line, the hug, one thank-you sentence. Same song as the ending.
+- **LATEST (same evening, wins): open ON the surprise like the reference: gift out, amount, reaction line, hug, then the voiceover. No selfie or promise first (LESSONS 338).**
+- (older) 0-3 s: the host's selfie clip ("we're about to go surprise them"). Then the whole reveal line, the hug, one thank-you sentence. Same song as the ending.
 - The voiceover starts the story with the day ("On Christmas, I saw ..."), then goes straight into the family's own words.
 - Before the full surprise: a second selfie clip ("I cannot wait to see their reaction"), then the song CHANGES on the first line of the surprise.
 - After the reveal line, no question ("what do you think?"): just the hug, with one heart in the middle of the picture.
