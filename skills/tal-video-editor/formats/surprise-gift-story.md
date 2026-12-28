@@ -47,3 +47,24 @@ Copy these to any film in this style. They win over the measurements above.
 - This film has no logo and no gold outro because Tal asked for that HERE. Other films keep the house rule unless he says so.
 
 **Opening, Tal 2026-12-25 on Sivan (LESSONS 297):** on POV footage with a filmed approach he prefers the plain walk-in over a text-and-zoom hook.
+
+## Surprise first, then how we met (Tal, 2026-12-28: "a version like this")
+Reference: Jimmy Darts DgN1cXlPa34, 123.5 s, 45 cuts, about 616K likes. Measured from every second and the transcript.
+
+| time | what happens |
+|---|---|
+| 0-2.9 | the family from the front, the giver says the amount ("I have $X for you"), slow push in |
+| 2.9-4.9 | one physical reaction: they break down and hold each other ("It's going to be OK") |
+| 4.9-7.5 | whip blur + **yellow** "24 hours earlier" + "this is how I met ..." (voiceover) |
+| 7.5-20 | the walk-up and the first kindness, played almost in full |
+| 20-47 | the hard part in their words, shots of 2-6 s; the voice hands over with "and then she shared this" |
+| 47-73 | the children: one tries to give his dollar back, then each says one hard thing |
+| 73-79 | voiceover "my followers donated ..." over the donation page, the number **counting up** |
+| 79-98 | the surprise in full: close on the face, hands over the face, the money comes in from the side, the hug |
+| 98-107 | the second gift |
+| 107-123 | everyone at one table, a child's thank-you prayer over happy shots, "Amen", Follow button |
+
+- The teaser and the full surprise use the SAME moment; the teaser stops before the best reaction.
+- Captions: small bold white, middle of the frame, one line. Yellow only for the giver's amount, time jumps, notes and the donation line.
+- Voiceover is four short lines in the whole film. The people tell the story.
+- The number on the page and in the voice must be the real total on the day, checked on the fundraiser.

@@ -984,3 +984,6 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 - **youtube-thumbnails-2026-12-28** - two "I snuck into" search screenshots ("prolly will be like this", "great") and Drew Binsky's video page, sent by Tal for the protest film's thumbnail. LOOKED AT, not measured. Findings: `skills/tal-video-editor/formats/youtube-thumbnail.md`.
 
 - **nick-kratka-bermuda-opening** (2026-12-28) - YouTube n5uiTX3aEoM, first 4 minutes, sent by Tal for the script and the speed of the protest film's new opening. MEASURED: cuts by part, every script line with its time, picture sheets. Findings: `skills/tal-video-editor/formats/longform.md`. Study copy stays on the A: drive, not in the repo.
+
+### jimmy-darts-surprise-first (2026-12-28) - MEASURED
+Jimmy Darts, instagram DgN1cXlPa34, 123.5 s, 45 cuts. Surprise teaser -> "24 hours earlier" -> meeting -> donation page counting up -> full surprise -> dinner. Recipe: `tal-video-editor/formats/surprise-gift-story.md`, "Surprise first, then how we met".
