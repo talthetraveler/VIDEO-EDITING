@@ -6592,6 +6592,8 @@ Tal on the first long draft: *"when I'm speaking to someone ... do you hate Arab
 - **Cut her answer to the strongest sentence** ("My family was murdered."); the music changes on that sentence.
 - **Compare the recordings before filtering harder.** Tal's microphone goes into the phone clip: his lines there had about 15 dB more room above the market noise than the glasses. His lines come from the phone, the other person's from the glasses.
 - **Strong cleaning swallows soft replies** ("Yes, I am."). Measure voice against music line by line on the finished file, not on the whole.
+- **For Montana's folder: no corner logo and no "Link in bio"** (his words, 2026-12-28; same choice as 2026-11-17). The gold ending stays.
+- **"Highest quality" = pictures from the original 4K, not from our fetch-hq copies.** Those are shrunk to 1216 wide, so a 2x zoom was blown up from about 600 pixels. Stream-copy only the seconds each shot uses (`Sivan_V6/Edit_Project/fetch_4k.mjs`), prove the clock with a frame comparison, keep the checked sound.
 - **Two heavy jobs at once ran the memory out**, the cleaner died, and the builder went on with uncleaned sound. A cleaning step that fails must stop the build, and renders wait in one queue.
 
 ## 324. Tal's own voiceover: choosing the takes, and pictures on the exact words (2026-12-28)
