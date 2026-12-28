@@ -987,3 +987,6 @@ gradient; circle portraits; a poster card on paper; one light leak; italic serif
 
 ### jimmy-darts-surprise-first (2026-12-28) - MEASURED
 Jimmy Darts, instagram DgN1cXlPa34, 123.5 s, 45 cuts. Surprise teaser -> "24 hours earlier" -> meeting -> donation page counting up -> full surprise -> dinner. Recipe: `tal-video-editor/formats/surprise-gift-story.md`, "Surprise first, then how we met".
+
+### humans-of-new-york-quiet-portrait (2026-12-28) - MEASURED
+Humans of New York, instagram DbBaIhgsJoS, 99.75 s, 9 shots. Silent portrait with the voice over it, long calm shots, B-roll of his work, no effects. Sent by Tal for the trumpet player. Recipe: `tal-video-editor/formats/pov-walk-up.md`, "The quiet portrait". Copy in `assets/references/humans-of-new-york-quiet-portrait/` (not in git).

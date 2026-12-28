@@ -39,6 +39,16 @@ Tal sent four reels in one evening: colours + flow = Dfkjpa7vk9u, captions = DgA
 - **Shape (Lebanese):** greeting mid-step -> who he is inside 6 s -> quick question, quick answer -> a small framing change at each question -> the camera turns to Tal for his own reaction ("What's your dream, man?", "When innocent people die, it hurts my heart") and swings back, the blur of the swing is kept as the transition -> the name and a handshake -> "You are the best".
 - **No music bed**, only the place. Hard cuts. Full natural frame. Colours: LESSONS 303.
 
+### THE QUIET PORTRAIT - for one person's life story (Tal's reference, 2026-12-28, Humans of New York, measured)
+Tal: *"the intro is just him standing or sitting ... and then just him speaking over that. So how about you do the same thing."* Use it when an older or quiet
+person tells their life; keep our own captions.
+- **Reference:** 99.75 s, only 9 shots (cuts at 5.4, 18.1, 25.4, 32.5, 52.5, 58.6, 66.0, 78.0 s), most 7 to 20 s long.
+- **Opening, 0 to 5.4 s:** a tight portrait, he is silent and looks at the camera, while his voice already says the heaviest line.
+- **Then** a medium shot of him speaking, a tighter one, 7 s of a photo on a phone, 13.6 s of him at work while the voice goes on, and the end holds on his smile.
+- **No** grade, transitions, effects, big words or stickers. Small white captions, thin black outline, about 3/4 down.
+- **Ours:** open on the person doing their thing (playing, cooking, working) with "I'm ..., I was born in ..." over it. Go back to that picture when the story talks
+  about it, and let the last shot be that again. Music as in lesson 349.
+
 ### THE LOST-WALLET SHAPE - "This is amazing, loved this video, great editing here" (Tal, 2026-12-26)
 
 Reference `assets/references/lost-wallet-yemenite-jew/reel.mp4` (POV: MEETING A JEW ✡️ FROM YEMEN 🇾🇪 IN ISRAEL 🇮🇱). 117 s + outro, 11 cuts (5.6 a minute), ~190 words a minute while people talk. Copy this shape for every "I lost my wallet, can you help me?" clip:

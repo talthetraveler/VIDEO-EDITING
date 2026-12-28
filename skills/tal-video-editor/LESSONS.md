@@ -6746,3 +6746,18 @@ under a voice only as much as the words need.
 
 344. **Teaser of a surprise = amount, hug, then what the gift changes for them.** Same note: no reaction speech in the intro and no heart sticker on the hug. The
 strongest line is the giver saying what the money is for. If a line moves to the intro, take it out of the later scene.
+
+345. **Street interviews: plain hard cuts only, natural colours.** Tal, 2026-12-28: *"I don't like that whoosh effect ... Just keep it clean cut"*, *"remove the color
+grade, I told you"*. No light flash, no swell, no whoosh between scenes, and no grade or LUT on any street video. He had to ask for the colours twice: a rule he
+gives on one video counts for the whole family from that day.
+
+346. **A weak answer takes its question with it.** Tal, 2026-12-28: *"If they don't have a good answer, take out their answer."* The same goes for Tal telling somebody
+what to say: cut his prompt and keep only the person's own line. When a question is started twice, start at the second, whole one.
+
+347. **When somebody is named or praised in the talk, show that person.** A compliment about somebody plays over that person, not over the face of whoever says it.
+
+348. **A phone number on a sign: choose another framing before you blur.** Tal asked why there was "something blurred on the bottom". A tighter crop of the same clip
+solved it. Look at the full-size frame at the start, middle and end of the shot, because the number comes back when the camera or the zoom moves.
+
+349. **Music under an old person's story: calm, and clearly low.** Tal: *"The music is also bad ... way too high."* About 8 dB lower than a normal street cut, almost no
+rise in the gaps, one soft song from start to end, and a real sound (his own trumpet) low under the voice instead of effects.
