@@ -68,3 +68,10 @@ Reference: Jimmy Darts DgN1cXlPa34, 123.5 s, 45 cuts, about 616K likes. Measured
 - Captions: small bold white, middle of the frame, one line. Yellow only for the giver's amount, time jumps, notes and the donation line.
 - Voiceover is four short lines in the whole film. The people tell the story.
 - The number on the page and in the voice must be the real total on the day, checked on the fundraiser.
+
+**Tal's changes to his own first cut (2026-12-28), they win over the table:**
+- 0-3 s: the host's selfie clip ("we're about to go surprise them"). Then the whole reveal line, the hug, one thank-you sentence. Same song as the ending.
+- The voiceover starts the story with the day ("On Christmas, I saw ..."), then goes straight into the family's own words.
+- Before the full surprise: a second selfie clip ("I cannot wait to see their reaction"), then the song CHANGES on the first line of the surprise.
+- After the reveal line, no question ("what do you think?"): just the hug, with one heart in the middle of the picture.
+- Steady the shaky close-ups (two-pass vidstab), and keep every caption on one line.

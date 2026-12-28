@@ -6679,3 +6679,14 @@ The new intro's lines were called n1 to n14. Eleven draft files from the day bef
 of sound before each line for the cleaner; a line at 0.16 s has no such lead, ffmpeg quietly started at 0, and lips and voice no longer matched. Pad the
 missing lead with silence (`adelay`), and after every render measure each spoken line's lag against its source clip (cross-correlate the dialogue stem):
 anything over 0.04 s is a fault. After changing how sound is cut, change the cache key too, or the old file is reused.
+
+332. **Captions are ONE line, in the middle of the frame or a little higher** (Tal 2026-12-28, said twice: "make it 1 line"). A sentence too wide for
+one line becomes two captions one after the other, split on the real word times, never two rows. Measure the width with the real font, do not count
+letters. Only a face moves a caption off the middle.
+
+333. **The strongest moment opens the video, with the same song it has at the end.** The first cut opened on a weaker line and saved the full reveal for
+the end; Tal: the end "was way more emotional". Open with the host's face talking to the camera (a selfie clip), then the full reveal line, the hug and
+the thank-you, on the same seconds of the same song. When the reveal comes back later, show it from the other cameras.
+
+334. **When a line begins with "No," or a question nobody needs, start on the answer.** Cut on the measured dip between the words and transcribe the cut
+piece before using it. And use the picture in which the person really says the line: words laid over another shot of the same person show wrong lips.
