@@ -6738,3 +6738,11 @@ ends and he speaks. Cut on counted beats (frame = round(beat x 30 x 60 / bpm)), 
 342. **An upright clip in a wide film is cropped to a wide window that follows the face, never shown with blurred sides.** Find the face three times a second,
 smooth it, hold the chin at 80% of the height so the caption stays under it. When the face is too tall for that and the background is black night, keep a
 taller piece and let the black carry on to one side.
+
+343. **No music drop in the middle of the big moment.** Tal, 2026-12-28, on a surprise film: *"the music cuts ... it like lowers. No, that's weird."* A new, quieter
+song came in right after the hug and the volume fell by 9 dB while nobody spoke. From the reveal to the end use ONE song, already past its lift. Measure
+the finished file second by second: with nobody talking the level may not fall more than about 4 dB. Even out a break inside the song itself, and lower the music
+under a voice only as much as the words need.
+
+344. **Teaser of a surprise = amount, hug, then what the gift changes for them.** Same note: no reaction speech in the intro and no heart sticker on the hug. The
+strongest line is the giver saying what the money is for. If a line moves to the intro, take it out of the later scene.
