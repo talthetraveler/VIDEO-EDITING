@@ -6614,3 +6614,18 @@ Tal: "make sure iys perfect", "there better be no issues". The film was joined a
 - **A head cut off by the camera for more than a few seconds** gets the crowd over part of it while the person keeps talking. Look at the first frame of the cutaway too: a stranger's face was still at the edge.
 - **One pass for everything at the end:** phone copy, sharp opening, black, freeze, silence and loudness in a single ffmpeg read.
 - **Two films on one computer:** the shared queue has no order. A flag file puts the one he is waiting for first (`.protest_first`, read by `lock.sh`).
+
+## 326. A voiceover travel film before his voice is recorded: what the first full render got wrong (2026-12-28)
+
+Tal: "make sure iys perfect". The first full render passed the length and loudness checks and still had mistakes only the shot-by-shot check found:
+
+- **Read every picture with the words over it, not alone.** Two frames of every shot with its line printed underneath. It found a smiling face under "she doesn't want to go with them", a pool under "the truck that stopped" and one place shown under the name of another.
+- **Even sharing drifts in a list line.** When a line names things one after the other (the truck, the guy, the woman), give each picture its own fixed length, timed to its words. Sharing the time evenly puts them on the wrong ones.
+- **A preview without a voice needs quiet music under every voiceover line.** "Music off for drama" is dead silence when the voice is only text.
+- **Read the signs in the picture at full size.** A chalkboard at a lodge had private phone numbers on it. Small on the contact sheet, readable on a TV.
+- **A card that slides over the picture can cover a face too,** not only captions. Check it at its last frame, when both sides are out.
+- **Old vlog clips with captions burned in and a face low in the frame:** picture smaller and higher on a blurred background, new words under it.
+- **The phone copy needs its own peak check.** Low bitrate sound came out about 3 dB louder at the peaks than the mix. Make it from the mix file, not from the already compressed film, and leave room.
+- **Word times from a transcript end too early on loud outdoor clips.** Three sentences lost the end of their last word. Measure the sound level around every cut point, move the cut to where it drops, then transcribe each spoken clip of the finished file by itself: a transcript of the whole film skips and invents words.
+- **Loud peaks on a phone copy came from the sound encoder,** not the mix: ffmpeg's `-aac_coder fast` brought the same mix from +0.6 to -1.1 dBFS.
+- **A title card made as a video can carry its own black background.** Look at the end card over the picture, not only on its own.
