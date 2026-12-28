@@ -6690,3 +6690,7 @@ the thank-you, on the same seconds of the same song. When the reveal comes back 
 
 334. **When a line begins with "No," or a question nobody needs, start on the answer.** Cut on the measured dip between the words and transcribe the cut
 piece before using it. And use the picture in which the person really says the line: words laid over another shot of the same person show wrong lips.
+
+335. **"There's a glitch": half sentences under the hug shots.** Shots that carry only low background sound still had people talking in them, cut off in
+the middle ("$30,000..." and "now you guys are..."). The transcript check of the whole film did not flag it, because it read as one more line. After
+every render transcribe the sound under EACH background shot alone; if a word is heard there, take the sound out and let the music carry the shot.
