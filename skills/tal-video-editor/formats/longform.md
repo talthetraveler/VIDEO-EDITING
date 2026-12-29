@@ -174,3 +174,6 @@ No-money travel: evening asks "where do I sleep?", the night answers it with a l
 
 ## Animation and quiet shots in a travel film (Tal, 2026-12-29, lessons 363 and 364)
 Every shot without talking gets his voice over it. HyperFrames graphics, one look: route map per leg, night board at each night-to-day change, trade card, phone message, full route at the end. They sit under a spoken line and replace the weak pictures.
+
+## The intro (Tal, 2026-12-29, lesson 366)
+His live challenge line over the action, the biggest accident inside 10 seconds, then a chain of real events, each with its sound bite (locals, kindness, where he slept). No "maybe". Music from the first frame, cut dead on the accident. End on the question over the map.
