@@ -168,3 +168,6 @@ Write this table before cutting. One row per chapter, and every row needs all fo
 
 **Challenge intro for a travel film (about 45 s after a 12 s cold open):** mission line over 5 fast shots from other countries -> "Now I'm entering X" on a map with the route drawing itself -> he says it on camera -> a board with 3
 challenges popping in on the words -> four "maybe I end up ..." lines, each followed by a real sound bite -> the question, "Let's find out" -> day one. No border story.
+
+## Every night has a bed (Tal, 2026-12-29, lesson 362)
+No-money travel: evening asks "where do I sleep?", the night answers it with a label ("Night one. The beach"), the morning starts there. Never cut from a night scene to a day scene without it. His own reel narration of the same trip is the first place to look for the voiceover.
