@@ -171,3 +171,6 @@ challenges popping in on the words -> four "maybe I end up ..." lines, each foll
 
 ## Every night has a bed (Tal, 2026-12-29, lesson 362)
 No-money travel: evening asks "where do I sleep?", the night answers it with a label ("Night one. The beach"), the morning starts there. Never cut from a night scene to a day scene without it. His own reel narration of the same trip is the first place to look for the voiceover.
+
+## Animation and quiet shots in a travel film (Tal, 2026-12-29, lessons 363 and 364)
+Every shot without talking gets his voice over it. HyperFrames graphics, one look: route map per leg, night board at each night-to-day change, trade card, phone message, full route at the end. They sit under a spoken line and replace the weak pictures.
