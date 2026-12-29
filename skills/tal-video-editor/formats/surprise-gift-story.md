@@ -76,3 +76,22 @@ Reference: Jimmy Darts DgN1cXlPa34, 123.5 s, 45 cuts, about 616K likes. Measured
 - Before the full surprise: a second selfie clip ("I cannot wait to see their reaction"), then the song CHANGES on the first line of the surprise.
 - After the reveal line, no question ("what do you think?"): just the hug, with one heart in the middle of the picture.
 - Steady the shaky close-ups (two-pass vidstab), and keep every caption on one line.
+
+## The intro to copy: captions, music, flow (Tal, 2026-12-29: "I love the captions and the music ... the captions and flow is nice")
+Two MD Motivator reels: `DO8zJTuAEKi` (176.7 s, "being evicted") and `DU4PYL_ACmq` (177.1 s, "no longer homeless"). Both open the same way.
+
+**Music, measured by lining the reel up with the song:**
+| when | what plays |
+|---|---|
+| 0.0 s to the end of the hook (7.3 s / 9.0 s) | "Mile Marker" (Amy Seeley) from its very first second (song 0.37), at ONE steady level about 6 dB under the original (9-11 in the night reel). It does not dip under the voices and does not jump |
+| about 1 s before the cut out of the hook | the next song already fades in under the last hook line |
+| the story after "1 Hour Earlier" | "The Wisp Sings" (Winter Aid), song 25.6 on the cut, about 4 dB ABOVE its original (it is a quiet recording); jumps ahead in the song at 25 s and 33 s |
+| the money is handed over (44.5 s) | "7 Years" (Lukas Graham, piano) from song 0 |
+In `assemble.py`: `"music": {"flat": [[from, to, gain]]}` = a steady level without ducking (.5 = 6 dB under). Commercial songs: the poster arranges the licence.
+
+**Flow:** hook of 7-9 s = one real moment told in 2-4 shots: the reveal line, the reaction, the hug. Shots are held 2-9 s, medium-wide, the camera only drifts;
+no punch-in between two halves of one sentence. The hug is held to the end, then a hard cut to the past. First words after 0-2 s.
+**Captions:** thick condensed letters in sentence case, solid black edge, BRIGHT yellow (#FAFA04, not our gold) for the whole hook, the reveals and the
+big lines, white for normal talk; one short phrase at a time, a line that does not end in ? or ! ends in "…"; about 58-61% of the height.
+In `assemble.py`: `"capLook": "md", "capSize": 70, "capHeavy": 2, "capYellow": "04FAFA"`, `"phraseFixAfter": {r"[.,]$": "…"}`.
+**Finding a song:** separate the voices first (`demucs --two-stems vocals`), then search 10 s pieces; feed one known song in first to prove the search works.
