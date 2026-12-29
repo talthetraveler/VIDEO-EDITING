@@ -148,3 +148,23 @@ Tal, 2026-12-28: *"how good this is, the storytelling and how fast paced ... mos
 - Labels are 1 to 3 words with one arrow. Moves between pictures are fast blurred pushes, not fades. Voice never stops for longer than a breath; loud, -8 LUFS (YouTube turns it down, so do not copy that).
 
 **For Tal:** put the question inside the first 40 seconds, count numbers up on screen, one picture per phrase in the opening only, then let real people talk. Do not copy the cartoon faces in a serious film.
+
+## The story loop (Tal's rule, 2026-12-29; reference: Instagram Dgh0T2_KxNa)
+
+Write this table before cutting. One row per chapter, and every row needs all four:
+
+| step | what it does | travel example |
+|---|---|---|
+| 1 Stakes | who we root for, what can go wrong, why now | no money, a friend beside him, night is coming |
+| 2 Big question | enough context that the viewer asks it | Can he get a bed tonight? |
+| 3 Head fake | they expect A, the film shows B | the ride he turned down wanted money; the next car gives water |
+| 4 Re-hook | the next question opens in the same breath | "And now a ride has a price." |
+
+- **One big loop holds the film.** Asked in the first 40 seconds, answered only in the last minute, in the same words.
+- **The small loops sit inside it**, one per chapter (45 to 75 s). Never close one without opening the next: put the re-hook in the last line of the chapter or the first voice line of the next.
+- **Voice lines carry the turn, not the description.** "One ride turns into the next" describes. "We came here to skateboard. But people keep stopping to pick us up." turns.
+- **A good head fake is already in the footage**: a rule broken in the first minute, a "perfect road" that ends in a fall, a seller who refuses the money. Never invent one.
+- Do not give the payoff away in the cold open. Tease the trouble, keep the answer.
+
+**Challenge intro for a travel film (30 s after the cold open):** mission line over 6 to 8 fast shots from other countries -> the question on a map with the route drawing itself -> the partner says it on camera -> a board with 3
+challenges popping in on the words -> "One problem." and straight into the first real scene.

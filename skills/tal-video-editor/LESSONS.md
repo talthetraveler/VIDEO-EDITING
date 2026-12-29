@@ -6789,3 +6789,9 @@ wide film is cropped wide as long as the person stays in the picture (follow the
 
 355. **Never show a person from behind.** Tal, 2026-12-29, about a still photo: *"Never do that."* It is disrespectful. Look at every shot and photo filmed from the back or the side, hugs most of all. Leave it out, or crop it from the
 waist up to the faces and arms (a hug is stronger that way too). Check this on the one-frame-per-second sheet of the render before anything is sent.
+
+356. **Every story runs on loops: stakes, big question, head fake, re-hook.** Tal, 2026-12-29, with a reel (Instagram Dgh0T2_KxNa): *"Listen to this advice as a rule."* Stakes = a person to root for, something at risk, a reason it is
+urgent. Big question = just enough context that the viewer asks it themselves. Head fake = lead them to expect A, show B. Re-hook = open the next loop the moment one closes; a long film is many loops in a row. How to use
+it: `formats/longform.md`, "The story loop". The turns must be true: find them in the footage, never invent one.
+357. **A travel long form opens on the challenge, asked as a question.** Tal, same day: *"can you [do X] across [country]? Explaining like the challenge ... We can make our own intro with a couple challenges."* Order: wild
+moments, his mission in one line over shots from other countries, the question on a map, the challenges on one board, then the first problem. Look in his own finished long forms on the hard drive first; he does not want them pulled from Frame.io.
