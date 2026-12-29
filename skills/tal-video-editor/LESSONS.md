@@ -6795,3 +6795,7 @@ urgent. Big question = just enough context that the viewer asks it themselves. H
 it: `formats/longform.md`, "The story loop". The turns must be true: find them in the footage, never invent one.
 357. **A travel long form opens on the challenge, asked as a question.** Tal, same day: *"can you [do X] across [country]? Explaining like the challenge ... We can make our own intro with a couple challenges."* Order: wild
 moments, his mission in one line over shots from other countries, the question on a map, the challenges on one board, then the first problem. Look in his own finished long forms on the hard drive first; he does not want them pulled from Frame.io.
+
+358. **The challenge intro lists what could happen, and each "maybe" gets a real sound bite.** Tal, 2026-12-29: *"do sound bites in the intro. That's really important. And then we go."* Voice line ("Maybe I end up in some weird car rally") ->
+2 to 4 s of the real moment with its own sound -> next maybe. Four are enough. Then the question, "Let's find out", and straight into day one. The first line of a travel film says where he is now ("Now I'm entering Jordan"); how he
+crossed the border is left out. A rough cut may carry his own cloned voice for the opening when he says so; he records the rest.

@@ -166,5 +166,5 @@ Write this table before cutting. One row per chapter, and every row needs all fo
 - **A good head fake is already in the footage**: a rule broken in the first minute, a "perfect road" that ends in a fall, a seller who refuses the money. Never invent one.
 - Do not give the payoff away in the cold open. Tease the trouble, keep the answer.
 
-**Challenge intro for a travel film (30 s after the cold open):** mission line over 6 to 8 fast shots from other countries -> the question on a map with the route drawing itself -> the partner says it on camera -> a board with 3
-challenges popping in on the words -> "One problem." and straight into the first real scene.
+**Challenge intro for a travel film (about 45 s after a 12 s cold open):** mission line over 5 fast shots from other countries -> "Now I'm entering X" on a map with the route drawing itself -> he says it on camera -> a board with 3
+challenges popping in on the words -> four "maybe I end up ..." lines, each followed by a real sound bite -> the question, "Let's find out" -> day one. No border story.
