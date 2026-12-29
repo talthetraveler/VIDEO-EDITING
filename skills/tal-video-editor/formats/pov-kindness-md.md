@@ -67,3 +67,16 @@ captions and copy the rejection counter"*, then *"I like the captions that you d
 - **Count only a real no.** Hear each answer several ways and look at the face; if it could be a yes, that person is cut, not counted.
 - Quiet answers far from the microphone: lift that voice and dip the song 8 dB under it, or the no is lost.
 Build script pattern: one text layer (title + caption + counter) drawn per change and laid over the clean shots in a single render.
+
+## "Would you cook for me?" - one stranger, one paid favour, her whole life (Tal, 2026-12-30)
+Tal sent two reels by David Long (@davidmunchiess) with the raw footage of the first: *"re-edit it in a kind of my way ... with my captions ... no title card ... with music"*, and about the second *"I love this edit with the sound effects ... the sound design ... the storytelling."*
+**The shape (measured, reel 1: 177 s, about 86 cuts):** the paid offer and her doubts 0-30 s, her name 30-38, husband and age 38-50, the shop 51-58, walk 59-72, the small house 72-94, children far away 95-103, what the storm took 103-128, faith 129-154, food 155-168, money and her prayer 168-177.
+**The sound design (measured, reel 2: 179.5 s, 43 cuts):** soft rising music only under the hook (0-11 s); a cash "ching" exactly when the amount appears on screen; a rise at 9.5 s; the music stops DEAD on the cut into the house; after that nearly no music, a clean voice and the real kitchen (pans, knife, pot); a deep boom on the one-word joke answer; crickets on the awkward pause; claps at the end.
+**What our version does:**
+- Opens on the question itself, no walk-in. On the amount: cut in to her face with a slow push, the amount in gold at three times the caption size, popping in over 6 frames, with the ching (Tal: *"make that 100 pounds bigger and then zoom in a bit on her"*).
+- Effects only on the light beats. Tears, children, the storm: no comic sound, at most a very low distant rumble.
+- **When she cries the music is a sad, quiet piano** (Tal), and every song sits low: 13 to 16 dB under the voice, a little up only where nobody talks.
+- If the person or the family really sings on the footage, that recording IS the ending music, in one unbroken take: line the words up with the pictures (the food line on the food), duck it under the thank-you, bring it up on the chorus, end on the last chord with the singer on screen.
+- The ask that hurts most (what is your dream) goes right before the offer that answers it.
+- Under 3 minutes, so it also fits YouTube Shorts.
+- Leave out: the sponsor part, a line the host asked the person to say for the camera, and everything that shows where the person lives (house front, street signs, plates, a file name with the street in it) when they asked for that.
