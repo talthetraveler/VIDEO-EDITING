@@ -49,3 +49,21 @@ library and tell him the reference's song so he can attach it in Instagram.
 
 ## Failure state (Sivan V1, rejected 2026-12-20)
 Opened on "Hi, how are you?", no music, the money moment cut up into short shots. LESSONS has the entry.
+
+## Asking strangers, with a title and a rejection counter (Tal, 2026-12-29)
+
+Reference: `assets/references/yair-rejection-counter-DZDYFawi9Np/` (yairbmotivation, 78 s, 720x1280, measured). Tal: *"copy a title ... copy the
+captions and copy the rejection counter"*, then *"I like the captions that you did. You could choose the same font ... just put it in the same place"*.
+
+| part | what the reel does | our build |
+|---|---|---|
+| title | two centred lines, Title Case, white then yellow, thin black edge, y .20 / .24, only over the FIRST person (0 to 3.5 s) | Inter 700, 57 px, y 330 / 406 of 1920 (under the logo), flag picture after the country name |
+| captions | 1 to 4 words, one line, always at y .50; WHITE = the host, YELLOW = the other person | Inter 600, 62 px, soft shadow (his choice over the reel's heavy font) |
+| counter | "Rejections: N", white, about 70% of the caption size, right under the caption (y .532), starts at 0, stays through the yes and the handshake, then gone | Inter 600, 44 px, 62 px under the caption; the number changes the moment the no is said, while the person is still on screen |
+| pace | three no's in 12.7 s, then the yes; no greeting between people, hard cuts | same |
+
+- Captions fit mid-frame only if the face is above them. Move or zoom the shot a little first (1.0 to 1.45, chin above .455); only when that would
+  cut a head or show the wrong thing does the caption leave the line. Never on a face, a beard, a necklace or a phone.
+- **Count only a real no.** Hear each answer several ways and look at the face; if it could be a yes, that person is cut, not counted.
+- Quiet answers far from the microphone: lift that voice and dip the song 8 dB under it, or the no is lost.
+Build script pattern: one text layer (title + caption + counter) drawn per change and laid over the clean shots in a single render.

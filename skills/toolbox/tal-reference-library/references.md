@@ -996,3 +996,6 @@ YouTube IyxSqeFrlp0, "I Accidentally Witnessed A Revolution (Not Clickbait)", 23
 
 ### mdmotivator-evicted + mdmotivator-no-longer-homeless (2026-12-29) - MEASURED (intro, captions, music)
 instagram DO8zJTuAEKi (176.7 s) and DU4PYL_ACmq (177.1 s). Sent by Tal: "I love the captions and the music", "the captions and flow is nice". Both hooks run on "Mile Marker" from its first second at a steady level, yellow captions, long held shots, hug, then a hard cut to "1 Hour Earlier" / "30 Minutes Ago". Recipe: `tal-video-editor/formats/surprise-gift-story.md`, "The intro to copy". The middle and end were seen on stills, not measured. Copies on the hard drive (`refs/`), not in the repo.
+
+### yair-rejection-counter (2026-12-29) - MEASURED
+yairbmotivation, instagram DZDYFawi9Np, 78 s. Asking strangers one after another: two-line title (white, yellow) over the first person, one-line captions mid-frame (host white, answers yellow), "Rejections: N" right under the caption, three no's in 12.7 s, then the yes. Sent by Tal: "copy the captions and copy the rejection counter ... I like the pacing of it". Recipe: `tal-video-editor/formats/pov-kindness-md.md`, "Asking strangers, with a title and a rejection counter". Copy in `assets/references/` (not in git).
