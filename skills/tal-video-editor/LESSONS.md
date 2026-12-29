@@ -6786,3 +6786,6 @@ to shock through the real moment and the real voice, with small one-line caption
 versions side by side (as filmed / soft / strong curve with light noise removal): a face lit by a phone comes back clearly, a black frame never does. Where light fails, he records a line over a
 picture that can be seen. This is the one allowed exception to "no grade", only on the dark shots. Same note: he is fine with the children who were part of the meeting, and an upright clip in a
 wide film is cropped wide as long as the person stays in the picture (follow the face, then prove it on stills).
+
+355. **Never show a person from behind.** Tal, 2026-12-29, about a still photo: *"Never do that."* It is disrespectful. Look at every shot and photo filmed from the back or the side, hugs most of all. Leave it out, or crop it from the
+waist up to the faces and arms (a hug is stronger that way too). Check this on the one-frame-per-second sheet of the render before anything is sent.
