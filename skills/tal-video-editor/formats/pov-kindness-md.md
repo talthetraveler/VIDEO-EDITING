@@ -81,3 +81,23 @@ Tal sent two reels by David Long (@davidmunchiess) with the raw footage of the f
 - The music does NOT stop dead at the front door in our version: Tal heard that as "cut off". It carries on softly under the house and changes song at the next scene.
 - Under 3 minutes, so it also fits YouTube Shorts.
 - Leave out: the sponsor part, a line the host asked the person to say for the camera, and everything that shows where the person lives (house front, street signs, plates, a file name with the street in it) when they asked for that.
+
+## Jimmy Darts add-on (Tal, 2026-12-31: "an amazing reference ... look at the pacing of the music ... how it tells their story")
+
+Reference: instagram DfsZ0bAJRVH (@jimmydarts), 85 s, 14 cuts, copy in `assets/references/reel-zoom-hook-DfsZ0bAJRVH/`. Where it differs from the
+recipe above, this newer one wins for one-stranger kindness stories.
+
+1. **Face-to-full-shot whip on frame 0.** Frame 0 is tight on the person's face (2.7x), then 2.29, 1.87, 1.44, 1.00: a straight line, done in 4 frames
+   (0.13 s), light motion blur, no sound effect, the caption already up and not moving. For a person further away start at about 3.5x. Needs 4K source.
+2. **Captions:** a condensed heavy grotesque (we use Archivo, width 78, weight 900, word space +28%), sentence case, white, **no outline, one hard dark
+   shadow 5 px down-right**, 54-58 px on 1080. **One whole phrase on ONE line** (up to about 40 letters), each line starts with a capital, no full stop
+   or comma at the end, "..." only when the line holds over a pause. Everyone white; yellow only for the last call to action. At 49% height, moved per
+   shot when a face is there.
+3. **Two songs, and the change IS the story.** Song 1, sparse piano, from its first note under the ask and the help (0-24.8 s). At the turn ("because
+   you helped me ...") song 2 starts from ITS first note, exactly on the cut, almost inaudible (25-30 dB under the voice) while she refuses. The editor
+   raises it about 10 dB only at **the hug** and leaves it up (10-15 dB under) for the sad part. It ends on the biggest line, not on a goodbye.
+4. **Order:** ask -> help -> why did you help -> the money -> refusal -> hug -> only THEN their hard story -> biggest fear -> end.
+5. Songs (Shazam on the voices-removed sound, start proven by lining up the waveforms): "Dear Daughter", BOZZ (first 25 s), and "Je te laisserai des
+   mots", Patrick Watson (from 24.85 s). Not licensed: say so every time.
+
+Using song 2 on a longer film: it dies away by itself at 53-65 s and comes back at 65.3 s. Put that silence on "Can I hug you?" and the return on the hug.

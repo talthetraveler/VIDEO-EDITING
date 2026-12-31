@@ -1002,3 +1002,6 @@ yairbmotivation, instagram DZDYFawi9Np, 78 s. Asking strangers one after another
 
 ### davidlong-cook-for-me + davidlong-sound-design (2026-12-30) - MEASURED
 David Long (@davidmunchiess), instagram DcRHi7xNnG6 (177 s, about 86 cuts) and Db9io32Ixnx (179.5 s, 43 cuts). Sent by Tal: re-cut the first from its raw footage in his own look; "I love this edit with the sound effects" about the second. Measured: story beats, cuts, captions, voice and music apart (demucs), every effect with its second. Recipe: `tal-video-editor/formats/pov-kindness-md.md`, "Would you cook for me?". Copies in `assets/references/` (not in git).
+
+### jimmydarts-dollar-short (2026-12-31) - MEASURED
+Jimmy Darts, instagram DfsZ0bAJRVH, 85 s, 14 cuts. Sent by Tal: the music, how it changes with the story, the zoom in the first 0.1 s, the captions. Measured: zoom per frame, caption size and shadow, both songs and their start points, music level against the voice every 2 s. Findings: `tal-video-editor/formats/pov-kindness-md.md` (last section). Copy: `assets/references/reel-zoom-hook-DfsZ0bAJRVH/` (not in git).
