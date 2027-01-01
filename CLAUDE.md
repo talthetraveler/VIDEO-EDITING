@@ -185,6 +185,9 @@ Everything else in that folder is an appendix, opened when a job needs it:
   **Any travel video is `no-money-travel.md`** (The Side Quester): it overrides
   THE STANDARD on grade, music, captions and steady shots, and holds the
   workflow from his Tab handoff (2026-10-30)
+- **He names a TOPIC and there is no footage ("make a 1 minute video about ...") -> `formats/host-explainer.md`:** research with two
+  sources, then find the clips that exist (people speaking on camera first), THEN write the script around them, with holes where
+  other people talk (2027-01-01)
 - `LESSONS.md` — 49 defects and their causes. **Read before any rebuild.**
 - `APPROVED-JAMAICA-V14.md` — the first cut Tal approved; the shape to hit on V1
 - `COMPILATION-ORDER.md` — who appears and in what order. Never open a new

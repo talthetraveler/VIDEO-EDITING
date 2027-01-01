@@ -39,6 +39,18 @@ Tal sent four reels in one evening: colours + flow = Dfkjpa7vk9u, captions = DgA
 - **Shape (Lebanese):** greeting mid-step -> who he is inside 6 s -> quick question, quick answer -> a small framing change at each question -> the camera turns to Tal for his own reaction ("What's your dream, man?", "When innocent people die, it hurts my heart") and swings back, the blur of the swing is kept as the transition -> the name and a handshake -> "You are the best".
 - **No music bed**, only the place. Hard cuts. Full natural frame. Colours: LESSONS 303.
 
+### THE QUIET POV - his own pick for POV videos (DhoECdMi_Jj, a rabbi in Indonesia, 2027-01-01, measured)
+Tal: *"the POV style is also just understanding the flow ... those are the parts that I chose ... the title card, how big it is ... the captions."*
+- **Flow:** 62 s, 12 shots, median 4.4 s, one place, no B-roll. Greeting mid-step; who he is comes out by second 6; surprise; "how is that possible?"; family; what he built;
+  people together; message; ends on his most hopeful line. Each question is short and the answer starts at once. Cuts inside an answer are hidden by a small change of framing.
+- **Title card** at 1080x1920: white, 672 x 162, top at y 378, two centred lines, black bold sans capitals 37 px high (font about 51), line step 56, gone at 2.15 s.
+  Longer title = the SAME letter size on three lines (847 x 218), never smaller letters. Flag and star sit in the line.
+- **Captions:** Segoe UI Bold Italic 79 (near-identical to his), as spoken, 1-3 words, one line, spoken word (245,250,6), black edge 8 px slightly deeper below,
+  centre y 1055. When the man is close and his chin is lower, one steady lower spot for the whole film (measure the chin per shot), never over the face.
+- **Music:** "True Tone" (Zaak Media), 15 dB under the voice, about 2 notes a second, almost no bass, hardly changes. Free ones that measure the same (CC-BY, credit needed):
+  Scott Buckley "Solace" and "Amberlight". What he called distracting had 5-6 notes a second and grew 16 dB.
+- **Ending:** our 1-second gold ending, not the one in that reel.
+
 ### THE QUIET PORTRAIT - for one person's life story (Tal's reference, 2026-12-28, Humans of New York, measured)
 Tal: *"the intro is just him standing or sitting ... and then just him speaking over that. So how about you do the same thing."* Use it when an older or quiet
 person tells their life; keep our own captions.

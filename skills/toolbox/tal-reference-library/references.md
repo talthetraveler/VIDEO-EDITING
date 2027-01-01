@@ -1005,3 +1005,6 @@ David Long (@davidmunchiess), instagram DcRHi7xNnG6 (177 s, about 86 cuts) and D
 
 ### jimmydarts-dollar-short (2026-12-31) - MEASURED
 Jimmy Darts, instagram DfsZ0bAJRVH, 85 s, 14 cuts. Sent by Tal: the music, how it changes with the story, the zoom in the first 0.1 s, the captions. Measured: zoom per frame, caption size and shadow, both songs and their start points, music level against the voice every 2 s. Findings: `tal-video-editor/formats/pov-kindness-md.md` (last section). Copy: `assets/references/reel-zoom-hook-DfsZ0bAJRVH/` (not in git).
+
+### joseph-v2, war-v2, all-jews-are-white, pov-indonesia-rabbi (2027-01-01) - MEASURED
+Four videos Tal sent to study: two Social Accords edits on Frame.io (146 s, 105 shots; 155 s, 103 shots), instagram Dg51Kwdophy (94 s, 64 shots) and DhoECdMi_Jj (62 s, 12 shots). Measured: every shot counted by kind, pace, words a minute, script order, title and caption size, music level against the voice, sounds on cuts. Findings: `tal-video-editor/formats/host-explainer.md` and `formats/pov-walk-up.md` ("THE QUIET POV"). Songs named by Shazam: "True Tone" (Zaak Media) in the POV, "Eureka" (Ardie Son) in Dg51Kwdophy. Copies in `assets/references/` (not in git).
