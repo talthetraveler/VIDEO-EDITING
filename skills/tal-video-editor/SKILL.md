@@ -12,7 +12,11 @@ the job, loads the minimum context, delegates, and owns where the output goes.
 
 # AUTOPILOT — from "edit this" to a delivered video (2026-12-09)
 
-> **RULE (Tal, 2027-01-02): before a full render, show him a SHOT LIST picture** (each line with its real frame, numbered) and wait for his OK. LESSONS 387.
+> **RULE (Tal, 2027-01-02): STORYBOARD BEFORE ANY FULL RENDER.** Order: script in his voice -> `voice-check.py` -> real clips, 3-5 for every line ->
+> `storyboard.json` -> `storyboard.py make` -> read it as a stranger and fix what is boring -> Codex reviews it (`skills/codex-assistant`) -> send the
+> 1-2 pages -> he answers by shot number -> `storyboard.py approve <file> "<his words>"` -> render once. `build-edit.mjs` refuses without that approval, and after
+> any change to an approved board. A Remotion / HyperFrames / ffmpeg build runs `storyboard.py check` first. A small fix he named himself: `STORYBOARD_SKIP="his words"`.
+> His shot lengths to test: hook 0.5-1.5 s, storytelling 1-2.5, travel 0.5-2, to camera 2-4, emotional face 3-6, strong words as long as needed. LESSONS 387-392.
 
 Tal, 2026-12-09: *"I drop in footage, explain what I want, and receive a professionally edited video ... as simple as
 TAB."* He never names a tool, a format or a timestamp. Do every step without asking, except where a step says ASK.

@@ -127,6 +127,13 @@ Any AI still image (missing B-roll, thumbnail picture, cutout, cartoon, a photo 
 **It uses the subscription only. If that fails or hits a limit, tell Tal; never switch to a paid API (or OpenArt credits) without his yes.**
 Real footage comes first; an AI picture never poses as a real event and in a documentary it says "Illustration". Moving pictures stay Remotion / HyperFrames, final render FFmpeg.
 
+## 0a-1b. CODEX = CLAUDE'S ASSISTANT
+
+Tal, 2027-01-02: Claude stays the producer and owns story, edit, render and the last check. Codex (OpenAI, on his ChatGPT Plus plan, on this Windows
+computer) helps with ONE task at a time. **Use it without being asked** for a script that must sound like him, a cold-viewer review of a storyboard,
+ideas, animation code, a stuck bug, AI pictures: `skills/codex-assistant/SKILL.md` (loadable), `system/scripts/codex-ask.py`, guide `system/codex/GUIDE.md`.
+One talk per video and role, 3 rounds at most, stops near the plan's limit, never a paid key. He never talks to Codex himself. It cannot make AI video (Sora is closed).
+
 ## 0a-2. SUPERPOWERS — kept, and scoped
 
 Tal, 2026-09-27: *"Can I use superpowers? ... I think it makes it better."*
@@ -201,7 +208,7 @@ Everything else in that folder is an appendix, opened when a job needs it:
 - `TAL-EDITING-BIBLE.md` — the hard rules
 
 This section exists because it survives a `/compact`. If everything else is
-lost, these nine rules are the minimum:
+lost, these ten rules are the minimum:
 
 1. **Never cut anyone off.** 0.12s before the first word, ~0.45s after the last.
    A line and its reply are ONE unit.
@@ -224,7 +231,8 @@ lost, these nine rules are the minimum:
    people in a row.**
 8. **Watch it myself before Tal sees it.** He gives creative direction; he does
    not do QA.
-9. **Shot list first.** Before rendering any full video, send a JPEG with every line and its exact shot, numbered; render after his OK (Tal, 2027-01-02).
+9. **Storyboard first.** Before rendering any full video, send 1-2 JPEG pages (`system/scripts/storyboard.py`): every line, **3-5 real clips per line**, seconds, sound, what is missing or weak. Render only after his OK; `build-edit.mjs` refuses without it (Tal, 2027-01-02).
+10. **His voice, not AI.** Every script line must pass "would Tal say this in front of a camera?" (`system/scripts/voice-check.py`, then read it aloud).
 
 **When Tal corrects something, append the correction to `LESSONS.md` in the same
 turn.** That file is the memory — it must grow on its own, not when asked.

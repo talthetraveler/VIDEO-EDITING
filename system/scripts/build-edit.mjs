@@ -15,6 +15,7 @@
 //   "out": "NAME_V1.mp4",
 //   "beats": [ ["<frameio-id>", in, out, xCentre, "why"], ... ]
 // }
+import { storyboardGate } from "./lib/storyboard-gate.mjs";
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync, statSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
 import { join, resolve, dirname, basename } from "node:path";
@@ -77,6 +78,7 @@ if (!slug) { console.error("usage: node scripts/build-edit.mjs <slug>"); process
 // is now the default and --preview is the opt-out for a quick local look.
 const FINAL = !process.argv.includes("--preview");
 const OUT = join(ROOT, "projects", slug);
+storyboardGate(OUT);   // Tal sees and approves the storyboard first (2027-01-02)
 const cfg = JSON.parse(readFileSync(join(OUT, "edit.json"), "utf8"));
 const AUDIO_CLEANUP = cfg.audioCleanup === true;   // rumble cut + floor expander; off by default (section 11)
 const RUN = String(Date.now()).slice(-7);

@@ -282,3 +282,7 @@ youtube-memory/
 skills/toolbox/youtube-skills/.env
 skills/toolbox/youtube-skills/.env.example
 skills/toolbox/marketingskills/
+
+# Codex talks and work files: story material, never public (2027-01-02)
+system/projects/*/codex/
+system/projects/*/_sb/

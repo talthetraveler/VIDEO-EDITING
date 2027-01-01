@@ -5,6 +5,8 @@ This repo is Tal Dooreck Aloni's video-editing system (`@talthetraveler`,
 finished vertical videos. It was built with Claude Code; it is written so any
 coding agent can run it.
 
+> **Called by Claude as its assistant?** Then read `system/codex/GUIDE.md` instead of the list below: one task, answer, stop.
+
 ## Read these first, in this order
 
 1. **`CLAUDE.md`** — the master rules. Despite the name, they apply to every AI,
