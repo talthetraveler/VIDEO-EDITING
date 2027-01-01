@@ -33,6 +33,11 @@ which clips are not ours. Never claim a clip is free because it was easy to find
   a number -> childhood -> fall -> turn -> two proof stories (each with a number and a real moment) -> totals, one picture per word
   -> "you can do it too" in numbered steps.
 
+- **Combine, don't pick one** (Tal, 2027-01-01: *"you can combine kind of everything and make like the best edits"*). From his own message-to-camera
+  video (Jews to Muslims): one honest point said straight to people, real news photos popping in on their word. From `joseph` / `war`: a new shot about
+  every second, real moments with their own sound, numbers, maps, articles. From `all-jews-are-white`: strangers answering. Few effects, on the
+  big words only. When the person in the story has an Instagram, his own videos are the first place to look for B-roll (ask for his OK and the original files).
+
 ## 3. THE NUMBERS (counted)
 | | joseph | war | all-jews-are-white |
 |---|---|---|---|
