@@ -27,7 +27,7 @@ Run it in the background (1-4 minutes) and keep working.
 | the hook or the idea feels weak | ideas | |
 | a number or date needs a graphic | animation | only after real footage was ruled out |
 | a bug survived one honest try | fix | |
-| no real picture exists | ai-image.py | |
+| no real picture exists, and Tal said yes to an AI one (2027-01-02: "no need for AI generation of pics") | ai-image.py | |
 Do not call it for what Claude can settle in a minute, for captions, cuts, trims, facts, or to be agreed with.
 
 ## How they work together
