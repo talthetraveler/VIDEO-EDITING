@@ -21,6 +21,9 @@ PYTHONUTF8=1 python system/scripts/ai-image.py --kind thumb  --ref tal.jpg --out
   cutout (real transparency, checked), plain. `--shape` 16:9, 9:16 or 1:1. `--ref` takes several pictures.
 - Pictures go straight into the project's `assets/`. Nothing is overwritten: the second one becomes `-v2`.
 - About one minute a picture. Largest size measured: 1672 x 941. That is under 1920 wide: fine with a slow push, too soft for a deep zoom.
+- **Make it move** (Tal, 2027-01-02: animate the pictures with Remotion, camera movement and parallax): a background (`--kind broll --shape 9:16`) and a
+  cut-out (`--kind cutout`), then `python system/scripts/parallax.py --back b.png --front c.png --out shot.mp4`. Tested: 4 s at 1080x1920 in about 30 s, clean edges. Look at
+  `--stills` first: the front piece must stand on the ground. Always give `--shape`, words like "vertical" in the prompt are not enough. Works on his own photos too (`--label ""`).
 - Codex runs read-only in an empty folder. It gets the prompt and the `--ref` pictures, nothing else of the project.
 - Many pictures: two at a time at most, so the plan's limit and the laptop both survive.
 
