@@ -12,6 +12,8 @@ the job, loads the minimum context, delegates, and owns where the output goes.
 
 # AUTOPILOT — from "edit this" to a delivered video (2026-12-09)
 
+> **RULE (Tal, 2027-01-02): before a full render, show him a SHOT LIST picture** (each line with its real frame, numbered) and wait for his OK. LESSONS 387.
+
 Tal, 2026-12-09: *"I drop in footage, explain what I want, and receive a professionally edited video ... as simple as
 TAB."* He never names a tool, a format or a timestamp. Do every step without asking, except where a step says ASK.
 The same steps run whether the request came from chat, Remote Control or Tal Studio (`system/studio/`, the worker

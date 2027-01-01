@@ -201,7 +201,7 @@ Everything else in that folder is an appendix, opened when a job needs it:
 - `TAL-EDITING-BIBLE.md` — the hard rules
 
 This section exists because it survives a `/compact`. If everything else is
-lost, these eight rules are the minimum:
+lost, these nine rules are the minimum:
 
 1. **Never cut anyone off.** 0.12s before the first word, ~0.45s after the last.
    A line and its reply are ONE unit.
@@ -224,6 +224,7 @@ lost, these eight rules are the minimum:
    people in a row.**
 8. **Watch it myself before Tal sees it.** He gives creative direction; he does
    not do QA.
+9. **Shot list first.** Before rendering any full video, send a JPEG with every line and its exact shot, numbered; render after his OK (Tal, 2027-01-02).
 
 **When Tal corrects something, append the correction to `LESSONS.md` in the same
 turn.** That file is the memory — it must grow on its own, not when asked.
