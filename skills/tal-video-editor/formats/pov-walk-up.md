@@ -51,7 +51,7 @@ Tal: *"the POV style is also just understanding the flow ... those are the parts
   centre y 1055. When the man is close and his chin is lower, one steady lower spot for the whole film (measure the chin per shot), never over the face.
 - **Music:** "True Tone" (Zaak Media), 15 dB under the voice, about 2 notes a second, almost no bass, hardly changes. Free ones that measure the same (CC-BY, credit needed):
   Scott Buckley "Solace" and "Amberlight". What he called distracting had 5-6 notes a second and grew 16 dB.
-- **Ending:** our 1-second gold ending, not the one in that reel.
+- **Ending:** the new gold-sparks ending (`host-explainer.md`, "The ending screen"), not the one in that reel.
 
 ### THE QUIET PORTRAIT - for one person's life story (Tal's reference, 2026-12-28, Humans of New York, measured)
 Tal: *"the intro is just him standing or sitting ... and then just him speaking over that. So how about you do the same thing."* Use it when an older or quiet

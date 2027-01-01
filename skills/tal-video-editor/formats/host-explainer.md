@@ -61,6 +61,19 @@ host never more than one sentence at a time.
 - Less than half of the cuts have a sound: whoosh on whips, a hit on titles and numbers, ticks on lists. Ordinary B-roll cuts are silent.
 - Real clips keep their own sound. A chant or a cheer plays alone, with the bed down.
 
+### The sound of `all-jews-are-white`, effect by effect (Tal: *"Study the sound design of all Jews are white"*)
+- One song the whole way ("Eureka", Ardie Son): gentle pulse, warm low end, 7 dB under the voice. For Tal quieter, 16-20 dB.
+- 31 short high sounds (whoosh, tick, swish) and 10 low booms in 94 s. Half of them sit on a cut, the rest on a WORD (a graphic landing).
+- A new part = whoosh AND boom together (0.3-0.7 s): "but I live in ...", the first stranger, "through generations", each step of the history, "Jewish
+  communities have lived ...". Inside a part only small ticks.
+- The list of countries: one dry tick for each country, no booms.
+- The music STOPS for 0.4-0.5 s twice: on the name of the community, and just before the turn. Then it comes back with the boom.
+- Last word, then the light-burst whoosh (0.7 s, the loudest effect in the film) into the gold ending; the music is gone by then.
+
+### The ending screen (new, 2027-01-01)
+`assets/brand/social-accords-outro-sparks.mp4` (local, 2.8 s): white light burst, gold sparks, gold and white logo on black, from his own reel. Tal: *"we have a new
+ending screen ... the same ending screen on the All Jews are white."* It replaces the 1-second orange one. Hard cut into it, a whoosh on the burst, the song fades under it.
+
 ## 5. PICTURE MOVES WORTH REUSING (build with our kits / HyperFrames)
 - Count-up number in gold over darkened, blurred footage; the caption hides while a number says it.
 - Article card over the blurred host; a yellow marker runs over the line in the same second it is spoken; slow push in.
