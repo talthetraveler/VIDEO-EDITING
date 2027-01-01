@@ -6867,3 +6867,9 @@ Free with credit (CC-BY 4.0): Scott Buckley's library, scottbuckley.com.au. Meas
 390. **No graphic where he has the footage.** Same day. A phone mockup, a counting scale, a filling bag and a map were built while the real post, the checkout belt, the wrapped bag and the plane window sat in the index. Search the footage for each NOUN in the line before drawing anything.
 391. **Scripts that sound like AI.** Same day: *"Would Tal actually say this in front of a camera?"* Counted on 224 of his narrated videos: middle sentence 9 words, three in four under 17, opens with "So I" / "I decided to". His own sentences stay as he wrote them; `voice-check.py` catches the AI phrases and the words he never uses, then the lines are read aloud.
 392. **Read the board as a stranger before sending it.** Same day: *"from the perspective of a cold Instagram viewer who has no reason to keep watching."* Write down each place where that person leaves and what was changed (`viewer` in storyboard.json, printed on the page). Hunt for boring, repeated, unneeded graphics, a weak hook, a missed feeling.
+
+**393. A shot can hide someone else's shot.** A news clip started 2 frames before its own cut, so a reporter flashed on screen. Check every shot of a render for a jump INSIDE it (frame difference over 18 and 4x the shot's median), not only at the cuts. Camera flashes made on purpose and whip pans also show up: look at the frames, then decide.
+
+**394. The picture changes on the word that changes the story.** "Some people celebrated ... and some people protested" had the protest line starting over the party. In a list of opposites, set the cut from the time of the word "And", never from equal shares of the line.
+
+**395. Read and write project scripts as UTF-8.** On Windows a curly quote made a small patch script stop before saving, and the old code rendered again. Use `PYTHONUTF8=1` and `encoding="utf8"`, and prove the patch is in the file before rendering.
