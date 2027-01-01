@@ -44,7 +44,9 @@ Tal: *"the POV style is also just understanding the flow ... those are the parts
 - **Flow:** 62 s, 12 shots, median 4.4 s, one place, no B-roll. Greeting mid-step; who he is comes out by second 6; surprise; "how is that possible?"; family; what he built;
   people together; message; ends on his most hopeful line. Each question is short and the answer starts at once. Cuts inside an answer are hidden by a small change of framing.
 - **Title card** at 1080x1920: white, 672 x 162, top at y 378, two centred lines, black bold sans capitals 37 px high (font about 51), line step 56, gone at 2.15 s.
-  Longer title = the SAME letter size on three lines (847 x 218), never smaller letters. Flag and star sit in the line.
+  Longer title = still TWO lines: who + where from + flag whole on the first line ("POV: MEETING A FORMER SLAVE FROM SUDAN [flag]"), what is special under it
+  ("WHO LOVES JEWS [star]"). Tal, 2027-01-01; he turned down three lines. A first line that long forces smaller letters or a narrower font: show him
+  both on the real opening frame BEFORE rendering.
 - **Captions:** Segoe UI Bold Italic 79 (near-identical to his), as spoken, 1-3 words, one line, spoken word (245,250,6), black edge 8 px slightly deeper below,
   centre y 1055. When the man is close and his chin is lower, one steady lower spot for the whole film (measure the chin per shot), never over the face.
 - **Music:** "True Tone" (Zaak Media), 15 dB under the voice, about 2 notes a second, almost no bass, hardly changes. Free ones that measure the same (CC-BY, credit needed):
